@@ -1,7 +1,17 @@
 import React from 'react';
 import type { ReactNode } from 'react';
-import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS, FONT_SIZE, SPACING } from '../theme';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import type { StyleProp, ViewStyle } from 'react-native';
+import {
+  COLORS,
+  CONTENT_WIDTH,
+  FONT_SIZE,
+  SPACING,
+  TOUCH,
+  TYPE,
+  pressFeedback,
+  useResponsive,
+} from '../theme';
 
 interface ScreenShellProps {
   title: string;
@@ -10,11 +20,20 @@ interface ScreenShellProps {
   onBack?: () => void;
   rightAction?: ReactNode;
   children: ReactNode;
+  /** Additive: small cyan eyebrow above the title, content cap override,
+   *  extra content-container style. Defaults keep phone layout identical
+   *  and center a capped column on tablet/desktop. */
+  eyebrow?: string;
+  maxContentWidth?: number;
+  contentStyle?: StyleProp<ViewStyle>;
 }
 
 /**
  * Scrollable screen wrapper with a header (title + optional back button).
  * Pure presentational — navigation is handled by the caller via onBack.
+ * Responsive: gutter and title scale up on tablet/desktop while the
+ * content column caps at CONTENT_WIDTH.standard, so hub/list screens
+ * stop stretching edge-to-edge on wide web windows.
  */
 export default function ScreenShell({
   title,
@@ -23,27 +42,45 @@ export default function ScreenShell({
   onBack,
   rightAction,
   children,
+  eyebrow,
+  maxContentWidth = CONTENT_WIDTH.standard,
+  contentStyle,
 }: ScreenShellProps) {
+  const { gutter, isTabletUp } = useResponsive(maxContentWidth);
+  const column = { width: '100%' as const, maxWidth: maxContentWidth, alignSelf: 'center' as const };
   return (
     <View style={styles.root}>
       <View style={styles.header}>
-        <View style={styles.headerLeft}>
-          {showBack && onBack ? (
-            <TouchableOpacity onPress={onBack} style={styles.backButton} accessibilityRole="button" accessibilityLabel="Go back">
-              <Text style={styles.backText}>{'‹ Back'}</Text>
-            </TouchableOpacity>
-          ) : null}
-          <Text style={styles.title} accessibilityRole="header">{title}</Text>
-          {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+        <View style={[styles.headerInner, column, { paddingHorizontal: gutter }]}>
+          <View style={styles.headerLeft}>
+            {showBack && onBack ? (
+              <Pressable
+                onPress={onBack}
+                style={({ pressed }) => [styles.backButton, pressFeedback(pressed, { small: true })]}
+                accessibilityRole="button"
+                accessibilityLabel="Go back"
+              >
+                <Text style={styles.backText}>{'‹ Back'}</Text>
+              </Pressable>
+            ) : null}
+            {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
+            <Text
+              style={[styles.title, isTabletUp ? styles.titleWide : null]}
+              accessibilityRole="header"
+            >
+              {title}
+            </Text>
+            {subtitle ? <Text style={styles.subtitle}>{subtitle}</Text> : null}
+          </View>
+          {rightAction ? <View style={styles.headerRight}>{rightAction}</View> : null}
         </View>
-        {rightAction ? <View style={styles.headerRight}>{rightAction}</View> : null}
       </View>
       <ScrollView
         style={styles.scroll}
-        contentContainerStyle={styles.content}
+        contentContainerStyle={[styles.content, { paddingHorizontal: gutter }]}
         showsVerticalScrollIndicator={false}
       >
-        {children}
+        <View style={[column, contentStyle]}>{children}</View>
       </ScrollView>
     </View>
   );
@@ -55,25 +92,28 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.background,
   },
   header: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    justifyContent: 'space-between',
-    paddingHorizontal: SPACING.lg,
-    paddingTop: SPACING.lg,
-    paddingBottom: SPACING.md,
     borderBottomWidth: 1,
     borderBottomColor: COLORS.borderSoft,
   },
+  headerInner: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    paddingTop: SPACING.lg,
+    paddingBottom: SPACING.md,
+  },
   headerLeft: {
     flex: 1,
+    minWidth: 0,
   },
   headerRight: {
     marginLeft: SPACING.md,
   },
   backButton: {
-    minHeight: 44,
-    minWidth: 44,
+    minHeight: TOUCH.min,
+    minWidth: TOUCH.min,
     justifyContent: 'center',
+    alignSelf: 'flex-start',
     marginBottom: SPACING.xs,
     paddingVertical: SPACING.xs,
   },
@@ -82,22 +122,24 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.md,
     fontWeight: '600',
   },
+  eyebrow: {
+    ...TYPE.eyebrow,
+    marginBottom: SPACING.xs,
+  },
   title: {
-    color: COLORS.text,
-    fontSize: FONT_SIZE.xl,
-    fontWeight: '800',
+    ...TYPE.h2,
+  },
+  titleWide: {
+    ...TYPE.h1,
   },
   subtitle: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
+    ...TYPE.muted,
     marginTop: SPACING.xs,
-    lineHeight: 20,
   },
   scroll: {
     flex: 1,
   },
   content: {
-    paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.lg,
     paddingBottom: SPACING.xxxl,
   },

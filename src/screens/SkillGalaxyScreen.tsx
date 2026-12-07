@@ -131,6 +131,7 @@ export default function SkillGalaxyScreen({
       current="SkillGalaxy"
       back
     >
+      <View style={{ width: '100%', maxWidth: 1040, alignSelf: 'center' }}>
       <View style={[sharedStyles.card, { borderColor: COLORS.border }]}>
         <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800' }}>
           COMPETENCY MAP · 18 LEVELS
@@ -194,7 +195,7 @@ export default function SkillGalaxyScreen({
               accessibilityRole="button"
               accessibilityState={{ selected: isSelected }}
               accessibilityLabel={`Level ${node.level}, ${node.title}. ${galaxyStatusLabel(node)}. ${node.lessonsDone} of ${node.lessonsTotal} lessons complete, mastery ${node.masteryPct}%${node.unproven ? ', unproven without quiz evidence' : ''}. Tap to open its lessons.`}
-              style={{
+              style={({ pressed }) => ({
                 position: 'absolute',
                 left: `${position.x}%`,
                 top: position.y - 46,
@@ -202,7 +203,8 @@ export default function SkillGalaxyScreen({
                 marginLeft: -52,
                 alignItems: 'center',
                 minHeight: 92,
-              }}
+                opacity: pressed ? 0.82 : 1,
+              })}
             >
               <Animated.View
                 style={{
@@ -503,7 +505,7 @@ export default function SkillGalaxyScreen({
               ? `Show fewer Level ${selected.level} lessons`
               : `Show all ${selectedLessons.length} Level ${selected.level} lessons`
           }
-          style={[sharedStyles.outlineButton, { marginTop: SPACING.md }]}
+          style={({ pressed }) => [sharedStyles.outlineButton, { marginTop: SPACING.md, opacity: pressed ? 0.85 : 1 }]}
         >
           <Text style={sharedStyles.outlineButtonText}>
             {showAllLessons
@@ -531,9 +533,9 @@ export default function SkillGalaxyScreen({
             onPress={() => go('Competency')}
             accessibilityRole="button"
             accessibilityLabel={`${competency.title}, mastery ${competency.mastery}%${competency.unproven ? ', unproven' : ''}. Open competency profile.`}
-            style={[
+            style={({ pressed }) => [
               sharedStyles.card,
-              { width: 168, padding: SPACING.md, borderColor: COLORS.borderSoft },
+              { width: 168, padding: SPACING.md, borderColor: pressed ? COLORS.cyan : COLORS.borderSoft, opacity: pressed ? 0.88 : 1 },
             ]}
           >
             <Ionicons name={competency.icon as IconName} size={22} color={COLORS.cyan} />
@@ -555,6 +557,7 @@ export default function SkillGalaxyScreen({
           </Pressable>
         ))}
       </ScrollView>
+      </View>
     </PageShell>
   );
 }

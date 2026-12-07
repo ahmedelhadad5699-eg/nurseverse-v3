@@ -264,7 +264,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     onPress?: () => void,
   ) => (
     <View key={id} style={styles.row}>
-      <TouchableOpacity
+      <TouchableOpacity activeOpacity={0.85}
         style={styles.rowPressable}
         onPress={onPress ?? (() => toggleExpanded(id))}
         accessibilityRole="button"
@@ -304,7 +304,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
                 {signedIn ? 'Learn · Grow · Become a Nurse' : 'Signed out on this device'}
               </Text>
             </View>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={styles.editButton}
               onPress={() => navigation?.navigate('Profile')} accessibilityRole="button">
               <Text style={styles.editButtonText}>✎ Edit Profile ›</Text>
@@ -314,7 +314,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           <View style={styles.profileText}>
             <Text style={styles.profileName}>No local profile yet</Text>
             <Text style={styles.profileRole}>Create one — profile on-device; progress & competency sync when signed in.</Text>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.createButton]}
               onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Create your account</Text>
@@ -380,7 +380,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               autoCorrect={false} accessibilityLabel="Confirm new PIN" />
             {pinError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{pinError}</Text> : null}
             {pinMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{pinMessage}</Text> : null}
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.inlineButton]}
               onPress={() => void handleChangePin()} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Change password</Text>
@@ -538,7 +538,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               are cached after you open them — or download all 19 packs now (about 18 MB) so
               every lesson and quiz opens offline. Progress always saves on this device.
             </Text>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.inlineButton]}
               onPress={() => void handleOfflineDownload()}
               disabled={offlineBusy}
@@ -548,7 +548,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               </Text>
             </TouchableOpacity>
             {offlineMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{offlineMessage}</Text> : null}
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.outlineButton, styles.inlineButton]}
               onPress={() => {
                 const install = (
@@ -595,19 +595,19 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             </Text>
             {confirmReset ? (
               <>
-                <TouchableOpacity
+                <TouchableOpacity activeOpacity={0.85}
                   style={[sharedStyles.primaryButton, styles.deleteButton]}
                   onPress={() => void handleReset()} accessibilityRole="button">
                   <Text style={styles.deleteButtonText}>Yes, erase everything</Text>
                 </TouchableOpacity>
-                <TouchableOpacity
+                <TouchableOpacity activeOpacity={0.85}
                   style={styles.cancelButton}
                   onPress={() => setConfirmReset(false)} accessibilityRole="button">
                   <Text style={styles.cancelButtonText}>Cancel</Text>
                 </TouchableOpacity>
               </>
             ) : (
-              <TouchableOpacity
+              <TouchableOpacity activeOpacity={0.85}
                 style={[sharedStyles.outlineButton, styles.inlineButton]}
                 onPress={() => setConfirmReset(true)} accessibilityRole="button">
                 <Text style={sharedStyles.outlineButtonText}>Reset all local data</Text>
@@ -639,7 +639,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               account vs what stays local-only, and redacts session tokens and password/PIN
               hashes.
             </Text>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.inlineButton]}
               onPress={() => void handleExport()}
               accessibilityLabel="Export my data as a JSON file" accessibilityRole="button">
@@ -677,7 +677,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             />
             {deleteError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{deleteError}</Text> : null}
             {deleteMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{deleteMessage}</Text> : null}
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.deleteButton]}
               onPress={() => void handleDeleteAccount()}
               disabled={deleteBusy}
@@ -776,6 +776,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.xl,
     paddingBottom: SPACING.xxxl,
+    width: '100%',
+    maxWidth: 960,
+    alignSelf: 'center',
   },
   headerTitle: {
     color: COLORS.text,
@@ -827,11 +830,14 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   editButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.cyan,
     borderRadius: 999,
     paddingHorizontal: SPACING.md,
     paddingVertical: SPACING.sm,
+    backgroundColor: COLORS.cyanDim,
   },
   editButtonText: {
     color: COLORS.cyan,
@@ -844,14 +850,15 @@ const styles = StyleSheet.create({
   sectionTitle: {
     color: COLORS.text,
     fontSize: FONT_SIZE.lg,
-    fontWeight: '700',
-    marginTop: SPACING.xl,
+    fontWeight: '800',
+    letterSpacing: 0.2,
+    marginTop: SPACING.xxl,
     marginBottom: SPACING.sm,
   },
   groupCard: {
     paddingVertical: SPACING.xs,
   },
-  rowPressable: { flex: 1, flexDirection: 'row', alignItems: 'center', minHeight: 44 },
+  rowPressable: { flex: 1, flexDirection: 'row', alignItems: 'center', minHeight: 48, paddingRight: SPACING.sm },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

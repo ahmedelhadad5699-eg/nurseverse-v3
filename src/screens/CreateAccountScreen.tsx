@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, Text, TextInput, View } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { AccessibilityInfo, Animated, Pressable, ScrollView, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import {
@@ -16,6 +16,14 @@ import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../ba
 import { socialSignIn, type SocialProvider } from '../backend/socialAuth';
 import { saveStudentSession } from '../student/account';
 import { COLORS, BRAND, cyanAlpha, whiteAlpha } from '../theme';
+import {
+  findCollege,
+  findCountryByName,
+  searchColleges,
+  searchCountries,
+  type College,
+  type CountryColleges,
+} from '../data/colleges';
 
 interface CreateAccountScreenProps {
   navigation?: AuthNavigation;
@@ -36,8 +44,12 @@ interface CreateAccountScreenProps {
  *   explicitly choose to continue on this device only - never silently.
  *
  * Also: "Upload Academic Document" says it is unavailable when tapped; phone,
- * date of birth, gender and country are optional and edited from the pencil on
- * the review rows; step 1's button moves to step 2.
+ * date of birth and gender are optional and edited from the pencil on the
+ * review rows; step 1's button moves to step 2. Step 2 is the canonical
+ * country -> college picker (owner request 2026-12-07): pick a country,
+ * then that country's real nursing colleges appear, with search in English
+ * and Arabic and an "Other / not listed" free-text fallback. Step 1's
+ * institution input writes the same state, so the two never disagree.
  */
 const LEVELS = ['1st Year', '2nd Year', '3rd Year', '4th Year', 'Internship Year', 'Graduate'];
 const DEPARTMENTS = [
@@ -58,7 +70,7 @@ function graduationYears(): string[] {
 }
 const orDash = (v: string | undefined) => (v && v.trim().length > 0 ? v : 'Not provided');
 
-function Stepper({ active }: { active: number }) {
+function Stepper({ active, compact }: { active: number; compact?: boolean }) {
   return (
     <View style={{ gap: 8 }} accessible accessibilityRole="progressbar" accessibilityLabel={`Step ${active + 1} of ${STEP_LABELS.length}: ${STEP_LABELS[active]}`} accessibilityValue={{ min: 1, max: STEP_LABELS.length, now: active + 1, text: `Step ${active + 1} of ${STEP_LABELS.length}` }}>
       <View style={{ flexDirection: 'row', gap: 6 }}>
@@ -73,7 +85,7 @@ function Stepper({ active }: { active: number }) {
             style={{
               flex: 1,
               textAlign: 'center',
-              fontSize: 11,
+              fontSize: compact ? 10 : 11,
               fontWeight: i === active ? '700' : '500',
               color: i === active ? UI.cyan : UI.muted,
             }}
@@ -86,7 +98,7 @@ function Stepper({ active }: { active: number }) {
   );
 }
 
-function Dropdown({ options, onPick, value }: { options: string[]; onPick: (v: string) => void; value?: string }) {
+function Dropdown({ options, onPick, value, maxHeight = 280 }: { options: string[]; onPick: (v: string) => void; value?: string; maxHeight?: number }) {
   return (
     <View
       style={{
@@ -98,11 +110,13 @@ function Dropdown({ options, onPick, value }: { options: string[]; onPick: (v: s
         overflow: 'hidden',
       }}
     >
+      <ScrollView style={{ maxHeight }} nestedScrollEnabled keyboardShouldPersistTaps="handled">
       {options.map((o) => (
         <Pressable key={o} onPress={() => onPick(o)} style={({ pressed }) => [{ paddingVertical: 12, paddingHorizontal: 16, minHeight: 44, justifyContent: 'center' }, pressed && { backgroundColor: cyanAlpha(0.10) }]} accessibilityRole="radio" accessibilityLabel={o} accessibilityState={{ selected: value === o }}>
-          <Text style={{ color: UI.text, fontSize: 14 }}>{o}</Text>
+          <Text style={{ color: UI.text, fontSize: 14, flexShrink: 1 }}>{o}</Text>
         </Pressable>
       ))}
+      </ScrollView>
     </View>
   );
 }
@@ -112,10 +126,290 @@ function SelectRow({ label, value, placeholder, open, onToggle }: { label: strin
     <Pressable onPress={onToggle} style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 54, borderRadius: 16, borderWidth: 1, borderColor: open ? cyanAlpha(0.5) : UI.line, backgroundColor: whiteAlpha(0.05), paddingHorizontal: 14 }} accessibilityRole="button" accessibilityLabel={`${label}: ${value || placeholder}`} accessibilityState={{ expanded: open }}>
       <View style={{ flex: 1 }}>
         <Text style={{ color: UI.text, fontSize: 14, fontWeight: '700' }}>{label}</Text>
-        <Text style={{ color: value ? UI.text : UI.muted, fontSize: 12.5, marginTop: 2 }}>{value || placeholder}</Text>
+        <Text style={{ color: value ? UI.text : UI.muted, fontSize: 12.5, marginTop: 2, flexShrink: 1 }}>{value || placeholder}</Text>
       </View>
       <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={18} color={UI.muted} />
     </Pressable>
+  );
+}
+
+
+/** Gentle fade/slide-in for picker panels; honours reduced-motion. */
+function PanelIn({ children }: { children: React.ReactNode }) {
+  const anim = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    let cancelled = false;
+    AccessibilityInfo.isReduceMotionEnabled()
+      .then((reduced) => {
+        if (cancelled) return;
+        if (reduced) {
+          anim.setValue(1);
+          return;
+        }
+        Animated.timing(anim, { toValue: 1, duration: 200, useNativeDriver: true }).start();
+      })
+      .catch(() => anim.setValue(1));
+    return () => {
+      cancelled = true;
+    };
+  }, [anim]);
+  return (
+    <Animated.View
+      style={{
+        opacity: anim,
+        transform: [{ translateY: anim.interpolate({ inputRange: [0, 1], outputRange: [8, 0] }) }],
+      }}
+    >
+      {children}
+    </Animated.View>
+  );
+}
+
+function PickerLabel({ en, ar }: { en: string; ar: string }) {
+  return (
+    <View>
+      <Text style={{ color: UI.text, fontSize: 13.5, fontWeight: '800' }}>{en}</Text>
+      <Text style={{ color: UI.muted, fontSize: 11.5, textAlign: 'right', marginTop: 1 }}>{ar}</Text>
+    </View>
+  );
+}
+
+/**
+ * Polished selector card: icon medallion, English value first with Arabic
+ * underneath (right-aligned), cyan glow border when open or chosen.
+ */
+function SelectorCard({
+  icon,
+  labelEn,
+  valueEn,
+  valueAr,
+  placeholderEn,
+  placeholderAr,
+  open,
+  chosen,
+  locked,
+  onPress,
+}: {
+  icon: 'globe-outline' | 'school-outline';
+  labelEn: string;
+  valueEn?: string;
+  valueAr?: string;
+  placeholderEn: string;
+  placeholderAr: string;
+  open: boolean;
+  chosen: boolean;
+  locked?: boolean;
+  onPress: () => void;
+}) {
+  const highlighted = open || chosen;
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityLabel={`${labelEn}: ${valueEn ?? placeholderEn}`}
+      accessibilityState={{ expanded: open, selected: chosen }}
+      style={({ pressed }) => [
+        {
+          flexDirection: 'row',
+          alignItems: 'center',
+          gap: 12,
+          minHeight: 64,
+          borderRadius: 18,
+          borderWidth: 1,
+          borderColor: highlighted ? cyanAlpha(0.65) : UI.line,
+          backgroundColor: chosen ? cyanAlpha(0.09) : whiteAlpha(0.05),
+          paddingHorizontal: 14,
+          paddingVertical: 10,
+          opacity: locked ? 0.65 : 1,
+          shadowColor: UI.cyan,
+          shadowOpacity: highlighted ? 0.22 : 0,
+          shadowRadius: 12,
+          shadowOffset: { width: 0, height: 4 },
+        },
+        pressed && { transform: [{ scale: 0.99 }], backgroundColor: cyanAlpha(0.12) },
+      ]}
+    >
+      <View
+        style={{
+          width: 42,
+          height: 42,
+          borderRadius: 21,
+          alignItems: 'center',
+          justifyContent: 'center',
+          backgroundColor: cyanAlpha(chosen ? 0.22 : 0.12),
+          borderWidth: 1,
+          borderColor: cyanAlpha(0.45),
+        }}
+      >
+        <Ionicons name={icon} size={21} color={UI.cyan} />
+      </View>
+      <View style={{ flex: 1, minWidth: 0 }}>
+        <Text style={{ color: valueEn ? UI.text : UI.muted, fontSize: 14.5, fontWeight: valueEn ? '700' : '500', lineHeight: 19, flexShrink: 1 }}>
+          {valueEn ?? placeholderEn}
+        </Text>
+        <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 17, textAlign: 'right', flexShrink: 1 }}>
+          {valueAr ?? placeholderAr}
+        </Text>
+      </View>
+      {chosen && !open ? (
+        <View style={{ width: 26, height: 26, borderRadius: 13, backgroundColor: UI.cyan, alignItems: 'center', justifyContent: 'center' }}>
+          <Ionicons name="checkmark" size={16} color={COLORS.background} />
+        </View>
+      ) : (
+        <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={19} color={open ? UI.cyan : UI.muted} />
+      )}
+    </Pressable>
+  );
+}
+
+function PickerSearch({
+  value,
+  onChangeText,
+  placeholder,
+  label,
+}: {
+  value: string;
+  onChangeText: (v: string) => void;
+  placeholder: string;
+  label: string;
+}) {
+  return (
+    <View
+      style={{
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: 8,
+        minHeight: 52,
+        borderRadius: 14,
+        borderWidth: 1,
+        borderColor: cyanAlpha(0.4),
+        backgroundColor: whiteAlpha(0.05),
+        paddingLeft: 12,
+      }}
+    >
+      <Ionicons name="search-outline" size={18} color={UI.cyan} />
+      <TextInput
+        style={{ flex: 1, minWidth: 0, color: UI.text, fontSize: 14, minHeight: 44, paddingVertical: 0, outlineStyle: 'none' } as never}
+        value={value}
+        onChangeText={onChangeText}
+        placeholder={placeholder}
+        placeholderTextColor={UI.muted}
+        autoCapitalize="none"
+        autoCorrect={false}
+        returnKeyType="search"
+        accessibilityLabel={label}
+      />
+      {value ? (
+        <Pressable
+          onPress={() => onChangeText('')}
+          accessibilityRole="button"
+          accessibilityLabel="Clear search"
+          style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
+        >
+          <Ionicons name="close-circle" size={19} color={UI.muted} />
+        </Pressable>
+      ) : (
+        <View style={{ width: 12 }} />
+      )}
+    </View>
+  );
+}
+
+function PickerOption({
+  titleEn,
+  titleAr,
+  meta,
+  selected,
+  dashed,
+  onPress,
+}: {
+  titleEn: string;
+  titleAr?: string;
+  meta?: string;
+  selected: boolean;
+  dashed?: boolean;
+  onPress: () => void;
+}) {
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="radio"
+      accessibilityLabel={titleAr ? `${titleEn}. ${titleAr}` : titleEn}
+      accessibilityState={{ selected }}
+      style={({ pressed }) => [
+        {
+          flexDirection: 'row',
+          alignItems: 'center',
+          gap: 10,
+          minHeight: 56,
+          borderRadius: 14,
+          borderWidth: 1,
+          borderStyle: dashed ? 'dashed' : 'solid',
+          borderColor: selected ? cyanAlpha(0.7) : UI.line,
+          backgroundColor: selected ? cyanAlpha(0.12) : whiteAlpha(0.03),
+          paddingHorizontal: 14,
+          paddingVertical: 9,
+        },
+        pressed && { backgroundColor: cyanAlpha(0.16) },
+      ]}
+    >
+      <View style={{ flex: 1, minWidth: 0 }}>
+        <Text style={{ color: UI.text, fontSize: 14, fontWeight: selected ? '800' : '600', lineHeight: 19, flexShrink: 1 }}>
+          {titleEn}
+        </Text>
+        {titleAr ? (
+          <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 17, textAlign: 'right', flexShrink: 1 }}>{titleAr}</Text>
+        ) : null}
+        {meta ? <Text style={{ color: UI.cyan, fontSize: 11, fontWeight: '700', marginTop: 2 }}>{meta}</Text> : null}
+      </View>
+      <View
+        style={{
+          width: 24,
+          height: 24,
+          borderRadius: 12,
+          borderWidth: 2,
+          borderColor: selected ? UI.cyan : UI.muted,
+          backgroundColor: selected ? UI.cyan : 'transparent',
+          alignItems: 'center',
+          justifyContent: 'center',
+        }}
+      >
+        {selected ? <Ionicons name="checkmark" size={14} color={COLORS.background} /> : null}
+      </View>
+    </Pressable>
+  );
+}
+
+/** Capped, scrollable option panel — never pushes the screen off a small phone. */
+function PickerPanel({ children }: { children: React.ReactNode }) {
+  return (
+    <PanelIn>
+      <View
+        style={{
+          borderRadius: 18,
+          borderWidth: 1,
+          borderColor: cyanAlpha(0.45),
+          backgroundColor: COLORS.surface,
+          padding: 10,
+          gap: 8,
+          shadowColor: UI.cyan,
+          shadowOpacity: 0.16,
+          shadowRadius: 16,
+          shadowOffset: { width: 0, height: 6 },
+        }}
+      >
+        {children}
+      </View>
+    </PanelIn>
+  );
+}
+
+function PickerEmpty({ en, ar }: { en: string; ar: string }) {
+  return (
+    <View style={{ paddingVertical: 14, paddingHorizontal: 8, gap: 2 }} accessibilityLiveRegion="polite">
+      <Text style={{ color: UI.text, fontSize: 13.5, fontWeight: '700', textAlign: 'center' }}>{en}</Text>
+      <Text style={{ color: UI.muted, fontSize: 12, textAlign: 'center' }}>{ar}</Text>
+    </View>
   );
 }
 
@@ -146,7 +440,16 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     { kind: 'check-email'; email: string } | { kind: 'error'; message: string } | null
   >(null);
   const [notice, setNotice] = useState<string | null>(null);
-  const [open, setOpen] = useState<null | 'level' | 'department' | 'year'>(null);
+  const [open, setOpen] = useState<null | 'country' | 'college' | 'level' | 'department' | 'year'>(null);
+  const [countryQuery, setCountryQuery] = useState('');
+  const [collegeQuery, setCollegeQuery] = useState('');
+  const [collegeOther, setCollegeOther] = useState(false);
+  const { width: windowWidth, height: windowHeight } = useWindowDimensions();
+  const compact = windowWidth < 380;
+  const contentMaxWidth = windowWidth >= 1024 ? 680 : windowWidth >= 768 ? 620 : undefined;
+  const pagePadding = compact ? 16 : windowWidth >= 768 ? 28 : 20;
+  const titleSize = compact ? 23 : 26;
+  const pickerMaxHeight = Math.round(Math.max(200, Math.min(340, windowHeight * 0.4)));
   const [editing, setEditing] = useState<string | null>(null);
 
   const academic: AcademicInfo = useMemo(
@@ -159,6 +462,38 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     }),
     [institution, department, level, studentId, graduationYear],
   );
+
+  const selectedCountry = findCountryByName(country);
+  const selectedCollege = findCollege(selectedCountry?.code, institution);
+  const countryResults = useMemo(() => searchCountries(countryQuery), [countryQuery]);
+  const collegeResults = useMemo(
+    () => searchColleges(selectedCountry?.code, collegeQuery),
+    [selectedCountry?.code, collegeQuery],
+  );
+
+  /** Changing country always clears the college, then flows into its list. */
+  const pickCountry = (picked: CountryColleges) => {
+    if (picked.nameEn !== country) {
+      setInstitution('');
+      setCollegeOther(false);
+    }
+    setCountry(picked.nameEn);
+    setCountryQuery('');
+    setCollegeQuery('');
+    setOpen('college');
+  };
+  const pickCollege = (picked: College) => {
+    setInstitution(picked.nameEn);
+    setCollegeOther(false);
+    setCollegeQuery('');
+    setOpen(null);
+  };
+  const pickOtherCollege = () => {
+    setInstitution('');
+    setCollegeOther(true);
+    setCollegeQuery('');
+    setOpen(null);
+  };
 
   const goNextFromStep1 = () => {
     const found = validateStep1({ name, email, localPin: pin, confirmPin });
@@ -319,7 +654,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 1: personal ----------
   const step1 = (
     <>
-      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: titleSize, fontWeight: '800' }}>
         Create Your <Text style={{ color: UI.cyan }}>Account</Text>
       </Text>
       {errors.length > 0 ? (
@@ -329,7 +664,13 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       )}
       <Input icon="person-outline" value={name} onChangeText={(v) => { setName(v); setErrors([]); }} placeholder="Full Name" autoCapitalize="words" />
       <Input icon="mail-outline" value={email} onChangeText={(v) => { setEmail(v); setErrors([]); }} placeholder="Email Address" keyboardType="email-address" />
-      <Input icon="school-outline" value={institution} onChangeText={setInstitution} placeholder="University / Institution" autoCapitalize="words" />
+      <Input icon="school-outline" value={institution} onChangeText={(v) => { setInstitution(v); setCollegeOther(false); }} placeholder="University / Institution" autoCapitalize="words" />
+      <Text style={{ color: UI.muted, fontSize: 11.5, lineHeight: 16, marginTop: -6 }}>
+        Optional here — in the next step you can pick your country, then your college from its list.
+      </Text>
+      <Text style={{ color: UI.muted, fontSize: 11.5, lineHeight: 16, textAlign: 'right', marginTop: -8 }}>
+        اختياري هنا — في الخطوة التالية اختر دولتك ثم كليتك من قائمتها.
+      </Text>
       <Input icon="card-outline" value={studentId} onChangeText={setStudentId} placeholder="Student / Staff ID" />
       <Input icon="lock-closed-outline" value={pin} onChangeText={(v) => { setPin(v); setErrors([]); }} placeholder="Password (8+ characters)" secure={!showPin} right={eye} />
       <Input icon="lock-closed-outline" value={confirmPin} onChangeText={(v) => { setConfirmPin(v); setErrors([]); }} placeholder="Confirm Password" secure={!showPin} right={eye} onSubmitEditing={goNextFromStep1} />
@@ -372,32 +713,194 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 2: academic ----------
   const step2 = (
     <>
-      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: titleSize, fontWeight: '800' }}>
         Academic <Text style={{ color: UI.cyan }}>Information</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
         Tell us about your academic background so we can provide you with the most relevant learning content and
         features.
       </Text>
-      <View style={{ gap: 4 }}>
-        <Text style={{ color: UI.text, fontSize: 13, fontWeight: '700' }}>University / College</Text>
-        <View style={{ height: 54, borderRadius: 16, borderWidth: 1, borderColor: UI.line, backgroundColor: whiteAlpha(0.05), justifyContent: 'center', paddingHorizontal: 14 }}>
-          <TextInput
-            style={{ color: UI.text, fontSize: 14, paddingVertical: 0, outlineStyle: 'none' } as never}
-            value={institution}
-            onChangeText={setInstitution}
-            placeholder="Select your university or college"
-            placeholderTextColor={UI.muted}
-            autoCapitalize="words" accessibilityLabel="Select your university or college" />
-        </View>
+      {/* Country first, then that country's colleges (owner request 2026-12-07). */}
+      <View
+        style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}
+        accessible
+        accessibilityLabel={`Country ${selectedCountry ? 'chosen' : 'not chosen yet'}, college ${institution ? 'chosen' : 'not chosen yet'}`}
+      >
+        {[
+          { n: '1', en: 'Country', done: !!selectedCountry },
+          { n: '2', en: 'College', done: !!institution },
+        ].map((phase, i) => (
+          <React.Fragment key={phase.n}>
+            {i > 0 ? <View style={{ flex: 1, height: 1, backgroundColor: phase.done ? cyanAlpha(0.6) : COLORS.borderSoft }} /> : null}
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 7 }}>
+              <View
+                style={{
+                  width: 26,
+                  height: 26,
+                  borderRadius: 13,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  backgroundColor: phase.done ? UI.cyan : cyanAlpha(0.12),
+                  borderWidth: 1,
+                  borderColor: cyanAlpha(0.55),
+                }}
+              >
+                {phase.done ? (
+                  <Ionicons name="checkmark" size={15} color={COLORS.background} />
+                ) : (
+                  <Text style={{ color: UI.cyan, fontSize: 12, fontWeight: '800' }}>{phase.n}</Text>
+                )}
+              </View>
+              <Text style={{ color: phase.done ? UI.text : UI.muted, fontSize: 12.5, fontWeight: '700' }}>{phase.en}</Text>
+            </View>
+          </React.Fragment>
+        ))}
+      </View>
+
+      <View style={{ gap: 8 }}>
+        <PickerLabel en="Country" ar="الدولة" />
+        <SelectorCard
+          icon="globe-outline"
+          labelEn="Country"
+          valueEn={selectedCountry?.nameEn ?? (country || undefined)}
+          valueAr={selectedCountry?.nameAr}
+          placeholderEn="Choose your country"
+          placeholderAr="اختر دولتك"
+          open={open === 'country'}
+          chosen={!!selectedCountry}
+          onPress={() => setOpen(open === 'country' ? null : 'country')}
+        />
+        {open === 'country' ? (
+          <PickerPanel>
+            <PickerSearch
+              value={countryQuery}
+              onChangeText={setCountryQuery}
+              placeholder="Search country — ابحث عن دولة"
+              label="Search country"
+            />
+            <ScrollView
+              style={{ maxHeight: pickerMaxHeight }}
+              nestedScrollEnabled
+              keyboardShouldPersistTaps="handled"
+              accessibilityLabel="Countries"
+            >
+              <View style={{ gap: 8 }}>
+                {countryResults.map((option) => (
+                  <PickerOption
+                    key={option.code}
+                    titleEn={option.nameEn}
+                    titleAr={option.nameAr}
+                    meta={`${option.colleges.length} nursing colleges listed`}
+                    selected={selectedCountry?.code === option.code}
+                    onPress={() => pickCountry(option)}
+                  />
+                ))}
+                {countryResults.length === 0 ? (
+                  <PickerEmpty en="No country matches your search." ar="لا توجد دولة مطابقة لبحثك." />
+                ) : null}
+              </View>
+            </ScrollView>
+          </PickerPanel>
+        ) : null}
+      </View>
+
+      <View style={{ gap: 8 }}>
+        <PickerLabel en="University / College" ar="الجامعة / الكلية" />
+        <SelectorCard
+          icon="school-outline"
+          labelEn="University or college"
+          valueEn={collegeOther ? 'Other / not listed' : institution || undefined}
+          valueAr={collegeOther ? 'أخرى / غير مدرجة' : selectedCollege?.nameAr}
+          placeholderEn={selectedCountry ? `Choose your college in ${selectedCountry.nameEn}` : 'Choose your country first'}
+          placeholderAr={selectedCountry ? 'اختر كليتك' : 'اختر دولتك أولاً'}
+          open={open === 'college'}
+          chosen={!!institution || collegeOther}
+          locked={!selectedCountry}
+          onPress={() => {
+            if (!selectedCountry) {
+              setOpen('country');
+              return;
+            }
+            setOpen(open === 'college' ? null : 'college');
+          }}
+        />
+        {open === 'college' && selectedCountry ? (
+          <PickerPanel>
+            <PickerSearch
+              value={collegeQuery}
+              onChangeText={setCollegeQuery}
+              placeholder="Search college — ابحث عن كلية"
+              label={`Search colleges in ${selectedCountry.nameEn}`}
+            />
+            <ScrollView
+              style={{ maxHeight: pickerMaxHeight }}
+              nestedScrollEnabled
+              keyboardShouldPersistTaps="handled"
+              accessibilityLabel={`Nursing colleges in ${selectedCountry.nameEn}`}
+            >
+              <View style={{ gap: 8 }}>
+                {collegeResults.map((option) => (
+                  <PickerOption
+                    key={option.nameEn}
+                    titleEn={option.nameEn}
+                    titleAr={option.nameAr}
+                    selected={!collegeOther && institution === option.nameEn}
+                    onPress={() => pickCollege(option)}
+                  />
+                ))}
+                {collegeResults.length === 0 ? (
+                  <PickerEmpty
+                    en="No college matches your search — you can add it below."
+                    ar="لا توجد كلية مطابقة لبحثك — يمكنك إضافتها بالأسفل."
+                  />
+                ) : null}
+                <PickerOption
+                  titleEn="Other / not listed"
+                  titleAr="أخرى / غير مدرجة — اكتب اسم كليتك بنفسك"
+                  selected={collegeOther}
+                  dashed
+                  onPress={pickOtherCollege}
+                />
+              </View>
+            </ScrollView>
+          </PickerPanel>
+        ) : null}
+        {collegeOther ? (
+          <PanelIn>
+            <View style={{ gap: 6 }}>
+              <View
+                style={{
+                  minHeight: 56,
+                  borderRadius: 16,
+                  borderWidth: 1,
+                  borderColor: cyanAlpha(0.55),
+                  backgroundColor: whiteAlpha(0.05),
+                  justifyContent: 'center',
+                  paddingHorizontal: 14,
+                }}
+              >
+                <TextInput
+                  style={{ color: UI.text, fontSize: 14, minHeight: 44, paddingVertical: 0, outlineStyle: 'none' } as never}
+                  value={institution}
+                  onChangeText={setInstitution}
+                  placeholder="Type your university or college name"
+                  placeholderTextColor={UI.muted}
+                  autoCapitalize="words"
+                  accessibilityLabel="Type your university or college name"
+                />
+              </View>
+              <Text style={{ color: UI.muted, fontSize: 11.5, textAlign: 'right' }}>اكتب اسم جامعتك أو كليتك كما هو رسمياً.</Text>
+            </View>
+          </PanelIn>
+        ) : null}
       </View>
       <SelectRow label="Academic Level" value={level} placeholder="Select your academic level" open={open === 'level'} onToggle={() => setOpen(open === 'level' ? null : 'level')} />
-      {open === 'level' ? <Dropdown options={LEVELS} value={level} onPick={(v) => { setLevel(v); setOpen(null); }} /> : null}
+      {open === 'level' ? <Dropdown options={LEVELS} value={level} maxHeight={pickerMaxHeight} onPick={(v) => { setLevel(v); setOpen(null); }} /> : null}
       <SelectRow label="Department" value={department} placeholder="Select your department" open={open === 'department'} onToggle={() => setOpen(open === 'department' ? null : 'department')} />
-      {open === 'department' ? <Dropdown options={DEPARTMENTS} value={department} onPick={(v) => { setDepartment(v); setOpen(null); }} /> : null}
+      {open === 'department' ? <Dropdown options={DEPARTMENTS} value={department} maxHeight={pickerMaxHeight} onPick={(v) => { setDepartment(v); setOpen(null); }} /> : null}
       <Input icon="card-outline" value={studentId} onChangeText={setStudentId} placeholder="Student ID / Academic Number" />
       <SelectRow label="Graduation Year" value={graduationYear} placeholder="Select your graduation year" open={open === 'year'} onToggle={() => setOpen(open === 'year' ? null : 'year')} />
-      {open === 'year' ? <Dropdown options={graduationYears()} value={graduationYear} onPick={(v) => { setGraduationYear(v); setOpen(null); }} /> : null}
+      {open === 'year' ? <Dropdown options={graduationYears()} value={graduationYear} maxHeight={pickerMaxHeight} onPick={(v) => { setGraduationYear(v); setOpen(null); }} /> : null}
       <Glass style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14 }}>
         <Ionicons name="cloud-upload-outline" size={24} color={UI.cyan} />
         <View style={{ flex: 1 }}>
@@ -417,7 +920,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   // ---------- Step 3: role ----------
   const step3 = (
     <>
-      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: titleSize, fontWeight: '800' }}>
         Choose Your <Text style={{ color: UI.cyan }}>Role</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
@@ -445,19 +948,40 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   );
 
   // ---------- Step 4: review ----------
-  const reviewRows: { key: string; label: string; value: string; set: (v: string) => void }[] = [
+  const reviewRows: {
+    key: string;
+    label: string;
+    value: string;
+    display?: string;
+    set: (v: string) => void;
+    goStep?: number;
+  }[] = [
     { key: 'name', label: 'Full Name', value: name, set: setName },
     { key: 'email', label: 'Email Address', value: email, set: setEmail },
     { key: 'phone', label: 'Phone Number', value: phone, set: setPhone },
     { key: 'dob', label: 'Date of Birth', value: dateOfBirth, set: setDateOfBirth },
     { key: 'gender', label: 'Gender', value: gender, set: setGender },
-    { key: 'country', label: 'Country', value: country, set: setCountry },
-    { key: 'uni', label: 'University / College', value: institution, set: setInstitution },
+    {
+      key: 'country',
+      label: 'Country',
+      value: country,
+      display: selectedCountry ? `${selectedCountry.nameEn} — ${selectedCountry.nameAr}` : country,
+      set: setCountry,
+      goStep: 2,
+    },
+    {
+      key: 'uni',
+      label: 'University / College',
+      value: institution,
+      display: selectedCollege?.nameAr ? `${institution}\n${selectedCollege.nameAr}` : institution,
+      set: setInstitution,
+      goStep: 2,
+    },
   ];
   const roleDesc = role ? ROLES.find((r) => r.id === role)?.description ?? '' : '';
   const step4 = (
     <>
-      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 26, fontWeight: '800' }}>
+      <Text accessibilityRole="header" style={{ color: UI.text, fontSize: titleSize, fontWeight: '800' }}>
         Final Review & <Text style={{ color: UI.cyan }}>Create Account</Text>
       </Text>
       <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 19 }}>
@@ -479,10 +1003,16 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
                   placeholderTextColor={UI.muted}
                   onSubmitEditing={() => setEditing(null)} accessibilityLabel={row.label} />
               ) : (
-                <Text style={{ color: UI.text, fontSize: 13.5, marginTop: 1 }}>{orDash(row.value)}</Text>
+                <Text style={{ color: UI.text, fontSize: 13.5, marginTop: 1, flexShrink: 1 }}>{orDash(row.display ?? row.value)}</Text>
               )}
             </View>
-            <Pressable onPress={() => setEditing(editing === row.key ? null : row.key)} accessibilityLabel={`Edit ${row.label}`} hitSlop={13} accessibilityRole="button">
+            <Pressable
+              onPress={() => (row.goStep ? setStep(row.goStep) : setEditing(editing === row.key ? null : row.key))}
+              accessibilityLabel={row.goStep ? `Edit ${row.label} in Academic Information` : `Edit ${row.label}`}
+              hitSlop={13}
+              accessibilityRole="button"
+              style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
+            >
               <Ionicons name="pencil-outline" size={16} color={UI.cyan} />
             </Pressable>
           </View>
@@ -505,6 +1035,10 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
             <Ionicons name="pencil-outline" size={16} color={UI.cyan} />
           </Pressable>
         </View>
+        <Text style={{ color: UI.text, fontSize: 12.5, flexShrink: 1 }}>
+          Country: {orDash(selectedCountry ? `${selectedCountry.nameEn} — ${selectedCountry.nameAr}` : country)}
+        </Text>
+        <Text style={{ color: UI.text, fontSize: 12.5, flexShrink: 1 }}>College: {orDash(institution)}</Text>
         <Text style={{ color: UI.text, fontSize: 12.5 }}>
           Level: {orDash(level)}   |   Department: {orDash(department)}
         </Text>
@@ -550,16 +1084,22 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
   const titles = ['Join Our Nursing Community', 'Academic Information', 'Choose Your Role', 'Final Review'];
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 32 }} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
+      <ScrollView
+        contentContainerStyle={{ padding: pagePadding, paddingBottom: 32, alignItems: 'center' }}
+        keyboardShouldPersistTaps="handled"
+        style={{ flex: 1 }}
+      >
+        <View style={{ width: '100%', maxWidth: contentMaxWidth, gap: 14 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
           <Logo h={46} />
           <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700', flex: 1 }} numberOfLines={2}>
             {titles[step - 1]}
           </Text>
         </View>
-        <Stepper active={step - 1} />
+        <Stepper active={step - 1} compact={compact} />
         {step === 1 ? step1 : step === 2 ? step2 : step === 3 ? step3 : step4}
         {footer}
+        </View>
       </ScrollView>
     </Screen>
   );

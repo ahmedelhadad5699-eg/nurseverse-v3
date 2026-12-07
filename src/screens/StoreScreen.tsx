@@ -72,7 +72,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             {owned ? <Text style={styles.ownedLabel}>In your library ✓</Text> : null}
           </View>
           <View style={styles.badgeColumn}>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               onPress={() => store.toggleWishlist(product.id)}
               accessibilityLabel={
                 store.isWishlisted(product.id) ? 'Remove from wishlist' : 'Add to wishlist'
@@ -91,19 +91,19 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             <Text style={styles.referencePriceNote}>Reference price — not for sale</Text>
           </View>
           {qty === 0 ? (
-            <TouchableOpacity style={styles.addButton} onPress={() => store.addToCart(product.id)} accessibilityRole="button">
+            <TouchableOpacity activeOpacity={0.85} style={styles.addButton} onPress={() => store.addToCart(product.id)} accessibilityRole="button">
               <Text style={styles.addButtonText}>Add to Cart</Text>
             </TouchableOpacity>
           ) : (
             <View style={styles.stepper}>
-              <TouchableOpacity
+              <TouchableOpacity activeOpacity={0.85}
                 style={styles.stepButton}
                 onPress={() => store.setQuantity(product.id, qty - 1)}
                 accessibilityLabel={`Decrease quantity of ${product.name}`} accessibilityRole="button">
                 <Text style={styles.stepButtonText}>−</Text>
               </TouchableOpacity>
               <Text style={styles.stepQty}>{qty}</Text>
-              <TouchableOpacity
+              <TouchableOpacity activeOpacity={0.85}
                 style={styles.stepButton}
                 onPress={() => store.setQuantity(product.id, qty + 1)}
                 accessibilityLabel={`Increase quantity of ${product.name}`} accessibilityRole="button">
@@ -123,6 +123,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       showBack
       onBack={() => navigation?.goBack()}
     >
+      <View style={styles.column}>
       <ImageBackground
         source={require('../../assets/hero-store.png')}
         style={styles.heroBanner}
@@ -133,7 +134,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             Everything You Need for Your{'\n'}<Text style={styles.heroAccent}>Nursing Journey</Text>
           </Text>
           <Text style={styles.heroSub}>Medical supplies · Scrubs · Lab coats{'\n'}and more…</Text>
-          <TouchableOpacity
+          <TouchableOpacity activeOpacity={0.85}
             style={styles.shopNowButton}
             onPress={() => setCategory('All')}
             accessibilityLabel="Browse the reference catalog" accessibilityRole="button">
@@ -171,7 +172,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
           <Text style={styles.receiptText}>
             No payment was processed — the items are stored on this device only.
           </Text>
-          <TouchableOpacity style={styles.dismissButton} onPress={() => setReceipt(null)} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={styles.dismissButton} onPress={() => setReceipt(null)} accessibilityRole="button">
             <Text style={styles.dismissButtonText}>Dismiss</Text>
           </TouchableOpacity>
         </Card>
@@ -193,20 +194,20 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
                   </Text>
                 </View>
                 <View style={styles.stepper}>
-                  <TouchableOpacity
+                  <TouchableOpacity activeOpacity={0.85}
                     style={styles.stepButton}
                     onPress={() => store.setQuantity(product.id, qty - 1)}
                     accessibilityLabel={`Decrease quantity of ${product.name}`} accessibilityRole="button">
                     <Text style={styles.stepButtonText}>−</Text>
                   </TouchableOpacity>
                   <Text style={styles.stepQty}>{qty}</Text>
-                  <TouchableOpacity
+                  <TouchableOpacity activeOpacity={0.85}
                     style={styles.stepButton}
                     onPress={() => store.setQuantity(product.id, qty + 1)}
                     accessibilityLabel={`Increase quantity of ${product.name}`} accessibilityRole="button">
                     <Text style={styles.stepButtonText}>+</Text>
                   </TouchableOpacity>
-                  <TouchableOpacity
+                  <TouchableOpacity activeOpacity={0.85}
                     style={styles.removeButton}
                     onPress={() => store.removeFromCart(product.id)} accessibilityRole="button">
                     <Text style={styles.removeButtonText}>Remove</Text>
@@ -219,12 +220,12 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
             <Text style={styles.cartTotalLabel}>Reference total (not charged)</Text>
             <Text style={styles.cartTotalValue}>${cartTotalPrice.toFixed(2)}</Text>
           </View>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleCheckout} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={sharedStyles.primaryButton} onPress={handleCheckout} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>
               Save to my library — no payment
             </Text>
           </TouchableOpacity>
-          <TouchableOpacity
+          <TouchableOpacity activeOpacity={0.85}
             style={[sharedStyles.outlineButton, styles.draftButton]}
             onPress={() => store.prepareOrderDraft()}
             accessibilityLabel="Prepare an order draft. Payment is not available." accessibilityRole="button">
@@ -232,7 +233,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
               Prepare order draft — payment not available
             </Text>
           </TouchableOpacity>
-          <TouchableOpacity style={styles.clearButton} onPress={store.clearCart} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={styles.clearButton} onPress={store.clearCart} accessibilityRole="button">
             <Text style={styles.clearButtonText}>Clear cart</Text>
           </TouchableOpacity>
         </Card>
@@ -258,7 +259,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
               • {blockerLabel(id).labelEn}
             </Text>
           ))}
-          <TouchableOpacity
+          <TouchableOpacity activeOpacity={0.85}
             style={styles.clearButton}
             onPress={store.clearOrderDraft}
             accessibilityLabel="Delete the order draft" accessibilityRole="button">
@@ -281,7 +282,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
                 <Text style={styles.productName}>{product.name}</Text>
                 <Text style={styles.productSub}>{product.description}</Text>
               </View>
-              <TouchableOpacity
+              <TouchableOpacity activeOpacity={0.85}
                 style={styles.removeButton}
                 onPress={() => store.removeFromLibrary(product.id)} accessibilityRole="button">
                 <Text style={styles.removeButtonText}>Remove</Text>
@@ -317,7 +318,7 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
         {STORE_CATEGORIES.map((c) => {
           const selected = category === c;
           return (
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               key={c}
               style={[styles.categoryTile, selected && styles.categoryTileSelected]}
               onPress={() => setCategory(selected ? 'All' : c)}
@@ -347,17 +348,19 @@ export function StoreManage({ navigation, initialCategory = 'All' }: StoreScreen
       ) : (
         visible.map(renderProduct)
       )}
+      </View>
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
+  column: { width: '100%', maxWidth: 960, alignSelf: 'center' },
   badgeColumn: {
     alignItems: 'flex-end',
     gap: SPACING.sm,
   },
   heroBanner: {
-    borderRadius: 16,
+    borderRadius: 20,
     overflow: 'hidden',
     borderWidth: 1,
     borderColor: COLORS.cyan,
@@ -373,6 +376,8 @@ const styles = StyleSheet.create({
   shopNowButton: {
     marginTop: SPACING.md,
     alignSelf: 'flex-start',
+    minHeight: 44,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: 999,
     paddingHorizontal: SPACING.lg,
@@ -389,7 +394,9 @@ const styles = StyleSheet.create({
     gap: SPACING.sm,
   },
   categoryTile: {
-    width: '48.5%',
+    flexGrow: 1,
+    flexBasis: 168,
+    minHeight: 64,
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: COLORS.surface,
@@ -593,6 +600,7 @@ const styles = StyleSheet.create({
   },
   productText: {
     flex: 1,
+    minWidth: 0,
     marginRight: SPACING.md,
   },
   productName: {
@@ -632,6 +640,8 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   addButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: 999,
     paddingHorizontal: SPACING.lg,

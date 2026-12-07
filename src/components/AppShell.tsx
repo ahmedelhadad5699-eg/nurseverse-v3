@@ -1,9 +1,8 @@
 import React, { useEffect } from 'react';
 import { Text } from 'react-native';
-import { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
-import { useProfileOptional, initials } from '../state/ProfileContext';
+import { Box, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
 import { useShellCounts } from '../state/useShellCounts';
-import { COLORS, CATEGORY } from '../theme';
+import { COLORS, SHELL, cyanAlpha } from '../theme';
 
 /**
  * The design's permanent left sidebar + bottom tab bar, as touch targets
@@ -12,9 +11,13 @@ import { COLORS, CATEGORY } from '../theme';
  * Each screen's own background already shows the right highlighted item.
  *
  * Real data instead of the design's sample content:
- * - The user card shows the signed-in local profile name and role.
- * - Messages and Notifications badges show the real unread count and are
- *   hidden at 0 (the badge art is erased from the background).
+ * - The artwork sidebar is cropped on phone (DesignCanvas) and the same
+ *   menu — profile card, badges, log out — lives in SideDrawer, so this
+ *   shell owns only the bottom tab targets over the artwork.
+ * - The More tab carries the real unread-notifications badge (More is
+ *   where Notifications lives), hidden at 0; no sample counts ship.
+ * - The selected tab gets a translucent locked-cyan glow wash under its
+ *   touch target, reinforcing the artwork's active state (§4/§13).
  */
 export const SIDEBAR_ITEMS: { label: string; y: number; target: Target }[] = [
   { label: 'Home', y: 195, target: { tab: 'Home' } },
@@ -135,7 +138,6 @@ function go(nav: Nav | undefined, t: Target, current?: string) {
 
 export default function AppShell({ navigation, current, hideTabBar = false, layout = STORE_LAYOUT }: { navigation?: Nav; current?: string; hideTabBar?: boolean; layout?: ShellLayout }) {
   const { u } = useDesign();
-  const { profile, signOut } = useProfileOptional();
   const { unread } = useShellCounts();
   useRegisterShell({ edge: SIDEBAR_EDGE[current ?? ''] ?? 0, cropBottom: current === 'Home' ? 132 : undefined, navigation, current });
   useEffect(() => {
@@ -149,27 +151,71 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   }, [navigation, hideTabBar]);
 
   const L = layout;
-  // The app has one real unread count, so it is drawn once - on the
-  // Notifications row (the last badge position) - not on both rows. Wider
-  // counts grow into a pill centred on the design's circle.
-  const badge = (y: number) => {
-    if (unread <= 0) return null;
-    const label = unread > 99 ? '99+' : String(unread);
-    const w = Math.max(L.badgeSize, L.badgeFont * (0.9 + 0.62 * label.length) + 6);
-    const cx = L.badgeX + L.badgeSize / 2;
-    return (
-      <Box x={cx - w / 2} y={y - L.badgeSize / 2} w={w} h={L.badgeSize} style={{ borderRadius: 999, backgroundColor: CATEGORY.badgeBlue, alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: COLORS.white, fontSize: u(L.badgeFont), fontWeight: '700' }}>{label}</Text>
-      </Box>
-    );
-  };
-  const name = profile?.name ?? 'Guest';
-  const role = profile?.role ?? 'Local profile';
+  // One real unread count, drawn once as a pill on the More tab (the tab
+  // that leads to Notifications). Wider counts grow into a pill centred
+  // near the tab's top-right corner; hidden entirely at 0.
+  const moreTab = L.tabs.find((t) => t.label === 'More');
+  const badgeLabel = unread > 99 ? '99+' : String(unread);
+  const badgeW = Math.max(L.badgeSize, L.badgeFont * (0.9 + 0.62 * badgeLabel.length) + 6);
+  // Keep the pill inside the 758-wide artwork space even for "99+".
+  const badgeX = moreTab ? Math.min(moreTab.x + 14, 758 - badgeW - 4) : 0;
   return (
     <>
+      {L.tabs.map((t) =>
+        current === t.label ? (
+          <Box
+            key={`glow-${t.label}`}
+            x={t.x - 36}
+            y={L.tabY + 2}
+            w={72}
+            h={56}
+            style={{
+              borderRadius: 20,
+              backgroundColor: cyanAlpha(0.14),
+              borderWidth: 1,
+              borderColor: cyanAlpha(0.45),
+              pointerEvents: 'none',
+            }}
+          />
+        ) : null,
+      )}
       {L.tabs.map((t) => (
-        <Hit key={t.label} x={t.x - 44} y={L.tabY} w={88} h={68} onPress={() => go(navigation, TAB_TARGETS[t.label], current)} label={`${t.label} tab`} selected={current === t.label} />
+        <Hit
+          key={t.label}
+          x={t.x - 44}
+          y={L.tabY}
+          w={88}
+          h={68}
+          onPress={() => go(navigation, TAB_TARGETS[t.label], current)}
+          label={t.label === 'More' && unread > 0 ? `More tab, ${unread} unread notifications` : `${t.label} tab`}
+          selected={current === t.label}
+        />
       ))}
+      {unread > 0 && moreTab ? (
+        <Box
+          x={badgeX}
+          y={L.tabY}
+          w={badgeW}
+          h={L.badgeSize}
+          style={{
+            borderRadius: 999,
+            backgroundColor: SHELL.badge,
+            borderWidth: 1,
+            borderColor: cyanAlpha(0.55),
+            alignItems: 'center',
+            justifyContent: 'center',
+            pointerEvents: 'none',
+          }}
+        >
+          <Text
+            accessible={false}
+            importantForAccessibility="no-hide-descendants"
+            style={{ color: COLORS.white, fontSize: u(L.badgeFont), fontWeight: '800' }}
+          >
+            {badgeLabel}
+          </Text>
+        </Box>
+      ) : null}
     </>
   );
 }

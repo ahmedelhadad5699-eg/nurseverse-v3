@@ -20,6 +20,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { lessonMeta } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
+import DebriefReflection from '../simulation/DebriefReflection';
 import {
   SEPSIS_ACTIONS,
   SEPSIS_DISCLAIMER,
@@ -345,6 +346,13 @@ export default function SepsisSimPanel({ navigation }: { navigation?: Nav }) {
               </Text>
             </View>
           ))}
+
+          <DebriefReflection
+            scenarioId="sepsis"
+            score={score.total}
+            maxScore={score.maxTotal}
+            outcome={score.outcome}
+          />
 
           <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">
             Study the real lessons

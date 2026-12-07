@@ -32,13 +32,20 @@ import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
 import { useProgressOptional } from '../state/ProgressContext';
-import { dayString } from '../agents/studyCoach';
+import { dayString, dueCards } from '../agents/studyCoach';
+import { reviewStats } from '../agents/reviewQueue';
+import {
+  MASTERY_GATE,
+  currentMasteryGate,
+  levelMasteryGates,
+} from '../engine/pedagogy';
 import { computeStreak, overallProgress } from '../agents/progressAgent';
 import {
   buildWeekPlan,
   nextUncompletedLessons,
   todayPlan,
   upcomingTasks,
+  weakestQuizSets,
 } from '../agents/planAgent';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
@@ -120,6 +127,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
     flashcardMastery,
     activityDays,
     cardReviews,
+    reviewItems,
   } = useProgressOptional();
 
   const today = dayString(new Date());
@@ -168,6 +176,37 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
     () => Object.values(quizAttempts).filter((a) => a.dateISO.slice(0, 7) === today.slice(0, 7)).length,
     [quizAttempts, today],
   );
+
+  // Pedagogy: mastery gates per level + adaptive focus, all from the
+  // learner's own progress (src/engine/pedagogy.ts). Advisory only —
+  // no lesson is locked behind a gate.
+  const pedagogy = useMemo(() => {
+    const gates = levelMasteryGates({
+      lessons: LESSON_INDEX,
+      quizSets: QUIZ_INDEX,
+      completedLessonIds,
+      quizAttempts: Object.values(quizAttempts),
+      reviewItems: Object.values(reviewItems),
+      today,
+    });
+    const weakest = weakestQuizSets(QUIZ_INDEX, quizAttempts, 1)[0];
+    return {
+      data: {
+        gate: currentMasteryGate(gates),
+        readyLevels: gates.filter((g) => g.status === 'ready').length,
+        totalLevels: gates.length,
+        dueReviewCount: reviewStats(reviewItems, today).due,
+        dueCardCount: dueCards(DECK_INDEX, cardReviews, today).length,
+        weakestQuiz:
+          weakest && weakest.pct !== null && weakest.pct < MASTERY_GATE.quizMeanPct
+            ? { setId: weakest.set.id, title: weakest.set.title, pct: weakest.pct }
+            : null,
+      },
+      onReview: () => navigation?.navigate('Review'),
+      onFlashcards: () => navigation?.navigate('Flashcards'),
+      onWeakestQuiz: (setId: string) => navigation?.navigate('QuizRunner', { setId }),
+    };
+  }, [completedLessonIds, quizAttempts, reviewItems, cardReviews, today, navigation]);
 
   const todayDay: WeekDayPlan | null = useMemo(() => todayPlan(plan, today), [plan, today]);
   const selectedDay: WeekDayPlan =
@@ -248,6 +287,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         dayLabel={dayLabel}
         taskActionLabel={taskActionLabel}
         navigation={navigation as never}
+        pedagogy={pedagogy}
       />
     );
   }

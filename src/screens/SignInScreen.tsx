@@ -1,10 +1,10 @@
-import React, { useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { AccessibilityInfo, ActivityIndicator, Animated, Pressable, ScrollView, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
 import { COLORS, BRAND, cyanAlpha, whiteAlpha } from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
-import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
+import { FACEBOOK_GATE_REASON, FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, PROVIDER_LABEL, type SocialProvider } from '../backend/socialAuth';
 import { fetchMyProfile, requestPasswordReset, saveStudentProfile, signInStudent } from '../student/remote';
 import { saveStudentSession } from '../student/account';
@@ -44,6 +44,17 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
   const [resetMessage, setResetMessage] = useState<string | null>(null);
   const [busyProvider, setBusyProvider] = useState<SocialProvider | null>(null);
   const [busySignIn, setBusySignIn] = useState(false);
+  // Gentle entrance (fade + rise); skipped entirely under reduced motion.
+  const entrance = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    let cancelled = false;
+    void AccessibilityInfo.isReduceMotionEnabled().then((reduce) => {
+      if (cancelled) return;
+      if (reduce) entrance.setValue(1);
+      else Animated.timing(entrance, { toValue: 1, duration: 420, useNativeDriver: true }).start();
+    });
+    return () => { cancelled = true; };
+  }, [entrance]);
   const socialReady = isBackendConfigured() && SOCIAL_PROVIDERS_LIVE;
   // Google is live; Facebook waits for a Meta app, so only its row says so.
   const providerReady = (provider: SocialProvider) =>
@@ -51,7 +62,11 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
   const handleSocial = async (provider: SocialProvider) => {
     if (!providerReady(provider)) {
-      setError(`${PROVIDER_LABEL[provider]} sign-in is not live yet. Email sign-in and on-device learning still work.`);
+      setError(
+        provider === 'facebook'
+          ? FACEBOOK_GATE_REASON
+          : `${PROVIDER_LABEL[provider]} sign-in is not live yet. Email sign-in and on-device learning still work.`,
+      );
       return;
     }
     setBusyProvider(provider);
@@ -151,10 +166,19 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 20, gap: 14 }} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
+      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', alignItems: 'center', paddingHorizontal: 16, paddingVertical: 24 }} keyboardShouldPersistTaps="handled" style={{ flex: 1 }}>
+        <Animated.View
+          style={{
+            width: '100%',
+            maxWidth: 560,
+            gap: 14,
+            opacity: entrance,
+            transform: [{ translateY: entrance.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) }],
+          }}
+        >
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <Logo h={54} />
-          <View style={{ flex: 1 }}>
+          <View style={{ flex: 1, minWidth: 0 }}>
             <Text style={{ color: UI.text, fontSize: 18, fontWeight: '700' }}>
               Learn Today <Text style={{ color: UI.cyan }}>Care Tomorrow</Text>
             </Text>
@@ -164,14 +188,23 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
           </View>
         </View>
 
-        <Glass style={{ gap: 12 }}>
+        <Glass glow style={{ gap: 14, padding: 20 }}>
           <Text accessibilityRole="header" style={{ color: UI.text, fontSize: 30, fontWeight: '800' }}>
             Welcome <Text style={{ color: UI.cyan }}>Back</Text>
           </Text>
+          <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 20, textAlign: 'right', writingDirection: 'rtl' }}>
+            أهلاً بيك من تاني — كمّل رحلتك في التمريض
+          </Text>
           {error ? (
-            <Text style={{ color: COLORS.dangerText, fontSize: 13.5, fontWeight: '700', lineHeight: 19 }}>{error}</Text>
+            <View
+              accessibilityLiveRegion="assertive"
+              style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start', backgroundColor: COLORS.dangerDim, borderWidth: 1, borderColor: COLORS.danger, borderRadius: 14, padding: 12 }}
+            >
+              <Ionicons name="alert-circle-outline" size={20} color={COLORS.dangerText} accessible={false} importantForAccessibility="no-hide-descendants" />
+              <Text style={{ flex: 1, minWidth: 0, color: COLORS.dangerText, fontSize: 13.5, fontWeight: '700', lineHeight: 19 }}>{error}</Text>
+            </View>
           ) : (
-            <Text style={{ color: UI.muted, fontSize: 14 }}>Sign in to continue your nursing journey.</Text>
+            <Text style={{ color: UI.muted, fontSize: 14, lineHeight: 20 }}>Sign in to continue your nursing journey.</Text>
           )}
 
           <Input
@@ -200,25 +233,28 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
             }
           />
 
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
             <Pressable
               onPress={() => setRememberMe((p) => !p)}
               accessibilityRole="checkbox"
               accessibilityLabel="Remember me"
               accessibilityState={{ checked: rememberMe }}
-              hitSlop={11}
-              style={{
-                width: 22,
-                height: 22,
-                borderRadius: 6,
-                borderWidth: 2,
-                borderColor: UI.cyan,
-                alignItems: 'center',
-                justifyContent: 'center',
-                backgroundColor: rememberMe ? cyanAlpha(0.14) : 'transparent',
-              }}
+              style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
             >
-              {rememberMe ? <Ionicons name="checkmark" size={15} color={UI.cyan} /> : null}
+              <View
+                style={{
+                  width: 22,
+                  height: 22,
+                  borderRadius: 6,
+                  borderWidth: 2,
+                  borderColor: UI.cyan,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  backgroundColor: rememberMe ? cyanAlpha(0.14) : 'transparent',
+                }}
+              >
+                {rememberMe ? <Ionicons name="checkmark" size={15} color={UI.cyan} /> : null}
+              </View>
             </Pressable>
             <Text style={{ color: UI.text, fontSize: 13.5 }}>Remember me</Text>
             <View style={{ flex: 1 }} />
@@ -282,53 +318,118 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
           </View>
         )}
 
-        {/* Social rows: real OAuth when configured, honest pill until then */}
+        {/* Social rows: real OAuth when configured, honest pill until then.
+            Facebook is configured in Supabase but gated until the Meta app
+            is Live for the public (owner decision 2026-12-07, config.ts). */}
         {(
           [
-            { label: 'Continue with Facebook', icon: 'logo-facebook' as const, color: BRAND.facebook, provider: 'facebook' as SocialProvider },
-            { label: 'Continue with Google', icon: 'logo-google' as const, color: BRAND.google, provider: 'google' as SocialProvider },
+            {
+              label: 'Continue with Facebook',
+              sub: 'Pending Meta public approval',
+              subAr: 'بانتظار اعتماد Meta للعامة',
+              icon: 'logo-facebook' as const,
+              color: BRAND.facebook,
+              provider: 'facebook' as SocialProvider,
+            },
+            {
+              label: 'Continue with Google',
+              sub: 'Fast, secure sign-in',
+              subAr: 'تسجيل دخول سريع وآمن',
+              icon: 'logo-google' as const,
+              color: BRAND.google,
+              provider: 'google' as SocialProvider,
+            },
           ]
-        ).map((row) => (
-          <Pressable
-            key={row.label}
-            onPress={() => handleSocial(row.provider)}
-            disabled={busyProvider !== null}
-            accessibilityRole="button"
-            accessibilityLabel={providerReady(row.provider) ? row.label : `${row.label} — ${row.provider === 'facebook' ? 'coming soon' : 'unavailable'}, not available yet`}
-            style={{
-              flexDirection: 'row',
-              alignItems: 'center',
-              gap: 12,
-              height: 54,
-              borderRadius: 16,
-              borderWidth: 1,
-              borderColor: UI.line,
-              backgroundColor: whiteAlpha(0.05),
-              paddingHorizontal: 14,
-              opacity: busyProvider && busyProvider !== row.provider ? 0.5 : 1,
-            }} accessibilityState={{ disabled: !!(busyProvider !== null) }}>
-            <Ionicons name={row.icon} size={22} color={row.color} />
-            <Text style={{ flex: 1, color: UI.text, fontSize: 14.5 }}>
-              {busyProvider === row.provider ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
-            </Text>
-            {providerReady(row.provider) ? null : (
-              <Text
+        ).map((row) => {
+          const ready = providerReady(row.provider);
+          const busy = busyProvider === row.provider;
+          return (
+            <Pressable
+              key={row.label}
+              onPress={() => handleSocial(row.provider)}
+              disabled={busyProvider !== null}
+              accessibilityRole="button"
+              accessibilityLabel={
+                ready
+                  ? row.label
+                  : `${row.label} — ${row.provider === 'facebook' ? 'coming soon, pending Meta public approval' : 'unavailable'}, not available yet`
+              }
+              accessibilityState={{ disabled: busyProvider !== null, busy }}
+              style={({ pressed }) => ({
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: 12,
+                minHeight: 64,
+                borderRadius: 18,
+                borderWidth: 1,
+                borderColor: ready ? cyanAlpha(0.45) : UI.line,
+                backgroundColor: whiteAlpha(0.05),
+                paddingHorizontal: 14,
+                paddingVertical: 10,
+                opacity: busyProvider && !busy ? 0.5 : pressed ? 0.82 : 1,
+                transform: [{ scale: pressed ? 0.985 : 1 }],
+              })}
+            >
+              <View
+                accessible={false}
+                importantForAccessibility="no-hide-descendants"
                 style={{
-                  color: COLORS.warning,
-                  fontSize: 11,
-                  fontWeight: '700',
-                  backgroundColor: COLORS.warningDim,
-                  paddingHorizontal: 10,
-                  paddingVertical: 4,
-                  borderRadius: 12,
-                  overflow: 'hidden',
+                  width: 42,
+                  height: 42,
+                  borderRadius: 21,
+                  backgroundColor: whiteAlpha(0.08),
+                  borderWidth: 1,
+                  borderColor: UI.line,
+                  alignItems: 'center',
+                  justifyContent: 'center',
                 }}
               >
-                {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
-              </Text>
-            )}
-          </Pressable>
-        ))}
+                <Ionicons name={row.icon} size={22} color={row.color} />
+              </View>
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text style={{ color: UI.text, fontSize: 15, fontWeight: '700' }}>
+                  {busy ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
+                </Text>
+                <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 16, marginTop: 1 }}>
+                  {ready ? row.sub : row.provider === 'facebook' ? row.sub : 'Not available yet'}
+                </Text>
+                <Text
+                  style={{
+                    color: UI.muted,
+                    fontSize: 11.5,
+                    lineHeight: 16,
+                    textAlign: 'right',
+                    writingDirection: 'rtl',
+                  }}
+                >
+                  {row.subAr}
+                </Text>
+              </View>
+              {busy ? (
+                <ActivityIndicator color={UI.cyan} accessibilityLabel={`Opening ${PROVIDER_LABEL[row.provider]}`} />
+              ) : ready ? (
+                <Ionicons name="chevron-forward" size={20} color={UI.cyan} accessible={false} importantForAccessibility="no-hide-descendants" />
+              ) : (
+                <Text
+                  style={{
+                    color: COLORS.warning,
+                    fontSize: 11,
+                    fontWeight: '700',
+                    backgroundColor: COLORS.warningDim,
+                    paddingHorizontal: 10,
+                    paddingVertical: 5,
+                    borderRadius: 12,
+                    overflow: 'hidden',
+                    flexShrink: 1,
+                    textAlign: 'center',
+                  }}
+                >
+                  {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
+                </Text>
+              )}
+            </Pressable>
+          );
+        })}
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
           <Text style={{ color: UI.muted, fontSize: 13.5 }}>New to NurseVerse? </Text>
@@ -339,8 +440,9 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
 
         <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 6 }}>
           <Ionicons name="shield-checkmark-outline" size={16} color={UI.cyan} />
-          <Text style={{ color: UI.muted, fontSize: 12 }}>Offline-first · Progress & competency sync when signed in</Text>
+          <Text style={{ color: UI.muted, fontSize: 12, flexShrink: 1, textAlign: 'center' }}>Offline-first · Progress & competency sync when signed in</Text>
         </View>
+        </Animated.View>
       </ScrollView>
     </Screen>
   );

@@ -19,6 +19,9 @@ import {
   mergeRemoteFeed,
   remotePostToForumPost,
   reportRemotePost,
+  setRemoteFollow,
+  setRemoteReaction,
+  shareRemotePost,
   type RemoteForumFeed,
 } from './remote';
 
@@ -47,7 +50,7 @@ function mockClient(handler: Handler, sessionUserId: string | null = USER_ID) {
       (op?: string) =>
       (...args: unknown[]) => {
         if (op) call.op = op;
-        if (op === 'insert' || op === 'update') call.payload = args[0];
+        if (op === 'insert' || op === 'update' || op === 'upsert') call.payload = args[0];
         if (op === undefined && args.length === 2) {
           call.filters.push([String(args[0]), args[1]]);
         }
@@ -56,6 +59,7 @@ function mockClient(handler: Handler, sessionUserId: string | null = USER_ID) {
     query.select = chain();
     query.insert = chain('insert');
     query.update = chain('update');
+    query.upsert = chain('upsert');
     query.delete = chain('delete');
     query.eq = chain();
     query.in = chain();
@@ -305,5 +309,40 @@ describe('community remote: id helpers', () => {
     expect(groupSlugFromGroupId('specialty:icu')).toBe('icu');
     expect(groupSlugFromGroupId('icu')).toBeNull();
     expect(groupIdFromSlug('emerg')).toBe('specialty:emerg');
+  });
+});
+
+
+describe('community remote: social layer readiness', () => {
+  it('fails honestly while forum_reactions does not exist yet', async () => {
+    const { client } = mockClient(() => ({ error: MISSING_TABLE }));
+    const result = await setRemoteReaction(POST_ID, 'love', { client, userId: USER_ID });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.reason).toBe('backend-unavailable');
+  });
+
+  it('upserts a reaction when the table exists', async () => {
+    const { client, calls } = mockClient(() => ({ data: null, error: null }));
+    const result = await setRemoteReaction(POST_ID, 'insightful', { client, userId: USER_ID });
+    expect(result.ok).toBe(true);
+    expect(calls[0].table).toBe('forum_reactions');
+    expect(calls[0].payload).toMatchObject({ post_id: POST_ID, user_id: USER_ID, kind: 'insightful' });
+  });
+
+  it('refuses to sync a follow for a name-only author key', async () => {
+    const { client, calls } = mockClient(() => ({ data: null, error: null }));
+    const result = await setRemoteFollow('name:sara', true, { client, userId: USER_ID });
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.reason).toBe('invalid');
+    expect(calls).toHaveLength(0);
+  });
+
+  it('records a share when both posts are remote, queues honestly otherwise', async () => {
+    const { client, calls } = mockClient(() => ({ data: null, error: null }));
+    const ok = await shareRemotePost(POST_ID, MY_POST_ID, { client, userId: USER_ID });
+    expect(ok.ok).toBe(true);
+    expect(calls[0].table).toBe('forum_shares');
+    const local = await shareRemotePost('user-1', MY_POST_ID, { client, userId: USER_ID });
+    expect(local.ok).toBe(false);
   });
 });

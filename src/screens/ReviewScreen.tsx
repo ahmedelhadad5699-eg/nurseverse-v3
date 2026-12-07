@@ -26,7 +26,13 @@ import { loadQuizSet } from '../content/repository';
 import { questionIndexFrom } from '../engine/appIndex';
 import type { QuizQuestion, QuizSet } from '../data/types';
 import { dayString } from '../agents/studyCoach';
-import { buildReviewQueue, reviewStats } from '../agents/reviewQueue';
+import {
+  MASTERED_STREAK,
+  REVIEW_LADDER_DAYS,
+  buildReviewQueue,
+  reviewStats,
+} from '../agents/reviewQueue';
+import { interleaveByTopic, topicCount } from '../engine/pedagogy';
 import { streakChallengeFor } from '../agents/challengeAgent';
 import { useProgressOptional } from '../state/ProgressContext';
 
@@ -88,6 +94,17 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     () => buildReviewQueue(reviewItems, today, SESSION_LIMIT),
     [reviewItems, today],
   );
+  // Interleaving: a session mixes quiz sets instead of blocking every
+  // question from one set together. Priority inside each set (most
+  // overdue / most missed) is preserved by interleaveByTopic.
+  const interleavedQueue = useMemo(
+    () => interleaveByTopic(dueQueue, (item) => item.setId),
+    [dueQueue],
+  );
+  const dueSetCount = useMemo(
+    () => topicCount(dueQueue, (item) => item.setId),
+    [dueQueue],
+  );
   const streak = useMemo(() => streakChallengeFor(activityDays, today), [activityDays, today]);
   // The set to open when the learner has nothing to review: the one they took
   // most recently, otherwise the first real set in the catalog.
@@ -106,12 +123,16 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
   const [answered, setAnswered] = useState(0);
   const [correct, setCorrect] = useState(0);
   const [finished, setFinished] = useState(false);
+  // What happens to this question's schedule after the answer just given.
+  const [scheduleNote, setScheduleNote] = useState<string | null>(null);
 
   const current = session ? index.get(session[position]) : undefined;
   const isLast = session ? position === session.length - 1 : false;
 
   const startSession = () => {
-    const ids = dueQueue.map((item) => item.questionId).filter((id) => index.has(id));
+    const ids = interleavedQueue
+      .map((item) => item.questionId)
+      .filter((id) => index.has(id));
     if (!ids.length) return;
     setSession(ids);
     setPosition(0);
@@ -120,6 +141,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     setAnswered(0);
     setCorrect(0);
     setFinished(false);
+    setScheduleNote(null);
   };
 
   const endSession = () => {
@@ -133,6 +155,20 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
   const checkAnswer = () => {
     if (!current || selected === null) return;
     const isRight = selected === current.question.correctIndex;
+    // Capture the schedule consequence before recording updates the store.
+    const prevStreak = reviewItems[current.question.id]?.streak ?? 0;
+    if (!isRight) {
+      setScheduleNote('Back in the queue today — it will return until it sticks.');
+    } else if (prevStreak + 1 >= MASTERED_STREAK) {
+      setScheduleNote(
+        `${MASTERED_STREAK} correct reviews in a row — this question leaves the queue as mastered.`,
+      );
+    } else {
+      const step = REVIEW_LADDER_DAYS[Math.min(prevStreak, REVIEW_LADDER_DAYS.length - 1)];
+      setScheduleNote(
+        `Scheduled again in ${step} day${step === 1 ? '' : 's'} (streak ${prevStreak + 1} of ${MASTERED_STREAK}).`,
+      );
+    }
     recordReviewAnswer(current.question.id, current.setId, isRight);
     setChecked(true);
     setAnswered((n) => n + 1);
@@ -148,6 +184,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     setPosition((p) => p + 1);
     setSelected(null);
     setChecked(false);
+    setScheduleNote(null);
   };
 
   const optionState = (optionIndex: number): QuizOptionState => {
@@ -220,6 +257,11 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
             {current.question.explanationAr ? (
               <Text style={styles.explanationAr}>{current.question.explanationAr}</Text>
             ) : null}
+            {scheduleNote ? (
+              <Text style={styles.scheduleNote} accessibilityLiveRegion="polite">
+                {scheduleNote}
+              </Text>
+            ) : null}
             {(() => {
               const src = questionIndex.get(current.question.id);
               if (!src?.sourceQuote) return null;
@@ -284,7 +326,11 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
               } ${stats.due === 1 ? 'is' : 'are'} due. A session covers up to ${Math.min(
                 stats.due,
                 SESSION_LIMIT,
-              )} of them.`}
+              )} of them.${
+                dueSetCount > 1
+                  ? ` Questions are interleaved across ${dueSetCount} sets — mixing topics strengthens recall more than blocking one topic at a time.`
+                  : ''
+              }`}
             </Text>
             <TouchableOpacity style={sharedStyles.primaryButton} onPress={startSession} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Start review</Text>
@@ -303,7 +349,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
       {!session && dueQueue.length > 0 ? (
         <>
           <SectionHeader title="Due now" />
-          {dueQueue.slice(0, 8).map((item) => {
+          {interleavedQueue.slice(0, 8).map((item) => {
             const entry = index.get(item.questionId);
             if (!entry) return null;
             return (
@@ -450,6 +496,13 @@ const styles = StyleSheet.create({
     lineHeight: 20,
     marginTop: SPACING.xs,
     textAlign: 'right',
+  },
+  scheduleNote: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '700',
+    lineHeight: 18,
+    marginTop: SPACING.sm,
   },
   disabledButton: {
     opacity: 0.5,

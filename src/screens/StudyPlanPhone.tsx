@@ -5,6 +5,7 @@ import { Screen, Glass, Hero, Ring, Pill, UI } from '../ui/kit2';
 import type { PlanTask, WeekDayPlan } from '../agents/planAgent';
 import type { StudyPlanScheduleProps } from './StudyPlanSchedule';
 import { COLORS, CATEGORY } from '../theme';
+import StudyPlanPedagogyCard from './StudyPlanPedagogyCard';
 
 /**
  * Study Plan, native v5 layout. Same live plan data as before (real tasks,
@@ -62,6 +63,8 @@ export default function StudyPlanPhone(p: StudyPlanScheduleProps) {
           <StatB icon="document-text" v={p.stats.tests} a="Tests" b="This Month" tint={COLORS.warning} />
           <StatB icon="flame" v={p.stats.streak} a="Day Streak" b="" tint={COLORS.streak} />
         </View>
+
+        {p.pedagogy ? <StudyPlanPedagogyCard {...p.pedagogy} /> : null}
 
         <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 20, marginBottom: 10 }}>
           <Text style={{ color: UI.text, fontSize: 17, fontWeight: '800', flex: 1 }}>Weekly Study Schedule</Text>

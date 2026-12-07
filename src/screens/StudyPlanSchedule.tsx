@@ -5,6 +5,7 @@ import DesignCanvas, { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShel
 import { useProfileOptional, initials } from '../state/ProfileContext';
 import { useShellCounts } from '../state/useShellCounts';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
+import type { StudyPlanPedagogyCardProps } from './StudyPlanPedagogyCard';
 import { COLORS, SHELL, CATEGORY } from '../theme';
 
 /**
@@ -45,6 +46,8 @@ export interface StudyPlanScheduleProps {
   onBack: () => void;
   onBell: () => void;
   onWeekView: () => void;
+  /** Mastery gate + adaptive focus (phone layout renders it; canvas ignores it). */
+  pedagogy?: StudyPlanPedagogyCardProps;
   dayLabel: (date: string) => string;
   taskActionLabel: (t: PlanTask) => string;
   navigation?: {

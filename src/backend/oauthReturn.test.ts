@@ -19,7 +19,7 @@ describe('parseOAuthReturn', () => {
 
   it('surfaces a provider error instead of swallowing it', () => {
     const result = parseOAuthReturn(`${REDIRECT}?error=access_denied&error_description=User%20cancelled`, REDIRECT);
-    expect(result).toEqual({ kind: 'error', message: 'User cancelled' });
+    expect(result).toEqual({ kind: 'error', message: 'User cancelled', code: 'access_denied' });
   });
 
   it('ignores links that are not the OAuth redirect', () => {

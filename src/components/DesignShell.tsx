@@ -1,14 +1,15 @@
 import React, { useEffect } from 'react';
-import { Text } from 'react-native';
-import { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
-import { initials, useProfileOptional } from '../state/ProfileContext';
-import { useShellCounts } from '../state/useShellCounts';
+import { Hit, SIDEBAR_EDGE, useRegisterShell } from './DesignCanvas';
+import { TOUCH } from '../theme';
 
 /**
- * Per-design sidebar + bottom bar overlay. The mockups do not share one
- * geometry (item spacing and tab sets differ), so every screen passes the
- * true design-pixel positions it measured from its own image.
- * Coordinates are true design px (use DesignCanvas coordScale 1).
+ * Per-design bottom-bar overlay for artwork screens. The mockups do not
+ * share one geometry (tab sets differ), so every screen passes the true
+ * design-pixel positions it measured from its own image. Coordinates are
+ * true design px (use DesignCanvas coordScale 1). The sidebar itself is
+ * the shared drawer (guardrails §4: drawer menu = sidebar menu), registered
+ * via useRegisterShell; this component only overlays the visible tab bar.
+ * The full config shape is kept so existing screens pass it unchanged.
  */
 export interface ShellTarget { tab?: string; stack?: string }
 export interface DesignShellConfig {
@@ -32,9 +33,6 @@ interface Nav {
 }
 
 export default function DesignShell({ navigation, cfg }: { navigation?: Nav; cfg: DesignShellConfig }) {
-  const { u } = useDesign();
-  const { profile, signOut } = useProfileOptional();
-  const { unread } = useShellCounts();
   useRegisterShell({ edge: SIDEBAR_EDGE[cfg.current] ?? 0, navigation, current: cfg.current });
   useEffect(() => {
     navigation?.setOptions?.({ headerShown: false });
@@ -47,13 +45,13 @@ export default function DesignShell({ navigation, cfg }: { navigation?: Nav; cfg
     if (t.tab) navigation.navigate('Main', { screen: t.tab });
     else if (t.stack && t.stack !== cfg.current) navigation.navigate(t.stack);
   };
-  const name = profile?.name ?? 'Guest';
-  const r = cfg.badgeR;
-  const U = cfg.user;
+  // Guardrails §8: every touch target >= 44pt, even where a mockup's tab
+  // band measured shorter. Width stays the measured 90 design px.
+  const tabH = Math.max(cfg.tabH, TOUCH.min);
   return (
     <>
       {cfg.tabs.map((t) => (
-        <Hit key={t.label} x={t.x - 45} y={cfg.tabY} w={90} h={cfg.tabH} onPress={() => go(t)} label={`${t.label} tab`} selected={cfg.current === t.label || cfg.current === t.stack || cfg.current === t.tab} />
+        <Hit key={t.label} x={t.x - 45} y={cfg.tabY} w={90} h={tabH} onPress={() => go(t)} label={`${t.label} tab`} selected={cfg.current === t.label || cfg.current === t.stack || cfg.current === t.tab} />
       ))}
     </>
   );

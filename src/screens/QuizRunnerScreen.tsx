@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Screen, CTA, Mascot, Hero, Glass, Confetti, UI } from '../ui/kit2';
+import { Screen, CTA, Hero, Glass, Confetti, UI } from '../ui/kit2';
+import { Nura } from '../ui/Nura';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles, whiteAlpha } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, whiteAlpha } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import QuizOption from '../components/QuizOption';
@@ -34,6 +35,9 @@ const PASS_MARK = 70;
 
 export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreenProps) {
   const setId = route?.params?.setId;
+  const { width: winW } = useWindowDimensions();
+  const nuraResultSize = winW >= 768 ? 140 : winW < 380 ? 104 : 120;
+  const nuraFeedbackSize = winW >= 768 ? 68 : winW < 380 ? 52 : 60;
   // The questions for this set live in a lazily loaded content chunk.
   const [quiz, setQuiz] = useState<QuizSet | undefined>(undefined);
   const [quizLoading, setQuizLoading] = useState(Boolean(setId));
@@ -101,7 +105,10 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   if (quizLoading) {
     return (
       <ScreenShell title="Quiz" showBack onBack={() => navigation?.goBack()}>
-        <Text style={{ color: COLORS.muted, padding: 20 }}>Loading quiz…</Text>
+        <View style={styles.column}>
+          <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.md, paddingTop: SPACING.lg }} accessibilityLiveRegion="polite">Loading quiz…</Text>
+          <Text style={styles.explanationAr}>جارٍ تحميل الاختبار…</Text>
+        </View>
       </ScreenShell>
     );
   }
@@ -109,12 +116,14 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   if (!quiz || !question) {
     return (
       <ScreenShell title="Quiz" showBack onBack={() => navigation?.goBack()}>
+        <View style={styles.column}>
         <EmptyState
           title="Quiz not available yet"
           message="This quiz could not be loaded. If you are offline, reconnect once — or download all lessons for offline use in Settings — then try again."
           actionLabel="Try again"
           onAction={() => setRetryNonce((n) => n + 1)}
         />
+        </View>
       </ScreenShell>
     );
   }
@@ -183,11 +192,12 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
     const missedCount = total - score;
     return (
       <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28, width: '100%', maxWidth: 760, alignSelf: 'center' }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <Hero style={{ alignItems: 'center', paddingVertical: 22 }}>
           {passed ? <Confetti /> : null}
-          <Mascot size={96} mood={passed ? 'cheer' : 'happy'} />
-          <Text style={{ color: COLORS.white, fontSize: 26, fontWeight: '900', marginTop: 8 }}>{passed ? 'Well done!' : 'Keep practising!'}</Text>
+          {/* Result: Nura celebrates a pass, encourages a retry otherwise. */}
+          <Nura state={passed ? 'celebrating' : 'encouraging'} size={nuraResultSize} decorative />
+          <Text style={{ color: COLORS.white, fontSize: 26, fontWeight: '900', lineHeight: 32, marginTop: 8, textAlign: 'center' }} accessibilityRole="header">{passed ? 'Well done!' : 'Keep practising!'}</Text>
           <Text style={{ color: COLORS.white, fontSize: 17, fontWeight: '700', marginTop: 4 }}>
             {score} / {total} correct ({pct}%)
           </Text>
@@ -225,7 +235,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
             <Text style={styles.recommendTextAr}>
               راجع هذا الدرس — فهو يشرح نفس الموضوعات التي أخطأت فيها.
             </Text>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate('LessonDetail', { lessonId: recommendedLesson.id })
@@ -242,7 +252,7 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
                 missedCount === 1 ? '' : 's'
               } you missed ${missedCount === 1 ? 'is' : 'are'} now in your review queue, with the explanation and a schedule that brings each one back until it sticks.`}
             </Text>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={[sharedStyles.primaryButton, styles.backButton]}
               onPress={() => navigation?.navigate('Review')} accessibilityRole="button">
               <Text style={sharedStyles.primaryButtonText}>Open Smart Review</Text>
@@ -257,12 +267,12 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
   const ok = selected === question.correctIndex;
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 24, width: '100%', maxWidth: 760, alignSelf: 'center' }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-          <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={{ width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: UI.line, alignItems: 'center', justifyContent: 'center' }}>
+          <Pressable onPress={() => navigation?.goBack()} accessibilityRole="button" accessibilityLabel="Close" style={({ pressed }) => ({ width: 44, height: 44, borderRadius: 14, backgroundColor: COLORS.glass2, borderWidth: 1, borderColor: pressed ? COLORS.cyan : UI.line, alignItems: 'center', justifyContent: 'center', opacity: pressed ? 0.8 : 1 })}>
             <Ionicons name="close" size={22} color={UI.text} />
           </Pressable>
-          <View style={{ flex: 1, height: 12, borderRadius: 6, backgroundColor: COLORS.glass3, overflow: 'hidden' }}>
+          <View accessible accessibilityRole="progressbar" accessibilityLabel="Quiz progress" accessibilityValue={{ min: 0, max: total, now: index + (checked ? 1 : 0), text: `Question ${index + 1} of ${total}` }} style={{ flex: 1, height: 12, borderRadius: 6, backgroundColor: COLORS.glass3, overflow: 'hidden' }}>
             <View style={{ width: `${((index + (checked ? 1 : 0)) / total) * 100}%`, height: '100%', borderRadius: 6, backgroundColor: UI.cyan }} />
           </View>
         </View>
@@ -297,7 +307,9 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
         {checked ? (
           <View style={{ marginTop: 10, borderRadius: 20, padding: 16, borderWidth: 1, borderColor: ok ? COLORS.success : COLORS.danger, backgroundColor: ok ? COLORS.successDim : COLORS.dangerDim }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-              <Mascot size={44} mood={ok ? 'cheer' : 'happy'} />
+              {/* Feedback: happy on correct, encouraging on wrong; the live-region
+                  text beside her carries the result for assistive tech. */}
+              <Nura state={ok ? 'happy' : 'encouraging'} size={nuraFeedbackSize} decorative />
               <Text style={{ flex: 1, color: ok ? COLORS.success : COLORS.dangerText, fontSize: 17, fontWeight: '800' }} accessibilityLiveRegion="polite">
                 {ok ? 'Correct!' : 'Not quite — the correct answer is highlighted above.'}
               </Text>
@@ -338,7 +350,8 @@ export default function QuizRunnerScreen({ navigation, route }: QuizRunnerScreen
 }
 
 const styles = StyleSheet.create({
-  xpChip: { backgroundColor: whiteAlpha(0.16), borderRadius: 14, paddingHorizontal: 12, paddingVertical: 6 },
+  column: { width: '100%', maxWidth: 760, alignSelf: 'center' },
+  xpChip: { backgroundColor: whiteAlpha(0.16), borderRadius: RADIUS.pill, paddingHorizontal: SPACING.md, paddingVertical: SPACING.sm },
   xpChipText: { color: COLORS.white, fontWeight: '800', fontSize: 13 },
   progressTrack: {
     height: 6,
@@ -437,7 +450,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
-    textAlign: 'center',
+    textAlign: 'right',
     marginBottom: SPACING.lg,
   },
   backButton: {

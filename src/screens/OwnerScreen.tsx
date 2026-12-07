@@ -85,7 +85,7 @@ function ConfirmButton({
 }) {
   const [armed, setArmed] = useState(false);
   return (
-    <TouchableOpacity
+    <TouchableOpacity activeOpacity={0.85}
       style={[sharedStyles.outlineButton, danger && styles.dangerButton, styles.actionButton]}
       onPress={() => {
         if (armed) {
@@ -263,14 +263,16 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
   if (!identity) {
     return (
       <ScreenShell title="Not available" subtitle="" showBack onBack={() => navigation?.goBack()}>
+        <View style={styles.gateColumn}>
         <Card style={styles.gateCard}>
           <Text style={styles.gateText}>This page is not available.</Text>
-          <TouchableOpacity
+          <TouchableOpacity activeOpacity={0.85}
             style={[sharedStyles.primaryButton, styles.gateButton]}
             onPress={() => navigation?.goBack()} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Go back</Text>
           </TouchableOpacity>
         </Card>
+        </View>
       </ScreenShell>
     );
   }
@@ -289,6 +291,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
         showBack
         onBack={() => navigation?.goBack()}
       >
+        <View style={styles.gateColumn}>
         <Card style={styles.gateCard}>
           <Text style={styles.gateTitle}>{settingUp ? 'Create the owner PIN' : 'Owner access'}</Text>
           <Text style={styles.gateText}>
@@ -315,7 +318,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               secureTextEntry accessibilityLabel="Confirm owner PIN" />
           ) : null}
           {message ? <Text style={styles.errorText} accessibilityLiveRegion="assertive">{message}</Text> : null}
-          <TouchableOpacity
+          <TouchableOpacity activeOpacity={0.85}
             style={[sharedStyles.primaryButton, styles.gateButton]}
             onPress={settingUp ? handleSetup : handleUnlock} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>
@@ -329,6 +332,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
             encrypt the app's data, and publish decisions are enforced again by the server.
           </Text>
         </Card>
+        </View>
       </ScreenShell>
     );
   }
@@ -341,6 +345,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
       showBack
       onBack={() => navigation?.goBack()}
     >
+      <View style={styles.column}>
       <SectionHeader title="Content publish control" />
       <Card>
         <Text style={styles.noteText}>
@@ -356,7 +361,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
             <View style={styles.actions}>
               {(['all', 'draft', 'clinical_review', 'safety_review', 'approved', 'published', 'retired'] as const).map(
                 (stage) => (
-                  <TouchableOpacity
+                  <TouchableOpacity activeOpacity={0.85}
                     key={stage}
                     style={[sharedStyles.outlineButton, styles.actionButton]}
                     onPress={() => setStageFilter(stage)} accessibilityRole="button">
@@ -555,7 +560,7 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
           secureTextEntry accessibilityLabel="New PIN (6–12 digits)" />
         {message ? <Text style={styles.noteText}>{message}</Text> : null}
         <View style={styles.actions}>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleChangePin} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={sharedStyles.primaryButton} onPress={handleChangePin} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Change PIN</Text>
           </TouchableOpacity>
           <ConfirmButton
@@ -571,16 +576,19 @@ export default function OwnerScreen({ navigation }: OwnerScreenProps) {
               }
             }}
           />
-          <TouchableOpacity style={sharedStyles.outlineButton} onPress={() => owner.lockOwner()} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={sharedStyles.outlineButton} onPress={() => owner.lockOwner()} accessibilityRole="button">
             <Text style={sharedStyles.outlineButtonText}>Lock console now</Text>
           </TouchableOpacity>
         </View>
       </Card>
+      </View>
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
+  column: { width: '100%', maxWidth: 960, alignSelf: 'center' },
+  gateColumn: { width: '100%', maxWidth: 560, alignSelf: 'center' },
   gateCard: {
     marginBottom: SPACING.sm,
   },
@@ -615,6 +623,7 @@ const styles = StyleSheet.create({
   },
   statsRow: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
     gap: SPACING.sm,
     marginBottom: SPACING.sm,
   },

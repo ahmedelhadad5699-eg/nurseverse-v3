@@ -5,11 +5,24 @@ import type { RootStackParamList } from '../navigation/types';
 import { DECK_INDEX } from '../data/catalog-index';
 import { useProgress } from '../state/ProgressContext';
 import { dayString, dueCards } from '../agents/studyCoach';
+import type { RecallGrade } from '../engine/pedagogy';
 import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import FlashcardView from '../components/FlashcardView';
 import ScreenShell from '../components/ScreenShell';
+
+const GRADE_BUTTONS: {
+  grade: RecallGrade;
+  label: string;
+  meaning: string;
+  primary?: boolean;
+}[] = [
+  { grade: 'again', label: 'Again', meaning: 'could not recall · today' },
+  { grade: 'hard', label: 'Hard', meaning: 'recalled with effort' },
+  { grade: 'good', label: 'Good', meaning: 'recalled normally', primary: true },
+  { grade: 'easy', label: 'Easy', meaning: 'instant recall' },
+];
 
 type FlashcardDeckScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'FlashcardDeck'>['navigation'];
@@ -17,7 +30,7 @@ type FlashcardDeckScreenProps = {
 };
 
 export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeckScreenProps) {
-  const { setFlashcardMastery, cardReviews, recordCardReview } = useProgress();
+  const { setFlashcardMastery, cardReviews, recordCardReviewGrade } = useProgress();
   const deckId: string | undefined = route?.params?.deckId;
   const reviewOnly = route?.params?.reviewOnly === true;
   const deck = deckId ? DECK_INDEX.find((item) => item.id === deckId) : undefined;
@@ -75,12 +88,13 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
   const reviewed = known + learning;
   const progress = total === 0 ? 0 : reviewed / total;
 
-  const handleMark = (knewIt: boolean) => {
+  const handleMark = (grade: RecallGrade) => {
     if (!card) return;
-    // Advance this card's spaced-repetition schedule (Study Coach).
-    recordCardReview(card.id, knewIt);
-    if (knewIt) setKnown((prev) => prev + 1);
-    else setLearning((prev) => prev + 1);
+    // Graded retrieval practice: the schedule reacts to how hard
+    // recall was (Again/Hard/Good/Easy), not just knew-it or not.
+    recordCardReviewGrade(card.id, grade);
+    if (grade === 'again') setLearning((prev) => prev + 1);
+    else setKnown((prev) => prev + 1);
     if (index + 1 >= total) {
       setDone(true);
     } else {
@@ -110,7 +124,7 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
               ? 'Cards you missed are due again today; the ones you knew return on their scheduled day. The Study Coach keeps the schedule for you.'
               : total === 0
                 ? 'This deck is empty.'
-                : `You knew ${known} of ${total} cards. Review the "still learning" cards again tomorrow for the best retention.`}
+                : `You recalled ${known} of ${total} cards. Cards graded Again are due again today; Hard, Good and Easy return on their scheduled day.`}
           </Text>
           <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRestart} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Study again</Text>
@@ -149,18 +163,35 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
       />
 
       <View style={styles.actions}>
-        <TouchableOpacity
-          style={[sharedStyles.outlineButton, styles.actionButton]}
-          onPress={() => handleMark(false)} accessibilityRole="button">
-          <Text style={sharedStyles.outlineButtonText}>Still learning</Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          style={[sharedStyles.primaryButton, styles.actionButton]}
-          onPress={() => handleMark(true)} accessibilityRole="button">
-          <Text style={sharedStyles.primaryButtonText}>I knew it</Text>
-        </TouchableOpacity>
+        {GRADE_BUTTONS.map((button) => (
+          <TouchableOpacity
+            key={button.grade}
+            style={[
+              button.primary ? sharedStyles.primaryButton : sharedStyles.outlineButton,
+              styles.actionButton,
+            ]}
+            onPress={() => handleMark(button.grade)}
+            accessibilityRole="button"
+            accessibilityLabel={`${button.label} — ${button.meaning}`}
+          >
+            <Text
+              style={
+                button.primary
+                  ? sharedStyles.primaryButtonText
+                  : sharedStyles.outlineButtonText
+              }
+            >
+              {button.label}
+            </Text>
+            <Text style={button.primary ? styles.gradeSubPrimary : styles.gradeSub}>
+              {button.meaning}
+            </Text>
+          </TouchableOpacity>
+        ))}
       </View>
-      <Text style={styles.hint}>Flip the card first, then mark how well you knew it.</Text>
+      <Text style={styles.hint}>
+        Flip the card first, then grade your recall honestly — the schedule adapts to each grade.
+      </Text>
     </ScreenShell>
   );
 }
@@ -180,11 +211,28 @@ const styles = StyleSheet.create({
   },
   actions: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
     gap: SPACING.sm,
     marginTop: SPACING.lg,
   },
   actionButton: {
-    flex: 1,
+    flexGrow: 1,
+    flexBasis: '47%',
+    minHeight: 52,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  gradeSub: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    marginTop: 2,
+    textAlign: 'center',
+  },
+  gradeSubPrimary: {
+    color: COLORS.onCyan,
+    fontSize: FONT_SIZE.xs,
+    marginTop: 2,
+    textAlign: 'center',
   },
   hint: {
     color: COLORS.muted,

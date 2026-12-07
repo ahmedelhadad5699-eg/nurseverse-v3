@@ -1,5 +1,16 @@
-import React, { useEffect } from 'react';
-import { Image, StyleSheet, Text, TextInput, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import {
+  AccessibilityInfo,
+  Animated,
+  Image,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import AppNavigator from './src/navigation/AppNavigator';
 import { ProgressProvider } from './src/state/ProgressContext';
 import { StoreProvider } from './src/state/StoreContext';
@@ -9,14 +20,23 @@ import { OwnerProvider } from './src/state/OwnerContext';
 import { COLORS } from './src/theme';
 import { parseVerifyHash } from './src/engine/certificate';
 import {
+  cleanAuthUrl,
+  hasAuthParams,
   parseAuthError,
   parseConfirmationLink,
   parseRecoveryLink,
-  hashWithoutAuth,
+  type AuthLinkError,
 } from './src/student/authLinks';
 import { sessionFromAccessToken } from './src/student/remote';
 import { loadValidStudentSession, saveStudentSession } from './src/student/account';
-import { finishOAuthReturn } from './src/backend/socialAuth';
+import {
+  clearRememberedOAuthProvider,
+  finishOAuthReturn,
+  PROVIDER_LABEL,
+  recalledOAuthProvider,
+  socialSignIn,
+  type SocialProvider,
+} from './src/backend/socialAuth';
 
 /**
  * A verification link must open the certificate on a cold load, with no account
@@ -33,9 +53,47 @@ const BOOT_CONFIRMATION = parseConfirmationLink(BOOT_HASH);
 /** A web OAuth return carries ?code=… on the app address. */
 const BOOT_URL: string =
   typeof window !== 'undefined' && window.location ? window.location.href : '';
+const BOOT_SEARCH: string =
+  typeof window !== 'undefined' && window.location ? window.location.search ?? '' : '';
 const BOOT_OAUTH_CODE = /[?&]code=/.test(BOOT_URL);
-/** An expired or already-used confirmation/recovery link must say so. */
-const BOOT_AUTH_ERROR = parseAuthError(BOOT_HASH);
+/**
+ * The provider the learner last tapped, remembered before the browser left
+ * for the provider page — the return URL itself never names it.
+ */
+const BOOT_PROVIDER: SocialProvider | null = recalledOAuthProvider();
+/**
+ * A failed auth return must say what it was. OAuth errors arrive in the
+ * query string (?error=…&error_code=…) and sometimes the fragment; email
+ * link errors arrive in the fragment. Both are read, and the wording
+ * matches the kind — a failed Google sign-in is not a dead email link.
+ */
+const BOOT_AUTH_ERROR: AuthLinkError | null = parseAuthError(
+  BOOT_HASH,
+  BOOT_SEARCH,
+  BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null,
+);
+/**
+ * Implicit-flow tokens with no email-link type: not adopted (see
+ * socialAuth.finishSession — PKCE only, anti session-fixation), but the
+ * learner is told and offered a retry instead of a silent landing.
+ */
+const BOOT_IMPLICIT_TOKENS =
+  !BOOT_AUTH_ERROR &&
+  !BOOT_RECOVERY &&
+  !BOOT_CONFIRMATION &&
+  /(?:^|[#?&])access_token=/.test(BOOT_URL);
+const BOOT_IMPLICIT_ERROR: AuthLinkError | null = BOOT_IMPLICIT_TOKENS
+  ? {
+      code: 'implicit_token_return_refused',
+      kind: 'oauth',
+      provider: BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null,
+      title: `${BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : 'Social'} sign-in didn't finish`,
+      message:
+        'Sign-in came back in an unexpected format and was not accepted, for your security. Tap the provider button again to retry in this same browser.',
+      messageAr: 'تسجيل الدخول رجع بصيغة غير متوقعة واترفض لأمانك. جرّب تاني من نفس المتصفح.',
+      detail: 'implicit_token_return_refused',
+    }
+  : null;
 /**
  * A shared lesson link looks like `?lesson=NV-L04-001`. Read it at boot, before
  * the first render, so the lesson opens on the way in rather than after a flash
@@ -65,22 +123,44 @@ const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown
  */
 function GatedNavigator() {
   const { loaded, profile, signedIn, createProfile } = useProfile();
+  // A failed auth return (OAuth or email link) is shown as what it is, with
+  // a working retry / way out — never a silent landing on Home or Welcome.
+  const [bootError, setBootError] = useState<AuthLinkError | null>(
+    BOOT_AUTH_ERROR ?? BOOT_IMPLICIT_ERROR,
+  );
+  const [forceWelcome, setForceWelcome] = useState(false);
+  const [retryBusy, setRetryBusy] = useState(false);
+  const entrance = useRef(new Animated.Value(0)).current;
 
-  // One-time tokens must not stay in the address bar / history or replay
-  // on reload. They were captured at boot above; erase them now.
+  useEffect(() => {
+    let cancelled = false;
+    void AccessibilityInfo.isReduceMotionEnabled().then((reduce) => {
+      if (cancelled) return;
+      if (reduce) {
+        entrance.setValue(1);
+        return;
+      }
+      Animated.timing(entrance, {
+        toValue: 1,
+        duration: 420,
+        useNativeDriver: true,
+      }).start();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [entrance]);
+
+  // One-time codes/tokens/errors must not stay in the address bar or
+  // history, or replay on reload. They were captured at boot above;
+  // erase every auth parameter now, keeping lesson/verify links intact.
   useEffect(() => {
     if (typeof window === 'undefined' || !window.location || !window.history) return;
-    if (BOOT_RECOVERY || BOOT_CONFIRMATION) {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    } else if (BOOT_OAUTH_CODE) {
-      const params = new URLSearchParams(window.location.search);
-      params.delete('code');
-      params.delete('state');
-      const query = params.toString();
+    if (hasAuthParams(BOOT_HASH, BOOT_SEARCH)) {
       window.history.replaceState(
         null,
         '',
-        window.location.pathname + (query ? `?${query}` : '') + window.location.hash,
+        cleanAuthUrl(window.location.pathname, BOOT_SEARCH, BOOT_HASH),
       );
     }
   }, []);
@@ -89,6 +169,7 @@ function GatedNavigator() {
   // carried back, so a confirmed learner actually syncs. Identity fields
   // come from the server, never from the URL. (The old flow re-signed-in
   // with a plaintext password stored in the profile; that storage is gone.)
+  // A failure here is surfaced on the retry screen, never swallowed.
   useEffect(() => {
     if (!loaded) return;
     let cancelled = false;
@@ -98,12 +179,43 @@ function GatedNavigator() {
           BOOT_CONFIRMATION.accessToken,
           BOOT_CONFIRMATION.refreshToken,
         );
-        if (!cancelled && session) await saveStudentSession(session);
+        if (cancelled) return;
+        if (session) {
+          await saveStudentSession(session);
+        } else {
+          setBootError({
+            code: 'confirmation_session_failed',
+            kind: 'email-link',
+            provider: null,
+            title: 'That link did not work',
+            message:
+              'Your email link was accepted but the session could not be loaded. Sign in with your email and password — your account is confirmed.',
+            messageAr: 'الرابط اتقبل بس الجلسة ماتحمّلتش. سجّل دخولك بالإيميل وكلمة السر.',
+            detail: 'confirmation_session_failed',
+          });
+        }
         return;
       }
-      if (BOOT_OAUTH_CODE) {
+      if (BOOT_OAUTH_CODE && !BOOT_AUTH_ERROR) {
         const identity = await finishOAuthReturn(BOOT_URL);
-        if (cancelled || !identity || 'error' in identity) return;
+        clearRememberedOAuthProvider();
+        if (cancelled) return;
+        if (!identity || 'error' in identity) {
+          const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : 'Social';
+          setBootError({
+            code: 'oauth_finish_failed',
+            kind: 'oauth',
+            provider: BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null,
+            title: `${who} sign-in didn't finish`,
+            message:
+              identity && 'error' in identity
+                ? identity.error
+                : 'Sign-in came back without completing. Tap the provider button again to retry.',
+            messageAr: 'تسجيل الدخول ماكملش. جرّب تاني من نفس المتصفح.',
+            detail: identity && 'error' in identity ? (identity.detail ?? null) : null,
+          });
+          return;
+        }
         if (identity.session) await saveStudentSession(identity.session);
         if (!profile) {
           createProfile({
@@ -116,6 +228,7 @@ function GatedNavigator() {
         }
         return;
       }
+      if (BOOT_AUTH_ERROR || BOOT_IMPLICIT_ERROR) clearRememberedOAuthProvider();
       // Renew a stored session that is about to expire, once per launch.
       await loadValidStudentSession();
     })();
@@ -125,35 +238,127 @@ function GatedNavigator() {
     // Boot links are captured once; profile is read for the OAuth branch.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loaded]);
+
+  const goToSignIn = () => {
+    if (typeof window !== 'undefined' && window.location && window.history) {
+      window.history.replaceState(
+        null,
+        '',
+        cleanAuthUrl(window.location.pathname, window.location.search, window.location.hash),
+      );
+    }
+    setBootError(null);
+    setForceWelcome(true);
+  };
+
+  const retryProvider = async () => {
+    if (!BOOT_PROVIDER || retryBusy) return;
+    setRetryBusy(true);
+    const result = await socialSignIn(BOOT_PROVIDER);
+    // On web a successful start navigates away to the provider; reaching
+    // here means it could not start (or native returned) — say so.
+    setRetryBusy(false);
+    if (!result.ok && result.reason !== 'cancelled') {
+      setBootError((prev) =>
+        prev ? { ...prev, message: result.message, detail: prev.detail } : prev,
+      );
+    }
+  };
+
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
   if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
-  // A failed link is shown as what it is, with a way out, instead of dropping the
-  // learner on Home as if nothing had happened.
-  if (BOOT_AUTH_ERROR) {
+  if (bootError) {
+    const canRetry = bootError.kind === 'oauth' && BOOT_PROVIDER !== null;
+    const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null;
     return (
-      <View style={styles.loading}>
-        <Image
-          source={require('./assets/brand/logo.png')}
-          style={{ width: 200, height: 150 }}
-          resizeMode="contain"
-          accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
-        <Text style={styles.bootTitle} accessibilityRole="header" accessibilityLiveRegion="assertive">That link did not work</Text>
-        <Text style={styles.bootBody}>{BOOT_AUTH_ERROR.message}</Text>
-        <Text
-          style={styles.bootAction}
-          accessibilityRole="button"
-          accessibilityLabel="Go to sign in"
-          onPress={() => {
-            if (typeof window !== 'undefined' && window.location) {
-              window.location.hash = hashWithoutAuth(BOOT_HASH);
-              window.location.reload();
-            }
-          }}
+      <ScrollView
+        style={styles.bootScroll}
+        contentContainerStyle={styles.bootScrollContent}
+        accessibilityLiveRegion="assertive"
+      >
+        <Animated.View
+          style={[
+            styles.bootCard,
+            {
+              opacity: entrance,
+              transform: [
+                { translateY: entrance.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) },
+              ],
+            },
+          ]}
         >
-          Go to sign in
-        </Text>
-      </View>
+          <Image
+            source={require('./assets/brand/logo.png')}
+            style={styles.bootLogo}
+            resizeMode="contain"
+            accessibilityLabel="NurseVerse V3"
+            accessibilityRole="image"
+          />
+          <View style={styles.bootIconDisc} accessible={false} importantForAccessibility="no-hide-descendants">
+            <Ionicons
+              name={bootError.kind === 'email-link' ? 'mail-unread-outline' : 'refresh-circle-outline'}
+              size={30}
+              color={COLORS.cyan}
+            />
+          </View>
+          <Text style={styles.bootTitle} accessibilityRole="header">
+            {bootError.title}
+          </Text>
+          <Text style={styles.bootBody}>{bootError.message}</Text>
+          <Text style={styles.bootBodyAr}>{bootError.messageAr}</Text>
+          {bootError.detail ? (
+            <Text style={styles.bootDetail} selectable>
+              Details: {bootError.detail}
+            </Text>
+          ) : null}
+          {canRetry && who ? (
+            <Pressable
+              onPress={retryProvider}
+              disabled={retryBusy}
+              accessibilityRole="button"
+              accessibilityLabel={`Try ${who} sign-in again`}
+              accessibilityState={{ disabled: retryBusy, busy: retryBusy }}
+              style={({ pressed }) => [
+                styles.bootPrimary,
+                pressed && styles.bootPressed,
+                retryBusy && styles.bootDisabled,
+              ]}
+            >
+              <Ionicons
+                name={BOOT_PROVIDER === 'google' ? 'logo-google' : 'logo-facebook'}
+                size={20}
+                color={COLORS.background}
+                accessible={false}
+                importantForAccessibility="no-hide-descendants"
+              />
+              <Text style={styles.bootPrimaryText}>
+                {retryBusy ? `Opening ${who}…` : `Try ${who} again`}
+              </Text>
+            </Pressable>
+          ) : null}
+          <Pressable
+            onPress={goToSignIn}
+            accessibilityRole="button"
+            accessibilityLabel="Go to sign in"
+            style={({ pressed }) => [
+              canRetry ? styles.bootSecondary : styles.bootPrimary,
+              pressed && styles.bootPressed,
+            ]}
+          >
+            <Text style={canRetry ? styles.bootSecondaryText : styles.bootPrimaryText}>
+              Go to sign in
+            </Text>
+            <Ionicons
+              name="arrow-forward"
+              size={18}
+              color={canRetry ? COLORS.cyan : COLORS.background}
+              accessible={false}
+              importantForAccessibility="no-hide-descendants"
+            />
+          </Pressable>
+        </Animated.View>
+      </ScrollView>
     );
   }
   if (BOOT_RECOVERY) {
@@ -172,7 +377,10 @@ function GatedNavigator() {
     );
   }
   return (
-    <AppNavigator initialRouteName={profile && signedIn ? 'Main' : 'Welcome'} initialLessonId={BOOT_LESSON} />
+    <AppNavigator
+      initialRouteName={!forceWelcome && profile && signedIn ? 'Main' : 'Welcome'}
+      initialLessonId={BOOT_LESSON}
+    />
   );
 }
 
@@ -209,27 +417,121 @@ const styles = StyleSheet.create({
     fontSize: 15,
     marginTop: 8,
   },
+  // Auth retry screen: fluid from a 320px phone to desktop — full width on
+  // small screens, a centred max-width card on tablet/desktop, scrollable
+  // so large text never clips. Identity tokens only (#04101F / #00E5FF).
+  bootScroll: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+  },
+  bootScrollContent: {
+    flexGrow: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 16,
+    paddingVertical: 24,
+  },
+  bootCard: {
+    width: '100%',
+    maxWidth: 560,
+    alignItems: 'center',
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: 24,
+    paddingHorizontal: 20,
+    paddingVertical: 24,
+  },
+  bootLogo: {
+    width: '72%',
+    maxWidth: 220,
+    aspectRatio: 4 / 3,
+  },
+  bootIconDisc: {
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    backgroundColor: COLORS.cyanDim,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 4,
+  },
   bootTitle: {
     color: COLORS.text,
-    fontSize: 20,
+    fontSize: 22,
     fontWeight: '800',
     textAlign: 'center',
-    paddingHorizontal: 24,
-    marginTop: 10,
+    marginTop: 14,
   },
   bootBody: {
     color: COLORS.muted,
-    fontSize: 14,
-    lineHeight: 21,
+    fontSize: 14.5,
+    lineHeight: 22,
     textAlign: 'center',
-    paddingHorizontal: 28,
     marginTop: 8,
   },
-  bootAction: {
+  bootBodyAr: {
+    color: COLORS.muted,
+    fontSize: 13.5,
+    lineHeight: 21,
+    textAlign: 'center',
+    writingDirection: 'rtl',
+    marginTop: 6,
+  },
+  bootDetail: {
+    color: COLORS.mutedDark,
+    fontSize: 11.5,
+    lineHeight: 16,
+    textAlign: 'center',
+    marginTop: 12,
+  },
+  bootPrimary: {
+    width: '100%',
+    minHeight: 54,
+    borderRadius: 999,
+    backgroundColor: COLORS.cyan,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    paddingHorizontal: 16,
+    marginTop: 20,
+  },
+  bootPrimaryText: {
+    color: COLORS.background,
+    fontSize: 15,
+    fontWeight: '800',
+    textAlign: 'center',
+    flexShrink: 1,
+  },
+  bootSecondary: {
+    width: '100%',
+    minHeight: 54,
+    borderRadius: 999,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    backgroundColor: COLORS.surface2,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    paddingHorizontal: 16,
+    marginTop: 12,
+  },
+  bootSecondaryText: {
     color: COLORS.cyan,
     fontSize: 15,
     fontWeight: '800',
-    marginTop: 20,
-    textDecorationLine: 'underline',
+    textAlign: 'center',
+    flexShrink: 1,
+  },
+  bootPressed: {
+    opacity: 0.82,
+    transform: [{ scale: 0.985 }],
+  },
+  bootDisabled: {
+    opacity: 0.55,
   },
 });

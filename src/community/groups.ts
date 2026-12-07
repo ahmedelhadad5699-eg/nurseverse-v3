@@ -38,6 +38,8 @@ export interface SpecialtyGroup {
   quizCount: number;
   /** Posts written on this device in this group. Real count, may be 0. */
   myPostCount: number;
+  /** All visible posts in this group (mine + synced). Real count, may be 0. */
+  totalPostCount: number;
   joined: boolean;
 }
 
@@ -61,8 +63,11 @@ export function deriveSpecialtyGroups(
   tracks: SpecialtyTrackLike[],
   userPosts: ForumPost[],
   joinedGroupIds: string[],
+  /** All visible posts, for the honest group-feed count. Defaults to userPosts. */
+  allVisiblePosts?: ForumPost[],
 ): SpecialtyGroup[] {
   const joined = new Set(joinedGroupIds);
+  const visible = allVisiblePosts ?? userPosts;
   return tracks.map((track) => {
     const id = groupIdForTrack(track.id);
     return {
@@ -75,6 +80,7 @@ export function deriveSpecialtyGroups(
       lessonCount: track.lessons.length,
       quizCount: track.quizSets.length,
       myPostCount: userPosts.filter((p) => p.tags.includes(id)).length,
+      totalPostCount: visible.filter((p) => p.tags.includes(id)).length,
       joined: joined.has(id),
     };
   });

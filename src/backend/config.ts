@@ -23,9 +23,23 @@ export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9
  * Facebook is enabled too (Meta app 1840267560348461, secret saved in
  * Supabase) but parked: the row shows "Coming soon" until the Meta app is Live.
  * Flip this to true then.
+ *
+ * Owner decision (Ahmed, 2026-12-07): keep the Facebook gate closed until
+ * the Meta app is Live. Verified the same day without credentials:
+ * GET /auth/v1/settings reports google:true and facebook:true, and both
+ * /auth/v1/authorize endpoints 302 to the provider — so the Supabase side
+ * is configured. But a Meta app in Development mode only lets its own
+ * admins/developers/testers sign in; the general public gets a Facebook
+ * "app not available" refusal. Enabling the button now would ship a
+ * control that fails for real learners, so it stays honestly gated.
+ * Setup checklist: docs/AUTH-PROVIDER-SETUP-AR.md.
  */
 export const SOCIAL_PROVIDERS_LIVE = true;
 export const FACEBOOK_LIVE = false;
+
+/** Why the Facebook row is gated, in words the learner can act on. */
+export const FACEBOOK_GATE_REASON =
+  'Facebook sign-in is waiting for Meta to approve the NurseVerse app for the public. Until then only the app team can use it, so it stays off here. Google and email sign-in work now.';
 
 /** Where the provider sends the user back on native. Declared in AndroidManifest.xml. */
 export const OAUTH_REDIRECT = 'nurseverse://oauth';

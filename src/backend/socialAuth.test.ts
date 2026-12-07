@@ -1,4 +1,14 @@
-import { socialSignIn } from './socialAuth';
+import { finishOAuthReturn, socialSignIn } from './socialAuth';
+
+const mockExchangeCodeForSession = jest.fn();
+jest.mock('./supabase', () => ({
+  getSupabase: () => ({
+    auth: {
+      exchangeCodeForSession: (...args: unknown[]) => mockExchangeCodeForSession(...args),
+      getUser: async () => ({ data: { user: null } }),
+    },
+  }),
+}));
 
 const REDIRECT = 'nurseverse://oauth';
 
@@ -76,5 +86,40 @@ describe('socialSignIn', () => {
       finish: async () => ({ name: 'x', email: null, session: null }),
     });
     expect(result).toEqual({ ok: false, reason: 'failed', message: 'Google: provider disabled' });
+  });
+});
+
+describe('finishOAuthReturn (web boot return)', () => {
+  beforeEach(() => mockExchangeCodeForSession.mockReset());
+
+  it('returns null only when the URL carries nothing OAuth-shaped', async () => {
+    await expect(finishOAuthReturn('nurseverse://oauth')).resolves.toBeNull();
+  });
+
+  it('surfaces a provider error instead of swallowing it', async () => {
+    const result = await finishOAuthReturn(
+      'nurseverse://oauth?error=invalid_request&error_code=bad_oauth_state&error_description=OAuth+state+parameter+is+invalid',
+    );
+    expect(result).toEqual({ error: 'OAuth state parameter is invalid' });
+  });
+
+  it('refuses implicit-flow tokens (PKCE only, anti session-fixation)', async () => {
+    const result = await finishOAuthReturn(
+      'nurseverse://oauth#access_token=at-1&refresh_token=rt-1',
+    );
+    expect(result).toMatchObject({ detail: 'implicit_token_return_refused' });
+    expect(mockExchangeCodeForSession).not.toHaveBeenCalled();
+  });
+
+  it('surfaces a code-exchange failure with a same-browser retry message', async () => {
+    mockExchangeCodeForSession.mockResolvedValue({
+      data: { session: null },
+      error: { message: 'invalid request: both auth code and code verifier should be non-empty' },
+    });
+    const result = await finishOAuthReturn('nurseverse://oauth?code=code-9');
+    expect(result).toMatchObject({
+      error: expect.stringMatching(/different browser/),
+      detail: expect.stringContaining('code verifier'),
+    });
   });
 });

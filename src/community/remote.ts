@@ -29,6 +29,7 @@ import { getSupabase } from '../backend/supabase';
 import type { ForumPost, ForumReply } from '../data/types';
 import { GROUP_TAG_PREFIX, groupIdForTrack } from './groups';
 import { isReportReason, validatePost, validateReply, type ReportReason } from './moderation';
+import { isReactionKind, type ReactionKind } from './social';
 
 export type CommunityFailureReason =
   /** No Supabase URL/key in this build. */
@@ -779,4 +780,90 @@ export function mergeRemoteFeed(
     else remotePosts.push(mapped);
   }
   return { userPosts, remotePosts };
+}
+
+/* ------------------------------------------------------------------ */
+/* Social layer readiness (reactions / follows / shares)               */
+/*                                                                     */
+/* Typed calls for the NEXT community schema (forum_reactions,       */
+/* forum_follows, forum_shares). Those tables do not exist yet, so   */
+/* every call fails honestly as 'backend-unavailable' today and      */
+/* ForumContext keeps the action in its local sync queue instead of  */
+/* claiming it synced. When Ahmed applies the schema, these calls    */
+/* start succeeding with no UI change. "Like" keeps using            */
+/* forum_likes above, which already exists in v5.4.                  */
+/* ------------------------------------------------------------------ */
+
+export async function setRemoteReaction(
+  postId: string,
+  kind: ReactionKind | null,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<{ postId: string; kind: ReactionKind | null }>> {
+  if (!isRemoteId(postId)) {
+    return fail('invalid', 'That post exists only on this device, so the reaction cannot sync yet.');
+  }
+  if (kind !== null && !isReactionKind(kind)) return fail('invalid', 'Unknown reaction.');
+  return guarded(deps, async (client, userId) => {
+    const query =
+      kind === null
+        ? client.from('forum_reactions').delete().eq('post_id', postId).eq('user_id', userId)
+        : client
+            .from('forum_reactions')
+            .upsert({ post_id: postId, user_id: userId, kind }, { onConflict: 'post_id,user_id' });
+    const { error } = await query;
+    if (error) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    return { ok: true, data: { postId, kind } };
+  });
+}
+
+export async function setRemoteFollow(
+  authorId: string,
+  follow: boolean,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<{ authorId: string; follow: boolean }>> {
+  if (!isRemoteId(authorId)) {
+    return fail(
+      'invalid',
+      'Following syncs only for signed-in members with a server profile; this follow stays on this device.',
+    );
+  }
+  return guarded(deps, async (client, userId) => {
+    if (authorId === userId) return fail('invalid', 'You cannot follow yourself.');
+    const query = follow
+      ? client.from('forum_follows').insert({ follower_id: userId, followed_id: authorId })
+      : client
+          .from('forum_follows')
+          .delete()
+          .eq('follower_id', userId)
+          .eq('followed_id', authorId);
+    const { error } = await query;
+    if (error && error.code !== UNIQUE_VIOLATION) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    return { ok: true, data: { authorId, follow } };
+  });
+}
+
+export async function shareRemotePost(
+  postId: string,
+  sharedPostId: string,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<{ postId: string; sharedPostId: string }>> {
+  if (!isRemoteId(postId) || !isRemoteId(sharedPostId)) {
+    return fail('invalid', 'That share exists only on this device until both posts sync.');
+  }
+  return guarded(deps, async (client, userId) => {
+    const { error } = await client
+      .from('forum_shares')
+      .insert({ post_id: postId, shared_post_id: sharedPostId, user_id: userId });
+    if (error && error.code !== UNIQUE_VIOLATION) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    return { ok: true, data: { postId, sharedPostId } };
+  });
 }

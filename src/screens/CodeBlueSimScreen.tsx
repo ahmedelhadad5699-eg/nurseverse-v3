@@ -49,6 +49,7 @@ import {
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { useProgressOptional } from '../state/ProgressContext';
+import DebriefReflection from '../simulation/DebriefReflection';
 import SepsisSimPanel from './SepsisSimScreen';
 import AnaphylaxisSimPanel from './AnaphylaxisSimScreen';
 
@@ -453,6 +454,13 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
               </Text>
             </View>
           ))}
+
+          <DebriefReflection
+            scenarioId="code-blue"
+            score={score.total}
+            maxScore={score.maxTotal}
+            outcome={score.outcome}
+          />
 
           <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">Study the real lessons</Text>
           <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>

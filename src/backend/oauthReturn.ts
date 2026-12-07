@@ -10,7 +10,7 @@ import { OAUTH_REDIRECT } from './config';
 export type OAuthReturn =
   | { kind: 'code'; code: string }
   | { kind: 'tokens'; accessToken: string; refreshToken: string }
-  | { kind: 'error'; message: string }
+  | { kind: 'error'; message: string; code: string }
   | { kind: 'none' };
 
 function pairs(input: string): Record<string, string> {
@@ -51,7 +51,9 @@ export function parseOAuthReturn(url: string, redirect: string = OAUTH_REDIRECT)
   const f = pairs(fragment);
 
   const errorText = q.error_description || f.error_description || q.error || f.error;
-  if (errorText) return { kind: 'error', message: errorText };
+  if (errorText) {
+    return { kind: 'error', message: errorText, code: q.error_code || f.error_code || q.error || f.error || '' };
+  }
 
   const code = q.code || f.code;
   if (code) return { kind: 'code', code };

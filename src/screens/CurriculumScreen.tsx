@@ -8,7 +8,16 @@
  * requirement is met — one easy quiz stays "developing" and says what is missing.
  */
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import { LESSON_INDEX } from '../data/catalog-index';
+import {
+  domainFacets,
+  lessonTotals,
+  levelFacets,
+  searchLessons,
+} from '../content/lessonSearch';
+import type { CurriculumDifficulty } from '../data/types';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
@@ -45,10 +54,58 @@ const STATE_COLOR: Record<CompetencyView['state'], string> = {
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
+const PAGE_SIZE = 40;
+const DIFFICULTIES: CurriculumDifficulty[] = ['beginner', 'intermediate', 'advanced'];
+
+function FilterChip({
+  label,
+  active,
+  onPress,
+}: {
+  label: string;
+  active: boolean;
+  onPress: () => void;
+}) {
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ selected: active }}
+      style={({ pressed }) => [styles.chip, active && styles.chipActive, pressed && styles.pressed]}
+    >
+      <Text style={[styles.chipText, active && styles.chipTextActive]}>{label}</Text>
+    </Pressable>
+  );
+}
+
 export default function CurriculumScreen({ navigation }: Props) {
   const [records, setRecords] = useState<EvidenceRecord[]>([]);
   const [loading, setLoading] = useState(true);
   const [open, setOpen] = useState<string | null>(null);
+  // Lesson finder: search + level / system / difficulty filters over the
+  // metadata index (751 openable = 718 curriculum + 33 legacy/specialty).
+  const [query, setQuery] = useState('');
+  const [level, setLevel] = useState<number | undefined>(undefined);
+  const [domainId, setDomainId] = useState<string | undefined>(undefined);
+  const [difficulty, setDifficulty] = useState<CurriculumDifficulty | undefined>(undefined);
+  const [shown, setShown] = useState(PAGE_SIZE);
+
+  const totals = useMemo(() => lessonTotals(LESSON_INDEX), []);
+  const levels = useMemo(() => levelFacets(LESSON_INDEX), []);
+  const domains = useMemo(() => domainFacets(LESSON_INDEX), []);
+  const results = useMemo(
+    () => searchLessons(LESSON_INDEX, { query, level, domainId, difficulty }),
+    [query, level, domainId, difficulty],
+  );
+  const filtersActive = query.trim().length > 0 || level !== undefined || domainId !== undefined || difficulty !== undefined;
+  const clearFilters = () => {
+    setQuery('');
+    setLevel(undefined);
+    setDomainId(undefined);
+    setDifficulty(undefined);
+    setShown(PAGE_SIZE);
+  };
 
   const refresh = useCallback(async () => {
     setLoading(true);
@@ -92,6 +149,7 @@ export default function CurriculumScreen({ navigation }: Props) {
   return (
     <ScreenShell title="Adaptive curriculum" showBack onBack={() => navigation?.goBack()}>
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
+      <View style={styles.column}>
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Where you are'}</Text>
           <Text style={styles.cardSub}>
@@ -99,12 +157,123 @@ export default function CurriculumScreen({ navigation }: Props) {
               ? 'Reading your evidence…'
               : `${counts.strong ?? 0} strong · ${counts.competent ?? 0} competent · ${counts.developing ?? 0} developing · ${counts['not-started'] ?? 0} with no evidence. ${records.length} recorded result${records.length === 1 ? '' : 's'} in total.`}
           </Text>
+          <Text style={styles.cardSubAr}>{'تقدمك مبني على نتائج حقيقية مسجلة — لا على مجرد فتح الدروس.'}</Text>
           <Text style={styles.note}>
             {'Competent is not a feeling: it needs enough separate results, from more than one kind of activity, at the required score, recent enough to still count. Nothing here is based on opening a lesson.'}
           </Text>
-          <Pressable onPress={() => void refresh()} style={styles.button} accessibilityRole="button">
-            <Text style={styles.buttonText}>{'Refresh'}</Text>
+          <Pressable onPress={() => void refresh()} disabled={loading} style={({ pressed }) => [styles.button, pressed && styles.pressed, loading && styles.buttonDisabled]} accessibilityRole="button" accessibilityLabel="Refresh evidence" accessibilityState={{ disabled: loading, busy: loading }}>
+            <Text style={styles.buttonText}>{loading ? 'Refreshing…' : 'Refresh'}</Text>
           </Pressable>
+        </Glass>
+
+        <Glass style={styles.card}>
+          <Text style={styles.cardTitle}>{'Find a lesson'}</Text>
+          <Text style={styles.cardSubAr}>{'ابحث عن درس بالموضوع أو النظام أو المستوى'}</Text>
+          <Text style={styles.note}>
+            {`${totals.total} openable lessons: ${totals.curriculum} curriculum across 18 levels + ${totals.legacy} legacy/specialty. Search English or Arabic.`}
+          </Text>
+          <View style={styles.searchRow}>
+            <Ionicons name="search" size={18} color={COLORS.cyan} />
+            <TextInput
+              value={query}
+              onChangeText={(text) => { setQuery(text); setShown(PAGE_SIZE); }}
+              placeholder="Search topic, system, keyword…"
+              placeholderTextColor={COLORS.mutedDark}
+              style={styles.searchInput}
+              accessibilityLabel="Search lessons by topic or keyword"
+              returnKeyType="search"
+              autoCorrect={false}
+            />
+            {query.length > 0 ? (
+              <Pressable onPress={() => setQuery('')} accessibilityRole="button" accessibilityLabel="Clear search" style={({ pressed }) => [styles.clearSearch, pressed && styles.pressed]}>
+                <Ionicons name="close-circle" size={20} color={COLORS.muted} />
+              </Pressable>
+            ) : null}
+          </View>
+
+          <Text style={styles.filterLabel}>{'Level'}</Text>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRow}>
+            <FilterChip label="All levels" active={level === undefined} onPress={() => { setLevel(undefined); setShown(PAGE_SIZE); }} />
+            {levels.map((facet) => (
+              <FilterChip
+                key={facet.level}
+                label={`L${facet.level} · ${facet.count}`}
+                active={level === facet.level}
+                onPress={() => { setLevel(level === facet.level ? undefined : facet.level); setShown(PAGE_SIZE); }}
+              />
+            ))}
+          </ScrollView>
+          {level !== undefined ? (
+            <Text style={styles.note}>{levels.find((facet) => facet.level === level)?.levelName}</Text>
+          ) : null}
+
+          <Text style={styles.filterLabel}>{'System / domain'}</Text>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRow}>
+            <FilterChip label="All systems" active={domainId === undefined} onPress={() => { setDomainId(undefined); setShown(PAGE_SIZE); }} />
+            {domains.map((facet) => (
+              <FilterChip
+                key={facet.id}
+                label={`${facet.name} · ${facet.count}`}
+                active={domainId === facet.id}
+                onPress={() => { setDomainId(domainId === facet.id ? undefined : facet.id); setShown(PAGE_SIZE); }}
+              />
+            ))}
+          </ScrollView>
+
+          <Text style={styles.filterLabel}>{'Difficulty'}</Text>
+          <View style={styles.chipRowWrap}>
+            <FilterChip label="Any difficulty" active={difficulty === undefined} onPress={() => { setDifficulty(undefined); setShown(PAGE_SIZE); }} />
+            {DIFFICULTIES.map((value) => (
+              <FilterChip
+                key={value}
+                label={value}
+                active={difficulty === value}
+                onPress={() => { setDifficulty(difficulty === value ? undefined : value); setShown(PAGE_SIZE); }}
+              />
+            ))}
+          </View>
+
+          <View style={styles.resultsHeader}>
+            <Text style={styles.note} accessibilityLiveRegion="polite">
+              {results.length === 0
+                ? 'No lessons match. Try a shorter word or clear a filter.'
+                : `${results.length} lesson${results.length === 1 ? '' : 's'} found${results.length > shown ? ` — showing first ${shown}` : ''}`}
+            </Text>
+            {filtersActive ? (
+              <Pressable onPress={clearFilters} accessibilityRole="button" accessibilityLabel="Clear all lesson filters" style={({ pressed }) => [styles.clearFilters, pressed && styles.pressed]}>
+                <Text style={styles.clearFiltersText}>{'Clear filters'}</Text>
+              </Pressable>
+            ) : null}
+          </View>
+
+          {results.slice(0, shown).map((lesson) => (
+            <Pressable
+              key={lesson.id}
+              onPress={() => navigation?.navigate('LessonDetail', { lessonId: lesson.id })}
+              accessibilityRole="button"
+              accessibilityLabel={`Open lesson ${lesson.title}, level ${lesson.level}, ${lesson.durationMin} minutes`}
+              style={({ pressed }) => [styles.lessonRow, pressed && styles.pressed]}
+            >
+              <View style={styles.lessonText}>
+                <Text style={styles.rowTitle}>{lesson.title}</Text>
+                <Text style={styles.note}>
+                  {`Level ${lesson.level} · ${lesson.unit} · ${lesson.durationMin} min · ${lesson.sectionCount} sections${lesson.difficulty ? ` · ${lesson.difficulty}` : ' · legacy/specialty'}`}
+                </Text>
+                {lesson.subtitleAr ? <Text style={styles.lessonAr}>{lesson.subtitleAr}</Text> : null}
+              </View>
+              <Ionicons name="chevron-forward" size={18} color={COLORS.cyan} />
+            </Pressable>
+          ))}
+          {results.length > shown ? (
+            <Pressable
+              onPress={() => setShown((value) => value + PAGE_SIZE)}
+              accessibilityRole="button"
+              accessibilityLabel={`Show more lessons, ${results.length - shown} remaining`}
+              style={({ pressed }) => [styles.button, pressed && styles.pressed]}
+            >
+              <Text style={styles.buttonText}>{`Show more (${results.length - shown} remaining)`}</Text>
+            </Pressable>
+          ) : null}
         </Glass>
 
         {recommendations.length > 0 ? (
@@ -115,7 +284,7 @@ export default function CurriculumScreen({ navigation }: Props) {
                 <Text style={styles.rowTitle}>{`${recommendation.title} — ${STATE_LABEL[recommendation.state]}`}</Text>
                 <Text style={styles.note}>{recommendation.reason}</Text>
                 {recommendation.steps.map((step) => (
-                  <Pressable key={`${recommendation.competencyId}-${step.kind}-${step.id}`} onPress={() => openStep(step.kind, step.id)} style={styles.step} accessibilityRole="button">
+                  <Pressable key={`${recommendation.competencyId}-${step.kind}-${step.id}`} onPress={() => openStep(step.kind, step.id)} style={({ pressed }) => [styles.step, pressed && styles.stepPressed]} accessibilityRole="button" accessibilityLabel={`${step.action}: ${step.label}`}>
                     <Text style={styles.stepKind}>{step.action}</Text>
                     <Text style={styles.stepLabel}>{step.label}</Text>
                   </Pressable>
@@ -154,7 +323,7 @@ export default function CurriculumScreen({ navigation }: Props) {
             views.map((view) => {
               const explained = open === view.competencyId ? explainCompetency(records, view.competencyId, now) : null;
               return (
-                <Pressable key={view.competencyId} onPress={() => setOpen(open === view.competencyId ? null : view.competencyId)} style={styles.row} accessibilityRole="button">
+                <Pressable key={view.competencyId} onPress={() => setOpen(open === view.competencyId ? null : view.competencyId)} style={({ pressed }) => [styles.row, pressed && styles.pressed]} accessibilityRole="button" accessibilityLabel={`${view.title}, ${STATE_LABEL[view.state]}, score ${view.score}%`} accessibilityState={{ expanded: open === view.competencyId }}>
                   <Text style={styles.rowTitle}>{view.title}</Text>
                   <Text style={{ color: STATE_COLOR[view.state], fontSize: FONT_SIZE.xs, fontWeight: '700' }}>
                     {`${STATE_LABEL[view.state]} · ${view.score}% · confidence ${view.confidence}% · ${view.evidenceCount} result${view.evidenceCount === 1 ? '' : 's'} · ${view.trend}`}
@@ -177,36 +346,92 @@ export default function CurriculumScreen({ navigation }: Props) {
             })
           )}
         </Glass>
+      </View>
       </ScrollView>
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
-  scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
-  card: { padding: SPACING.lg, gap: 8 },
-  cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
-  cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
-  note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
-  row: { gap: 3, paddingVertical: 6 },
+  scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl },
+  // Centered reading column: full-bleed on phone, capped on tablet/desktop.
+  column: { width: '100%', maxWidth: 960, alignSelf: 'center', gap: SPACING.md },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
+  cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.lg, fontWeight: '800', letterSpacing: 0.2 },
+  cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 },
+  cardSubAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, textAlign: 'right' },
+  note: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
+  warn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 19 },
+  row: { gap: 3, minHeight: 44, justifyContent: 'center', paddingVertical: SPACING.sm, borderTopWidth: 1, borderTopColor: COLORS.borderSoft },
+  pressed: { opacity: 0.82 },
+  stepPressed: { opacity: 0.85, borderColor: COLORS.cyan },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   block: { gap: 4, paddingVertical: 6 },
   step: {
-    paddingVertical: 8,
-    paddingHorizontal: SPACING.sm,
+    minHeight: 44,
+    justifyContent: 'center',
+    paddingVertical: SPACING.sm,
+    paddingHorizontal: SPACING.md,
     borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
     backgroundColor: COLORS.glass1,
   },
   stepKind: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   button: {
     alignSelf: 'flex-start',
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.cyan,
-    borderRadius: RADIUS.sm,
-    paddingHorizontal: SPACING.md,
-    paddingVertical: 8,
+    borderRadius: RADIUS.pill,
+    paddingHorizontal: SPACING.lg,
+    paddingVertical: SPACING.sm,
+    backgroundColor: COLORS.cyanDim,
   },
+  buttonDisabled: { opacity: 0.55 },
   buttonText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  searchRow: {
+    minHeight: 52,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingHorizontal: SPACING.md,
+    borderRadius: RADIUS.lg,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    backgroundColor: COLORS.glass1,
+  },
+  searchInput: { flex: 1, color: COLORS.text, fontSize: FONT_SIZE.md, paddingVertical: SPACING.sm },
+  clearSearch: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
+  filterLabel: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.5, marginTop: SPACING.xs },
+  chipRow: { gap: SPACING.sm, paddingVertical: 2 },
+  chipRowWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
+  chip: {
+    minHeight: 40,
+    justifyContent: 'center',
+    paddingHorizontal: SPACING.md,
+    borderRadius: RADIUS.pill,
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
+    backgroundColor: COLORS.glass2,
+  },
+  chipActive: { backgroundColor: COLORS.cyan, borderColor: COLORS.cyan },
+  chipText: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  chipTextActive: { color: COLORS.onCyan, fontWeight: '800' },
+  resultsHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: SPACING.sm },
+  clearFilters: { minHeight: 44, justifyContent: 'center', paddingHorizontal: SPACING.sm },
+  clearFiltersText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  lessonRow: {
+    minHeight: 56,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingVertical: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
+  },
+  lessonText: { flex: 1, gap: 2 },
+  lessonAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, textAlign: 'right' },
 });

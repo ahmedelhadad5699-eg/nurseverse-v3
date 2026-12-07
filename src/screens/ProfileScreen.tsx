@@ -268,7 +268,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
     >
       <View style={styles.headerRow}>
         <Text style={styles.headerTitle} accessibilityRole="header">Profile</Text>
-        <TouchableOpacity
+        <TouchableOpacity activeOpacity={0.85}
           style={styles.editButton}
           onPress={() => (editing ? setEditing(false) : startEditing())} accessibilityRole="button">
           <Text style={styles.editButtonText}>{editing ? 'Cancel' : '✎ Edit Profile'}</Text>
@@ -347,7 +347,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
           <TextInput style={sharedStyles.input} value={editStudentId} onChangeText={setEditStudentId} placeholder="Student ID (optional)" placeholderTextColor={COLORS.mutedDark} autoCapitalize="none" autoCorrect={false} accessibilityLabel="Student ID (optional)" />
           <Text style={styles.label}>Graduation Year</Text>
           <TextInput style={sharedStyles.input} value={editGradYear} onChangeText={setEditGradYear} placeholder="e.g. 2029 (optional)" placeholderTextColor={COLORS.mutedDark} keyboardType="number-pad" accessibilityLabel="e.g. 2029 (optional)" />
-          <TouchableOpacity style={[sharedStyles.primaryButton, styles.saveButton]} onPress={saveEditing} accessibilityRole="button">
+          <TouchableOpacity activeOpacity={0.85} style={[sharedStyles.primaryButton, styles.saveButton]} onPress={saveEditing} accessibilityRole="button">
             <Text style={sharedStyles.primaryButtonText}>Save Changes</Text>
           </TouchableOpacity>
         </Card>
@@ -455,7 +455,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
 
           {/* Sign out / delete */}
           <Card style={styles.dangerCard}>
-            <TouchableOpacity
+            <TouchableOpacity activeOpacity={0.85}
               style={sharedStyles.outlineButton}
               onPress={() => {
                 signOut();
@@ -474,7 +474,7 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
                   the device and in your server account, but the profile details here are gone.
                   This does not delete the server account.
                 </Text>
-                <TouchableOpacity
+                <TouchableOpacity activeOpacity={0.85}
                   style={[sharedStyles.primaryButton, styles.deleteButton]}
                   onPress={() => {
                     clearProfile();
@@ -484,12 +484,12 @@ export function ProfileDetail({ navigation }: ProfileScreenProps) {
                   }} accessibilityRole="button">
                   <Text style={styles.deleteButtonText}>Yes, delete my device profile</Text>
                 </TouchableOpacity>
-                <TouchableOpacity style={styles.cancelButton} onPress={() => setConfirmDelete(false)} accessibilityRole="button">
+                <TouchableOpacity activeOpacity={0.85} style={styles.cancelButton} onPress={() => setConfirmDelete(false)} accessibilityRole="button">
                   <Text style={styles.cancelButtonText}>Cancel</Text>
                 </TouchableOpacity>
               </>
             ) : (
-              <TouchableOpacity style={styles.deleteLink} onPress={() => setConfirmDelete(true)} accessibilityRole="button">
+              <TouchableOpacity activeOpacity={0.85} style={styles.deleteLink} onPress={() => setConfirmDelete(true)} accessibilityRole="button">
                 <Text style={styles.deleteLinkText}>Delete my device profile</Text>
               </TouchableOpacity>
             )}
@@ -505,6 +505,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: SPACING.lg,
     paddingTop: SPACING.xl,
     paddingBottom: SPACING.xxxl,
+    width: '100%',
+    maxWidth: 960,
+    alignSelf: 'center',
   },
   headerRow: {
     flexDirection: 'row',
@@ -519,15 +522,19 @@ const styles = StyleSheet.create({
   headerSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
+    lineHeight: 19,
     marginTop: SPACING.xs,
     marginBottom: SPACING.md,
   },
   editButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.cyan,
     borderRadius: 999,
     paddingHorizontal: SPACING.md,
     paddingVertical: SPACING.sm,
+    backgroundColor: COLORS.cyanDim,
   },
   editButtonText: {
     color: COLORS.cyan,
@@ -539,6 +546,9 @@ const styles = StyleSheet.create({
   },
   identityRow: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    rowGap: SPACING.sm,
   },
   avatar: {
     width: 72,
@@ -558,6 +568,7 @@ const styles = StyleSheet.create({
   },
   identityText: {
     flex: 1,
+    minWidth: 160,
   },
   name: {
     color: COLORS.text,
@@ -915,7 +926,7 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   if (detail) {
     return (
       <View style={{ flex: 1, backgroundColor: COLORS.background }}>
-        <TouchableOpacity onPress={() => setDetail(false)} accessibilityLabel="Back to Profile" style={{ padding: SPACING.md }} accessibilityRole="button">
+        <TouchableOpacity activeOpacity={0.85} onPress={() => setDetail(false)} accessibilityLabel="Back to Profile" style={{ padding: SPACING.md }} accessibilityRole="button">
           <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md }}>‹ Profile</Text>
         </TouchableOpacity>
         <ProfileDetail navigation={navigation} />
@@ -956,11 +967,11 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   ];
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28 }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
+      <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 28, width: '100%', maxWidth: 960, alignSelf: 'center' }} showsVerticalScrollIndicator={false} style={{ flex: 1 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 14 }}>
-          <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={PHB}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
+          <Pressable onPress={() => setMenuOpen(true)} accessibilityRole="button" accessibilityLabel="Open menu" style={({ pressed }) => [PHB, pressed && { opacity: 0.8, borderColor: COLORS.cyan }]}><Ionicons name="menu" size={22} color={UI.text} /></Pressable>
           <Text style={{ color: UI.text, fontSize: 22, fontWeight: '800', flex: 1 }}>Profile</Text>
-          <Pressable onPress={() => setDetail(true)} accessibilityRole="button" accessibilityLabel="Edit Profile" style={PHB}><Ionicons name="create-outline" size={20} color={UI.text} /></Pressable>
+          <Pressable onPress={() => setDetail(true)} accessibilityRole="button" accessibilityLabel="Edit Profile" style={({ pressed }) => [PHB, pressed && { opacity: 0.8, borderColor: COLORS.cyan }]}><Ionicons name="create-outline" size={20} color={UI.text} /></Pressable>
         </View>
         <Hero style={{ paddingVertical: 18 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>

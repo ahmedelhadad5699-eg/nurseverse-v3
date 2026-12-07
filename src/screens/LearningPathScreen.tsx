@@ -5,7 +5,7 @@ import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
 import SideDrawer from '../components/SideDrawer';
 import { Screen, Glass, Pill, UI } from '../ui/kit2';
-import { Mascot } from '../ui/kit2';
+import { BrandMark } from '../ui/kit2';
 import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
 import { CLINICAL_CASES } from '../data/clinicalCases';
 import { CURRICULUM_LEVELS, curriculumLessonsByLevel } from '../data/curriculum';
@@ -132,7 +132,7 @@ function Inner({ navigation }: { navigation?: AppNavigation }) {
               <Text style={{ color: UI.text, fontSize: 21, fontWeight: '800', marginTop: 4 }}>{shown.title}</Text>
               <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 6 }}>{`${shown.done} of ${shown.total} complete · ${shown.pct}%`}</Text>
             </View>
-            <Mascot size={64} />
+            <BrandMark size={64} />
           </View>
           <View style={{ height: 8, borderRadius: 4, backgroundColor: COLORS.glass3, marginTop: 12, overflow: 'hidden' }}>
             <View style={{ width: `${shown.pct}%`, height: '100%', backgroundColor: UI.cyan, borderRadius: 4 }} />

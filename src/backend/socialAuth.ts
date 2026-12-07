@@ -20,6 +20,59 @@ export const PROVIDER_LABEL: Record<SocialProvider, string> = {
   facebook: 'Facebook',
 };
 
+/**
+ * The OAuth return URL never names the provider, so remember which button
+ * the learner tapped before the browser leaves for the provider page.
+ * That is what lets a failed return say "Google sign-in didn't finish"
+ * instead of blaming an email link. Web-only storage, short-lived, and
+ * cleared as soon as the return is handled.
+ */
+const PROVIDER_MEMORY_KEY = 'nurseverse.oauth-provider';
+const PROVIDER_MEMORY_TTL_MS = 30 * 60 * 1000;
+
+export function rememberOAuthProvider(provider: SocialProvider): void {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      window.localStorage.setItem(
+        PROVIDER_MEMORY_KEY,
+        JSON.stringify({ provider, at: Date.now() }),
+      );
+    }
+  } catch {
+    // Storage may be unavailable (private mode); the return just loses its label.
+  }
+}
+
+export function recalledOAuthProvider(): SocialProvider | null {
+  try {
+    if (typeof window === 'undefined' || !window.localStorage) return null;
+    const raw = window.localStorage.getItem(PROVIDER_MEMORY_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as { provider?: unknown; at?: unknown };
+    if (parsed.provider !== 'google' && parsed.provider !== 'facebook') return null;
+    if (typeof parsed.at !== 'number' || Date.now() - parsed.at > PROVIDER_MEMORY_TTL_MS) return null;
+    return parsed.provider;
+  } catch {
+    return null;
+  }
+}
+
+export function clearRememberedOAuthProvider(): void {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      window.localStorage.removeItem(PROVIDER_MEMORY_KEY);
+    }
+  } catch {
+    // Nothing to clear if storage is unavailable.
+  }
+}
+
+/** A failed OAuth finish, with enough detail to show and to diagnose. */
+export interface OAuthFinishError {
+  error: string;
+  detail?: string;
+}
+
 export interface SocialIdentity {
   name: string;
   email: string | null;
@@ -31,7 +84,7 @@ interface Deps {
   authorizeUrl: (provider: SocialProvider) => Promise<{ url?: string; error?: string }>;
   openUrl: (url: string) => Promise<unknown>;
   waitForReturn: () => Promise<string | null>;
-  finish: (url: string) => Promise<SocialIdentity | { error: string }>;
+  finish: (url: string) => Promise<SocialIdentity | OAuthFinishError>;
 }
 
 /**
@@ -85,6 +138,9 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
     };
   }
 
+  // Remember the provider before the browser leaves: the return URL does
+  // not name it, and a failed return must be labelled with the right one.
+  rememberOAuthProvider(provider);
   try {
     await d.openUrl(auth.url);
   } catch {
@@ -130,20 +186,45 @@ export function waitForRedirect(timeoutMs = 5 * 60 * 1000): Promise<string | nul
 }
 
 /** Turn the returned URL into a real session and read the identity from it. */
-async function finishSession(url: string): Promise<SocialIdentity | { error: string }> {
+async function finishSession(url: string): Promise<SocialIdentity | OAuthFinishError> {
+  const parsed = parseOAuthReturn(url, webAppRedirectUrl() ?? OAUTH_REDIRECT);
+  // PKCE code only. Implicit-flow tokens in a URL are refused, deliberately:
+  // this client started a PKCE flow (flowType: 'pkce'), so a token-bearing
+  // return is not bound to the code verifier stored on this device.
+  // Adopting it would let anyone who can put a token in the address bar
+  // (a crafted link) sign the learner in as another account — session
+  // fixation. The safe recovery is a fresh PKCE attempt from sign-in.
+  // (Email confirmation/recovery tokens are a different, typed flow and
+  // are handled in App.tsx via parseConfirmationLink/parseRecoveryLink.)
+  if (parsed.kind === 'tokens') {
+    return {
+      error:
+        'Sign-in came back in an unexpected format and was not accepted, for your security. Tap the provider button again to retry.',
+      detail: 'implicit_token_return_refused',
+    };
+  }
+  if (parsed.kind === 'error') return { error: parsed.message };
+  if (parsed.kind !== 'code') {
+    return { error: 'No sign-in code came back. Tap the provider button again to retry.' };
+  }
+
   const supabase = getSupabase();
   if (!supabase) return { error: 'Backend not configured' };
 
-  const parsed = parseOAuthReturn(url, webAppRedirectUrl() ?? OAUTH_REDIRECT);
-  // PKCE code only. Implicit-flow tokens in a URL fragment are refused:
-  // accepting them would bypass the code verifier this client set up.
-  if (parsed.kind !== 'code') {
-    return { error: 'No sign-in code came back.' };
-  }
   const { data: exchanged, error } = await supabase.auth.exchangeCodeForSession(parsed.code);
-  const errorMessage = error?.message ?? null;
-
-  if (errorMessage) return { error: errorMessage };
+  if (error) {
+    // Never swallow this: the common causes are a code verifier that is not
+    // on this device (sign-in started in another browser/app, storage
+    // cleared) or a code that expired/was already exchanged on a reload.
+    const raw = error.message ?? 'code exchange failed';
+    const verifierGone = /code verifier|invalid grant|expired|already.*used|not found/i.test(raw);
+    return {
+      error: verifierGone
+        ? 'That sign-in attempt expired, or it was started in a different browser. Tap the provider button again and finish in this same browser.'
+        : 'Sign-in could not be completed. Tap the provider button again to retry.',
+      detail: raw.slice(0, 180),
+    };
+  }
 
   const { data } = await supabase.auth.getUser();
   const user = data?.user;
@@ -174,10 +255,14 @@ async function finishSession(url: string): Promise<SocialIdentity | { error: str
 
 /**
  * Finish an OAuth return that reloaded the web app (`?code=…` on the app
- * address). Called once at boot; returns null when the URL carries no
- * code. The caller strips the code from the address bar.
+ * address). Called once at boot; returns null only when the URL carries
+ * nothing OAuth-shaped. Errors and refused implicit tokens are returned
+ * as `{ error }` so the caller can show them — never silently ignored.
+ * The caller strips the auth parameters from the address bar.
  */
-export async function finishOAuthReturn(url: string): Promise<SocialIdentity | { error: string } | null> {
+export async function finishOAuthReturn(
+  url: string,
+): Promise<SocialIdentity | OAuthFinishError | null> {
   const parsed = parseOAuthReturn(url, webAppRedirectUrl() ?? OAUTH_REDIRECT);
   if (parsed.kind === 'none') return null;
   if (parsed.kind === 'error') return { error: parsed.message };

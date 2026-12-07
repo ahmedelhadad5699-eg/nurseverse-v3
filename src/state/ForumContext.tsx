@@ -19,6 +19,15 @@
  * Moderation validation (empty / over-limit / profanity / link spam)
  * runs here before anything is stored, via
  * src/community/moderation.ts.
+ *
+ * Facebook-like social layer (owner directive): reactions beyond
+ * like, threaded replies, in-app shares, saved posts, following
+ * identifiable authors, attached images, forum notifications, a
+ * local moderation queue and a typed sync queue live here too, all
+ * local-first and persisted. Pure logic is in
+ * src/community/social.ts; actions the v5.4 schema cannot store yet
+ * (non-like reactions, follows, shares, images, reply parents) are
+ * queued honestly instead of claimed as synced.
  * Follows the ProgressContext pattern (try/catch, load-then-save
  * with a hasLoadedRef guard).
  */
@@ -57,10 +66,33 @@ import {
   mergeRemoteFeed,
   remoteReplyToForumReply,
   reportRemotePost,
+  setRemoteFollow,
   setRemotePostHidden,
+  setRemoteReaction,
+  shareRemotePost,
   unlikeRemotePost,
   type CommunityResult,
 } from '../community/remote';
+import {
+  buildShareBody,
+  dequeueSync,
+  enqueueSync,
+  isForumNotification,
+  isReactionKind,
+  isSyncQueueItem,
+  makeNotification,
+  mergeNotifications,
+  nextReaction,
+  reactionTotal,
+  toggleInList,
+  unreadNotificationCount,
+  validateImageUri,
+  type ForumNotification,
+  type ModerationStatus,
+  type PostExtras,
+  type ReactionKind,
+  type SyncQueueItem,
+} from '../community/social';
 
 /**
  * Honest sync state for copy: 'synced' only after a real server
@@ -80,6 +112,7 @@ export function createPostData(
   body: string,
   author = 'You',
   groupId?: string,
+  topicTags: string[] = [],
 ): ForumPost {
   const validation = validatePost(title ?? '', body ?? '');
   if (!validation.ok) {
@@ -94,8 +127,12 @@ export function createPostData(
     body: body.trim(),
     likes: 0,
     comments: 0,
-    // A specialty group id (specialty:<trackId>) is the post's group.
-    tags: groupId ? [groupId] : [],
+    // A specialty group id (specialty:<trackId>) is the post's group;
+    // topic tags (hashtags the author typed) follow it.
+    tags: [
+      ...(groupId ? [groupId] : []),
+      ...topicTags.map((t) => t.trim().replace(/^#/, '')).filter(Boolean).slice(0, 5),
+    ],
   };
 }
 
@@ -153,8 +190,54 @@ export interface ForumContextValue {
   hiddenPostIds: string[];
   /** Reports recorded on this device; also sent to moderators when signed in and the backend is on. */
   reports: PostReport[];
-  createPost: (title: string, body: string, author?: string, groupId?: string) => ForumPost;
-  addReply: (postId: string, body: string, author?: string) => ForumReply | null;
+  createPost: (
+    title: string,
+    body: string,
+    author?: string,
+    groupId?: string,
+    options?: { imageUri?: string; imageAlt?: string; topicTags?: string[]; notify?: boolean },
+  ) => ForumPost;
+  addReply: (
+    postId: string,
+    body: string,
+    author?: string,
+    parentReplyId?: string,
+  ) => ForumReply | null;
+  /** Parent reply id per reply id (threaded comments). */
+  replyParents: Record<string, string>;
+  /** My reaction per post id (one reaction per post, Facebook-style). */
+  myReactions: Record<string, ReactionKind>;
+  toggleReaction: (postId: string, kind: ReactionKind) => void;
+  myReactionFor: (postId: string) => ReactionKind | undefined;
+  reactionTotalFor: (post: ForumPost) => number;
+  /** Image/share provenance per post id. */
+  postExtras: Record<string, PostExtras>;
+  extrasFor: (postId: string) => PostExtras | undefined;
+  /** In-app repost/share of a post, with an optional comment. */
+  sharePost: (original: ForumPost, author?: string, comment?: string) => ForumPost | null;
+  /** Shares I recorded per original post id (real local count). */
+  shareCounts: Record<string, number>;
+  shareCountFor: (postId: string) => number;
+  savedPostIds: string[];
+  toggleSavePost: (postId: string) => void;
+  isSaved: (postId: string) => boolean;
+  /** Author keys (see social.authorKeyFor) the learner follows. */
+  followedAuthorKeys: string[];
+  toggleFollowAuthor: (authorKey: string, authorName?: string) => void;
+  isFollowingAuthor: (authorKey: string | null) => boolean;
+  /** Forum activity notifications recorded on this device. */
+  notifications: ForumNotification[];
+  unreadNotifications: number;
+  markNotificationRead: (id: string) => void;
+  markAllNotificationsRead: () => void;
+  clearNotifications: () => void;
+  /** Local moderation-queue status per reported post id. */
+  moderationStatus: Record<string, ModerationStatus>;
+  setModerationStatus: (postId: string, status: ModerationStatus) => void;
+  /** Dismiss a report: removes it and unhides the post. */
+  dismissReport: (postId: string) => void;
+  /** Actions the current backend cannot store yet, queued honestly. */
+  syncQueue: SyncQueueItem[];
   /** Deletes one of the learner's own replies. */
   deleteReply: (postId: string, replyId: string) => void;
   toggleJoinGroup: (groupId: string) => void;
@@ -185,7 +268,23 @@ interface PersistedForum {
   joinedGroupIds: string[];
   hiddenPostIds: string[];
   reports: PostReport[];
+  myReactions: Record<string, ReactionKind>;
+  postExtras: Record<string, PostExtras>;
+  replyParents: Record<string, string>;
+  shareCounts: Record<string, number>;
+  savedPostIds: string[];
+  followedAuthorKeys: string[];
+  notifications: ForumNotification[];
+  moderationStatus: Record<string, ModerationStatus>;
+  syncQueue: SyncQueueItem[];
 }
+
+const recordOf = <T,>(value: unknown, keep: (v: unknown) => v is T): Record<string, T> => {
+  if (typeof value !== 'object' || value === null) return {};
+  const out: Record<string, T> = {};
+  for (const [key, v] of Object.entries(value)) if (keep(v)) out[key] = v;
+  return out;
+};
 
 const stringList = (value: unknown): string[] =>
   Array.isArray(value) ? value.filter((id): id is string => typeof id === 'string') : [];
@@ -224,10 +323,34 @@ function parsePersisted(raw: string | null): PersistedForum | null {
         }
       }
     }
+    const likedPostIds = stringList(p.likedPostIds);
+    // Older saves have no reactions map: a stored like IS a like reaction.
+    const myReactions = recordOf(p.myReactions, isReactionKind);
+    for (const id of likedPostIds) if (!myReactions[id]) myReactions[id] = 'like';
     return {
       userPosts: Array.isArray(p.userPosts) ? p.userPosts.filter(isForumPost) : [],
       replies,
-      likedPostIds: stringList(p.likedPostIds),
+      likedPostIds,
+      myReactions,
+      postExtras: recordOf(
+        p.postExtras,
+        (v): v is PostExtras => typeof v === 'object' && v !== null,
+      ),
+      replyParents: recordOf(p.replyParents, (v): v is string => typeof v === 'string'),
+      shareCounts: recordOf(
+        p.shareCounts,
+        (v): v is number => typeof v === 'number' && v > 0,
+      ),
+      savedPostIds: stringList(p.savedPostIds),
+      followedAuthorKeys: stringList(p.followedAuthorKeys),
+      notifications: Array.isArray(p.notifications)
+        ? p.notifications.filter(isForumNotification)
+        : [],
+      moderationStatus: recordOf(
+        p.moderationStatus,
+        (v): v is ModerationStatus => v === 'open' || v === 'dismissed' || v === 'kept-hidden',
+      ),
+      syncQueue: Array.isArray(p.syncQueue) ? p.syncQueue.filter(isSyncQueueItem) : [],
       // Older saves have none of these fields — default to empty.
       joinedGroupIds: stringList(p.joinedGroupIds),
       hiddenPostIds: stringList(p.hiddenPostIds),
@@ -256,12 +379,42 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
   const [joinedGroupIds, setJoinedGroupIds] = useState<string[]>([]);
   const [hiddenPostIds, setHiddenPostIds] = useState<string[]>([]);
   const [reports, setReports] = useState<PostReport[]>([]);
+  const [myReactions, setMyReactions] = useState<Record<string, ReactionKind>>({});
+  const [postExtras, setPostExtras] = useState<Record<string, PostExtras>>({});
+  const [replyParents, setReplyParents] = useState<Record<string, string>>({});
+  const [shareCounts, setShareCounts] = useState<Record<string, number>>({});
+  const [savedPostIds, setSavedPostIds] = useState<string[]>([]);
+  const [followedAuthorKeys, setFollowedAuthorKeys] = useState<string[]>([]);
+  const [notifications, setNotifications] = useState<ForumNotification[]>([]);
+  const [moderationStatus, setModerationStatusState] = useState<
+    Record<string, ModerationStatus>
+  >({});
+  const [syncQueue, setSyncQueue] = useState<SyncQueueItem[]>([]);
   const [syncStatus, setSyncStatus] = useState<ForumSyncStatus>('local-only');
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
-  const stateRef = useRef({ userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports });
-  stateRef.current = { userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports };
+  const stateRef = useRef({
+    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
+    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
+    followedAuthorKeys, notifications, moderationStatus, syncQueue,
+    remotePosts, remoteReplies,
+  });
+  stateRef.current = {
+    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
+    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
+    followedAuthorKeys, notifications, moderationStatus, syncQueue,
+    remotePosts, remoteReplies,
+  };
+
+  const pushNotification = useCallback(
+    (kind: ForumNotification['kind'], title: string, body: string, postId?: string) => {
+      setNotifications((prev) =>
+        mergeNotifications(prev, [makeNotification(kind, title, body, postId)]),
+      );
+    },
+    [],
+  );
 
   /** Record a sync outcome for honest copy; never touches local data. */
   const noteSync = useCallback(<T,>(result: CommunityResult<T>): boolean => {
@@ -294,10 +447,57 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     setReports((prev) =>
       prev.map((r) => (r.postId === localId ? { ...r, postId: remoteId } : r)),
     );
+    const remapRecord = <T,>(record: Record<string, T>): Record<string, T> => {
+      if (!(localId in record)) return record;
+      const next = { ...record };
+      next[remoteId] = next[localId];
+      delete next[localId];
+      return next;
+    };
+    setMyReactions(remapRecord);
+    setPostExtras((prev) => {
+      const remapped = remapRecord(prev);
+      // A share pointing at the remapped post follows it too.
+      let changed = remapped !== prev;
+      const next = { ...remapped };
+      for (const [id, extras] of Object.entries(next)) {
+        if (extras.sharedFromId === localId) {
+          next[id] = { ...extras, sharedFromId: remoteId };
+          changed = true;
+        }
+      }
+      return changed ? next : prev;
+    });
+    setShareCounts(remapRecord);
+    setModerationStatusState(remapRecord);
+    setSavedPostIds(remapList);
+    setNotifications((prev) =>
+      prev.map((n) => (n.postId === localId ? { ...n, postId: remoteId } : n)),
+    );
+    setSyncQueue((prev) =>
+      prev.map((item) => {
+        const targetId = item.targetId === localId ? remoteId : item.targetId;
+        const detail = item.detail === localId ? remoteId : item.detail;
+        return targetId === item.targetId && detail === item.detail
+          ? item
+          : { ...item, targetId, detail, id: `sync-${item.kind}-${targetId}` };
+      }),
+    );
   }, []);
 
   const remapReplyId = useCallback((postId: string, localId: string, remoteId: string) => {
     if (localId === remoteId) return;
+    setReplyParents((prev) => {
+      let changed = false;
+      const next: Record<string, string> = {};
+      for (const [replyId, parentId] of Object.entries(prev)) {
+        const nextReplyId = replyId === localId ? remoteId : replyId;
+        const nextParentId = parentId === localId ? remoteId : parentId;
+        if (nextReplyId !== replyId || nextParentId !== parentId) changed = true;
+        next[nextReplyId] = nextParentId;
+      }
+      return changed ? next : prev;
+    });
     setReplies((prev) => {
       const list = prev[postId];
       if (!list) return prev;
@@ -337,6 +537,53 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       return;
     }
     const local = stateRef.current;
+    // Real activity notifications: only rows this device has never
+    // seen — a new reply on my post, or a new post in a group I
+    // joined. Nothing is notified twice and nothing is invented.
+    const knownPostIds = new Set([
+      ...local.userPosts.map((p) => p.id),
+      ...local.remotePosts.map((p) => p.id),
+    ]);
+    const knownReplyIds = new Set([
+      ...Object.values(local.replies).flatMap((list) => list.map((r) => r.id)),
+      ...Object.values(local.remoteReplies).flatMap((list) => list.map((r) => r.id)),
+    ]);
+    const myPostIds = new Set(
+      feed.data.posts.filter((p) => p.mine).map((p) => p.id),
+    );
+    for (const p of local.userPosts) myPostIds.add(p.id);
+    const fresh: ForumNotification[] = [];
+    for (const remote of feed.data.posts) {
+      if (remote.mine || remote.hidden || knownPostIds.has(remote.id)) continue;
+      const groupId = remote.groupSlug ? groupIdFromSlug(remote.groupSlug) : null;
+      if (groupId && local.joinedGroupIds.includes(groupId)) {
+        fresh.push(
+          makeNotification(
+            'group-post',
+            'New post in a group you joined',
+            remote.title,
+            remote.id,
+          ),
+        );
+      }
+    }
+    for (const [postId, list] of Object.entries(feed.data.repliesByPost)) {
+      if (!myPostIds.has(postId)) continue;
+      for (const reply of list) {
+        if (reply.mine || knownReplyIds.has(reply.id)) continue;
+        fresh.push(
+          makeNotification(
+            'reply-to-my-post',
+            'New reply to your post',
+            reply.body.slice(0, 140),
+            postId,
+          ),
+        );
+      }
+    }
+    if (fresh.length > 0) {
+      setNotifications((prev) => mergeNotifications(prev, fresh.slice(0, 20)));
+    }
     const merged = mergeRemoteFeed(local.userPosts, feed.data);
     setUserPosts(merged.userPosts);
     setRemotePosts(merged.remotePosts);
@@ -388,6 +635,28 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         allOk = false;
       }
     }
+    // Flush queued social actions whose tables may now exist. A
+    // still-missing table leaves the queue entry (honest pending
+    // state) without downgrading the post sync status.
+    for (const item of local.syncQueue) {
+      if (item.kind === 'reaction' && isRemoteId(item.targetId) && isReactionKind(item.detail)) {
+        const result = await setRemoteReaction(item.targetId, item.detail);
+        if (result.ok) {
+          setSyncQueue((prev) => dequeueSync(prev, 'reaction', item.targetId));
+        }
+      }
+      if (
+        item.kind === 'share' &&
+        isRemoteId(item.targetId) &&
+        item.detail &&
+        isRemoteId(item.detail)
+      ) {
+        const result = await shareRemotePost(item.targetId, item.detail);
+        if (result.ok) {
+          setSyncQueue((prev) => dequeueSync(prev, 'share', item.targetId));
+        }
+      }
+    }
     if (allOk) {
       setSyncStatus('synced');
       setSyncMessage(null);
@@ -411,6 +680,15 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
           setJoinedGroupIds(persisted.joinedGroupIds);
           setHiddenPostIds(persisted.hiddenPostIds);
           setReports(persisted.reports);
+          setMyReactions(persisted.myReactions);
+          setPostExtras(persisted.postExtras);
+          setReplyParents(persisted.replyParents);
+          setShareCounts(persisted.shareCounts);
+          setSavedPostIds(persisted.savedPostIds);
+          setFollowedAuthorKeys(persisted.followedAuthorKeys);
+          setNotifications(persisted.notifications);
+          setModerationStatusState(persisted.moderationStatus);
+          setSyncQueue(persisted.syncQueue);
         }
       } catch {
         // Storage unavailable — start empty.
@@ -435,18 +713,53 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       try {
         await AsyncStorage.setItem(
           FORUM_STORAGE_KEY,
-          JSON.stringify({ userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports }),
+          JSON.stringify({
+            userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
+            myReactions, postExtras, replyParents, shareCounts, savedPostIds,
+            followedAuthorKeys, notifications, moderationStatus, syncQueue,
+          }),
         );
       } catch {
         // Storage unavailable — state stays in memory only.
       }
     })();
-  }, [userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports]);
+  }, [
+    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
+    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
+    followedAuthorKeys, notifications, moderationStatus, syncQueue,
+  ]);
 
   const createPost = useCallback(
-    (title: string, body: string, author = 'You', groupId?: string): ForumPost => {
-      const post = createPostData(title, body, author, groupId);
+    (
+      title: string,
+      body: string,
+      author = 'You',
+      groupId?: string,
+      options?: { imageUri?: string; imageAlt?: string; topicTags?: string[]; notify?: boolean },
+    ): ForumPost => {
+      const post = createPostData(title, body, author, groupId, options?.topicTags ?? []);
+      const imageUri = options?.imageUri?.trim();
+      if (imageUri && !validateImageUri(imageUri).ok) {
+        throw new Error(validateImageUri(imageUri).error ?? 'That image cannot be attached.');
+      }
       setUserPosts((prev) => [post, ...prev]);
+      setPostExtras((prev) => ({
+        ...prev,
+        [post.id]: {
+          createdAtISO: new Date().toISOString(),
+          ...(imageUri
+            ? { imageUri, imageAlt: options?.imageAlt?.trim() || post.title }
+            : {}),
+        },
+      }));
+      if (imageUri) {
+        // No storage bucket in the current schema: the image stays on
+        // this device and the pending sync is queued, not claimed.
+        setSyncQueue((prev) => enqueueSync(prev, 'image', post.id, 'attached image'));
+      }
+      if (options?.notify !== false) {
+        pushNotification('published', 'Your post is live in the forum', post.title, post.id);
+      }
       // Local first; push after. On success the post adopts its
       // server id, on failure it simply stays on this device.
       void (async () => {
@@ -462,11 +775,16 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       })();
       return post;
     },
-    [noteSync, pushLocalReplies, remapPostId],
+    [noteSync, pushLocalReplies, pushNotification, remapPostId],
   );
 
   const addReply = useCallback(
-    (postId: string, body: string, author = 'You'): ForumReply | null => {
+    (
+      postId: string,
+      body: string,
+      author = 'You',
+      parentReplyId?: string,
+    ): ForumReply | null => {
       if (!postId) return null;
       let reply: ForumReply;
       try {
@@ -475,6 +793,11 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         return null;
       }
       setReplies((prev) => ({ ...prev, [postId]: [...(prev[postId] ?? []), reply] }));
+      if (parentReplyId) {
+        setReplyParents((prev) => ({ ...prev, [reply.id]: parentReplyId }));
+        // Thread parents have no column in v5.4 yet: queued honestly.
+        setSyncQueue((prev) => enqueueSync(prev, 'reply-parent', reply.id, parentReplyId));
+      }
       if (isRemoteId(postId)) {
         void (async () => {
           const result = await createRemoteReply(postId, reply.body);
@@ -498,6 +821,12 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         const list = prev[postId];
         if (!list || !list.some((r) => r.id === replyId)) return prev;
         return { ...prev, [postId]: list.filter((r) => r.id !== replyId) };
+      });
+      setReplyParents((prev) => {
+        if (!(replyId in prev)) return prev;
+        const next = { ...prev };
+        delete next[replyId];
+        return next;
       });
       if (isRemoteId(replyId)) {
         void deleteRemoteReply(replyId).then(noteSync);
@@ -561,13 +890,20 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         upsertReport(prev, { postId, reason, reportedAtISO: new Date().toISOString() }),
       );
       hidePost(postId);
+      setModerationStatusState((prev) => ({ ...prev, [postId]: 'open' }));
+      pushNotification(
+        'report-recorded',
+        'Report recorded',
+        `Reason: ${reason}. The post is hidden from your feed and listed in the moderation queue.`,
+        postId,
+      );
       // Sent to moderators only when the post exists server-side and
       // sync succeeds; otherwise the report stays recorded here.
       if (isRemoteId(postId)) {
         void reportRemotePost(postId, reason).then(noteSync);
       }
     },
-    [hidePost, noteSync],
+    [hidePost, noteSync, pushNotification],
   );
 
   const isReported = useCallback(
@@ -580,11 +916,194 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       if (!postId) return;
       const liking = !stateRef.current.likedPostIds.includes(postId);
       setLikedPostIds((prev) => toggleLikeInList(prev, postId));
+      setMyReactions((prev) => {
+        const next = { ...prev };
+        if (liking) next[postId] = 'like';
+        else if (next[postId] === 'like') delete next[postId];
+        return next;
+      });
       if (isRemoteId(postId)) {
         void (liking ? likeRemotePost(postId) : unlikeRemotePost(postId)).then(noteSync);
       }
     },
     [noteSync],
+  );
+
+  /**
+   * One reaction per post. 'like' mirrors the synced forum_likes row;
+   * other kinds persist locally, are queued, and attempt the typed
+   * forum_reactions call — which fails honestly until that table
+   * exists, leaving the queue entry as the truthful pending state.
+   */
+  const toggleReaction = useCallback(
+    (postId: string, kind: ReactionKind) => {
+      if (!postId || !isReactionKind(kind)) return;
+      const current =
+        stateRef.current.myReactions[postId] ??
+        (stateRef.current.likedPostIds.includes(postId) ? 'like' : undefined);
+      const next = nextReaction(current, kind);
+      setMyReactions((prev) => {
+        const updated = { ...prev };
+        if (next) updated[postId] = next;
+        else delete updated[postId];
+        return updated;
+      });
+      const wasLiked = stateRef.current.likedPostIds.includes(postId);
+      const shouldLike = next === 'like';
+      if (shouldLike !== wasLiked) {
+        setLikedPostIds((prev) => toggleLikeInList(prev, postId));
+        if (isRemoteId(postId)) {
+          void (shouldLike ? likeRemotePost(postId) : unlikeRemotePost(postId)).then(noteSync);
+        }
+      }
+      if (next && next !== 'like') {
+        setSyncQueue((prev) => enqueueSync(prev, 'reaction', postId, next));
+        if (isRemoteId(postId)) {
+          void setRemoteReaction(postId, next).then((result) => {
+            if (result.ok) {
+              setSyncQueue((prev) => dequeueSync(prev, 'reaction', postId));
+            }
+          });
+        }
+      } else {
+        setSyncQueue((prev) => dequeueSync(prev, 'reaction', postId));
+      }
+    },
+    [noteSync],
+  );
+
+  const myReactionFor = useCallback(
+    (postId: string): ReactionKind | undefined =>
+      myReactions[postId] ?? (likedPostIds.includes(postId) ? 'like' : undefined),
+    [likedPostIds, myReactions],
+  );
+
+  const reactionTotalFor = useCallback(
+    (post: ForumPost) => reactionTotal(post, myReactionFor(post.id)),
+    [myReactionFor],
+  );
+
+  const extrasFor = useCallback(
+    (postId: string) => postExtras[postId],
+    [postExtras],
+  );
+
+  const sharePost = useCallback(
+    (original: ForumPost, author = 'You', comment?: string): ForumPost | null => {
+      if (!original?.id) return null;
+      const groupId = original.tags.find((t) => t.startsWith('specialty:'));
+      let shared: ForumPost;
+      try {
+        shared = createPost(
+          `Shared: ${original.title}`.slice(0, 120),
+          buildShareBody(original, comment),
+          author,
+          groupId,
+          { notify: false },
+        );
+      } catch {
+        return null;
+      }
+      setPostExtras((prev) => ({
+        ...prev,
+        [shared.id]: {
+          ...prev[shared.id],
+          sharedFromId: original.id,
+          sharedFromTitle: original.title,
+          sharedFromAuthor: original.author,
+        },
+      }));
+      setShareCounts((prev) => ({
+        ...prev,
+        [original.id]: (prev[original.id] ?? 0) + 1,
+      }));
+      setSyncQueue((prev) => enqueueSync(prev, 'share', original.id, shared.id));
+      if (isRemoteId(original.id) && isRemoteId(shared.id)) {
+        void shareRemotePost(original.id, shared.id).then((result) => {
+          if (result.ok) setSyncQueue((prev) => dequeueSync(prev, 'share', original.id));
+        });
+      }
+      pushNotification('shared', 'You shared a post to the forum', original.title, shared.id);
+      return shared;
+    },
+    [createPost, pushNotification],
+  );
+
+  const shareCountFor = useCallback(
+    (postId: string) => shareCounts[postId] ?? 0,
+    [shareCounts],
+  );
+
+  const toggleSavePost = useCallback((postId: string) => {
+    if (!postId) return;
+    setSavedPostIds((prev) => toggleInList(prev, postId));
+  }, []);
+
+  const isSaved = useCallback(
+    (postId: string) => savedPostIds.includes(postId),
+    [savedPostIds],
+  );
+
+  const toggleFollowAuthor = useCallback(
+    (authorKey: string, authorName?: string) => {
+      if (!authorKey || authorKey === 'me') return;
+      const following = !stateRef.current.followedAuthorKeys.includes(authorKey);
+      setFollowedAuthorKeys((prev) => toggleInList(prev, authorKey));
+      setSyncQueue((prev) =>
+        enqueueSync(prev, following ? 'follow' : 'unfollow', authorKey, authorName),
+      );
+      if (following && authorName) {
+        pushNotification('follow', `You are following ${authorName}`, 'Their posts collect under Following.');
+      }
+      // Server follows need a member profile id; a name key cannot
+      // sync yet, so the queue entry stays as the honest record.
+      void setRemoteFollow(authorKey, following).then((result) => {
+        if (result.ok) {
+          setSyncQueue((prev) =>
+            dequeueSync(prev, following ? 'follow' : 'unfollow', authorKey),
+          );
+        }
+      });
+    },
+    [pushNotification],
+  );
+
+  const isFollowingAuthor = useCallback(
+    (authorKey: string | null) =>
+      authorKey !== null && followedAuthorKeys.includes(authorKey),
+    [followedAuthorKeys],
+  );
+
+  const markNotificationRead = useCallback((id: string) => {
+    setNotifications((prev) => prev.map((n) => (n.id === id ? { ...n, read: true } : n)));
+  }, []);
+
+  const markAllNotificationsRead = useCallback(() => {
+    setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
+  }, []);
+
+  const clearNotifications = useCallback(() => setNotifications([]), []);
+
+  const setModerationStatus = useCallback(
+    (postId: string, status: ModerationStatus) => {
+      setModerationStatusState((prev) => ({ ...prev, [postId]: status }));
+      if (status === 'dismissed') unhidePost(postId);
+      if (status === 'kept-hidden') hidePost(postId);
+    },
+    [hidePost, unhidePost],
+  );
+
+  const dismissReport = useCallback(
+    (postId: string) => {
+      setReports((prev) => prev.filter((r) => r.postId !== postId));
+      setModerationStatusState((prev) => {
+        const next = { ...prev };
+        delete next[postId];
+        return next;
+      });
+      unhidePost(postId);
+    },
+    [unhidePost],
   );
 
   const isLiked = useCallback(
@@ -593,8 +1112,8 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
   );
 
   const effectiveLikesFor = useCallback(
-    (post: ForumPost) => effectiveLikes(post, likedPostIds),
-    [likedPostIds],
+    (post: ForumPost) => reactionTotalFor(post),
+    [reactionTotalFor],
   );
 
   // Merged reply view: own on-device replies first, then pulled
@@ -658,6 +1177,19 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       setLikedPostIds((prev) => prev.filter((id) => id !== postId));
       setHiddenPostIds((prev) => prev.filter((id) => id !== postId));
       setReports((prev) => prev.filter((r) => r.postId !== postId));
+      const dropKey = <T,>(record: Record<string, T>): Record<string, T> => {
+        if (!(postId in record)) return record;
+        const next = { ...record };
+        delete next[postId];
+        return next;
+      };
+      setMyReactions(dropKey);
+      setPostExtras(dropKey);
+      setShareCounts(dropKey);
+      setModerationStatusState(dropKey);
+      setSavedPostIds((prev) => prev.filter((id) => id !== postId));
+      setNotifications((prev) => prev.filter((n) => n.postId !== postId));
+      setSyncQueue((prev) => prev.filter((item) => item.targetId !== postId));
       if (isRemoteId(postId)) {
         void deleteRemotePost(postId).then(noteSync);
       }
@@ -676,6 +1208,15 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     setJoinedGroupIds([]);
     setHiddenPostIds([]);
     setReports([]);
+    setMyReactions({});
+    setPostExtras({});
+    setReplyParents({});
+    setShareCounts({});
+    setSavedPostIds([]);
+    setFollowedAuthorKeys([]);
+    setNotifications([]);
+    setModerationStatusState({});
+    setSyncQueue([]);
   }, []);
 
   const value = useMemo<ForumContextValue>(
@@ -695,6 +1236,31 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       reports,
       createPost,
       addReply,
+      replyParents,
+      myReactions,
+      toggleReaction,
+      myReactionFor,
+      reactionTotalFor,
+      postExtras,
+      extrasFor,
+      sharePost,
+      shareCounts,
+      shareCountFor,
+      savedPostIds,
+      toggleSavePost,
+      isSaved,
+      followedAuthorKeys,
+      toggleFollowAuthor,
+      isFollowingAuthor,
+      notifications,
+      unreadNotifications: unreadNotificationCount(notifications),
+      markNotificationRead,
+      markAllNotificationsRead,
+      clearNotifications,
+      moderationStatus,
+      setModerationStatus,
+      dismissReport,
+      syncQueue,
       deleteReply,
       toggleJoinGroup,
       isJoinedGroup,
@@ -727,6 +1293,30 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       reports,
       createPost,
       addReply,
+      replyParents,
+      myReactions,
+      toggleReaction,
+      myReactionFor,
+      reactionTotalFor,
+      postExtras,
+      extrasFor,
+      sharePost,
+      shareCounts,
+      shareCountFor,
+      savedPostIds,
+      toggleSavePost,
+      isSaved,
+      followedAuthorKeys,
+      toggleFollowAuthor,
+      isFollowingAuthor,
+      notifications,
+      markNotificationRead,
+      markAllNotificationsRead,
+      clearNotifications,
+      moderationStatus,
+      setModerationStatus,
+      dismissReport,
+      syncQueue,
       deleteReply,
       toggleJoinGroup,
       isJoinedGroup,
@@ -770,8 +1360,34 @@ const EMPTY_FORUM: ForumContextValue = {
   joinedGroupIds: [],
   hiddenPostIds: [],
   reports: [],
-  createPost: (title, body, author, groupId) => createPostData(title, body, author, groupId),
+  createPost: (title, body, author, groupId, options) =>
+    createPostData(title, body, author, groupId, options?.topicTags ?? []),
   addReply: () => null,
+  replyParents: {},
+  myReactions: {},
+  toggleReaction: () => undefined,
+  myReactionFor: () => undefined,
+  reactionTotalFor: (post) => reactionTotal(post, undefined),
+  postExtras: {},
+  extrasFor: () => undefined,
+  sharePost: () => null,
+  shareCounts: {},
+  shareCountFor: () => 0,
+  savedPostIds: [],
+  toggleSavePost: () => undefined,
+  isSaved: () => false,
+  followedAuthorKeys: [],
+  toggleFollowAuthor: () => undefined,
+  isFollowingAuthor: () => false,
+  notifications: [],
+  unreadNotifications: 0,
+  markNotificationRead: () => undefined,
+  markAllNotificationsRead: () => undefined,
+  clearNotifications: () => undefined,
+  moderationStatus: {},
+  setModerationStatus: () => undefined,
+  dismissReport: () => undefined,
+  syncQueue: [],
   deleteReply: () => undefined,
   toggleJoinGroup: () => undefined,
   isJoinedGroup: () => false,
