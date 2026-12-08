@@ -35,7 +35,8 @@ export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9
  * Setup checklist: docs/AUTH-PROVIDER-SETUP-AR.md.
  */
 export const SOCIAL_PROVIDERS_LIVE = true;
-export const FACEBOOK_LIVE = false;
+/** Ahmed confirmed 2026-12-08: project in his account, Facebook ENABLED. */
+export const FACEBOOK_LIVE = true;
 
 /** Why the Facebook row is gated, in words the learner can act on. */
 export const FACEBOOK_GATE_REASON =
