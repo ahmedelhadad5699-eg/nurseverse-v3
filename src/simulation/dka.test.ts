@@ -261,7 +261,7 @@ describe('DKA engine — recognition & safe sequencing', () => {
     expect(progress.dka?.bestScore).toBe(100);
     expect(sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress))).dka?.attempts).toBe(1);
     const analytics = buildSimulationAnalytics(progress);
-    expect(analytics.totalScenarios).toBe(6);
+    expect(analytics.totalScenarios).toBe(7);
     const row = analytics.rows.find((r) => r.scenarioId === 'dka');
     expect(row?.attempted).toBe(true);
     expect(row?.bestPct).toBe(100);

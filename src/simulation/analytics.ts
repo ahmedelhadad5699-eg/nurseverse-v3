@@ -25,6 +25,7 @@ export const SIMULATION_SCENARIO_LABELS: Record<SimulationScenarioId, Bilingual>
   stroke: { en: 'Acute Stroke', ar: 'السكتة الدماغية الحادة' },
   mi: { en: 'Acute Chest Pain / MI', ar: 'ألم الصدر الحاد / الجلطة القلبية' },
   dka: { en: 'Diabetic Ketoacidosis (DKA)', ar: 'الحماض الكيتوني السكري' },
+  asthma: { en: 'Acute Asthma Exacerbation', ar: 'نوبة الربو الحادة' },
 };
 
 /** Engine outcome strings → learner-facing labels. Unknown values pass through. */
@@ -39,6 +40,8 @@ const OUTCOME_LABELS: Record<string, Bilingual> = {
   'not-reperfused': { en: 'Reperfusion pathway not reached in that run', ar: 'لم يُبلغ مسار إعادة التروية في تلك المحاولة' },
   'dka-stabilising': { en: 'DKA stabilising under monitored care', ar: 'الحماض الكيتوني يستقر تحت رعاية مراقبة' },
   'dka-not-stabilised': { en: 'DKA not stabilised in that run', ar: 'الحماض الكيتوني لم يستقر في تلك المحاولة' },
+  'asthma-stabilising': { en: 'Asthma stabilising under monitored care', ar: 'الربو يستقر تحت رعاية مراقبة' },
+  'asthma-not-stabilised': { en: 'Asthma not stabilised in that run', ar: 'الربو لم يستقر في تلك المحاولة' },
 };
 
 export function simulationOutcomeLabel(outcome: string): Bilingual {

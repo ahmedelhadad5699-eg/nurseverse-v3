@@ -13,7 +13,7 @@
  * stays off; this screen is gated by codeBlueSimulation.
  *
  * This route also hosts the other playable scenarios
- * (Sepsis, Anaphylaxis, Stroke, Chest Pain / MI and DKA panels) behind a scenario picker —
+ * (Sepsis, Anaphylaxis, Stroke, Chest Pain / MI, DKA and Asthma panels) behind a scenario picker —
  * deliberately no new route, so navigation structure is unchanged.
  * Completed runs of all scenarios are recorded once into learner
  * progress and surfaced in learner analytics.
@@ -55,6 +55,7 @@ import AnaphylaxisSimPanel from './AnaphylaxisSimScreen';
 import StrokeSimPanel from './StrokeSimScreen';
 import MiSimPanel from './MiSimScreen';
 import DkaSimPanel from './DkaSimScreen';
+import AsthmaSimPanel from './AsthmaSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -82,7 +83,7 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
   sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
 };
 
-type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke' | 'mi' | 'dka';
+type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke' | 'mi' | 'dka' | 'asthma';
 
 const SCENARIO_PICKER: {
   id: SimScenarioId;
@@ -92,7 +93,8 @@ const SCENARIO_PICKER: {
     | 'anaphylaxisSimulation'
     | 'strokeSimulation'
     | 'miSimulation'
-    | 'dkaSimulation';
+    | 'dkaSimulation'
+    | 'asthmaSimulation';
   en: string;
   ar: string;
   title: string;
@@ -152,6 +154,15 @@ const SCENARIO_PICKER: {
     subtitle:
       'DKA recognition scenario — glucose and ketones, blood gas, fluids, potassium before insulin, trigger search.',
   },
+  {
+    id: 'asthma',
+    flag: 'asthmaSimulation',
+    en: 'Asthma',
+    ar: 'الربو الحاد',
+    title: 'Acute Asthma Exacerbation Simulation',
+    subtitle:
+      'Acute asthma scenario — sit upright, SpO2 and respiratory assessment, prescribed bronchodilator, reassess, escalate, action plan.',
+  },
 ];
 
 export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) {
@@ -202,6 +213,8 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
         <MiSimPanel navigation={navigation} />
       ) : active.id === 'dka' ? (
         <DkaSimPanel navigation={navigation} />
+      ) : active.id === 'asthma' ? (
+        <AsthmaSimPanel navigation={navigation} />
       ) : (
         <CodeBlueScenario navigation={navigation} />
       )}

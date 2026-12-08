@@ -20,7 +20,8 @@ export type SimulationScenarioId =
   | 'anaphylaxis'
   | 'stroke'
   | 'mi'
-  | 'dka';
+  | 'dka'
+  | 'asthma';
 
 export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'code-blue',
@@ -29,6 +30,7 @@ export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'stroke',
   'mi',
   'dka',
+  'asthma',
 ];
 
 export interface SimulationResult {

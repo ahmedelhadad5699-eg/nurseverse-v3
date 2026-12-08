@@ -162,7 +162,7 @@ describe('Analytics simulation results', () => {
     );
     const text = allText(root);
     expect(text).toMatch(/Simulation results/);
-    expect(text).toMatch(/3 attempts · 2 of 6 scenarios attempted · best 100%/);
+    expect(text).toMatch(/3 attempts · 2 of 7 scenarios attempted · best 100%/);
     expect(text).toMatch(/Latest: Anaphylaxis — 100\/100 \(100%\)/);
     expect(text).toMatch(/2 attempts · best 90\/100 \(90%\) · latest 60\/100 \(60%\)/);
     expect(text).toMatch(/Not attempted yet/);

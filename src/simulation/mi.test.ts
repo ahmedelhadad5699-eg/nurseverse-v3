@@ -225,7 +225,7 @@ describe('MI engine — recognition & reperfusion pathway', () => {
     // Survives a persisted-payload round trip (sanitiser keeps 'mi').
     expect(sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress))).mi?.attempts).toBe(1);
     const analytics = buildSimulationAnalytics(progress);
-    expect(analytics.totalScenarios).toBe(6);
+    expect(analytics.totalScenarios).toBe(7);
     const row = analytics.rows.find((r) => r.scenarioId === 'mi');
     expect(row?.attempted).toBe(true);
     expect(row?.bestPct).toBe(100);

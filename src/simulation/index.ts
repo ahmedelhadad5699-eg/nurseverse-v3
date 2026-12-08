@@ -11,5 +11,7 @@ export * from './miScenario';
 export * from './miEngine';
 export * from './dkaScenario';
 export * from './dkaEngine';
+export * from './asthmaScenario';
+export * from './asthmaEngine';
 export * from './progress';
 export * from './analytics';

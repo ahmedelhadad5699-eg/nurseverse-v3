@@ -129,6 +129,16 @@ export const FEATURE_FLAGS = {
    */
   dkaSimulation: true,
   /**
+   * Acute asthma exacerbation 2D simulation (Phase 17). ON:
+   * ABCDE + sit upright, SpO2/respiratory assessment, peak flow
+   * if able, prescribed bronchodilator via spacer/nebuliser as
+   * prescribed, reassessment, SBAR escalation, prescribed
+   * steroids, trigger/allergy review, inhaler technique +
+   * action-plan education; results in learner progress and
+   * analytics. Educational only — no doses modelled.
+   */
+  asthmaSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be
