@@ -14,7 +14,13 @@
  * clinical competence evidence.
  */
 
-export type SimulationScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke' | 'mi';
+export type SimulationScenarioId =
+  | 'code-blue'
+  | 'sepsis'
+  | 'anaphylaxis'
+  | 'stroke'
+  | 'mi'
+  | 'dka';
 
 export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'code-blue',
@@ -22,6 +28,7 @@ export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'anaphylaxis',
   'stroke',
   'mi',
+  'dka',
 ];
 
 export interface SimulationResult {

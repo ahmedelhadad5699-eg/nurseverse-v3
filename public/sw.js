@@ -13,7 +13,7 @@
      lesson listened to online replays offline; the audio index is
      stale-while-revalidate. Only full 200 responses are cached —
      range (206) responses are never put in the cache. */
-const CACHE = 'nurseverse-v3-v7';
+const CACHE = 'nurseverse-v3-v8';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
 // the exact hashed bundle + icon-font URLs from the exported index.html,

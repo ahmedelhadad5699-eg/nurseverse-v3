@@ -120,6 +120,15 @@ export const FEATURE_FLAGS = {
    */
   miSimulation: true,
   /**
+   * Diabetic ketoacidosis (DKA) 2D simulation (Phase 16). ON:
+   * ABCDE, capillary glucose AND ketones, VBG/bloods, SBAR
+   * escalation, fluids as prescribed, potassium reviewed before
+   * insulin, insulin infusion only as prescribed, trigger search,
+   * hourly monitoring; results in learner progress and analytics.
+   * Educational only — no doses modelled.
+   */
+  dkaSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be

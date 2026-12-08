@@ -9,5 +9,7 @@ export * from './strokeScenario';
 export * from './strokeEngine';
 export * from './miScenario';
 export * from './miEngine';
+export * from './dkaScenario';
+export * from './dkaEngine';
 export * from './progress';
 export * from './analytics';

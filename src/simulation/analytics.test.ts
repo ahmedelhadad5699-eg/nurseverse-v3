@@ -54,10 +54,10 @@ describe('buildSimulationAnalytics', () => {
     expect(analytics.hasAttempts).toBe(false);
     expect(analytics.totalAttempts).toBe(0);
     expect(analytics.scenariosAttempted).toBe(0);
-    expect(analytics.totalScenarios).toBe(5);
+    expect(analytics.totalScenarios).toBe(6);
     expect(analytics.bestPct).toBeNull();
     expect(analytics.latest).toBeNull();
-    expect(analytics.rows).toHaveLength(5);
+    expect(analytics.rows).toHaveLength(6);
     for (const row of analytics.rows) {
       expect(row.attempted).toBe(false);
       expect(row.attempts).toBe(0);

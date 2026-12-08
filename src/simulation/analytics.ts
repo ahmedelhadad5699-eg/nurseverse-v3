@@ -24,6 +24,7 @@ export const SIMULATION_SCENARIO_LABELS: Record<SimulationScenarioId, Bilingual>
   anaphylaxis: { en: 'Anaphylaxis', ar: 'التأق' },
   stroke: { en: 'Acute Stroke', ar: 'السكتة الدماغية الحادة' },
   mi: { en: 'Acute Chest Pain / MI', ar: 'ألم الصدر الحاد / الجلطة القلبية' },
+  dka: { en: 'Diabetic Ketoacidosis (DKA)', ar: 'الحماض الكيتوني السكري' },
 };
 
 /** Engine outcome strings → learner-facing labels. Unknown values pass through. */
@@ -36,6 +37,8 @@ const OUTCOME_LABELS: Record<string, Bilingual> = {
   'not-transferred': { en: 'Imaging pathway not reached in that run', ar: 'لم يُبلغ مسار التصوير في تلك المحاولة' },
   'reperfusion-pathway': { en: 'Reperfusion pathway reached', ar: 'بُلغ مسار إعادة التروية' },
   'not-reperfused': { en: 'Reperfusion pathway not reached in that run', ar: 'لم يُبلغ مسار إعادة التروية في تلك المحاولة' },
+  'dka-stabilising': { en: 'DKA stabilising under monitored care', ar: 'الحماض الكيتوني يستقر تحت رعاية مراقبة' },
+  'dka-not-stabilised': { en: 'DKA not stabilised in that run', ar: 'الحماض الكيتوني لم يستقر في تلك المحاولة' },
 };
 
 export function simulationOutcomeLabel(outcome: string): Bilingual {

@@ -32,6 +32,9 @@ describe('feature flags', () => {
     expect(isFeatureEnabled('codeBlueSimulation')).toBe(true);
     expect(isFeatureEnabled('sepsisSimulation')).toBe(true);
     expect(isFeatureEnabled('anaphylaxisSimulation')).toBe(true);
+    expect(isFeatureEnabled('strokeSimulation')).toBe(true);
+    expect(isFeatureEnabled('miSimulation')).toBe(true);
+    expect(isFeatureEnabled('dkaSimulation')).toBe(true);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
   });
 
