@@ -2,47 +2,47 @@
  "chunks": [
   {
    "level": 0,
-   "bytes": 370701
+   "bytes": 774307
   },
   {
    "level": 1,
-   "bytes": 624853
+   "bytes": 740689
   },
   {
    "level": 2,
-   "bytes": 835237
+   "bytes": 949280
   },
   {
    "level": 3,
-   "bytes": 889155
+   "bytes": 1032098
   },
   {
    "level": 4,
-   "bytes": 890317
+   "bytes": 1047214
   },
   {
    "level": 5,
-   "bytes": 1185113
+   "bytes": 1209276
   },
   {
    "level": 6,
-   "bytes": 1213674
+   "bytes": 1244967
   },
   {
    "level": 7,
-   "bytes": 1233073
+   "bytes": 1243894
   },
   {
    "level": 8,
-   "bytes": 1271854
+   "bytes": 1300361
   },
   {
    "level": 9,
-   "bytes": 1252812
+   "bytes": 1259274
   },
   {
    "level": 10,
-   "bytes": 1161381
+   "bytes": 1186195
   },
   {
    "level": 11,
@@ -54,28 +54,28 @@
   },
   {
    "level": 13,
-   "bytes": 883393
+   "bytes": 1008591
   },
   {
    "level": 14,
-   "bytes": 967169
+   "bytes": 1118592
   },
   {
    "level": 15,
-   "bytes": 828892
+   "bytes": 991797
   },
   {
    "level": 16,
-   "bytes": 891380
+   "bytes": 1048494
   },
   {
    "level": 17,
-   "bytes": 859107
+   "bytes": 1022291
   },
   {
    "level": 18,
-   "bytes": 793835
+   "bytes": 946923
   }
  ],
- "totalBytes": 18527789
+ "totalBytes": 20500086
 }
