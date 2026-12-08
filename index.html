@@ -33,7 +33,7 @@
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
   <script>
-(function(){var parts=['AppEntry-fba.js', 'AppEntry-fbb.js', 'AppEntry-fbc.js', 'AppEntry-fbd.js'];
+(function(){var parts=["AppEntry-p21a.js", "AppEntry-p21b.js", "AppEntry-p21c.js", "AppEntry-p21d.js"];
 Promise.all(parts.map(function(p){return fetch('/nurseverse-v3/_expo/static/js/web/'+p).then(function(r){if(!r.ok)throw new Error(p);return r.text();});}))
 .then(function(texts){var s=document.createElement('script');s.textContent=texts.join('');document.body.appendChild(s);})
 .catch(function(e){document.getElementById('root').textContent='NurseVerse failed to load. Please reconnect and reload.';});})();
