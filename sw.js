@@ -8,14 +8,18 @@
      copy serves while a fresh copy replaces it for next time, so
      unhashed chunk filenames never pin stale curriculum forever.
    - Hashed bundle/assets (/_expo/, /assets/): cache first.
-   - Legal pages and manifest: stale-while-revalidate. */
-const CACHE = 'nurseverse-v3-v6';
+   - Legal pages and manifest: stale-while-revalidate.
+   - Narration audio (/audio/*.mp3): cache first once heard, so a
+     lesson listened to online replays offline; the audio index is
+     stale-while-revalidate. Only full 200 responses are cached —
+     range (206) responses are never put in the cache. */
+const CACHE = 'nurseverse-v3-v7';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
 // the exact hashed bundle + icon-font URLs from the exported index.html,
 // so a single first visit precaches everything the shell needs offline.
 // The publish step rewrites the bundle entries to the split p9a/p9b parts.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-p14a.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-p15a.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p15b.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p15c.js","/nurseverse-v3/_expo/static/js/web/AppEntry-p15d.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -92,8 +96,25 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
+    event.respondWith(
+      caches.match(req, { ignoreSearch: true }).then((hit) => {
+        if (hit) return hit;
+        return fetch(req).then(async (res) => {
+          if (res.status === 200) {
+            const cache = await caches.open(CACHE);
+            await cache.put(req, res.clone()).catch(() => undefined);
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
   if (
     url.pathname.includes('/content/') ||
+    url.pathname.endsWith('/audio/index.json') ||
     url.pathname.endsWith('/manifest.json') ||
     url.pathname.endsWith('/privacy.html') ||
     url.pathname.endsWith('/terms.html') ||
