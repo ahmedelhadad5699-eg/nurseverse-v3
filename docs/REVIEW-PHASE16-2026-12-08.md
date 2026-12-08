@@ -71,8 +71,13 @@ change), behind the new `dkaSimulation` feature flag (on).
 
 ## Publish record
 
-Filled in after publish verification (main + gh-pages commit SHAs and
-live-bundle check) in the Phase 16 report to the owner. Bundle split
-into `AppEntry-p16a..d.js` parts (< 3 MB each, UTF-8-safe boundaries,
-reassembly byte-identical), `index.html` loader last with `.nojekyll`,
-per the established snapshot-push pipeline.
+- main: `298b805d14383c5c3d68fd04817ad8efec346b33` (16 files).
+- gh-pages bundle parts p16a `26aef0df`, p16b `f5bc3a16`,
+  p16c `5912000e`, p16d `9e68b54f`; service worker `be15c10c`;
+  index/404/.nojekyll/metadata last `173f2185`.
+- Bundle split into `AppEntry-p16a..d.js` parts (< 3 MB each,
+  UTF-8-safe boundaries, reassembly byte-identical), per the
+  established snapshot-push pipeline.
+- Live verified 2026-12-08 07:16 UTC: the published `sw.js` serves
+  cache `nurseverse-v3-v8` precaching the p16a–d bundles at
+  https://ahmedelhadad5699-eg.github.io/nurseverse-v3/ .
