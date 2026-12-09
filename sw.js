@@ -1,4 +1,5 @@
-/* NurseVerse V3 service worker (Phase 9; cache split Phase 25): app
+/* NurseVerse V3 service worker (Phase 9; cache split Phase 25;
+   hard-refresh rescue Phase 26): app
    shell, static assets and offline lesson packs.
    - Navigation: network first (no-store) so a new build reaches a
      phone on next launch; cached shell only as offline fallback, and
@@ -22,25 +23,41 @@
      longer wipes ~18 MB of offline lessons (and heard audio) off the
      learner's phone. Content freshness is handled by
      stale-while-revalidate, not by cache deletion.
+   Phase 26 (Ahmed blank-pages, still stuck after v12): skipWaiting +
+   clients.claim alone never reloads the already-open page, so the old
+   JS stayed in memory requesting lazy-chunk hashes the publish had
+   deleted (404 -> blank screen), and a resumed PWA never navigated,
+   so no update check ever ran. Fixes: shell v13 (purges v11/v12),
+   precache bypasses the HTTP cache (GitHub Pages max-age=600 could
+   pin a stale index.html into the new shell), and activation after
+   an UPGRADE (a stale cache was deleted) navigates open windows
+   once so they load the new build; first install does not reload.
+   The page side (scripts/patch-web-html.mjs) registers with
+   updateViaCache:'none', checks reg.update() on load/visible/hourly,
+   and reloads once on controllerchange.
    Activation deletes only this app's own stale caches
    (nurseverse-v3-*): the GitHub Pages origin is shared with other
    projects, and their caches are not ours to delete. Every lookup is
    likewise scoped to the owning cache instead of caches.match(),
    which searches every cache on the origin. */
-const SHELL_CACHE = 'nurseverse-v3-shell-v12';
+const SHELL_CACHE = 'nurseverse-v3-shell-v13';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
 // every hashed JS chunk (Phase 22 bundle split: entry + lazy screens)
 // plus the icon-font URL, so a single first visit precaches everything
 // the shell needs offline, including screens not yet opened.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-0686da0c7906701fb1b8629d72de6374.js","/nurseverse-v3/_expo/static/js/web/AnalyticsScreen-41a56286cbf72cc8e4f4349312aab254.js","/nurseverse-v3/_expo/static/js/web/AuthoringScreen-67eadb76f9ee13322401173940ee72d6.js","/nurseverse-v3/_expo/static/js/web/BodyMapScreen-fc4eae260e98d65535c9fcbc66792cb7.js","/nurseverse-v3/_expo/static/js/web/CalculatorScreen-f9ec270ce6195dec8167cb343d25a16c.js","/nurseverse-v3/_expo/static/js/web/CertificateScreen-f60311dfb2a82f73448ada708bc0033f.js","/nurseverse-v3/_expo/static/js/web/ChallengesScreen-1f853d2ebd0578d4469d6a11b27ffc42.js","/nurseverse-v3/_expo/static/js/web/ClinicalCasesScreen-eed792615e996a1e644ef74906cc8b9a.js","/nurseverse-v3/_expo/static/js/web/ClinicalCoachScreen-daac13a903ba2193c3c4a45c4d718e98.js","/nurseverse-v3/_expo/static/js/web/CodeBlueSimScreen-d3d9d03f8cf85a2dd1ff78c7a574a0c7.js","/nurseverse-v3/_expo/static/js/web/CommunityScreen-dfc5eb158af1c81ad53f58285b696f87.js","/nurseverse-v3/_expo/static/js/web/CompetencyScreen-8552d569d9c09759e8863e7f7eb984cf.js","/nurseverse-v3/_expo/static/js/web/CurriculumScreen-bee1d6bfdb9e87c7cced1dd0abf2e8e3.js","/nurseverse-v3/_expo/static/js/web/DKACarePlanScreen-47a210639920db8ecca75c2cc587ccd2.js","/nurseverse-v3/_expo/static/js/web/DiseaseDetailScreen-15e1a9f66ad7d03b58e634a62fb5f032.js","/nurseverse-v3/_expo/static/js/web/DiseasesScreen-b4dcd2c44ea9ddd836b73b57287c8734.js","/nurseverse-v3/_expo/static/js/web/DoctorChannelsScreen-0c435ed8159642f0bd5ee93142232bbd.js","/nurseverse-v3/_expo/static/js/web/DrugReferenceScreen-ad56fc7a220e247678e8e42cdeec9919.js","/nurseverse-v3/_expo/static/js/web/ExamScreen-2f939142720c398c318d74a199684e1e.js","/nurseverse-v3/_expo/static/js/web/FlashcardDeckScreen-ccf21609b628a745a1144c8843b3fc06.js","/nurseverse-v3/_expo/static/js/web/FlashcardsScreen-9291f5e208a54c0a5c9bdbb796b40cad.js","/nurseverse-v3/_expo/static/js/web/ForumScreen-e3b8b9af475b6f9af02dc4b212a88844.js","/nurseverse-v3/_expo/static/js/web/GeneratedCaseScreen-add0745530e614d2f1eeba4950ccd744.js","/nurseverse-v3/_expo/static/js/web/HospitalScreen-5726890a0b90f06bf11596838e4fae32.js","/nurseverse-v3/_expo/static/js/web/InstructorScreen-30f9287485578531b74b80027ff2c3dc.js","/nurseverse-v3/_expo/static/js/web/LearningPathScreen-e3a6c35b17f4c0e38bb35070600d2866.js","/nurseverse-v3/_expo/static/js/web/LegalScreen-a0d1702ccd624d6ca02587cf5116c749.js","/nurseverse-v3/_expo/static/js/web/LessonDetailScreen-a200acb0e264c2133af588d500b98230.js","/nurseverse-v3/_expo/static/js/web/LibraryScreen-a5b465b6f124e3149fc4564806dfee06.js","/nurseverse-v3/_expo/static/js/web/MessagesScreen-841e4fd00df71e213e49a505bc058bdc.js","/nurseverse-v3/_expo/static/js/web/NclexDiagnosticScreen-23cb7f116cd848279bbfd2778092e012.js","/nurseverse-v3/_expo/static/js/web/NotificationsScreen-00dc1cda090de9df032f5ff493725b9e.js","/nurseverse-v3/_expo/static/js/web/OwnerScreen-24c8419037e6d4ba87f2a2e46381da13.js","/nurseverse-v3/_expo/static/js/web/PartnersScreen-1ca150fbf5b7e3ce15d533b393c0ccfb.js","/nurseverse-v3/_expo/static/js/web/PassportScreen-86646525f3bb2bb48b4e1682d588903e.js","/nurseverse-v3/_expo/static/js/web/ProfileScreen-9dbce46e1eab649ca5e96a3141d2df4f.js","/nurseverse-v3/_expo/static/js/web/QuizRunnerScreen-1b7c3ebb32aacf7db12d202d9b755150.js","/nurseverse-v3/_expo/static/js/web/QuizzesScreen-c97a6300d93d9927639657de5d9d66ac.js","/nurseverse-v3/_expo/static/js/web/ReviewScreen-fe947bd7f3b07a6872a7ed2d923521c5.js","/nurseverse-v3/_expo/static/js/web/SettingsScreen-e2628eeb3e109b7a1a865f6b1f224426.js","/nurseverse-v3/_expo/static/js/web/SimulationLabScreen-575a5ce7c44d8d4b131f898b431b38ab.js","/nurseverse-v3/_expo/static/js/web/SkillGalaxyScreen-b7103caa24bacefe5a207280e383366c.js","/nurseverse-v3/_expo/static/js/web/SkillsLabScreen-d70fd1626877473c234583f674499d3f.js","/nurseverse-v3/_expo/static/js/web/SpecialtiesScreen-e800ad00f238f4073fbece223fd309b4.js","/nurseverse-v3/_expo/static/js/web/SpecialtyDetailScreen-554d874b84444b3f5cb2cd9da88997bc.js","/nurseverse-v3/_expo/static/js/web/StoreScreen-f34a2e94634c51b472e3d810879d73e4.js","/nurseverse-v3/_expo/static/js/web/StudyPlanScreen-64f08b6e9f094b233208550e06ffb6f5.js","/nurseverse-v3/_expo/static/js/web/ToolsScreen-65cef4e19b4913263e1049fc41a17099.js","/nurseverse-v3/_expo/static/js/web/TutorScreen-ab93e975860015dfa9b0ae88932c151d.js","/nurseverse-v3/_expo/static/js/web/VirtualPatientScreen-23c3274da8b6889d6df96a301a9f67d1.js","/nurseverse-v3/_expo/static/js/web/WardV2Screen-7eb0ce6d8299df1b2c90cc9faa0f1b57.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-d6a328cf87aa762f2a27ec3df9f49ec7.js","/nurseverse-v3/_expo/static/js/web/AnalyticsScreen-464ea7c877eb75ee496cc2aab9457f04.js","/nurseverse-v3/_expo/static/js/web/AuthoringScreen-11d99fb8efc6d6a919c134abe8adeaf9.js","/nurseverse-v3/_expo/static/js/web/BodyMapScreen-5db0b3c283568510f494fdda6bc4081d.js","/nurseverse-v3/_expo/static/js/web/CalculatorScreen-a182ac63672b2b9982fc0b9ff8a9681b.js","/nurseverse-v3/_expo/static/js/web/CertificateScreen-acd7d6fd75f48950f6009dbc26b8c8cf.js","/nurseverse-v3/_expo/static/js/web/ChallengesScreen-181f24a35b3dcf7a335a148dc60df94f.js","/nurseverse-v3/_expo/static/js/web/ClinicalCasesScreen-cd27db77ba157262edbd4b62aa28d268.js","/nurseverse-v3/_expo/static/js/web/ClinicalCoachScreen-3378c77df833b9a2a27c3cdae96f9bc9.js","/nurseverse-v3/_expo/static/js/web/CodeBlueSimScreen-2599d77eaef308512c8529b0540179f9.js","/nurseverse-v3/_expo/static/js/web/CommunityScreen-406ac1b3d4d27c80aedbe0b7f676400e.js","/nurseverse-v3/_expo/static/js/web/CompetencyScreen-9278d4e64e8aa8edf2aa1461500233ba.js","/nurseverse-v3/_expo/static/js/web/CurriculumScreen-46991abc6eee482ef1b3ad63f9b8845b.js","/nurseverse-v3/_expo/static/js/web/DKACarePlanScreen-7a4e23075545d1b0d867c78f7548427b.js","/nurseverse-v3/_expo/static/js/web/DiseaseDetailScreen-a8204a6ec7ae4f0f40f5d2c5fdd3e53f.js","/nurseverse-v3/_expo/static/js/web/DiseasesScreen-2392c670866fc711e7968859aef3b5ff.js","/nurseverse-v3/_expo/static/js/web/DoctorChannelsScreen-2b2c2b450715da3f6700e893651fc45a.js","/nurseverse-v3/_expo/static/js/web/DrugReferenceScreen-a781cbc8ba82f26957c850f53bc97d7e.js","/nurseverse-v3/_expo/static/js/web/ExamScreen-95cfd1cdd8537e692595daac23c4a59a.js","/nurseverse-v3/_expo/static/js/web/FlashcardDeckScreen-954638737c88c0bf520bc4f334c7e19a.js","/nurseverse-v3/_expo/static/js/web/FlashcardsScreen-b50eac45165b1db7793a7f808a228878.js","/nurseverse-v3/_expo/static/js/web/ForumScreen-2df569d8713971cdedf2e223f27136e0.js","/nurseverse-v3/_expo/static/js/web/GeneratedCaseScreen-5c585eddb892102c009f1a47c4145c11.js","/nurseverse-v3/_expo/static/js/web/HospitalScreen-cb5e26951e3da0896ebf4eedc41cadc3.js","/nurseverse-v3/_expo/static/js/web/InstructorScreen-0384541068fd4ecf24d6a521a2e835f1.js","/nurseverse-v3/_expo/static/js/web/LearningPathScreen-89142ecc320f127e33ca49caeaf186a9.js","/nurseverse-v3/_expo/static/js/web/LegalScreen-9784fede0cc05f6613c895b4959e1f83.js","/nurseverse-v3/_expo/static/js/web/LessonDetailScreen-f85188aeca3bf24e418d438ce7fe7164.js","/nurseverse-v3/_expo/static/js/web/LibraryScreen-373da419813cbb11f31fd31dc065feee.js","/nurseverse-v3/_expo/static/js/web/MessagesScreen-590f8c680e6f0a9a21f6096523e140cd.js","/nurseverse-v3/_expo/static/js/web/NclexDiagnosticScreen-744e464b8ee2caba8815172ad1c6d0cf.js","/nurseverse-v3/_expo/static/js/web/NotificationsScreen-79f2953739aef30ebc65fe251902339b.js","/nurseverse-v3/_expo/static/js/web/OwnerScreen-ac293e4ebea0a274fce158155d47f531.js","/nurseverse-v3/_expo/static/js/web/PartnersScreen-270a88969b9a6ffd966e7fd844312cf6.js","/nurseverse-v3/_expo/static/js/web/PassportScreen-769562a9bf35c0a3dde134d1c9ec0ff3.js","/nurseverse-v3/_expo/static/js/web/ProfileScreen-44bdbfd6c899cb994feb5d441ff8e279.js","/nurseverse-v3/_expo/static/js/web/QuizRunnerScreen-2243a271164ad7dd2f37cc722bd27a78.js","/nurseverse-v3/_expo/static/js/web/QuizzesScreen-3e983678d39dc127dce819922371053f.js","/nurseverse-v3/_expo/static/js/web/ReviewScreen-3c2912597d70b1dae7f5b4921660bb23.js","/nurseverse-v3/_expo/static/js/web/SettingsScreen-b68dcb29e08bd0e2fb1f333acfadaf09.js","/nurseverse-v3/_expo/static/js/web/SimulationLabScreen-f8ff7fffe9d20f878806e525fa402c96.js","/nurseverse-v3/_expo/static/js/web/SkillGalaxyScreen-4b33ba0862af798c35379bdfde1036f6.js","/nurseverse-v3/_expo/static/js/web/SkillsLabScreen-b59fab1aedff93e51d0bb1af4a60a514.js","/nurseverse-v3/_expo/static/js/web/SpecialtiesScreen-7133b9114ed294df18cee76a73c89bcc.js","/nurseverse-v3/_expo/static/js/web/SpecialtyDetailScreen-3712ebca6684efc8320c35f0a0daeb1c.js","/nurseverse-v3/_expo/static/js/web/StoreScreen-aca71716a61b50a6e45f42cf480c4ae2.js","/nurseverse-v3/_expo/static/js/web/StudyPlanScreen-3531508a26a673a0b2614581cd9c43b0.js","/nurseverse-v3/_expo/static/js/web/ToolsScreen-610556c7eb7a504deb6612c681fb4e97.js","/nurseverse-v3/_expo/static/js/web/TutorScreen-88db251416d75dd25b934d8e6337a6b1.js","/nurseverse-v3/_expo/static/js/web/VirtualPatientScreen-b4b729406a6d42cb1bbb6afeb3a5d60b.js","/nurseverse-v3/_expo/static/js/web/WardV2Screen-6f44f9ecf8b23a752123ba9296765344.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(SHELL_CACHE)
-      .then((c) => Promise.allSettled([...SHELL, ...PRECACHE].map((url) => c.add(url))))
+      .then((c) =>
+        Promise.allSettled(
+          [...SHELL, ...PRECACHE].map((url) => c.add(new Request(url, { cache: 'reload' })))
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });
@@ -68,6 +85,22 @@ self.addEventListener('activate', (event) => {
       }
       await Promise.all(stale.map((k) => caches.delete(k)));
       await self.clients.claim();
+      // Upgrade rescue (Phase 26): an open page still running the old
+      // build in memory would keep requesting deleted chunk hashes.
+      // Reload it once under the new worker. stale.length > 0 means
+      // this replaced an older shell; a first install has no stale
+      // cache and must not reload the learner's first visit. The new
+      // worker is already active, so the reload cannot re-trigger
+      // this activation (no loop).
+      if (stale.length > 0) {
+        const scope = (self.registration && self.registration.scope) || '';
+        const windows = await self.clients.matchAll({ type: 'window' });
+        await Promise.all(
+          windows
+            .filter((client) => !scope || client.url.startsWith(scope))
+            .map((client) => client.navigate(client.url).catch(() => undefined))
+        );
+      }
     })()
   );
 });
