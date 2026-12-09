@@ -32,7 +32,7 @@
     </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-d6a328cf87aa762f2a27ec3df9f49ec7.js" defer></script>
+  <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-e01a3484836e9b6069942de0780732b2.js" defer></script>
 
 <script>
 (function () {
@@ -43,8 +43,9 @@
     var t = event.target;
     if (!t || t.tagName !== 'SCRIPT' || !/_expo//.test(t.src || '')) return;
     try {
-      if (!sessionStorage.getItem('nv-stale-reload')) {
-        sessionStorage.setItem('nv-stale-reload', '1');
+      var last = Number(sessionStorage.getItem('nv-stale-reload') || 0);
+      if (!last || Date.now() - last > 120000) {
+        sessionStorage.setItem('nv-stale-reload', String(Date.now()));
         window.location.reload();
         return;
       }
@@ -63,7 +64,7 @@
     window.location.reload();
   });
   navigator.serviceWorker
-    .register('/nurseverse-v3/sw.js?v=d6a328cf87aa762f2a27ec3df9f49ec7', { updateViaCache: 'none' })
+    .register('/nurseverse-v3/sw.js?v=e01a3484836e9b6069942de0780732b2', { updateViaCache: 'none' })
     .then(function (reg) {
       function check() { reg.update().catch(function () {}); }
       check();
