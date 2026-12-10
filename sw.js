@@ -40,7 +40,7 @@
    projects, and their caches are not ours to delete. Every lookup is
    likewise scoped to the owning cache instead of caches.match(),
    which searches every cache on the origin. */
-const SHELL_CACHE = 'nurseverse-v3-shell-v28';
+const SHELL_CACHE = 'nurseverse-v3-shell-v29';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
