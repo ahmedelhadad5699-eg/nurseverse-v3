@@ -2,7 +2,7 @@
  "chunks": [
   {
    "level": 0,
-   "bytes": 796531
+   "bytes": 800766
   },
   {
    "level": 1,
@@ -77,5 +77,5 @@
    "bytes": 968492
   }
  ],
- "totalBytes": 20803908
+ "totalBytes": 20808143
 }
