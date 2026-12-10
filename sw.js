@@ -40,7 +40,7 @@
    projects, and their caches are not ours to delete. Every lookup is
    likewise scoped to the owning cache instead of caches.match(),
    which searches every cache on the origin. */
-const SHELL_CACHE = 'nurseverse-v3-shell-v24';
+const SHELL_CACHE = 'nurseverse-v3-shell-v25';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -49,7 +49,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-63fa8d7cbf6cc6ddbda6155fbb237ea0.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-9d7ef171594f059fec413c3759bd8c2c.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
