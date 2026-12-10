@@ -3,6 +3,7 @@
 // 2. web app manifest link (installable PWA);
 // 3. service worker registration (offline app shell + static asset cache).
 import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import { join as joinPath } from 'node:path';
 
 const path = 'dist/index.html';
@@ -126,4 +127,14 @@ if (existsSync(swPath)) {
     writeFileSync(swPath, sw);
     console.log(`patched dist/sw.js precache (${precache.length} bundle/font URLs)`);
   }
+}
+
+// 6. narration guard. The published audio index once pointed lesson IDs at
+// narration that taught a different lesson (see docs/narration-incident-
+// 2026-12-10.md). Nothing under dist/audio may be published unless it is on
+// the reviewed allowlist, so the build fails here instead of on the live site.
+const guard = spawnSync(process.execPath, ['scripts/narration-guard.mjs', 'dist'], { stdio: 'inherit' });
+if (guard.status !== 0) {
+  console.error('narration guard failed: dist/audio is not publishable (see docs/narration-incident-2026-12-10.md)');
+  process.exit(1);
 }
