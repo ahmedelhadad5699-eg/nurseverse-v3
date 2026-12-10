@@ -44,7 +44,9 @@
 // prefetch cut from ~17.8 MB to <=128 KB screen chunks only, and
 // cache writes no longer block chunk responses (below). Bumping the
 // shell version purges orphaned hashed chunks from older builds.
-const SHELL_CACHE = 'nurseverse-v3-shell-v45';
+// v46 design round: hero contrast, responsive audit, skeleton/empty
+// states across screens.
+const SHELL_CACHE = 'nurseverse-v3-shell-v46';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -53,7 +55,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-b68a576de06f08d80a3e9d29536662db.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-f2b2f5bfe100385636ee5756a68e98b7.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
