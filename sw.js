@@ -49,7 +49,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-9d7ef171594f059fec413c3759bd8c2c.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-92268ec180a577041c7a17eab3a16d66.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -86,17 +86,6 @@ self.addEventListener('activate', (event) => {
         }
       }
       await Promise.all(stale.map((k) => caches.delete(k)));
-      // Narration kill switch (Dec 10, 2026): the published audio index
-      // pointed lesson IDs at narration that taught a different lesson, so
-      // narration is withdrawn until a verified allowlist exists. Drop the
-      // cached index and every cached audio response, so a browser that
-      // already downloaded or heard tracks cannot replay them offline.
-      try {
-        const content = await caches.open(CONTENT_CACHE);
-        for (const req of await content.keys()) {
-          if (/\/audio\//.test(new URL(req.url).pathname)) await content.delete(req);
-        }
-      } catch (e) {}
       await self.clients.claim();
       // Upgrade rescue (Phase 26): an open page still running the old
       // build in memory would keep requesting deleted chunk hashes.
@@ -195,18 +184,27 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Narration kill switch (Dec 10, 2026): nothing under /audio/ is served
-  // from cache or written to cache any more. The index and the tracks go
-  // straight to the network, so a withdrawn track cannot be replayed from a
-  // learner's phone and a stale index cannot outlive a publish.
-  if (url.pathname.includes('/audio/')) {
+  if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
     event.respondWith(
-      fetch(new Request(req.url, { cache: 'no-store' })).catch(() => offlineResponse())
+      caches
+        .open(CONTENT_CACHE)
+        .then((cache) => cache.match(req, { ignoreSearch: true }).then((hit) => ({ cache, hit })))
+        .then(({ cache, hit }) => {
+          if (hit) return hit;
+          return fetch(req)
+            .then(async (res) => {
+              if (res.status === 200) {
+                await cache.put(req, res.clone()).catch(() => undefined);
+              }
+              return res;
+            })
+            .catch(() => offlineResponse());
+        })
     );
     return;
   }
 
-  if (url.pathname.includes('/content/')) {
+  if (url.pathname.includes('/content/') || url.pathname.endsWith('/audio/index.json')) {
     staleWhileRevalidate(event, CONTENT_CACHE);
     return;
   }
