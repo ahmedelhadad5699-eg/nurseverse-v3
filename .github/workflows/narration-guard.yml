@@ -1,0 +1,65 @@
+name: narration guard
+
+# Durable stop for the 2026-12-10 narration incident: the published audio
+# index pointed lesson IDs at narration that taught a different lesson.
+# Narration stays off until scripts/narration/allowlist.json carries reviewed
+# tracks. This job runs on a schedule because the publisher of gh-pages is an
+# outside build that does not run this repo's workflows: if that build ever
+# republishes audio/, this job withdraws it again within the hour and goes red.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/narration-guard.mjs'
+      - 'scripts/narration/allowlist.json'
+      - '.github/workflows/narration-guard.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: narration-guard
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone the published branch
+        run: |
+          git clone --depth 1 --branch gh-pages \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" /tmp/site
+
+      - name: Check the published tree against the allowlist
+        id: check
+        run: |
+          set +e
+          node scripts/narration-guard.mjs /tmp/site
+          echo "result=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Withdraw anything that is not on the allowlist
+        if: steps.check.outputs.result != '0'
+        run: |
+          node scripts/narration-guard.mjs --repair /tmp/site || true
+          cd /tmp/site
+          git config user.name 'NurseVerse narration guard'
+          git config user.email 'alaqadelrateb.eg@gmail.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to withdraw"
+          else
+            git commit -m "Narration guard: withdraw tracks that are not on the allowlist"
+            git push origin HEAD:gh-pages
+          fi
+
+      - name: Fail the run when narration had to be withdrawn
+        if: steps.check.outputs.result != '0'
+        run: |
+          echo "::error::Narration was published that is not on the reviewed allowlist and has been withdrawn from gh-pages. Keep dist/audio out of the publish until scripts/narration/allowlist.json carries reviewed tracks."
+          exit 1

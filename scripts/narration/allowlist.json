@@ -1,0 +1,4 @@
+{
+  "note": "Reviewed narration tracks that may be published. Empty means narration is withdrawn: audio/index.json must be empty and no tracks may be published. Each entry needs a named human reviewer before it can go on this list. See scripts/narration-guard.mjs.",
+  "tracks": []
+}
