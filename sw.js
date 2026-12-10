@@ -40,7 +40,11 @@
    projects, and their caches are not ours to delete. Every lookup is
    likewise scoped to the owning cache instead of caches.match(),
    which searches every cache on the origin. */
-const SHELL_CACHE = 'nurseverse-v3-shell-v42';
+// v44 (Phase 67 page-loading fix): Drug Reference eager, background
+// prefetch cut from ~17.8 MB to <=128 KB screen chunks only, and
+// cache writes no longer block chunk responses (below). Bumping the
+// shell version purges orphaned hashed chunks from older builds.
+const SHELL_CACHE = 'nurseverse-v3-shell-v44';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -49,7 +53,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-8124e5d5c3b6acae1bf1363fa296fb98.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-44400198ed17c08602f16f97536f946a.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -120,10 +124,15 @@ function staleWhileRevalidate(event, cacheName) {
     caches.open(cacheName).then(async (cache) => {
       const cached = await cache.match(req);
       const network = fetch(req)
-        .then(async (res) => {
+        .then((res) => {
           // Only full 200s: a 206 partial must never become the
-          // cached copy served to the next request.
-          if (res.status === 200) await cache.put(req, res.clone()).catch(() => undefined);
+          // cached copy served to the next request. Phase 67: the
+          // write runs under waitUntil instead of being awaited, so
+          // a slow cache write never delays the response the learner
+          // is waiting on.
+          if (res.status === 200) {
+            event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
+          }
           return res;
         })
         .catch(() => cached || offlineResponse());
@@ -192,9 +201,9 @@ self.addEventListener('fetch', (event) => {
         .then(({ cache, hit }) => {
           if (hit) return hit;
           return fetch(req)
-            .then(async (res) => {
+            .then((res) => {
               if (res.status === 200) {
-                await cache.put(req, res.clone()).catch(() => undefined);
+                event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
               }
               return res;
             })
@@ -226,9 +235,15 @@ self.addEventListener('fetch', (event) => {
       .then(({ cache, hit }) => {
         if (hit) return hit;
         return fetch(req)
-          .then(async (res) => {
+          .then((res) => {
+            // Hashed chunks are immutable, so cache-first is safe; a
+            // stale-shell 404 is never cached (res.ok gate) and the
+            // lazy loader's reload rescue handles it. Phase 67: do
+            // not await the cache write — the tapped screen's chunk
+            // (up to ~784 KB for CodeBlueSim) must reach the page as
+            // soon as it arrives, not after Cache Storage settles.
             if (res.ok && (url.pathname.includes('/_expo/') || url.pathname.includes('/assets/'))) {
-              await cache.put(req, res.clone()).catch(() => undefined);
+              event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
             }
             return res;
           })
