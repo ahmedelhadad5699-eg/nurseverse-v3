@@ -40,7 +40,7 @@
    projects, and their caches are not ours to delete. Every lookup is
    likewise scoped to the owning cache instead of caches.match(),
    which searches every cache on the origin. */
-const SHELL_CACHE = 'nurseverse-v3-shell-v34';
+const SHELL_CACHE = 'nurseverse-v3-shell-v35';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -86,6 +86,17 @@ self.addEventListener('activate', (event) => {
         }
       }
       await Promise.all(stale.map((k) => caches.delete(k)));
+      // Narration kill switch (Dec 10, 2026): the published audio index
+      // pointed lesson IDs at narration that taught a different lesson, so
+      // narration is withdrawn until a verified allowlist exists. Drop the
+      // cached index and every cached audio response, so a browser that
+      // already downloaded or heard tracks cannot replay them offline.
+      try {
+        const content = await caches.open(CONTENT_CACHE);
+        for (const req of await content.keys()) {
+          if (/\/audio\//.test(new URL(req.url).pathname)) await content.delete(req);
+        }
+      } catch (e) {}
       await self.clients.claim();
       // Upgrade rescue (Phase 26): an open page still running the old
       // build in memory would keep requesting deleted chunk hashes.
@@ -184,27 +195,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
+  // Narration kill switch (Dec 10, 2026): nothing under /audio/ is served
+  // from cache or written to cache any more. The index and the tracks go
+  // straight to the network, so a withdrawn track cannot be replayed from a
+  // learner's phone and a stale index cannot outlive a publish.
+  if (url.pathname.includes('/audio/')) {
     event.respondWith(
-      caches
-        .open(CONTENT_CACHE)
-        .then((cache) => cache.match(req, { ignoreSearch: true }).then((hit) => ({ cache, hit })))
-        .then(({ cache, hit }) => {
-          if (hit) return hit;
-          return fetch(req)
-            .then(async (res) => {
-              if (res.status === 200) {
-                await cache.put(req, res.clone()).catch(() => undefined);
-              }
-              return res;
-            })
-            .catch(() => offlineResponse());
-        })
+      fetch(new Request(req.url, { cache: 'no-store' })).catch(() => offlineResponse())
     );
     return;
   }
 
-  if (url.pathname.includes('/content/') || url.pathname.endsWith('/audio/index.json')) {
+  if (url.pathname.includes('/content/')) {
     staleWhileRevalidate(event, CONTENT_CACHE);
     return;
   }
