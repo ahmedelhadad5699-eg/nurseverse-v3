@@ -54,13 +54,14 @@
 // the content-hashed precache (entry/font/logo) past the HTTP cache,
 // failed precache entries retry once, and the root install icons
 // cache-first like other static assets. Bump purges v55 orphans.
+// v66 (2026-12-11 Supabase migration to NurseVerseV3; social gated): purge v65 shell pointing at old project.
 // v65 (owner console removed from platform; incl. v64 web/data security): navigation responses are cached as the
 // shell ONLY when they are HTML, and SWR entries only when the
 // content type matches the route — a navigation to a same-origin
 // JSON/PNG (or a mis-served error page) can no longer poison the
 // cached shell/content that offline launches then trust. Bump also
 // purges any shell cached under the old rule.
-const SHELL_CACHE = 'nurseverse-v3-shell-v65';
+const SHELL_CACHE = 'nurseverse-v3-shell-v66';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -98,7 +99,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-602547531052b84bfcc2677845d49a65.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-a13c38a839a2b35bc86e33c53fbf07bd.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
