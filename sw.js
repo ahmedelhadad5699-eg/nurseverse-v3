@@ -54,7 +54,13 @@
 // the content-hashed precache (entry/font/logo) past the HTTP cache,
 // failed precache entries retry once, and the root install icons
 // cache-first like other static assets. Bump purges v55 orphans.
-const SHELL_CACHE = 'nurseverse-v3-shell-v63';
+// v64 (web/data security): navigation responses are cached as the
+// shell ONLY when they are HTML, and SWR entries only when the
+// content type matches the route — a navigation to a same-origin
+// JSON/PNG (or a mis-served error page) can no longer poison the
+// cached shell/content that offline launches then trust. Bump also
+// purges any shell cached under the old rule.
+const SHELL_CACHE = 'nurseverse-v3-shell-v64';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -92,7 +98,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-ecb9271dba6879dc63ef1d6bdecccaef.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-46247da49d67dbd0849447b9cc4a13ce.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -174,7 +180,16 @@ function offlineResponse() {
   });
 }
 
-function staleWhileRevalidate(event, cacheName, maxAgeMs) {
+// Content types a route may cache. A 200 with the wrong type (HTML
+// error page for a .json, captive-portal page for audio) is returned
+// to the page but never stored, so it cannot poison later launches.
+function cacheableType(res, types) {
+  if (!types) return true;
+  const type = (res.headers.get('content-type') || '').toLowerCase();
+  return types.some((expected) => type.includes(expected));
+}
+
+function staleWhileRevalidate(event, cacheName, maxAgeMs, types) {
   const req = event.request;
   event.respondWith(
     caches.open(cacheName).then(async (cache) => {
@@ -194,7 +209,7 @@ function staleWhileRevalidate(event, cacheName, maxAgeMs) {
           // write runs under waitUntil instead of being awaited, so
           // a slow cache write never delays the response the learner
           // is waiting on.
-          if (res.status === 200) {
+          if (res.status === 200 && cacheableType(res, types)) {
             event.waitUntil(cache.put(req, stampedCopy(res)).catch(() => undefined));
           }
           return res;
@@ -253,7 +268,7 @@ self.addEventListener('fetch', (event) => {
     // Legal pages are real documents, not app routes: serve their own
     // cached copy offline instead of the app shell.
     if (/\/(privacy|terms|data-deletion)\.html$/.test(url.pathname)) {
-      staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS);
+      staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS, ['text/html']);
       return;
     }
     event.respondWith(
@@ -272,7 +287,11 @@ self.addEventListener('fetch', (event) => {
         event.waitUntil(
           network
             .then((res) => {
-              if (!res.ok) return undefined;
+              // Only an HTML document may become the cached shell: a
+              // navigation to manifest.json / an icon / a content
+              // chunk returns 200 too, and caching it as index.html
+              // would poison every offline launch (cache poisoning).
+              if (!res.ok || !cacheableType(res, ['text/html'])) return undefined;
               const copy = res.clone();
               return cachePromise.then((cache) => cache.put('./index.html', copy));
             })
@@ -299,12 +318,12 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
-    staleWhileRevalidate(event, CONTENT_CACHE, AUDIO_MAX_AGE_MS);
+    staleWhileRevalidate(event, CONTENT_CACHE, AUDIO_MAX_AGE_MS, ['audio/', 'application/octet-stream']);
     return;
   }
 
   if (url.pathname.includes('/content/') || url.pathname.endsWith('/audio/index.json')) {
-    staleWhileRevalidate(event, CONTENT_CACHE, CONTENT_MAX_AGE_MS);
+    staleWhileRevalidate(event, CONTENT_CACHE, CONTENT_MAX_AGE_MS, ['application/json', 'text/plain']);
     return;
   }
 
@@ -314,7 +333,14 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('/terms.html') ||
     url.pathname.endsWith('/data-deletion.html')
   ) {
-    staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS);
+    staleWhileRevalidate(
+      event,
+      SHELL_CACHE,
+      SHELL_DOC_MAX_AGE_MS,
+      url.pathname.endsWith('/manifest.json')
+        ? ['application/manifest+json', 'application/json']
+        : ['text/html']
+    );
     return;
   }
 
@@ -339,6 +365,15 @@ self.addEventListener('fetch', (event) => {
             // 10-minute HTTP cache expires.
             if (
               res.ok &&
+              cacheableType(res, [
+                'javascript',
+                'text/css',
+                'font/',
+                'application/font',
+                'application/x-font',
+                'image/',
+                'application/octet-stream',
+              ]) &&
               (url.pathname.includes('/_expo/') ||
                 url.pathname.includes('/assets/') ||
                 url.pathname.endsWith('/icon-512.png') ||

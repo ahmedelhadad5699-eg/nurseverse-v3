@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
+<!-- Static legal page: no script, no external load of any kind.
+     GitHub Pages cannot set headers, so the policy rides in meta;
+     frame-ancestors is unavailable in meta form (honest limit). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#04101F" />
 <title>Privacy Policy — NurseVerse V3</title>
