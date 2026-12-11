@@ -54,7 +54,7 @@
 // the content-hashed precache (entry/font/logo) past the HTTP cache,
 // failed precache entries retry once, and the root install icons
 // cache-first like other static assets. Bump purges v55 orphans.
-const SHELL_CACHE = 'nurseverse-v3-shell-v60';
+const SHELL_CACHE = 'nurseverse-v3-shell-v61';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
