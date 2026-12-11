@@ -48,7 +48,7 @@
 // states across screens.
 // v47: Drug Reference eager again (entry shrunk via catalog-index
 // summary cap); purge orphaned v46 chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v50';
+const SHELL_CACHE = 'nurseverse-v3-shell-v52';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -57,7 +57,7 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './ico
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-757b8d2506579355d63a80c80e3c6e12.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-f86c9d5475eb6e2a11c1acf3c79fb3b0.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
