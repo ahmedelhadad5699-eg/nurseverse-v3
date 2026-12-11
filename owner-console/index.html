@@ -30,22 +30,35 @@ a{color:var(--cyan)}
 <div class="wrap">
 <h1>NurseVerse Owner Console</h1>
 <p class="ar">لوحة تحكم صاحب المنصة — صفحة مستقلة خارج المنصة</p>
-<p class="msg">Private platform control. This page is separate from the NurseVerse app; access needs the server-side owner role plus your device PIN.</p>
+<p class="msg">Private platform control. This page is separate from the NurseVerse app; access needs the server-side owner role plus your fingerprint on this device.</p>
+<p class="ar">الدخول بدور المالك على الخادم وبصمة صباعك على الجهاز ده</p>
 
 <section id="signin" class="card">
 <h2>Owner sign-in</h2><p class="ar">تسجيل دخول المالك</p>
 <label>Email</label><input id="email" type="email" autocomplete="username">
 <label>Password</label><input id="password" type="password" autocomplete="current-password">
 <button id="signinBtn" class="primary">Sign in</button>
+<button id="forgotBtn">Forgot password?</button>
+<button id="resendBtn" class="hidden">Resend confirmation email</button>
+<p class="ar">نسيت كلمة السر؟ هنبعتلك رابط تأكيد على إيميلك</p>
 <p id="signinMsg" class="msg"></p>
 </section>
 
-<section id="pin" class="card hidden">
-<h2 id="pinTitle">Device PIN</h2><p class="ar">رقم PIN الخاص بالجهاز</p>
-<label>PIN (6–12 digits)</label><input id="pinInput" type="password" inputmode="numeric" autocomplete="off">
-<button id="pinBtn" class="primary">Unlock</button>
-<button id="pinSignout">Sign out</button>
-<p id="pinMsg" class="msg"></p>
+<section id="recover" class="card hidden">
+<h2>Set a new password</h2><p class="ar">حط كلمة سر جديدة</p>
+<p class="msg">You opened the confirmation link from your email. Choose a new password (8+ characters), then sign in again.</p>
+<label>New password</label><input id="newPassword" type="password" autocomplete="new-password">
+<label>Confirm new password</label><input id="newPassword2" type="password" autocomplete="new-password">
+<button id="recoverBtn" class="primary">Save new password</button>
+<p id="recoverMsg" class="msg"></p>
+</section>
+
+<section id="unlock" class="card hidden">
+<h2 id="unlockTitle">Unlock with fingerprint</h2><p class="ar">افتح ببصمة صباعك</p>
+<p id="unlockHint" class="msg">Tap the button and touch your fingerprint sensor.</p>
+<button id="bioBtn" class="primary">👆 Unlock with fingerprint</button>
+<button id="bioSignout">Sign out</button>
+<p id="bioMsg" class="msg"></p>
 </section>
 
 <main id="console" class="hidden">
@@ -76,8 +89,9 @@ GitHub: <a href="https://github.com/ahmedelhadad5699-eg/nurseverse-v3" target="_
 
 <section class="card">
 <h2>Security</h2><p class="ar">الأمان</p>
-<p class="msg">Two keys: (1) server-side owner role in reviewer_roles — assigned only from the Supabase dashboard, never from a client; (2) this device PIN (stored only as a salted hash on this device). Auto-lock after 10 minutes. Account deletion, roles and total server users stay in the Supabase dashboard under your account.</p>
-<button id="changePinBtn">Change device PIN</button>
+<p class="msg">Two keys: (1) server-side owner role in reviewer_roles — assigned only from the Supabase dashboard, never from a client; (2) your fingerprint on this device (WebAuthn — your fingerprint never leaves the device; only a public key is kept here). Auto-lock after 10 minutes. Account deletion, roles and total server users stay in the Supabase dashboard under your account.</p>
+<p class="ar">بصمتك ما بتخرجش من جهازك أبداً</p>
+<button id="resetBioBtn">Reset fingerprint on this device</button>
 </section>
 </main>
 </div>
@@ -86,17 +100,111 @@ GitHub: <a href="https://github.com/ahmedelhadad5699-eg/nurseverse-v3" target="_
 'use strict';
 const SUPABASE_URL='https://bddrzagtzuhrhytthfwp.supabase.co';
 const SUPABASE_KEY='sb_publishable_LK9MRlhCuIkg9a_dElbCaA_CfSw9gqZ';
-const PIN_KEY='nv-owner-pin-v1';
-let session=null, identity=null, lockTimer=null, pinFails=0, pinLockedUntil=0;
+const BIO_KEY='nv-owner-webauthn-v1';
+const OLD_PIN_KEY='nv-owner-pin-v1';
+let session=null, identity=null, lockTimer=null;
 const $=id=>document.getElementById(id);
 const show=(id,on)=>$(id).classList.toggle('hidden',!on);
 
-async function sha256(text){
-  const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
-}
+const b64url=buf=>btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const unb64url=str=>{const b=atob(str.replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0));};
+const concat=(...arrs)=>{const out=new Uint8Array(arrs.reduce((n,a)=>n+a.length,0));let o=0;for(const a of arrs){out.set(a,o);o+=a.length;}return out;};
 function armAutoLock(){clearTimeout(lockTimer);lockTimer=setTimeout(lock,10*60*1000);}
-function lock(){show('console',false);if(session){show('pin',true);$('pinTitle').textContent='Device PIN — locked';}}
+function lock(){show('console',false);if(session)showUnlock('Locked — unlock with your fingerprint.');}
+
+function enrolledBio(){
+  try{const rec=JSON.parse(localStorage.getItem(BIO_KEY)||'null');
+    return rec&&session&&rec.userId===session.userId&&rec.credentialId?rec:null;}catch(e){return null;}
+}
+async function bioAvailable(){
+  if(!window.isSecureContext||!window.PublicKeyCredential||!navigator.credentials)return false;
+  try{return await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable();}catch(e){return false;}
+}
+async function showUnlock(hint){
+  show('signin',false);show('recover',false);show('unlock',true);
+  const rec=enrolledBio();
+  $('unlockTitle').textContent=rec?'Unlock with fingerprint':'Set up fingerprint unlock';
+  $('unlockHint').textContent=hint||(rec?'Tap the button and touch your fingerprint sensor.':
+    'First time on this device: tap the button and touch your fingerprint sensor to register it. No PIN needed.');
+  $('bioBtn').textContent=rec?'👆 Unlock with fingerprint':'👆 Register fingerprint and unlock';
+  $('bioMsg').textContent='';
+  if(!(await bioAvailable())){
+    $('bioBtn').disabled=true;
+    $('bioMsg').innerHTML='<span class="err">Fingerprint unlock is not available in this browser/device. Open this page on your phone with a fingerprint sensor.</span><br>فتح البصمة مش متاح على الجهاز ده — افتح الصفحة من موبايلك اللي فيه بصمة.';
+  }else{$('bioBtn').disabled=false;}
+}
+function unlockConsole(){
+  show('unlock',false);show('console',true);
+  $('who').textContent='Signed in as '+identity.displayName+' ('+identity.role+') · '+session.email;
+  armAutoLock();refresh();
+}
+function derToRaw(der){
+  let o=0;if(der[o++]!==0x30)throw new Error('bad signature');
+  if(der[o]&0x80)o+=1+(der[o]&0x7f);else o++;
+  const readInt=()=>{if(der[o++]!==0x02)throw new Error('bad signature');
+    let len=der[o++];let v=der.slice(o,o+len);o+=len;
+    while(v.length>32&&v[0]===0)v=v.slice(1);
+    const out=new Uint8Array(32);out.set(v,32-v.length);return out;};
+  return concat(readInt(),readInt());
+}
+async function verifyAssertion(cred,rec,challenge){
+  if(b64url(cred.rawId)!==rec.credentialId)return false;
+  const clientData=new Uint8Array(cred.response.clientDataJSON);
+  const cd=JSON.parse(new TextDecoder().decode(clientData));
+  if(cd.type!=='webauthn.get'||cd.challenge!==b64url(challenge)||cd.origin!==location.origin)return false;
+  const authData=new Uint8Array(cred.response.authenticatorData);
+  if(authData.length<37)return false;
+  const flags=authData[32];
+  if(!(flags&0x01)||!(flags&0x04))return false; // user present + user verified (fingerprint)
+  const rpHash=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(location.hostname)));
+  if(!rpHash.every((b,i)=>b===authData[i]))return false;
+  if(rec.publicKey&&(rec.alg===-7||rec.alg===-257)){
+    const algo=rec.alg===-7?{name:'ECDSA',namedCurve:'P-256'}:{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'};
+    const key=await crypto.subtle.importKey('spki',unb64url(rec.publicKey),algo,false,['verify']);
+    const signed=concat(authData,new Uint8Array(await crypto.subtle.digest('SHA-256',clientData)));
+    let sig=new Uint8Array(cred.response.signature);
+    if(rec.alg===-7)sig=derToRaw(sig);
+    return crypto.subtle.verify(rec.alg===-7?{name:'ECDSA',hash:'SHA-256'}:'RSASSA-PKCS1-v1_5',key,sig,signed);
+  }
+  return true;
+}
+async function bioSubmit(){
+  if(!session)return;
+  $('bioBtn').disabled=true;$('bioMsg').textContent='Waiting for your fingerprint…';
+  try{
+    const rec=enrolledBio();
+    if(!rec){
+      const cred=await navigator.credentials.create({publicKey:{
+        challenge:crypto.getRandomValues(new Uint8Array(32)),
+        rp:{name:'NurseVerse Owner Console'},
+        user:{id:new TextEncoder().encode(session.userId),name:session.email,displayName:identity.displayName},
+        pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],
+        authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'preferred'},
+        attestation:'none',timeout:120000}});
+      if(!cred)throw new Error('no credential');
+      const pub=cred.response.getPublicKey?cred.response.getPublicKey():null;
+      localStorage.setItem(BIO_KEY,JSON.stringify({v:1,userId:session.userId,
+        credentialId:b64url(cred.rawId),
+        publicKey:pub?b64url(pub):null,
+        alg:cred.response.getPublicKeyAlgorithm?cred.response.getPublicKeyAlgorithm():null,
+        createdAt:new Date().toISOString()}));
+      localStorage.removeItem(OLD_PIN_KEY);
+    }else{
+      const challenge=crypto.getRandomValues(new Uint8Array(32));
+      const cred=await navigator.credentials.get({publicKey:{
+        challenge,timeout:120000,userVerification:'required',
+        allowCredentials:[{type:'public-key',id:unb64url(rec.credentialId),transports:['internal']}]}});
+      if(!cred||!(await verifyAssertion(cred,rec,challenge))){
+        $('bioMsg').innerHTML='<span class="err">Fingerprint not verified. Try again.</span><br>البصمة ما اتأكدتش، جرّب تاني.';
+        $('bioBtn').disabled=false;return;
+      }
+    }
+    $('bioMsg').textContent='';unlockConsole();
+  }catch(e){
+    $('bioBtn').disabled=false;
+    $('bioMsg').innerHTML='<span class="err">Fingerprint was cancelled or not recognised. Tap and try again.</span><br>البصمة اتلغت أو ما اتعرفتش، دوس وجرّب تاني.';
+  }
+}
 
 async function signIn(){
   const email=$('email').value.trim(), password=$('password').value;
@@ -106,7 +214,13 @@ async function signIn(){
       method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},
       body:JSON.stringify({email,password})});
     const body=await res.json().catch(()=>null);
-    if(!res.ok||!body||!body.access_token||!body.user){$('signinMsg').innerHTML='<span class="err">Wrong email or password.</span>';return;}
+    if(!res.ok||!body||!body.access_token||!body.user){
+      const m=(body&&(body.msg||body.message||body.error_description))||'';
+      if(/confirm/i.test(m)){
+        show('resendBtn',true);
+        $('signinMsg').innerHTML='<span class="err">Your email is not confirmed yet. Open the confirmation link in your email, or resend it below.</span><br>إيميلك لسه ما اتأكدش — افتح رابط التأكيد في إيميلك أو ابعته تاني.';
+      }else{$('signinMsg').innerHTML='<span class="err">Wrong email or password.</span>';}
+      return;}
     const roleRes=await fetch(SUPABASE_URL+'/rest/v1/reviewer_roles?select=role,display_name,credentials,organisation&user_id=eq.'+body.user.id,
       {headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+body.access_token}});
     const roles=await roleRes.json().catch(()=>null);
@@ -118,37 +232,76 @@ async function signIn(){
     session={accessToken:body.access_token,userId:body.user.id,email};
     identity={role:row.role,displayName:(row.display_name||email),credentials:row.credentials||null};
     $('password').value='';
-    show('signin',false);show('pin',true);
-    $('pinTitle').textContent=localStorage.getItem(PIN_KEY)?'Device PIN':'Set your device PIN';
-    $('pinBtn').textContent=localStorage.getItem(PIN_KEY)?'Unlock':'Set PIN and unlock';
+    showUnlock();
   }catch(e){$('signinMsg').innerHTML='<span class="err">Could not reach the server.</span>';}
 }
 
-async function pinSubmit(){
-  const pin=$('pinInput').value.trim();
-  if(!/^\d{6,12}$/.test(pin)){$('pinMsg').innerHTML='<span class="err">PIN must be 6–12 digits.</span>';return;}
-  if(Date.now()<pinLockedUntil){$('pinMsg').innerHTML='<span class="err">Too many attempts. Wait a minute.</span>';return;}
-  const stored=localStorage.getItem(PIN_KEY);
-  if(!stored){
-    const salt=[...crypto.getRandomValues(new Uint8Array(16))].map(b=>b.toString(16).padStart(2,'0')).join('');
-    localStorage.setItem(PIN_KEY,JSON.stringify({salt,hash:await sha256(salt+pin)}));
-  }else{
-    const {salt,hash}=JSON.parse(stored);
-    if(await sha256(salt+pin)!==hash){
-      pinFails++;if(pinFails>=5){pinLockedUntil=Date.now()+60000;pinFails=0;}
-      $('pinMsg').innerHTML='<span class="err">Wrong PIN.</span>';return;
-    }
+async function forgotPassword(){
+  const email=$('email').value.trim();
+  if(!email){$('signinMsg').innerHTML='<span class="err">Write your email first, then tap Forgot password.</span><br>اكتب إيميلك الأول وبعدين دوس نسيت كلمة السر.';return;}
+  $('forgotBtn').disabled=true;$('signinMsg').textContent='Sending confirmation email…';
+  try{
+    const res=await fetch(SUPABASE_URL+'/auth/v1/recover?redirect_to='+encodeURIComponent(location.origin+location.pathname),{
+      method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},
+      body:JSON.stringify({email})});
+    if(res.status===429){$('signinMsg').innerHTML='<span class="err">Too many emails. Wait a few minutes and try again.</span>';}
+    else if(!res.ok){$('signinMsg').innerHTML='<span class="err">Could not send the email. Check the address and try again.</span>';}
+    else{$('signinMsg').innerHTML='<span class="ok">Confirmation email sent. Open the link in your email to set a new password.</span><br>بعتنا إيميل التأكيد — افتح الرابط اللي فيه وحط كلمة سر جديدة.';}
+  }catch(e){$('signinMsg').innerHTML='<span class="err">Could not reach the server.</span>';}
+  $('forgotBtn').disabled=false;
+}
+async function resendConfirmation(){
+  const email=$('email').value.trim();
+  if(!email)return;
+  $('resendBtn').disabled=true;
+  try{
+    const res=await fetch(SUPABASE_URL+'/auth/v1/resend',{method:'POST',
+      headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},
+      body:JSON.stringify({type:'signup',email,
+        options:{emailRedirectTo:location.origin+location.pathname}})});
+    $('signinMsg').innerHTML=res.ok
+      ?'<span class="ok">Confirmation email resent. Open the link in your email, then sign in.</span><br>بعتنا إيميل التأكيد تاني.'
+      :'<span class="err">Could not resend. Wait a few minutes and try again.</span>';
+  }catch(e){$('signinMsg').innerHTML='<span class="err">Could not reach the server.</span>';}
+  $('resendBtn').disabled=false;
+}
+let recoveryToken=null;
+function checkRecoveryLink(){
+  const hash=new URLSearchParams(location.hash.replace(/^#/,''));
+  const type=hash.get('type'), token=hash.get('access_token');
+  const err=hash.get('error_description')||hash.get('error');
+  if(err){$('signinMsg').innerHTML='<span class="err">That email link expired or was already used. Tap Forgot password to get a new one.</span><br>رابط الإيميل انتهى أو اتستخدم — دوس نسيت كلمة السر عشان يوصلك واحد جديد.';
+    history.replaceState(null,'',location.pathname);return;}
+  if(token&&(type==='recovery'||type==='signup'||type==='invite')){
+    recoveryToken=token;
+    history.replaceState(null,'',location.pathname);
+    show('signin',false);show('unlock',false);show('console',false);show('recover',true);
+    if(type!=='recovery')$('recoverMsg').innerHTML='<span class="ok">Email confirmed. Set your password, then sign in.</span><br>الإيميل اتأكد، حط كلمة السر وسجّل دخول.';
   }
-  pinFails=0;$('pinInput').value='';$('pinMsg').textContent='';
-  show('pin',false);show('console',true);
-  $('who').textContent='Signed in as '+identity.displayName+' ('+identity.role+') · '+session.email;
-  armAutoLock();refresh();
+}
+async function saveNewPassword(){
+  const pw=$('newPassword').value, pw2=$('newPassword2').value;
+  if(pw.length<8){$('recoverMsg').innerHTML='<span class="err">Password must be at least 8 characters.</span>';return;}
+  if(pw!==pw2){$('recoverMsg').innerHTML='<span class="err">The two passwords do not match.</span><br>كلمتين السر مش زي بعض.';return;}
+  if(!recoveryToken){$('recoverMsg').innerHTML='<span class="err">Open the confirmation link from your email first.</span>';return;}
+  $('recoverBtn').disabled=true;$('recoverMsg').textContent='Saving…';
+  try{
+    const res=await fetch(SUPABASE_URL+'/auth/v1/user',{method:'PUT',
+      headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+recoveryToken,'Content-Type':'application/json'},
+      body:JSON.stringify({password:pw})});
+    if(!res.ok){$('recoverMsg').innerHTML='<span class="err">Could not save. The link may have expired — request a new one from Forgot password.</span>';$('recoverBtn').disabled=false;return;}
+    await fetch(SUPABASE_URL+'/auth/v1/logout',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+recoveryToken}}).catch(()=>{});
+    recoveryToken=null;$('newPassword').value='';$('newPassword2').value='';
+    show('recover',false);show('signin',true);
+    $('signinMsg').innerHTML='<span class="ok">New password saved. Sign in with it now.</span><br>كلمة السر الجديدة اتحفظت، سجّل دخول بيها دلوقتي.';
+  }catch(e){$('recoverMsg').innerHTML='<span class="err">Could not reach the server.</span>';}
+  $('recoverBtn').disabled=false;
 }
 
 async function signOut(){
   if(session)await fetch(SUPABASE_URL+'/auth/v1/logout',{method:'POST',headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+session.accessToken}}).catch(()=>{});
   session=null;identity=null;clearTimeout(lockTimer);
-  show('console',false);show('pin',false);show('signin',true);
+  show('console',false);show('unlock',false);show('recover',false);show('signin',true);
 }
 
 async function countTable(table){
@@ -235,13 +388,16 @@ async function act(row,action,btn){
 
 function refresh(){loadStats();loadQueue();}
 $('signinBtn').onclick=signIn;
-$('pinBtn').onclick=pinSubmit;
-$('pinSignout').onclick=signOut;
+$('forgotBtn').onclick=forgotPassword;
+$('resendBtn').onclick=resendConfirmation;
+$('recoverBtn').onclick=saveNewPassword;
+$('bioBtn').onclick=bioSubmit;
+$('bioSignout').onclick=signOut;
 $('signoutBtn').onclick=signOut;
 $('lockBtn').onclick=lock;
 $('refreshBtn').onclick=refresh;
-$('changePinBtn').onclick=()=>{localStorage.removeItem(PIN_KEY);lock();
-  $('pinTitle').textContent='Set your new device PIN';$('pinBtn').textContent='Set PIN and unlock';};
+$('resetBioBtn').onclick=()=>{localStorage.removeItem(BIO_KEY);lock();};
+checkRecoveryLink();
 document.addEventListener('pointerdown',()=>{if(session&&!$('console').classList.contains('hidden'))armAutoLock();});
 </script>
 </body>
