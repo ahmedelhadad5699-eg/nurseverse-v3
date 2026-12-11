@@ -48,16 +48,36 @@
 // states across screens.
 // v47: Drug Reference eager again (entry shrunk via catalog-index
 // summary cap); purge orphaned v46 chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v52';
+const SHELL_CACHE = 'nurseverse-v3-shell-v53';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './privacy.html', './terms.html', './data-deletion.html'];
+// icon-512.png (81,709 B) is deliberately NOT precached: it is only
+// needed for the install prompt / installed icon, which the browser
+// fetches online from the manifest. Precaching it made the install
+// download compete with the entry bundle on a first visit for no
+// offline-shell benefit. icon-192 stays (apple-touch / small icon).
+const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './privacy.html', './terms.html', './data-deletion.html'];
+// Navigation network-first, but a hung connection (captive portal,
+// dead 4G) must not hold a learner with a cached shell hostage:
+// after this long the cached shell serves and the network response,
+// if it eventually arrives, still refreshes the cached shell.
+const NAV_TIMEOUT_MS = 4000;
+// Stale-while-revalidate freshness windows. Without one, EVERY open
+// of a downloaded lesson re-downloaded its whole content chunk
+// (~0.8-1.4 MB JSON) in the background, competing with the audio /
+// images the learner actually tapped. Inside the window the cached
+// copy serves with no network at all; after it, SWR revalidates as
+// before, so unhashed chunks still never pin stale curriculum for
+// more than a few hours. Legal/manifest get a shorter window.
+const CONTENT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+const SHELL_DOC_MAX_AGE_MS = 60 * 60 * 1000;
+const CACHED_AT_HEADER = 'x-nv-cached-at';
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
 // the entry chunk + icon font ONLY (Phase 27). Precaching all ~50 lazy
 // chunks (~8 MB) on install saturated Ahmed's 4G connection and starved
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-f86c9d5475eb6e2a11c1acf3c79fb3b0.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-7565c2a831d969e3388386799f29aa52.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -122,11 +142,19 @@ function offlineResponse() {
   });
 }
 
-function staleWhileRevalidate(event, cacheName) {
+function staleWhileRevalidate(event, cacheName, maxAgeMs) {
   const req = event.request;
   event.respondWith(
     caches.open(cacheName).then(async (cache) => {
       const cached = await cache.match(req);
+      // Fresh enough: serve with zero network (see CONTENT_MAX_AGE_MS).
+      // Copies cached before this header existed, or put by the app's
+      // explicit offline-pack download, have no stamp and revalidate
+      // once, which stamps them.
+      if (cached && maxAgeMs) {
+        const stampedAt = Number(cached.headers.get(CACHED_AT_HEADER) || 0);
+        if (stampedAt && Date.now() - stampedAt < maxAgeMs) return cached;
+      }
       const network = fetch(req)
         .then((res) => {
           // Only full 200s: a 206 partial must never become the
@@ -135,7 +163,7 @@ function staleWhileRevalidate(event, cacheName) {
           // a slow cache write never delays the response the learner
           // is waiting on.
           if (res.status === 200) {
-            event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
+            event.waitUntil(cache.put(req, stampedCopy(res)).catch(() => undefined));
           }
           return res;
         })
@@ -147,6 +175,24 @@ function staleWhileRevalidate(event, cacheName) {
       return network;
     })
   );
+}
+
+// Clone a 200 response with a cache timestamp header so the SWR
+// freshness window above can tell how old the cached copy is. Falls
+// back to a plain clone where Headers/stream bodies are unavailable.
+function stampedCopy(res) {
+  try {
+    if (typeof Headers === 'undefined' || !res.body) return res.clone();
+    const headers = new Headers(res.headers);
+    headers.set(CACHED_AT_HEADER, String(Date.now()));
+    return new Response(res.clone().body, {
+      status: res.status,
+      statusText: res.statusText,
+      headers,
+    });
+  } catch (e) {
+    return res.clone();
+  }
 }
 
 // Phase 22: tapping the local study reminder focuses the open app
@@ -175,24 +221,47 @@ self.addEventListener('fetch', (event) => {
     // Legal pages are real documents, not app routes: serve their own
     // cached copy offline instead of the app shell.
     if (/\/(privacy|terms|data-deletion)\.html$/.test(url.pathname)) {
-      staleWhileRevalidate(event, SHELL_CACHE);
+      staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS);
       return;
     }
     event.respondWith(
-      fetch(req, { cache: 'no-store' })
-        .then(async (res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            const cache = await caches.open(SHELL_CACHE);
-            await cache.put('./index.html', copy).catch(() => undefined);
-          }
-          return res;
-        })
-        .catch(async () => {
-          const cache = await caches.open(SHELL_CACHE);
-          const shell = (await cache.match('./index.html')) || (await cache.match('./'));
-          return shell || offlineResponse();
-        })
+      (async () => {
+        const cachePromise = caches.open(SHELL_CACHE);
+        // Start the network first; the cache lookup runs alongside it
+        // instead of delaying the fresh-shell fetch.
+        const network = fetch(req, { cache: 'no-store' });
+        // Refresh the cached shell under waitUntil, never awaited:
+        // the navigation response must not wait on Cache Storage
+        // (same Phase 67 rule as chunk writes). This handler is
+        // registered before the race below subscribes, so the clone
+        // is taken before the browser can consume the body. It also
+        // keeps the worker alive if the timeout wins and the fresh
+        // shell arrives late.
+        event.waitUntil(
+          network
+            .then((res) => {
+              if (!res.ok) return undefined;
+              const copy = res.clone();
+              return cachePromise.then((cache) => cache.put('./index.html', copy));
+            })
+            .catch(() => undefined)
+        );
+        const cache = await cachePromise;
+        const shell = (await cache.match('./index.html')) || (await cache.match('./'));
+        if (!shell) return network.catch(() => offlineResponse());
+        const networkOrShell = network.catch(() => shell);
+        if (typeof setTimeout !== 'function') return networkOrShell;
+        // Hung network + cached shell: serve the shell after
+        // NAV_TIMEOUT_MS instead of a blank wait. A fast network
+        // still wins the race, so new builds land on next launch
+        // exactly as before; a slow-but-alive network updates the
+        // cached shell via waitUntil above, and the page's SW
+        // update check picks up the new worker from there.
+        return Promise.race([
+          networkOrShell,
+          new Promise((resolve) => setTimeout(() => resolve(shell), NAV_TIMEOUT_MS)),
+        ]);
+      })()
     );
     return;
   }
@@ -218,7 +287,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.includes('/content/') || url.pathname.endsWith('/audio/index.json')) {
-    staleWhileRevalidate(event, CONTENT_CACHE);
+    staleWhileRevalidate(event, CONTENT_CACHE, CONTENT_MAX_AGE_MS);
     return;
   }
 
@@ -228,7 +297,7 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('/terms.html') ||
     url.pathname.endsWith('/data-deletion.html')
   ) {
-    staleWhileRevalidate(event, SHELL_CACHE);
+    staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS);
     return;
   }
 
