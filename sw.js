@@ -48,7 +48,11 @@
 // states across screens.
 // v47: Drug Reference eager again (entry shrunk via catalog-index
 // summary cap); purge orphaned v46 chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v55';
+// v56 (tech-to-10 perf/reliability): install no longer re-downloads
+// the content-hashed precache (entry/font/logo) past the HTTP cache,
+// failed precache entries retry once, and the root install icons
+// cache-first like other static assets. Bump purges v55 orphans.
+const SHELL_CACHE = 'nurseverse-v3-shell-v56';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -78,22 +82,42 @@ const AUDIO_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const SHELL_DOC_MAX_AGE_MS = 60 * 60 * 1000;
 const CACHED_AT_HEADER = 'x-nv-cached-at';
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
-// the entry chunk + icon font ONLY (Phase 27). Precaching all ~50 lazy
+// the entry chunk + icon font + brand logo ONLY (Phase 27; logo added
+// v56 so the offline boot/auth screens keep their branding — the first
+// visit is uncontrolled while registration is deferred, so the logo
+// otherwise never entered this cache). Precaching all ~50 lazy
 // chunks (~8 MB) on install saturated Ahmed's 4G connection and starved
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-0158137ceb7f632bb650682c88cdb728.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-39bf8138da8204da654923c7998d929d.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(SHELL_CACHE)
-      .then((c) =>
-        Promise.allSettled(
-          [...SHELL, ...PRECACHE].map((url) => c.add(new Request(url, { cache: 'reload' })))
-        )
-      )
+      .then((c) => {
+        // SHELL URLs are unhashed: cache:'reload' so a stale HTTP-cache
+        // copy (GitHub Pages max-age=600) is never pinned into the new
+        // shell. PRECACHE URLs are content-hashed (entry/font/logo),
+        // so an HTTP-cache copy is byte-identical by construction —
+        // cache:'default' lets install reuse the copy first paint just
+        // downloaded instead of re-downloading ~4.7 MB past the cache
+        // on every install/update, competing with the learner's taps.
+        // A failed entry retries once with 'reload' (flaky 4G drop, or
+        // a poisoned HTTP-cache entry): precache is what makes a
+        // first-visit-then-offline relaunch work, so one transient
+        // failure must not silently leave a blank offline shell.
+        // allSettled still: install itself never fails on one URL.
+        const addWithRetry = (url, mode) =>
+          c
+            .add(new Request(url, { cache: mode }))
+            .catch(() => c.add(new Request(url, { cache: 'reload' })));
+        return Promise.allSettled([
+          ...SHELL.map((url) => addWithRetry(url, 'reload')),
+          ...PRECACHE.map((url) => addWithRetry(url, 'default')),
+        ]);
+      })
       .then(() => self.skipWaiting())
   );
 });
@@ -306,7 +330,18 @@ self.addEventListener('fetch', (event) => {
             // not await the cache write — the tapped screen's chunk
             // (up to ~784 KB for CodeBlueSim) must reach the page as
             // soon as it arrives, not after Cache Storage settles.
-            if (res.ok && (url.pathname.includes('/_expo/') || url.pathname.includes('/assets/'))) {
+            // Root install icons are unhashed but shell-versioned:
+            // the v56 bump purges any stale copy, and caching them
+            // keeps the install prompt / favicon working offline
+            // instead of a network fetch on every launch after the
+            // 10-minute HTTP cache expires.
+            if (
+              res.ok &&
+              (url.pathname.includes('/_expo/') ||
+                url.pathname.includes('/assets/') ||
+                url.pathname.endsWith('/icon-512.png') ||
+                url.pathname.endsWith('/favicon.ico'))
+            ) {
               event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
             }
             return res;
