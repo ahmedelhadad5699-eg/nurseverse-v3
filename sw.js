@@ -48,7 +48,7 @@
 // states across screens.
 // v47: Drug Reference eager again (entry shrunk via catalog-index
 // summary cap); purge orphaned v46 chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v54';
+const SHELL_CACHE = 'nurseverse-v3-shell-v55';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -69,6 +69,12 @@ const NAV_TIMEOUT_MS = 4000;
 // before, so unhashed chunks still never pin stale curriculum for
 // more than a few hours. Legal/manifest get a shorter window.
 const CONTENT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+// Narration audio: SWR with a 7-day freshness window. Cache-first
+// forever meant a corrected re-recording never reached a learner who
+// had already heard the old track; inside the window playback is
+// still zero-network, after it the cached copy plays instantly while
+// a fresh copy revalidates in the background (206s never cached).
+const AUDIO_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
 const SHELL_DOC_MAX_AGE_MS = 60 * 60 * 1000;
 const CACHED_AT_HEADER = 'x-nv-cached-at';
 // scripts/patch-web-html.mjs replaces this empty list in dist/sw.js with
@@ -77,7 +83,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-2c35684e9ced09e4f60b7684e657b0fc.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-0158137ceb7f632bb650682c88cdb728.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -267,22 +273,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3')) {
-    event.respondWith(
-      caches
-        .open(CONTENT_CACHE)
-        .then((cache) => cache.match(req, { ignoreSearch: true }).then((hit) => ({ cache, hit })))
-        .then(({ cache, hit }) => {
-          if (hit) return hit;
-          return fetch(req)
-            .then((res) => {
-              if (res.status === 200) {
-                event.waitUntil(cache.put(req, res.clone()).catch(() => undefined));
-              }
-              return res;
-            })
-            .catch(() => offlineResponse());
-        })
-    );
+    staleWhileRevalidate(event, CONTENT_CACHE, AUDIO_MAX_AGE_MS);
     return;
   }
 
