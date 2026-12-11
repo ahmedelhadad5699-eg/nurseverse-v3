@@ -24,14 +24,20 @@ button:disabled{opacity:.5}
 .row{border-top:1px solid #1D3A55;padding:10px 0}
 a{color:var(--cyan)}
 .hidden{display:none}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.tabs button{margin:0}.tabs button.on{background:var(--cyan);color:#04101F;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border-bottom:1px solid #1D3A55;padding:7px 6px;text-align:left;vertical-align:top;word-break:break-word}
+.bar{height:10px;background:#12314D;border-radius:6px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--cyan)}
+.badge{display:inline-block;border:1px solid var(--cyan);color:var(--cyan);border-radius:999px;padding:1px 8px;font-size:12px}
+.scroll{overflow-x:auto}.kpi b{font-size:30px}.small{font-size:12px;color:var(--muted)}
+@media(max-width:640px){body{padding:10px}h1{font-size:22px}.grid{grid-template-columns:repeat(auto-fit,minmax(128px,1fr))}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <h1>NurseVerse Owner Console</h1>
 <p class="ar">لوحة تحكم صاحب المنصة — صفحة مستقلة خارج المنصة</p>
-<p class="msg">Private platform control. This page is separate from the NurseVerse app; access needs the server-side owner role plus your fingerprint on this device.</p>
-<p class="ar">الدخول بدور المالك على الخادم وبصمة صباعك على الجهاز ده</p>
+<p class="msg">Private platform control. This page is separate from the NurseVerse app; access needs the server-side owner role. Fingerprint is only a fallback if you forget your password — not needed at every unlock.</p>
+<p class="ar">الدخول بدور المالك على الخادم — والبصمة بس لو نسيت كلمة السر، مش كل مرة</p>
 
 <section id="signin" class="card">
 <h2>Owner sign-in</h2><p class="ar">تسجيل دخول المالك</p>
@@ -54,9 +60,10 @@ a{color:var(--cyan)}
 </section>
 
 <section id="unlock" class="card hidden">
-<h2 id="unlockTitle">Unlock with fingerprint</h2><p class="ar">افتح ببصمة صباعك</p>
-<p id="unlockHint" class="msg">Tap the button and touch your fingerprint sensor.</p>
+<h2 id="unlockTitle">Locked</h2><p class="ar">مقفولة — افتح بالبصمة أو بكلمة السر</p>
+<p id="unlockHint" class="msg">Unlock with your fingerprint, or sign in with your password instead. Forgot your password? Use Forgot password on the sign-in screen and confirm by email.</p>
 <button id="bioBtn" class="primary">👆 Unlock with fingerprint</button>
+<button id="passwordUnlockBtn">Sign in with password instead</button>
 <button id="bioSignout">Sign out</button>
 <p id="bioMsg" class="msg"></p>
 </section>
@@ -74,9 +81,22 @@ GitHub: <a href="https://github.com/ahmedelhadad5699-eg/nurseverse-v3" target="_
 </section>
 
 <section class="card">
-<h2>Server statistics</h2><p class="ar">إحصاءات الخادم الحقيقية</p>
-<div id="stats" class="grid"></div>
-<p id="statsMsg" class="msg"></p>
+<h2>Owner dashboard — all details &amp; statistics</h2><p class="ar">لوحة المالك — كل التفاصيل والإحصائيات الحقيقية</p>
+<p id="dashMsg" class="msg">Loading real server data…</p>
+<div>
+<button id="exportJsonBtn">Export JSON</button>
+<button id="exportUsersBtn">Export users CSV</button>
+<label style="display:inline-block;margin:6px"><input id="autoRefresh" type="checkbox" style="width:auto;min-height:auto"> Auto-refresh every 60s</label>
+</div>
+<div class="tabs" id="dashTabs"></div>
+<div id="dashBody"></div>
+</section>
+
+<section class="card">
+<h2>Platform health</h2><p class="ar">صحة المنصة</p>
+<div id="health" class="grid"></div>
+<p class="msg">Platform build figures (751 lessons · 26,770 questions · 16,788 flashcards · 222 diseases · 11 simulations · 7 exam courses · 10 specialty tracks) are the published build contents; every number above them is live from your server. Zero fake users or data.</p>
+<p class="ar">كل الأرقام من الخادم حقيقية — صفر مستخدمين أو بيانات وهمية</p>
 </section>
 
 <section class="card">
@@ -89,9 +109,9 @@ GitHub: <a href="https://github.com/ahmedelhadad5699-eg/nurseverse-v3" target="_
 
 <section class="card">
 <h2>Security</h2><p class="ar">الأمان</p>
-<p class="msg">Two keys: (1) server-side owner role in reviewer_roles — assigned only from the Supabase dashboard, never from a client; (2) your fingerprint on this device (WebAuthn — your fingerprint never leaves the device; only a public key is kept here). Auto-lock after 10 minutes. Account deletion, roles and total server users stay in the Supabase dashboard under your account.</p>
+<p class="msg">Sign in with email + password and you are in — fingerprint is NOT asked at every unlock. It is only an optional fallback on this device if you forget your password or the console auto-locks (10 minutes): register it once here, then unlock with your finger instead of typing the password. If you forget the password completely, use Forgot password and confirm by email. Your fingerprint never leaves the device (WebAuthn; only a public key is kept here). Server-side owner role in reviewer_roles is assigned only from the Supabase dashboard.</p>
 <p class="ar">بصمتك ما بتخرجش من جهازك أبداً</p>
-<button id="resetBioBtn">Reset fingerprint on this device</button>
+<button id="registerBioBtn" class="primary">👆 Register fingerprint (fallback only)</button><button id="resetBioBtn">Reset fingerprint on this device</button><p id="securityMsg" class="msg"></p>
 </section>
 </main>
 </div>
@@ -110,7 +130,7 @@ const b64url=buf=>btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/
 const unb64url=str=>{const b=atob(str.replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(b,c=>c.charCodeAt(0));};
 const concat=(...arrs)=>{const out=new Uint8Array(arrs.reduce((n,a)=>n+a.length,0));let o=0;for(const a of arrs){out.set(a,o);o+=a.length;}return out;};
 function armAutoLock(){clearTimeout(lockTimer);lockTimer=setTimeout(lock,10*60*1000);}
-function lock(){show('console',false);if(session)showUnlock('Locked — unlock with your fingerprint.');}
+function lock(){show('console',false);clearTimeout(lockTimer);if(session&&enrolledBio()){showUnlock('Locked. Unlock with your fingerprint, or sign in with your password instead.');}else if(session){session=null;identity=null;show('unlock',false);show('signin',true);$('signinMsg').textContent='Locked. Sign in with your password.';}}
 
 function enrolledBio(){
   try{const rec=JSON.parse(localStorage.getItem(BIO_KEY)||'null');
@@ -123,10 +143,10 @@ async function bioAvailable(){
 async function showUnlock(hint){
   show('signin',false);show('recover',false);show('unlock',true);
   const rec=enrolledBio();
-  $('unlockTitle').textContent=rec?'Unlock with fingerprint':'Set up fingerprint unlock';
-  $('unlockHint').textContent=hint||(rec?'Tap the button and touch your fingerprint sensor.':
-    'First time on this device: tap the button and touch your fingerprint sensor to register it. No PIN needed.');
-  $('bioBtn').textContent=rec?'👆 Unlock with fingerprint':'👆 Register fingerprint and unlock';
+  $('unlockTitle').textContent='Locked';
+  $('unlockHint').textContent=hint||'Unlock with your fingerprint, or sign in with your password instead.';
+  $('bioBtn').textContent='👆 Unlock with fingerprint';
+  $('bioBtn').classList.toggle('hidden',!rec);
   $('bioMsg').textContent='';
   if(!(await bioAvailable())){
     $('bioBtn').disabled=true;
@@ -173,23 +193,8 @@ async function bioSubmit(){
   $('bioBtn').disabled=true;$('bioMsg').textContent='Waiting for your fingerprint…';
   try{
     const rec=enrolledBio();
-    if(!rec){
-      const cred=await navigator.credentials.create({publicKey:{
-        challenge:crypto.getRandomValues(new Uint8Array(32)),
-        rp:{name:'NurseVerse Owner Console'},
-        user:{id:new TextEncoder().encode(session.userId),name:session.email,displayName:identity.displayName},
-        pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],
-        authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'preferred'},
-        attestation:'none',timeout:120000}});
-      if(!cred)throw new Error('no credential');
-      const pub=cred.response.getPublicKey?cred.response.getPublicKey():null;
-      localStorage.setItem(BIO_KEY,JSON.stringify({v:1,userId:session.userId,
-        credentialId:b64url(cred.rawId),
-        publicKey:pub?b64url(pub):null,
-        alg:cred.response.getPublicKeyAlgorithm?cred.response.getPublicKeyAlgorithm():null,
-        createdAt:new Date().toISOString()}));
-      localStorage.removeItem(OLD_PIN_KEY);
-    }else{
+    if(!rec){$('bioMsg').textContent='No fingerprint registered on this device. Sign in with your password.';$('bioBtn').disabled=false;return;}
+    {
       const challenge=crypto.getRandomValues(new Uint8Array(32));
       const cred=await navigator.credentials.get({publicKey:{
         challenge,timeout:120000,userVerification:'required',
@@ -232,7 +237,7 @@ async function signIn(){
     session={accessToken:body.access_token,userId:body.user.id,email};
     identity={role:row.role,displayName:(row.display_name||email),credentials:row.credentials||null};
     $('password').value='';
-    showUnlock();
+    show('signin',false);unlockConsole();
   }catch(e){$('signinMsg').innerHTML='<span class="err">Could not reach the server.</span>';}
 }
 
@@ -304,28 +309,156 @@ async function signOut(){
   show('console',false);show('unlock',false);show('recover',false);show('signin',true);
 }
 
-async function countTable(table){
-  try{
-    const res=await fetch(SUPABASE_URL+'/rest/v1/'+table+'?select=*&limit=1',
-      {headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+session.accessToken,Prefer:'count=exact',Range:'0-0'}});
-    const range=res.headers.get('content-range');
-    if(!res.ok||!range)return null;
-    const total=range.split('/')[1];
-    return total==='*'?null:Number(total);
-  }catch(e){return null;}
-}
 
-async function loadStats(){
-  const tables=[['profiles','Learner profiles'],['forum_posts','Forum posts'],['forum_reports','Forum reports'],
-    ['community_groups','Community groups'],['competition_teams','Competition teams'],
-    ['clinical_reviews','Review decisions'],['reviewer_roles','Reviewer roles'],['certificates','Certificates']];
-  $('stats').innerHTML='';
-  for(const [table,label] of tables){
-    const n=await countTable(table);
-    const div=document.createElement('div');div.className='stat';
-    div.innerHTML='<b>'+(n===null?'—':n)+'</b>'+label+(n===null?'<div class="msg">not readable for this role</div>':'');
-    $('stats').appendChild(div);
+let dash=null, dashTab='Overview', autoTimer=null;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>v===null||v===undefined?'—':Number(v).toLocaleString('en-US');
+const when=v=>v?new Date(v).toLocaleString():'—';
+function kpis(items){return '<div class="grid">'+items.map(([v,l,ar])=>'<div class="stat kpi"><b>'+esc(v)+'</b>'+esc(l)+(ar?'<div class="small" dir="rtl">'+esc(ar)+'</div>':'')+'</div>').join('')+'</div>';}
+function breakdown(title,rows){if(!rows||!rows.length)return '<h3>'+esc(title)+'</h3><p class="msg">No data yet.</p>';
+  const max=Math.max(...rows.map(r=>Number(r.n)||0),1);
+  return '<h3>'+esc(title)+'</h3><div class="scroll"><table>'+rows.map(r=>'<tr><td>'+esc(r.k)+'</td><td style="width:45%"><div class="bar"><i style="width:'+Math.round(100*(Number(r.n)||0)/max)+'%"></i></div></td><td>'+fmt(r.n)+'</td></tr>').join('')+'</table></div>';}
+function series(title,rows,key){if(!rows||!rows.length)return '';
+  const max=Math.max(...rows.map(r=>Number(r[key])||0),1);
+  return '<h3>'+esc(title)+'</h3><div class="scroll"><table>'+rows.map(r=>'<tr><td>'+esc(String(r.day).slice(0,10))+'</td><td style="width:45%"><div class="bar"><i style="width:'+Math.round(100*(Number(r[key])||0)/max)+'%"></i></div></td><td>'+fmt(r[key])+'</td></tr>').join('')+'</table></div>';}
+function tableOf(head,rows){if(!rows||!rows.length)return '<p class="msg">No records yet — real zero, nothing invented.</p>';
+  return '<div class="scroll"><table><tr>'+head.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr>'+rows.join('')+'</table></div>';}
+
+async function rpc(name,args){
+  const res=await fetch(SUPABASE_URL+'/rest/v1/rpc/'+name,{method:'POST',
+    headers:{apikey:SUPABASE_KEY,Authorization:'Bearer '+session.accessToken,'Content-Type':'application/json'},
+    body:JSON.stringify(args||{})});
+  const body=await res.json().catch(()=>null);
+  if(!res.ok)throw new Error((body&&body.message)||('HTTP '+res.status));
+  return body;
+}
+async function loadDashboard(){
+  $('dashMsg').textContent='Loading real server data…';
+  try{
+    dash=await rpc('owner_dashboard');
+    $('dashMsg').innerHTML='<span class="ok">Live server data · updated '+esc(when(dash.generated_at))+'</span>';
+    renderDash();
+  }catch(e){
+    $('dashMsg').innerHTML='<span class="err">Could not load owner statistics: '+esc(e.message)+'</span>';
   }
+}
+function renderDash(){
+  if(!dash)return;
+  const tabs=['Overview','Users','Learning','Community','Competitions','Content','System'];
+  $('dashTabs').innerHTML=tabs.map(t=>'<button data-tab="'+t+'" class="'+(t===dashTab?'on':'')+'">'+t+'</button>').join('');
+  $('dashTabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{dashTab=b.dataset.tab;renderDash();});
+  const u=dash.users,l=dash.learning,c=dash.community,k=dash.competitions,t=dash.content,y=dash.system;
+  let h='';
+  if(dashTab==='Overview'){
+    h=kpis([[fmt(u.total),'Total users','إجمالي المستخدمين'],[fmt(u.confirmed),'Confirmed emails','إيميلات مؤكدة'],
+      [fmt(u.new_7d),'New users (7 days)','مستخدمين جدد'],[fmt(u.active_7d),'Active (7 days)','نشطين'],
+      [fmt(l.lessons_completed),'Lessons completed','دروس مكتملة'],[fmt(l.quiz_attempts),'Quiz attempts','محاولات اختبار'],
+      [fmt(c.posts),'Forum posts','منشورات'],[fmt(c.reports_open),'Open reports','بلاغات مفتوحة'],
+      [fmt(k.teams),'Competition teams','فرق مسابقات'],[fmt(t.certificates_active),'Active certificates','شهادات']]);
+    h+=series('Signups — last 30 days',u.signups_30d,'n');
+    h+=series('Study minutes — last 14 days',l.activity_14d,'minutes');
+    h+=breakdown('Users by country',u.by_country)+breakdown('Sign-in providers',u.by_provider);
+  }else if(dashTab==='Users'){
+    h=kpis([[fmt(u.total),'Total','الإجمالي'],[fmt(u.confirmed),'Confirmed','مؤكد'],[fmt(u.unconfirmed),'Unconfirmed','غير مؤكد'],
+      [fmt(u.new_24h),'New 24h','جدد اليوم'],[fmt(u.new_30d),'New 30 days','جدد الشهر'],[fmt(u.active_30d),'Active 30 days','نشطين الشهر'],[fmt(u.profiles),'Profiles','بروفايلات']]);
+    h+=breakdown('By country',u.by_country)+breakdown('By role',u.by_role)+breakdown('By provider',u.by_provider);
+    h+='<h3>Latest users (100)</h3><label>Search</label><input id="userSearch" type="search" placeholder="name, email, country…"><div id="userTable"></div>';
+    $('dashBody').innerHTML=h;
+    const draw=q=>{
+      const rows=(u.recent||[]).filter(r=>!q||JSON.stringify(r).toLowerCase().includes(q.toLowerCase()));
+      $('userTable').innerHTML=tableOf(['Name','Email','Country','Role','Provider','Confirmed','Joined','Last sign-in'],
+        rows.map(r=>'<tr><td>'+esc(r.display_name||'—')+'</td><td>'+esc(r.email)+'</td><td>'+esc(r.country||'—')+'</td><td>'+esc(r.role||'—')+'</td><td>'+esc(r.provider||'—')+'</td><td>'+(r.confirmed?'✅':'—')+'</td><td>'+esc(when(r.created_at))+'</td><td>'+esc(when(r.last_sign_in_at))+'</td></tr>'));
+    };
+    draw('');$('userSearch').oninput=e=>draw(e.target.value);return;
+  }else if(dashTab==='Learning'){
+    h=kpis([[fmt(l.distinct_learners),'Learners with progress','متعلمين'],[fmt(l.lessons_completed),'Lessons completed','دروس مكتملة'],
+      [fmt(l.distinct_lessons),'Distinct lessons touched','دروس مختلفة'],[fmt(Math.round((l.study_seconds||0)/60)),'Study minutes (lessons)','دقائق مذاكرة'],
+      [fmt(l.quiz_attempts),'Quiz attempts','محاولات اختبار'],[(l.quiz_avg_pct??'—')+'%','Average quiz score','متوسط الاختبارات'],
+      [fmt(l.question_attempts),'Questions answered','أسئلة اتجاوبت'],[(l.question_accuracy??'—')+'%','Question accuracy','دقة الأسئلة'],
+      [fmt(l.review_due),'Reviews due now','مراجعات مستحقة'],[fmt(l.simulation_finished)+'/'+fmt(l.simulation_runs),'Simulations finished','محاكاة'],
+      [fmt(l.activity_minutes),'Activity minutes','دقائق نشاط'],[(l.competency_avg??'—'),'Average competency score','متوسط الكفاءات']]);
+    h+=breakdown('Most-touched lessons',l.top_lessons);
+    h+=series('Activity minutes — last 14 days',l.activity_14d,'minutes');
+    h+=series('Activity lessons — last 14 days',l.activity_14d,'lessons');
+  }else if(dashTab==='Community'){
+    h=kpis([[fmt(c.posts),'Posts','منشورات'],[fmt(c.posts_hidden),'Hidden posts','مخفية'],[fmt(c.replies),'Replies','ردود'],
+      [fmt(c.likes),'Likes','إعجاب'],[fmt(c.reactions),'Reactions','تفاعلات'],[fmt(c.follows),'Follows','متابعات'],
+      [fmt(c.shares),'Shares','مشاركات'],[fmt(c.stories),'Stories','قصص'],[fmt(c.groups),'Groups','مجموعات'],
+      [fmt(c.group_members),'Group members','أعضاء مجموعات'],[fmt(c.reports),'Reports','بلاغات'],[fmt(c.reports_open),'Open reports','بلاغات مفتوحة']]);
+    h+=breakdown('Reports by status',c.reports_by_status);
+    h+='<h3>Recent reports — moderation</h3>'+tableOf(['Post','Reason','Status','When','Actions'],
+      (c.recent_reports||[]).map(r=>'<tr><td>'+esc(r.post_title||r.post_id)+'</td><td>'+esc(r.reason)+'</td><td>'+esc(r.status||'open')+'</td><td>'+esc(when(r.created_at))+'</td><td>'
+        +'<button data-hide="'+esc(r.post_id)+'">'+(r.post_hidden?'Unhide post':'Hide post')+'</button>'
+        +'<button data-resolve="'+esc(r.id)+'">Resolve</button><button data-dismiss="'+esc(r.id)+'">Dismiss</button></td></tr>'));
+    h+='<h3>Recent posts</h3>'+tableOf(['Title','Author','Group','Hidden','When','Action'],
+      (c.recent_posts||[]).map(r=>'<tr><td>'+esc(r.title)+'</td><td>'+esc(r.author||'—')+'</td><td>'+esc(r.group_slug||'—')+'</td><td>'+(r.hidden?'yes':'no')+'</td><td>'+esc(when(r.created_at))+'</td><td><button data-hide="'+esc(r.id)+'" data-hidden="'+(r.hidden?'1':'0')+'">'+(r.hidden?'Unhide':'Hide')+'</button></td></tr>'));
+  }else if(dashTab==='Competitions'){
+    h=kpis([[fmt(k.teams),'Teams','فرق'],[fmt(k.members),'Members','أعضاء'],[fmt(k.results),'Rounds played','جولات'],[fmt(k.total_points),'Total points','نقاط']]);
+    h+='<h3>Leaderboard</h3>'+tableOf(['Team','University','Points','Rounds','Best %','Last played'],
+      (k.leaderboard||[]).map(r=>'<tr><td>'+esc(r.team_name)+'</td><td>'+esc(r.university||'—')+'</td><td>'+fmt(r.total_points)+'</td><td>'+fmt(r.rounds)+'</td><td>'+esc(r.best_pct??'—')+'</td><td>'+esc(when(r.last_played_at))+'</td></tr>'));
+  }else if(dashTab==='Content'){
+    h=kpis([[fmt(t.clinical_reviews),'Review decisions','قرارات مراجعة'],[fmt(t.certificates),'Certificates','شهادات'],
+      [fmt(t.certificates_active),'Active certificates','شهادات فعالة'],[fmt(t.content_versions),'Content versions','نسخ محتوى'],
+      [fmt(t.cohorts),'Cohorts','مجموعات دراسية'],[fmt(t.assignments),'Assignments','تكليفات'],[fmt(t.student_profiles),'Student profiles','بروفايلات طلاب']]);
+    h+=breakdown('Clinical reviews by stage',t.by_stage);
+    h+='<h3>Reviewer / owner roles</h3>'+tableOf(['Name','Role','Organisation','Granted'],
+      (t.reviewer_roles||[]).map(r=>'<tr><td>'+esc(r.display_name)+'</td><td><span class="badge">'+esc(r.role)+'</span></td><td>'+esc(r.organisation||'—')+'</td><td>'+esc(when(r.granted_at))+'</td></tr>'));
+    h+='<p class="msg">Publish / retire / reject controls are in Content publish control below.</p>';
+  }else{
+    h=kpis([[fmt(y.tables),'Database tables','جداول'],[fmt(y.rls_tables),'Tables with RLS','حماية RLS'],[fmt(y.policies),'Security policies','سياسات أمان'],
+      [(y.db_size_mb??'—')+' MB','Database size','حجم القاعدة'],[fmt(y.ai_calls),'AI calls','مكالمات ذكاء'],[fmt(y.ai_errors),'AI errors','أخطاء'],
+      [(y.ai_avg_latency_ms??'—')+' ms','AI average latency','سرعة الرد']]);
+    const rows=Object.entries(y.table_counts||{}).sort((a,b)=>b[1]-a[1]).map(([k2,v])=>({k:k2,n:v}));
+    h+=breakdown('Rows per table (exact, live)',rows);
+    h+='<p class="msg">Project: NurseVerseV3 (bddrzagtzuhrhytthfwp) · Region us-west-2 · <a target="_blank" rel="noopener" href="https://supabase.com/dashboard/project/bddrzagtzuhrhytthfwp">Supabase dashboard</a> · <a target="_blank" rel="noopener" href="https://github.com/ahmedelhadad5699-eg/nurseverse-v3">GitHub repository</a></p>';
+  }
+  $('dashBody').innerHTML=h;
+  $('dashBody').querySelectorAll('[data-hide]').forEach(b=>b.onclick=async()=>{
+    const currently=b.dataset.hidden==='1'||/Unhide/.test(b.textContent);
+    b.disabled=true;
+    try{await rpc('owner_set_post_hidden',{p_post_id:b.dataset.hide,p_hidden:!currently});await loadDashboard();}
+    catch(e){$('dashMsg').innerHTML='<span class="err">'+esc(e.message)+'</span>';b.disabled=false;}
+  });
+  const setStatus=async(id,status,btn)=>{btn.disabled=true;
+    try{await rpc('owner_set_report_status',{p_report_id:id,p_status:status});await loadDashboard();}
+    catch(e){$('dashMsg').innerHTML='<span class="err">'+esc(e.message)+'</span>';btn.disabled=false;}};
+  $('dashBody').querySelectorAll('[data-resolve]').forEach(b=>b.onclick=()=>setStatus(b.dataset.resolve,'resolved',b));
+  $('dashBody').querySelectorAll('[data-dismiss]').forEach(b=>b.onclick=()=>setStatus(b.dataset.dismiss,'dismissed',b));
+}
+async function loadHealth(){
+  const checks=[
+    ['Platform live','https://ahmedelhadad5699-eg.github.io/nurseverse-v3/'],
+    ['Owner page','https://ahmedelhadad5699-eg.github.io/nurseverse-v3/owner-console/'],
+    ['Supabase auth',SUPABASE_URL+'/auth/v1/health']];
+  $('health').innerHTML='';
+  for(const [label,url] of checks){
+    const div=document.createElement('div');div.className='stat';div.innerHTML='<b>…</b>'+esc(label);$('health').appendChild(div);
+    const t0=performance.now();
+    try{await fetch(url,{mode:'no-cors',cache:'no-store'});div.innerHTML='<b>✅</b>'+esc(label)+'<div class="small">'+Math.round(performance.now()-t0)+' ms</div>';}
+    catch(e){div.innerHTML='<b>❌</b>'+esc(label)+'<div class="small">unreachable from this device</div>';}
+  }
+}
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
+async function registerBio(){
+  if(!session)return;
+  $('securityMsg').textContent='Touch your fingerprint sensor…';
+  try{
+    if(!(await bioAvailable()))throw new Error('unavailable');
+    const cred=await navigator.credentials.create({publicKey:{
+      challenge:crypto.getRandomValues(new Uint8Array(32)),
+      rp:{name:'NurseVerse Owner Console'},
+      user:{id:new TextEncoder().encode(session.userId),name:session.email,displayName:identity.displayName},
+      pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],
+      authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'preferred'},
+      attestation:'none',timeout:120000}});
+    if(!cred)throw new Error('no credential');
+    const pub=cred.response.getPublicKey?cred.response.getPublicKey():null;
+    localStorage.setItem(BIO_KEY,JSON.stringify({v:1,userId:session.userId,credentialId:b64url(cred.rawId),
+      publicKey:pub?b64url(pub):null,alg:cred.response.getPublicKeyAlgorithm?cred.response.getPublicKeyAlgorithm():null,
+      createdAt:new Date().toISOString()}));
+    localStorage.removeItem(OLD_PIN_KEY);
+    $('securityMsg').innerHTML='<span class="ok">Fingerprint registered as a fallback. You will not be asked for it at every unlock.</span><br>البصمة اتسجلت كبديل بس — مش هتتطلب كل مرة.';
+  }catch(e){$('securityMsg').innerHTML='<span class="err">Fingerprint registration was cancelled or is not available on this device.</span><br>تسجيل البصمة اتلغى أو مش متاح على الجهاز ده.';}
 }
 
 function ownerActions(stage){
@@ -386,7 +519,7 @@ async function act(row,action,btn){
   }catch(e){$('queueMsg').innerHTML='<span class="err">Could not reach the server. Nothing was recorded.</span>';btn.disabled=false;}
 }
 
-function refresh(){loadStats();loadQueue();}
+function refresh(){loadDashboard();loadQueue();loadHealth();}
 $('signinBtn').onclick=signIn;
 $('forgotBtn').onclick=forgotPassword;
 $('resendBtn').onclick=resendConfirmation;
@@ -396,7 +529,13 @@ $('bioSignout').onclick=signOut;
 $('signoutBtn').onclick=signOut;
 $('lockBtn').onclick=lock;
 $('refreshBtn').onclick=refresh;
-$('resetBioBtn').onclick=()=>{localStorage.removeItem(BIO_KEY);lock();};
+$('resetBioBtn').onclick=()=>{localStorage.removeItem(BIO_KEY);$('securityMsg').textContent='Fingerprint removed from this device.';};
+$('registerBioBtn').onclick=registerBio;
+$('passwordUnlockBtn').onclick=()=>{session=null;identity=null;show('unlock',false);show('signin',true);};
+$('exportJsonBtn').onclick=()=>{if(dash)download('nurseverse-owner-dashboard.json',JSON.stringify(dash,null,2),'application/json');};
+$('exportUsersBtn').onclick=()=>{if(!dash)return;const rows=[['name','email','country','role','provider','confirmed','joined','last_sign_in']].concat((dash.users.recent||[]).map(r=>[r.display_name||'',r.email,r.country||'',r.role||'',r.provider||'',r.confirmed,r.created_at,r.last_sign_in_at||'']));
+  download('nurseverse-users.csv',rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n'),'text/csv');};
+$('autoRefresh').onchange=e=>{clearInterval(autoTimer);if(e.target.checked)autoTimer=setInterval(()=>{if(session&&!$('console').classList.contains('hidden'))refresh();},60000);};
 checkRecoveryLink();
 document.addEventListener('pointerdown',()=>{if(session&&!$('console').classList.contains('hidden'))armAutoLock();});
 </script>
