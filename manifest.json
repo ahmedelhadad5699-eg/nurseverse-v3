@@ -1,7 +1,7 @@
 {
   "name": "NurseVerse V3 \u2014 Nursing Training",
   "short_name": "NurseVerse",
-  "description": "NurseVerse V3 \u2014 Global Nursing Education. 718-lesson curriculum, NCLEX diagnostics, clinical simulations and competency training, English first with Arabic underneath.",
+  "description": "NurseVerse V3 \u2014 Global Nursing Education. 751 lessons (718-lesson curriculum across 18 levels), NCLEX diagnostics, clinical simulations and competency training, English first with Arabic underneath.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
