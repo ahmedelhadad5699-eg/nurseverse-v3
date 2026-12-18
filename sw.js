@@ -66,11 +66,11 @@
 // 15-minute update-check throttle delayed rescue. Bump forces a new
 // shell; patch-web-html now checks for updates every minute.
 // v86 (2026-12-18): Forum full standalone Facebook-style page, no shell frame.
-// v89 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
+// v90 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
 // publish — Pages CDN (max-age=600) + navigation timeout serving cached
 // shell. Bump + cache-bust navigation (?v=) never serves stale shell +
 // build-version.json network-only for the page-side version check.
-const SHELL_CACHE = 'nurseverse-v3-shell-v89';
+const SHELL_CACHE = 'nurseverse-v3-shell-v90';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
