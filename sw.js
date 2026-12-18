@@ -66,11 +66,11 @@
 // 15-minute update-check throttle delayed rescue. Bump forces a new
 // shell; patch-web-html now checks for updates every minute.
 // v86 (2026-12-18): Forum full standalone Facebook-style page, no shell frame.
-// v87 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
+// v88 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
 // publish — Pages CDN (max-age=600) + navigation timeout serving cached
 // shell. Bump + cache-bust navigation (?v=) never serves stale shell +
 // build-version.json network-only for the page-side version check.
-const SHELL_CACHE = 'nurseverse-v3-shell-v87';
+const SHELL_CACHE = 'nurseverse-v3-shell-v88';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -108,7 +108,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-385fad46b0d32aae24f6ea38e13efd96.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-d0bfa836a4ffc6e5b5acb019d1195a7f.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -311,7 +311,7 @@ self.addEventListener('fetch', (event) => {
         const shell = (await cache.match('./index.html')) || (await cache.match('./'));
         if (!shell) return network.catch(() => offlineResponse());
         const networkOrShell = network.catch(() => shell);
-        // Explicit cache-bust link (?v=87): the learner was sent here
+        // Explicit cache-bust link (?v=88): the learner was sent here
         // BECAUSE the cached shell is stale — never let the timeout
         // race serve that stale shell again; wait for the network,
         // cached shell only if the network actually fails.
