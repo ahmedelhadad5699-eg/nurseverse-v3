@@ -66,11 +66,11 @@
 // 15-minute update-check throttle delayed rescue. Bump forces a new
 // shell; patch-web-html now checks for updates every minute.
 // v86 (2026-12-18): Forum full standalone Facebook-style page, no shell frame.
-// v88 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
+// v89 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
 // publish — Pages CDN (max-age=600) + navigation timeout serving cached
 // shell. Bump + cache-bust navigation (?v=) never serves stale shell +
 // build-version.json network-only for the page-side version check.
-const SHELL_CACHE = 'nurseverse-v3-shell-v88';
+const SHELL_CACHE = 'nurseverse-v3-shell-v89';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -108,7 +108,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-d0bfa836a4ffc6e5b5acb019d1195a7f.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-17a5d90619f96bd2e072ca5d5c015326.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
