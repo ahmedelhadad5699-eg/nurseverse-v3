@@ -61,7 +61,11 @@
 // JSON/PNG (or a mis-served error page) can no longer poison the
 // cached shell/content that offline launches then trust. Bump also
 // purges any shell cached under the old rule.
-const SHELL_CACHE = 'nurseverse-v3-shell-v84';
+// v85 (2026-12-18): Ahmed saw the old Forum after v84 was already on
+// gh-pages — Pages/CDN was still serving v83 and the open page's
+// 15-minute update-check throttle delayed rescue. Bump forces a new
+// shell; patch-web-html now checks for updates every minute.
+const SHELL_CACHE = 'nurseverse-v3-shell-v85';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
