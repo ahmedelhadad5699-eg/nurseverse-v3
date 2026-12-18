@@ -61,7 +61,7 @@
 // JSON/PNG (or a mis-served error page) can no longer poison the
 // cached shell/content that offline launches then trust. Bump also
 // purges any shell cached under the old rule.
-const SHELL_CACHE = 'nurseverse-v3-shell-v82';
+const SHELL_CACHE = 'nurseverse-v3-shell-v83';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
