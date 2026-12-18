@@ -66,7 +66,11 @@
 // 15-minute update-check throttle delayed rescue. Bump forces a new
 // shell; patch-web-html now checks for updates every minute.
 // v86 (2026-12-18): Forum full standalone Facebook-style page, no shell frame.
-const SHELL_CACHE = 'nurseverse-v3-shell-v86';
+// v87 (2026-12-18): Ahmed still saw v85 embedded Forum at 07:18 after v86
+// publish — Pages CDN (max-age=600) + navigation timeout serving cached
+// shell. Bump + cache-bust navigation (?v=) never serves stale shell +
+// build-version.json network-only for the page-side version check.
+const SHELL_CACHE = 'nurseverse-v3-shell-v87';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -307,6 +311,11 @@ self.addEventListener('fetch', (event) => {
         const shell = (await cache.match('./index.html')) || (await cache.match('./'));
         if (!shell) return network.catch(() => offlineResponse());
         const networkOrShell = network.catch(() => shell);
+        // Explicit cache-bust link (?v=87): the learner was sent here
+        // BECAUSE the cached shell is stale — never let the timeout
+        // race serve that stale shell again; wait for the network,
+        // cached shell only if the network actually fails.
+        if (url.searchParams.has('v')) return networkOrShell;
         if (typeof setTimeout !== 'function') return networkOrShell;
         // Hung network + cached shell: serve the shell after
         // NAV_TIMEOUT_MS instead of a blank wait. A fast network
@@ -320,6 +329,11 @@ self.addEventListener('fetch', (event) => {
         ]);
       })()
     );
+    return;
+  }
+
+  if (url.pathname.endsWith('/build-version.json')) {
+    event.respondWith(fetch(req, { cache: 'no-store' }).catch(() => offlineResponse()));
     return;
   }
 
