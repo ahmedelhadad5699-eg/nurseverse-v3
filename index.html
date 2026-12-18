@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
-    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OCXqQvyfPbQkkBD+XPoe68l4DCxREWedhxsyXv7twOg=' 'sha256-Xa0pj1K57EVLedA45wxeMlm7v31PyLY5t2/qYf0euQI=' 'sha256-2xC4b0DFzct6P/k17eSPfVIE4KOjWyrMDYYxIfyqevs=' 'sha256-Lu10pdvXhDvJEF+bsrUfPHDRMzioEegft7ehayz9ffM='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://bddrzagtzuhrhytthfwp.supabase.co wss://bddrzagtzuhrhytthfwp.supabase.co https://rxnav.nlm.nih.gov https://api.fda.gov; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" /><script id="nv-early-errors">
+    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9fvbO0Yi+8/PENGhJK+UR3UHDj4O8mUSjxni0q2Cmu0=' 'sha256-2xC4b0DFzct6P/k17eSPfVIE4KOjWyrMDYYxIfyqevs=' 'sha256-Lu10pdvXhDvJEF+bsrUfPHDRMzioEegft7ehayz9ffM=' 'sha256-073oj1Wkg5U+KAY+VR8ovynYmQUUGj1GxVBWIKGc8UY='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://bddrzagtzuhrhytthfwp.supabase.co wss://bddrzagtzuhrhytthfwp.supabase.co https://rxnav.nlm.nih.gov https://api.fda.gov; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" /><script id="nv-early-errors">
 (function () {
-  window.__nvBuild = '385fad46b0d32aae24f6ea38e13efd96';
+  window.__nvBuild = '385fad46b0d32aae24f6ea38e13efd96-v87';
   if (window.__nvEarlyErrors) return;
   window.__nvEarlyErrors = [];
   function push(source, err, message) {
@@ -60,112 +60,6 @@
     <div id="root" tabindex="-1"></div>
   <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-385fad46b0d32aae24f6ea38e13efd96.js" defer></script>
 
-<script>
-(function () {
-  // Entry chunk 404 (stale index/chunk map): reload once per session
-  // to pick up the fresh shell; if it still fails, show an honest
-  // retry instead of a blank navy page. Never loops.
-  window.addEventListener('error', function (event) {
-    var t = event.target;
-    if (!t || t.tagName !== 'SCRIPT' || !/_expo\//.test(t.src || '')) return;
-    try {
-      var last = Number(sessionStorage.getItem('nv-stale-reload') || 0);
-      if (!last || Date.now() - last > 120000) {
-        sessionStorage.setItem('nv-stale-reload', String(Date.now()));
-        window.location.reload();
-        return;
-      }
-    } catch (e) {}
-    var root = document.getElementById('root');
-    if (root && !root.firstChild) {
-      var box = document.createElement('div');
-      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#04101F;color:#fff;font-family:sans-serif;padding:24px;text-align:center');
-      var en = document.createElement('div');
-      en.textContent = 'This screen could not load. Check your connection and try again.';
-      var ar = document.createElement('div');
-      ar.textContent = 'الشاشة دي ما اتحملتش. اتأكد من النت وحاول تاني.';
-      var btn = document.createElement('button');
-      btn.textContent = 'Retry · إعادة المحاولة';
-      btn.setAttribute('style', 'border:1px solid #00E5FF;background:transparent;color:#00E5FF;border-radius:12px;padding:10px 20px;font-weight:700');
-      btn.addEventListener('click', function () {
-        try { sessionStorage.removeItem('nv-stale-reload'); } catch (e) {}
-        window.location.reload();
-      });
-      box.appendChild(en);
-      box.appendChild(ar);
-      box.appendChild(btn);
-      root.appendChild(box);
-    }
-  }, true);
-  if (!('serviceWorker' in navigator)) return;
-  var hadController = !!navigator.serviceWorker.controller;
-  var reloading = false;
-  navigator.serviceWorker.addEventListener('controllerchange', function () {
-    if (!hadController || reloading) return;
-    reloading = true;
-    window.location.reload();
-  });
-  function register() {
-    navigator.serviceWorker
-      .register('/nurseverse-v3/sw.js?v=385fad46b0d32aae24f6ea38e13efd96', { updateViaCache: 'none' })
-      .then(function (reg) {
-        var lastCheck = 0;
-        function check() {
-          // Throttle to one check a minute: visibilitychange fires on
-          // every app switch, but the old 15-minute throttle left an
-          // open page on the previous build long after publishing
-          // (Ahmed, 2026-12-18). sw.js is small and updateViaCache
-          // is 'none', so a minute cadence is cheap insurance.
-          if (Date.now() - lastCheck < 60 * 1000) return;
-          lastCheck = Date.now();
-          reg.update().catch(function () {});
-        }
-        check();
-        document.addEventListener('visibilitychange', function () {
-          if (document.visibilityState === 'visible') check();
-        });
-        setInterval(check, 60 * 1000);
-      })
-      .catch(function () {});
-  }
-  // Returning / stuck devices (existing controller or registration)
-  // register immediately: the Phase 26 update rescue must not wait.
-  // A true first visit defers registration to load + idle instead:
-  // install precaches the entry bundle + font with cache:'reload',
-  // which on first visit duplicates the very downloads first paint
-  // is waiting on and starves them on slow mobile data. Deferring
-  // sequences precache (and, via controllerchange, the chunk
-  // prefetch) after the app is already on screen.
-  function deferRegister() {
-    var idle = function () {
-      if ('requestIdleCallback' in window) requestIdleCallback(register, { timeout: 3000 });
-      else setTimeout(register, 1000);
-    };
-    if (document.readyState === 'complete') idle();
-    else window.addEventListener('load', idle);
-  }
-  if (hadController) register();
-  else if (navigator.serviceWorker.getRegistration) {
-    navigator.serviceWorker.getRegistration()
-      .then(function (reg) { if (reg) register(); else deferRegister(); })
-      .catch(deferRegister);
-  } else deferRegister();
-})();
-// Capture the install prompt so Settings can offer a real Install
-// button instead of relying on the browser menu alone.
-window.__nurseverseInstallPrompt = null;
-window.addEventListener('beforeinstallprompt', function (event) {
-  event.preventDefault();
-  window.__nurseverseInstallPrompt = event;
-});
-window.nurseverseInstall = function () {
-  var promptEvent = window.__nurseverseInstallPrompt;
-  if (!promptEvent) return Promise.resolve('unavailable');
-  window.__nurseverseInstallPrompt = null;
-  promptEvent.prompt();
-  return promptEvent.userChoice.then(function (choice) { return choice.outcome; });
-};
-</script>
 
 <script>
 (function () {
@@ -248,6 +142,142 @@ function start(){
 }
 if(document.readyState==='complete')start();else window.addEventListener('load',start);
 })();
+</script>
+
+<script>
+(function () {
+  // Entry chunk 404 (stale index/chunk map): reload once per session
+  // to pick up the fresh shell; if it still fails, show an honest
+  // retry instead of a blank navy page. Never loops.
+  window.addEventListener('error', function (event) {
+    var t = event.target;
+    if (!t || t.tagName !== 'SCRIPT' || !/_expo\//.test(t.src || '')) return;
+    try {
+      var last = Number(sessionStorage.getItem('nv-stale-reload') || 0);
+      if (!last || Date.now() - last > 120000) {
+        sessionStorage.setItem('nv-stale-reload', String(Date.now()));
+        window.location.reload();
+        return;
+      }
+    } catch (e) {}
+    var root = document.getElementById('root');
+    if (root && !root.firstChild) {
+      var box = document.createElement('div');
+      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#04101F;color:#fff;font-family:sans-serif;padding:24px;text-align:center');
+      var en = document.createElement('div');
+      en.textContent = 'This screen could not load. Check your connection and try again.';
+      var ar = document.createElement('div');
+      ar.textContent = 'الشاشة دي ما اتحملتش. اتأكد من النت وحاول تاني.';
+      var btn = document.createElement('button');
+      btn.textContent = 'Retry · إعادة المحاولة';
+      btn.setAttribute('style', 'border:1px solid #00E5FF;background:transparent;color:#00E5FF;border-radius:12px;padding:10px 20px;font-weight:700');
+      btn.addEventListener('click', function () {
+        try { sessionStorage.removeItem('nv-stale-reload'); } catch (e) {}
+        window.location.reload();
+      });
+      box.appendChild(en);
+      box.appendChild(ar);
+      box.appendChild(btn);
+      root.appendChild(box);
+    }
+  }, true);
+  // v87 version check: GitHub Pages CDN (max-age=600) + the SW
+  // navigation-timeout race could keep an open/resumed page on the
+  // previous build (Ahmed saw the old embedded Forum after v86 was
+  // published). Poll build-version.json no-store; on mismatch reload
+  // ONCE per build via a cache-bust query (auth/local data untouched).
+  (function () {
+    var build = window.__nvBuild;
+    if (!build || build === 'dev') return;
+    function checkVersion() {
+      fetch('/nurseverse-v3/build-version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (v) {
+          if (!v || !v.build || v.build === build) return;
+          try {
+            if (sessionStorage.getItem('nv-version-reload') === v.build) return;
+            sessionStorage.setItem('nv-version-reload', v.build);
+          } catch (e) {}
+          var url = new URL(window.location.href);
+          url.searchParams.set('v', v.build);
+          window.location.replace(url.toString());
+        })
+        .catch(function () {});
+    }
+    setTimeout(checkVersion, 3000);
+    setInterval(checkVersion, 60 * 1000);
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') checkVersion();
+    });
+  })();
+  if (!('serviceWorker' in navigator)) return;
+  var hadController = !!navigator.serviceWorker.controller;
+  var reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController || reloading) return;
+    reloading = true;
+    window.location.reload();
+  });
+  function register() {
+    navigator.serviceWorker
+      .register('/nurseverse-v3/sw.js?v=385fad46b0d32aae24f6ea38e13efd96-v87', { updateViaCache: 'none' })
+      .then(function (reg) {
+        var lastCheck = 0;
+        function check() {
+          // Throttle to one check a minute: visibilitychange fires on
+          // every app switch, but the old 15-minute throttle left an
+          // open page on the previous build long after publishing
+          // (Ahmed, 2026-12-18). sw.js is small and updateViaCache
+          // is 'none', so a minute cadence is cheap insurance.
+          if (Date.now() - lastCheck < 60 * 1000) return;
+          lastCheck = Date.now();
+          reg.update().catch(function () {});
+        }
+        check();
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible') check();
+        });
+        setInterval(check, 60 * 1000);
+      })
+      .catch(function () {});
+  }
+  // Returning / stuck devices (existing controller or registration)
+  // register immediately: the Phase 26 update rescue must not wait.
+  // A true first visit defers registration to load + idle instead:
+  // install precaches the entry bundle + font with cache:'reload',
+  // which on first visit duplicates the very downloads first paint
+  // is waiting on and starves them on slow mobile data. Deferring
+  // sequences precache (and, via controllerchange, the chunk
+  // prefetch) after the app is already on screen.
+  function deferRegister() {
+    var idle = function () {
+      if ('requestIdleCallback' in window) requestIdleCallback(register, { timeout: 3000 });
+      else setTimeout(register, 1000);
+    };
+    if (document.readyState === 'complete') idle();
+    else window.addEventListener('load', idle);
+  }
+  if (hadController) register();
+  else if (navigator.serviceWorker.getRegistration) {
+    navigator.serviceWorker.getRegistration()
+      .then(function (reg) { if (reg) register(); else deferRegister(); })
+      .catch(deferRegister);
+  } else deferRegister();
+})();
+// Capture the install prompt so Settings can offer a real Install
+// button instead of relying on the browser menu alone.
+window.__nurseverseInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', function (event) {
+  event.preventDefault();
+  window.__nurseverseInstallPrompt = event;
+});
+window.nurseverseInstall = function () {
+  var promptEvent = window.__nurseverseInstallPrompt;
+  if (!promptEvent) return Promise.resolve('unavailable');
+  window.__nurseverseInstallPrompt = null;
+  promptEvent.prompt();
+  return promptEvent.userChoice.then(function (choice) { return choice.outcome; });
+};
 </script>
 </body>
 </html>
