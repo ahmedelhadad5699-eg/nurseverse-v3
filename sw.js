@@ -70,7 +70,7 @@
 // publish — Pages CDN (max-age=600) + navigation timeout serving cached
 // shell. Bump + cache-bust navigation (?v=) never serves stale shell +
 // build-version.json network-only for the page-side version check.
-const SHELL_CACHE = 'nurseverse-v3-shell-v90';
+const SHELL_CACHE = 'nurseverse-v3-shell-v91';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
