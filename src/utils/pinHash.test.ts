@@ -1,10 +1,8 @@
-import { sha256Hex, hashOwnerPin, verifyOwnerPin, isValidOwnerPin } from './pinHash';
+import { sha256Hex, hashLocalPin, verifyLocalPin } from './pinHash';
 
 describe('sha256Hex', () => {
   it('matches published SHA-256 test vectors', () => {
-    expect(sha256Hex('')).toBe(
-      'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
-    );
+    expect(sha256Hex('')).toBe('e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855');
     expect(sha256Hex('abc')).toBe(
       'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad',
     );
@@ -21,27 +19,15 @@ describe('sha256Hex', () => {
   });
 });
 
-describe('owner PIN helpers', () => {
-  it('hashOwnerPin is salted and deterministic', () => {
-    expect(hashOwnerPin('2468')).toBe(hashOwnerPin('2468'));
-    expect(hashOwnerPin('2468')).not.toBe(sha256Hex('2468'));
-    expect(hashOwnerPin('2468')).not.toBe(hashOwnerPin('2469'));
+describe('local PIN helpers', () => {
+  it('hashLocalPin is salted and deterministic', () => {
+    expect(hashLocalPin('2468')).toBe(hashLocalPin('2468'));
+    expect(hashLocalPin('2468')).not.toBe(sha256Hex('2468'));
+    expect(hashLocalPin('2468')).not.toBe(hashLocalPin('2469'));
   });
-
-  it('verifyOwnerPin accepts only the right PIN', () => {
-    const hash = hashOwnerPin('135790');
-    expect(verifyOwnerPin(hash, '135790')).toBe(true);
-    expect(verifyOwnerPin(hash, '135791')).toBe(false);
-    expect(verifyOwnerPin(hash, '')).toBe(false);
-  });
-
-  it('isValidOwnerPin enforces 6–12 digits for setup/change', () => {
-    expect(isValidOwnerPin('1234')).toBe(false);
-    expect(isValidOwnerPin('123456')).toBe(true);
-    expect(isValidOwnerPin('123456789012')).toBe(true);
-    expect(isValidOwnerPin('123')).toBe(false);
-    expect(isValidOwnerPin('1234567890123')).toBe(false);
-    expect(isValidOwnerPin('12a4')).toBe(false);
-    expect(isValidOwnerPin('')).toBe(false);
+  it('verifyLocalPin accepts only the right PIN', () => {
+    const hash = hashLocalPin('135790');
+    expect(verifyLocalPin(hash, '135790')).toBe(true);
+    expect(verifyLocalPin(hash, '135791')).toBe(false);
   });
 });

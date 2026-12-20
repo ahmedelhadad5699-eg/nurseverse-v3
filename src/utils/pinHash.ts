@@ -1,10 +1,10 @@
 /**
- * NurseVerse V3 — owner PIN hashing (pure TypeScript SHA-256).
+ * NurseVerse V3 — local PIN hashing (pure TypeScript SHA-256).
  *
- * The owner console is protected by a PIN that is stored ONLY as a
+ * A local PIN lock is protected by a PIN that is stored ONLY as a
  * salted SHA-256 hash in AsyncStorage. There is no server and no
  * recovery: the PIN never leaves the device and cannot be read back.
- * This protects the console against casual access on this device; it
+ * This protects against casual access on this device; it
  * is not encryption of the underlying data.
  */
 
@@ -63,12 +63,7 @@ export function sha256Hex(input: string): string {
   while (bytes.length % 64 !== 56) bytes.push(0);
   // Length as two 32-bit words (messages here are far below 2^32 bits).
   bytes.push(0, 0, 0, 0);
-  bytes.push(
-    (bitLen >>> 24) & 0xff,
-    (bitLen >>> 16) & 0xff,
-    (bitLen >>> 8) & 0xff,
-    bitLen & 0xff,
-  );
+  bytes.push((bitLen >>> 24) & 0xff, (bitLen >>> 16) & 0xff, (bitLen >>> 8) & 0xff, bitLen & 0xff);
 
   let h0 = 0x6a09e667;
   let h1 = 0xbb67ae85;
@@ -127,32 +122,7 @@ export function sha256Hex(input: string): string {
     h7 = (h7 + h) >>> 0;
   }
 
-  return [h0, h1, h2, h3, h4, h5, h6, h7]
-    .map((x) => x.toString(16).padStart(8, '0'))
-    .join('');
-}
-
-/** Fixed application salt — not a secret, just domain separation. */
-const OWNER_PIN_SALT = 'nurseverse-v3-owner-pin';
-
-/** Salted hash of an owner PIN; this is the only form ever stored. */
-export function hashOwnerPin(pin: string): string {
-  return sha256Hex(`${OWNER_PIN_SALT}:${pin}`);
-}
-
-/** Constant-shape comparison of a candidate PIN against a stored hash. */
-export function verifyOwnerPin(storedHash: string, pin: string): boolean {
-  return storedHash === hashOwnerPin(pin);
-}
-
-/**
- * Owner PINs are 6–12 digits for setup/change. (Unlock does not apply
- * this, so a PIN set under the old 4-digit rule still opens the console;
- * changing it requires the longer form. A 4-digit PIN has only 10,000
- * possibilities against an offline hash — too few for a control page.)
- */
-export function isValidOwnerPin(pin: string): boolean {
-  return /^\d{6,12}$/.test(pin);
+  return [h0, h1, h2, h3, h4, h5, h6, h7].map((x) => x.toString(16).padStart(8, '0')).join('');
 }
 
 const LOCAL_PIN_SALT = 'nurseverse-v3-local-pin';

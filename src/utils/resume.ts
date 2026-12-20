@@ -4,9 +4,7 @@
 // flashcard deck" when cards are due - so a button labelled Resume lesson
 // opened cards. Resuming a lesson means a lesson: the next one the learner has
 // not finished, or the level list when there is nothing left to open.
-export type ResumeRoute =
-  | { kind: 'lesson'; lessonId: string }
-  | { kind: 'levels' };
+export type ResumeRoute = { kind: 'lesson'; lessonId: string } | { kind: 'levels' };
 
 export function resumeRoute(nextLessonId: string | undefined | null): ResumeRoute {
   const id = typeof nextLessonId === 'string' ? nextLessonId.trim() : '';

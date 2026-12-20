@@ -86,7 +86,7 @@ if (/Get Started/.test(t)) {
 await page.goto(BASE, { waitUntil: 'networkidle0', timeout: 60000 });
 await sleep(2000);
 await click('Learn'); await sleep(1500);
-t = await txt();
+await txt();
 const openedLevel = await click('Level 1');
 await sleep(1200);
 t = await txt();

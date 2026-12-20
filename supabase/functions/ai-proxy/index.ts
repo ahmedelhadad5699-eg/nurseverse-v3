@@ -69,7 +69,7 @@ async function sha256(input: string): Promise<string> {
 
 function cleanText(value: unknown, max: number): string {
   if (typeof value !== 'string') return '';
-  return value.replace(/\u0000/g, '').slice(0, max).trim();
+  return value.replace(/\u0000/g, '') // eslint-disable-line no-control-regex -- strip NUL bytes from user text.slice(0, max).trim();
 }
 
 function validMessages(input: unknown): Msg[] {

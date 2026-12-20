@@ -15,9 +15,9 @@ verified against the live project.
 
 ## AI proxy (`functions/ai-proxy`)
 
-The web build carries no model key: a key inside a public static bundle is a
-public key. The browser calls this function instead, and the function holds the
-Gemini key in its own environment.
+No client build carries a model key: a key inside a shipped bundle/APK is
+extractable. The client calls this function instead, and the function holds
+the Gemini key in its own environment.
 
 Deploy:
 
@@ -27,9 +27,9 @@ supabase secrets set GOOGLE_AI_KEY=<key> --project-ref <project-ref>
 ```
 
 Then set `EXPO_PUBLIC_AI_PROXY_URL` at build time to
-`https://<project-ref>.supabase.co/functions/v1/ai-proxy`. The app prefers a
-direct key when one is configured (native builds) and falls back to the proxy
-(web).
+`https://<project-ref>.supabase.co/functions/v1/ai-proxy`. This proxy is the
+only model path; without it the tutor answers extractively from NurseVerse
+content.
 
 The function forwards one chat request. It reads no tables, allows only the
 site origin plus localhost, caps request size, and never returns the key.

@@ -11,7 +11,14 @@ import type { QuizSet } from '../data/types';
 import type { QuizAttempt } from '../state/ProgressContext';
 
 function attempt(setId: string, pct: number): QuizAttempt {
-  return { setId, score: Math.round((pct / 100) * 10), total: 10, pct, dateISO: '2026-12-03T00:00:00.000Z', wrongQuestionIds: [] };
+  return {
+    setId,
+    score: Math.round((pct / 100) * 10),
+    total: 10,
+    pct,
+    dateISO: '2026-12-03T00:00:00.000Z',
+    wrongQuestionIds: [],
+  };
 }
 
 describe('deriveQuizState', () => {
@@ -69,9 +76,9 @@ describe('nextUnattemptedSet / groupQuizSetsByLevel', () => {
   it('returns the first unattempted set in catalog order', () => {
     const first = ALL_QUIZ_SETS[0];
     expect(nextUnattemptedSet(ALL_QUIZ_SETS, {})).toBe(first);
-    expect(
-      nextUnattemptedSet(ALL_QUIZ_SETS, { [first.id]: attempt(first.id, 50) }),
-    ).toBe(ALL_QUIZ_SETS[1]);
+    expect(nextUnattemptedSet(ALL_QUIZ_SETS, { [first.id]: attempt(first.id, 50) })).toBe(
+      ALL_QUIZ_SETS[1],
+    );
   });
   it('groups every real set by its real level, tolerating levels that keep growing', () => {
     const groups = groupQuizSetsByLevel(ALL_QUIZ_SETS);

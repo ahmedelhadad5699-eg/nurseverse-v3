@@ -4,7 +4,7 @@
 // quiz screens. Those screens pull the whole curriculum with them, so the first
 // download carried every lesson and quiz set. This module reads only the index
 // metadata, which keeps the first screen small.
-import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
+import { LESSON_INDEX, QUIZ_INDEX } from '../data/lessonIndex';
 import { CURRICULUM_LEVELS } from '../data/curriculum/levels';
 
 export interface HomeLevelRow {

@@ -11,19 +11,15 @@
  * clinical cases as a separate area).
  */
 
-import { DECK_INDEX, LESSON_INDEX } from '../data/catalog-index';
+import { DECK_INDEX, LESSON_INDEX } from '../data/lessonIndex';
 import { DISEASES } from '../data/diseases';
 import { DKA_PLAN } from '../data/dka';
-import { SPECIALTY_TRACKS } from '../data/specialties';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
+import { SPECIALTY_PATHWAY_COUNTS } from '../data/specialtyPathwayCounts';
 import { CALCULATORS } from '../utils/calculators';
 
 export type LibraryKind =
-  | 'Lesson'
-  | 'Disease'
-  | 'Care plan'
-  | 'Flashcards'
-  | 'Calculator'
-  | 'Specialty';
+  'Lesson' | 'Disease' | 'Care plan' | 'Flashcards' | 'Calculator' | 'Specialty';
 
 export const LIBRARY_KINDS: LibraryKind[] = [
   'Lesson',
@@ -93,12 +89,12 @@ export function buildLibraryIndex(): LibraryItem[] {
       subtitle: calc.subtitle,
       target: { route: 'Calculator', calcId: calc.id },
     })),
-    ...SPECIALTY_TRACKS.map((track): LibraryItem => ({
+    ...SPECIALTY_TRACK_INDEX.map((track): LibraryItem => ({
       id: `specialty:${track.id}`,
       kind: 'Specialty',
       title: track.name,
       titleAr: track.nameAr,
-      subtitle: `${track.lessons.length} lessons · ${track.quizSets.length} quiz · ${track.decks.length} deck`,
+      subtitle: `${SPECIALTY_PATHWAY_COUNTS[track.id] ?? track.lessonCount} pathway lessons · track quiz · track deck`,
       subtitleAr: track.taglineAr,
       target: { route: 'SpecialtyDetail', trackId: track.id },
     })),
