@@ -22,13 +22,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "A friendship with professional limits",
           "Purposeful and for the patient's benefit",
           "A way to meet the nurse's needs",
-          "A social chat"
+          "A social chat as a possible explanation"
         ],
         optionsAr: [
           "صداقة ذات حدود مهنية",
           "هادفة ولصالح المريض",
           "طريقة لتلبية احتياجات الممرضة",
-          "دردشة اجتماعية"
+          "دردشة اجتماعية كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "Its purpose and accountability make it professional. Friendships are reciprocal, whereas professional care focuses entirely on the patient's welfare.",
@@ -39,16 +39,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Unconditional positive regard means:",
         questionAr: "الاحترام الإيجابي غير المشروط يعني:",
         options: [
-          "Agreeing with everything",
-          "Ignoring behaviour",
+          "Agreeing with everything to maintain a friendly atmosphere",
+          "Ignoring behaviour without documenting the reasons clearly",
           "Accepting the person without approving every behaviour",
-          "Liking the patient"
+          "Liking the patient during the session"
         ],
         optionsAr: [
-          "الموافقة على كل شيء",
-          "تجاهل السلوك",
+          "الموافقة على كل شيء للحفاظ على جو ودي",
+          "تجاهل السلوك دون توثيق الأسباب بوضوح",
           "قبول الشخص دون الموافقة على كل سلوك",
-          "الإعجاب بالمريض"
+          "الإعجاب بالمريض أثناء الجلسة"
         ],
         correctIndex: 2,
         explanation: "Acceptance of the person is not approval of conduct. Separating the individual from their actions preserves dignity while setting clear standards.",
@@ -59,13 +59,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Congruence in the nurse means being:",
         questionAr: "التطابق عند الممرضة يعني أن تكون:",
         options: [
-          "Silent",
+          "Silent at assessment",
           "Neutral and distant",
           "Always cheerful",
           "Genuine and consistent"
         ],
         optionsAr: [
-          "صامتة",
+          "صامتة عند التقييم",
           "محايدة وبعيدة",
           "مبتهجة دائماً",
           "أصيلة ومتسقة"
@@ -99,16 +99,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient offers the nurse an expensive gift. The best response is:",
         questionAr: "يقدم مريض هدية غالية للممرضة. أفضل رد:",
         options: [
-          "Accept it quietly",
+          "Accept it quietly during regular contact with services",
           "Decline kindly under policy and explore the meaning",
-          "Accept and share it",
-          "Refuse angrily"
+          "Accept and share it throughout ongoing community support",
+          "Refuse angrily as the central element of care"
         ],
         optionsAr: [
-          "قبولها بهدوء",
+          "قبولها بهدوء أثناء التواصل المنتظم مع الخدمات",
           "الرفض بلطف بناءً على السياسة واستكشاف المعنى",
-          "القبول والمشاركة بها",
-          "الرفض بغضب"
+          "القبول والمشاركة بها طوال الدعم المجتمعي المستمر",
+          "الرفض بغضب كعنصر مركزي في الرعاية"
         ],
         correctIndex: 1,
         explanation: "Policy and boundaries protect the relationship. Accepting gifts can compromise professional objectivity and create feelings of obligation.",
@@ -119,16 +119,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Self-disclosure should be:",
         questionAr: "الإفصاح عن الذات يجب أن يكون:",
         options: [
-          "Frequent and personal",
-          "A way to be liked",
+          "Frequent and personal on the ward",
+          "A way to be liked in practice",
           "Brief and for the patient's benefit",
-          "Avoided absolutely"
+          "Avoided absolutely at assessment"
         ],
         optionsAr: [
-          "متكرر وشخصي",
-          "طريقة لنيل الإعجاب",
+          "متكرر وشخصي في الجناح",
+          "طريقة لنيل الإعجاب في الممارسة",
           "موجز ولصالح المريض",
-          "يُتجنب تماماً"
+          "يُتجنب تماماً عند التقييم"
         ],
         correctIndex: 2,
         explanation: "Limited disclosure can help if purposeful. Sharing too much shifts the clinical focus inappropriately onto the nurse's life.",
@@ -141,13 +141,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Caring for a stranger",
           "Working a night shift",
-          "Teaching a student",
+          "Teaching a student in practice",
           "Caring for a close friend"
         ],
         optionsAr: [
           "رعاية غريب",
           "العمل في وردية ليلية",
-          "تدريس طالب",
+          "تدريس طالب في الممارسة",
           "رعاية صديق مقرب"
         ],
         correctIndex: 3,
@@ -160,15 +160,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يتغيب مريض عن موعد وتشعر الممرضة بالرفض. أفضل إجراء:",
         options: [
           "Explore the rupture openly at the next contact",
-          "Ignore it",
-          "Discharge the patient",
-          "Punish with silence"
+          "Ignore it without first assessing current risk",
+          "Discharge the patient in daily practice",
+          "Punish with silence during treatment"
         ],
         optionsAr: [
           "استكشاف الانقطاع بوضوح في الاتصال القادم",
-          "تجاهله",
-          "تخريج المريض",
-          "العقاب بالصمت"
+          "تجاهله دون تقييم الخطر الحالي أولاً",
+          "تخريج المريض في الممارسة اليومية",
+          "العقاب بالصمت أثناء فترة العلاج"
         ],
         correctIndex: 0,
         explanation: "Naming and exploring repairs the alliance. Addressing tension directly models healthy communication and repairs therapeutic trust.",
@@ -179,16 +179,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Termination should include:",
         questionAr: "يجب أن يشمل الإنهاء:",
         options: [
-          "Abrupt goodbye",
+          "Abrupt goodbye throughout ongoing community support",
           "Review of progress and feelings about ending",
-          "No discussion",
-          "A new nurse without notice"
+          "No discussion in this clinical context",
+          "A new nurse without notice during the session"
         ],
         optionsAr: [
-          "وداع فجائي",
+          "وداع فجائي طوال الدعم المجتمعي المستمر",
           "مراجعة التقدم والمشاعر حول الانهاء",
-          "بدون مناقشة",
-          "ممرضة جديدة بدون إشعار"
+          "بدون مناقشة في هذا السياق السريري",
+          "ممرضة جديدة بدون إشعار أثناء الجلسة"
         ],
         correctIndex: 1,
         explanation: "Planned endings prevent abandonment feelings. Structured closures help patients process loss and reduce feelings of abandonment.",
@@ -199,16 +199,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient asks the nurse to be friends on social media. The nurse should:",
         questionAr: "يطلب مريض صداقة الممرضة على وسائل التواصل. على الممرضة:",
         options: [
-          "Accept to be kind",
-          "Accept but not reply",
+          "Accept to be kind as a first step",
+          "Accept but not reply at each contact",
           "Refuse and explain the professional boundary",
-          "Ask a colleague to accept"
+          "Ask a colleague to accept during the session"
         ],
         optionsAr: [
-          "القبول لكي تكون لطيفة",
-          "القبول ولكن بلا رد",
+          "القبول لكي تكون لطيفة كخطوة أولى",
+          "القبول ولكن بلا رد في كل تواصل",
           "الرفض وشرح الحدود المهنية",
-          "طلب قبول زميل"
+          "طلب قبول زميل أثناء الجلسة"
         ],
         correctIndex: 2,
         explanation: "Social contact breaches professional boundaries. Online connections expose personal information and violate standard clinical boundaries.",
@@ -219,15 +219,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient describes abuse and the nurse feels angry. The best response is:",
         questionAr: "يصف مريض إساءة وتشعر الممرضة بالغضب. أفضل رد:",
         options: [
-          "Share the anger with the patient",
-          "Avoid the patient",
-          "Change the subject",
+          "Share the anger with the patient as a first step",
+          "Avoid the patient in place of a structured care plan",
+          "Change the subject to avoid upsetting the patient",
           "Recognise the countertransference and seek supervision"
         ],
         optionsAr: [
-          "مشاركة الغضب مع المريض",
-          "تجنب المريض",
-          "تغيير الموضوع",
+          "مشاركة الغضب مع المريض كخطوة أولى",
+          "تجنب المريض بدلاً من خطة رعاية منظمة",
+          "تغيير الموضوع لتجنب مضايقة المريض",
           "الاعتراف بالانتقال المعاكس وطلب الإشراف"
         ],
         correctIndex: 3,
@@ -240,15 +240,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي سلوك يبني الثقة عبر الوقت أفضل؟",
         options: [
           "Consistent, reliable contact with clear expectations",
-          "Frequent changes of nurse",
-          "Promises of special treatment",
-          "Long personal stories"
+          "Frequent changes of nurse as a recognised treatment approach",
+          "Promises of special treatment at each contact",
+          "Long personal stories as a possible explanation"
         ],
         optionsAr: [
           "اتصال متسق وموثوق مع توقعات واضحة",
-          "تغيرات متكررة للممرضة",
-          "وعود بمعاملة خاصة",
-          "قصص شخصية طويلة"
+          "تغيرات متكررة للممرضة كمنهج علاجي معروف",
+          "وعود بمعاملة خاصة في كل تواصل",
+          "قصص شخصية طويلة كتفسير محتمل"
         ],
         correctIndex: 0,
         explanation: "Reliability is the foundation of trust. Predictable interactions and dependable presence create a safe environment for healing.",
@@ -270,16 +270,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "An open question is one that:",
         questionAr: "السؤال المفتوح هو الذي:",
         options: [
-          "Can be answered yes or no",
-          "Asks for a number",
+          "Can be answered yes or no at review",
+          "Asks for a number at each contact",
           "Invites the patient to tell their story",
-          "Suggests the answer"
+          "Suggests the answer in this disorder"
         ],
         optionsAr: [
-          "يمكن الإجابة عليه بنعم أو لا",
-          "يطلب رقماً",
+          "يمكن الإجابة عليه بنعم أو لا عند المراجعة",
+          "يطلب رقماً في كل تواصل",
           "يدعو المريض لقول قصته",
-          "يقترح الإجابة"
+          "يقترح الإجابة في هذا الاضطراب"
         ],
         correctIndex: 2,
         explanation: "Open questions encourage fuller responses. Closed questions halt exploration by demanding simple yes or no answers.",
@@ -290,15 +290,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Reflection in communication means:",
         questionAr: "الانعكاس في التواصل يعني:",
         options: [
-          "Giving advice",
-          "Changing the subject",
-          "Telling your own story",
+          "Giving advice to avoid distressing the patient",
+          "Changing the subject to avoid upsetting the patient",
+          "Telling your own story on the ward",
           "Returning the patient's feeling or words"
         ],
         optionsAr: [
-          "إعطاء نصيحة",
-          "تغيير الموضوع",
-          "روي قصتك الخاصة",
+          "إعطاء نصيحة لتجنب إزعاج المريض",
+          "تغيير الموضوع لتجنب مضايقة المريض",
+          "روي قصتك الخاصة في الجناح",
           "إعادة شعور أو كلمات المريض"
         ],
         correctIndex: 3,
@@ -311,15 +311,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "التطمين الكاذب كقول سيكون كل شيء بخير:",
         options: [
           "Closes the conversation",
-          "Builds trust",
+          "Builds trust during care",
           "Encourages disclosure",
-          "Is always helpful"
+          "Is always helpful on the ward"
         ],
         optionsAr: [
           "يغلق المحادثة",
-          "يبني الثقة",
+          "يبني الثقة أثناء الرعاية",
           "يشجع الإفصاح",
-          "مفيد دائماً"
+          "مفيد دائماً في الجناح"
         ],
         correctIndex: 0,
         explanation: "It signals that fear is unwelcome. Dismissing real emotional distress prevents genuine therapeutic connection.",
@@ -330,16 +330,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which question implies blame?",
         questionAr: "أي سؤال يوحي باللوم؟",
         options: [
-          "What happened next",
+          "What happened next after that point",
           "Why did you stop your medicine",
-          "How are you feeling",
-          "Tell me more"
+          "How are you feeling at this moment",
+          "Tell me more about what happened"
         ],
         optionsAr: [
-          "ماذا حدث بعد ذلك",
+          "ماذا حدث بعد ذلك في تلك المرحلة",
           "لماذا أوقفت دواءك",
-          "كيف تشعر",
-          "أخبرني بالمزيد"
+          "كيف تشعر في هذه اللحظة الآن",
+          "أخبرني بالمزيد عما حدث معك"
         ],
         correctIndex: 1,
         explanation: "Why questions often sound accusatory. Using why often forces justification, making individuals defensive and guarded.",
@@ -350,16 +350,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is the best position for an interview?",
         questionAr: "أي وضعية أفضل للمقابلة؟",
         options: [
-          "Standing over the patient",
-          "Behind a screen",
+          "Standing over the patient during treatment",
+          "Behind a screen throughout the period of admission",
           "Sitting at the same level with an open posture",
-          "Walking away"
+          "Walking away to avoid upsetting the patient"
         ],
         optionsAr: [
-          "الوقوف فوق المريض",
-          "خلف حاجز",
+          "الوقوف فوق المريض أثناء فترة العلاج",
+          "خلف حاجز طوال فترة الإقامة العلاجية",
           "الجلوس على نفس المستوى مع وضعية منفتحة",
-          "الابتعاد مشياً"
+          "الابتعاد مشياً لتجنب مضايقة المريض"
         ],
         correctIndex: 2,
         explanation: "Level positioning reduces threat. Matching eye-level posture minimizes power imbalances and eases anxiety.",
@@ -370,15 +370,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "With a withdrawn patient the nurse should:",
         questionAr: "مع المريض المنسحب على الممرضة:",
         options: [
-          "Fill the silence with advice",
-          "Leave immediately",
-          "Ask many closed questions",
+          "Fill the silence with advice on the ward",
+          "Leave immediately as a first step",
+          "Ask many closed questions at review",
           "Offer quiet presence without pressure"
         ],
         optionsAr: [
-          "ملء الصمت بالنصائح",
-          "المغادرة فوراً",
-          "طرح أسئلة مغلقة كثيرة",
+          "ملء الصمت بالنصائح في الجناح",
+          "المغادرة فوراً كخطوة أولى",
+          "طرح أسئلة مغلقة كثيرة عند المراجعة",
           "تقديم حضور هادئ بدون ضغط"
         ],
         correctIndex: 3,
@@ -391,15 +391,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي أسلوب يناسب المريض الغاضب؟",
         options: [
           "Lower the voice, acknowledge the feeling and set limits on behaviour",
-          "Match the volume",
-          "Ignore the anger",
-          "Threaten discharge"
+          "Match the volume at the start of the treatment episode",
+          "Ignore the anger instead of asking about the patient's experience",
+          "Threaten discharge as the main focus of care throughout the current treatment episode"
         ],
         optionsAr: [
           "خفض الصوت، الاعتراف بالشعور ووضع حدود للسلوك",
-          "مطابقة مستوى الصوت",
-          "تجاهل الغضب",
-          "التهديد بالتخريج"
+          "مطابقة مستوى الصوت في بداية فترة العلاج",
+          "تجاهل الغضب بدلاً من السؤال عن تجربة المريض",
+          "التهديد بالتخريج كمحور رئيسي للرعاية طوال فترة العلاج الحالية"
         ],
         correctIndex: 0,
         explanation: "Calm acknowledgement de-escalates. Setting firm behavioral boundaries maintains unit safety while validating feelings.",
@@ -410,16 +410,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why is jargon avoided?",
         questionAr: "لماذا تُتجنب المصطلحات؟",
         options: [
-          "It is more accurate",
+          "It is more accurate on the ward",
           "It confuses and distances the patient",
-          "It saves time",
-          "It shows expertise"
+          "It saves time during the session",
+          "It shows expertise in practice"
         ],
         optionsAr: [
-          "أكثر دقة",
+          "أكثر دقة في الجناح",
           "يربك المريض ويبعده",
-          "يوفر الوقت",
-          "يظهر الخبرة"
+          "يوفر الوقت أثناء الجلسة",
+          "يظهر الخبرة في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Plain language supports understanding. Clinical terminology isolates patients and creates barriers to safe communication.",
@@ -430,16 +430,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which habit most reduces disclosure?",
         questionAr: "أي عادة تقلل الإفصاح أكثر؟",
         options: [
-          "Silence",
-          "Open questions",
+          "Silence as a possible explanation",
+          "Open questions at follow-up",
           "Interrupting and finishing sentences",
-          "Summarising"
+          "Summarising during the session"
         ],
         optionsAr: [
-          "الصمت",
-          "الأسئلة المفتوحة",
+          "الصمت كتفسير محتمل",
+          "الأسئلة المفتوحة عند المتابعة",
           "المقاطعة وإكمال الجمل",
-          "التلخيص"
+          "التلخيص أثناء الجلسة"
         ],
         correctIndex: 2,
         explanation: "Interruption signals impatience. Cutting off speech signals disinterest and shuts down emotional expression.",
@@ -450,15 +450,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient says nobody can help and the nurse replies at least you are safe here. This is:",
         questionAr: "يقول مريض لا أحد يستطيع مساعدتي فترد الممرضة على الأقل أنت آمن هنا. هذا:",
         options: [
-          "Reflection",
-          "Clarification",
-          "Summarising",
+          "Reflection as a possible explanation",
+          "Clarification during the course of the illness",
+          "Summarising as a substitute for therapeutic work",
           "False reassurance that closes the conversation"
         ],
         optionsAr: [
-          "انعكاس",
-          "توضيح",
-          "تلخيص",
+          "انعكاس كتفسير محتمل",
+          "توضيح أثناء مسار المرض",
+          "تلخيص كبديل عن العمل العلاجي",
           "تطمين كاذب يغلق المحادثة"
         ],
         correctIndex: 3,
@@ -471,15 +471,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض مرتاب ويسمع همساً في الممر. على الممرضة:",
         options: [
           "Be consistent, explain actions and speak openly",
-          "Whisper back",
-          "Ignore the patient",
-          "Change the subject"
+          "Whisper back as a feature of mental illness",
+          "Ignore the patient to reduce tension in the moment",
+          "Change the subject in daily practice"
         ],
         optionsAr: [
           "الكون بثبات، شرح الإجراءات والتحدث بانفتاح",
-          "الهمس بالمثل",
-          "تجاهل المريض",
-          "تغيير الموضوع"
+          "الهمس بالمثل كسمة من سمات المرض النفسي",
+          "تجاهل المريض لتقليل التوتر في اللحظة",
+          "تغيير الموضوع في الممارسة اليومية"
         ],
         correctIndex: 0,
         explanation: "Transparency reduces suspiciousness. Open transparency counters paranoia by removing secretive environmental triggers.",
@@ -490,16 +490,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which action is most therapeutic when a patient cries?",
         questionAr: "أي إجراء أكثر علاجية عندما يبكي المريض؟",
         options: [
-          "Tell them not to cry",
+          "Tell them not to cry to avoid raising further concerns",
           "Stay, offer silence and acknowledge the feeling",
-          "Leave quickly",
-          "Give advice"
+          "Leave quickly to reassure the patient quickly",
+          "Give advice throughout the period of admission"
         ],
         optionsAr: [
-          "إخبارهم بعدم البكاء",
+          "إخبارهم بعدم البكاء لتجنب إثارة مخاوف إضافية",
           "البقاء، تقديم الصمت والاعتراف بالشعور",
-          "المغادرة سريعة",
-          "إعطاء نصيحة"
+          "المغادرة سريعة لطمأنة المريض بسرعة",
+          "إعطاء نصيحة طوال فترة الإقامة العلاجية"
         ],
         correctIndex: 1,
         explanation: "Allowing emotion without interruption supports processing. Quiet acceptance allows vulnerable individuals to process difficult emotions safely.",
@@ -521,15 +521,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The mental status examination is:",
         questionAr: "فحص الحالة الذهنية هو:",
         options: [
-          "A personality test",
-          "A diagnosis",
-          "A blood test",
+          "A personality test during the session",
+          "A diagnosis at the start of the treatment episode",
+          "A blood test as a recognised clinical presentation",
           "A structured observed description at this moment"
         ],
         optionsAr: [
-          "اختبار الشخصية",
-          "تشخيص",
-          "اختبار دم",
+          "اختبار الشخصية أثناء الجلسة",
+          "تشخيص في بداية فترة العلاج",
+          "اختبار دم كعرض سريري معروف",
           "وصف ملاحظ منظم في هذه اللحظة"
         ],
         correctIndex: 3,
@@ -542,15 +542,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "المزاج في فحص الحالة النفسية يعني:",
         options: [
           "The patient's own report of feeling",
-          "The observed expression",
-          "A delusion",
-          "A memory test"
+          "The observed expression at assessment",
+          "A delusion as part of the history",
+          "A memory test in this setting"
         ],
         optionsAr: [
           "تقرير المريض الذاتي عن شعوره",
-          "التعبير الملاحظ",
-          "ضلالة",
-          "اختبار ذاكرة"
+          "التعبير الملاحظ عند التقييم",
+          "ضلالة كجزء من التاريخ المرضي",
+          "اختبار ذاكرة في هذا السياق"
         ],
         correctIndex: 0,
         explanation: "Mood is subjective and self reported. Objective observers cannot directly feel another person's emotional state.",
@@ -561,16 +561,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Affect in the mental state examination refers to:",
         questionAr: "الوجدان في فحص الحالة النفسية يعني:",
         options: [
-          "The patient's words only",
+          "The patient's words only on the ward",
           "The observed emotional expression",
-          "A thought disorder",
-          "Insight"
+          "A thought disorder at assessment",
+          "Insight as a possible explanation"
         ],
         optionsAr: [
-          "كلمات المريض فقط",
+          "كلمات المريض فقط في الجناح",
           "التعبير العاطفي الملاحظ",
-          "اضطراب تفكري",
-          "الاستبصار"
+          "اضطراب تفكري عند التقييم",
+          "الاستبصار كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "Affect is what the nurse observes. External emotional expression is visible for the clinician to document.",
@@ -582,15 +582,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي اضطراب في شكل التفكير؟",
         options: [
           "A delusion of guilt",
-          "An obsession",
+          "An obsession on the ward",
           "Flight of ideas",
-          "A hallucination"
+          "A hallucination at assessment"
         ],
         optionsAr: [
           "ضلالة ذنب",
-          "وسواس",
+          "وسواس في الجناح",
           "تطاير الأفكار",
-          "هلوسة"
+          "هلوسة عند التقييم"
         ],
         correctIndex: 2,
         explanation: "Form concerns how thought flows. Rapid shifting topics demonstrate disorganized structural pathways.",
@@ -601,15 +601,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a disorder of thought content?",
         questionAr: "أي مما يلي اضطراب في محتوى التفكير؟",
         options: [
-          "Thought blocking",
+          "Thought blocking on the ward",
           "Loosening of associations",
-          "Pressured speech",
+          "Pressured speech at review",
           "A delusion of persecution"
         ],
         optionsAr: [
-          "حصر الأفكار",
+          "حصر الأفكار في الجناح",
           "تفكك الترابطات",
-          "كلام متسارع",
+          "كلام متسارع عند المراجعة",
           "ضلالة اضطهاد"
         ],
         correctIndex: 3,
@@ -622,15 +622,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يشير الاستبصار إلى:",
         options: [
           "Awareness of illness and need for treatment",
-          "Intelligence",
-          "Memory",
-          "Orientation"
+          "Intelligence as part of the clinical picture",
+          "Memory as a possible explanation",
+          "Orientation as an element of the assessment"
         ],
         optionsAr: [
           "الوعي بالمرض والحاجة للعلاج",
-          "الذكاء",
-          "الذاكرة",
-          "التوجه"
+          "الذكاء كجزء من الصورة السريرية",
+          "الذاكرة كتفسير محتمل",
+          "التوجه كعنصر من عناصر التقييم"
         ],
         correctIndex: 0,
         explanation: "It predicts engagement with treatment. Acknowledging illness encourages active partnership in recovery.",
@@ -661,16 +661,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Orientation is assessed for:",
         questionAr: "يُقيّم الاتجاه لـ:",
         options: [
-          "Weight and height",
-          "Blood pressure",
+          "Weight and height on the ward",
+          "Blood pressure at review",
           "Time, place and person",
-          "Pain score"
+          "Pain score in practice"
         ],
         optionsAr: [
-          "الوزن والطول",
-          "ضغط الدم",
+          "الوزن والطول في الجناح",
+          "ضغط الدم عند المراجعة",
           "الوقت والمكان والشخص",
-          "مقياس الألم"
+          "مقياس الألم في الممارسة"
         ],
         correctIndex: 2,
         explanation: "These are the standard spheres. Evaluating temporal and spatial awareness detects confusion rapidly.",
@@ -702,15 +702,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يمزح مريض ويبتسم وهو يصف أفكاراً انتحارية. على الممرضة:",
         options: [
           "Take the thoughts seriously and assess risk directly",
-          "Assume the thoughts are not real",
-          "Change the subject",
-          "Laugh with the patient"
+          "Assume the thoughts are not real at follow-up",
+          "Change the subject within the usual treatment setting",
+          "Laugh with the patient as a substitute for therapeutic work"
         ],
         optionsAr: [
           "خذ الأفكار بجدية وقيم الخطر مباشرة",
-          "افترض أن الأفكار غير حقيقية",
-          "غير الموضوع",
-          "اضحك مع المريض"
+          "افترض أن الأفكار غير حقيقية عند المتابعة",
+          "غير الموضوع ضمن بيئة العلاج المعتادة",
+          "اضحك مع المريض كبديل عن العمل العلاجي"
         ],
         correctIndex: 0,
         explanation: "Affect may not match content and risk must be assessed. Mismatched emotional expression never rules out genuine danger.",
@@ -721,16 +721,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which finding suggests delirium rather than dementia?",
         questionAr: "أي موجودة توحي بالهذيان لا الخرف؟",
         options: [
-          "Gradual decline over years",
+          "Gradual decline over years of symptoms",
           "Acute onset with fluctuating attention",
-          "Stable memory loss",
-          "Normal consciousness"
+          "Stable memory loss as a clinical feature",
+          "Normal consciousness in practice"
         ],
         optionsAr: [
-          "تدهور تدريجي على مدى سنوات",
+          "تدهور تدريجي على مدى سنوات من الأعراض",
           "بداية حادة مع انتباه متقلب",
-          "فقدان ذاكرة مستقر",
-          "وعي طبيعي"
+          "فقدان ذاكرة مستقر كسمة سريرية",
+          "وعي طبيعي في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Delirium is acute and fluctuating. Rapid cognitive shifts differentiate acute organic states from dementia.",
@@ -741,16 +741,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why document the patient's own words?",
         questionAr: "لماذا تُوثق كلمات المريض؟",
         options: [
-          "They are more interesting",
-          "They replace observation",
+          "They are more interesting for the present",
+          "They replace observation at follow-up",
           "They are verifiable evidence of mental state",
-          "They are legally required only"
+          "They are legally required only at review"
         ],
         optionsAr: [
-          "هي أكثر إثارة للاهتمام",
-          "هي تحل محل الملاحظة",
+          "هي أكثر إثارة للاهتمام في الوقت الحالي",
+          "هي تحل محل الملاحظة عند المتابعة",
           "هي دليل يمكن التحقق منه على الحالة الذهنية",
-          "مطلوبة قانونياً فقط"
+          "مطلوبة قانونياً فقط عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Quotes are objective and checkable. Verbatim records prevent subjective interpretation by staff.",
@@ -812,16 +812,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which physical cause must be excluded before diagnosing anxiety?",
         questionAr: "أي سبب جسدي يجب استبعاده قبل تشخيص القلق؟",
         options: [
-          "A sprained ankle",
-          "Eczema",
+          "A sprained ankle in practice",
+          "Eczema on the ward",
           "Hyperthyroidism",
-          "Myopia"
+          "Myopia at review"
         ],
         optionsAr: [
-          "التواء الكاحل",
-          "الإكزيما",
+          "التواء الكاحل في الممارسة",
+          "الإكزيما في الجناح",
           "فرط نشاط الغدة الدرقية",
-          "قصر النظر"
+          "قصر النظر عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Thyroid disease mimics anxiety. Untreated endocrine imbalances can directly provoke or mimic severe panic symptoms.",
@@ -853,15 +853,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أثناء فرط التنفس على الممرضة:",
         options: [
           "Guide slow breathing and stay calm",
-          "Give oxygen at high flow",
-          "Leave the patient alone",
-          "Restrain the patient"
+          "Give oxygen at high flow on the ward",
+          "Leave the patient alone at review",
+          "Restrain the patient during care"
         ],
         optionsAr: [
           "إرشاد التنفس البطيء والبقاء هادئاً",
-          "إعطاء الأكسجين بتدفق عالي",
-          "اترك المريض لوحده",
-          "قيد المريض"
+          "إعطاء الأكسجين بتدفق عالي في الجناح",
+          "اترك المريض لوحده عند المراجعة",
+          "قيد المريض أثناء الرعاية"
         ],
         correctIndex: 0,
         explanation: "Slow breathing corrects hypocapnia symptoms. Coaching controlled ventilation restores physiological balance without harmful interventions.",
@@ -872,16 +872,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is the first line psychological treatment for anxiety?",
         questionAr: "أول علاج نفسي للقلق:",
         options: [
-          "Long term benzodiazepines",
+          "Long term benzodiazepines at review",
           "Cognitive behavioural therapy",
-          "Psychoanalysis",
-          "Hospital admission"
+          "Psychoanalysis on the ward",
+          "Hospital admission in practice"
         ],
         optionsAr: [
-          "البنزوديازيبينات على المدى الطويل",
+          "البنزوديازيبينات على المدى الطويل عند المراجعة",
           "العلاج المعرفي السلوكي",
-          "التحليل النفسي",
-          "الخول للمستشفى"
+          "التحليل النفسي في الجناح",
+          "الخول للمستشفى في الممارسة"
         ],
         correctIndex: 1,
         explanation: "CBT has the strongest evidence base. Cognitive behavioural therapy provides enduring coping mechanisms without dependence risks.",
@@ -895,13 +895,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "Lifelong treatment",
           "Children only",
           "Short term crisis",
-          "Psychosis"
+          "Psychosis at review"
         ],
         optionsAr: [
           "علاج مدى الحياة",
           "الأطفال فقط",
           "أزمات قصيرة الأمد",
-          "الذهان"
+          "الذهان عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Dependence and tolerance limit their use. Strict limitations prevent tolerance, physiological dependence, and abuse potential.",
@@ -912,15 +912,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Graded exposure means:",
         questionAr: "التعرض المتدرج يعني:",
         options: [
-          "Avoiding all triggers",
-          "Flooding without consent",
-          "Ignoring the fear",
+          "Avoiding all triggers as the central element of care",
+          "Flooding without consent during routine ward-based care",
+          "Ignoring the fear in daily practice",
           "Approaching feared situations in small steps"
         ],
         optionsAr: [
-          "تجنب جميع المثيرات",
-          "الغمر دون موافقة",
-          "تجاهل الخوف",
+          "تجنب جميع المثيرات كعنصر مركزي في الرعاية",
+          "الغمر دون موافقة أثناء الرعاية الروتينية في الجناح",
+          "تجاهل الخوف في الممارسة اليومية",
           "الاقتراب من المواقف المخيفة بخطوات صغيرة"
         ],
         correctIndex: 3,
@@ -933,15 +933,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الفحوص المتكررة بعد استبعاد السبب الجسدي:",
         options: [
           "Reinforce the belief in physical illness",
-          "Cure anxiety",
-          "Are always helpful",
-          "Reduce cost"
+          "Cure anxiety during the course of the illness",
+          "Are always helpful in practice",
+          "Reduce cost to avoid upsetting the patient"
         ],
         optionsAr: [
           "تعزز الاعتقاد بالمرض الجسدي",
-          "تعالج القلق",
-          "مفيدة دائماً",
-          "تقلل التكلفة"
+          "تعالج القلق أثناء مسار المرض",
+          "مفيدة دائماً في الممارسة",
+          "تقلل التكلفة لتجنب مضايقة المريض"
         ],
         correctIndex: 0,
         explanation: "They maintain health anxiety. Seeking constant reassurance inadvertently maintains health anxiety loops.",
@@ -952,16 +952,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with panic says he is having a heart attack. The nurse should:",
         questionAr: "مريض بالهلع يقول إنه مصاب بنوبة قلبية. على الممرضة:",
         options: [
-          "Dismiss it immediately",
+          "Dismiss it immediately instead of reviewing the current care plan",
           "Acknowledge the fear, stay calm and guide breathing after a focused assessment",
-          "Order a full cardiac workup each time",
-          "Leave to call the doctor"
+          "Order a full cardiac workup each time to avoid a difficult conversation",
+          "Leave to call the doctor instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "ارفضها فوراً",
+          "ارفضها فوراً بدلاً من مراجعة خطة الرعاية الحالية",
           "الاعتراف بالخوف، والبقاء هادئاً، وإرشاد التنفس بعد تقييم مركز",
-          "اطلب تقييماً قلبياً كاملاً في كل مرة",
-          "غادر لاستدعاء الطبيب"
+          "اطلب تقييماً قلبياً كاملاً في كل مرة لتجنب محادثة صعبة",
+          "غادر لاستدعاء الطبيب بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 1,
         explanation: "A brief focused check plus calm coaching is therapeutic. Addressing immediate distress through calm presence validates the patient safely.",
@@ -972,16 +972,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which goal is most appropriate in anxiety treatment?",
         questionAr: "أي هدف أنسب في علاج القلق؟",
         options: [
-          "Complete absence of anxiety",
-          "No medication ever",
+          "Complete absence of anxiety when planning the next stage of care",
+          "No medication ever during ordinary outpatient contact",
           "Return to work and daily activities despite some anxiety",
-          "Avoid all stress"
+          "Avoid all stress during routine ward-based care"
         ],
         optionsAr: [
-          "غياب تام للقلق",
-          "لا أدوية أبداً",
+          "غياب تام للقلق عند التخطيط للمرحلة التالية من الرعاية",
+          "لا أدوية أبداً أثناء التواصل العادي في العيادة الخارجية",
           "العودة إلى العمل والأنشطة اليومية على الرغم من بعض القلق",
-          "تجنب كل التوتر"
+          "تجنب كل التوتر أثناء الرعاية الروتينية في الجناح"
         ],
         correctIndex: 2,
         explanation: "Functional goals are realistic and meaningful. Emphasizing valued activities promotes genuine recovery over unrealistic symptom elimination.",
@@ -1043,16 +1043,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Agoraphobia is fear of:",
         questionAr: "الرهاب الميداني خوف من:",
         options: [
-          "Spiders only",
-          "Social judgement only",
+          "Spiders only in this clinical context",
+          "Social judgement only at each contact",
           "Situations where escape is difficult",
-          "Illness"
+          "Illness during treatment"
         ],
         optionsAr: [
-          "العناكب فقط",
-          "الحكم الاجتماعي فقط",
+          "العناكب فقط في هذا السياق السريري",
+          "الحكم الاجتماعي فقط في كل تواصل",
           "المواقف التي يصعب الهروب منها",
-          "المرض"
+          "المرض أثناء فترة العلاج"
         ],
         correctIndex: 2,
         explanation: "Escape and help availability are central. Individuals fear these settings because escaping or finding help feels impossible.",
@@ -1063,15 +1063,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Blood-injury-injection phobia may cause fainting through:",
         questionAr: "قد يسبب رهاب الدم والحقن إغماءً عبر:",
         options: [
-          "Hyperventilation only",
-          "Hypoglycaemia",
-          "Seizure",
+          "Hyperventilation only at review",
+          "Hypoglycaemia during care",
+          "Seizure at follow-up",
           "A vasovagal response"
         ],
         optionsAr: [
-          "فرط التنفس فقط",
-          "نقص سكر الدم",
-          "نوبة تشنجية",
+          "فرط التنفس فقط عند المراجعة",
+          "نقص سكر الدم أثناء الرعاية",
+          "نوبة تشنجية عند المتابعة",
           "استجابة مبهمة وعائية (فازوفاغال)"
         ],
         correctIndex: 3,
@@ -1084,15 +1084,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج خاص باضطراب الهلع؟",
         options: [
           "Interoceptive exposure",
-          "Psychoanalysis",
-          "Antipsychotics",
-          "ECT"
+          "Psychoanalysis on the ward",
+          "Antipsychotics at assessment",
+          "ECT during the session"
         ],
         optionsAr: [
           "التعرض الاستقبالي الداخلي",
-          "التحليل النفسي",
-          "مضادات الذهان",
-          "علاج بالصدمات الكهربائية (ECT)"
+          "التحليل النفسي في الجناح",
+          "مضادات الذهان عند التقييم",
+          "علاج بالصدمات الكهربائية (ECT) أثناء الجلسة"
         ],
         correctIndex: 0,
         explanation: "Reproducing sensations reduces their fear. Intentionally triggering feared physical cues safely desensitizes the autonomic response.",
@@ -1103,16 +1103,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Benzodiazepines are avoided in panic disorder because they:",
         questionAr: "تُتجنب البنزوديازيبينات في الهلع لأنها:",
         options: [
-          "Cure panic permanently",
+          "Cure panic permanently in practice",
           "Maintain avoidance and cause dependence",
-          "Have no effect",
-          "Are too expensive"
+          "Have no effect as a clinical feature",
+          "Are too expensive on the ward"
         ],
         optionsAr: [
-          "تشفي الهلع بشكل دائم",
+          "تشفي الهلع بشكل دائم في الممارسة",
           "تحافظ على التجنب وتسبب الاعتماد",
-          "ليس لها تأثير",
-          "باهظة الثمن جداً"
+          "ليس لها تأثير كسمة سريرية",
+          "باهظة الثمن جداً في الجناح"
         ],
         correctIndex: 1,
         explanation: "Short term relief can reinforce the disorder. Dependence liability and masked underlying triggers make long-term use clinically unsafe.",
@@ -1123,16 +1123,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Social anxiety is characterised by fear of:",
         questionAr: "يتميز القلق الاجتماعي بخوف من:",
         options: [
-          "Heights",
-          "Contamination",
+          "Heights in this clinical context",
+          "Contamination during care",
           "Negative evaluation by others",
-          "Illness"
+          "Illness as part of the history"
         ],
         optionsAr: [
-          "المرتفعات",
-          "التلوث",
+          "المرتفعات في هذا السياق السريري",
+          "التلوث أثناء الرعاية",
           "التقييم السلبي من الآخرين",
-          "المرض"
+          "المرض كجزء من التاريخ المرضي"
         ],
         correctIndex: 2,
         explanation: "Judgement by others is the core fear. Core distress stems from perceived harsh scrutiny and negative appraisal by peers.",
@@ -1164,15 +1164,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "التجنب يوفر:",
         options: [
           "Short term relief and long term fear",
-          "Permanent cure",
-          "No effect",
-          "Better sleep"
+          "Permanent cure during the illness",
+          "No effect in this clinical context",
+          "Better sleep for the present"
         ],
         optionsAr: [
           "راحة قصيرة الأمد وخوف طويل الأمد",
-          "شفاء دائم",
-          "لا تأثير",
-          "نوم أفضل"
+          "شفاء دائم أثناء مسار المرض",
+          "لا تأثير في هذا السياق السريري",
+          "نوم أفضل في الوقت الحالي"
         ],
         correctIndex: 0,
         explanation: "It prevents learning that fear subsides. Withholding engagement prevents natural habituation and reinforces catastrophic beliefs.",
@@ -1183,15 +1183,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which physical cause can mimic panic?",
         questionAr: "أي سبب جسدي يحاكي الهلع؟",
         options: [
-          "Eczema",
+          "Eczema during care",
           "Hyperthyroidism",
-          "Myopia",
+          "Myopia on the ward",
           "Otitis externa"
         ],
         optionsAr: [
-          "الإكزيما",
+          "الإكزيما أثناء الرعاية",
           "فرط نشاط الغدة الدرقية",
-          "قصر النظر",
+          "قصر النظر في الجناح",
           "التهاب الأذن الخارجية"
         ],
         correctIndex: 1,
@@ -1203,16 +1203,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with panic is convinced he is dying. The nurse should:",
         questionAr: "مريض بالهلع مقتنع أنه يموت. على الممرضة:",
         options: [
-          "Agree that he is dying",
-          "Order a full workup each time",
+          "Agree that he is dying in this setting",
+          "Order a full workup each time at assessment",
           "Stay calm, do a focused check and coach breathing",
-          "Leave him alone"
+          "Leave him alone during the initial period of care"
         ],
         optionsAr: [
-          "الموافقة على أنه ينمو/يموت",
-          "طلب تقييم شامل في كل مرة",
+          "الموافقة على أنه ينمو/يموت في هذا السياق",
+          "طلب تقييم شامل في كل مرة عند التقييم",
           "البقاء بهدوء، إجراء تقييم مركز وتدريب التنفس",
-          "تركه وحده"
+          "تركه وحده أثناء الفترة الأولية من الرعاية"
         ],
         correctIndex: 2,
         explanation: "Calm coaching plus brief assessment is therapeutic. Grounding techniques and physical reassurance help de-escalate acute somatic distress.",
@@ -1223,15 +1223,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which action undermines recovery in panic disorder?",
         questionAr: "أي إجراء يقوض الشفاء في اضطراب الهلع؟",
         options: [
-          "Encouraging graded exposure",
-          "Teaching the physiology",
-          "Reviewing caffeine intake",
+          "Encouraging graded exposure during the session",
+          "Teaching the physiology as the main focus of the intervention",
+          "Reviewing caffeine intake as a first step",
           "Doing everything for the patient to prevent attacks"
         ],
         optionsAr: [
-          "تشجيع التعرض المتدرج",
-          "تدريس الفسيولوجيا",
-          "مراجعة تناول الكافيين",
+          "تشجيع التعرض المتدرج أثناء الجلسة",
+          "تدريس الفسيولوجيا كمحور رئيسي للتدخل",
+          "مراجعة تناول الكافيين كخطوة أولى",
           "فعل كل شيء للمريض لمنع النوبات"
         ],
         correctIndex: 3,
@@ -1244,15 +1244,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض يتجنب الحافلات بعد نوبة هلع. أفضل خطة:",
         options: [
           "Graded return to bus travel with support",
-          "Permanent avoidance",
-          "Only medication",
-          "Ignore the avoidance"
+          "Permanent avoidance in this clinical context",
+          "Only medication for the present",
+          "Ignore the avoidance in daily practice"
         ],
         optionsAr: [
           "العودة المتدرجة لركوب الحافلات مع الدعم",
-          "التجنب الدائم",
-          "الأدوية فقط",
-          "تجاهل التجنب"
+          "التجنب الدائم في هذا السياق السريري",
+          "الأدوية فقط في الوقت الحالي",
+          "تجاهل التجنب في الممارسة اليومية"
         ],
         correctIndex: 0,
         explanation: "Graded exposure reverses the maintenance cycle. Gradual re-engagement breaks the reinforcement loop of phobic avoidance behavior.",
@@ -1274,16 +1274,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "An obsession is:",
         questionAr: "الوسواس هو:",
         options: [
-          "A deliberate plan",
-          "A hallucination",
+          "A deliberate plan during the illness",
+          "A hallucination in the overall presentation",
           "An intrusive unwanted thought causing anxiety",
-          "A compulsion"
+          "A compulsion during episodes of the disorder"
         ],
         optionsAr: [
-          "خطة متعمدة",
-          "هلوسة",
+          "خطة متعمدة أثناء مسار المرض",
+          "هلوسة في الصورة العامة للحالة",
           "فكري اقتحامي غير مرغوب يسبب قلقاً",
-          "سلوك قهري"
+          "سلوك قهري أثناء نوبات الاضطراب"
         ],
         correctIndex: 2,
         explanation: "Obsessions are unwanted and distressing. Deliberate plans lack the distressing, involuntary nature characteristic of true obsessions.",
@@ -1294,15 +1294,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A compulsion is performed to:",
         questionAr: "يُؤدى السلوك القهري لـ:",
         options: [
-          "Punish others",
-          "Gain attention",
-          "Pass time",
+          "Punish others during the session",
+          "Gain attention during episodes of the disorder",
+          "Pass time as a possible explanation",
           "Reduce anxiety or prevent a feared event"
         ],
         optionsAr: [
-          "معاقبة الآخرين",
-          "لفت الانتباه",
-          "قضاء الوقت",
+          "معاقبة الآخرين أثناء الجلسة",
+          "لفت الانتباه أثناء نوبات الاضطراب",
+          "قضاء الوقت كتفسير محتمل",
           "تقليل القلق أو منع حدث مخيف"
         ],
         correctIndex: 3,
@@ -1315,15 +1315,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أول علاج نفسي للوسواس القهري:",
         options: [
           "Exposure and response prevention",
-          "Psychoanalysis",
-          "Family therapy alone",
-          "Hypnosis"
+          "Psychoanalysis at each contact",
+          "Family therapy alone at review",
+          "Hypnosis as a clinical feature"
         ],
         optionsAr: [
           "التعرض ومنع الاستجابة",
-          "التحليل النفسي",
-          "العلاج الأسري وحده",
-          "التنويم المغناطيسي"
+          "التحليل النفسي في كل تواصل",
+          "العلاج الأسري وحده عند المراجعة",
+          "التنويم المغناطيسي كسمة سريرية"
         ],
         correctIndex: 0,
         explanation: "ERP has the strongest evidence. ERP rewires unhelpful threat responses more effectively than insight therapy alone.",
@@ -1334,13 +1334,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a common OCD theme?",
         questionAr: "أي موضوع شائع في الوسواس القهري؟",
         options: [
-          "Fear of heights",
+          "Fear of heights at review",
           "Contamination and checking",
           "Fear of public speaking",
           "Post traumatic flashbacks"
         ],
         optionsAr: [
-          "خوف من المرتفعات",
+          "خوف من المرتفعات عند المراجعة",
           "التلوث والفحص",
           "خوف من التحدث أمام الجمهور",
           "ذكريات ما بعد الصدمة"
@@ -1354,16 +1354,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Family accommodation does what?",
         questionAr: "ماذا يفعل تكيّف الأسرة؟",
         options: [
-          "Cures OCD",
-          "Has no effect",
+          "Cures OCD throughout the current treatment episode",
+          "Has no effect in response to the current presentation",
           "Reduces distress briefly and maintains the disorder",
-          "Prevents all rituals"
+          "Prevents all rituals during the illness"
         ],
         optionsAr: [
-          "يشفي الوسواس القهري",
-          "ليس له تأثير",
+          "يشفي الوسواس القهري طوال فترة العلاج الحالية",
+          "ليس له تأثير استجابة للحالة الحالية المعروضة",
           "يقلل التوتر لفترة قصيرة ويحافظ على الاضطراب",
-          "يمنع كل الطقوس"
+          "يمنع كل الطقوس أثناء مسار المرض"
         ],
         correctIndex: 2,
         explanation: "Reassurance and participation reinforce the cycle. Family accommodation feeds the anxiety cycle by temporarily relieving distress but preventing recovery.",
@@ -1374,15 +1374,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "SSRIs in OCD usually need:",
         questionAr: "تحتاج مثبطات السيروتونين في الوسواس عادة:",
         options: [
-          "Lower doses",
-          "One week only",
-          "No monitoring",
+          "Lower doses as part of the standard ward routine",
+          "One week only from the onset of symptoms",
+          "No monitoring as part of the clinical picture",
           "Higher doses and longer trials than in depression"
         ],
         optionsAr: [
-          "جرعات أقل",
-          "أسبوع واحد فقط",
-          "بدون مراقبة",
+          "جرعات أقل كجزء من روتين الجناح المعتاد",
+          "أسبوع واحد فقط من بداية الأعراض",
+          "بدون مراقبة كجزء من الصورة السريرية",
           "جرعات أعلى وتجارب أطول مقارنة بالاكتئاب"
         ],
         correctIndex: 3,
@@ -1395,15 +1395,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أثناء الطقس على الممرضة:",
         options: [
           "Not participate and negotiate a delay",
-          "Join in to save time",
-          "Physically block it",
-          "Ridicule it"
+          "Join in to save time in practice",
+          "Physically block it in this disorder",
+          "Ridicule it as an element of the assessment"
         ],
         optionsAr: [
           "عدم المشاركة والتفاوض على تأخير",
-          "المشاركة لتوفير الوقت",
-          "منعه جسدياً",
-          "السخرية منه"
+          "المشاركة لتوفير الوقت في الممارسة",
+          "منعه جسدياً في هذا الاضطراب",
+          "السخرية منه كعنصر من عناصر التقييم"
         ],
         correctIndex: 0,
         explanation: "Neither joining nor force helps. Forced blocking escalates panic and destroys therapeutic trust, while collaboration fosters safety.",
@@ -1414,16 +1414,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "OCPD differs from OCD because it is:",
         questionAr: "يختلف اضطراب الشخصية الوسواسية عن الوسواس القهري لأنه:",
         options: [
-          "Driven by intrusive thoughts",
+          "Driven by intrusive thoughts in practice",
           "A stable pattern of perfectionism and control",
-          "Ego-dystonic",
-          "Treated with ERP first"
+          "Ego-dystonic during the course of the illness",
+          "Treated with ERP first at assessment"
         ],
         optionsAr: [
-          "مدفوع بأفكار اقتحامية",
+          "مدفوع بأفكار اقتحامية في الممارسة",
           "نمط مستقيم من الكمالية والسيطرة",
-          "غير متوافق مع الأنا (Ego-dystonic)",
-          "يُعالج بـ ERP أولاً"
+          "غير متوافق مع الأنا (Ego-dystonic) أثناء مسار المرض",
+          "يُعالج بـ ERP أولاً عند التقييم"
         ],
         correctIndex: 1,
         explanation: "Personality style is not ego-dystonic obsession. Obsessive-compulsive personality disorder features rigid traits that feel acceptable to the individual.",
@@ -1434,16 +1434,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which physical complication needs monitoring?",
         questionAr: "أي مضاعفة جسدية تحتاج مراقبة؟",
         options: [
-          "Improved sleep",
+          "Improved sleep in the overall presentation",
           "Weight gain from exercise",
           "Skin damage from repeated washing",
-          "Normal appetite"
+          "Normal appetite during the illness"
         ],
         optionsAr: [
-          "تحسن النوم",
+          "تحسن النوم في الصورة العامة للحالة",
           "زيادة الوزن من التمرين",
           "تلف الجلد بسبب الغسيل المتكرر",
-          "شهية طبيعية"
+          "شهية طبيعية أثناء مسار المرض"
         ],
         correctIndex: 2,
         explanation: "Compulsive washing damages skin. Repetitive friction and harsh agents break down skin integrity, requiring barrier protection.",
@@ -1454,15 +1454,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient asks the nurse to confirm the door is locked for the fifth time. The best response is:",
         questionAr: "يطلب مريض من الممرضة تأكيد إغلاق الباب للمرة الخامسة. أفضل رد:",
         options: [
-          "Confirm each time",
-          "Refuse angrily",
-          "Ignore the patient",
+          "Confirm each time instead of reviewing the current care plan",
+          "Refuse angrily instead of reviewing risk, history and the patient's own concerns first",
+          "Ignore the patient before agreeing goals, reviewing risk or involving family and the wider team",
           "Acknowledge the urge and agree a gradual plan instead of repeated reassurance"
         ],
         optionsAr: [
-          "التأكيد في كل مرة",
-          "الرفض بغضب",
-          "تجاهل المريض",
+          "التأكيد في كل مرة بدلاً من مراجعة خطة الرعاية الحالية",
+          "الرفض بغضب بدلاً من مراجعة الخطر والتاريخ ومخاوف المريض أولاً",
+          "تجاهل المريض قبل الاتفاق على الأهداف أو مراجعة الخطر أو إشراك الأسرة والفريق",
           "الاعتراف بالرغبة الملحة والاتفاق على خطة تدريجية بدل الطمأنة المتكررة"
         ],
         correctIndex: 3,
@@ -1475,15 +1475,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريضة بالوسواس لديها أفكار اقتحامية بإيذاء طفلها وهي منزعجة وتتجنب الطفل. على الممرضة:",
         options: [
           "Explain that intrusive thoughts are common and not intent, and assess risk and bonding",
-          "Remove the baby permanently",
-          "Confirm she is dangerous",
-          "Ignore the thoughts"
+          "Remove the baby permanently instead of reviewing the current care plan",
+          "Confirm she is dangerous as the main focus of care throughout the current treatment episode",
+          "Ignore the thoughts instead of asking about the patient's experience"
         ],
         optionsAr: [
           "شرح أن الأفكار الاقتحامية شائعة وليست تعبيراً عن نية، وتقييم الخطر والارتباط",
-          "إزالة الطفل نهائياً",
-          "تأكيد أنه خطير",
-          "تجاهل الأفكار"
+          "إزالة الطفل نهائياً بدلاً من مراجعة خطة الرعاية الحالية",
+          "تأكيد أنه خطير كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "تجاهل الأفكار بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 0,
         explanation: "Ego-dystonic thoughts are not intent but risk must be assessed. Ego-dystonic thoughts cause immense distress but do not reflect actual intent to harm.",
@@ -1494,16 +1494,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which statement about insight in OCD is correct?",
         questionAr: "أي عبارة عن الاستبصار في الوسواس صحيحة؟",
         options: [
-          "Insight is always perfect",
+          "Insight is always perfect during routine ward-based care",
           "Insight varies and can be poor in severe cases",
-          "Insight is irrelevant",
-          "Poor insight means psychosis always"
+          "Insight is irrelevant in this context",
+          "Poor insight means psychosis always during care"
         ],
         optionsAr: [
-          "الاستبصار مثالي دائماً",
+          "الاستبصار مثالي دائماً أثناء الرعاية الروتينية في الجناح",
           "الاستبصار يختلف ويمكن أن يكون ضعيفاً في الحالات الشديدة",
-          "الاستبصار غير مهم",
-          "الاستبصار الضعيف يعني الذهان دائماً"
+          "الاستبصار غير مهم في هذا السياق السريري",
+          "الاستبصار الضعيف يعني الذهان دائماً أثناء الرعاية"
         ],
         correctIndex: 1,
         explanation: "Insight exists on a spectrum from good to poor. Insight fluctuates widely depending on symptom severity and exhaustion levels during assessment.",
@@ -1546,14 +1546,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي سبب جسدي يجب استبعاده؟",
         options: [
           "Hypothyroidism",
-          "Myopia",
-          "Eczema",
+          "Myopia on the ward",
+          "Eczema in practice",
           "Sinusitis"
         ],
         optionsAr: [
           "قصور الغدة الدرقية",
-          "قصر النظر",
-          "الإكزيما",
+          "قصر النظر في الجناح",
+          "الإكزيما في الممارسة",
           "التهاب الجيوب الأنفية"
         ],
         correctIndex: 0,
@@ -1565,16 +1565,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Asking a patient directly about suicide:",
         questionAr: "السؤال المباشر للمريض عن الانتحار:",
         options: [
-          "Increases risk",
+          "Increases risk in the context of this disorder",
           "Does not increase risk and opens discussion",
-          "Is contraindicated",
-          "Should be avoided"
+          "Is contraindicated at follow-up",
+          "Should be avoided as part of the history"
         ],
         optionsAr: [
-          "يزيد الخطر",
+          "يزيد الخطر في سياق هذا الاضطراب",
           "لا يزيد الخطر ويفتح باب النقاش",
-          "مضاد استطباب",
-          "يجب تجنبه"
+          "مضاد استطباب عند المتابعة",
+          "يجب تجنبه كجزء من التاريخ المرضي"
         ],
         correctIndex: 1,
         explanation: "Direct questions are safe and useful. Open dialogue demonstrates care, reduces anxiety, and encourages honest disclosure.",
@@ -1585,16 +1585,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a protective factor?",
         questionAr: "أي مما يلي عامل حماية؟",
         options: [
-          "Previous attempt",
-          "Access to means",
+          "Previous attempt in this disorder",
+          "Access to means as a clinical feature",
           "Responsibility for children and future plans",
-          "Severe agitation"
+          "Severe agitation in the overall presentation"
         ],
         optionsAr: [
-          "محاولة سابقة",
-          "توفر الوسيلة",
+          "محاولة سابقة في هذا الاضطراب",
+          "توفر الوسيلة كسمة سريرية",
           "مسؤولية الأطفال والخطط المستقبلية",
-          "هياج شديد"
+          "هياج شديد في الصورة العامة للحالة"
         ],
         correctIndex: 2,
         explanation: "Attachment and future orientation protect. Strong relational ties and future aspirations decrease the likelihood of fatal acts.",
@@ -1606,13 +1606,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "قبل بدء مضاد اكتئاب على الممرضة السؤال عن:",
         options: [
           "Favourite food",
-          "Shoe size",
+          "Shoe size on the ward",
           "School grades",
           "Past manic episodes"
         ],
         optionsAr: [
           "الطعام المفضل",
-          "مقاس الحذاء",
+          "مقاس الحذاء في الجناح",
           "الدرجات المدرسية",
           "نوبات الهوس السابقة"
         ],
@@ -1626,15 +1626,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج يُستخدم للاكتئاب الذهاني الشديد؟",
         options: [
           "Electroconvulsive therapy",
-          "Only counselling",
-          "Benzodiazepines",
-          "Antibiotics"
+          "Only counselling at review",
+          "Benzodiazepines on the ward",
+          "Antibiotics at follow-up"
         ],
         optionsAr: [
           "العلاج بالصدمات الكهربائية",
-          "الاستشارة فقط",
-          "البنزوديازيبينات",
-          "المضادات الحيوية"
+          "الاستشارة فقط عند المراجعة",
+          "البنزوديازيبينات في الجناح",
+          "المضادات الحيوية عند المتابعة"
         ],
         correctIndex: 0,
         explanation: "ECT is effective and safe in severe cases. Rapid symptom relief is vital when psychosis impairs reality testing and safety.",
@@ -1645,16 +1645,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Close monitoring is needed in the first weeks because:",
         questionAr: "المراقبة القريبة لازمة في الأسابيع الأولى لأن:",
         options: [
-          "The drug causes blindness",
+          "The drug causes blindness on the ward",
           "Energy may return before mood improves",
-          "Sleep always worsens",
-          "Blood pressure falls"
+          "Sleep always worsens in this disorder",
+          "Blood pressure falls in this clinical context"
         ],
         optionsAr: [
-          "الدواء يسبب العمى",
+          "الدواء يسبب العمى في الجناح",
           "قد تعود الطاقة قبل تحسن المزاج",
-          "النوم يسوء دائماً",
-          "ينخفض ضغط الدم"
+          "النوم يسوء دائماً في هذا الاضطراب",
+          "ينخفض ضغط الدم في هذا السياق السريري"
         ],
         correctIndex: 1,
         explanation: "Activation can precede improvement. Psychomotor activation can occur before emotional relief, elevating self-harm risk.",
@@ -1665,16 +1665,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which nursing approach is correct?",
         questionAr: "أي أسلوب تمريضي صحيح؟",
         options: [
-          "Force cheerful conversation",
-          "Promise everything will be fine",
+          "Force cheerful conversation in daily practice",
+          "Promise everything will be fine at each contact",
           "Acknowledge pain and set small achievable goals",
-          "Ignore hopelessness"
+          "Ignore hopelessness in routine care"
         ],
         optionsAr: [
-          "فرض محادثة مبتهجة",
-          "الوعد بأن كل شيء سيكون على ما يرام",
+          "فرض محادثة مبتهجة في الممارسة اليومية",
+          "الوعد بأن كل شيء سيكون على ما يرام في كل تواصل",
           "الاعتراف بالألم ووضع أهداف صغيرة قابلة للتحقيق",
-          "تجاهل اليأس"
+          "تجاهل اليأس في الرعاية الروتينية"
         ],
         correctIndex: 2,
         explanation: "Honest support and small goals rebuild agency. Fostering small successes rebuilds patient confidence without overwhelming their coping.",
@@ -1685,15 +1685,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A safety plan should include:",
         questionAr: "خطة الأمان يجب أن تشمل:",
         options: [
-          "Only medication",
-          "A promise to be happy",
-          "No family involvement",
+          "Only medication as part of everyday clinical practice",
+          "A promise to be happy within mental health practice",
+          "No family involvement during routine ward-based care",
           "Warning signs, coping steps, contacts and means restriction"
         ],
         optionsAr: [
-          "الدواء فقط",
-          "وعد بأن يكون سعيداً",
-          "بدون مشاركة الأسرة",
+          "الدواء فقط كجزء من الممارسة السريرية اليومية",
+          "وعد بأن يكون سعيداً ضمن ممارسة الصحة النفسية",
+          "بدون مشاركة الأسرة أثناء الرعاية الروتينية في الجناح",
           "علامات تحذيرية، خطوات التأقلم، جهات الاتصال وتقييد الوسائل"
         ],
         correctIndex: 3,
@@ -1706,15 +1706,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يقول مريض إن لديه خطة للقفز من جسر. على الممرضة:",
         options: [
           "Stay with him, ensure safety, escalate and remove means",
-          "Promise secrecy",
-          "Leave him alone to calm down",
-          "Change the subject"
+          "Promise secrecy to preserve rapport at all costs",
+          "Leave him alone to calm down during routine ward-based care",
+          "Change the subject instead of reviewing the current care plan"
         ],
         optionsAr: [
           "البقاء معه، ضمان السلامة، التصعيد وإزالة الوسائل",
-          "الوعد بالكتمان",
-          "تركه وحده ليدرأ",
-          "تغيير الموضوع"
+          "الوعد بالكتمان للحفاظ على العلاقة بأي ثمن",
+          "تركه وحده ليدرأ أثناء الرعاية الروتينية في الجناح",
+          "تغيير الموضوع بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 0,
         explanation: "A plan with means is high risk needing immediate action. Close observation and urgent review reduce immediate danger while the crisis is addressed.",
@@ -1725,16 +1725,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on an antidepressant reports sudden improved energy but still feels hopeless. This:",
         questionAr: "مريض على مضاد اكتئاب يذكر تحسناً مفاجئاً في الطاقة مع بقاء اليأس. هذا:",
         options: [
-          "Means recovery",
+          "Means recovery in this setting",
           "Raises suicide risk and needs review",
-          "Means the dose is too low",
-          "Needs no action"
+          "Means the dose is too low on the ward",
+          "Needs no action at follow-up"
         ],
         optionsAr: [
-          "يعني التعافي",
+          "يعني التعافي في هذا السياق",
           "يرفع خطر الانتحار ويحتاج مراجعة",
-          "يعني الجرعة منخفضة جداً",
-          "لا يحتاج إجراء"
+          "يعني الجرعة منخفضة جداً في الجناح",
+          "لا يحتاج إجراء عند المتابعة"
         ],
         correctIndex: 1,
         explanation: "Energy with hopelessness increases risk. Increased energy provides the capacity to act on persistent suicidal intent.",
@@ -1745,16 +1745,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which finding suggests depression rather than dementia in an older adult?",
         questionAr: "أي موجودة توحي بالاكتئاب لا الخرف عند مسن؟",
         options: [
-          "Progressive language loss",
-          "Getting lost in familiar places",
+          "Progressive language loss during ordinary outpatient contact",
+          "Getting lost in familiar places to preserve rapport at all costs",
           "Complaints of poor memory with low mood and good effort on testing",
-          "No awareness of deficits"
+          "No awareness of deficits when planning the next stage of care"
         ],
         optionsAr: [
-          "فقدان تدريجي للغة",
-          "الضياع في أماكن مألوفة",
+          "فقدان تدريجي للغة أثناء التواصل العادي في العيادة الخارجية",
+          "الضياع في أماكن مألوفة للحفاظ على العلاقة بأي ثمن",
           "شكاوى من ضعف الذاكرة مع مزاج منخفض وجهد جيد في الاختبار",
-          "عدم الوعي بالعجز"
+          "عدم الوعي بالعجز عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 2,
         explanation: "Pseudodementia improves with effort and mood treatment. Depression causes poor concentration whereas dementia involves true cognitive deficits.",
@@ -1796,15 +1796,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which feature is a hallmark of mania?",
         questionAr: "أي سمة علامة مميزة للهوس؟",
         options: [
-          "Hypersomnia",
+          "Hypersomnia at review",
           "Decreased need for sleep",
-          "Anhedonia",
+          "Anhedonia on the ward",
           "Psychomotor retardation"
         ],
         optionsAr: [
-          "فرط النوم",
+          "فرط النوم عند المراجعة",
           "قلة الحاجة للنوم",
-          "فقدان المتعة",
+          "فقدان المتعة في الجناح",
           "بطء الحركة النفسية"
         ],
         correctIndex: 1,
@@ -1816,16 +1816,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Hypomania differs from mania because it:",
         questionAr: "يختلف الهوس الخفيف عن الهوس لأنه:",
         options: [
-          "Lasts a year",
-          "Requires admission",
+          "Lasts a year after the initial presentation",
+          "Requires admission at follow-up",
           "Causes no marked impairment or psychosis",
-          "Has no elevated mood"
+          "Has no elevated mood in this setting"
         ],
         optionsAr: [
-          "يستمر سنة",
-          "يتطلب دخول المستشفى",
+          "يستمر سنة بعد العرض الأولي للحالة",
+          "يتطلب دخول المستشفى عند المتابعة",
           "لا يسبب ضعفاً ملحوظاً أو ذهاناً",
-          "ليس له مزاج مرتفع"
+          "ليس له مزاج مرتفع في هذا السياق"
         ],
         correctIndex: 2,
         explanation: "Function is preserved in hypomania. Functioning is not markedly impaired and psychosis is absent in hypomania.",
@@ -1836,15 +1836,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which phase carries the highest suicide risk?",
         questionAr: "أي مرحلة تحمل أعلى خطر انتحار؟",
         options: [
-          "Mania only",
-          "Remission",
-          "Hypomania only",
+          "Mania only at review",
+          "Remission at each contact",
+          "Hypomania only on the ward",
           "Depressive and mixed phases"
         ],
         optionsAr: [
-          "الهوس فقط",
-          "الهدوء (التعافي)",
-          "الهوس الخفيف فقط",
+          "الهوس فقط عند المراجعة",
+          "الهدوء (التعافي) في كل تواصل",
+          "الهوس الخفيف فقط في الجناح",
           "المراحل الاكتئابية والمختلطة"
         ],
         correctIndex: 3,
@@ -1857,15 +1857,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تشمل مراقبة الليثيوم:",
         options: [
           "Levels, thyroid and renal function",
-          "Only weight",
-          "Only blood pressure",
-          "No monitoring"
+          "Only weight as part of the history",
+          "Only blood pressure in daily practice",
+          "No monitoring in routine care"
         ],
         optionsAr: [
           "المستويات، وظائف الغدة الدرقية والكلى",
-          "الوزن فقط",
-          "ضغط الدم فقط",
-          "بدون مراقبة"
+          "الوزن فقط كجزء من التاريخ المرضي",
+          "ضغط الدم فقط في الممارسة اليومية",
+          "بدون مراقبة في الرعاية الروتينية"
         ],
         correctIndex: 0,
         explanation: "The therapeutic range is narrow. Regular checks prevent organ toxicity due to the narrow safety margin.",
@@ -1876,16 +1876,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Signs of lithium toxicity include:",
         questionAr: "تشمل علامات سمية الليثيوم:",
         options: [
-          "Hair growth",
+          "Hair growth in the history of the condition",
           "Tremor, vomiting, diarrhoea and confusion",
-          "Weight loss only",
-          "Improved sleep"
+          "Weight loss only in this setting",
+          "Improved sleep as a possible explanation"
         ],
         optionsAr: [
-          "نمو الشعر",
+          "نمو الشعر في تاريخ هذه الحالة",
           "رعاش، قيء، إسهال وارتباك",
-          "فقدان الوزن فقط",
-          "تحسن النوم"
+          "فقدان الوزن فقط في هذا السياق",
+          "تحسن النوم كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "These require urgent level testing. These gastrointestinal and neurological signs indicate dangerous drug accumulation.",
@@ -1896,16 +1896,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Valproate is avoided in women of childbearing age because of:",
         questionAr: "يُتجنب الفالبروات في سن الإنجاب بسبب:",
         options: [
-          "Renal failure",
-          "Hearing loss",
+          "Renal failure at review",
+          "Hearing loss in practice",
           "Teratogenicity",
-          "Anaemia"
+          "Anaemia during care"
         ],
         optionsAr: [
-          "الفشل الكلوي",
-          "فقدان السمع",
+          "الفشل الكلوي عند المراجعة",
+          "فقدان السمع في الممارسة",
           "التشوّه الخلقي (teratogenicity)",
-          "فقر الدم"
+          "فقر الدم أثناء الرعاية"
         ],
         correctIndex: 2,
         explanation: "It causes serious fetal harm. Exposure during pregnancy creates severe risks of major congenital malformations.",
@@ -1916,15 +1916,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which nursing action suits acute mania?",
         questionAr: "أي إجراء تمريضي يناسب الهوس الحاد؟",
         options: [
-          "Join in the excitement",
-          "Argue about delusions",
-          "Allow unlimited spending",
+          "Join in the excitement during the session",
+          "Argue about delusions before completing a full assessment",
+          "Allow unlimited spending at each contact",
           "Reduce stimulation and set calm behavioural limits"
         ],
         optionsAr: [
-          "المشاركة في الحماس",
-          "الجدال حول الضلالات",
-          "السماح بالإنفاق غير المحدود",
+          "المشاركة في الحماس أثناء الجلسة",
+          "الجدال حول الضلالات قبل إكمال تقييم كامل",
+          "السماح بالإنفاق غير المحدود في كل تواصل",
           "تقليل التحفيز ووضع حدود سلوكية هادئة"
         ],
         correctIndex: 3,
@@ -1937,15 +1937,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يكون مضاد الاكتئاب وحده خطراً في ثنائي القطب؟",
         options: [
           "It can trigger mania or rapid cycling",
-          "It has no effect",
-          "It causes infection",
-          "It lowers blood sugar"
+          "It has no effect in routine care",
+          "It causes infection during care",
+          "It lowers blood sugar in daily practice"
         ],
         optionsAr: [
           "يمكن أن يثبّط أو يطلق الهوس أو التقلب السريع",
-          "ليس له تأثير",
-          "يسبب عدوى",
-          "يخخفض سكر الدم"
+          "ليس له تأثير في الرعاية الروتينية",
+          "يسبب عدوى أثناء الرعاية",
+          "يخخفض سكر الدم في الممارسة اليومية"
         ],
         correctIndex: 0,
         explanation: "A mood stabiliser is needed. Monotherapy without a stabiliser destabilises mood circuits rapidly.",
@@ -1956,16 +1956,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient in mania has not slept for three nights and is drinking little. The priority is:",
         questionAr: "مريض هوسي لم ينم ثلاث ليالٍ ويشرب قليلاً. الأولوية:",
         options: [
-          "Long discussion of feelings",
+          "Long discussion of feelings at each contact",
           "Safety, hydration and sleep with reduced stimulation",
-          "Group therapy",
-          "Discharge"
+          "Group therapy throughout the period of admission",
+          "Discharge instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "نقاش مطول حول المشاعر",
+          "نقاش مطول حول المشاعر في كل تواصل",
           "السلامة، الترطيب والنوم مع تقليل التحفيز",
-          "العلاج الجماعي",
-          "الخروج"
+          "العلاج الجماعي طوال فترة الإقامة العلاجية",
+          "الخروج بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 1,
         explanation: "Exhaustion and dehydration are immediate risks. Physiological collapse takes precedence over exploratory psychological dialogue.",
@@ -1976,16 +1976,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on lithium has vomiting and a coarse tremor. The nurse should:",
         questionAr: "مريض على الليثيوم لديه قيء ورجفان خشن. على الممرضة:",
         options: [
-          "Give the next dose",
-          "Increase fluids only",
+          "Give the next dose to settle the situation quickly",
+          "Increase fluids only to reassure the patient quickly",
           "Withhold the dose, check the level and escalate",
-          "Reassure"
+          "Reassure to keep the conversation light"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية",
-          "زيادة السوائل فقط",
+          "إعطاء الجرعة التالية لتهدئة الموقف بسرعة",
+          "زيادة السوائل فقط لطمأنة المريض بسرعة",
           "إيقاف الجرعة، فحص المستوى والتصعيد",
-          "طمأنة"
+          "طمأنة لإبقاء المحادثة خفيفة"
         ],
         correctIndex: 2,
         explanation: "These are signs of toxicity. Immediate medical escalation prevents permanent neurological or renal damage.",
@@ -1996,15 +1996,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which relapse prevention advice is most important?",
         questionAr: "أي نصيحة لمنع الانتكاس أهم؟",
         options: [
-          "Stop medication when well",
-          "Use stimulants to work",
-          "Avoid all follow up",
+          "Stop medication when well for the present",
+          "Use stimulants to work in this setting",
+          "Avoid all follow up in daily practice",
           "Protect sleep and recognise early warning signs"
         ],
         optionsAr: [
-          "إيقاف الدواء عند التحسن",
-          "استخدام المنبهات للعمل",
-          "تجنب كل المتابعات",
+          "إيقاف الدواء عند التحسن في الوقت الحالي",
+          "استخدام المنبهات للعمل في هذا السياق",
+          "تجنب كل المتابعات في الممارسة اليومية",
           "حماية النوم التعرف على علامات الإنذار المبكر"
         ],
         correctIndex: 3,
@@ -2030,13 +2030,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "Avolition",
           "Hallucinations",
           "Flat affect",
-          "Alogia"
+          "Alogia at review"
         ],
         optionsAr: [
           "فقدان الإرادة",
           "الهلوسات",
           "تسطح الوجدان",
-          "فقر الكلام"
+          "فقر الكلام عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "Positive symptoms add experience. Hallucinations represent an abnormal perception added to normal functioning.",
@@ -2067,15 +2067,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which must be excluded before diagnosing psychosis?",
         questionAr: "ما يجب استبعاده قبل تشخيص الذهان؟",
         options: [
-          "Myopia",
-          "Eczema",
-          "Dental caries",
+          "Myopia as part of the clinical picture",
+          "Eczema as a clinical feature",
+          "Dental caries during the illness",
           "Substance use and organic causes"
         ],
         optionsAr: [
-          "قصر النظر",
-          "الأكزيما",
-          "تسوس الأسنان",
+          "قصر النظر كجزء من الصورة السريرية",
+          "الأكزيما كسمة سريرية",
+          "تسوس الأسنان أثناء مسار المرض",
           "تعاطي المواد والأسباب العضوية"
         ],
         correctIndex: 3,
@@ -2088,15 +2088,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مجموعة أعراض تسبب معظم العجز طويل الأمد؟",
         options: [
           "Negative and cognitive symptoms",
-          "Hallucinations only",
-          "Delusions only",
-          "None of them"
+          "Hallucinations only in practice",
+          "Delusions only in this setting",
+          "None of them as a clinical feature"
         ],
         optionsAr: [
           "الأعراض السلبية والمعرفية",
-          "الهلوسات فقط",
-          "الضلالات فقط",
-          "لا شيء منها"
+          "الهلوسات فقط في الممارسة",
+          "الضلالات فقط في هذا السياق",
+          "لا شيء منها كسمة سريرية"
         ],
         correctIndex: 0,
         explanation: "They respond less to medication. Deficits in social drive and cognition persist and impair daily functioning.",
@@ -2107,16 +2107,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Neuroleptic malignant syndrome presents with:",
         questionAr: "تظهر متلازمة الذهان الخبيثة بـ:",
         options: [
-          "Rash and itching",
+          "Rash and itching within mental health practice",
           "Fever, rigidity, confusion and autonomic instability",
-          "Hair loss",
-          "Improved mood"
+          "Hair loss throughout the current treatment episode",
+          "Improved mood in the history of the condition"
         ],
         optionsAr: [
-          "طفح وحكة",
+          "طفح وحكة ضمن ممارسة الصحة النفسية",
           "حمى، تيبس، تشوش ذهني وعدم استقرار ذاتي",
-          "تساقط الشعر",
-          "تحسن المزاج"
+          "تساقط الشعر طوال فترة العلاج الحالية",
+          "تحسن المزاج في تاريخ هذه الحالة"
         ],
         correctIndex: 1,
         explanation: "It is a life threatening emergency. Prompt discontinuation and urgent medical intervention are vital to save life.",
@@ -2127,16 +2127,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which monitoring is required with atypical antipsychotics?",
         questionAr: "أي مراقبة لازمة مع مضادات الذهان غير التقليدية؟",
         options: [
-          "Only temperature",
-          "Only vision",
+          "Only temperature as part of the history",
+          "Only vision in routine care",
           "Weight, waist, glucose and lipids",
-          "No monitoring"
+          "No monitoring in daily practice"
         ],
         optionsAr: [
-          "درجة الحرارة فقط",
-          "الرؤية فقط",
+          "درجة الحرارة فقط كجزء من التاريخ المرضي",
+          "الرؤية فقط في الرعاية الروتينية",
           "الوزن، محيط الخصر، الجلوكوز والدهون",
-          "لا توجد مراقبة"
+          "لا توجد مراقبة في الممارسة اليومية"
         ],
         correctIndex: 2,
         explanation: "Metabolic risk is significant. Baseline and periodic lab tests catch metabolic syndrome before it harms health.",
@@ -2168,15 +2168,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "عندما يصف مريض ضلالة اضطهادية على الممرضة:",
         options: [
           "Acknowledge the feeling without confirming or arguing",
-          "Agree with the delusion",
-          "Prove it false loudly",
-          "Ignore him"
+          "Agree with the delusion to avoid distressing the patient",
+          "Prove it false loudly at the start of the treatment episode",
+          "Ignore him to keep the session brief and simple"
         ],
         optionsAr: [
           "الاعتراف بالشعور دون تأكيد أو مجادلة",
-          "الموافقة على الضلالة",
-          "إثبات خطئها بصوت عالٍ",
-          "تجاهله"
+          "الموافقة على الضلالة لتجنب إزعاج المريض",
+          "إثبات خطئها بصوت عالٍ في بداية فترة العلاج",
+          "تجاهله لإبقاء الجلسة قصيرة وبسيطة"
         ],
         correctIndex: 0,
         explanation: "Focus on distress, not the content. Validating emotional pain avoids reinforcing false beliefs or arguing.",
@@ -2187,16 +2187,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which family approach reduces relapse?",
         questionAr: "أي أسلوب أسري يقلل الانتكاس؟",
         options: [
-          "High expressed emotion",
+          "High expressed emotion as a clinical feature",
           "Information with low criticism and warmth",
-          "Frequent arguments",
-          "Excluding the family"
+          "Frequent arguments on the ward",
+          "Excluding the family in daily practice"
         ],
         optionsAr: [
-          "التعبير العالي عن الانفعال",
+          "التعبير العالي عن الانفعال كسمة سريرية",
           "المعلومات مع انخفاض النقد والدفء",
-          "المجادلات المتكررة",
-          "استبعاد العائلة"
+          "المجادلات المتكررة في الجناح",
+          "استبعاد العائلة في الممارسة اليومية"
         ],
         correctIndex: 1,
         explanation: "Lower expressed emotion helps. Warmth and calm interactions significantly lower the client's stress levels.",
@@ -2207,16 +2207,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient has command hallucinations telling him to hurt his brother. The priority is:",
         questionAr: "مريض لديه هلوسات آمرة بإيذاء أخيه. الأولوية:",
         options: [
-          "Document only",
-          "Reassure and leave",
+          "Document only to avoid upsetting the patient",
+          "Reassure and leave to settle the situation quickly",
           "Assess risk, ensure safety and escalate immediately",
-          "Ask him to ignore them"
+          "Ask him to ignore them as the central element of care"
         ],
         optionsAr: [
-          "التسجيل فقط",
-          "الطمأنة والمغادرة",
+          "التسجيل فقط لتجنب مضايقة المريض",
+          "الطمأنة والمغادرة لتهدئة الموقف بسرعة",
           "تقييم الخطر، ضمان الأمان والتصعيد الفوري",
-          "ططلبه بتجاهلها"
+          "ططلبه بتجاهلها كعنصر مركزي في الرعاية"
         ],
         correctIndex: 2,
         explanation: "Command hallucinations raise immediate risk. Command threats demand immediate safety planning and close supervision.",
@@ -2227,15 +2227,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A young man with first episode psychosis is agitated and disorganised. The nurse should:",
         questionAr: "شاب في نوبة ذهان أولى هياجي وغير منظم. على الممرضة:",
         options: [
-          "Crowd him with questions",
-          "Speak loudly in a busy corridor",
-          "Restrain immediately",
+          "Crowd him with questions as part of the history",
+          "Speak loudly in a busy corridor in routine care",
+          "Restrain immediately in daily practice",
           "Use short sentences in a quiet low stimulus area"
         ],
         optionsAr: [
-          "ازدحامه بالأسئلة",
-          "التحدث بصوت عالٍ في ممر مزدحام",
-          "التقييد الفوري",
+          "ازدحامه بالأسئلة كجزء من التاريخ المرضي",
+          "التحدث بصوت عالٍ في ممر مزدحام في الرعاية الروتينية",
+          "التقييد الفوري في الممارسة اليومية",
           "استخدام جمل قصيرة في منطقة هادئة قليلة المثيرات"
         ],
         correctIndex: 3,
@@ -2248,15 +2248,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة عن مضادات الذهان صحيحة؟",
         options: [
           "They control positive symptoms but do not cure",
-          "They cure schizophrenia",
-          "They work within an hour",
-          "They can be stopped when feeling well"
+          "They cure schizophrenia in daily practice",
+          "They work within an hour during care",
+          "They can be stopped when feeling well at review"
         ],
         optionsAr: [
           "تتحكم في الأعراض الإيجابية ولكنها لا تشفي",
-          "تشفي الفصام",
-          "تعمل خلال ساعة",
-          "يمكن إيقافها عند الشعور بالتحسن"
+          "تشفي الفصام في الممارسة اليومية",
+          "تعمل خلال ساعة أثناء الرعاية",
+          "يمكن إيقافها عند الشعور بالتحسن عند المراجعة"
         ],
         correctIndex: 0,
         explanation: "Adherence is essential for relapse prevention. Medications manage symptoms effectively but stopping can precipitate relapse.",
@@ -2278,16 +2278,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A hallucination is:",
         questionAr: "الهلوسة هي:",
         options: [
-          "A false fixed belief",
-          "A memory error",
+          "A false fixed belief as a clinical feature",
+          "A memory error as a recognised clinical presentation",
           "A sensory perception without an external stimulus",
-          "A speech disorder"
+          "A speech disorder as a recognised treatment approach"
         ],
         optionsAr: [
-          "اعتقاد خاطئ وثابت",
-          "خطأ في الذاكرة",
+          "اعتقاد خاطئ وثابت كسمة سريرية",
+          "خطأ في الذاكرة كعرض سريري معروف",
           "إدراك حسي بدون منبه خارجي",
-          "اضطراب في الكلام"
+          "اضطراب في الكلام كمنهج علاجي معروف"
         ],
         correctIndex: 2,
         explanation: "No external stimulus is present. Hallucinations represent perceptual disturbances occurring completely independently of any actual external trigger.",
@@ -2319,15 +2319,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أفضل وصف للضلالة:",
         options: [
           "A fixed false belief not shared by the culture",
-          "A brief confusion",
-          "A sleep problem",
-          "A physical symptom"
+          "A brief confusion in this clinical context",
+          "A sleep problem in daily practice",
+          "A physical symptom as part of the history"
         ],
         optionsAr: [
           "اعتقاد خاطئ وثابت لا تشاركه الثقافة السائدة",
-          "ارتباك عابر",
-          "مشكلة في النوم",
-          "عَرَض جسدي"
+          "ارتباك عابر في هذا السياق السريري",
+          "مشكلة في النوم في الممارسة اليومية",
+          "عَرَض جسدي كجزء من التاريخ المرضي"
         ],
         correctIndex: 0,
         explanation: "It is fixed despite evidence. Such firmly held convictions remain impervious to logical reasoning or contradictory empirical facts.",
@@ -2340,14 +2340,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Friendly voices",
           "Command hallucinations",
-          "Music",
-          "Whispers"
+          "Music at each contact",
+          "Whispers for the present"
         ],
         optionsAr: [
           "الأصوات الودية",
           "هلوسات الأوامر",
-          "الموسيقى",
-          "الهمسات"
+          "الموسيقى في كل تواصل",
+          "الهمسات في الوقت الحالي"
         ],
         correctIndex: 1,
         explanation: "Commands to harm require action. Direct instructions to cause self-harm or violence represent immediate clinical emergencies needing strict oversight.",
@@ -2358,14 +2358,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The correct response to a patient hearing voices is:",
         questionAr: "الاستجابة الصحيحة لمريض يسمع أصواتاً:",
         options: [
-          "Argue that the voices are false",
-          "Agree you hear them too",
+          "Argue that the voices are false at follow-up",
+          "Agree you hear them too during the session",
           "Acknowledge the fear and redirect to activity",
           "Tell him to stop talking about them"
         ],
         optionsAr: [
-          "الجدال بأن الأصوات كاذبة",
-          "الموافقة على أنك تسمعها أيضاً",
+          "الجدال بأن الأصوات كاذبة عند المتابعة",
+          "الموافقة على أنك تسمعها أيضاً أثناء الجلسة",
           "الاعتراف بالخوف وإعادة التوجيه نحو نشاط ما",
           "الطلب منه التوقف عن الحديث عنها"
         ],
@@ -2378,15 +2378,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Olfactory hallucinations should prompt:",
         questionAr: "الهلوسات الشمية تستدعي:",
         options: [
-          "No action",
-          "Increasing antipsychotic dose",
-          "Isolation",
+          "No action as a recognised clinical presentation",
+          "Increasing antipsychotic dose on the ward",
+          "Isolation at the start of the treatment episode",
           "Assessment for a neurological or medical cause"
         ],
         optionsAr: [
-          "عدم اتخاذ أي إجراء",
-          "زيادة جرعة مضادات الذهان",
-          "العزل",
+          "عدم اتخاذ أي إجراء كعرض سريري معروف",
+          "زيادة جرعة مضادات الذهان في الجناح",
+          "العزل في بداية فترة العلاج",
           "تقييم وجود سبب عصبي أو طبي"
         ],
         correctIndex: 3,
@@ -2399,15 +2399,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي بيئة تساعد مريض الهلوسات؟",
         options: [
           "Calm, well lit and predictable",
-          "Dark and noisy",
-          "Crowded and changing",
-          "Unstaffed"
+          "Dark and noisy at review",
+          "Crowded and changing during care",
+          "Unstaffed as part of the history"
         ],
         optionsAr: [
           "هادئة، جيدة الإضاءة وقابلة للتنبؤ",
-          "مظلمة وصاخبة",
-          "مزدحمة ومتغيرة",
-          "بدون طاقم عمل"
+          "مظلمة وصاخبة عند المراجعة",
+          "مزدحمة ومتغيرة أثناء الرعاية",
+          "بدون طاقم عمل كجزء من التاريخ المرضي"
         ],
         correctIndex: 0,
         explanation: "Shadows and noise worsen symptoms. Adequate illumination and predictability significantly diminish misinterpretations and frightening visual illusions.",
@@ -2418,16 +2418,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Documentation of hallucinations should include:",
         questionAr: "توثيق الهلوسات يجب أن يشمل:",
         options: [
-          "Only that voices occurred",
+          "Only that voices occurred in this context",
           "The exact words, frequency and the response given",
-          "A personal opinion",
-          "Nothing"
+          "A personal opinion within mental health practice",
+          "Nothing throughout the period of admission"
         ],
         optionsAr: [
-          "فقط حدوث الأصوات",
+          "فقط حدوث الأصوات في هذا السياق السريري",
           "الكلمات الدقيقة، التكرار والاستجابة المقدمة",
-          "رأي شخصي",
-          "لا شيء"
+          "رأي شخصي ضمن ممارسة الصحة النفسية",
+          "لا شيء طوال فترة الإقامة العلاجية"
         ],
         correctIndex: 1,
         explanation: "Detail shows change over time. Verbatim recording provides objective tracking of clinical stability and response to ongoing nursing interventions.",
@@ -2438,16 +2438,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient believes the food is poisoned. The nurse should:",
         questionAr: "مريض يعتقد أن الطعام مسموم. على الممرضة:",
         options: [
-          "Force him to eat",
-          "Agree the food is poisoned",
+          "Force him to eat instead of asking about the patient's experience",
+          "Agree the food is poisoned in daily practice",
           "Acknowledge his fear and offer to taste or open sealed food",
-          "Ignore his refusal"
+          "Ignore his refusal instead of involving family or carers"
         ],
         optionsAr: [
-          "إجباره على الأكل",
-          "الموافقة على أن الطعام مسموم",
+          "إجباره على الأكل بدلاً من السؤال عن تجربة المريض",
+          "الموافقة على أن الطعام مسموم في الممارسة اليومية",
           "الاعتراف بخوفه والعرض بتذوق الطعام أو فتح طعام مختوم",
-          "تجاهل رفضه"
+          "تجاهل رفضه بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 2,
         explanation: "Practical reality based help builds trust. Offering sealed items addresses the underlying fear practically without reinforcing the paranoid premise itself.",
@@ -2458,15 +2458,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient says the voices tell him to hurt himself. The nurse should:",
         questionAr: "مريض يقول إن الأصوات تأمره بإيذاء نفسه. على الممرضة:",
         options: [
-          "Leave him to rest",
-          "Tell him the voices are wrong and go",
-          "Ask him to promise not to act",
+          "Leave him to rest in response to the current presentation",
+          "Tell him the voices are wrong and go to settle the situation quickly",
+          "Ask him to promise not to act while leaving safety planning for later",
           "Stay with him, assess intent and means, escalate and increase observation"
         ],
         optionsAr: [
-          "تركه ليرتاح",
-          "إخباره بأن الأصوات خاطئة والذهاب",
-          "الطلب منه الوعد بعدم التصرف",
+          "تركه ليرتاح استجابة للحالة الحالية المعروضة",
+          "إخباره بأن الأصوات خاطئة والذهاب لتهدئة الموقف بسرعة",
+          "الطلب منه الوعد بعدم التصرف مع ترك تخطيط السلامة لاحقاً",
           "البقاء معه، تقييم النية والوسائل، التصعيد وزيادة الملاحظة"
         ],
         correctIndex: 3,
@@ -2479,15 +2479,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض ضلالي يرفض الدواء اعتقاداً بأنه سم. أفضل أسلوب:",
         options: [
           "Explore his concern, offer information and involve him in decisions",
-          "Hide it in food without discussion",
-          "Threaten him",
-          "Discharge him"
+          "Hide it in food without discussion within the usual treatment setting",
+          "Threaten him as the main focus of care throughout the current treatment episode",
+          "Discharge him before discussing options with the patient"
         ],
         optionsAr: [
           "استكشاف قلقه، تقديم المعلومات وإشراكه في القرارات",
-          "إخفاؤه في الطعام بدون نقاش",
-          "تهديده",
-          "خروجه من المستشفى"
+          "إخفاؤه في الطعام بدون نقاش ضمن بيئة العلاج المعتادة",
+          "تهديده كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "خروجه من المستشفى قبل مناقشة الخيارات مع المريض"
         ],
         correctIndex: 0,
         explanation: "Trust and collaboration improve adherence. Collaborative problem-solving preserves patient autonomy and fosters adherence through mutual trust and dialogue.",
@@ -2498,16 +2498,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which statement to a hallucinating patient is therapeutic?",
         questionAr: "أي عبارة لمريض يهلوس علاجية؟",
         options: [
-          "The voices are real and I hear them",
+          "The voices are real and I hear them within mental health practice",
           "I do not hear the voices, but I can see you are frightened",
-          "You are imagining everything",
-          "Stop being silly"
+          "You are imagining everything in this context",
+          "Stop being silly without asking what matters to the patient"
         ],
         optionsAr: [
-          "الأصوات حقيقية وأنا أسمعها",
+          "الأصوات حقيقية وأنا أسمعها ضمن ممارسة الصحة النفسية",
           "أنا لا أسمع الأصوات، ولكن يمكنني أن أرى أنك خائف",
-          "أنت تتخيل كل شيء",
-          "توقف عن التصرف بسخافة"
+          "أنت تتخيل كل شيء في هذا السياق السريري",
+          "توقف عن التصرف بسخافة دون السؤال عما يهم المريض"
         ],
         correctIndex: 1,
         explanation: "Reality anchoring without confrontation. Distinguishing personal reality from the client's emotional distress validates their feelings without collusion.",
@@ -2529,15 +2529,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The strongest single predictor of suicide is:",
         questionAr: "أقوى منبئ منفرد للانتحار هو:",
         options: [
-          "Young age",
-          "Female sex",
-          "High income",
+          "Young age at review",
+          "Female sex on the ward",
+          "High income in practice",
           "A previous attempt"
         ],
         optionsAr: [
-          "صنف عمر صغير",
-          "الجنس الأنثوي",
-          "دخل مرتفع",
+          "صنف عمر صغير عند المراجعة",
+          "الجنس الأنثوي في الجناح",
+          "دخل مرتفع في الممارسة",
           "محاولة سابقة"
         ],
         correctIndex: 3,
@@ -2550,15 +2550,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي عامل خطر قابل للتعديل؟",
         options: [
           "Access to means",
-          "Family history",
-          "Sex",
-          "Past attempt"
+          "Family history at review",
+          "Sex in daily practice",
+          "Past attempt on the ward"
         ],
         optionsAr: [
           "إمكانية الوصول للوسائل",
-          "التاريخ العائلي",
-          "الجنس",
-          "محاولة سابقة"
+          "التاريخ العائلي عند المراجعة",
+          "الجنس في الممارسة اليومية",
+          "محاولة سابقة في الجناح"
         ],
         correctIndex: 0,
         explanation: "Access to means can be removed or restricted. Unlike fixed traits, household hazards can be safely removed to prevent impulsive acts.",
@@ -2569,16 +2569,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which statement is a warning sign?",
         questionAr: "أي عبارة علامة منذرة؟",
         options: [
-          "Attending work daily",
+          "Attending work daily during the session",
           "Giving away possessions and saying goodbye",
-          "Eating well",
-          "Sleeping eight hours"
+          "Eating well at each contact",
+          "Sleeping eight hours as a first step"
         ],
         optionsAr: [
-          "حضور العمل يومياً",
+          "حضور العمل يومياً أثناء الجلسة",
           "التبرع بالممتلكات وتوديع الآخرين",
-          "الأكل بشكل جيد",
-          "النوم ثماني ساعات"
+          "الأكل بشكل جيد في كل تواصل",
+          "النوم ثماني ساعات كخطوة أولى"
         ],
         correctIndex: 1,
         explanation: "Farewell behaviour signals risk. Giving away prized belongings often signals active preparation for ending one's life.",
@@ -2589,16 +2589,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which element belongs in a written safety plan?",
         questionAr: "أي عنصر ينتمي إلى خطة أمان مكتوبة؟",
         options: [
-          "Only a phone number",
-          "A promise never to try again",
+          "Only a phone number as part of everyday clinical practice",
+          "A promise never to try again during the initial period of care",
           "Warning signs, coping steps, contacts and means restriction",
-          "No family involvement"
+          "No family involvement when planning the next stage of care"
         ],
         optionsAr: [
-          "رقم هاتف فقط",
-          "وعد بعدم المحاولة مرة أخرى",
+          "رقم هاتف فقط كجزء من الممارسة السريرية اليومية",
+          "وعد بعدم المحاولة مرة أخرى أثناء الفترة الأولية من الرعاية",
           "علامات منذرة، خطوات التكيف، جهات الاتصال وتقييد الوسائل",
-          "عدم مشاركة العائلة"
+          "عدم مشاركة العائلة عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 2,
         explanation: "It is a written plan for crisis moments. A structured crisis tool must include coping mechanisms and protective restrictions.",
@@ -2630,15 +2630,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "عقود عدم الإيذاء:",
         options: [
           "Not supported by evidence and not used",
-          "Mandatory",
-          "Legally binding",
-          "Preferred over safety plans"
+          "Mandatory in the history of the condition",
+          "Legally binding at each contact",
+          "Preferred over safety plans in practice"
         ],
         optionsAr: [
           "لا تدعمها الأدلة ولا تُستخدم",
-          "إلزامية",
-          "ملزمة قانونياً",
-          "مفضلة على خطط الأمان"
+          "إلزامية في تاريخ هذه الحالة",
+          "ملزمة قانونياً في كل تواصل",
+          "مفضلة على خطط الأمان في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Evidence does not support no-harm contracts. Relying on verbal promises offers false reassurance without reducing actual hazard.",
@@ -2649,16 +2649,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "One to one observation is indicated when:",
         questionAr: "المراقبة الفردية تُستخدم عندما:",
         options: [
-          "The patient is calm",
+          "The patient is calm in this context",
           "Risk is high with a plan or recent attempt",
-          "The patient asks for it",
-          "Never"
+          "The patient asks for it for the present",
+          "Never when planning the next stage of care"
         ],
         optionsAr: [
-          "المريض هادئ",
+          "المريض هادئ في هذا السياق السريري",
           "الخطر مرتفع مع وجود خططة أو محاولة حديثة",
-          "المريض يطلب ذلك",
-          "أبداً"
+          "المريض يطلب ذلك في الوقت الحالي",
+          "أبداً عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Observation matches assessed risk. Intensive supervision directly mitigates imminent danger during acute vulnerability.",
@@ -2669,16 +2669,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The highest risk period after an attempt is:",
         questionAr: "أعلى فترة خطر بعد المحاولة هي:",
         options: [
-          "Two years later",
-          "During admission only",
+          "Two years later in practice",
+          "During admission only at review",
           "The weeks after discharge",
-          "Before the attempt"
+          "Before the attempt on the ward"
         ],
         optionsAr: [
-          "بعد عامين",
-          "أثناء القبول فقط",
+          "بعد عامين في الممارسة",
+          "أثناء القبول فقط عند المراجعة",
           "الأسابيع التي تلي الخروج",
-          "قبل المحاولة"
+          "قبل المحاولة في الجناح"
         ],
         correctIndex: 2,
         explanation: "Transition of care is high risk. The vulnerable transition home carries peak mortality risk requiring close vigilance.",
@@ -2689,15 +2689,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient jokes about suicide repeatedly. The nurse should:",
         questionAr: "مريض يمزح عن الانتحار مراراً. على الممرضة:",
         options: [
-          "Ignore it as humour",
-          "Laugh along",
-          "Discharge him",
+          "Ignore it as humour during the session",
+          "Laugh along during treatment",
+          "Discharge him in daily practice",
           "Ask directly about thoughts and risk"
         ],
         optionsAr: [
-          "تجاهل الأمر باعتباره دعابة",
-          "الضحك معه",
-          "إخراج المريض",
+          "تجاهل الأمر باعتباره دعابة أثناء الجلسة",
+          "الضحك معه أثناء فترة العلاج",
+          "إخراج المريض في الممارسة اليومية",
           "السؤال مباشرة عن الأفكار والخطر"
         ],
         correctIndex: 3,
@@ -2710,15 +2710,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض بخطة جرعة زائدة زائد يدخل. الأولوية الأولى:",
         options: [
           "Remove access to medicines and keep him under close observation",
-          "Give him leave",
-          "Discuss childhood",
-          "Start group therapy"
+          "Give him leave during the initial period of care",
+          "Discuss childhood instead of involving family or carers",
+          "Start group therapy instead of asking about the patient's experience"
         ],
         optionsAr: [
           "إزالة إمكانية الوصول للأدوية وإبقاؤه تحت المراقبة الدقيقة",
-          "منحه إجازة",
-          "مناقشة الطفولة",
-          "بدء العلاج الجماعي"
+          "منحه إجازة أثناء الفترة الأولية من الرعاية",
+          "مناقشة الطفولة بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "بدء العلاج الجماعي بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 0,
         explanation: "Safety and means restriction come first. Immediate environmental safety must precede any therapeutic exploration or therapy.",
@@ -2729,16 +2729,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient appears suddenly calm after days of agitation. The nurse should:",
         questionAr: "مريض يبدو هادئاً فجأة بعد أيام من الهياج. على الممرضة:",
         options: [
-          "Reduce observation",
+          "Reduce observation in this setting",
           "Increase observation and reassess risk",
-          "Assume recovery",
-          "Plan discharge"
+          "Assume recovery during the session",
+          "Plan discharge at each contact"
         ],
         optionsAr: [
-          "تقليل المراقبة",
+          "تقليل المراقبة في هذا السياق",
           "زيادة المراقبة وإعادة تقييم الخطر",
-          "افتراض التعافي",
-          "التخطيط للخروج"
+          "افتراض التعافي أثناء الجلسة",
+          "التخطيط للخروج في كل تواصل"
         ],
         correctIndex: 1,
         explanation: "Sudden calm can follow a decision to act. Sudden tranquility frequently conceals a finalised, secretive decision to self-harm.",
@@ -2749,16 +2749,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which discharge action best protects a suicidal patient?",
         questionAr: "أي إجراء عند الخروج يحمي المريض الانتحاري أكثر؟",
         options: [
-          "A leaflet only",
-          "No follow up",
+          "A leaflet only throughout the current treatment episode",
+          "No follow up at the start of the treatment episode",
           "A follow up appointment within days and a safe place to stay",
-          "Removing all contact details"
+          "Removing all contact details as the primary goal of treatment"
         ],
         optionsAr: [
-          "منشور إرشادي فقط",
-          "بدون متابعة",
+          "منشور إرشادي فقط طوال فترة العلاج الحالية",
+          "بدون متابعة في بداية فترة العلاج",
           "موعد متابعة خلال أيام ومكان آمن للبقاء",
-          "إزالة جميع تفاصيل الاتصال"
+          "إزالة جميع تفاصيل الاتصال كهدف رئيسي للعلاج"
         ],
         correctIndex: 2,
         explanation: "Prompt follow up reduces repeat attempts. Bridging hospital and outpatient care maintains vital safety nets during recovery.",
@@ -2781,15 +2781,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الأزمة حالة فيها:",
         options: [
           "Usual coping fails and resources feel insufficient",
-          "The person is always psychotic",
-          "No help is needed",
-          "Symptoms last years"
+          "The person is always psychotic during care",
+          "No help is needed in the overall presentation",
+          "Symptoms last years during routine ward-based care"
         ],
         optionsAr: [
           "تفشل آليات التكيف المعتادة وتشعر بأن الموارد غير كافية",
-          "الشخص مصاب بالذهان دائماً",
-          "لا حاجة لأي مساعدة",
-          "تستمر الأعراض لسنوات"
+          "الشخص مصاب بالذهان دائماً أثناء الرعاية",
+          "لا حاجة لأي مساعدة في الصورة العامة للحالة",
+          "تستمر الأعراض لسنوات أثناء الرعاية الروتينية في الجناح"
         ],
         correctIndex: 0,
         explanation: "Disequilibrium defines a crisis. Recognizing failed coping highlights the core imbalance of crisis states.",
@@ -2800,16 +2800,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A crisis usually resolves within:",
         questionAr: "تُحل الأزمة عادة خلال:",
         options: [
-          "Two years",
+          "Two years at review",
           "Four to six weeks",
-          "One day",
-          "Ten years"
+          "One day in practice",
+          "Ten years from onset"
         ],
         optionsAr: [
-          "عامان",
+          "عامان عند المراجعة",
           "من أربعة إلى ستة أسابيع",
-          "يوم واحد",
-          "عشر سنوات"
+          "يوم واحد في الممارسة",
+          "عشر سنوات من البداية"
         ],
         correctIndex: 1,
         explanation: "A crisis is time limited and resolves in weeks. Brief intervention prevents prolonged functional decline and chronicity.",
@@ -2840,15 +2840,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Crisis assessment covers:",
         questionAr: "تقييم الأزمة يشمل:",
         options: [
-          "Only diagnosis",
-          "Only medication",
-          "Only family history",
+          "Only diagnosis on the ward",
+          "Only medication at assessment",
+          "Only family history in practice",
           "Affect, behaviour and cognition"
         ],
         optionsAr: [
-          "التشخيص فقط",
-          "الأدوية فقط",
-          "التاريخ العائلي فقط",
+          "التشخيص فقط في الجناح",
+          "الأدوية فقط عند التقييم",
+          "التاريخ العائلي فقط في الممارسة",
           "الوجدان، السلوك والإدراك"
         ],
         correctIndex: 3,
@@ -2861,15 +2861,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تُعرَّف الأزمة بـ:",
         options: [
           "The person's perception of the event",
-          "The size of the event",
-          "The diagnosis",
-          "The ward policy"
+          "The size of the event on the ward",
+          "The diagnosis as a possible explanation",
+          "The ward policy at each contact"
         ],
         optionsAr: [
           "إدراك الشخص للحدث",
-          "حجم الحدث",
-          "التشخيص",
-          "سياسة القسم"
+          "حجم الحدث في الجناح",
+          "التشخيص كتفسير محتمل",
+          "سياسة القسم في كل تواصل"
         ],
         correctIndex: 0,
         explanation: "Meaning matters more than magnitude. Subjective appraisal dictates whether an event overwhelms a person.",
@@ -2880,16 +2880,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The first step in crisis intervention is:",
         questionAr: "الخطوة الأولى في التدخل بالأزمة:",
         options: [
-          "Long term psychotherapy",
+          "Long term psychotherapy at follow-up",
           "Meeting immediate safety and basic needs",
-          "Explaining the diagnosis",
-          "Discharge planning"
+          "Explaining the diagnosis in routine care",
+          "Discharge planning in daily practice"
         ],
         optionsAr: [
-          "العلاج النفسي طويل الأجل",
+          "العلاج النفسي طويل الأجل عند المتابعة",
           "تلبية السلامة الفورية والاحتياجات الأساسية",
-          "شرح التشخيص",
-          "التخطيط للخروج"
+          "شرح التشخيص في الرعاية الروتينية",
+          "التخطيط للخروج في الممارسة اليومية"
         ],
         correctIndex: 1,
         explanation: "Safety and basics come first. Physical safety must precede cognitive work or psychological processing.",
@@ -2900,16 +2900,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which response should the nurse avoid?",
         questionAr: "أي استجابة يجب أن تتجنبها الممرضة؟",
         options: [
-          "Active listening",
-          "Naming feelings",
+          "Active listening at each contact",
+          "Naming feelings during the session",
           "False reassurance and quick solutions",
-          "Agreeing one next step"
+          "Agreeing one next step at assessment"
         ],
         optionsAr: [
-          "الاستماع النشط",
-          "تسمية المشاعر",
+          "الاستماع النشط في كل تواصل",
+          "تسمية المشاعر أثناء الجلسة",
           "طمأنة كاذبة والحلول السريعة",
-          "الاتفاق على خطوة تالية واحدة"
+          "الاتفاق على خطوة تالية واحدة عند التقييم"
         ],
         correctIndex: 2,
         explanation: "It blocks the person's own processing. Premature reassurance dismisses genuine pain and damages rapport.",
@@ -2920,15 +2920,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The goal of crisis intervention is to:",
         questionAr: "هدف التدخل في الأزمة هو:",
         options: [
-          "Take over decisions permanently",
-          "Provide lifelong care",
-          "Avoid family contact",
+          "Take over decisions permanently at review",
+          "Provide lifelong care during treatment",
+          "Avoid family contact at assessment",
           "Restore the person's own coping ability"
         ],
         optionsAr: [
-          "تولي القرارات بشكل دائم",
-          "توفير الرعاية مدى الحياة",
-          "تجنب الاتصال بالعائلة",
+          "تولي القرارات بشكل دائم عند المراجعة",
+          "توفير الرعاية مدى الحياة أثناء فترة العلاج",
+          "تجنب الاتصال بالعائلة عند التقييم",
           "استعادة قدرة الشخص الذاتية على التكيف"
         ],
         correctIndex: 3,
@@ -2942,14 +2942,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Contact within 48 hours",
           "Contact after a year",
-          "No contact",
-          "Only a leaflet"
+          "No contact on the ward",
+          "Only a leaflet at review"
         ],
         optionsAr: [
           "التواصل خلال 48 ساعة",
           "التواصل بعد عام",
-          "بدون تواصل",
-          "منشور إرشادي فقط"
+          "بدون تواصل في الجناح",
+          "منشور إرشادي فقط عند المراجعة"
         ],
         correctIndex: 0,
         explanation: "Brief structured follow up improves outcomes. Early touchpoints catch deteriorating mental states proactively.",
@@ -2960,16 +2960,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A woman presents after an assault and is shaking and unable to speak. The nurse should:",
         questionAr: "امرأة بعد اعتداء ترتجف ولا تستطيع الكلام. على الممرضة:",
         options: [
-          "Demand a full history immediately",
+          "Demand a full history immediately at review",
           "Ensure safety, stay calm and let her set the pace",
-          "Leave her alone",
-          "Tell her to calm down"
+          "Leave her alone during the initial period of care",
+          "Tell her to calm down when planning the next stage of care"
         ],
         optionsAr: [
-          "المطالبة بتاريخ كامل فوراً",
+          "المطالبة بتاريخ كامل فوراً عند المراجعة",
           "ضمان السلامة، الهدوء والسماح لها بتحديد الوتيرة",
-          "تركها وحدها",
-          "إخبرها أن تهدأ"
+          "تركها وحدها أثناء الفترة الأولية من الرعاية",
+          "إخبرها أن تهدأ عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Safety and pacing build trust. Pacing honours trauma survivors and prevents re-traumatisation.",
@@ -2980,16 +2980,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A man in crisis says he lost his job and cannot feed his children. The best first action is:",
         questionAr: "رجل في أزمة يقول إنه فقد عمله ولا يستطيع إطعام أطفاله. أفضل إجراء أول:",
         options: [
-          "Explore his childhood",
-          "Start cognitive therapy",
+          "Explore his childhood to keep things calm for now",
+          "Start cognitive therapy to preserve rapport at all costs",
           "Address immediate food and shelter with social work",
-          "Advise him to relax"
+          "Advise him to relax in this clinical context"
         ],
         optionsAr: [
-          "استكشاف طفولته",
-          "بدء العلاج المعرفي",
+          "استكشاف طفولته للحفاظ على الهدوء حالياً",
+          "بدء العلاج المعرفي للحفاظ على العلاقة بأي ثمن",
           "معالجة الغذاء والمأوى الفوري مع الخدمة الاجتماعية",
-          "نصحه بالاسترخاء"
+          "نصحه بالاسترخاء في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Basic needs are the priority. Meeting physiological survival needs anchors chaotic distress.",
@@ -3000,15 +3000,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "After a critical incident on the ward the nurse manager should:",
         questionAr: "بعد حادث حرج في القسم على مديرة التمريض:",
         options: [
-          "Blame the nurse on duty",
-          "Ignore the event",
-          "Cancel all leave",
+          "Blame the nurse on duty during treatment",
+          "Ignore the event in routine care",
+          "Cancel all leave in this setting",
           "Arrange team debriefing and support"
         ],
         optionsAr: [
-          "لوم الممرضة المناوبة",
-          "تجاهل الحدث",
-          "إلغاء جميع الإجازات",
+          "لوم الممرضة المناوبة أثناء فترة العلاج",
+          "تجاهل الحدث في الرعاية الروتينية",
+          "إلغاء جميع الإجازات في هذا السياق",
           "ترتيب جلسة تفريغ نفسي ودعم للفريق"
         ],
         correctIndex: 3,
@@ -3031,16 +3031,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Agitation should first be treated by:",
         questionAr: "يُعالج الهياج أولاً بـ:",
         options: [
-          "Immediate restraint",
+          "Immediate restraint on the ward",
           "Looking for and treating an underlying cause",
-          "Isolation",
-          "Sedation without assessment"
+          "Isolation within the usual treatment setting",
+          "Sedation without assessment as a clinical feature"
         ],
         optionsAr: [
-          "التقييد الفوري",
+          "التقييد الفوري في الجناح",
           "البحث عن السبب الكامن وعلاجه",
-          "العزل",
-          "التخدير بدون تقييم"
+          "العزل ضمن بيئة العلاج المعتادة",
+          "التخدير بدون تقييم كسمة سريرية"
         ],
         correctIndex: 1,
         explanation: "Pain, hypoxia and hypoglycaemia present as agitation. Ruling out organic distress prevents mislabelling medical emergencies as purely psychiatric.",
@@ -3051,16 +3051,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is an early sign of escalation?",
         questionAr: "أي مما يلي علامة تصاعد مبكرة؟",
         options: [
-          "Sleeping quietly",
-          "Reading a book",
+          "Sleeping quietly at review",
+          "Reading a book during care",
           "Pacing and clenched fists",
-          "Eating lunch"
+          "Eating lunch on the ward"
         ],
         optionsAr: [
-          "النوم بهدوء",
-          "قراءة كتاب",
+          "النوم بهدوء عند المراجعة",
+          "قراءة كتاب أثناء الرعاية",
           "التجوال وقبضات اليد المشتدة",
-          "تناول الغداء"
+          "تناول الغداء في الجناح"
         ],
         correctIndex: 2,
         explanation: "Motor restlessness signals rising arousal. Increased motor activity reliably precedes verbal or physical aggression.",
@@ -3071,15 +3071,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "During de-escalation the nurse should:",
         questionAr: "أثناء التهدئة على الممرضة:",
         options: [
-          "Stand over the patient",
-          "Speak quickly and loudly",
-          "Bring several staff close",
+          "Stand over the patient as part of the history",
+          "Speak quickly and loudly at review",
+          "Bring several staff close on the ward",
           "Keep a calm low voice and visible hands"
         ],
         optionsAr: [
-          "الوقوف فوق المريض",
-          "التحدث بسرعة وبصوت عالٍ",
-          "إحضار عدة أعضاء من الطاقم بالقرب",
+          "الوقوف فوق المريض كجزء من التاريخ المرضي",
+          "التحدث بسرعة وبصوت عالٍ عند المراجعة",
+          "إحضار عدة أعضاء من الطاقم بالقرب في الجناح",
           "الحفاظ على صوت هادئ ومنخفض ويدين مرئيتين"
         ],
         correctIndex: 3,
@@ -3093,14 +3093,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Restores a sense of control",
           "Distracts from pain",
-          "Tests obedience",
-          "Wastes time"
+          "Tests obedience on the ward",
+          "Wastes time at assessment"
         ],
         optionsAr: [
           "يعيد الشعور بالسيطرة",
           "يشتت الانتباه عن الألم",
-          "يختبر الطاعة",
-          "يضيع الوقت"
+          "يختبر الطاعة في الجناح",
+          "يضيع الوقت عند التقييم"
         ],
         correctIndex: 0,
         explanation: "Control reduces escalation. Autonomy counters the helplessness that often drives escalating aggressive outbursts.",
@@ -3111,16 +3111,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which staff behaviour escalates a situation?",
         questionAr: "أي سلوك للطاقم يصعّد الموقف؟",
         options: [
-          "One nurse speaking calmly",
+          "One nurse speaking calmly at assessment",
           "Crowding and arguing with the patient",
-          "Offering choices",
-          "Giving space"
+          "Offering choices to avoid distressing the patient",
+          "Giving space during the session"
         ],
         optionsAr: [
-          "ممرضة واحدة تتحدث بهدوء",
+          "ممرضة واحدة تتحدث بهدوء عند التقييم",
           "التجمهر والمجادلة مع المريض",
-          "تقديم خيارات",
-          "منح مساحة"
+          "تقديم خيارات لتجنب إزعاج المريض",
+          "منح مساحة أثناء الجلسة"
         ],
         correctIndex: 1,
         explanation: "Crowding and arguing raise the sense of threat. Confrontational approaches overwhelm the patient and provoke a defensive fight response.",
@@ -3131,16 +3131,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Restraint should be used:",
         questionAr: "يُستخدم التقييد:",
         options: [
-          "As punishment",
-          "Routinely at night",
+          "As punishment throughout the current treatment episode",
+          "Routinely at night as a clinical feature",
           "As the least restrictive option for the shortest time",
-          "Without documentation"
+          "Without documentation as an element of the assessment"
         ],
         optionsAr: [
-          "كعقاب",
-          "بشكل روتيني في الليل",
+          "كعقاب طوال فترة العلاج الحالية",
+          "بشكل روتيني في الليل كسمة سريرية",
           "كخيار أقل تقييداً لأقصر وقت ممكن",
-          "بدون توثيق"
+          "بدون توثيق كعنصر من عناصر التقييم"
         ],
         correctIndex: 2,
         explanation: "Restrictive practice is a last resort. Restrictive measures carry severe physiological risks and must remain strictly limited.",
@@ -3151,15 +3151,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "During restraint the nurse must monitor:",
         questionAr: "أثناء التقييد على الممرضة مراقبة:",
         options: [
-          "Only behaviour",
-          "Only pulse oximetry hourly",
-          "Nothing",
+          "Only behaviour in the overall presentation",
+          "Only pulse oximetry hourly during the session",
+          "Nothing instead of reviewing the current care plan",
           "Airway, breathing, circulation, hydration and position"
         ],
         optionsAr: [
-          "السلوك فقط",
-          "قياس التأكسج النبضي فقط كل ساعة",
-          "لا شيء",
+          "السلوك فقط في الصورة العامة للحالة",
+          "قياس التأكسج النبضي فقط كل ساعة أثناء الجلسة",
+          "لا شيء بدلاً من مراجعة خطة الرعاية الحالية",
           "مجرى الهواء، التנفس، الدوران، الترطيب والوضعية"
         ],
         correctIndex: 3,
@@ -3191,16 +3191,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "After a restraint episode the nurse should:",
         questionAr: "بعد واقعة تقييد على الممرضة:",
         options: [
-          "Say nothing",
+          "Say nothing to maintain a friendly atmosphere",
           "Debrief the patient and document his account",
-          "Punish him with isolation",
-          "Remove his records"
+          "Punish him with isolation in practice",
+          "Remove his records at each contact"
         ],
         optionsAr: [
-          "عدم قول شيء",
+          "عدم قول شيء للحفاظ على جو ودي",
           "مناقشة المريض وتوثيق روايته",
-          "عقابه بالعزل",
-          "إزالة سجلاته"
+          "عقابه بالعزل في الممارسة",
+          "إزالة سجلاته في كل تواصل"
         ],
         correctIndex: 1,
         explanation: "Debriefing restores trust. Collaborative review restores therapeutic alliance and identifies future prevention strategies.",
@@ -3211,16 +3211,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with delirium is pulling at his IV and shouting. The best first action is:",
         questionAr: "مريض هذيان يسحب أنبوب الوريد ويصرخ. أفضل إجراء أول:",
         options: [
-          "Restrain immediately",
-          "Give a sedative at once",
+          "Restrain immediately instead of reviewing the current care plan",
+          "Give a sedative at once as the main focus of care throughout the current treatment episode",
           "Assess for hypoxia, pain, retention and infection while keeping him safe",
-          "Move him to a louder area"
+          "Move him to a louder area as a recognised feature in patients presenting with this clinical condition"
         ],
         optionsAr: [
-          "التقييد فوراً",
-          "إعطاء مهدئ دفعة واحدة",
+          "التقييد فوراً بدلاً من مراجعة خطة الرعاية الحالية",
+          "إعطاء مهدئ دفعة واحدة كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
           "تقييم نقص الأكسجين، الألم، الاحتباس والعدوى مع الحفاظ على سلامته",
-          "نقله إلى منطقة أكثر صخباً"
+          "نقله إلى منطقة أكثر صخباً كسمة معروفة لدى المرضى المصابين بهذه الحالة السريرية"
         ],
         correctIndex: 2,
         explanation: "Delirium needs a cause found. Acute confusion stems from somatic stressors requiring immediate medical investigation.",
@@ -3231,15 +3231,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient raises his fist and steps towards a nurse. She should:",
         questionAr: "مريض يرفع قبضته ويتقدم نحو ممرضة. عليها أن:",
         options: [
-          "Step closer to show confidence",
-          "Shout back",
-          "Turn her back",
+          "Step closer to show confidence when planning the next stage of care",
+          "Shout back as part of the clinical picture during episodes of this particular disorder",
+          "Turn her back during the initial period of care",
           "Step back, keep distance, call for help and keep talking calmly"
         ],
         optionsAr: [
-          "التقدم أقرب لإظهار الثقة",
-          "الصراخ بالمثل",
-          "إدارة الظهر",
+          "التقدم أقرب لإظهار الثقة عند التخطيط للمرحلة التالية من الرعاية",
+          "الصراخ بالمثل كجزء من الصورة السريرية أثناء نوبات هذا الاضطراب تحديداً",
+          "إدارة الظهر أثناء الفترة الأولية من الرعاية",
           "التراجع للخلف، الحفاظ على مسافة، طلب المساعدة والاستمرار في التحدث بهدوء"
         ],
         correctIndex: 3,
@@ -3252,15 +3252,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء يمنع العدوان في القسم عموماً؟",
         options: [
           "Treating pain, withdrawal and sleep problems promptly",
-          "More restraint protocols",
-          "Fewer staff handovers",
-          "Louder alarms"
+          "More restraint protocols as a possible explanation",
+          "Fewer staff handovers as a clinical feature",
+          "Louder alarms during the course of the illness"
         ],
         optionsAr: [
           "علاج الألم، الانسحاب ومشاكل النوم فوراً",
-          "المزيد من بروتوكولات التقييد",
-          "عدد أقل من تسليم المهام للطاقم",
-          "إنذارات أعلى صوتًا"
+          "المزيد من بروتوكولات التقييد كتفسير محتمل",
+          "عدد أقل من تسليم المهام للطاقم كسمة سريرية",
+          "إنذارات أعلى صوتًا أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "Meeting needs early prevents escalation. Proactive physiological comfort stops escalating distress before aggressive behavior erupts.",
@@ -3282,16 +3282,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Substance use disorder is best described as:",
         questionAr: "أفضل وصف لاضطراب تعاطي المواد:",
         options: [
-          "A moral weakness",
-          "A single event",
+          "A moral weakness at each contact",
+          "A single event during the session",
           "A chronic relapsing health condition",
-          "A personality trait"
+          "A personality trait as a clinical feature"
         ],
         optionsAr: [
-          "ضعف أخلاقي",
-          "حدث فردي",
+          "ضعف أخلاقي في كل تواصل",
+          "حدث فردي أثناء الجلسة",
           "حالة صحية مزمنة انتكاسية",
-          "سمة شخصية"
+          "سمة شخصية كسمة سريرية"
         ],
         correctIndex: 2,
         explanation: "It is a treatable chronic illness. Viewing it as a chronic illness fosters engagement and proper medical treatment instead of stigma.",
@@ -3302,15 +3302,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which withdrawal can be life threatening?",
         questionAr: "أي انسحاب قد يهدد الحياة؟",
         options: [
-          "Cannabis",
-          "Caffeine",
-          "Nicotine",
+          "Cannabis for the present",
+          "Caffeine during the session",
+          "Nicotine on the ward",
           "Alcohol and benzodiazepines"
         ],
         optionsAr: [
-          "القنب",
-          "الكافيين",
-          "النيكوتين",
+          "القنب في الوقت الحالي",
+          "الكافيين أثناء الجلسة",
+          "النيكوتين في الجناح",
           "الكحول والبنزوديازيبينات"
         ],
         correctIndex: 3,
@@ -3342,16 +3342,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Opioid withdrawal is usually:",
         questionAr: "انسحاب الأفيونات عادة:",
         options: [
-          "Always fatal",
+          "Always fatal during care",
           "Very distressing but rarely fatal",
-          "Painless",
-          "Silent"
+          "Painless as part of the history",
+          "Silent during routine ward-based care"
         ],
         optionsAr: [
-          "قاتل دائماً",
+          "قاتل دائماً أثناء الرعاية",
           "مزعج جداً لكنه نادراً ما يكون قاتلاً",
-          "بدون ألم",
-          "صامت"
+          "بدون ألم كجزء من التاريخ المرضي",
+          "صامت أثناء الرعاية الروتينية في الجناح"
         ],
         correctIndex: 1,
         explanation: "Supportive care and substitution help. Severe dehydration and electrolyte shifts occur, yet cardiac arrest remains uncommon.",
@@ -3382,15 +3382,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Delirium tremens presents with:",
         questionAr: "يظهر الهذيان الارتجاجي بـ:",
         options: [
-          "Bradycardia and sleep",
-          "Weight gain",
-          "Hair loss",
+          "Bradycardia and sleep at the start of the treatment episode",
+          "Weight gain as a recognised treatment approach",
+          "Hair loss throughout the current treatment episode",
           "Agitation, tremor, hallucinations and autonomic instability"
         ],
         optionsAr: [
-          "بطء القلب والنوم",
-          "زيادة الوزن",
-          "تساقط الشعر",
+          "بطء القلب والنوم في بداية فترة العلاج",
+          "زيادة الوزن كمنهج علاجي معروف",
+          "تساقط الشعر طوال فترة العلاج الحالية",
           "هياج، رعاش، هلوسات وعدم استقرار ذاتي"
         ],
         correctIndex: 3,
@@ -3403,15 +3403,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تقليل الضرر لمتعاطي الأفيونات يشمل:",
         options: [
           "Naloxone and clean injecting equipment",
-          "Refusing care",
-          "Isolation",
-          "Punishment"
+          "Refusing care as a first step",
+          "Isolation as part of the history",
+          "Punishment in this clinical context"
         ],
         optionsAr: [
           "النالوكسان وأدوات حقن نظيفة",
-          "رفض الرعاية",
-          "العزل",
-          "العقاب"
+          "رفض الرعاية كخطوة أولى",
+          "العزل كجزء من التاريخ المرضي",
+          "العقاب في هذا السياق السريري"
         ],
         correctIndex: 0,
         explanation: "These measures prevent deaths. Immediate reversal agents and sterile tools directly prevent fatal overdoses and infections.",
@@ -3422,16 +3422,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient relapsing after months of abstinence is at risk of:",
         questionAr: "المريض المنتكس بعد أشهر امتناع معرض لخطر:",
         options: [
-          "No risk at all",
+          "No risk at all as a possible explanation",
           "Overdose because tolerance has fallen",
-          "Improved tolerance",
-          "Allergy"
+          "Improved tolerance as part of the history",
+          "Allergy in this clinical context"
         ],
         optionsAr: [
-          "بلا خطورة على الإطلاق",
+          "بلا خطورة على الإطلاق كتفسير محتمل",
           "الجرعة الزائدة لأن التحمل قد انخفض",
-          "تحسن التحمل",
-          "حساسية"
+          "تحسن التحمل كجزء من التاريخ المرضي",
+          "حساسية في هذا السياق السريري"
         ],
         correctIndex: 1,
         explanation: "Tolerance loss raises overdose risk. Body tissue adaptation reverses during sobriety, leaving former doses dangerously toxic.",
@@ -3442,16 +3442,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which language is appropriate?",
         questionAr: "أي لغة مناسبة؟",
         options: [
-          "An addict",
-          "A junkie",
+          "An addict in this setting",
+          "A junkie on the ward",
           "A person who uses drugs",
-          "A drug abuser"
+          "A drug abuser at review"
         ],
         optionsAr: [
-          "مدمن",
-          "متعاطٍ",
+          "مدمن في هذا السياق",
+          "متعاطٍ في الجناح",
           "شخص يتعاطى المخدرات",
-          "متعاطي مخدرات"
+          "متعاطي مخدرات عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Respectful language reduces stigma. Clinical communication must separate the human being from their health diagnosis.",
@@ -3462,15 +3462,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient in alcohol withdrawal has a seizure. Priority action:",
         questionAr: "مريض في انسحاب كحول لديه اختلاج. الإجراء الأول:",
         options: [
-          "Restrain the limbs",
-          "Insert objects in the mouth",
-          "Give glucose first",
+          "Restrain the limbs instead of involving family or carers",
+          "Insert objects in the mouth when planning the next stage of care",
+          "Give glucose first before discussing options with the patient",
           "Protect the airway, give benzodiazepine per protocol and call for help"
         ],
         optionsAr: [
-          "تقييد الأطراف",
-          "إدخال أشياء في الفم",
-          "إعطاء الجلوكوز أولاً",
+          "تقييد الأطراف بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "إدخال أشياء في الفم عند التخطيط للمرحلة التالية من الرعاية",
+          "إعطاء الجلوكوز أولاً قبل مناقشة الخيارات مع المريض",
           "حماية مجرى الهواء، إعطاء البنزوديازيبين حسب البروتوكول وطلب المساعدة"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أم تكشف تعاطي الهيروين ولديها طفل صغير. على الممرضة:",
         options: [
           "Assess the child's safety and involve safeguarding per policy",
-          "Promise total confidentiality",
-          "Ignore it",
-          "Discharge immediately"
+          "Promise total confidentiality during routine ward-based care",
+          "Ignore it as the main focus of care throughout the current treatment episode",
+          "Discharge immediately as the central element of care"
         ],
         optionsAr: [
           "تقييم سلامة الطفل وإشراك حماية الطفل حسب السياسة",
-          "الوعد بسرية تامة",
-          "تجاهل الأمر",
-          "الخروج فوراً"
+          "الوعد بسرية تامة أثناء الرعاية الروتينية في الجناح",
+          "تجاهل الأمر كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "الخروج فوراً كعنصر مركزي في الرعاية"
         ],
         correctIndex: 0,
         explanation: "Child safety overrides confidentiality. Child protection mandates always supersede medical confidentiality agreements.",
@@ -3502,16 +3502,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which statement about medication assisted treatment is true?",
         questionAr: "أي عبارة عن العلاج الدوائي المساعد صحيحة؟",
         options: [
-          "It replaces one addiction with another",
+          "It replaces one addiction with another in routine care",
           "It reduces craving, overdose and death",
-          "It is never used",
-          "It cures immediately"
+          "It is never used in daily practice",
+          "It cures immediately for the present"
         ],
         optionsAr: [
-          "يستبدل إدماناً بآخر",
+          "يستبدل إدماناً بآخر في الرعاية الروتينية",
           "يقلل الرغبة الشديدة، الجرعة الزائدة والوفاة",
-          "لا يُستخدم أبداً",
-          "يُشفي فوراً"
+          "لا يُستخدم أبداً في الممارسة اليومية",
+          "يُشفي فوراً في الوقت الحالي"
         ],
         correctIndex: 1,
         explanation: "Evidence supports substitution therapy. Pharmacotherapy stabilizes neurochemistry to curb cravings and prevent accidental toxicity.",
@@ -3533,15 +3533,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Alcohol withdrawal tremor and sweating usually begin:",
         questionAr: "رجفان وتعرق انسحاب الكحول يبدآن عادة:",
         options: [
-          "5 days later",
-          "1 hour later",
-          "1 month later",
+          "5 days later in daily practice",
+          "1 hour later of continuing symptoms",
+          "1 month later in the course of regular follow-up",
           "6 to 12 hours after the last drink"
         ],
         optionsAr: [
-          "بعد 5 أيام",
-          "بعد ساعة واحدة",
-          "بعد شهر واحد",
+          "بعد 5 أيام في الممارسة اليومية",
+          "بعد ساعة واحدة من الأعراض المستمرة",
+          "بعد شهر واحد في سياق المتابعة المنتظمة",
           "من 6 إلى 12 ساعة بعد الكأس الأخيرة"
         ],
         correctIndex: 3,
@@ -3554,14 +3554,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "اختلاجات الانسحاب تحدث غالباً:",
         options: [
           "Between 12 and 48 hours",
-          "After 7 days",
-          "Within 10 minutes",
+          "After 7 days in total",
+          "Within 10 minutes from onset",
           "After 3 weeks"
         ],
         optionsAr: [
           "بين 12 و48 ساعة",
-          "بعد 7 أيام",
-          "خلال 10 دقائق",
+          "بعد 7 أيام إجمالاً",
+          "خلال 10 دقائق من البداية",
           "بعد 3 أسابيع"
         ],
         correctIndex: 0,
@@ -3573,16 +3573,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Delirium tremens typically appears:",
         questionAr: "الهذيان الارتجاجي يظهر عادة:",
         options: [
-          "Within 2 hours",
+          "Within 2 hours in daily practice",
           "48 to 96 hours after the last drink",
-          "After 2 weeks",
-          "Only after a month"
+          "After 2 weeks during treatment",
+          "Only after a month in routine care"
         ],
         optionsAr: [
-          "خلال ساعتين",
+          "خلال ساعتين في الممارسة اليومية",
           "من 48 إلى 96 ساعة بعد الكأس الأخيرة",
-          "بعد أسبوعين",
-          "فقط بعد شهر"
+          "بعد أسبوعين أثناء فترة العلاج",
+          "فقط بعد شهر في الرعاية الروتينية"
         ],
         correctIndex: 1,
         explanation: "It is the most dangerous phase of alcohol withdrawal. Untreated delirium tremens carries significant mortality from autonomic instability.",
@@ -3613,15 +3613,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "CIWA-Ar is used to:",
         questionAr: "يُستخدم CIWA-Ar لـ:",
         options: [
-          "Diagnose liver failure",
-          "Measure pain",
-          "Assess nutrition",
+          "Diagnose liver failure to keep things calm for now",
+          "Measure pain before discussing options with the patient",
+          "Assess nutrition to reassure the patient quickly",
           "Grade withdrawal severity and guide benzodiazepine dosing"
         ],
         optionsAr: [
-          "تشخيص فشل الكبد",
-          "قياس الألم",
-          "تقييم التغذية",
+          "تشخيص فشل الكبد للحفاظ على الهدوء حالياً",
+          "قياس الألم قبل مناقشة الخيارات مع المريض",
+          "تقييم التغذية لطمأنة المريض بسرعة",
           "تقييم شدة الانسحاب وتوجيه جرعات البنزوديازيبين"
         ],
         correctIndex: 3,
@@ -3634,15 +3634,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة توحي بالهذيان الارتجاجي لا الانسحاب المبكر؟",
         options: [
           "Disorientation, fever and hallucinations",
-          "Mild tremor only",
-          "Hunger",
-          "Sleepiness"
+          "Mild tremor only as a possible explanation",
+          "Hunger as a commonly recognised feature",
+          "Sleepiness during episodes of the disorder"
         ],
         optionsAr: [
           "التشوش، الحمى والهلوسات",
-          "رعاش خفيف فقط",
-          "الجوع",
-          "النعاس"
+          "رعاش خفيف فقط كتفسير محتمل",
+          "الجوع كسمة معروفة شائعة",
+          "النعاس أثناء نوبات الاضطراب"
         ],
         correctIndex: 0,
         explanation: "Confusion and autonomic storm mark DTs. Profound confusion and fever distinguish medical emergencies from simple shakes.",
@@ -3653,16 +3653,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which nursing measure is appropriate during withdrawal?",
         questionAr: "أي إجراء تمريضي مناسب أثناء الانسحاب؟",
         options: [
-          "Dark room with no checks",
+          "Dark room with no checks during the illness",
           "Quiet well lit room with orientation and seizure precautions",
-          "Physical restraint during confusion",
-          "Fluid restriction"
+          "Physical restraint during confusion in this clinical context",
+          "Fluid restriction when planning the next stage of care"
         ],
         optionsAr: [
-          "غرفة مظلمة بدون مراقبة",
+          "غرفة مظلمة بدون مراقبة أثناء مسار المرض",
           "غرفة هادئة جيدة الإضاءة مع التوجيه واحتياطات الاختلاج",
-          "التقييد الجسدي أثناء التشوش",
-          "تقييد السوائل"
+          "التقييد الجسدي أثناء التشوش في هذا السياق السريري",
+          "تقييد السوائل عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Orientation and safety reduce harm. Calm, well-lit environments reduce fear and perceptual distortions safely.",
@@ -3673,16 +3673,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient admitted for pneumonia is a heavy daily drinker. The nurse should:",
         questionAr: "مريض دخل لالتهاب رئوي يشرب يومياً بكثرة. على الممرضة:",
         options: [
-          "Say nothing about alcohol",
-          "Stop all sedatives forever",
+          "Say nothing about alcohol to settle the situation quickly",
+          "Stop all sedatives forever as the primary goal of treatment",
           "Anticipate withdrawal and start a monitoring and treatment plan",
-          "Discharge him early"
+          "Discharge him early to avoid upsetting the patient"
         ],
         optionsAr: [
-          "عدم ذكر أي شيء عن الكحول",
-          "إيقاف جميع المهدئات للأبد",
+          "عدم ذكر أي شيء عن الكحول لتهدئة الموقف بسرعة",
+          "إيقاف جميع المهدئات للأبد كهدف رئيسي للعلاج",
           "توقع الانسحاب وبدء خطة للمراقبة والعلاج",
-          "خروجه مبكراً"
+          "خروجه مبكراً لتجنب مضايقة المريض"
         ],
         correctIndex: 2,
         explanation: "Abrupt cessation can cause seizures. Proactive management prevents unpredictable and severe medical emergencies later.",
@@ -3693,15 +3693,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a sign of Wernicke encephalopathy?",
         questionAr: "أي مما يلي علامة اعتلال فرنيك؟",
         options: [
-          "Weight gain",
-          "Rash",
-          "Hearing loss",
+          "Weight gain in response to the current presentation",
+          "Rash throughout the current treatment episode",
+          "Hearing loss in the course of regular follow-up",
           "Confusion with unsteadiness and eye movement problems"
         ],
         optionsAr: [
-          "زيادة الوزن",
-          "طحالب جلدية",
-          "فقدان السمع",
+          "زيادة الوزن استجابة للحالة الحالية المعروضة",
+          "طحالب جلدية طوال فترة العلاج الحالية",
+          "فقدان السمع في سياق المتابعة المنتظمة",
           "التشوش مع عدم الاتزان ومشاكل حركة العين"
         ],
         correctIndex: 3,
@@ -3714,15 +3714,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض في هذيان ارتجاجي هياجي يسحب أنابيبه. أفضل إجراء:",
         options: [
           "Give benzodiazepine per protocol, reduce stimulation and monitor closely",
-          "Restrain all four limbs",
-          "Give a glucose bolus first",
-          "Give an antipsychotic alone"
+          "Restrain all four limbs during the initial period of care",
+          "Give a glucose bolus first as part of the standard ward routine",
+          "Give an antipsychotic alone instead of involving family or carers"
         ],
         optionsAr: [
           "إعطاء البنزوديازيبين حسب البروتوكول، تقليل التحفيز والمراقبة عن كثب",
-          "تقييد الأطراف الأربعة",
-          "إعطاء جرعة جلوكوز بولوص أولاً",
-          "إعطاء مضاد للذهان بمفرده"
+          "تقييد الأطراف الأربعة أثناء الفترة الأولية من الرعاية",
+          "إعطاء جرعة جلوكوز بولوص أولاً كجزء من روتين الجناح المعتاد",
+          "إعطاء مضاد للذهان بمفرده بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 0,
         explanation: "Treat the withdrawal and protect safety. Escalating medication calms the nervous system without relying on harmful restraints.",
@@ -3733,16 +3733,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient discharged after detox says he will drink the same amount as before. The nurse should explain that:",
         questionAr: "مريض بعد سحب السموم يقول إنه سيعود للكمية نفسها. تشرح الممرضة أن:",
         options: [
-          "Nothing has changed",
+          "Nothing has changed during the initial period of care",
           "Tolerance has fallen so the old amount may be fatal",
-          "He should drink faster",
-          "Alcohol is now safe"
+          "He should drink faster as part of everyday clinical practice",
+          "Alcohol is now safe as part of the history"
         ],
         optionsAr: [
-          "لم يتغير شيء",
+          "لم يتغير شيء أثناء الفترة الأولية من الرعاية",
           "انخفض التحمل لذا قد تكون الكمية القديمة قاتلة",
-          "يجب أن يشرب بشكل أسرع",
-          "الكحول آمن الآن"
+          "يجب أن يشرب بشكل أسرع كجزء من الممارسة السريرية اليومية",
+          "الكحول آمن الآن كجزء من التاريخ المرضي"
         ],
         correctIndex: 1,
         explanation: "Tolerance loss raises overdose risk. Abstinence rapidly reduces the body's ability to process large amounts.",
@@ -3753,16 +3753,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which electrolyte problem is common and dangerous in alcohol withdrawal?",
         questionAr: "أي اضطراب شوارد شائع وخطير في انسحاب الكحول؟",
         options: [
-          "High calcium",
-          "High phosphate",
+          "High calcium in this setting",
+          "High phosphate on the ward",
           "Low magnesium and potassium",
-          "Low sodium only"
+          "Low sodium only in practice"
         ],
         optionsAr: [
-          "ارتفاع الكالسيوم",
-          "ارتفاع الفوسفات",
+          "ارتفاع الكالسيوم في هذا السياق",
+          "ارتفاع الفوسفات في الجناح",
           "انخفاض المغنيسيوم والبوتاسيوم",
-          "انخفاض الصوديوم فقط"
+          "انخفاض الصوديوم فقط في الممارسة"
         ],
         correctIndex: 2,
         explanation: "Both predispose to arrhythmia and seizures. Electrolyte depletion destabilises cardiac conduction and seizure thresholds.",
@@ -3785,15 +3785,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يتميز فقدان الشهية العصبي بـ:",
         options: [
           "Low weight, fear of gain and distorted body image",
-          "Normal weight and no fear",
-          "Only binge eating",
-          "Only obesity"
+          "Normal weight and no fear in daily practice",
+          "Only binge eating in the overall presentation",
+          "Only obesity when planning the next stage of care"
         ],
         optionsAr: [
           "انخفاض الوزن، الخوف من زيادة الوزن وتشوه صورة الجسم",
-          "وزن طبيعي وبدون خوف",
-          "الأكل الشره فقط",
-          "السمنة فقط"
+          "وزن طبيعي وبدون خوف في الممارسة اليومية",
+          "الأكل الشره فقط في الصورة العامة للحالة",
+          "السمنة فقط عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 0,
         explanation: "All three features are needed. A single symptom is insufficient for diagnosis.",
@@ -3806,14 +3806,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Obesity and hypertension",
           "Lanugo hair and bradycardia",
-          "Fever and rash",
-          "Hearing loss"
+          "Fever and rash at each contact",
+          "Hearing loss at review"
         ],
         optionsAr: [
           "السمنة وارتفاع ضغط الدم",
           "شعر اللانوجو وبطء القلب",
-          "الحمى والطفح الجلدي",
-          "فقدان السمع"
+          "الحمى والطفح الجلدي في كل تواصل",
+          "فقدان السمع عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "Starvation causes lanugo and slow pulse. Prolonged starvation triggers physiological conservation.",
@@ -3824,16 +3824,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The most dangerous complication of bulimia is:",
         questionAr: "أخطر مضاعفات الشره المرضي:",
         options: [
-          "Weight gain",
-          "Dental pain",
+          "Weight gain during treatment",
+          "Dental pain during care",
           "Hypokalaemia with arrhythmia",
-          "Constipation"
+          "Constipation in this context"
         ],
         optionsAr: [
-          "زيادة الوزن",
-          "ألم الأسنان",
+          "زيادة الوزن أثناء فترة العلاج",
+          "ألم الأسنان أثناء الرعاية",
           "نقص بوتاسيوم الدم مع اضطراب النظم",
-          "الإمساك"
+          "الإمساك في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Electrolyte loss can be fatal. Severe electrolyte shifts disrupt cardiac conduction pathways.",
@@ -3844,15 +3844,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which sign suggests induced vomiting?",
         questionAr: "أي علامة توحي بتحريض القيء؟",
         options: [
-          "Lanugo hair",
-          "Cold intolerance",
-          "Amenorrhoea",
+          "Lanugo hair during the illness",
+          "Cold intolerance in daily practice",
+          "Amenorrhoea within mental health practice",
           "Dental erosion and knuckle calluses"
         ],
         optionsAr: [
-          "شعر اللانوجو",
-          "عدم تحمل البرودة",
-          "انقطاع الطمث",
+          "شعر اللانوجو أثناء مسار المرض",
+          "عدم تحمل البرودة في الممارسة اليومية",
+          "انقطاع الطمث ضمن ممارسة الصحة النفسية",
           "تآكل الأسنان وثآلول مفاصل الأصابع"
         ],
         correctIndex: 3,
@@ -3865,15 +3865,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تحدث متلازمة إعادة التغذية بسبب:",
         options: [
           "An insulin surge shifting phosphate, potassium and magnesium into cells",
-          "Too much water",
-          "Excess protein only",
-          "Lack of exercise"
+          "Too much water as part of the clinical picture during episodes of this particular disorder",
+          "Excess protein only as a recognised feature in patients presenting with this clinical condition",
+          "Lack of exercise when planning the next stage of care"
         ],
         optionsAr: [
           "ارتفاع الإنسولين الذي ينقل الفوسفات والبوتاسيوم والمغنيسيوم إلى داخل الخلايا",
-          "الكثير من الماء",
-          "البروتين الزائد فقط",
-          "نقص التمرين"
+          "الكثير من الماء كجزء من الصورة السريرية أثناء نوبات هذا الاضطراب تحديداً",
+          "البروتين الزائد فقط كسمة معروفة لدى المرضى المصابين بهذه الحالة السريرية",
+          "نقص التمرين عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 0,
         explanation: "Phosphate and potassium fall sharply within hours. Anabolic cellular uptake depletes circulating serum minerals.",
@@ -3884,16 +3884,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which patient is at highest risk of refeeding syndrome?",
         questionAr: "أي مريض أعلى خطر لمتلازمة إعادة التغذية؟",
         options: [
-          "Normal weight and stable intake",
+          "Normal weight and stable intake in practice",
           "Very low weight with rapid recent loss",
-          "Mild obesity",
-          "Recent recovery"
+          "Mild obesity for the present",
+          "Recent recovery during treatment"
         ],
         optionsAr: [
-          "وزن طبيعي وتناول مستقر",
+          "وزن طبيعي وتناول مستقر في الممارسة",
           "وزن منخفض جداً مع فقدان سريع مؤخر",
-          "سمنة خفيفة",
-          "تعافٍ حديث"
+          "سمنة خفيفة في الوقت الحالي",
+          "تعافٍ حديث أثناء فترة العلاج"
         ],
         correctIndex: 1,
         explanation: "Severe depletion raises risk. Severe depletion accelerates the dangerous electrolyte crash.",
@@ -3904,16 +3904,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "After meals the nurse should:",
         questionAr: "بعد الوجبات على الممرضة:",
         options: [
-          "Leave the patient alone at once",
-          "Allow free bathroom access",
+          "Leave the patient alone at once during treatment",
+          "Allow free bathroom access in the overall presentation",
           "Supervise to prevent purging and observe for a set period",
-          "Weigh immediately"
+          "Weigh immediately instead of reviewing the current care plan"
         ],
         optionsAr: [
-          "ترك المريض بمفرده فوراً",
-          "السماح بالوصول الحر للحمام",
+          "ترك المريض بمفرده فوراً أثناء فترة العلاج",
+          "السماح بالوصول الحر للحمام في الصورة العامة للحالة",
           "الإشراف لمنع التخلص من الطعام والملاحظة لفترة محددة",
-          "الوزن فوراً"
+          "الوزن فوراً بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 2,
         explanation: "Purging often follows meals. Constant observation prevents secretive compensatory behaviors.",
@@ -3924,14 +3924,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which boundary is appropriate?",
         questionAr: "أي حد مناسب؟",
         options: [
-          "Different rules by weight",
-          "No meal supervision",
+          "Different rules by weight on the ward",
+          "No meal supervision at each contact",
           "Food brought by family at any time",
           "The same meal rules for every patient"
         ],
         optionsAr: [
-          "قواعد مختلفة حسب الوزن",
-          "بدون إشراف على الوجبات",
+          "قواعد مختلفة حسب الوزن في الجناح",
+          "بدون إشراف على الوجبات في كل تواصل",
           "طعام يجلبه العائلة في أي وقت",
           "نفس قواعد الوجبات لكل مريض"
         ],
@@ -3947,13 +3947,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "Family based therapy",
           "Antipsychotics alone",
           "Bariatric surgery",
-          "Antibiotics"
+          "Antibiotics in practice"
         ],
         optionsAr: [
           "العلاج الأسري",
           "مضادات الذهان وحدها",
           "جراحة السمنة",
-          "المضادات الحيوية"
+          "المضادات الحيوية في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Family based treatment has best evidence. Involving parents yields superior long-term recovery rates.",
@@ -3964,16 +3964,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with anorexia has a potassium of 2.6 and a pulse of 42. The priority is:",
         questionAr: "مريض فقدان شهية بوتاسيومه 2.6 ونبضه 42. الأولوية:",
         options: [
-          "Encouraging a larger meal",
+          "Encouraging a larger meal to settle the situation quickly",
           "Cardiac monitoring and electrolyte correction with medical review",
-          "Discharge",
-          "Exercise therapy"
+          "Discharge instead of asking about the patient's experience",
+          "Exercise therapy as part of everyday clinical practice"
         ],
         optionsAr: [
-          "تشجيع وجبة أكبر",
+          "تشجيع وجبة أكبر لتهدئة الموقف بسرعة",
           "المراقبة القلبية وتصحيح الشاردة مع مراجعة طبية",
-          "الخروج",
-          "العلاج التمرين"
+          "الخروج بدلاً من السؤال عن تجربة المريض",
+          "العلاج التمرين كجزء من الممارسة السريرية اليومية"
         ],
         correctIndex: 1,
         explanation: "Arrhythmia risk is immediate. Extremely low potassium and pulse demand immediate medical intervention.",
@@ -3984,16 +3984,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on refeeding develops confusion and oedema. The nurse should:",
         questionAr: "مريض في إعادة تغذية يظهر تشوشاً ووذمة. على الممرضة:",
         options: [
-          "Increase the feed",
-          "Give extra fluids",
+          "Increase the feed as the central element of care",
+          "Give extra fluids to reduce tension in the moment",
           "Stop or slow feeding, check electrolytes and escalate",
-          "Reassure only"
+          "Reassure only to bring the contact to a close"
         ],
         optionsAr: [
-          "زيادة التغذية",
-          "إعطاء سوائل إضافية",
+          "زيادة التغذية كعنصر مركزي في الرعاية",
+          "إعطاء سوائل إضافية لتقليل التوتر في اللحظة",
           "إيقاف أو إبطاء التغذية، فحص الشوارد والتصعيد",
-          "الطمأنة فقط"
+          "الطمأنة فقط لإنهاء التواصل بسرعة"
         ],
         correctIndex: 2,
         explanation: "These are refeeding syndrome signs. New confusion and oedema strongly indicate acute refeeding complications.",
@@ -4004,15 +4004,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient says she ate nothing but the food diary shows wrappers in her bag. The nurse should:",
         questionAr: "مريضة تقول إنها لم تأكل لكن الحقيبة تحوي أغلفة. على الممرضة:",
         options: [
-          "Accuse her of lying",
-          "Ignore the wrappers",
-          "Stop all treatment",
+          "Accuse her of lying as the main focus of care throughout the current treatment episode",
+          "Ignore the wrappers before agreeing goals with the patient",
+          "Stop all treatment instead of asking about the patient's experience",
           "Note the discrepancy without accusing and keep observing and documenting"
         ],
         optionsAr: [
-          "اتهامها بالكذب",
-          "تجاهل الأغلفة",
-          "إيقاف كل العلاج",
+          "اتهامها بالكذب كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "تجاهل الأغلفة قبل الاتفاق على الأهداف مع المريض",
+          "إيقاف كل العلاج بدلاً من السؤال عن تجربة المريض",
           "ملاحظة التناقض دون اتهام والاستمرار في الملاحظة والتوثيق"
         ],
         correctIndex: 3,
@@ -4035,16 +4035,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Cluster B personality disorders are described as:",
         questionAr: "تُوصف اضطرابات العنقود ب بأنها:",
         options: [
-          "Odd and withdrawn",
+          "Odd and withdrawn on the ward",
           "Dramatic, emotional or erratic",
-          "Anxious and fearful",
-          "Psychotic only"
+          "Anxious and fearful at review",
+          "Psychotic only during care"
         ],
         optionsAr: [
-          "غريبة ومنعزلة",
+          "غريبة ومنعزلة في الجناح",
           "درامية أو عاطفية أو متقلبة",
-          "قلقة ومتخوفة",
-          "ذهانية فقط"
+          "قلقة ومتخوفة عند المراجعة",
+          "ذهانية فقط أثناء الرعاية"
         ],
         correctIndex: 1,
         explanation: "Cluster B is the dramatic group. Cluster B is clinically characterized by impulsive, unpredictable, and highly emotional interpersonal reactions.",
@@ -4075,15 +4075,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A personality disorder is best understood as:",
         questionAr: "أفضل فهم لاضطراب الشخصية:",
         options: [
-          "A temporary mood",
-          "A choice",
-          "A learning disability",
+          "A temporary mood throughout ongoing community support",
+          "A choice within mental health practice",
+          "A learning disability in the overall presentation",
           "An enduring inflexible pattern, not a whole person"
         ],
         optionsAr: [
-          "مزاج مؤقت",
-          "خيار",
-          "إعاقة تعلم",
+          "مزاج مؤقت طوال الدعم المجتمعي المستمر",
+          "خيار ضمن ممارسة الصحة النفسية",
+          "إعاقة تعلم في الصورة العامة للحالة",
           "نمط ثابت وغير مرن، وليس الشخص ككل"
         ],
         correctIndex: 3,
@@ -4096,15 +4096,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج أفضل دليلاً للنمط الحدّي؟",
         options: [
           "Dialectical behaviour therapy",
-          "Antibiotics",
+          "Antibiotics on the ward",
           "Electroconvulsive therapy",
-          "Bed rest"
+          "Bed rest during the session"
         ],
         optionsAr: [
           "العلاج السلوكي الجدلي",
-          "المضادات الحيوية",
+          "المضادات الحيوية في الجناح",
           "العلاج بالصدمات الكهربائية",
-          "الراحة في السرير"
+          "الراحة في السرير أثناء الجلسة"
         ],
         correctIndex: 0,
         explanation: "DBT targets emotion regulation skills. DBT specifically builds emotional regulation and distress tolerance capacities safely.",
@@ -4115,16 +4115,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Self-harm in borderline pattern often functions to:",
         questionAr: "إيذاء الذات في النمط الحدّي غالباً يعمل على:",
         options: [
-          "Attract attention only",
+          "Attract attention only on the ward",
           "Regulate unbearable emotion",
-          "Cause infection",
-          "Test the law"
+          "Cause infection in routine care",
+          "Test the law at review"
         ],
         optionsAr: [
-          "جذب الانتباه فقط",
+          "جذب الانتباه فقط في الجناح",
           "تنظيم المشاعر التي لا تُحتمل",
-          "تسبب العدوى",
-          "اختبار القانون"
+          "تسبب العدوى في الرعاية الروتينية",
+          "اختبار القانون عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "It reduces internal tension. Physical pain temporarily overrides overwhelming emotional distress during crises.",
@@ -4135,16 +4135,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which boundary practice is correct?",
         questionAr: "أي ممارسة حدودية صحيحة؟",
         options: [
-          "Individual staff making private deals",
-          "Extra contact for favourite patients",
+          "Individual staff making private deals in routine care",
+          "Extra contact for favourite patients in this context",
           "Written team agreed boundaries applied to all patients",
-          "Keeping secrets from the team"
+          "Keeping secrets from the team in daily practice"
         ],
         optionsAr: [
-          "الأفراد الذين يقومون بصفقات خاصة",
-          "تواصل إضافي للمرضى المفضلين",
+          "الأفراد الذين يقومون بصفقات خاصة في الرعاية الروتينية",
+          "تواصل إضافي للمرضى المفضلين في هذا السياق السريري",
           "الحدود المتفق عليها من الفريق والمكتوبة والمطبقة على جميع المرضى",
-          "إخفاء الأسرار عن الفريق"
+          "إخفاء الأسرار عن الفريق في الممارسة اليومية"
         ],
         correctIndex: 2,
         explanation: "Consistency prevents splitting. Clear documentation and universal application prevent inconsistent exceptions.",
@@ -4155,15 +4155,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Staff splitting is best prevented by:",
         questionAr: "أفضل منع لانقسام الفريق:",
         options: [
-          "Longer private conversations",
-          "Different rules per shift",
-          "Avoiding handover",
+          "Longer private conversations at follow-up",
+          "Different rules per shift as part of the history",
+          "Avoiding handover during regular contact with services",
           "Consistent team communication and shared plans"
         ],
         optionsAr: [
-          "محادثات خاصة أطول",
-          "قواعد مختلفة لكل مناوبة",
-          "تجنب التسليم",
+          "محادثات خاصة أطول عند المتابعة",
+          "قواعد مختلفة لكل مناوبة كجزء من التاريخ المرضي",
+          "تجنب التسليم أثناء التواصل المنتظم مع الخدمات",
           "التواصل المتسق بين الفريق والخطط المشتركة"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "ممرضة تشعر بالغضب والاستغلال من مريض. التصرف الصحيح:",
         options: [
           "Discuss it in supervision and keep care professional",
-          "Confront the patient angrily",
-          "Withdraw care",
-          "Tell other patients"
+          "Confront the patient angrily during the initial period of care",
+          "Withdraw care in response to the current presentation",
+          "Tell other patients during treatment"
         ],
         optionsAr: [
           "مناقشة الأمر في الإشراف والحفاظ على الرعاية مهنية",
-          "مواجهة المريض بغضب",
-          "الانسحاب من الرعاية",
-          "إخبار المرضى الآخرين"
+          "مواجهة المريض بغضب أثناء الفترة الأولية من الرعاية",
+          "الانسحاب من الرعاية استجابة للحالة الحالية المعروضة",
+          "إخبار المرضى الآخرين أثناء فترة العلاج"
         ],
         correctIndex: 0,
         explanation: "Countertransference is handled in supervision. Processing countertransference professionally preserves therapeutic alliance and safety.",
@@ -4195,16 +4195,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "For an avoidant pattern the nurse should:",
         questionAr: "بالنسبة للنمط التجنبي على الممرضة:",
         options: [
-          "Force group confrontation",
+          "Force group confrontation as the central element of care",
           "Use gradual structured exposure and encourage decisions",
-          "Take over all choices",
-          "Ignore the person"
+          "Take over all choices during treatment",
+          "Ignore the person to reduce tension in the moment"
         ],
         optionsAr: [
-          "فرض المواجهة الجماعية",
+          "فرض المواجهة الجماعية كعنصر مركزي في الرعاية",
           "استخدام التعرض التدريجي المنظم وتشجيع القرارات",
-          "تولي جميع الخيارات",
-          "تجاهل الشخص"
+          "تولي جميع الخيارات أثناء فترة العلاج",
+          "تجاهل الشخص لتقليل التوتر في اللحظة"
         ],
         correctIndex: 1,
         explanation: "Slow steps build confidence. Gradual exposure prevents overwhelming anxiety while fostering personal autonomy.",
@@ -4215,16 +4215,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with borderline pattern self-harms after a visit. The priority is:",
         questionAr: "مريض حدّي يؤذي نفسه بعد زيارة. الأولوية:",
         options: [
-          "Punish by withdrawing privileges",
-          "Discharge him",
+          "Punish by withdrawing privileges during routine ward-based care",
+          "Discharge him instead of reviewing the current care plan",
           "Treat the injury, assess suicide risk and keep the agreed plan",
-          "Ignore it as attention seeking"
+          "Ignore it as attention seeking instead of involving family or carers"
         ],
         optionsAr: [
-          "العقاب بسحب الامتيازات",
-          "خروجه من المستشفى",
+          "العقاب بسحب الامتيازات أثناء الرعاية الروتينية في الجناح",
+          "خروجه من المستشفى بدلاً من مراجعة خطة الرعاية الحالية",
           "معالجة الإصابة، وتقييم خطر الانتحار، والالتزام بالخطة المتفق عليها",
-          "تجاهله باعتباره طلباً للانتباه"
+          "تجاهله باعتباره طلباً للانتباه بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 2,
         explanation: "Injury and risk assessment come first. Immediate physical care paired with standardized risk assessment remains paramount.",
@@ -4235,15 +4235,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient asks a nurse to keep a secret about a plan to overdose. The nurse should:",
         questionAr: "مريض يطلب من ممرضة إخفاء سر خطة جرعة زائدة. على الممرضة:",
         options: [
-          "Keep the secret",
-          "Laugh it off",
-          "Promise secrecy and monitor alone",
+          "Keep the secret without reviewing the recent history",
+          "Laugh it off rather than exploring the underlying concern",
+          "Promise secrecy and monitor alone on the ward",
           "Explain that safety information must be shared and escalate"
         ],
         optionsAr: [
-          "إخفاء السر",
-          "الضحك على الأمر",
-          "الوعد بالسرية والمراقبة بمفردك",
+          "إخفاء السر دون مراجعة التاريخ الحديث",
+          "الضحك على الأمر بدلاً من استكشاف القلق الأساسي",
+          "الوعد بالسرية والمراقبة بمفردك في الجناح",
           "توضيح أن معلومات السلامة يجب مشاركتها والتصعيد"
         ],
         correctIndex: 3,
@@ -4256,15 +4256,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي أسلوب يقلل الأزمات المتكررة في النمط الحدّي؟",
         options: [
           "Teaching distress tolerance skills and a written crisis plan",
-          "Frequent changes of therapist",
-          "Long admissions",
-          "Avoiding all follow up"
+          "Frequent changes of therapist at the start of the treatment episode",
+          "Long admissions as a recognised clinical presentation",
+          "Avoiding all follow up without reviewing the recent history"
         ],
         optionsAr: [
           "تعليم مهارات تحمل الضيق وخطة أزمة مكتوبة",
-          "التغييرات المتكررة للمعالج",
-          "الإدخالات الطويلة",
-          "تجنب كل المتابعة"
+          "التغييرات المتكررة للمعالج في بداية فترة العلاج",
+          "الإدخالات الطويلة كعرض سريري معروف",
+          "تجنب كل المتابعة دون مراجعة التاريخ الحديث"
         ],
         correctIndex: 0,
         explanation: "Skills and planning build stability. Equipping clients with internal coping tools reduces reliance on emergency services.",
@@ -4287,15 +4287,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أشيع أسباب الخرف:",
         options: [
           "Vitamin deficiency",
-          "Head injury",
+          "Head injury at review",
           "Alzheimer's disease",
-          "Depression"
+          "Depression at follow-up"
         ],
         optionsAr: [
           "نقص الفيتامينات",
-          "إصابة الرأس",
+          "إصابة الرأس عند المراجعة",
           "مرض ألبرهايمر (الزهايمر)",
-          "الاكتئاب"
+          "الاكتئاب عند المتابعة"
         ],
         correctIndex: 2,
         explanation: "Alzheimer's is the leading cause. Alzheimer's accounts for the majority of cases and presents with insidious memory decline.",
@@ -4306,15 +4306,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Vascular dementia typically:",
         questionAr: "الخرف الوعائي عادة:",
         options: [
-          "Is fully reversible",
-          "Begins in childhood",
-          "Spares memory",
+          "Is fully reversible at review",
+          "Begins in childhood in daily practice",
+          "Spares memory during care",
           "Declines in steps after strokes"
         ],
         optionsAr: [
-          "قابل للعكس تماماً",
-          "يبدأ في الطفولة",
-          "يجنب الذاكرة",
+          "قابل للعكس تماماً عند المراجعة",
+          "يبدأ في الطفولة في الممارسة اليومية",
+          "يجنب الذاكرة أثناء الرعاية",
           "يتراجع على خطوات بعد السكتات الدماغية"
         ],
         correctIndex: 3,
@@ -4327,15 +4327,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يتميز خرف أجسام ليوي بـ:",
         options: [
           "Fluctuating attention and visual hallucinations",
-          "Sudden recovery",
-          "Only language loss",
-          "Fever"
+          "Sudden recovery as a recognised treatment approach",
+          "Only language loss as a clinical feature",
+          "Fever at the start of the treatment episode"
         ],
         optionsAr: [
           "انتباه متقلب وهلوسة بصريّة",
-          "تعافي مفاجئ",
-          "فقدان اللغة فقط",
-          "حمى"
+          "تعافي مفاجئ كمنهج علاجي معروف",
+          "فقدان اللغة فقط كسمة سريرية",
+          "حمى في بداية فترة العلاج"
         ],
         correctIndex: 0,
         explanation: "Fluctuation and hallucinations are typical. Parkinsonism and fluctuating alertness distinguish this specific subtype.",
@@ -4366,16 +4366,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Wandering should first be treated as:",
         questionAr: "التجول يجب أن يُفسر أولاً كـ:",
         options: [
-          "Pure misbehaviour",
-          "A reason for restraint",
+          "Pure misbehaviour during routine ward-based care",
+          "A reason for restraint during ordinary outpatient contact",
           "A possible sign of pain, hunger or a toilet need",
-          "Attention seeking"
+          "Attention seeking as part of the history"
         ],
         optionsAr: [
-          "سوء سلوك بحت",
-          "سبب للتقييد",
+          "سوء سلوك بحت أثناء الرعاية الروتينية في الجناح",
+          "سبب للتقييد أثناء التواصل العادي في العيادة الخارجية",
           "علامة محتملة للألم أو الجوع أو الحاجة إلى المرحاض",
-          "طلب الانتباه"
+          "طلب الانتباه كجزء من التاريخ المرضي"
         ],
         correctIndex: 2,
         explanation: "Behaviour communicates unmet need. Physical discomfort often triggers distress expressed through active movement.",
@@ -4386,15 +4386,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which communication approach is correct?",
         questionAr: "أي أسلوب تواصل صحيح؟",
         options: [
-          "Rapid multi-part instructions",
-          "Arguing about facts",
-          "Speaking only to the family",
+          "Rapid multi-part instructions during the session",
+          "Arguing about facts at follow-up",
+          "Speaking only to the family at assessment",
           "Short sentences and one instruction at a time"
         ],
         optionsAr: [
-          "تعليمات سريعة متعددة الأجزاء",
-          "الجدال حول الحقائق",
-          "التحدث إلى العائلة فقط",
+          "تعليمات سريعة متعددة الأجزاء أثناء الجلسة",
+          "الجدال حول الحقائق عند المتابعة",
+          "التحدث إلى العائلة فقط عند التقييم",
           "جمل قصيرة وتعليمات واحدة في كل مرة"
         ],
         correctIndex: 3,
@@ -4407,15 +4407,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مضادات الذهان في خرف ليوي:",
         options: [
           "Carry high risk of severe reactions and are avoided when possible",
-          "Are first line",
-          "Are harmless",
-          "Improve memory"
+          "Are first line when planning the next stage of care",
+          "Are harmless during ordinary outpatient contact",
+          "Improve memory instead of reviewing the current care plan"
         ],
         optionsAr: [
           "تحمل خطراً كبيراً لحدوث تفاعلات شديدة ويتم تجنبها إن أمكن",
-          "خط أول",
-          "غير ضارة",
-          "تحسن الذاكرة"
+          "خط أول عند التخطيط للمرحلة التالية من الرعاية",
+          "غير ضارة أثناء التواصل العادي في العيادة الخارجية",
+          "تحسن الذاكرة بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 0,
         explanation: "Severe sensitivity is well described. Severe sensitivity can cause dangerous rigidity and autonomic instability.",
@@ -4426,16 +4426,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Advance care planning should be discussed:",
         questionAr: "التخطيط المسبق للرعاية يجب مناقشته:",
         options: [
-          "Only in the final days",
+          "Only in the final days during treatment",
           "Early while the person can express wishes",
-          "Never",
-          "Only with the carer"
+          "Never when planning the next stage of care",
+          "Only with the carer for the present"
         ],
         optionsAr: [
-          "في الأيام الأخيرة فقط",
+          "في الأيام الأخيرة فقط أثناء فترة العلاج",
           "باكراً بينما يستطيع الشخص التعبير عن رغباته",
-          "أبداً",
-          "مع مقدم الرعاية فقط"
+          "أبداً عند التخطيط للمرحلة التالية من الرعاية",
+          "مع مقدم الرعاية فقط في الوقت الحالي"
         ],
         correctIndex: 1,
         explanation: "Capacity is needed to record wishes. Early discussions respect autonomy before cognitive impairment prevents choices.",
@@ -4446,16 +4446,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a priority in advanced dementia?",
         questionAr: "أي أولوية في الخرف المتقدم؟",
         options: [
-          "Intensive rehabilitation",
-          "Strict orientation testing",
+          "Intensive rehabilitation at review",
+          "Strict orientation testing on the ward",
           "Comfort, mouth care and pain relief",
-          "Frequent moves"
+          "Frequent moves for the present"
         ],
         optionsAr: [
-          "إعادة التأهيل المكثف",
-          "اختبار التوجيه الصارم",
+          "إعادة التأهيل المكثف عند المراجعة",
+          "اختبار التوجيه الصارم في الجناح",
           "الراحة، والعناية بالفم، وتسكين الألم",
-          "التحركات المتكررة"
+          "التحركات المتكررة في الوقت الحالي"
         ],
         correctIndex: 2,
         explanation: "Comfort and dignity lead care. Palliative principles prioritize symptom control and emotional reassurance.",
@@ -4466,15 +4466,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "An older patient with dementia becomes suddenly more confused and agitated over one day. The nurse should:",
         questionAr: "مريض خرف يصبح فجأة أكثر تشوشاً وهياجاً خلال يوم. على الممرضة:",
         options: [
-          "Assume dementia has progressed",
-          "Give a sedative first",
-          "Restart orientation therapy only",
+          "Assume dementia has progressed to avoid distressing the patient",
+          "Give a sedative first instead of asking about the patient's experience",
+          "Restart orientation therapy only before checking the patient's understanding",
           "Look for delirium: infection, pain, constipation, drugs and dehydration"
         ],
         optionsAr: [
-          "افتراض أن الخرف قد تفاقم",
-          "إعطاء مهدئ أولاً",
-          "إعادة تشغيل علاج التوجيه فقط",
+          "افتراض أن الخرف قد تفاقم لتجنب إزعاج المريض",
+          "إعطاء مهدئ أولاً بدلاً من السؤال عن تجربة المريض",
+          "إعادة تشغيل علاج التوجيه فقط قبل التحقق من فهم المريض",
           "البحث عن الهذيان: عدوى، ألم، إمساك، أدوية وجفاف"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مقدمة رعاية تبدو منهكة وتقول إنها لا تستطيع الاستمرار. أفضل رد:",
         options: [
           "Explore respite care and support services and assess her own health",
-          "Tell her to try harder",
-          "Ignore it",
-          "Admit the patient immediately without discussion"
+          "Tell her to try harder instead of asking about the patient's experience",
+          "Ignore it as the main focus of care throughout the current treatment episode",
+          "Admit the patient immediately without discussion at review"
         ],
         optionsAr: [
           "استكشاف رعاية الراحة وخدمات الدعم وتقييم صحتها الخاصة",
-          "إخبرها ببذل جهد أكبر",
-          "تجاهله",
-          "إدخال المريض فوراً دون نقاش"
+          "إخبرها ببذل جهد أكبر بدلاً من السؤال عن تجربة المريض",
+          "تجاهله كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "إدخال المريض فوراً دون نقاش عند المراجعة"
         ],
         correctIndex: 0,
         explanation: "Carer support prevents crisis. Proactive intervention averts complete breakdown in the caregiving system.",
@@ -4506,16 +4506,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with dementia keeps asking for her dead husband. The nurse should:",
         questionAr: "مريضة خرف تسأل عن زوجها المتوفى. على الممرضة:",
         options: [
-          "Tell her firmly he is dead",
+          "Tell her firmly he is dead without asking what matters to the patient",
           "Acknowledge the feeling and redirect gently without bluntly correcting her",
-          "Ignore her",
-          "Pretend to be her husband"
+          "Ignore her instead of asking about the patient's experience",
+          "Pretend to be her husband throughout the current treatment episode"
         ],
         optionsAr: [
-          "إخبارها بحزم أنه ميت",
+          "إخبارها بحزم أنه ميت دون السؤال عما يهم المريض",
           "الاعتراف بالشعور وإعادة التوجيه بلطف دون تصحيح فظ",
-          "تجاهلها",
-          "التظاهر بأنه زوجها"
+          "تجاهلها بدلاً من السؤال عن تجربة المريض",
+          "التظاهر بأنه زوجها طوال فترة العلاج الحالية"
         ],
         correctIndex: 1,
         explanation: "Validating the feeling rather than correcting the fact reduces distress. Therapeutic validation prevents repetitive grief and unnecessary agitation.",
@@ -4537,15 +4537,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Delirium is best described as:",
         questionAr: "أفضل وصف للهذيان:",
         options: [
-          "A chronic progressive decline",
-          "A personality trait",
-          "A sleep disorder",
+          "A chronic progressive decline during the session",
+          "A personality trait within the usual treatment setting",
+          "A sleep disorder in response to the current presentation",
           "An acute fluctuating disturbance of attention and awareness"
         ],
         optionsAr: [
-          "تراجع مزمن ومتقدم",
-          "سمة شخصية",
-          "اضطراب نوم",
+          "تراجع مزمن ومتقدم أثناء الجلسة",
+          "سمة شخصية ضمن بيئة العلاج المعتادة",
+          "اضطراب نوم استجابة للحالة الحالية المعروضة",
           "اضطراب حاد ومتقلب في الانتباه والوعي"
         ],
         correctIndex: 3,
@@ -4558,15 +4558,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الهذيان الناقص النشاط يظهر غالباً كـ:",
         options: [
           "Quiet withdrawal and sleepiness",
-          "Violent aggression",
-          "Euphoria",
-          "Hallucinations only"
+          "Violent aggression on the ward",
+          "Euphoria during the illness",
+          "Hallucinations only at review"
         ],
         optionsAr: [
           "الانسحاب الهادئ والنعاس",
-          "العدوان العنيف",
-          "نشوة",
-          "هلوسة فقط"
+          "العدوان العنيف في الجناح",
+          "نشوة أثناء مسار المرض",
+          "هلوسة فقط عند المراجعة"
         ],
         correctIndex: 0,
         explanation: "It is easily mistaken for depression. Lethargy and reduced psychomotor activity lead staff to overlook this dangerous state.",
@@ -4577,16 +4577,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a common cause of delirium?",
         questionAr: "أي مما يلي سبب شائع للهذيان؟",
         options: [
-          "A new haircut",
+          "A new haircut in this clinical context",
           "Urinary infection and dehydration",
-          "Reading a book",
-          "Sunny weather"
+          "Reading a book for the present",
+          "Sunny weather in this context"
         ],
         optionsAr: [
-          "قصة شعر جديدة",
+          "قصة شعر جديدة في هذا السياق السريري",
           "التهاب المسالك البولية والجفاف",
-          "قراءة كتاب",
-          "طقس مشمس"
+          "قراءة كتاب في الوقت الحالي",
+          "طقس مشمس في هذا السياق السريري"
         ],
         correctIndex: 1,
         explanation: "Infection and dehydration are frequent triggers. Underlying somatic issues like sepsis or dehydration frequently precipitate acute brain failure.",
@@ -4598,15 +4598,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة تميز الهذيان عن الخرف؟",
         options: [
           "Gradual decline over years",
-          "Stable memory loss",
+          "Stable memory loss at review",
           "Acute onset with fluctuation",
-          "No change in attention"
+          "No change in attention on the ward"
         ],
         optionsAr: [
           "تراجع تدريجي على مدى سنوات",
-          "فقدان ذاكرة مستقر",
+          "فقدان ذاكرة مستقر عند المراجعة",
           "بداية حادّة مع تقلب",
-          "لا تغيير في الانتباه"
+          "لا تغيير في الانتباه في الجناح"
         ],
         correctIndex: 2,
         explanation: "Dementia declines gradually over years without fluctuation. Dementia features a slow, steady progression without the hallmark fluctuating alertness of delirium.",
@@ -4617,15 +4617,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The first priority in delirium is:",
         questionAr: "الأولوية الأولى في الهذيان:",
         options: [
-          "Give a sedative",
-          "Apply restraints",
-          "Transfer to psychiatry",
+          "Give a sedative for the present",
+          "Apply restraints in this setting",
+          "Transfer to psychiatry on the ward",
           "Find and treat the underlying cause"
         ],
         optionsAr: [
-          "إعطاء مهدئ",
-          "تطبيق القيود",
-          "التحويل إلى الطب النفسي",
+          "إعطاء مهدئ في الوقت الحالي",
+          "تطبيق القيود في هذا السياق",
+          "التحويل إلى الطب النفسي في الجناح",
           "البحث عن السبب الكامن وعلاجه"
         ],
         correctIndex: 3,
@@ -4638,15 +4638,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي جزء من الوقاية متعددة المكونات؟",
         options: [
           "Using hearing aids and glasses and promoting sleep",
-          "Keeping the ward noisy",
-          "Restricting fluids",
-          "Bed rest for all"
+          "Keeping the ward noisy throughout the period of admission",
+          "Restricting fluids as the central element of care",
+          "Bed rest for all during the course of the illness"
         ],
         optionsAr: [
           "استخدام سماعات الأذن والنظارات وتعزيز النوم",
-          "إبقاء الجناح صاخباً",
-          "تقييد السوائل",
-          "الراحة في السرير للجميع"
+          "إبقاء الجناح صاخباً طوال فترة الإقامة العلاجية",
+          "تقييد السوائل كعنصر مركزي في الرعاية",
+          "الراحة في السرير للجميع أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "Sensory aids and sleep reduce risk. Sensory preservation and restorative sleep mitigate environmental disorientation risks.",
@@ -4657,16 +4657,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Restraints in delirium:",
         questionAr: "التقييد في الهذيان:",
         options: [
-          "Calm the patient reliably",
+          "Calm the patient reliably during the session",
           "Increase fear and injury and are avoided as a first step",
-          "Prevent all falls",
-          "Are always required"
+          "Prevent all falls in the history of the condition",
+          "Are always required in the course of regular follow-up"
         ],
         optionsAr: [
-          "تهدئ المريض بشكل موثوق",
+          "تهدئ المريض بشكل موثوق أثناء الجلسة",
           "تزيد الخوف والإصابة ويتم تجنبها كخطوة أولى",
-          "تمنع جميع السقوط",
-          "مطلوبة دائماً"
+          "تمنع جميع السقوط في تاريخ هذه الحالة",
+          "مطلوبة دائماً في سياق المتابعة المنتظمة"
         ],
         correctIndex: 1,
         explanation: "Restraints increase fear, injury and length of stay. Physical restrictions heighten agitation, escalate injury risks, and prolong hospital stays.",
@@ -4677,16 +4677,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Antipsychotics in delirium are used:",
         questionAr: "تُستخدم مضادات الذهان في الهذيان:",
         options: [
-          "Routinely for all patients",
-          "Long term",
+          "Routinely for all patients within the usual treatment setting",
+          "Long term in response to the current presentation",
           "Only for severe distress or danger at the lowest dose briefly",
-          "In Lewy body dementia first"
+          "In Lewy body dementia first in this clinical context"
         ],
         optionsAr: [
-          "بشكل روتيني لجميع المرضى",
-          "على المدى الطويل",
+          "بشكل روتيني لجميع المرضى ضمن بيئة العلاج المعتادة",
+          "على المدى الطويل استجابة للحالة الحالية المعروضة",
           "فقط للضيق الشديد أو الخطر بأقل جرعة لفترة وجيزة",
-          "في خرف أجسام ليوي أولاً"
+          "في خرف أجسام ليوي أولاً في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Target symptoms, minimise exposure. Pharmacotherapy carries high adverse effect profiles and should remain strictly short-term.",
@@ -4718,15 +4718,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مسن يصبح مشوشاً وهياجياً ليلاً بعد جراحة. على الممرضة:",
         options: [
           "Check oxygen, glucose, pain, bladder and medicines and treat the cause",
-          "Give a sedative immediately",
-          "Restrain him",
-          "Assume dementia"
+          "Give a sedative immediately during routine ward-based care",
+          "Restrain him instead of asking about the patient's experience",
+          "Assume dementia instead of reviewing the current care plan"
         ],
         optionsAr: [
           "فحص الأكسجين، الجلوكوز، الألم، المثانة والأدوية وعلاج السبب",
-          "إعطاء مهدئ فوراً",
-          "تقييده",
-          "افتراض أنه خرف"
+          "إعطاء مهدئ فوراً أثناء الرعاية الروتينية في الجناح",
+          "تقييده بدلاً من السؤال عن تجربة المريض",
+          "افتراض أنه خرف بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 0,
         explanation: "Postoperative delirium needs a cause found. Comprehensive clinical troubleshooting addresses pain, hypoxia, and retention before medication.",
@@ -4737,16 +4737,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with Parkinson's develops delirium. Which drug should be avoided?",
         questionAr: "مريض باركنسون يصاب بهذيان. أي دواء يجب تجنبه؟",
         options: [
-          "Paracetamol",
+          "Paracetamol as part of everyday clinical practice",
           "Antipsychotics such as haloperidol unless unavoidable",
-          "Oxygen",
-          "Fluids"
+          "Oxygen in response to the current presentation",
+          "Fluids when planning the next stage of care"
         ],
         optionsAr: [
-          "باراسيتامول",
+          "باراسيتامول كجزء من الممارسة السريرية اليومية",
           "مضادات الذهان مثل هالوبريدول ما لم يكن لا مفر منها",
-          "أكسجين",
-          "سوائل"
+          "أكسجين استجابة للحالة الحالية المعروضة",
+          "سوائل عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Severe sensitivity in parkinsonism. Dopamine blockade can severely worsen parkinsonism and trigger dangerous sensitivity reactions.",
@@ -4757,16 +4757,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which action best prevents delirium on an older people's ward?",
         questionAr: "أي إجراء يمنع الهذيان في قسم المسنين؟",
         options: [
-          "Nightly sedation",
-          "Keeping patients in bed",
+          "Nightly sedation as part of everyday clinical practice",
+          "Keeping patients in bed throughout the current treatment episode",
           "Orientation, sleep protection, hydration, early mobility and family involvement",
-          "Dim lights all day"
+          "Dim lights all day in response to the current presentation"
         ],
         optionsAr: [
-          "التهدئة الليلية",
-          "إبقاء المرضى في السرير",
+          "التهدئة الليلية كجزء من الممارسة السريرية اليومية",
+          "إبقاء المرضى في السرير طوال فترة العلاج الحالية",
           "التوجيه، حماية النوم، الترطيب، الحركة المبكرة ومشاركة الأسرة",
-          "إضاءة خافتة طوال اليوم"
+          "إضاءة خافتة طوال اليوم استجابة للحالة الحالية المعروضة"
         ],
         correctIndex: 2,
         explanation: "Multicomponent programmes work. Proactive multi-domain nursing interventions protect vulnerable cognition during acute admissions.",
@@ -4789,15 +4789,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مضادات الاكتئاب تستغرق عادة للفائدة الكاملة:",
         options: [
           "Two to four weeks",
-          "One hour",
-          "Six months",
-          "One year"
+          "One hour at review",
+          "Six months during care",
+          "One year in practice"
         ],
         optionsAr: [
           "أسبوعان إلى أربعة أسابيع",
-          "ساعة واحدة",
-          "ستة أشهر",
-          "سنة واحدة"
+          "ساعة واحدة عند المراجعة",
+          "ستة أشهر أثناء الرعاية",
+          "سنة واحدة في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Receptor adaptation takes weeks. Receptor adaptation requires consistent dosing over several weeks before mood lifts.",
@@ -4828,16 +4828,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Serotonin syndrome includes:",
         questionAr: "تشمل متلازمة السيروتونين:",
         options: [
-          "Bradycardia and sleep",
-          "Hair loss",
+          "Bradycardia and sleep in daily practice",
+          "Hair loss in this clinical context",
           "Agitation, clonus, hyperreflexia and fever",
-          "Weight gain only"
+          "Weight gain only during treatment"
         ],
         optionsAr: [
-          "بطء القلب والنوم",
-          "تساقط الشعر",
+          "بطء القلب والنوم في الممارسة اليومية",
+          "تساقط الشعر في هذا السياق السريري",
           "هياج، رعاش (clonus)، فرط منعكسات وحمى",
-          "زيادة الوزن فقط"
+          "زيادة الوزن فقط أثناء فترة العلاج"
         ],
         correctIndex: 2,
         explanation: "It is a medical emergency needing immediate action. Excessive central nervous system serotonergic activity triggers life-threatening neuromuscular instability.",
@@ -4848,15 +4848,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why is early treatment monitored closely?",
         questionAr: "لماذا تُراقب بداية العلاج عن قرب؟",
         options: [
-          "The drug stops working",
-          "Blood pressure always falls",
-          "It causes blindness",
+          "The drug stops working as a clinical feature",
+          "Blood pressure always falls in this clinical context",
+          "It causes blindness as part of everyday clinical practice",
           "Energy may improve before mood and raise suicide risk"
         ],
         optionsAr: [
-          "يتوقف الدواء عن العمل",
-          "ينخفض ضغط الدم دائماً",
-          "يسبب العمى",
+          "يتوقف الدواء عن العمل كسمة سريرية",
+          "ينخفض ضغط الدم دائماً في هذا السياق السريري",
+          "يسبب العمى كجزء من الممارسة السريرية اليومية",
           "قد تحسن الطاقة قبل المزاج وترفع خطر الانتحار"
         ],
         correctIndex: 3,
@@ -4870,14 +4870,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Sexual dysfunction",
           "Hair colour",
-          "Height",
-          "Shoe size"
+          "Height on the ward",
+          "Shoe size in practice"
         ],
         optionsAr: [
           "الضعف الجنسي",
           "لون الشعر",
-          "الطول",
-          "مقاس الحذاء"
+          "الطول في الجناح",
+          "مقاس الحذاء في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Patients rarely raise it themselves. Patients experience significant distress from sexual adverse effects but rarely disclose them unprompted.",
@@ -4888,16 +4888,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Hyponatraemia from SSRIs is most likely in:",
         questionAr: "نقص الصوديوم من مثبطات السيروتونين أكثر احتمالاً في:",
         options: [
-          "Teenagers after a year",
+          "Teenagers after a year in routine care",
           "Older adults in the first weeks",
-          "Athletes",
-          "Children under two"
+          "Athletes during the illness",
+          "Children under two at assessment"
         ],
         optionsAr: [
-          "المراهقون بعد عام",
+          "المراهقون بعد عام في الرعاية الروتينية",
           "البالغون الكبار في الأسابيع الأولى",
-          "الرياضيون",
-          "الأطفال دون سن الثانية"
+          "الرياضيون أثناء مسار المرض",
+          "الأطفال دون سن الثانية عند التقييم"
         ],
         correctIndex: 1,
         explanation: "Older age and low body weight raise the risk. Geriatric physiology and altered water homeostasis heighten vulnerability to dangerous electrolyte drops.",
@@ -4908,16 +4908,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which food interaction matters with MAOIs?",
         questionAr: "أي تفاعل غذائي مهم مع مثبطات الأوكسيداز؟",
         options: [
-          "White rice",
-          "Lettuce",
+          "White rice during the illness",
+          "Lettuce when planning the next stage of care",
           "Tyramine rich foods such as aged cheese",
-          "Water"
+          "Water during ordinary outpatient contact"
         ],
         optionsAr: [
-          "الأرز الأبيض",
-          "الخس",
+          "الأرز الأبيض أثناء مسار المرض",
+          "الخس عند التخطيط للمرحلة التالية من الرعاية",
           "الأطعمة الغنية بالتيراامين مثل الجبن المعتق",
-          "الماء"
+          "الماء أثناء التواصل العادي في العيادة الخارجية"
         ],
         correctIndex: 2,
         explanation: "Tyramine can cause hypertensive crisis. Unmetabolized tyramine triggers severe systemic vasoconstriction and life-threatening blood pressure spikes.",
@@ -4928,15 +4928,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Bupropion should be avoided in:",
         questionAr: "يُتجنب بوبروبيون في:",
         options: [
-          "Hypertension only",
-          "Asthma",
-          "Eczema",
+          "Hypertension only in practice",
+          "Asthma in this clinical context",
+          "Eczema as a clinical feature",
           "Eating disorders and seizure history"
         ],
         optionsAr: [
-          "ارتفاع ضغط الدم فقط",
-          "الربو",
-          "الأكزيما",
+          "ارتفاع ضغط الدم فقط في الممارسة",
+          "الربو في هذا السياق السريري",
+          "الأكزيما كسمة سريرية",
           "اضطرابات الأكل وتاريخ النوبات"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الإيقاف المفاجئ لمثبط السيروتونين يسبب:",
         options: [
           "Dizziness, flu-like symptoms and electric shock sensations",
-          "No symptoms",
-          "Improved mood",
-          "Hair growth"
+          "No symptoms when planning the next stage of care",
+          "Improved mood during the initial period of care",
+          "Hair growth in response to the current presentation"
         ],
         optionsAr: [
           "دوخة، أعراض تشبه الإنفلونزا وأحاسيس صدمة كهربائية",
-          "لا أعراض",
-          "تحسن المزاج",
-          "نمو الشعر"
+          "لا أعراض عند التخطيط للمرحلة التالية من الرعاية",
+          "تحسن المزاج أثناء الفترة الأولية من الرعاية",
+          "نمو الشعر استجابة للحالة الحالية المعروضة"
         ],
         correctIndex: 0,
         explanation: "A gradual taper prevents discontinuation symptoms. Abrupt cessation disrupts neurotransmitter balance, resulting in distressing physical and sensory reactions.",
@@ -4968,16 +4968,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on sertraline develops fever, tremor and muscle twitching after starting tramadol. The nurse should:",
         questionAr: "مريض على سيرترالين يظهر حمى ورجفاناً وارتعاش عضلي بعد بدء ترامادول. على الممرضة:",
         options: [
-          "Give another dose",
+          "Give another dose when planning the next stage of care",
           "Stop the serotonergic drugs, escalate urgently and monitor vitals",
-          "Ignore it",
-          "Give an NSAID only"
+          "Ignore it instead of asking about the patient's experience",
+          "Give an NSAID only without asking what matters to the patient"
         ],
         optionsAr: [
-          "إعطاء جرعة أخرى",
+          "إعطاء جرعة أخرى عند التخطيط للمرحلة التالية من الرعاية",
           "إيقاف الأدوية السيروتونينية، التصعيد العاجل ومراقبة العلامات الحيوية",
-          "تجاهله",
-          "إعطاء مضاد التهاب غير استيروئيدي فقط"
+          "تجاهله بدلاً من السؤال عن تجربة المريض",
+          "إعطاء مضاد التهاب غير استيروئيدي فقط دون السؤال عما يهم المريض"
         ],
         correctIndex: 1,
         explanation: "This is serotonin syndrome. Combining serotonergic agents rapidly accumulates excess neurotransmitter activity requiring urgent intervention.",
@@ -4988,16 +4988,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "An older patient on an SSRI becomes confused with a sodium of 126. The likely cause is:",
         questionAr: "مسن على مثبط سيروتونين يصبح مشوشاً وصوديومه 126. السبب المحتمل:",
         options: [
-          "Hyperglycaemia",
-          "Hypercalcaemia",
+          "Hyperglycaemia in this context",
+          "Hypercalcaemia in routine care",
           "SSRI induced hyponatraemia",
-          "Too much protein"
+          "Too much protein at review"
         ],
         optionsAr: [
-          "فرط سكر الدم",
-          "فرط كالسيوم الدم",
+          "فرط سكر الدم في هذا السياق السريري",
+          "فرط كالسيوم الدم في الرعاية الروتينية",
           "نقص الصوديوم الناجم عن مثبطات السيروتونين",
-          "الكثير من البروتين"
+          "الكثير من البروتين عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Low sodium causes confusion. Depleted serum sodium impairs cellular osmotic balance, directly producing acute neurological confusion.",
@@ -5008,15 +5008,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient feels much better after three weeks and wants to stop. The nurse should explain:",
         questionAr: "مريض يتحسن كثيراً بعد ثلاثة أسابيع ويريد التوقف. تشرح الممرضة:",
         options: [
-          "Stopping is safe now",
-          "The drug was unnecessary",
-          "Double the dose instead",
+          "Stopping is safe now to keep the conversation light",
+          "The drug was unnecessary on the ward",
+          "Double the dose instead during the session",
           "Continued treatment for months prevents relapse"
         ],
         optionsAr: [
-          "التوقف آمن الآن",
-          "الدواء لم يكن ضرورياً",
-          "مضاعفة الجرعة بدلاً من ذلك",
+          "التوقف آمن الآن لإبقاء المحادثة خفيفة",
+          "الدواء لم يكن ضرورياً في الجناح",
+          "مضاعفة الجرعة بدلاً من ذلك أثناء الجلسة",
           "العلاج المستمر لشهور يمنع الانتكاس"
         ],
         correctIndex: 3,
@@ -5039,16 +5039,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Antipsychotics mainly reduce:",
         questionAr: "تقلل مضادات الذهان أساساً:",
         options: [
-          "Negative symptoms",
+          "Negative symptoms at review",
           "Hallucinations and delusions",
-          "Memory loss",
-          "Personality traits"
+          "Memory loss on the ward",
+          "Personality traits at follow-up"
         ],
         optionsAr: [
-          "الأعراض السلبية",
+          "الأعراض السلبية عند المراجعة",
           "الهلاوس والأوهام",
-          "فقدان الذاكرة",
-          "سمات الشخصية"
+          "فقدان الذاكرة في الجناح",
+          "سمات الشخصية عند المتابعة"
         ],
         correctIndex: 1,
         explanation: "Positive symptoms respond best. Sedation or memory loss are side effects, not the core therapeutic targets.",
@@ -5059,16 +5059,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Acute dystonia presents as:",
         questionAr: "يظهر الخلل التوتر الحاد كـ:",
         options: [
-          "Weight gain",
-          "Rash",
+          "Weight gain in practice",
+          "Rash in the overall presentation",
           "Neck spasm or eye deviation",
-          "Hair loss"
+          "Hair loss at each contact"
         ],
         optionsAr: [
-          "زيادة الوزن",
-          "طفح جلدي",
+          "زيادة الوزن في الممارسة",
+          "طفح جلدي في الصورة العامة للحالة",
           "تشنج العنق أو انحراف العين",
-          "تساقط الشعر"
+          "تساقط الشعر في كل تواصل"
         ],
         correctIndex: 2,
         explanation: "It is an early extrapyramidal reaction. These muscle spasms respond rapidly to anticholinergics like benztropine.",
@@ -5079,15 +5079,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Akathisia is:",
         questionAr: "التململ هو:",
         options: [
-          "A tremor at rest",
-          "A facial rash",
-          "A sleep problem",
+          "A tremor at rest at review",
+          "A facial rash during care",
+          "A sleep problem on the ward",
           "An inability to sit still"
         ],
         optionsAr: [
-          "رعاش في الراحة",
-          "طفح وجهي",
-          "مشكلة في النوم",
+          "رعاش في الراحة عند المراجعة",
+          "طفح وجهي أثناء الرعاية",
+          "مشكلة في النوم في الجناح",
           "عدم القدرة على الجلوس بثبات"
         ],
         correctIndex: 3,
@@ -5100,15 +5100,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يشمل الخلل الحركي المتأخر:",
         options: [
           "Involuntary tongue, lip and jaw movements",
-          "Neck stiffness only",
-          "Weight loss",
-          "Blurred vision"
+          "Neck stiffness only in daily practice",
+          "Weight loss within the usual clinical picture",
+          "Blurred vision during the initial period of care"
         ],
         optionsAr: [
           "حركات لا إرادية في اللسان والشفاه والفك",
-          "تصلب العنق فقط",
-          "فقدان الوزن",
-          "تشوش الرؤية"
+          "تصلب العنق فقط في الممارسة اليومية",
+          "فقدان الوزن ضمن الصورة السريرية المعتادة",
+          "تشوش الرؤية أثناء الفترة الأولية من الرعاية"
         ],
         correctIndex: 0,
         explanation: "It can be irreversible, so early detection matters. The AIMS tool helps clinicians track involuntary movements before permanence.",
@@ -5119,16 +5119,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which monitoring is essential with clozapine?",
         questionAr: "أي مراقبة ضرورية مع كلوزابين؟",
         options: [
-          "Eye pressure",
+          "Eye pressure on the ward",
           "Regular full blood counts",
-          "Hearing tests",
-          "Bone density"
+          "Hearing tests at assessment",
+          "Bone density at review"
         ],
         optionsAr: [
-          "ضغط العين",
+          "ضغط العين في الجناح",
           "تعداد دم كامل منتظم",
-          "اختبارات السمع",
-          "كثافة العظام"
+          "اختبارات السمع عند التقييم",
+          "كثافة العظام عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "Agranulocytosis is the key risk. Neutropenia monitoring is mandatory to prevent life-threatening infections.",
@@ -5139,16 +5139,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which finding suggests hyperprolactinaemia?",
         questionAr: "أي موجودة توحي بفرط البرولاكتين؟",
         options: [
-          "Weight loss",
-          "Hypertension",
+          "Weight loss in this setting",
+          "Hypertension on the ward",
           "Galactorrhoea and amenorrhoea",
-          "Constipation"
+          "Constipation for the present"
         ],
         optionsAr: [
-          "فقدان الوزن",
-          "ارتفاع ضغط الدم",
+          "فقدان الوزن في هذا السياق",
+          "ارتفاع ضغط الدم في الجناح",
           "إبادة اللبن وانقطاع الطمث",
-          "إمساك"
+          "إمساك في الوقت الحالي"
         ],
         correctIndex: 2,
         explanation: "Prolactin rises with some agents. Elevated prolactin levels stem from dopamine blockade in the pituitary.",
@@ -5159,15 +5159,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Antipsychotics in older people with dementia:",
         questionAr: "مضادات الذهان في مسني الخرف:",
         options: [
-          "Are risk free",
-          "Improve cognition",
-          "Are first line long term",
+          "Are risk free during the initial period of care",
+          "Improve cognition during routine ward-based care",
+          "Are first line long term when planning the next stage of care",
           "Raise stroke and mortality risk so are used briefly"
         ],
         optionsAr: [
-          "خالية من المخاطر",
-          "تحسن الإدراك",
-          "خط أول طويل الأمد",
+          "خالية من المخاطر أثناء الفترة الأولية من الرعاية",
+          "تحسن الإدراك أثناء الرعاية الروتينية في الجناح",
+          "خط أول طويل الأمد عند التخطيط للمرحلة التالية من الرعاية",
           "تزيد خطر السكتة الدماغية والوفاة لذا تستخدم لفترة قصيرة"
         ],
         correctIndex: 3,
@@ -5180,15 +5180,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي سبب لإبلاغ فوري؟",
         options: [
           "Fever with muscle rigidity and confusion",
-          "Mild dry mouth",
-          "Sleepiness at night",
-          "Increased appetite"
+          "Mild dry mouth as a clinical feature",
+          "Sleepiness at night during the session",
+          "Increased appetite at assessment"
         ],
         optionsAr: [
           "حمى مع تصلب عضلات وتشوش",
-          "جفاف فم خفيف",
-          "نعاس ليلي",
-          "زيادة الشهية"
+          "جفاف فم خفيف كسمة سريرية",
+          "نعاس ليلي أثناء الجلسة",
+          "زيادة الشهية عند التقييم"
         ],
         correctIndex: 0,
         explanation: "This suggests neuroleptic malignant syndrome. Neuroleptic malignant syndrome requires immediate emergency medical escalation.",
@@ -5199,16 +5199,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Long acting injectable antipsychotics are useful when:",
         questionAr: "تفيد مضادات الذهان طويلة المفعول عندما:",
         options: [
-          "The patient refuses all treatment",
+          "The patient refuses all treatment during care",
           "Adherence to daily tablets is difficult",
-          "Symptoms are absent",
-          "The patient is pregnant"
+          "Symptoms are absent at each contact",
+          "The patient is pregnant in daily practice"
         ],
         optionsAr: [
-          "المريض يرفض كل العلاج",
+          "المريض يرفض كل العلاج أثناء الرعاية",
           "الالتزام بالأقراص اليومية صعب",
-          "الأعراض غائبة",
-          "المريض حامل"
+          "الأعراض غائبة في كل تواصل",
+          "المريض حامل في الممارسة اليومية"
         ],
         correctIndex: 1,
         explanation: "They remove the daily adherence burden. Depots provide steady blood levels and bypass daily pill fatigue entirely.",
@@ -5219,16 +5219,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient paces, cannot sit and says he feels he must keep moving after a dose increase. The nurse should:",
         questionAr: "مريض يمشي ولا يجلس ويقول إنه يجب أن يتحرك بعد زيادة الجرعة. على الممرضة:",
         options: [
-          "Increase the dose",
-          "Restrain him",
+          "Increase the dose as part of everyday clinical practice",
+          "Restrain him instead of reviewing risk, history and the patient's own concerns first",
           "Recognise akathisia, report it and discuss dose reduction or treatment",
-          "Document aggression"
+          "Document aggression as the main focus of care throughout the current treatment episode"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "تقييده",
+          "زيادة الجرعة كجزء من الممارسة السريرية اليومية",
+          "تقييده بدلاً من مراجعة الخطر والتاريخ ومخاوف المريض أولاً",
           "التعرف على التململ، الإبلاغ عنه ومناقشة تقليل الجرعة أو العلاج",
-          "توثيق العدوانية"
+          "توثيق العدوانية كمحور رئيسي للرعاية طوال فترة العلاج الحالية"
         ],
         correctIndex: 2,
         explanation: "Akathisia is a drug effect, not worsening illness. Increasing the antipsychotic would dangerously worsen this distressing side effect.",
@@ -5239,15 +5239,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on an antipsychotic has a rigid neck and cannot turn his eyes upward. The priority is:",
         questionAr: "مريض على مضاد ذهان لديه تصلب رقبة ولا يستطيع رفع عينيه. الأولوية:",
         options: [
-          "Give another antipsychotic",
-          "Ignore it",
-          "Reduce fluids",
+          "Give another antipsychotic to keep things calm for now",
+          "Ignore it instead of asking about the patient's experience",
+          "Reduce fluids as a substitute for therapeutic work",
           "Treat the acute dystonia with an anticholinergic and escalate"
         ],
         optionsAr: [
-          "إعطاء مضاد ذهان آخر",
-          "تجاهله",
-          "تقليل السوائل",
+          "إعطاء مضاد ذهان آخر للحفاظ على الهدوء حالياً",
+          "تجاهله بدلاً من السؤال عن تجربة المريض",
+          "تقليل السوائل كبديل عن العمل العلاجي",
           "علاج الخلل التوتر الحاد بمضاد كولين وتصعيد الحالة"
         ],
         correctIndex: 3,
@@ -5260,15 +5260,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض على مضادات ذهان يزيد 8 كغ في ثلاثة أشهر. على الممرضة:",
         options: [
           "Check glucose and lipids and discuss diet and activity",
-          "Ignore the weight",
-          "Stop the drug abruptly",
-          "Increase the dose"
+          "Ignore the weight instead of reviewing the current care plan",
+          "Stop the drug abruptly to keep things calm for now",
+          "Increase the dose during ordinary outpatient contact"
         ],
         optionsAr: [
           "فحص الجلوكوز والدهون ومناقشة النظام الغذائي والنشاط",
-          "تجاهل الوزن",
-          "إيقاف الدواء فجأة",
-          "زيادة الجرعة"
+          "تجاهل الوزن بدلاً من مراجعة خطة الرعاية الحالية",
+          "إيقاف الدواء فجأة للحفاظ على الهدوء حالياً",
+          "زيادة الجرعة أثناء التواصل العادي في العيادة الخارجية"
         ],
         correctIndex: 0,
         explanation: "Metabolic risk needs active management. Early intervention prevents long-term cardiovascular and diabetic complications.",
@@ -5310,15 +5310,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Lithium levels should be drawn:",
         questionAr: "يُفحص مستوى الليثيوم:",
         options: [
-          "One hour after a dose",
-          "Any time of day",
-          "After exercise",
+          "One hour after a dose in routine care",
+          "Any time of day of continuing symptoms",
+          "After exercise in this context",
           "Twelve hours after the last dose"
         ],
         optionsAr: [
-          "بعد ساعة من الجرعة",
-          "في أي وقت من اليوم",
-          "بعد التمرين",
+          "بعد ساعة من الجرعة في الرعاية الروتينية",
+          "في أي وقت من اليوم من الأعراض المستمرة",
+          "بعد التمرين في هذا السياق السريري",
           "بعد اثنتي عشرة ساعة من الجرعة الأخيرة"
         ],
         correctIndex: 3,
@@ -5331,15 +5331,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي علامة مبكرة لسمية الليثيوم؟",
         options: [
           "Coarse tremor and vomiting",
-          "Hair growth",
-          "Weight loss",
-          "Improved sleep"
+          "Hair growth during the session",
+          "Weight loss at review",
+          "Improved sleep on the ward"
         ],
         optionsAr: [
           "رعاش خشن وتقيؤ",
-          "نمو الشعر",
-          "فقدان الوزن",
-          "تحسن النوم"
+          "نمو الشعر أثناء الجلسة",
+          "فقدان الوزن عند المراجعة",
+          "تحسن النوم في الجناح"
         ],
         correctIndex: 0,
         explanation: "Early signs precede ataxia. Gastrointestinal upset and tremor typically appear before neurological deterioration sets in.",
@@ -5352,14 +5352,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "A beta blocker",
           "A thiazide diuretic",
-          "An antacid",
-          "Paracetamol"
+          "An antacid at review",
+          "Paracetamol on the ward"
         ],
         optionsAr: [
           "حابس بيتا",
           "مدر تيازيد",
-          "مضاد حموضة",
-          "باراسيتامول"
+          "مضاد حموضة عند المراجعة",
+          "باراسيتامول في الجناح"
         ],
         correctIndex: 1,
         explanation: "Thiazides reduce renal clearance. Thiazides reduce sodium levels and renal clearance, leading to dangerous accumulation of lithium.",
@@ -5370,16 +5370,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a late and dangerous sign of toxicity?",
         questionAr: "أي علامة متأخرة وخطيرة للسمية؟",
         options: [
-          "Dry mouth",
-          "Mild nausea",
+          "Dry mouth on the ward",
+          "Mild nausea at review",
           "Ataxia and confusion",
-          "Thirst"
+          "Thirst at assessment"
         ],
         optionsAr: [
-          "جفاف الفم",
-          "غثيان خفيف",
+          "جفاف الفم في الجناح",
+          "غثيان خفيف عند المراجعة",
           "رنح وتشوش",
-          "عطش"
+          "عطش عند التقييم"
         ],
         correctIndex: 2,
         explanation: "It indicates severe toxicity. Ataxia and altered mental status reflect profound central nervous system toxicity requiring immediate intervention.",
@@ -5390,15 +5390,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Valproate is avoided in women who may become pregnant because it:",
         questionAr: "يُتجنب الفالبروات في القابلين للحمل لأنه:",
         options: [
-          "Causes infertility",
-          "Raises lithium levels",
-          "Is ineffective",
+          "Causes infertility at review",
+          "Raises lithium levels on the ward",
+          "Is ineffective at follow-up",
           "Causes serious fetal harm"
         ],
         optionsAr: [
-          "يسبب العقم",
-          "يرفع مستوى الليثيوم",
-          "غير فعال",
+          "يسبب العقم عند المراجعة",
+          "يرفع مستوى الليثيوم في الجناح",
+          "غير فعال عند المتابعة",
           "يسبب ضرراً جينياً خطيراً للجنين"
         ],
         correctIndex: 3,
@@ -5411,15 +5411,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يُعاير اللاموتريجين ببطء لمنع:",
         options: [
           "Serious rash including Stevens-Johnson syndrome",
-          "Weight gain",
-          "Hypertension",
-          "Constipation"
+          "Weight gain during episodes of the disorder",
+          "Hypertension at the start of the treatment episode",
+          "Constipation in response to the current presentation"
         ],
         optionsAr: [
           "طفح خطير يشمل متلازمة ستيفنز جونسون",
-          "زيادة الوزن",
-          "ارتفاع ضغط الدم",
-          "إمساك"
+          "زيادة الوزن أثناء نوبات الاضطراب",
+          "ارتفاع ضغط الدم في بداية فترة العلاج",
+          "إمساك استجابة للحالة الحالية المعروضة"
         ],
         correctIndex: 0,
         explanation: "Rapid titration causes rash. Gradual dose escalation minimises the immunological response that triggers severe cutaneous reactions.",
@@ -5430,15 +5430,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which advice about fluids is correct on lithium?",
         questionAr: "أي نصيحة عن السوائل صحيحة مع الليثيوم؟",
         options: [
-          "Restrict fluids strictly",
+          "Restrict fluids strictly in this setting",
           "Keep intake steady and avoid dehydration",
-          "Drink only at night",
+          "Drink only at night for the present",
           "Double fluids on hot days without advice"
         ],
         optionsAr: [
-          "تقييد السوائل بصرامة",
+          "تقييد السوائل بصرامة في هذا السياق",
           "إبقاء المدخول ثابتاً وتجنب الجفاف",
-          "شرب الماء ليلاً فقط",
+          "شرب الماء ليلاً فقط في الوقت الحالي",
           "مضاعفة السوائل في الأيام الحارة دون استشارة"
         ],
         correctIndex: 1,
@@ -5450,16 +5450,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on lithium develops vomiting and diarrhoea. The nurse should:",
         questionAr: "مريض على ليثيوم يصاب بقيء وإسهال. على الممرضة:",
         options: [
-          "Continue the dose",
-          "Give an NSAID",
+          "Continue the dose to keep things calm for now",
+          "Give an NSAID as a first step",
           "Hold the dose, check the level and seek review",
-          "Restrict fluids"
+          "Restrict fluids in this clinical context"
         ],
         optionsAr: [
-          "مواصلة الجرعة",
-          "إعطاء مضاد التهاب غير استيروئيدي",
+          "مواصلة الجرعة للحفاظ على الهدوء حالياً",
+          "إعطاء مضاد التهاب غير استيروئيدي كخطوة أولى",
           "إيقاف الجرعة، فحص المستوى وطلب مراجعة",
-          "تقييد السوائل"
+          "تقييد السوائل في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Illness can cause rapid toxicity. Dehydration from gastrointestinal illness concentrates serum lithium, making urgent assessment essential.",
@@ -5470,15 +5470,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on lithium is ataxic and confused with a level of 2.4. The priority is:",
         questionAr: "مريض ليثيوم لديه رنح وتشوش ومستواه 2.4. الأولوية:",
         options: [
-          "Give the next dose",
-          "Discharge",
-          "Increase the dose",
+          "Give the next dose without documenting the reasons clearly",
+          "Discharge instead of asking about the patient's experience",
+          "Increase the dose as the main focus of care throughout the current treatment episode",
           "Withhold lithium, escalate urgently and support fluids and monitoring"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية",
-          "التخريج",
-          "زيادة الجرعة",
+          "إعطاء الجرعة التالية دون توثيق الأسباب بوضوح",
+          "التخريج بدلاً من السؤال عن تجربة المريض",
+          "زيادة الجرعة كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
           "حجب الليثيوم، التصعيد العاجل ودعم السوائل والمراقبة"
         ],
         correctIndex: 3,
@@ -5491,15 +5491,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "امرأة في سن الإنجاب على فالبروات تسأل عن الحمل. على الممرضة:",
         options: [
           "Explain the fetal risk and arrange specialist review of alternatives",
-          "Reassure her it is safe",
-          "Stop the drug without advice",
-          "Say nothing"
+          "Reassure her it is safe while postponing discussion of risk",
+          "Stop the drug without advice as the primary goal of treatment",
+          "Say nothing throughout the current treatment episode"
         ],
         optionsAr: [
           "شرح خطر الجنين وترتيب مراجعة متخصصة للبدائل",
-          "طمأنتها بأنه آمن",
-          "إيقاف الدواء دون استشارة",
-          "عدم قول شيء"
+          "طمأنتها بأنه آمن مع تأجيل مناقشة الخطر",
+          "إيقاف الدواء دون استشارة كهدف رئيسي للعلاج",
+          "عدم قول شيء طوال فترة العلاج الحالية"
         ],
         correctIndex: 0,
         explanation: "Teratogenic risk needs specialist planning. Early specialist consultation ensures safe medication transition before conception occurs.",
@@ -5510,16 +5510,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on lamotrigine develops a spreading rash and fever. The nurse should:",
         questionAr: "مريض على لاموتريجين يظهر طفحاً منتشراً وحمى. على الممرضة:",
         options: [
-          "Apply cream and continue",
+          "Apply cream and continue during the session",
           "Stop the drug and escalate immediately",
-          "Double the dose",
-          "Ignore it"
+          "Double the dose in this setting",
+          "Ignore it to avoid upsetting the patient"
         ],
         optionsAr: [
-          "وضع مرهم والمتابعة",
+          "وضع مرهم والمتابعة أثناء الجلسة",
           "إيقاف الدواء والتصعيد فوراً",
-          "مضاعفة الجرعة",
-          "تجاهله"
+          "مضاعفة الجرعة في هذا السياق",
+          "تجاهله لتجنب مضايقة المريض"
         ],
         correctIndex: 1,
         explanation: "This may be Stevens-Johnson syndrome. Fever and spreading rash are dermatological emergencies pointing towards life-threatening reactions.",
@@ -5543,13 +5543,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Dopamine release",
           "Serotonin reuptake",
-          "Sodium channels",
+          "Sodium channels on the ward",
           "GABA at its receptor"
         ],
         optionsAr: [
           "إطلاق الدوبامين",
           "إعادة امتصاص السيروتونين",
-          "قنوات الصوديوم",
+          "قنوات الصوديوم في الجناح",
           "GABA في مستقبلاته"
         ],
         correctIndex: 3,
@@ -5621,15 +5621,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Buspirone differs from benzodiazepines because it:",
         questionAr: "يختلف بوسبيرون عن البنزوديازيبينات لأنه:",
         options: [
-          "Works within minutes",
-          "Is sedating",
-          "Is used as needed",
+          "Works within minutes for the present",
+          "Is sedating during the initial period of care",
+          "Is used as needed at assessment",
           "Causes no dependence and takes weeks"
         ],
         optionsAr: [
-          "يعمل خلال دقائق",
-          "مُهدئ",
-          "يُستخدم عند الحاجة",
+          "يعمل خلال دقائق في الوقت الحالي",
+          "مُهدئ أثناء الفترة الأولية من الرعاية",
+          "يُستخدم عند الحاجة عند التقييم",
           "لا يسبب اعتماداً ويستغرق أسابيع"
         ],
         correctIndex: 3,
@@ -5642,15 +5642,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي خط أول لاضطراب القلق المعمم؟",
         options: [
           "SSRIs with psychological therapy",
-          "Long term diazepam",
-          "Antihistamines",
-          "Antipsychotics"
+          "Long term diazepam at assessment",
+          "Antihistamines on the ward",
+          "Antipsychotics at each contact"
         ],
         optionsAr: [
           "SSRIs مع العلاج النفسي",
-          "ديازيبام طويل الأمد",
-          "مضادات الهيستامين",
-          "مضادات الذهان"
+          "ديازيبام طويل الأمد عند التقييم",
+          "مضادات الهيستامين في الجناح",
+          "مضادات الذهان في كل تواصل"
         ],
         correctIndex: 0,
         explanation: "They treat the underlying disorder. SSRIs and therapy treat the underlying disorder rather than only masking symptoms.",
@@ -5661,16 +5661,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Older adults on benzodiazepines are at particular risk of:",
         questionAr: "المسنون على البنزوديازيبينات معرضون خاصة لـ:",
         options: [
-          "Hair loss",
+          "Hair loss at review",
           "Falls and fractures",
-          "Weight loss",
-          "Hearing loss"
+          "Weight loss at follow-up",
+          "Hearing loss in practice"
         ],
         optionsAr: [
-          "تساقط الشعر",
+          "تساقط الشعر عند المراجعة",
           "سقوط وكسور",
-          "فقدان الوزن",
-          "فقدان السمع"
+          "فقدان الوزن عند المتابعة",
+          "فقدان السمع في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Sedation and ataxia cause falls. Sedation and unsteadiness make falls and fractures much more likely in older adults.",
@@ -5681,16 +5681,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which teaching is correct?",
         questionAr: "أي تعليم صحيح؟",
         options: [
-          "Alcohol is safe in small amounts",
-          "Stop the drug as soon as you feel better",
+          "Alcohol is safe in small amounts as part of the history",
+          "Stop the drug as soon as you feel better to keep things calm for now",
           "Avoid alcohol and driving, especially with long acting agents",
-          "Double the dose if anxious"
+          "Double the dose if anxious to settle the situation quickly"
         ],
         optionsAr: [
-          "الكحول آمن بكميات صغيرة",
-          "أوقف الدواء حالما تشعر بتحسن",
+          "الكحول آمن بكميات صغيرة كجزء من التاريخ المرضي",
+          "أوقف الدواء حالما تشعر بتحسن للحفاظ على الهدوء حالياً",
           "تجنب الكحول والقيادة، خاصة مع العوامل طويلة المفعول",
-          "ضاعف الجرعة إن شعرت بالقلق"
+          "ضاعف الجرعة إن شعرت بالقلق لتهدئة الموقف بسرعة"
         ],
         correctIndex: 2,
         explanation: "Sedation impairs driving. Alcohol potentiates CNS depression, increasing accident risk.",
@@ -5701,15 +5701,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Z-drugs for insomnia are appropriate:",
         questionAr: "أدوية Z للأرق مناسبة:",
         options: [
-          "For years",
-          "For children first line",
-          "For daytime anxiety",
+          "For years when planning the next stage of care",
+          "For children first line in routine care",
+          "For daytime anxiety as part of the history",
           "Short term only, with dependence and fall risk"
         ],
         optionsAr: [
-          "لسنوات",
-          "للأطفال كخط أول",
-          "لقلق النهار",
+          "لسنوات عند التخطيط للمرحلة التالية من الرعاية",
+          "للأطفال كخط أول في الرعاية الروتينية",
+          "لقلق النهار كجزء من التاريخ المرضي",
           "على المدى القصير فقط، مع خطر الاعتماد والسقوط"
         ],
         correctIndex: 3,
@@ -5722,15 +5722,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض يطلب حقنة للقلق ويمشي ويتعرق. على الممرضة:",
         options: [
           "Assess for pain, withdrawal and physical causes before sedating",
-          "Give the injection immediately",
-          "Refuse and walk away",
-          "Restrain him"
+          "Give the injection immediately to keep things calm for now",
+          "Refuse and walk away when planning the next stage of care",
+          "Restrain him instead of reviewing risk, history and the patient's own concerns first"
         ],
         optionsAr: [
           "تقييم الألم، الانسحاب والأسباب الفيزيائية قبل التخدير",
-          "إعطاء الحقنة فوراً",
-          "الرفض والمغادرة",
-          "تقييده"
+          "إعطاء الحقنة فوراً للحفاظ على الهدوء حالياً",
+          "الرفض والمغادرة عند التخطيط للمرحلة التالية من الرعاية",
+          "تقييده بدلاً من مراجعة الخطر والتاريخ ومخاوف المريض أولاً"
         ],
         correctIndex: 0,
         explanation: "Assess the cause of distress before giving a sedative. Injection demands may mask medical emergencies.",
@@ -5741,16 +5741,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on long term diazepam stops it suddenly and has a seizure. The nurse should:",
         questionAr: "مريض على ديازيبام طويل الأمد يوقفه فجأة ويحدث اختلاج. على الممرضة:",
         options: [
-          "Restart the full dose forever",
+          "Restart the full dose forever in this setting",
           "Treat the seizure and restart a supervised taper",
-          "Give nothing",
-          "Discharge"
+          "Give nothing instead of involving family or carers",
+          "Discharge to reduce tension in the moment"
         ],
         optionsAr: [
-          "إعادة البدء بالجرعة الكاملة للأبد",
+          "إعادة البدء بالجرعة الكاملة للأبد في هذا السياق",
           "علاج الاختلاج وإعادة البدء بتخريج تدريجي مُراقب",
-          "عدم إعطاء شيء",
-          "التخريج"
+          "عدم إعطاء شيء بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "التخريج لتقليل التوتر في اللحظة"
         ],
         correctIndex: 1,
         explanation: "Withdrawal seizures need controlled taper. Abrupt cessation risks life-threatening seizures.",
@@ -5761,16 +5761,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on lorazepam is drowsy with a respiratory rate of 8. The nurse should:",
         questionAr: "مريض على لورازيبام نعسان ومعدل تنفسه 8. على الممرضة:",
         options: [
-          "Give the next dose",
-          "Ambulate him",
+          "Give the next dose instead of reviewing the current care plan",
+          "Ambulate him during ordinary outpatient contact",
           "Stop further doses, support airway and breathing and escalate",
-          "Document only"
+          "Document only instead of involving family or carers"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية",
-          "إمشاؤه",
+          "إعطاء الجرعة التالية بدلاً من مراجعة خطة الرعاية الحالية",
+          "إمشاؤه أثناء التواصل العادي في العيادة الخارجية",
           "إيقاف الجرعات الإضافية، دعم المجرى الهوائي والتنفس والتصعيد",
-          "التوثيق فقط"
+          "التوثيق فقط بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 2,
         explanation: "This is respiratory depression needing immediate support. Lorazepam overdose risks respiratory arrest.",
@@ -5794,14 +5794,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "20 to 60 seconds",
           "10 minutes",
-          "1 second",
-          "5 minutes"
+          "1 second in total",
+          "5 minutes of treatment"
         ],
         optionsAr: [
           "20 إلى 60 ثانية",
           "10 دقائق",
-          "ثانية واحدة",
-          "5 دقائق"
+          "ثانية واحدة إجمالاً",
+          "5 دقائق من العلاج"
         ],
         correctIndex: 0,
         explanation: "The seizure is brief and monitored. A prolonged seizure needs urgent treatment and airway support.",
@@ -5812,16 +5812,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "ECT is given under:",
         questionAr: "يُعطى العلاج الكهربائي تحت:",
         options: [
-          "No anaesthesia",
+          "No anaesthesia as a clinical feature",
           "General anaesthesia with muscle relaxation",
-          "Local anaesthetic only",
-          "Heavy sedation only"
+          "Local anaesthetic only at each contact",
+          "Heavy sedation only on the ward"
         ],
         optionsAr: [
-          "بدون تخدير",
+          "بدون تخدير كسمة سريرية",
           "تخدير عام مع إرخاء عضلي",
-          "مخدر موضعي فقط",
-          "تخدير ثقيل فقط"
+          "مخدر موضعي فقط في كل تواصل",
+          "تخدير ثقيل فقط في الجناح"
         ],
         correctIndex: 1,
         explanation: "Anaesthesia prevents injury and distress. Without it, muscle contractions could cause fractures.",
@@ -5832,16 +5832,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A typical course of ECT is:",
         questionAr: "المسار المعتاد للعلاج الكهربائي:",
         options: [
-          "One session",
-          "Fifty sessions",
+          "One session in this disorder",
+          "Fifty sessions in total",
           "Six to twelve sessions",
-          "Daily for a year"
+          "Daily for a year at review"
         ],
         optionsAr: [
-          "جلسة واحدة",
-          "خمسون جلسة",
+          "جلسة واحدة في هذا الاضطراب",
+          "خمسون جلسة إجمالاً",
           "ست إلى اثنتي عشرة جلسة",
-          "يومياً لمدة عام"
+          "يومياً لمدة عام عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Courses are usually 6 to 12. Fewer may be insufficient; more risk cumulative side effects.",
@@ -5853,14 +5853,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي دواء قد يُحجب قبل الجلسة لأنه يرفع عتبة الاختلاج؟",
         options: [
           "Paracetamol",
-          "Insulin",
-          "Antibiotics",
+          "Insulin in practice",
+          "Antibiotics on the ward",
           "Benzodiazepines"
         ],
         optionsAr: [
           "الباراسيتامول",
-          "الأنسولين",
-          "المضادات الحيوية",
+          "الأنسولين في الممارسة",
+          "المضادات الحيوية في الجناح",
           "البنزوديازيبينات"
         ],
         correctIndex: 3,
@@ -5874,14 +5874,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "On the side with airway monitoring",
           "Flat on the back unsupported",
-          "Sitting upright immediately",
-          "Prone"
+          "Sitting upright immediately at review",
+          "Prone as part of the history"
         ],
         optionsAr: [
           "على الجانب مع مراقبة المجرى الهوائي",
           "مستلقياً على الظهر بدون دعم",
-          "جالساً بشكل مستقيم فوراً",
-          "على البطن"
+          "جالساً بشكل مستقيم فوراً عند المراجعة",
+          "على البطن كجزء من التاريخ المرضي"
         ],
         correctIndex: 0,
         explanation: "Recovery position protects the airway. Supine position risks aspiration during recovery.",
@@ -5892,16 +5892,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which side effect is common during a course?",
         questionAr: "أي أثر جانبي شائع أثناء المسار؟",
         options: [
-          "Permanent blindness",
+          "Permanent blindness during care",
           "Short term memory difficulty",
-          "Hair loss",
-          "Kidney failure"
+          "Hair loss at each contact",
+          "Kidney failure in practice"
         ],
         optionsAr: [
-          "عمى دائم",
+          "عمى دائم أثناء الرعاية",
           "صعوبة الذاكرة قصيرة المدى",
-          "تساقط الشعر",
-          "فشل كلوي"
+          "تساقط الشعر في كل تواصل",
+          "فشل كلوي في الممارسة"
         ],
         correctIndex: 1,
         explanation: "It usually improves over weeks. Permanent effects are rare and not typical of standard ECT.",
@@ -5912,16 +5912,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is an indication for ECT?",
         questionAr: "أي مما يلي استطباب للعلاج الكهربائي؟",
         options: [
-          "Mild anxiety",
-          "Personality disorder alone",
+          "Mild anxiety as a possible explanation",
+          "Personality disorder alone at each contact",
           "Severe psychotic depression with refusal to eat",
-          "Insomnia only"
+          "Insomnia only in the assessment of this patient"
         ],
         optionsAr: [
-          "قلق خفيف",
-          "اضطراب الشخصية بمفرده",
+          "قلق خفيف كتفسير محتمل",
+          "اضطراب الشخصية بمفرده في كل تواصل",
           "اكتئاب ذهاني حديد مع رفض الأكل",
-          "الأرق فقط"
+          "الأرق فقط في تقييم هذا المريض"
         ],
         correctIndex: 2,
         explanation: "Life threatening depression is an indication. ECT is effective for severe cases, while mild anxiety lacks evidence for ECT use.",
@@ -5932,15 +5932,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A capable patient refuses ECT. The nurse should:",
         questionAr: "مريض كفء يرفض العلاج الكهربائي. على الممرضة:",
         options: [
-          "Proceed anyway",
-          "Ask the family to consent",
-          "Sedate him",
+          "Proceed anyway as a possible explanation",
+          "Ask the family to consent to avoid upsetting the patient",
+          "Sedate him to reassure the patient quickly",
           "Respect the refusal and discuss alternatives"
         ],
         optionsAr: [
-          "المتابعة على أي حال",
-          "طلب موافقة الأسرة",
-          "تخديره",
+          "المتابعة على أي حال كتفسير محتمل",
+          "طلب موافقة الأسرة لتجنب مضايقة المريض",
+          "تخديره لطمأنة المريض بسرعة",
           "احترام الرفض ومناقشة البدائل"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "كيف يُراقب الاختلاج أثناء الجلسة؟",
         options: [
           "By EEG and an isolated limb cuff",
-          "By asking the patient",
-          "By pupil size only",
-          "It is not monitored"
+          "By asking the patient for the present",
+          "By pupil size only on the ward",
+          "It is not monitored at assessment"
         ],
         optionsAr: [
           "بواسطة EEG وكفة طرف معزولة",
-          "بسؤال المريض",
-          "بحجم بؤقة العين فقط",
-          "لا يتم مراقبته"
+          "بسؤال المريض في الوقت الحالي",
+          "بحجم بؤقة العين فقط في الجناح",
+          "لا يتم مراقبته عند التقييم"
         ],
         correctIndex: 0,
         explanation: "EEG confirms seizure duration. Clinical observation alone is insufficient for precise monitoring.",
@@ -5972,16 +5972,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Immediately after ECT a patient is confused and tries to climb off the trolley. The nurse should:",
         questionAr: "بعد الجلسة فوراً مريض مشوش يحاول النزول. على الممرضة:",
         options: [
-          "Restrain all limbs",
+          "Restrain all limbs to keep the session brief and simple",
           "Stay with him, orient him, lower the bed and use gentle re-direction",
-          "Leave him",
-          "Give another anaesthetic"
+          "Leave him instead of asking about the patient's experience",
+          "Give another anaesthetic instead of involving family or carers"
         ],
         optionsAr: [
-          "تقييد جميع الأطراف",
+          "تقييد جميع الأطراف لإبقاء الجلسة قصيرة وبسيطة",
           "البقاء معه، توجيهه، خفض السرير واستخدام إعادة توجيه لطيفة",
-          "تركه",
-          "إعطاء مخدر آخر"
+          "تركه بدلاً من السؤال عن تجربة المريض",
+          "إعطاء مخدر آخر بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 1,
         explanation: "Confusion is brief; safety and orientation help. Restraint risks injury and increases agitation.",
@@ -5992,16 +5992,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient worries that ECT will damage his brain. The best response is:",
         questionAr: "مريض يخشى أن يتلف العلاج دماغه. أفضل رد:",
         options: [
-          "Agree it causes damage",
-          "Change the subject",
+          "Agree it causes damage to prevent the patient becoming upset",
+          "Change the subject instead of asking about the patient's experience",
           "Explain that modern ECT is safe and effective and invite questions",
-          "Say it is a punishment"
+          "Say it is a punishment to avoid distressing the patient"
         ],
         optionsAr: [
-          "الموافقة على أنه يسبب ضرراً",
-          "تغيير الموضوع",
+          "الموافقة على أنه يسبب ضرراً لمنع انزعاج المريض",
+          "تغيير الموضوع بدلاً من السؤال عن تجربة المريض",
           "شرح أن العلاج الحديث آمن وفعال ودعوة الأسئلة",
-          "القول بأنه عقاب"
+          "القول بأنه عقاب لتجنب إزعاج المريض"
         ],
         correctIndex: 2,
         explanation: "Honest information addresses stigma. Misinformation fuels fear and hinders informed decision-making.",
@@ -6012,15 +6012,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why is maintenance treatment needed after a successful ECT course?",
         questionAr: "لماذا يلزم علاج الصيانة بعد مسار ناجح؟",
         options: [
-          "ECT stops working",
-          "Memory requires it",
-          "It is legally required",
+          "ECT stops working as a possible explanation",
+          "Memory requires it as a clinical feature",
+          "It is legally required for the present",
           "Relapse is likely without medication and follow up"
         ],
         optionsAr: [
-          "يتوقف العلاج عن العمل",
-          "الذاكرة تتطلبه",
-          "مطلوب قانونياً",
+          "يتوقف العلاج عن العمل كتفسير محتمل",
+          "الذاكرة تتطلبه كسمة سريرية",
+          "مطلوب قانونياً في الوقت الحالي",
           "الانتكاس محتمل بدون أدوية ومتابعة"
         ],
         correctIndex: 3,
@@ -6043,16 +6043,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "CBT holds that distress is maintained by:",
         questionAr: "يرى العلاج المعرفي أن الضيق تستمره:",
         options: [
-          "Genetics only",
+          "Genetics only throughout ongoing community support",
           "The meaning given to events and the behaviour that follows",
-          "Bad luck",
-          "Other people's actions alone"
+          "Bad luck in response to the current presentation",
+          "Other people's actions alone as part of the standard ward routine"
         ],
         optionsAr: [
-          "الوراثة فقط",
+          "الوراثة فقط طوال الدعم المجتمعي المستمر",
           "المعنى المعطى للأحداث والسلوكيات التي تليها",
-          "الحظ السيء",
-          "أفعال الآخرين وحدها"
+          "الحظ السيء استجابة للحالة الحالية المعروضة",
+          "أفعال الآخرين وحدها كجزء من روتين الجناح المعتاد"
         ],
         correctIndex: 1,
         explanation: "Interpretation and behaviour keep it going. CBT targets these to break the cycle of distress.",
@@ -6063,14 +6063,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A typical course of CBT is:",
         questionAr: "المسار المعتاد للعلاج المعرفي:",
         options: [
-          "2 sessions",
-          "5 years",
+          "2 sessions in total",
+          "5 years in practice",
           "12 to 20 sessions",
           "Unlimited"
         ],
         optionsAr: [
-          "جلستان",
-          "5 سنوات",
+          "جلستان إجمالاً",
+          "5 سنوات في الممارسة",
           "12 إلى 20 جلسة",
           "غير محدود"
         ],
@@ -6083,15 +6083,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The goal of CBT is:",
         questionAr: "هدف العلاج المعرفي:",
         options: [
-          "Constant happiness",
-          "Removing all emotion",
-          "Avoiding problems",
+          "Constant happiness in this clinical context",
+          "Removing all emotion as a first step",
+          "Avoiding problems in daily practice",
           "More accurate thinking, not positive thinking"
         ],
         optionsAr: [
-          "سعادة مستمرة",
-          "إزالة كل المشاعر",
-          "تجنب المشكلات",
+          "سعادة مستمرة في هذا السياق السريري",
+          "إزالة كل المشاعر كخطوة أولى",
+          "تجنب المشكلات في الممارسة اليومية",
           "تفكير أكثر دقة وليس تفكيراً إيجابياً"
         ],
         correctIndex: 3,
@@ -6123,16 +6123,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Behavioural activation works by:",
         questionAr: "يعمل التنشيط السلوكي بـ:",
         options: [
-          "Resting until motivation returns",
+          "Resting until motivation returns as a first step",
           "Scheduling small valued activities to break withdrawal",
-          "Avoiding all activity",
-          "Increasing caffeine"
+          "Avoiding all activity as the central element of care",
+          "Increasing caffeine to avoid upsetting the patient"
         ],
         optionsAr: [
-          "الراحة حتى تعود الدافعية",
+          "الراحة حتى تعود الدافعية كخطوة أولى",
           "جدولة أنشطة صغيرة ذات قيمة لكسر الانسحاب",
-          "تجنب كل النشاط",
-          "زيادة الكافيين"
+          "تجنب كل النشاط كعنصر مركزي في الرعاية",
+          "زيادة الكافيين لتجنب مضايقة المريض"
         ],
         correctIndex: 1,
         explanation: "Action comes before motivation. Small activities rebuild routine and provide a sense of accomplishment.",
@@ -6143,16 +6143,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Graded exposure requires the person to:",
         questionAr: "يتطلب التعرض المتدرج من الشخص:",
         options: [
-          "Leave at the first sign of fear",
-          "Avoid the situation entirely",
+          "Leave at the first sign of fear during treatment",
+          "Avoid the situation entirely in this setting",
           "Stay in the feared situation until anxiety falls",
-          "Use alcohol to cope"
+          "Use alcohol to cope to avoid distressing the patient"
         ],
         optionsAr: [
-          "المغادرة عند أول علامة خوف",
-          "تجنب الموقف بالكامل",
+          "المغادرة عند أول علامة خوف أثناء فترة العلاج",
+          "تجنب الموقف بالكامل في هذا السياق",
           "البقاء في الموقف المخيف حتى ينخفض القلق",
-          "استخدام الكحول للتكيف"
+          "استخدام الكحول للتكيف لتجنب إزعاج المريض"
         ],
         correctIndex: 2,
         explanation: "Staying allows fear to extinguish. Avoidance reinforces anxiety, while exposure promotes habituation.",
@@ -6163,15 +6163,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which question fits the CBT style?",
         questionAr: "أي سؤال يناسب أسلوب العلاج المعرفي؟",
         options: [
-          "You are worrying about nothing",
-          "Just think positive",
-          "Do not talk about it",
+          "You are worrying about nothing at review",
+          "Just think positive during episodes of the disorder",
+          "Do not talk about it in the course of regular follow-up",
           "What is the evidence for and against that thought?"
         ],
         optionsAr: [
-          "أنت تقلق بشأن لا شيء",
-          "فقط فكر بإيجابية",
-          "لا تتحدث عن ذلك",
+          "أنت تقلق بشأن لا شيء عند المراجعة",
+          "فقط فكر بإيجابية أثناء نوبات الاضطراب",
+          "لا تتحدث عن ذلك في سياق المتابعة المنتظمة",
           "ما الدليل المؤيد والمعارض لذلك الفكرة؟"
         ],
         correctIndex: 3,
@@ -6184,15 +6184,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يُستخدم منع الاستجابة في:",
         options: [
           "Rituals such as checking and handwashing",
-          "Insomnia only",
-          "Psychosis only",
-          "Pain"
+          "Insomnia only during the session",
+          "Psychosis only as part of the history",
+          "Pain during the course of the illness"
         ],
         optionsAr: [
           "الطقوس مثل الفحص وغسل اليدين",
-          "الأرق فقط",
-          "الذهان فقط",
-          "الألم"
+          "الأرق فقط أثناء الجلسة",
+          "الذهان فقط كجزء من التاريخ المرضي",
+          "الألم أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "It targets compulsive behaviour. Response prevention breaks the ritual-anxiety cycle, unlike options focusing on unrelated conditions.",
@@ -6203,16 +6203,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which factor limits CBT's effectiveness?",
         questionAr: "أي عامل يحد من فعالية العلاج المعرفي؟",
         options: [
-          "Mild anxiety",
+          "Mild anxiety when planning the next stage of care",
           "Severe cognitive impairment or inability to engage",
-          "Good motivation",
-          "Stable housing"
+          "Good motivation within mental health practice",
+          "Stable housing during the initial period of care"
         ],
         optionsAr: [
-          "القلق الخفيف",
+          "القلق الخفيف عند التخطيط للمرحلة التالية من الرعاية",
           "الضعف المعرفي الشديد أو عدم القدرة على المشاركة",
-          "الدافعية الجيدة",
-          "السكن المستقر"
+          "الدافعية الجيدة ضمن ممارسة الصحة النفسية",
+          "السكن المستقر أثناء الفترة الأولية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Engagement and cognition are needed. Severe impairment hinders therapy; practical barriers also need addressing.",
@@ -6223,16 +6223,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient asks the nurse to confirm repeatedly that his test results are normal. The nurse should:",
         questionAr: "مريض يطلب من الممرضة تأكيداً متكرراً أن نتائجه طبيعية. على الممرضة:",
         options: [
-          "Reassure him each time",
-          "Refuse to speak",
+          "Reassure him each time as the main focus of care throughout the current treatment episode",
+          "Refuse to speak before agreeing goals, reviewing risk or involving family and the wider team",
           "Give the information once, explain why repeated reassurance maintains anxiety, and agree a plan",
-          "Tell him to stop worrying"
+          "Tell him to stop worrying instead of reviewing risk, history and the patient's own concerns first"
         ],
         optionsAr: [
-          "طمأنته في كل مرة",
-          "الرفض التحدث",
+          "طمأنته في كل مرة كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "الرفض التحدث قبل الاتفاق على الأهداف أو مراجعة الخطر أو إشراك الأسرة والفريق",
           "تقديم المعلومات مرة واحدة، وشرح سبب استمرار التأكيد المتكرر للقلق، والاتفاق على خطة",
-          "إخباره بالتوقف عن القلق"
+          "إخباره بالتوقف عن القلق بدلاً من مراجعة الخطر والتاريخ ومخاوف المريض أولاً"
         ],
         correctIndex: 2,
         explanation: "Reassurance seeking feeds anxiety. Providing information once and redirecting reduces dependence, while repeated reassurance reinforces worry.",
@@ -6243,15 +6243,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with depression says he will start exercising when he feels better. The nurse should:",
         questionAr: "مريض اكتئاب يقول إنه سيبدأ الرياضة حين يتحسن. على الممرضة:",
         options: [
-          "Agree and wait",
-          "Insist on a full programme",
-          "Tell him he is lazy",
+          "Agree and wait instead of asking about the patient's experience",
+          "Insist on a full programme during ordinary outpatient contact",
+          "Tell him he is lazy during regular contact with services",
           "Explain that action comes first and agree one small activity now"
         ],
         optionsAr: [
-          "الموافقة والانتظار",
-          "الإصرار على برنامج كامل",
-          "إخباره بأنه كسول",
+          "الموافقة والانتظار بدلاً من السؤال عن تجربة المريض",
+          "الإصرار على برنامج كامل أثناء التواصل العادي في العيادة الخارجية",
+          "إخباره بأنه كسول أثناء التواصل المنتظم مع الخدمات",
           "شرح أن الفعل يأتي أولاً والاتفاق على نشاط صغير واحد الآن"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "ما دور الممرضة في العلاج المعرفي بالقسم؟",
         options: [
           "Reinforce skills and plan, refer for formal therapy",
-          "Conduct full therapy without training",
-          "Prescribe medication",
-          "Ignore the plan"
+          "Conduct full therapy without training in daily practice",
+          "Prescribe medication during treatment",
+          "Ignore the plan as part of everyday clinical practice"
         ],
         optionsAr: [
           "تعزيز المهارات والخطة، والإحالة للعلاج الرسمي",
-          "إجراء العلاج الكامل دون تدريب",
-          "وصف الأدوية",
-          "تجاهل الخطة"
+          "إجراء العلاج الكامل دون تدريب في الممارسة اليومية",
+          "وصف الأدوية أثناء فترة العلاج",
+          "تجاهل الخطة كجزء من الممارسة السريرية اليومية"
         ],
         correctIndex: 0,
         explanation: "Reinforcement supports the therapist's work. Without specific training, nurses reinforce skills rather than deliver full therapy, avoiding role overreach.",
@@ -6295,15 +6295,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تبدأ الرعاية الواعية للصدمة بـ:",
         options: [
           "Detailed trauma disclosure",
-          "Immediate diagnosis",
+          "Immediate diagnosis in practice",
           "Safety, trustworthiness and choice",
-          "Behaviour control"
+          "Behaviour control in this disorder"
         ],
         optionsAr: [
           "الإفصاح المفصل عن الصدمة",
-          "التشخيص الفوري",
+          "التشخيص الفوري في الممارسة",
           "السلامة، والجدارة بالثقة، والاختيار",
-          "التحكم في السلوك"
+          "التحكم في السلوك في هذا الاضطراب"
         ],
         correctIndex: 2,
         explanation: "Safety, trust and choice come before everything else. Establishing safety first allows for healing and engagement.",
@@ -6314,15 +6314,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Before touching a patient the nurse should:",
         questionAr: "قبل لمس المريض على الممرضة:",
         options: [
-          "Proceed quickly",
-          "Ask a colleague",
-          "Say nothing",
+          "Proceed quickly on the ward",
+          "Ask a colleague at follow-up",
+          "Say nothing during care",
           "Explain and ask permission"
         ],
         optionsAr: [
-          "المتابعة بسرعة",
-          "سؤال زميل",
-          "عدم قول شيء",
+          "المتابعة بسرعة في الجناح",
+          "سؤال زميل عند المتابعة",
+          "عدم قول شيء أثناء الرعاية",
           "الشرح والاستئذان"
         ],
         correctIndex: 3,
@@ -6336,14 +6336,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Dissociation",
           "Hypertension",
-          "Infection",
-          "Constipation"
+          "Infection at review",
+          "Constipation on the ward"
         ],
         optionsAr: [
           "الانفصال الإدراكي",
           "ارتفاع ضغط الدم",
-          "العدوى",
-          "الإمساك"
+          "العدوى عند المراجعة",
+          "الإمساك في الجناح"
         ],
         correctIndex: 0,
         explanation: "They return attention to the present. Grounding interrupts dissociative states by focusing on sensory cues.",
@@ -6354,16 +6354,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A trauma informed approach asks:",
         questionAr: "يسأل النهج الواعي للصدمة:",
         options: [
-          "What is wrong with you",
+          "What is wrong with you as a person",
           "What happened to you",
-          "Why are you like this",
-          "Who is to blame"
+          "Why are you like this all the time",
+          "Who is to blame for your problems"
         ],
         optionsAr: [
-          "ما خطبك",
+          "ما خطبك كشخص في الأساس",
           "ما الذي حدث لك",
-          "لماذا أنت هكذا",
-          "من المسؤول"
+          "لماذا أنت هكذا طوال الوقت",
+          "من المسؤول عن مشاكلك هذه"
         ],
         correctIndex: 1,
         explanation: "The question shifts to history. Asking 'what happened' acknowledges trauma's role without blaming the individual.",
@@ -6374,16 +6374,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which intervention can retraumatise a patient?",
         questionAr: "أي تدخل قد يعيد صدمة المريض؟",
         options: [
-          "Explaining a procedure",
-          "Offering a choice of time",
+          "Explaining a procedure to keep the conversation light",
+          "Offering a choice of time as the central element of care",
           "Restraint and forced medication without preparation",
-          "Knocking before entering"
+          "Knocking before entering at each contact"
         ],
         optionsAr: [
-          "شرح الإجراء",
-          "تقديم خيار للوقت",
+          "شرح الإجراء لإبقاء المحادثة خفيفة",
+          "تقديم خيار للوقت كعنصر مركزي في الرعاية",
           "التقييد والأدوية الإجبارية بدون إعداد",
-          "الطرق قبل الدخول"
+          "الطرق قبل الدخول في كل تواصل"
         ],
         correctIndex: 2,
         explanation: "Coercion repeats violation. Restraint without preparation can retraumatise by recreating powerlessness.",
@@ -6394,15 +6394,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Self-harm in a trauma survivor is often:",
         questionAr: "إيذاء الذات عند الناجي من الصدمة غالباً:",
         options: [
-          "Attention seeking",
-          "A moral failing",
-          "Random",
+          "Attention seeking as a feature of mental illness",
+          "A moral failing as part of the history",
+          "Random as part of the standard ward routine",
           "A survival strategy to manage overwhelming feeling"
         ],
         optionsAr: [
-          "لفت الانتباه",
-          "فشل أخلاقي",
-          "عشوائي",
+          "لفت الانتباه كسمة من سمات المرض النفسي",
+          "فشل أخلاقي كجزء من التاريخ المرضي",
+          "عشوائي كجزء من روتين الجناح المعتاد",
           "استراتيجية بقاء للتعامل مع المشاعر العارمة"
         ],
         correctIndex: 3,
@@ -6415,15 +6415,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي علامة صدمة ثانوية في الطاقم؟",
         options: [
           "Numbness and avoidance of certain patients",
-          "Improved sleep",
-          "Increased empathy only",
-          "Weight loss only"
+          "Improved sleep as a clinical feature",
+          "Increased empathy only at each contact",
+          "Weight loss only during the course of the illness"
         ],
         optionsAr: [
           "الخدر وتجنب بعض المرضى",
-          "تحسن النوم",
-          "زيادة التعاطف فقط",
-          "فقدان الوزن فقط"
+          "تحسن النوم كسمة سريرية",
+          "زيادة التعاطف فقط في كل تواصل",
+          "فقدان الوزن فقط أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "It is a recognised occupational effect of trauma work. Vicarious trauma can lead to emotional exhaustion and reduced empathy over time.",
@@ -6434,16 +6434,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient refuses to discuss her trauma. The nurse should:",
         questionAr: "مريضة ترفض الحديث عن صدمتها. على الممرضة:",
         options: [
-          "Insist for the record",
+          "Insist for the record to reduce tension in the moment",
           "Respect the refusal and focus on safety and everyday care",
-          "Ask a colleague to persuade her",
-          "Discharge her"
+          "Ask a colleague to persuade her in daily practice",
+          "Discharge her to avoid raising further concerns"
         ],
         optionsAr: [
-          "الإصرار لأجل السجل",
+          "الإصرار لأجل السجل لتقليل التوتر في اللحظة",
           "احترام الرفض والتركيز على السلامة والرعاية اليومية",
-          "طلب من زميل إقناعها",
-          "خروجها من المستشفى"
+          "طلب من زميل إقناعها في الممارسة اليومية",
+          "خروجها من المستشفى لتجنب إثارة مخاوف إضافية"
         ],
         correctIndex: 1,
         explanation: "Disclosure of trauma is the person's choice alone. Forcing discussion can retraumatize and erode trust, hindering therapeutic progress.",
@@ -6454,16 +6454,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which practice supports choice?",
         questionAr: "أي ممارسة تدعم الخيار؟",
         options: [
-          "Deciding everything for the patient",
-          "Ignoring preferences",
+          "Deciding everything for the patient during ordinary outpatient contact",
+          "Ignoring preferences during the initial period of care",
           "Offering real options such as where to sit or when to talk",
-          "Using threats"
+          "Using threats instead of reviewing the current care plan"
         ],
         optionsAr: [
-          "تقرير كل شيء للمريض",
-          "تجاهل التفضيلات",
+          "تقرير كل شيء للمريض أثناء التواصل العادي في العيادة الخارجية",
+          "تجاهل التفضيلات أثناء الفترة الأولية من الرعاية",
           "تقديم خيارات حقيقية مثل مكان الجلوس أو متى يتم التحدث",
-          "استخدام التهديدات"
+          "استخدام التهديدات بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 2,
         explanation: "Real choices restore a sense of control. Ignoring preferences or using threats can trigger powerlessness, a common trauma response.",
@@ -6474,15 +6474,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient becomes dissociated during a physical examination. The nurse should:",
         questionAr: "مريض ينفصل أثناء فحص جسدي. على الممرضة:",
         options: [
-          "Continue quickly",
-          "Restrain him",
-          "Leave the room",
+          "Continue quickly during routine ward-based care",
+          "Restrain him instead of asking about the patient's experience",
+          "Leave the room instead of reviewing the current care plan",
           "Stop, speak calmly, use grounding and orient him to the room"
         ],
         optionsAr: [
-          "المتابعة بسرعة",
-          "تقييده",
-          "مغادرة الغرفة",
+          "المتابعة بسرعة أثناء الرعاية الروتينية في الجناح",
+          "تقييده بدلاً من السؤال عن تجربة المريض",
+          "مغادرة الغرفة بدلاً من مراجعة خطة الرعاية الحالية",
           "التوقف، والتحدث بهدوء، واستخدام التأريض وتوجيهه نحو الغرفة"
         ],
         correctIndex: 3,
@@ -6495,15 +6495,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "بعد واقعة تقييد على الفريق:",
         options: [
           "Debrief the patient and staff and record what could reduce harm",
-          "Say nothing",
-          "Punish the patient",
-          "Avoid the topic"
+          "Say nothing rather than exploring the underlying concern",
+          "Punish the patient during regular contact with services",
+          "Avoid the topic throughout ongoing community support"
         ],
         optionsAr: [
           "مناقشة المريض والطاقم وتسجيل ما يمكن أن يقلل الضرر",
-          "عدم قول شيء",
-          "معاقبة المريض",
-          "تجنب الموضوع"
+          "عدم قول شيء بدلاً من استكشاف القلق الأساسي",
+          "معاقبة المريض أثناء التواصل المنتظم مع الخدمات",
+          "تجنب الموضوع طوال الدعم المجتمعي المستمر"
         ],
         correctIndex: 0,
         explanation: "Debriefing reduces retraumatisation. Avoiding the topic or punishing the patient can increase shame and distrust, worsening outcomes.",
@@ -6514,16 +6514,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which statement about trauma histories is correct?",
         questionAr: "أي عبارة عن تاريخ الصدمة صحيحة؟",
         options: [
-          "They are rare",
+          "They are rare in response to the current presentation",
           "They are common in mental health settings and should not be assumed absent",
-          "They must always be disclosed",
-          "They are irrelevant to care"
+          "They must always be disclosed within the usual treatment setting",
+          "They are irrelevant to care throughout the current treatment episode"
         ],
         optionsAr: [
-          "هي نادرة",
+          "هي نادرة استجابة للحالة الحالية المعروضة",
           "هي شائعة في بيئات الصحة النفسية ولا ينبغي افتراض غيابها",
-          "يجب الإفصاح عنها دائماً",
-          "هي غير ذات صلة بالرعاية"
+          "يجب الإفصاح عنها دائماً ضمن بيئة العلاج المعتادة",
+          "هي غير ذات صلة بالرعاية طوال فترة العلاج الحالية"
         ],
         correctIndex: 1,
         explanation: "Assume presence and let the person choose disclosure. Trauma histories often underlie mental health issues, even if undisclosed.",
@@ -6545,15 +6545,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Structural stigma refers to:",
         questionAr: "يشير الوصم الهيكلي إلى:",
         options: [
-          "Personal rudeness",
-          "Low self esteem",
-          "A genetic factor",
+          "Personal rudeness in routine care",
+          "Low self esteem in this clinical context",
+          "A genetic factor during routine ward-based care",
           "Exclusion built into laws, policies and services"
         ],
         optionsAr: [
-          "الوقاحة الشخصية",
-          "تدني احترام الذات",
-          "عامل جيني",
+          "الوقاحة الشخصية في الرعاية الروتينية",
+          "تدني احترام الذات في هذا السياق السريري",
+          "عامل جيني أثناء الرعاية الروتينية في الجناح",
           "الإقصاء المدمج في القوانين والسياسات والخدمات"
         ],
         correctIndex: 3,
@@ -6566,15 +6566,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "التعافي في الصحة النفسية يعني:",
         options: [
           "Building a meaningful life with or without symptoms",
-          "Complete cure",
-          "Stopping all medication",
-          "Avoiding services"
+          "Complete cure in response to the current presentation",
+          "Stopping all medication in the course of regular follow-up",
+          "Avoiding services to keep things calm for now"
         ],
         optionsAr: [
           "بناء حياة ذات معنى مع الأعراض أو بدونها",
-          "الشفاء التام",
-          "إيقاف جميع الأدوية",
-          "تجنب الخدمات"
+          "الشفاء التام استجابة للحالة الحالية المعروضة",
+          "إيقاف جميع الأدوية في سياق المتابعة المنتظمة",
+          "تجنب الخدمات للحفاظ على الهدوء حالياً"
         ],
         correctIndex: 0,
         explanation: "It is a personal process, not a cure. Recovery focuses on living well, not just symptom elimination, which may not be possible.",
@@ -6585,16 +6585,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a CHIME element?",
         questionAr: "أي مما يلي عنصر من CHIME؟",
         options: [
-          "Compliance",
+          "Compliance on the ward",
           "Hope and optimism",
-          "Silence",
-          "Isolation"
+          "Silence at review",
+          "Isolation in practice"
         ],
         optionsAr: [
-          "الامتثال",
+          "الامتثال في الجناح",
           "الأمل والتفاؤل",
-          "الصمت",
-          "العزلة"
+          "الصمت عند المراجعة",
+          "العزلة في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Hope is central to recovery. CHIME elements (Connectedness, Hope, Identity, Meaning, Empowerment) foster resilience, unlike isolation which hinders it.",
@@ -6605,16 +6605,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which language is preferred?",
         questionAr: "أي لغة مفضلة؟",
         options: [
-          "A schizophrenic",
-          "A psycho",
+          "A schizophrenic on the ward",
+          "A psycho in this setting",
           "A person with schizophrenia",
-          "A lunatic"
+          "A lunatic at each contact"
         ],
         optionsAr: [
-          "مريض انفصامي",
-          "مريض نفسي",
+          "مريض انفصامي في الجناح",
+          "مريض نفسي في هذا السياق",
           "مريض مصاب بالفصام",
-          "مجنون"
+          "مجنون في كل تواصل"
         ],
         correctIndex: 2,
         explanation: "Person first language reduces stigma. Labeling someone as 'a schizophrenic' defines them by their condition, increasing stigma and reducing empathy.",
@@ -6625,15 +6625,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Advance statements record:",
         questionAr: "تسجل البيانات المسبقة:",
         options: [
-          "Only medication doses",
-          "Staff rota",
-          "Financial accounts",
+          "Only medication doses as a feature of mental illness",
+          "Staff rota in response to the current presentation",
+          "Financial accounts as part of the clinical picture",
           "What helped before and what the person wants in a crisis"
         ],
         optionsAr: [
-          "جرعات الأدوية فقط",
-          "جدول مناوبات الطاقم",
-          "الحسابات المالية",
+          "جرعات الأدوية فقط كسمة من سمات المرض النفسي",
+          "جدول مناوبات الطاقم استجابة للحالة الحالية المعروضة",
+          "الحسابات المالية كجزء من الصورة السريرية",
           "ما ساعد سابقاً وما يريده الشخص في حالة الأزمة"
         ],
         correctIndex: 3,
@@ -6646,15 +6646,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي حد للسرية يجب شرحه مسبقاً؟",
         options: [
           "Serious risk to life or child protection",
-          "Asking about hobbies",
-          "Routine observations",
-          "Meal times"
+          "Asking about hobbies in this setting",
+          "Routine observations on the ward",
+          "Meal times in this clinical context"
         ],
         optionsAr: [
           "الخطر الجدي على الحياة أو حماية الطفل",
-          "السؤال عن الهوايات",
-          "الملاحظات الروتينية",
-          "أوقات الوجبات"
+          "السؤال عن الهوايات في هذا السياق",
+          "الملاحظات الروتينية في الجناح",
+          "أوقات الوجبات في هذا السياق السريري"
         ],
         correctIndex: 0,
         explanation: "Transparency preserves trust. Explaining limits to confidentiality upfront prevents surprises and ensures safety, especially in life-threatening situations.",
@@ -6665,16 +6665,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A colleague calls a patient a bed blocker. The nurse should:",
         questionAr: "زميل يصف مريضاً بأنه يشغل سريراً بلا داعٍ. على الممرضة:",
         options: [
-          "Agree and laugh",
+          "Agree and laugh in the course of regular follow-up",
           "Challenge the remark and refocus on the person's needs",
-          "Say nothing",
-          "Repeat it to the patient"
+          "Say nothing rather than exploring the underlying concern",
+          "Repeat it to the patient instead of involving family or carers"
         ],
         optionsAr: [
-          "الموافقة والضحك",
+          "الموافقة والضحك في سياق المتابعة المنتظمة",
           "تحدي الملاحظة وإعادة التركيز على احتياجات الشخص",
-          "عدم قول أي شيء",
-          "تكرارها للمريض"
+          "عدم قول أي شيء بدلاً من استكشاف القلق الأساسي",
+          "تكرارها للمريض بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 1,
         explanation: "Challenging stigma is part of the role. Language like 'bed blocker' dehumanizes patients and fosters a punitive culture.",
@@ -6686,13 +6686,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء يدعم التعافي؟",
         options: [
           "Deciding everything for the patient",
-          "Focusing only on symptoms",
+          "Focusing only on symptoms at follow-up",
           "Supporting a return to work or study",
           "Discouraging peer contact"
         ],
         optionsAr: [
           "تقرير كل شيء نيابة عن المريض",
-          "التركيز على الأعراض فقط",
+          "التركيز على الأعراض فقط عند المتابعة",
           "دعم العودة إلى العمل أو الدراسة",
           "تثبيط التواصل مع الأقران"
         ],
@@ -6705,15 +6705,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Physical complaints in a person with severe mental illness should be:",
         questionAr: "الشكاوى الجسدية عند مصاب بمرض نفسي شديد يجب أن:",
         options: [
-          "Attributed to the illness",
-          "Ignored",
-          "Treated with sedation",
+          "Attributed to the illness at each contact",
+          "Ignored during the course of the illness",
+          "Treated with sedation during the session",
           "Investigated as thoroughly as in anyone else"
         ],
         optionsAr: [
-          "عزوها إلى المرض",
-          "تجاهلها",
-          "العلاج بالمهدئات",
+          "عزوها إلى المرض في كل تواصل",
+          "تجاهلها أثناء مسار المرض",
+          "العلاج بالمهدئات أثناء الجلسة",
           "فحصها بدقة تامة مثل أي شخص آخر"
         ],
         correctIndex: 3,
@@ -6726,15 +6726,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض يقول إنه بلا قيمة بسبب تشخيصه. على الممرضة:",
         options: [
           "Explore the self stigma and offer accurate information and hope",
-          "Agree with him",
-          "Change the subject",
-          "Tell him to be positive"
+          "Agree with him to keep the session brief and simple",
+          "Change the subject as a first response to the presentation",
+          "Tell him to be positive before checking the patient's understanding"
         ],
         optionsAr: [
           "استكشاف الوصم الذاتي وتقديم معلومات دقيقة وأمل",
-          "الموافقة معه",
-          "تغيير الموضوع",
-          "إخباره بأن يكون إيجابياً"
+          "الموافقة معه لإبقاء الجلسة قصيرة وبسيطة",
+          "تغيير الموضوع كاستجابة أولى للحالة المعروضة",
+          "إخباره بأن يكون إيجابياً قبل التحقق من فهم المريض"
         ],
         correctIndex: 0,
         explanation: "Self stigma needs addressing directly. Agreeing or avoiding reinforces shame, while direct exploration fosters hope and empowerment.",
@@ -6745,16 +6745,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with capacity refuses a recommended treatment. The nurse should:",
         questionAr: "مريض كفء يرفض علاجاً موصى به. على الممرضة:",
         options: [
-          "Give it covertly",
+          "Give it covertly to reassure the patient quickly",
           "Respect the refusal, explain consequences and document",
-          "Ask the family to force it",
-          "Discharge without care"
+          "Ask the family to force it during the session",
+          "Discharge without care as a first step"
         ],
         optionsAr: [
-          "إعطاؤه خفية",
+          "إعطاؤه خفية لطمأنة المريض بسرعة",
           "احترام الرفض، وشرح العواقب والتوثيق",
-          "طلب العائلة لإجباره",
-          "التسريح دون رعاية"
+          "طلب العائلة لإجباره أثناء الجلسة",
+          "التسريح دون رعاية كخطوة أولى"
         ],
         correctIndex: 1,
         explanation: "Capacity gives the right to refuse. Covert treatment breaches trust, and family coercion undermines autonomy, both harming therapeutic alliances.",
@@ -6765,16 +6765,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which practice reduces structural stigma on a ward?",
         questionAr: "أي ممارسة تقلل الوصم الهيكلي في القسم؟",
         options: [
-          "Locking all doors routinely",
-          "Removing patient information",
+          "Locking all doors routinely to avoid upsetting the patient",
+          "Removing patient information at follow-up",
           "Involving patients in decisions and ward rules",
-          "Banning visitors"
+          "Banning visitors to preserve rapport at all costs"
         ],
         optionsAr: [
-          "إغلاق جميع الأبواب روتينياً",
-          "إزالة معلومات المريض",
+          "إغلاق جميع الأبواب روتينياً لتجنب مضايقة المريض",
+          "إزالة معلومات المريض عند المتابعة",
           "إشراك المرضى في القرارات وقواعد القسم",
-          "حظر الزوار"
+          "حظر الزوار للحفاظ على العلاقة بأي ثمن"
         ],
         correctIndex: 2,
         explanation: "Involvement changes culture. Locking doors and restricting visitors create a punitive environment, increasing alienation and stigma.",
@@ -6797,15 +6797,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أفضل فهم لإيذاء الذات:",
         options: [
           "Intentional injury that usually serves a function",
-          "Attention seeking",
-          "A criminal act",
-          "A sign of low intelligence"
+          "Attention seeking during the session",
+          "A criminal act in the assessment of this patient",
+          "A sign of low intelligence as a clinical feature"
         ],
         optionsAr: [
           "إصابة متعمدة تؤدي عادة وظيفة ما",
-          "لفت الانتباه",
-          "عمل إجرامي",
-          "علامة على انخفاض الذكاء"
+          "لفت الانتباه أثناء الجلسة",
+          "عمل إجرامي في تقييم هذا المريض",
+          "علامة على انخفاض الذكاء كسمة سريرية"
         ],
         correctIndex: 0,
         explanation: "It communicates or regulates distress. Self-harm often serves as a coping mechanism for emotional pain, without assuming suicidal intent.",
@@ -6816,16 +6816,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a common function of self-harm?",
         questionAr: "أي مما يلي وظيفة شائعة لإيذاء الذات؟",
         options: [
-          "Improving fitness",
+          "Improving fitness at review",
           "Relieving unbearable tension",
-          "Testing the law",
-          "Winning arguments"
+          "Testing the law on the ward",
+          "Winning arguments in practice"
         ],
         optionsAr: [
-          "تحسين اللياقة البدنية",
+          "تحسين اللياقة البدنية عند المراجعة",
           "تخفيف التوتر لا يطاق",
-          "اختبار القانون",
-          "كسب النقاشات"
+          "اختبار القانون في الجناح",
+          "كسب النقاشات في الممارسة"
         ],
         correctIndex: 1,
         explanation: "It relieves internal pressure that feels unbearable. Tension relief is immediate but temporary, unlike fitness or legal goals.",
@@ -6836,13 +6836,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which should be assessed separately?",
         questionAr: "ما يجب تقييمه بشكل منفصل؟",
         options: [
-          "Favourite food",
+          "Favourite food in practice",
           "School grades",
           "Suicidal thoughts",
           "Sleep position"
         ],
         optionsAr: [
-          "الطعام المفضل",
+          "الطعام المفضل في الممارسة",
           "الدرجات المدرسية",
           "الأفكار الانتحارية",
           "وضعيات النوم"
@@ -6856,15 +6856,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which staff response increases repetition?",
         questionAr: "أي رد فعل للطاقم يزيد التكرار؟",
         options: [
-          "Calm wound care",
-          "Concern about distress",
-          "Clear observation plan",
+          "Calm wound care in this setting",
+          "Concern about distress on the ward",
+          "Clear observation plan at assessment",
           "Punishment and withdrawal of privileges"
         ],
         optionsAr: [
-          "العناية الهادئة بالجروح",
-          "القلق بشأن الضيق",
-          "خطة الملاحظة الواضحة",
+          "العناية الهادئة بالجروح في هذا السياق",
+          "القلق بشأن الضيق في الجناح",
+          "خطة الملاحظة الواضحة عند التقييم",
           "العقاب وسحب الامتيازات"
         ],
         correctIndex: 3,
@@ -6877,15 +6877,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج أقوى دليلاً للإيذاء المتكرر؟",
         options: [
           "Dialectical behaviour therapy",
-          "Antibiotics",
-          "Bed rest",
-          "Isolation"
+          "Antibiotics at each contact",
+          "Bed rest as a possible explanation",
+          "Isolation in this setting"
         ],
         optionsAr: [
           "العلاج السلوكي الجدلي",
-          "المضادات الحيوية",
-          "الراحة في السرير",
-          "العزلة"
+          "المضادات الحيوية في كل تواصل",
+          "الراحة في السرير كتفسير محتمل",
+          "العزلة في هذا السياق"
         ],
         correctIndex: 0,
         explanation: "DBT teaches distress tolerance. It directly targets emotion dysregulation and distress tolerance.",
@@ -6896,16 +6896,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "On a ward, self-harm can spread, so staff should:",
         questionAr: "في القسم قد ينتشر إيذاء الذات فعلى الطاقم:",
         options: [
-          "Show wounds to others",
+          "Show wounds to others at each contact",
           "Avoid discussing methods in groups",
           "Compare severity openly",
-          "Encourage competition"
+          "Encourage competition at follow-up"
         ],
         optionsAr: [
-          "إظهار الجروح للآخرين",
+          "إظهار الجروح للآخرين في كل تواصل",
           "تجنب مناقشة الطرق في المجموعات",
           "مقارنة الشدة علناً",
-          "تشجيع المنافسة"
+          "تشجيع المنافسة عند المتابعة"
         ],
         correctIndex: 1,
         explanation: "Contagion between patients is a real risk. Discussing methods can trigger imitation, while privacy reduces risk.",
@@ -6916,16 +6916,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "What should the nurse focus concern on?",
         questionAr: "على ماذا يجب أن تركز الممرضة قلقها؟",
         options: [
-          "The wound size only",
-          "The mess created",
+          "The wound size only on the ward",
+          "The mess created at review",
           "The distress behind the act",
-          "The time taken"
+          "The time taken in practice"
         ],
         optionsAr: [
-          "حجم الجرح فقط",
-          "الفوضى التي تم إحداثها",
+          "حجم الجرح فقط في الجناح",
+          "الفوضى التي تم إحداثها عند المراجعة",
           "الضيق الكامن وراء الفعل",
-          "الوقت المستغرق"
+          "الوقت المستغرق في الممارسة"
         ],
         correctIndex: 2,
         explanation: "Addressing distress prevents repetition. Understanding the emotional trigger helps tailor support and build trust.",
@@ -6936,15 +6936,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is appropriate after an episode?",
         questionAr: "أي مما يلي مناسب بعد الواقعة؟",
         options: [
-          "Promise to keep it secret",
-          "Discharge immediately",
-          "Ignore the behaviour",
+          "Promise to keep it secret to avoid upsetting the patient",
+          "Discharge immediately when planning the next stage of care",
+          "Ignore the behaviour in place of a structured care plan",
           "Agree a plan for the next hours and adjust observation"
         ],
         optionsAr: [
-          "الوعد بالحفاظ على سرية الأمر",
-          "التسريح فوراً",
-          "تجاهل السلوك",
+          "الوعد بالحفاظ على سرية الأمر لتجنب مضايقة المريض",
+          "التسريح فوراً عند التخطيط للمرحلة التالية من الرعاية",
+          "تجاهل السلوك بدلاً من خطة رعاية منظمة",
           "الاتفاق على خطة للساعات القادمة وتعديل الملاحظة"
         ],
         correctIndex: 3,
@@ -6957,15 +6957,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تُستخدم خريطة الجسم أحياناً؟",
         options: [
           "To document injuries accurately",
-          "To punish the patient",
+          "To punish the patient on the ward",
           "To show other patients",
-          "To decorate notes"
+          "To decorate notes during care"
         ],
         optionsAr: [
           "لتوثيق الإصابات بدقة",
-          "معاقبة المريض",
+          "معاقبة المريض في الجناح",
           "إظهارها للمرضى الآخرين",
-          "تزيين الملاحظات"
+          "تزيين الملاحظات أثناء الرعاية"
         ],
         correctIndex: 0,
         explanation: "Accurate records guide care and review. Accurate documentation supports treatment, safeguarding and review.",
@@ -6976,16 +6976,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient has a deep forearm laceration after self-harm and refuses treatment. The nurse should:",
         questionAr: "مريض لديه جرح ساعد عميق بعد إيذاء الذات ويرفض العلاج. على الممرضة:",
         options: [
-          "Leave the wound",
+          "Leave the wound during routine care without first assessing current risk or physical causes",
           "Assess capacity, treat urgent injury and seek senior and legal advice if needed",
-          "Restrain without assessment",
-          "Discharge"
+          "Restrain without assessment before agreeing goals, reviewing risk or involving family and the wider team",
+          "Discharge to avoid a difficult conversation about risk, treatment options and future plans"
         ],
         optionsAr: [
-          "ترك الجرح",
+          "ترك الجرح أثناء الرعاية الروتينية دون تقييم الخطر الحالي أو الأسباب الجسدية أولاً",
           "تقييم الكلية، وعلاج الإصابة العاجلة وطلب المشورة القانونية واستشارية رفيعة إذا لزم الأمر",
-          "التقييد دون تقييم",
-          "التسريح"
+          "التقييد دون تقييم قبل الاتفاق على الأهداف أو مراجعة الخطر أو إشراك الأسرة والفريق",
+          "التسريح لتجنب محادثة صعبة عن الخطر وخيارات العلاج والخطط المستقبلية"
         ],
         correctIndex: 1,
         explanation: "Urgent harm and capacity both matter. Untreated wounds risk infection, while ignoring capacity neglects legal and ethical duties.",
@@ -6996,16 +6996,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A nurse feels angry after finding a patient self-harming. The right action is:",
         questionAr: "ممرضة تشعر بالغضب بعد إيجاد مريض يؤذي نفسه. التصرف الصحيح:",
         options: [
-          "Express anger to the patient",
-          "Withdraw care",
+          "Express anger to the patient during ordinary outpatient contact",
+          "Withdraw care as part of the clinical picture during episodes of this particular disorder",
           "Recognise the feeling, hand over if needed and discuss in supervision",
-          "Tell other patients"
+          "Tell other patients during the initial period of care"
         ],
         optionsAr: [
-          "التعبير عن الغضب للمريض",
-          "سحب الرعاية",
+          "التعبير عن الغضب للمريض أثناء التواصل العادي في العيادة الخارجية",
+          "سحب الرعاية كجزء من الصورة السريرية أثناء نوبات هذا الاضطراب تحديداً",
           "الاعتراف بالشعور، وتسليم النوبات إذا لزم الأمر ومناقشته في الإشراف المهني",
-          "إخبار المرضى الآخرين"
+          "إخبار المرضى الآخرين أثناء الفترة الأولية من الرعاية"
         ],
         correctIndex: 2,
         explanation: "Staff feelings must not drive care. Expressing anger harms the therapeutic relationship and may retraumatize the patient.",
@@ -7016,15 +7016,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which question best opens the assessment?",
         questionAr: "أي سؤال أفضل لبدء التقييم؟",
         options: [
-          "Why did you do that?",
-          "Do you know how silly this is?",
-          "Will you promise not to do it again?",
+          "Why did you do that to yourself again?",
+          "Do you know how silly this looks to others?",
+          "Will you promise me not to do it again?",
           "What was happening for you just before this?"
         ],
         optionsAr: [
-          "لماذا فعلت ذلك؟",
-          "هل تعلم مدى سخافة هذا؟",
-          "هل تعد ألا تفعل ذلك مرة أخرى؟",
+          "لماذا فعلت ذلك بنفسك مرة أخرى؟",
+          "هل تعلم مدى سخافة هذا في نظر الآخرين؟",
+          "هل تعدني ألا تفعل ذلك مرة أخرى؟",
           "ما الذي كان يحدث معك قبل هذا مباشرة؟"
         ],
         correctIndex: 3,
@@ -7068,15 +7068,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي عرض اقتحام؟",
         options: [
           "Avoiding reminders",
-          "Irritability",
+          "Irritability on the ward",
           "Flashbacks and nightmares",
-          "Detachment"
+          "Detachment at review"
         ],
         optionsAr: [
           "تجنب التذكيرات",
-          "التهيج",
+          "التهيج في الجناح",
           "الاسترجاعات والكوابيس",
-          "الانعزال"
+          "الانعزال عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "Intrusions re-experience the event. Flashbacks and nightmares are hallmark symptoms, while avoidance and detachment are separate clusters.",
@@ -7087,15 +7087,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "First line treatment for PTSD is:",
         questionAr: "العلاج خط الأول للضغط التالي للصدمة:",
         options: [
-          "Routine debriefing",
-          "Sedation",
-          "Isolation",
+          "Routine debriefing in routine care",
+          "Sedation in this context",
+          "Isolation during ordinary outpatient contact",
           "Trauma focused CBT or EMDR"
         ],
         optionsAr: [
-          "التفريغ الروتيني",
-          "التخدير",
-          "العزل",
+          "التفريغ الروتيني في الرعاية الروتينية",
+          "التخدير في هذا السياق السريري",
+          "العزل أثناء التواصل العادي في العيادة الخارجية",
           "العلاج المعرفي السلوكي المرتكز على الصدمة أو إزالة حساسيتها وإعادة معالجتها"
         ],
         correctIndex: 3,
@@ -7108,15 +7108,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "التفريغ الروتيني بعد الكارثة:",
         options: [
           "Not recommended and possibly harmful",
-          "Mandatory for all",
-          "The only treatment",
-          "Preferred over therapy"
+          "Mandatory for all on the ward",
+          "The only treatment during the session",
+          "Preferred over therapy in this disorder"
         ],
         optionsAr: [
           "غير موصى به وربما ضار",
-          "إلزامي للجميع",
-          "العلاج الوحيد",
-          "مفضل على العلاج"
+          "إلزامي للجميع في الجناح",
+          "العلاج الوحيد أثناء الجلسة",
+          "مفضل على العلاج في هذا الاضطراب"
         ],
         correctIndex: 0,
         explanation: "Evidence does not support routine debriefing for everyone. Forced debriefing can retraumatize, while therapy offers voluntary processing when ready.",
@@ -7127,16 +7127,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "During a flashback the nurse should:",
         questionAr: "أثناء الاسترجاع على الممرضة:",
         options: [
-          "Ask for full details of the trauma",
+          "Ask for full details of the trauma at follow-up",
           "Orient the person to the present and use grounding",
-          "Restrain the person",
-          "Leave the room"
+          "Restrain the person to reduce tension in the moment",
+          "Leave the room to reassure the patient quickly"
         ],
         optionsAr: [
-          "السؤال عن تفاصيل الصدمة الكاملة",
+          "السؤال عن تفاصيل الصدمة الكاملة عند المتابعة",
           "توجيه الشخص إلى الحاضر واستخدام التأريض",
-          "تقييد الشخص",
-          "مغادرة الغرفة"
+          "تقييد الشخص لتقليل التوتر في اللحظة",
+          "مغادرة الغرفة لطمأنة المريض بسرعة"
         ],
         correctIndex: 1,
         explanation: "Orientation reduces fear. Grounding techniques connect the person to reality, preventing escalation, while restraint increases distress.",
@@ -7147,16 +7147,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "How can flashbacks be distinguished from psychosis?",
         questionAr: "كيف يُميز الاسترجاع عن الذهان؟",
         options: [
-          "There is no difference",
-          "The person is always calm",
+          "There is no difference as part of everyday clinical practice",
+          "The person is always calm as a clinical feature",
           "The person usually knows the memory is not happening now",
-          "It only happens at night"
+          "It only happens at night within the usual treatment setting"
         ],
         optionsAr: [
-          "لا توجد فرق",
-          "الشخص هادئ دائماً",
+          "لا توجد فرق كجزء من الممارسة السريرية اليومية",
+          "الشخص هادئ دائماً كسمة سريرية",
           "يعرف الشخص عادة أن الذكرى لا تحدث الآن",
-          "يحدث ليلاً فقط"
+          "يحدث ليلاً فقط ضمن بيئة العلاج المعتادة"
         ],
         correctIndex: 2,
         explanation: "Insight is usually preserved. In flashbacks, individuals often recognize the distortion of time, unlike psychosis where reality testing is impaired.",
@@ -7167,15 +7167,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which comorbidity must be screened for?",
         questionAr: "أي مرض متزامن يجب فحصه؟",
         options: [
-          "Colour blindness",
-          "Scoliosis",
-          "Dental caries",
+          "Colour blindness in practice",
+          "Scoliosis in this setting",
+          "Dental caries on the ward",
           "Depression and suicide risk"
         ],
         optionsAr: [
-          "عمى الألوان",
-          "الجنف",
-          "تسوس الأسنان",
+          "عمى الألوان في الممارسة",
+          "الجنف في هذا السياق",
+          "تسوس الأسنان في الجناح",
           "الاكتئاب وخطر الانتحار"
         ],
         correctIndex: 3,
@@ -7188,15 +7188,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "من يترجم للاجئ؟",
         options: [
           "A trained interpreter, not a family member",
-          "A child of the family",
-          "A neighbour",
-          "Anyone available"
+          "A child of the family as part of the history",
+          "A neighbour during regular contact with services",
+          "Anyone available during the illness"
         ],
         optionsAr: [
           "مترجم مدرب وليس فرداً من العائلة",
-          "طفل من العائلة",
-          "جار",
-          "أي شخص متاح"
+          "طفل من العائلة كجزء من التاريخ المرضي",
+          "جار أثناء التواصل المنتظم مع الخدمات",
+          "أي شخص متاح أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "Family interpreters compromise safety. Trained interpreters ensure accurate communication and protect confidentiality.",
@@ -7207,16 +7207,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Complex PTSD adds difficulties with:",
         questionAr: "يضيف الضغط المركب صعوبات في:",
         options: [
-          "Hearing",
+          "Hearing rather than exploring the underlying concern",
           "Emotion regulation, self concept and relationships",
-          "Vision",
-          "Mobility only"
+          "Vision in the context of this disorder",
+          "Mobility only throughout ongoing community support"
         ],
         optionsAr: [
-          "السمع",
+          "السمع بدلاً من استكشاف القلق الأساسي",
           "تنظيم المشاعر، ومفهوم الذات والعلاقات",
-          "الرؤية",
-          "الحركة فقط"
+          "الرؤية في سياق هذا الاضطراب",
+          "الحركة فقط طوال الدعم المجتمعي المستمر"
         ],
         correctIndex: 1,
         explanation: "Prolonged trauma affects these areas. Complex PTSD involves relational and identity disturbances from repeated trauma.",
@@ -7227,16 +7227,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient becomes agitated when a male nurse enters without warning. The nurse should:",
         questionAr: "مريض يهتاج حين يدخل ممرض بلا تحذير. على الممرضة:",
         options: [
-          "Enter quickly to show safety",
-          "Restrain the patient",
+          "Enter quickly to show safety during the illness",
+          "Restrain the patient during ordinary outpatient contact",
           "Announce himself, keep distance and offer a choice of carer",
-          "Ignore the reaction"
+          "Ignore the reaction instead of involving family or carers"
         ],
         optionsAr: [
-          "الدخول بسرعة لإظهار الأمان",
-          "تقييد المريض",
+          "الدخول بسرعة لإظهار الأمان أثناء مسار المرض",
+          "تقييد المريض أثناء التواصل العادي في العيادة الخارجية",
           "الإعلان عن نفسه، والحفاظ على مسافة وتوفير خيار مقدم الرعاية",
-          "تجاهل رد الفعل"
+          "تجاهل رد الفعل بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 2,
         explanation: "Warning and choice prevent retraumatisation. Unexpected male presence may trigger flashbacks in trauma survivors.",
@@ -7247,15 +7247,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient repeatedly tells the story of his assault to each new nurse. The best action is:",
         questionAr: "مريض يعيد رواية اعتداءه لكل ممرض جديد. أفضل إجراء:",
         options: [
-          "Ask him to tell it again in detail",
-          "Refuse to listen",
-          "Tell him to forget it",
+          "Ask him to tell it again in detail during the session",
+          "Refuse to listen instead of reviewing the current care plan",
+          "Tell him to forget it as the central element of care",
           "Record the history once so he does not have to repeat it"
         ],
         optionsAr: [
-          "طلبه إعادة سرده بالتفصيل",
-          "الرفض الاستماع",
-          "إخباره بنسيانه",
+          "طلبه إعادة سرده بالتفصيل أثناء الجلسة",
+          "الرفض الاستماع بدلاً من مراجعة خطة الرعاية الحالية",
+          "إخباره بنسيانه كعنصر مركزي في الرعاية",
           "تسجيل التاريخ مرة واحدة حتى لا يضطر لتكراره"
         ],
         correctIndex: 3,
@@ -7268,15 +7268,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي رسالة تعطيها الممرضة عن المآل؟",
         options: [
           "Many people improve substantially with treatment",
-          "Recovery is impossible",
-          "Only medication helps",
-          "Symptoms never change"
+          "Recovery is impossible as part of the history",
+          "Only medication helps in this setting",
+          "Symptoms never change as a clinical feature"
         ],
         optionsAr: [
           "يتحسن كثير من الناس بشكل ملحوظ مع العلاج",
-          "الشفاء مستحيل",
-          "الدواء وحده يساعد",
-          "الأعراض لا تتغير أبداً"
+          "الشفاء مستحيل كجزء من التاريخ المرضي",
+          "الدواء وحده يساعد في هذا السياق",
+          "الأعراض لا تتغير أبداً كسمة سريرية"
         ],
         correctIndex: 0,
         explanation: "Accurate hope supports engagement. Evidence-based treatments like CBT and EMDR show significant improvement rates.",
@@ -7298,16 +7298,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "ADHD symptoms must begin before age:",
         questionAr: "يجب أن تبدأ أعراض نقص الانتباه قبل عمر:",
         options: [
-          "2",
-          "30",
+          "2 years of age",
+          "30 years of age",
           "12",
-          "50"
+          "50 years of age"
         ],
         optionsAr: [
-          "2",
-          "30",
+          "سنتان من العمر",
+          "ثلاثون سنة من العمر",
           "12",
-          "50"
+          "خمسون سنة من العمر"
         ],
         correctIndex: 2,
         explanation: "Onset before twelve is required. ADHD symptoms must be present in childhood, even if diagnosed later.",
@@ -7318,15 +7318,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is an inattentive symptom?",
         questionAr: "أي مما يلي عرض نقص انتباه؟",
         options: [
-          "Climbing furniture constantly",
-          "Interrupting others",
-          "Shouting out answers",
+          "Climbing furniture constantly at follow-up",
+          "Interrupting others to keep things calm for now",
+          "Shouting out answers in practice",
           "Losing things and failing to finish tasks"
         ],
         optionsAr: [
-          "تسلق الأثاث باستمرار",
-          "مقاطعة الآخرين",
-          "الصراخ بالإجابات",
+          "تسلق الأثاث باستمرار عند المتابعة",
+          "مقاطعة الآخرين للحفاظ على الهدوء حالياً",
+          "الصراخ بالإجابات في الممارسة",
           "فقدان الأشياء والفشل في إتمام المهام"
         ],
         correctIndex: 3,
@@ -7339,15 +7339,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي دواء خط أول لنقص الانتباه وفرط النشاط؟",
         options: [
           "Stimulants such as methylphenidate",
-          "Antibiotics",
-          "Anticoagulants",
-          "Diuretics"
+          "Antibiotics as a clinical feature",
+          "Anticoagulants in practice",
+          "Diuretics at each contact"
         ],
         optionsAr: [
           "المنشطات مثل ميثيلفينيدات",
-          "المضادات الحيوية",
-          "مضادات التخثر",
-          "مدرات البول"
+          "المضادات الحيوية كسمة سريرية",
+          "مضادات التخثر في الممارسة",
+          "مدرات البول في كل تواصل"
         ],
         correctIndex: 0,
         explanation: "Stimulants are most effective. Stimulants have the strongest evidence for core ADHD symptoms.",
@@ -7358,16 +7358,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Diagnosis requires:",
         questionAr: "يشترط التشخيص:",
         options: [
-          "High energy only",
+          "High energy only on the ward",
           "Impairment in more than one setting",
-          "A single questionnaire",
-          "Poor school grades alone"
+          "A single questionnaire during care",
+          "Poor school grades alone at assessment"
         ],
         optionsAr: [
-          "الطاقة العالية فقط",
+          "الطاقة العالية فقط في الجناح",
           "الضعف في أكثر من بيئة واحدة",
-          "استبيان واحد",
-          "الدرجات المدرسية الضعيفة وحدها"
+          "استبيان واحد أثناء الرعاية",
+          "الدرجات المدرسية الضعيفة وحدها عند التقييم"
         ],
         correctIndex: 1,
         explanation: "Impairment across settings is needed. High energy alone is not diagnostic without functional impairment.",
@@ -7378,16 +7378,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which must be excluded before diagnosing ADHD?",
         questionAr: "ما يجب استبعاده قبل التشخيص؟",
         options: [
-          "Height",
-          "Eye colour",
+          "Height as part of the history",
+          "Eye colour in the overall presentation",
           "Sleep apnoea and hearing problems",
-          "Blood group"
+          "Blood group in routine care"
         ],
         optionsAr: [
-          "الطول",
-          "لون العين",
+          "الطول كجزء من التاريخ المرضي",
+          "لون العين في الصورة العامة للحالة",
           "انقطاع التنفس أثناء النوم ومشاكل السمع",
-          "فصيلة الدم"
+          "فصيلة الدم في الرعاية الروتينية"
         ],
         correctIndex: 2,
         explanation: "These conditions can mimic inattention. Sleep apnoea causes daytime sleepiness, and hearing problems affect focus.",
@@ -7398,15 +7398,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Before starting a stimulant the nurse should record:",
         questionAr: "قبل بدء منشط تسجل الممرضة:",
         options: [
-          "Shoe size",
-          "Hair colour",
-          "Blood group",
+          "Shoe size in the course of regular follow-up",
+          "Hair colour in this clinical context",
+          "Blood group in patients with this condition",
           "Weight, height, blood pressure and pulse"
         ],
         optionsAr: [
-          "مقاس الحذاء",
-          "لون الشعر",
-          "فصيلة الدم",
+          "مقاس الحذاء في سياق المتابعة المنتظمة",
+          "لون الشعر في هذا السياق السريري",
+          "فصيلة الدم لدى المرضى بهذه الحالة",
           "الوزن، والطول، وضغط الدم والنبض"
         ],
         correctIndex: 3,
@@ -7419,15 +7419,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي أثر جانبي شائع للمنشطات؟",
         options: [
           "Reduced appetite and sleep difficulty",
-          "Increased appetite",
-          "Hair growth",
-          "Hearing loss"
+          "Increased appetite at review",
+          "Hair growth as a possible explanation",
+          "Hearing loss to reassure the patient quickly"
         ],
         optionsAr: [
           "قلة الشهية وصعوبة النوم",
-          "زيادة الشهية",
-          "نمو الشعر",
-          "فقدان السمع"
+          "زيادة الشهية عند المراجعة",
+          "نمو الشعر كتفسير محتمل",
+          "فقدان السمع لطمأنة المريض بسرعة"
         ],
         correctIndex: 0,
         explanation: "Plan meals and dosing time. Appetite suppression and delayed sleep need meal and dose timing.",
@@ -7438,16 +7438,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why are stimulants controlled medicines?",
         questionAr: "لماذا المنشطات أدوية مراقبة؟",
         options: [
-          "They are cheap",
+          "They are cheap during treatment",
           "They carry misuse and diversion risk",
-          "They are herbal",
-          "They cure ADHD"
+          "They are herbal in daily practice",
+          "They cure ADHD on the ward"
         ],
         optionsAr: [
-          "رخيصة الثمن",
+          "رخيصة الثمن أثناء فترة العلاج",
           "تحمل خطر سوء الاستخدام والتحويل",
-          "عشبية",
-          "تعالج نقص الانتباه"
+          "عشبية في الممارسة اليومية",
+          "تعالج نقص الانتباه في الجناح"
         ],
         correctIndex: 1,
         explanation: "Secure storage and supervision are needed. Stimulants have potential for dependence and non-medical use.",
@@ -7458,16 +7458,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which support helps a child in class?",
         questionAr: "أي دعم يساعد الطفل في الصف؟",
         options: [
-          "Longer lectures",
-          "Removing all structure",
+          "Longer lectures when planning the next stage of care",
+          "Removing all structure in this setting",
           "Chunked tasks, front seating and movement breaks",
-          "Punishment for fidgeting"
+          "Punishment for fidgeting as part of the history"
         ],
         optionsAr: [
-          "محاضرات أطول",
-          "إزالة كل الهياكل التنظيمية",
+          "محاضرات أطول عند التخطيط للمرحلة التالية من الرعاية",
+          "إزالة كل الهياكل التنظيمية في هذا السياق",
           "مهام مجزأة، والجلوس في المقدمة واستراحات الحركة",
-          "العقاب على التململ"
+          "العقاب على التململ كجزء من التاريخ المرضي"
         ],
         correctIndex: 2,
         explanation: "Environmental adjustments reduce impairment. Structured support improves focus without overwhelming the child.",
@@ -7478,15 +7478,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A parent asks to increase her son's stimulant dose because exams are near. The nurse should:",
         questionAr: "والدة تطلب زيادة جرعة المنشط لابنها لقرب الامتحانات. على الممرضة:",
         options: [
-          "Agree and increase the dose",
-          "Double the dose secretly",
-          "Stop the drug",
+          "Agree and increase the dose on the ward",
+          "Double the dose secretly during treatment",
+          "Stop the drug to reduce tension in the moment",
           "Explain the risks and arrange prescriber review"
         ],
         optionsAr: [
-          "الموافقة وزيادة الجرعة",
-          "مضاعفة الجرعة سرا",
-          "إيقاف الدواء",
+          "الموافقة وزيادة الجرعة في الجناح",
+          "مضاعفة الجرعة سرا أثناء فترة العلاج",
+          "إيقاف الدواء لتقليل التوتر في اللحظة",
           "شرح المخاطر وترتيب مراجعة الوصفة الطبية"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "بالغ على منشطات يشكو خفقاناً وضيق صدر. على الممرضة:",
         options: [
           "Check pulse and blood pressure and escalate for review",
-          "Ignore it",
-          "Increase the dose",
-          "Advise exercise"
+          "Ignore it rather than exploring the underlying concern",
+          "Increase the dose instead of asking about the patient's experience",
+          "Advise exercise as a possible explanation"
         ],
         optionsAr: [
           "فحص الننبض وضغط الدم والتصعيد للمراجعة",
-          "تجاهل الأمر",
-          "زيادة الجرعة",
-          "النصح بممارسة الرياضة"
+          "تجاهل الأمر بدلاً من استكشاف القلق الأساسي",
+          "زيادة الجرعة بدلاً من السؤال عن تجربة المريض",
+          "النصح بممارسة الرياضة كتفسير محتمل"
         ],
         correctIndex: 0,
         explanation: "Cardiovascular symptoms need assessment. Palpitations may indicate arrhythmia requiring urgent medical attention.",
@@ -7518,16 +7518,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which practice reduces misuse risk?",
         questionAr: "أي ممارسة تقلل خطر إساءة الاستخدام؟",
         options: [
-          "Leaving bottles accessible",
+          "Leaving bottles accessible during the session",
           "Secure storage, supervision and no sharing",
-          "Sharing with friends",
-          "Unlimited refills"
+          "Sharing with friends on the ward",
+          "Unlimited refills as a possible explanation"
         ],
         optionsAr: [
-          "ترك العبوات في متناول اليد",
+          "ترك العبوات في متناول اليد أثناء الجلسة",
           "التخزين الآمن، الإشراف وعدم المشاركة",
-          "المشاركة مع الأصدقاء",
-          "إعادة الصرف بلا حدود"
+          "المشاركة مع الأصدقاء في الجناح",
+          "إعادة الصرف بلا حدود كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "Control measures reduce diversion. Unsecured stimulants increase risk of misuse and legal consequences.",
@@ -7549,15 +7549,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Autism is characterised by:",
         questionAr: "يتميز التوحد بـ:",
         options: [
-          "Progressive memory loss",
-          "Delusions only",
-          "Hyperactivity only",
+          "Progressive memory loss as a clinical feature",
+          "Delusions only within the usual clinical picture",
+          "Hyperactivity only throughout the period of admission",
           "Social communication differences with repetitive patterns"
         ],
         optionsAr: [
-          "فقدان الذاكرة التدريجي",
-          "ضلالات فقط",
-          "فرط الحركة فقط",
+          "فقدان الذاكرة التدريجي كسمة سريرية",
+          "ضلالات فقط ضمن الصورة السريرية المعتادة",
+          "فرط الحركة فقط طوال فترة الإقامة العلاجية",
           "اختلافات في التواصل الاجتماعي مع أنماط متكررة"
         ],
         correctIndex: 3,
@@ -7570,15 +7570,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يُسبب التوحد:",
         options: [
           "A neurodevelopmental difference of unknown exact cause",
-          "Vaccines",
-          "Poor parenting",
-          "Sugar"
+          "Vaccines as part of everyday clinical practice",
+          "Poor parenting when planning the next stage of care",
+          "Sugar in response to the current presentation"
         ],
         optionsAr: [
           "اختلاف في التطور العصبي غير معروف السبب الدقيق",
-          "اللقاحات",
-          "سوء التربية",
-          "السكر"
+          "اللقاحات كجزء من الممارسة السريرية اليومية",
+          "سوء التربية عند التخطيط للمرحلة التالية من الرعاية",
+          "السكر استجابة للحالة الحالية المعروضة"
         ],
         correctIndex: 0,
         explanation: "Vaccine claims are disproven. Autism emerges from complex genetic and environmental interactions, not single causes.",
@@ -7589,16 +7589,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A meltdown is best met by:",
         questionAr: "أفضل استجابة للانهيار:",
         options: [
-          "Discipline",
+          "Discipline within the usual clinical picture",
           "Reducing demands and allowing a quiet recovery",
-          "Restraint",
-          "Loud instruction"
+          "Restraint in the overall presentation",
+          "Loud instruction as a possible explanation"
         ],
         optionsAr: [
-          "الانضباط",
+          "الانضباط ضمن الصورة السريرية المعتادة",
           "تقليل المتطلبات والسماح بالتعافي بهدوء",
-          "التقييد",
-          "التوجيه بصوت عالٍ"
+          "التقييد في الصورة العامة للحالة",
+          "التوجيه بصوت عالٍ كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "A meltdown is an overwhelming response, not a tantrum. Restraint risks escalation and trauma, worsening distress.",
@@ -7609,16 +7609,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which communication approach helps?",
         questionAr: "أي أسلوب تواصل يساعد؟",
         options: [
-          "Several instructions quickly",
-          "Sarcasm and idioms",
+          "Several instructions quickly during care",
+          "Sarcasm and idioms as a commonly recognised feature",
           "One instruction at a time with processing time",
-          "Forcing eye contact"
+          "Forcing eye contact to avoid raising further concerns"
         ],
         optionsAr: [
-          "عدة تعليمات بسرعة",
-          "السخرية والتعابير المجازية",
+          "عدة تعليمات بسرعة أثناء الرعاية",
+          "السخرية والتعابير المجازية كسمة معروفة شائعة",
           "تعليمات واحدة في كل مرة مع وقت للمعالجة",
-          "إجبار التواصل البصري"
+          "إجبار التواصل البصري لتجنب إثارة مخاوف إضافية"
         ],
         correctIndex: 2,
         explanation: "Literal, slow input reduces load. Sarcasm confuses, and forced eye contact increases anxiety, hindering communication.",
@@ -7629,14 +7629,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Repetitive movements such as rocking usually:",
         questionAr: "الحركات المتكررة كالهز عادة:",
         options: [
-          "Must always be stopped",
-          "Indicate pain",
+          "Must always be stopped on the ward",
+          "Indicate pain during care",
           "Mean the person is bored",
           "Help regulate arousal"
         ],
         optionsAr: [
-          "يجب إيقافها دائماً",
-          "تشير إلى الألم",
+          "يجب إيقافها دائماً في الجناح",
+          "تشير إلى الألم أثناء الرعاية",
           "تعني أن الشخص يشعر بالملل",
           "تساعد في تنظيم الاستثارة"
         ],
@@ -7650,15 +7650,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تغير سلوكي مفاجئ عند شخص توحدي بلا كلام يستدعي:",
         options: [
           "Assessment for pain, constipation, dental or sleep problems",
-          "Assuming autism progression",
-          "Sedation",
-          "Discharge"
+          "Assuming autism progression to preserve rapport at all costs",
+          "Sedation in response to the current presentation",
+          "Discharge instead of reviewing the current care plan"
         ],
         optionsAr: [
           "تقييم الألم أو الإمساك أو مشاكل الأسنان أو النوم",
-          "افتراض تطور التوحد",
-          "التخدير",
-          "الخروج"
+          "افتراض تطور التوحد للحفاظ على العلاقة بأي ثمن",
+          "التخدير استجابة للحالة الحالية المعروضة",
+          "الخروج بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 0,
         explanation: "Physical causes present as behaviour. Sedation masks symptoms, delaying diagnosis and potentially worsening health.",
@@ -7669,16 +7669,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a helpful ward adjustment?",
         questionAr: "أي تعديل مفيد في القسم؟",
         options: [
-          "Frequent room changes",
+          "Frequent room changes during the session",
           "Visual schedule and the same nurse where possible",
-          "Loud background noise",
-          "Unpredictable timings"
+          "Loud background noise as a possible explanation",
+          "Unpredictable timings as an element of the assessment"
         ],
         optionsAr: [
-          "تغييرات متكررة في الغرفة",
+          "تغييرات متكررة في الغرفة أثناء الجلسة",
           "جدول مرئي ونفس الممرضة قدر الإمكان",
-          "ضوضاء خلفية عالية",
-          "أوقات غير متوقعة"
+          "ضوضاء خلفية عالية كتفسير محتمل",
+          "أوقات غير متوقعة كعنصر من عناصر التقييم"
         ],
         correctIndex: 1,
         explanation: "Predictability and visual schedules lower distress. Consistency reduces anxiety and helps the person anticipate daily routines.",
@@ -7689,13 +7689,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which comorbidity is often missed?",
         questionAr: "أي مرض متزامن يُغفل كثيراً؟",
         options: [
-          "Fractures",
+          "Fractures on the ward",
           "Hearing loss only",
           "Anxiety and depression",
           "Diabetes only"
         ],
         optionsAr: [
-          "الكسور",
+          "الكسور في الجناح",
           "فقدان السمع فقط",
           "القلق والاكتئاب",
           "السكري فقط"
@@ -7709,15 +7709,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Parents of an autistic child often need:",
         questionAr: "والدا طفل توحدي يحتاجان غالباً:",
         options: [
-          "Blame",
-          "Conflicting advice",
-          "Silence",
+          "Blame as the main focus of care throughout the current treatment episode",
+          "Conflicting advice at the start of the treatment episode",
+          "Silence in response to the current presentation",
           "Consistent practical guidance and recognition of their expertise"
         ],
         optionsAr: [
-          "اللوم",
-          "نصائح متضاربة",
-          "الصمت",
+          "اللوم كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "نصائح متضاربة في بداية فترة العلاج",
+          "الصمت استجابة للحالة الحالية المعروضة",
           "إرشادات عملية ثابتة والاعتراف بخبرتهم"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض توحدي يغطي أذنيه ويهز نفسه في عنبر صاخب. على الممرضة:",
         options: [
           "Reduce noise, move him to a quiet space and allow time",
-          "Tell him to stop",
-          "Restrain him",
-          "Speak louder"
+          "Tell him to stop to keep things calm for now",
+          "Restrain him instead of reviewing the current care plan",
+          "Speak louder instead of asking about the patient's experience"
         ],
         optionsAr: [
           "تقليل الضوضاء، ونقله إلى مكان هادئ والسماح بالوقت",
-          "إخباره بالتوقف",
-          "تقييده",
-          "التحدث بصوت أعلى"
+          "إخباره بالتوقف للحفاظ على الهدوء حالياً",
+          "تقييده بدلاً من مراجعة خطة الرعاية الحالية",
+          "التحدث بصوت أعلى بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 0,
         explanation: "Sensory overload needs a quieter space. Reducing noise prevents escalation and respects sensory sensitivities.",
@@ -7749,16 +7749,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A non-speaking patient refuses food and hits his head. The nurse should:",
         questionAr: "مريض بلا كلام يرفض الطعام ويضرب رأسه. على الممرضة:",
         options: [
-          "Assume non-compliance",
+          "Assume non-compliance instead of asking about the patient's experience",
           "Look for pain, dental or constipation causes and use his communication method",
-          "Restrain at meals",
-          "Ignore him"
+          "Restrain at meals as the main focus of care throughout the current treatment episode",
+          "Ignore him instead of reviewing the current care plan"
         ],
         optionsAr: [
-          "افتراض عدم الامتثال",
+          "افتراض عدم الامتثال بدلاً من السؤال عن تجربة المريض",
           "البحث عن أسباب الألم أو الأسنان أو الإمساك واستخدام طريقته في التواصل",
-          "التقييد أثناء الوجبات",
-          "تجاهله"
+          "التقييد أثناء الوجبات كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
+          "تجاهله بدلاً من مراجعة خطة الرعاية الحالية"
         ],
         correctIndex: 1,
         explanation: "Head hitting often signals pain. Addressing underlying causes avoids misinterpretation and ensures safety.",
@@ -7769,16 +7769,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which principle supports an autistic adult's rights?",
         questionAr: "أي مبدأ يدعم حقوق بالغ توحدي؟",
         options: [
-          "Decide everything with the family",
-          "Exclude him from discussions",
+          "Decide everything with the family in daily practice",
+          "Exclude him from discussions for the present",
           "Explain, offer choices and involve him in decisions",
-          "Assume incapacity"
+          "Assume incapacity as the central element of care"
         ],
         optionsAr: [
-          "تقرير كل شيء مع العائلة",
-          "استبعاده من المناقشات",
+          "تقرير كل شيء مع العائلة في الممارسة اليومية",
+          "استبعاده من المناقشات في الوقت الحالي",
           "الشرح، تقديم الخيارات وإشراكه في القرارات",
-          "افتراض انعدام الأههلية"
+          "افتراض انعدام الأههلية كعنصر مركزي في الرعاية"
         ],
         correctIndex: 2,
         explanation: "Autonomy applies at every level of support. Involving the individual fosters dignity and aligns with person-centered care.",
@@ -7801,15 +7801,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "يشمل اضطراب الأعراض الجسدية:",
         options: [
           "Genuine symptoms with excessive preoccupation",
-          "Deliberate faking",
-          "Only psychotic symptoms",
-          "No distress"
+          "Deliberate faking during the session",
+          "Only psychotic symptoms in this setting",
+          "No distress in the history of the condition"
         ],
         optionsAr: [
           "أعراض حقيقية مع انشغال مفرط",
-          "التظاهر المتعمد",
-          "أعراض ذهانية فقط",
-          "لا توجد معاناة"
+          "التظاهر المتعمد أثناء الجلسة",
+          "أعراض ذهانية فقط في هذا السياق",
+          "لا توجد معاناة في تاريخ هذه الحالة"
         ],
         correctIndex: 0,
         explanation: "The symptoms are real and distressing. Excessive focus on symptoms can lead to unnecessary medical procedures.",
@@ -7820,16 +7820,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Conversion symptoms are:",
         questionAr: "الأعراض التحولية:",
         options: [
-          "Always caused by nerve damage",
+          "Always caused by nerve damage as a clinical feature",
           "Incompatible with recognised neurological disease",
-          "Fatal",
-          "Self-inflicted injuries"
+          "Fatal as part of everyday clinical practice",
+          "Self-inflicted injuries during the illness"
         ],
         optionsAr: [
-          "تحدث دائماً بسبب تلف الأعصاب",
+          "تحدث دائماً بسبب تلف الأعصاب كسمة سريرية",
           "غير متوافقة مع المرض العصبي المعروف",
-          "مميتة",
-          "إصابات ذاتية"
+          "مميتة كجزء من الممارسة السريرية اليومية",
+          "إصابات ذاتية أثناء مسار المرض"
         ],
         correctIndex: 1,
         explanation: "They do not fit neurological patterns. Misdiagnosis can delay appropriate psychological intervention.",
@@ -7840,16 +7840,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Dissociative amnesia involves:",
         questionAr: "فقدان الذاكرة الانفصالي يشمل:",
         options: [
-          "Loss of vision",
-          "Weakness of legs",
+          "Loss of vision as part of everyday clinical practice",
+          "Weakness of legs as a clinical feature",
           "Inability to recall important personal information",
-          "Chronic pain"
+          "Chronic pain during regular contact with services"
         ],
         optionsAr: [
-          "فقدان الرؤية",
-          "ضعف الساقين",
+          "فقدان الرؤية كجزء من الممارسة السريرية اليومية",
+          "ضعف الساقين كسمة سريرية",
           "عدم القدرة على استرجاع معلومات شخصية هامة",
-          "ألم مزمن"
+          "ألم مزمن أثناء التواصل المنتظم مع الخدمات"
         ],
         correctIndex: 2,
         explanation: "Memory of personal information is affected. Dissociative amnesia is often linked to traumatic events.",
@@ -7860,15 +7860,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which nursing response suits a person with medically unexplained symptoms?",
         questionAr: "أي استجابة تمريضية تناسب شخصاً بأعراض غير مفسرة طبياً؟",
         options: [
-          "Repeat tests for reassurance",
-          "Say nothing is wrong",
-          "Refuse to see the patient",
+          "Repeat tests for reassurance at follow-up",
+          "Say nothing is wrong to avoid upsetting the patient",
+          "Refuse to see the patient throughout the period of admission",
           "Investigate thoroughly once rather than repeating tests"
         ],
         optionsAr: [
-          "تكرار الفحوصات للاطمئنان",
-          "القول إن لا شيء خاطئ",
-          "رفض رؤية المريض",
+          "تكرار الفحوصات للاطمئنان عند المتابعة",
+          "القول إن لا شيء خاطئ لتجنب مضايقة المريض",
+          "رفض رؤية المريض طوال فترة الإقامة العلاجية",
           "التحقيق بدقة مرة واحدة بدلاً من تكرار الفحوصات"
         ],
         correctIndex: 3,
@@ -7881,15 +7881,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي خطر ينتج عن التغطية التشخيصية؟",
         options: [
           "Missing a real physical illness",
-          "Overhydration",
-          "Hair loss",
-          "Hearing loss"
+          "Overhydration at each contact",
+          "Hair loss as a clinical feature",
+          "Hearing loss at assessment"
         ],
         optionsAr: [
           "إغفال مرض جسدي حقيقي",
-          "فرط ترطيب الجسم",
-          "تساقط الشعر",
-          "فقدان السمع"
+          "فرط ترطيب الجسم في كل تواصل",
+          "تساقط الشعر كسمة سريرية",
+          "فقدان السمع عند التقييم"
         ],
         correctIndex: 0,
         explanation: "New symptoms must be assessed. Diagnostic overshadowing can lead to untreated physical conditions.",
@@ -7902,14 +7902,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Increase dependence on tests",
           "Reduce repeated emergency visits",
-          "Delay diagnosis",
-          "Are not recommended"
+          "Delay diagnosis at review",
+          "Are not recommended in practice"
         ],
         optionsAr: [
           "تزيد الاعتماد على الفحوصات",
           "تقلل زيارات الطوارئ المتكررة",
-          "تؤخر التشخيص",
-          "غير موصى بها"
+          "تؤخر التشخيص عند المراجعة",
+          "غير موصى بها في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Continuity reduces crisis care. Regular brief appointments foster trust and early symptom management.",
@@ -7920,16 +7920,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Non-epileptic seizures should be managed with:",
         questionAr: "تُدار الاختلاجات غير الصرعية بـ:",
         options: [
-          "Intubation every time",
-          "High dose anticonvulsants always",
+          "Intubation every time as a recognised clinical presentation",
+          "High dose anticonvulsants always during the course of the illness",
           "Safe supportive care without unnecessary emergency intervention",
-          "Restraint"
+          "Restraint as a recognised feature in patients presenting with this clinical condition"
         ],
         optionsAr: [
-          "التنبيب في كل مرة",
-          "مضادات الاختلاج بجرعات عالية دائماً",
+          "التنبيب في كل مرة كعرض سريري معروف",
+          "مضادات الاختلاج بجرعات عالية دائماً أثناء مسار المرض",
           "رعاية داعمة آمنة دون تدخل طارئ غير مبرر",
-          "التقييد"
+          "التقييد كسمة معروفة لدى المرضى المصابين بهذه الحالة السريرية"
         ],
         correctIndex: 2,
         explanation: "They need calm safety measures. Overmedicalization risks iatrogenic harm and reinforces symptom focus.",
@@ -7940,15 +7940,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a dissociative experience?",
         questionAr: "أي مما يلي خبرة انفصالية؟",
         options: [
-          "Feeling hungry",
-          "Feeling cold",
-          "Feeling sleepy",
+          "Feeling hungry to keep things calm for now",
+          "Feeling cold to preserve rapport at all costs",
+          "Feeling sleepy during treatment",
           "Feeling detached from oneself or the world"
         ],
         optionsAr: [
-          "الشعور بالجوع",
-          "الشعور بالبرد",
-          "الشعور النعاس",
+          "الشعور بالجوع للحفاظ على الهدوء حالياً",
+          "الشعور بالبرد للحفاظ على العلاقة بأي ثمن",
+          "الشعور النعاس أثناء فترة العلاج",
           "الشعور بالانفصال عن الذات أو عن العالم"
         ],
         correctIndex: 3,
@@ -7961,15 +7961,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج يساعد الأعراض الجسدية؟",
         options: [
           "CBT focused on living with symptoms and function",
-          "Repeated imaging",
-          "Opioids long term",
-          "Isolation"
+          "Repeated imaging during routine ward-based care",
+          "Opioids long term during the illness",
+          "Isolation during ordinary outpatient contact"
         ],
         optionsAr: [
           "العلاج المعرفي السلوكي الموجه نحو التعايش مع الأعراض والوظيفة",
-          "التصوير المتكرر",
-          "المواد الأفيونية على المدى الطويل",
-          "العزل"
+          "التصوير المتكرر أثناء الرعاية الروتينية في الجناح",
+          "المواد الأفيونية على المدى الطويل أثناء مسار المرض",
+          "العزل أثناء التواصل العادي في العيادة الخارجية"
         ],
         correctIndex: 0,
         explanation: "It improves function and distress. Opioids risk dependence, and repeated imaging causes radiation harm.",
@@ -7980,16 +7980,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient requests a fifth scan for the same abdominal pain. The nurse should:",
         questionAr: "مريض يطلب خامس صورة لنفس ألم البطن. على الممرضة:",
         options: [
-          "Arrange the scan",
+          "Arrange the scan in response to the current presentation",
           "Acknowledge the fear, explain the agreed plan and involve the team",
-          "Tell him he is imagining it",
-          "Refuse to talk"
+          "Tell him he is imagining it in the course of regular follow-up",
+          "Refuse to talk as the main focus of care throughout the current treatment episode"
         ],
         optionsAr: [
-          "ترتيب التصوير",
+          "ترتيب التصوير استجابة للحالة الحالية المعروضة",
           "الاعتراف بالخوف، وشرح الخطة المتفق عليها وإشراك الفريق",
-          "إخباره أنه يتخيل ذلك",
-          "رفض التحدث"
+          "إخباره أنه يتخيل ذلك في سياق المتابعة المنتظمة",
+          "رفض التحدث كمحور رئيسي للرعاية طوال فترة العلاج الحالية"
         ],
         correctIndex: 1,
         explanation: "Consistent limits with empathy work best. Reassurance without reinforcement prevents unnecessary tests.",
@@ -8000,16 +8000,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient has a non-epileptic seizure on the ward. The nurse should:",
         questionAr: "مريض لديه اختلاج غير صرعي في القسم. على الممرضة:",
         options: [
-          "Call a code and intubate",
-          "Restrain limbs",
+          "Call a code and intubate rather than exploring the underlying concern",
+          "Restrain limbs as the main focus of care throughout the current treatment episode",
           "Protect from injury, stay calm and let it resolve without emergency intubation",
-          "Give oxygen only"
+          "Give oxygen only instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "استدعاء الكود وتنبيب المريض",
-          "تقييد الأطراف",
+          "استدعاء الكود وتنبيب المريض بدلاً من استكشاف القلق الأساسي",
+          "تقييد الأطراف كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
           "الحماية من الإصابة، والبقاء هادئاً والسماح بزواله دون تنبيب طارئ",
-          "إعطاء الأكسجين فقط"
+          "إعطاء الأكسجين فقط بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 2,
         explanation: "Safety with calm support is appropriate. Intubation or restraint risks trauma and injury escalation.",
@@ -8020,15 +8020,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why should the family be involved in the plan?",
         questionAr: "لماذا تُشرك الأسرة في الخطة؟",
         options: [
-          "To blame them",
-          "To hide the diagnosis",
-          "To reduce staffing",
+          "To blame them instead of asking about the patient's experience",
+          "To hide the diagnosis to keep things calm for now",
+          "To reduce staffing without checking for physical causes",
           "To stop them pursuing tests the plan does not support"
         ],
         optionsAr: [
-          "لومهم",
-          "إخفاء التشخيص",
-          "تقليل الكوادر",
+          "لومهم بدلاً من السؤال عن تجربة المريض",
+          "إخفاء التشخيص للحفاظ على الهدوء حالياً",
+          "تقليل الكوادر دون التحقق من الأسباب الجسدية",
           "لمنعهم من السعي خلف فحوصات لا تدعمها الخطة"
         ],
         correctIndex: 3,
@@ -8051,16 +8051,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Valid consent requires:",
         questionAr: "تتطلب الموافقة الصحيحة:",
         options: [
-          "A signature only",
+          "A signature only at assessment",
           "Information, capacity and voluntariness",
-          "Family agreement",
-          "A doctor's decision"
+          "Family agreement as a clinical feature",
+          "A doctor's decision as part of the history"
         ],
         optionsAr: [
-          "توقيع فقط",
+          "توقيع فقط عند التقييم",
           "المعلومات والأهلية والطواعية",
-          "اتفاق العائلة",
-          "قرار الطبيب"
+          "اتفاق العائلة كسمة سريرية",
+          "قرار الطبيب كجزء من التاريخ المرضي"
         ],
         correctIndex: 1,
         explanation: "All three elements are needed. Valid consent ensures the person understands, can decide, and acts freely.",
@@ -8071,16 +8071,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Capacity in a clinical setting means:",
         questionAr: "الأهلية في السياق الإكلينيكي تعني:",
         options: [
-          "The same for every decision",
-          "Removed by any diagnosis",
+          "The same for every decision on the ward",
+          "Removed by any diagnosis in practice",
           "Decision specific and can fluctuate",
-          "Permanent"
+          "Permanent during the session"
         ],
         optionsAr: [
-          "نفسه لكل قرار",
-          "يزول بأي تشخيص",
+          "نفسه لكل قرار في الجناح",
+          "يزول بأي تشخيص في الممارسة",
           "محدد للقرار وقابل للتغير",
-          "دائم"
+          "دائم أثناء الجلسة"
         ],
         correctIndex: 2,
         explanation: "Capacity is assessed separately for each decision. A person may lack capacity for one choice but not another.",
@@ -8091,15 +8091,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Confidentiality may be broken when:",
         questionAr: "يجوز كسر السرية عندما:",
         options: [
-          "A relative asks",
-          "A colleague is curious",
-          "The patient is quiet",
+          "A relative asks as part of the clinical picture during episodes of this particular disorder",
+          "A colleague is curious during regular contact with services",
+          "The patient is quiet when planning the next stage of care",
           "There is serious risk to life or a legal duty such as child protection"
         ],
         optionsAr: [
-          "يسأل قريب",
-          "يكون زميل فضولياً",
-          "يكون المريض هادئاً",
+          "يسأل قريب كجزء من الصورة السريرية أثناء نوبات هذا الاضطراب تحديداً",
+          "يكون زميل فضولياً أثناء التواصل المنتظم مع الخدمات",
+          "يكون المريض هادئاً عند التخطيط للمرحلة التالية من الرعاية",
           "يكون هناك خطر جسيم على الحياة أو واجب قانوني مثل حماية الطفل"
         ],
         correctIndex: 3,
@@ -8112,15 +8112,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض فصام يرفض تحليلاً. على الممرضة:",
         options: [
           "Assess capacity and respect a capable refusal",
-          "Take it anyway",
-          "Ask the family to force it",
-          "Threaten him"
+          "Take it anyway in daily practice",
+          "Ask the family to force it for the present",
+          "Threaten him during routine ward-based care"
         ],
         optionsAr: [
           "تقييم الأهلية واحترام الرفض من ذوي الأهلية",
-          "إجراؤه على أي حال",
-          "طلب العائلة إجباره",
-          "تهديده"
+          "إجراؤه على أي حال في الممارسة اليومية",
+          "طلب العائلة إجباره في الوقت الحالي",
+          "تهديده أثناء الرعاية الروتينية في الجناح"
         ],
         correctIndex: 0,
         explanation: "Diagnosis does not remove capacity. Forcing a test without valid consent risks trauma and legal issues.",
@@ -8133,13 +8133,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Beneficence",
           "Autonomy",
-          "Justice",
+          "Justice on the ward",
           "Non-maleficence"
         ],
         optionsAr: [
           "الإحسان",
           "الاستقلالية",
-          "العدالة",
+          "العدالة في الجناح",
           "عدم الإضرار"
         ],
         correctIndex: 1,
@@ -8151,16 +8151,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Records should be written:",
         questionAr: "تكتب السجلات:",
         options: [
-          "From memory days later",
+          "From memory days later of symptoms",
           "With opinions about the patient",
           "Contemporaneously and factually",
-          "In the corridor"
+          "In the corridor at each contact"
         ],
         optionsAr: [
-          "من الذاكرة بعد أيام",
+          "من الذاكرة بعد أيام من الأعراض",
           "مع الآراء حول المريض",
           "في وقتها وبشكل واقعي",
-          "في الممر"
+          "في الممر في كل تواصل"
         ],
         correctIndex: 2,
         explanation: "Timely factual notes are reliable. Delayed or opinionated records can mislead and harm patient care.",
@@ -8171,15 +8171,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "If a record needs correction the nurse should:",
         questionAr: "إذا احتاج السجل تصحيحاً على الممرضة:",
         options: [
-          "Rewrite the original",
-          "Delete the page",
-          "Ask a colleague to sign",
+          "Rewrite the original in this clinical context",
+          "Delete the page during ordinary outpatient contact",
+          "Ask a colleague to sign during routine ward-based care",
           "Add a clearly dated late entry, never alter the original"
         ],
         optionsAr: [
-          "إعادة كتابة الأصل",
-          "حذف الصفحة",
-          "طلب توقيع زميل",
+          "إعادة كتابة الأصل في هذا السياق السريري",
+          "حذف الصفحة أثناء التواصل العادي في العيادة الخارجية",
+          "طلب توقيع زميل أثناء الرعاية الروتينية في الجناح",
           "إضافة إدخال متأخر مؤرخ بوضوح وعدم تعديل الأصل مطلقاً"
         ],
         correctIndex: 3,
@@ -8192,15 +8192,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي مناصرة؟",
         options: [
           "Arranging an interpreter so the person can decide",
-          "Deciding for the person",
-          "Avoiding family contact",
-          "Ignoring complaints"
+          "Deciding for the person during the session",
+          "Avoiding family contact to preserve rapport at all costs",
+          "Ignoring complaints in routine care"
         ],
         optionsAr: [
           "ترتيب مترجم لكي يتمكن الشخص من اتخاذ القرار",
-          "اتخاذ القرار نيابة عن الشخص",
-          "تجنب الاتصال بالعائلة",
-          "تجاهل الشكاوى"
+          "اتخاذ القرار نيابة عن الشخص أثناء الجلسة",
+          "تجنب الاتصال بالعائلة للحفاظ على العلاقة بأي ثمن",
+          "تجاهل الشكاوى في الرعاية الروتينية"
         ],
         correctIndex: 0,
         explanation: "Advocacy amplifies the person's voice. Arranging an interpreter empowers informed decision-making.",
@@ -8211,16 +8211,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A doctor's order appears unsafe. The nurse should:",
         questionAr: "أمر طبيب يبدو غير آمن. على الممرضة:",
         options: [
-          "Follow it without question",
+          "Follow it without question to keep things calm for now",
           "Question it through the proper channel before acting",
-          "Ignore it silently",
-          "Tell the patient to complain"
+          "Ignore it silently to bring the contact to a close",
+          "Tell the patient to complain for the present"
         ],
         optionsAr: [
-          "اتباعه دون سؤال",
+          "اتباعه دون سؤال للحفاظ على الهدوء حالياً",
           "الاستفسار عنه بالطريقة المناسبة قبل التصرف",
-          "تجاهله بصمت",
-          "إخبار المريض بالشكوى"
+          "تجاهله بصمت لإنهاء التواصل بسرعة",
+          "إخبار المريض بالشكوى في الوقت الحالي"
         ],
         correctIndex: 1,
         explanation: "Nurses are accountable for their actions. Questioning unsafe orders prevents harm and ensures safe care.",
@@ -8231,16 +8231,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A family demands to know whether their adult relative is on the ward. The nurse should:",
         questionAr: "أسرة تطالب بمعرفة وجود قريبها البالغ في القسم. على الممرضة:",
         options: [
-          "Confirm immediately",
-          "Give the room number",
+          "Confirm immediately in place of a structured care plan",
+          "Give the room number rather than exploring the underlying concern",
           "Explain that information cannot be confirmed without consent",
-          "Say he is not there"
+          "Say he is not there instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "التأكيد فوراً",
-          "إعطاء رقم الغرفة",
+          "التأكيد فوراً بدلاً من خطة رعاية منظمة",
+          "إعطاء رقم الغرفة بدلاً من استكشاف القلق الأساسي",
           "شرح أن المعلومات لا يمكن تأكيدها بدون موافقة",
-          "القول إنه غير موجود"
+          "القول إنه غير موجود بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 2,
         explanation: "Confidentiality applies even to presence. Disclosing without consent breaches trust and legal obligations.",
@@ -8251,15 +8251,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with delirium wants to leave against advice. The nurse should:",
         questionAr: "مريض هذيان يريد المغادرة ضد النصيحة. على الممرضة:",
         options: [
-          "Physically block the door",
-          "Let him leave without assessment",
-          "Sedate him immediately",
+          "Physically block the door as a commonly recognised feature",
+          "Let him leave without assessment to maintain a friendly atmosphere",
+          "Sedate him immediately during the session",
           "Assess capacity and immediate risk and follow law and policy"
         ],
         optionsAr: [
-          "منع الباب جسدياً",
-          "السترك له بالمغادرة بدون تقييم",
-          "تخديره فوراً",
+          "منع الباب جسدياً كسمة معروفة شائعة",
+          "السترك له بالمغادرة بدون تقييم للحفاظ على جو ودي",
+          "تخديره فوراً أثناء الجلسة",
           "السماح له بالمغادرة بدون تقييم"
         ],
         correctIndex: 3,
@@ -8272,15 +8272,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء يحمي ممرضة تبلغ عن ممارسة غير آمنة؟",
         options: [
           "Reporting through the designated channel with factual records",
-          "Posting on social media",
-          "Telling patients",
-          "Waiting until someone is harmed"
+          "Posting on social media to maintain a friendly atmosphere",
+          "Telling patients to settle the situation quickly",
+          "Waiting until someone is harmed during the session"
         ],
         optionsAr: [
           "الإبلاغ عبر القناة المخصصة مع سجلات واقعية",
-          "النشر على وسائل التواصل الاجتماعي",
-          "إخبار المرضى",
-          "الانتظار حتى يتضرر شخص ما"
+          "النشر على وسائل التواصل الاجتماعي للحفاظ على جو ودي",
+          "إخبار المرضى لتهدئة الموقف بسرعة",
+          "الانتظار حتى يتضرر شخص ما أثناء الجلسة"
         ],
         correctIndex: 0,
         explanation: "Proper channels give protection. Reporting factually supports accountability through protected channels.",
@@ -8302,16 +8302,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Detention under mental health law requires:",
         questionAr: "يتطلب الاحتجاز وفق قانون الصحة النفسية:",
         options: [
-          "A doctor's opinion alone",
-          "A family request",
+          "A doctor's opinion alone in this disorder",
+          "A family request as part of the clinical picture",
           "A specific legal process with criteria and review",
-          "A nurse's judgement"
+          "A nurse's judgement within the usual treatment setting"
         ],
         optionsAr: [
-          "رأي الطبيب وحده",
-          "طلب العائلة",
+          "رأي الطبيب وحده في هذا الاضطراب",
+          "طلب العائلة كجزء من الصورة السريرية",
           "عملية قانونية محددة مع معايير ومراجعة",
-          "تقدير الممرضة"
+          "تقدير الممرضة ضمن بيئة العلاج المعتادة"
         ],
         correctIndex: 2,
         explanation: "Legal authority is required. Due process ensures detention is proportionate and protects patient rights.",
@@ -8322,15 +8322,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Restraint is justified only for:",
         questionAr: "يُبرر التقييد فقط لـ:",
         options: [
-          "Staff shortage",
-          "Punishment",
-          "Routine night care",
+          "Staff shortage during the illness",
+          "Punishment within mental health practice",
+          "Routine night care at assessment",
           "Immediate danger to the person or others"
         ],
         optionsAr: [
-          "نقص الموظفين",
-          "العقاب",
-          "رعاية الليل الروتينية",
+          "نقص الموظفين أثناء مسار المرض",
+          "العقاب ضمن ممارسة الصحة النفسية",
+          "رعاية الليل الروتينية عند التقييم",
           "الخطر الفوري على الشخص أو الآخرين"
         ],
         correctIndex: 3,
@@ -8343,15 +8343,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي وضعية يجب ألا تُستخدم في التقييد؟",
         options: [
           "Face down with pressure on the chest",
-          "Sitting supported",
-          "Lying on the side",
-          "Standing with support"
+          "Sitting supported to avoid upsetting the patient",
+          "Lying on the side at assessment",
+          "Standing with support at each contact"
         ],
         optionsAr: [
           "الوجه للأفل مع ضغط على الصدر",
-          "الجلوس مدعوماً",
-          "الاستلقاء على الجانب",
-          "الوقوف مع الدعم"
+          "الجلوس مدعوماً لتجنب مضايقة المريض",
+          "الاستلقاء على الجانب عند التقييم",
+          "الوقوف مع الدعم في كل تواصل"
         ],
         correctIndex: 0,
         explanation: "Prone restraint risks asphyxia. It compromises breathing and is associated with fatal outcomes.",
@@ -8362,16 +8362,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A detained patient keeps the right to:",
         questionAr: "المحتجز يحتفظ بحق:",
         options: [
-          "Nothing",
+          "Nothing in routine care",
           "Information, legal advice and complaint",
-          "Only medication",
-          "Silence"
+          "Only medication as part of the history",
+          "Silence during regular contact with services"
         ],
         optionsAr: [
-          "لا شيء",
+          "لا شيء في الرعاية الروتينية",
           "المعلومات، المشورة القانونية والشكوى",
-          "الدواء فقط",
-          "الصمت"
+          "الدواء فقط كجزء من التاريخ المرضي",
+          "الصمت أثناء التواصل المنتظم مع الخدمات"
         ],
         correctIndex: 1,
         explanation: "Rights continue even while the person is detained. Denying access to information or legal advice violates human rights.",
@@ -8382,16 +8382,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "How often should a restrained patient be monitored?",
         questionAr: "كم مرة يُراقب المريض المقيد؟",
         options: [
-          "Once per shift",
-          "Twice daily",
+          "Once per shift on the ward",
+          "Twice daily during the session",
           "Continuously, with regular review",
-          "Weekly"
+          "Weekly at each contact"
         ],
         optionsAr: [
-          "مرة في النوبة",
-          "مرتين يومياً",
+          "مرة في النوبة في الجناح",
+          "مرتين يومياً أثناء الجلسة",
           "باستمرار، مع مراجعة منتظمة",
-          "أسبوعياً"
+          "أسبوعياً في كل تواصل"
         ],
         correctIndex: 2,
         explanation: "Continuous observation is required. Intermittent checks may miss rapid deterioration or distress.",
@@ -8402,15 +8402,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is acceptable before restraint?",
         questionAr: "أي مما يلي مقبول قبل التقييد؟",
         options: [
-          "Threatening the patient",
-          "Ignoring early signs",
-          "Calling security first",
+          "Threatening the patient as the central element of care",
+          "Ignoring early signs as a first step",
+          "Calling security first at each contact",
           "De-escalation and offering medication voluntarily"
         ],
         optionsAr: [
-          "تهديد المريض",
-          "تجاهل العلامات المبكرة",
-          "اتصال بالأمن أولاً",
+          "تهديد المريض كعنصر مركزي في الرعاية",
+          "تجاهل العلامات المبكرة كخطوة أولى",
+          "اتصال بالأمن أولاً في كل تواصل",
           "خفض التصعيد وتقديم الدواء طواعية"
         ],
         correctIndex: 3,
@@ -8423,15 +8423,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تقييد مكالمات المريض يتطلب:",
         options: [
           "Legal authority and clear justification",
-          "Nurse preference",
-          "Family request",
-          "No reason"
+          "Nurse preference at assessment",
+          "Family request during the illness",
+          "No reason as an element of the assessment"
         ],
         optionsAr: [
           "السلطة القانونية والتبرير الواضح",
-          "تفضيل الممرضة",
-          "طلب العائلة",
-          "بلا سبب"
+          "تفضيل الممرضة عند التقييم",
+          "طلب العائلة أثناء مسار المرض",
+          "بلا سبب كعنصر من عناصر التقييم"
         ],
         correctIndex: 0,
         explanation: "Contact rights are protected by law and need authority to restrict. Restricting communication without legal basis violates patient rights and can worsen trust.",
@@ -8442,16 +8442,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Documentation of restraint must include:",
         questionAr: "توثيق التقييد يجب أن يشمل:",
         options: [
-          "Only the time",
+          "Only the time throughout ongoing community support",
           "Reason, alternatives tried, duration and condition",
-          "The nurse's opinion",
-          "Nothing if brief"
+          "The nurse's opinion as part of the standard ward routine",
+          "Nothing if brief to avoid a difficult conversation"
         ],
         optionsAr: [
-          "الوقت فقط",
+          "الوقت فقط طوال الدعم المجتمعي المستمر",
           "السبب، البدائل المجربة، المدة والحالة",
-          "رأي الممرضة",
-          "لا شيء إذا كان مختصراً"
+          "رأي الممرضة كجزء من روتين الجناح المعتاد",
+          "لا شيء إذا كان مختصراً لتجنب محادثة صعبة"
         ],
         correctIndex: 1,
         explanation: "A complete record of the episode is legally required. Inadequate documentation risks legal consequences and prevents learning from incidents.",
@@ -8462,16 +8462,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which reduces restrictive practice most?",
         questionAr: "أي مما يلي يقلل الممارسة التقييدية أكثر؟",
         options: [
-          "More restraint rooms",
-          "Fewer staff",
+          "More restraint rooms as a possible explanation",
+          "Fewer staff as a clinical feature",
           "Prevention training with trigger awareness",
-          "Longer detentions"
+          "Longer detentions as part of the history"
         ],
         optionsAr: [
-          "المزيد من غرف التقييد",
-          "موظفون أقل",
+          "المزيد من غرف التقييد كتفسير محتمل",
+          "موظفون أقل كسمة سريرية",
           "تدريب الوقاية مع الوعي بالمحفزات",
-          "احتجازات أطول"
+          "احتجازات أطول كجزء من التاريخ المرضي"
         ],
         correctIndex: 2,
         explanation: "Prevention training reduces incidents. More rooms or longer detentions increase trauma, while fewer staff heighten risks without addressing causes.",
@@ -8482,15 +8482,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A detained patient asks why he cannot leave. The nurse should:",
         questionAr: "محتجز يسأل لماذا لا يستطيع المغادرة. على الممرضة:",
         options: [
-          "Say it is hospital policy",
-          "Refuse to answer",
-          "Tell him to ask the police",
+          "Say it is hospital policy as the primary goal of treatment",
+          "Refuse to answer rather than exploring the underlying concern",
+          "Tell him to ask the police instead of assessing capacity and risk",
           "Explain the legal reason in plain words and give written information"
         ],
         optionsAr: [
-          "القول إنها سياسة المستشفى",
-          "الرفض للإجابة",
-          "إخباره بسؤال الشرطة",
+          "القول إنها سياسة المستشفى كهدف رئيسي للعلاج",
+          "الرفض للإجابة بدلاً من استكشاف القلق الأساسي",
+          "إخباره بسؤال الشرطة بدلاً من تقييم القدرة والخطر",
           "شرح السبب القانوني بكلمات واضحة وإعطاء معلومات مكتوبة"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "زميل يقترح تقييد مريض لنقص الطاقم. على الممرضة:",
         options: [
           "Refuse and escalate, because restraint is only for immediate danger",
-          "Agree to help the team",
-          "Restrain briefly",
-          "Document it as safety"
+          "Agree to help the team throughout the current treatment episode",
+          "Restrain briefly instead of asking about the patient's experience",
+          "Document it as safety to avoid raising further concerns"
         ],
         optionsAr: [
           "الرفض والتصعيد، لأن التقييد هو فقط للخطر الفوري",
-          "الموافقة لمساعدة الفريق",
-          "التقييد لفترة قصيرة",
-          "توثيق ذلك كأمان"
+          "الموافقة لمساعدة الفريق طوال فترة العلاج الحالية",
+          "التقييد لفترة قصيرة بدلاً من السؤال عن تجربة المريض",
+          "توثيق ذلك كأمان لتجنب إثارة مخاوف إضافية"
         ],
         correctIndex: 0,
         explanation: "Staffing is never a justification. Using restraint for convenience risks harm and breaches ethical standards of care.",
@@ -8522,16 +8522,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "What should follow every episode of restrictive practice?",
         questionAr: "ما الذي يجب أن يتبع كل واقعة ممارسة تقييدية؟",
         options: [
-          "Avoid discussing it",
+          "Avoid discussing it instead of reviewing the current care plan",
           "Debrief the patient and staff and review what could prevent recurrence",
-          "Blame the patient",
-          "Delete the record"
+          "Blame the patient instead of involving family or carers",
+          "Delete the record when planning the next stage of care"
         ],
         optionsAr: [
-          "تجنب مناقشتها",
+          "تجنب مناقشتها بدلاً من مراجعة خطة الرعاية الحالية",
           "إجراء جلسة استخلاص للمعلومات للمريض والموظفين ومراجعة ما يمكن أن يمنع التكرار",
-          "لوم المريض",
-          "حذف السجل"
+          "لوم المريض بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "حذف السجل عند التخطيط للمرحلة التالية من الرعاية"
         ],
         correctIndex: 1,
         explanation: "Review prevents repetition. Avoiding discussion or blaming the patient increases risks and neglects systemic improvements.",
@@ -8553,15 +8553,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "The therapeutic milieu refers to:",
         questionAr: "تشير البيئة العلاجية إلى:",
         options: [
-          "Only the building",
-          "Only medication",
-          "Only group therapy",
+          "Only the building as a possible explanation",
+          "Only medication in the course of regular follow-up",
+          "Only group therapy throughout the current treatment episode",
           "The deliberate use of the whole ward as treatment"
         ],
         optionsAr: [
-          "المبنى فقط",
-          "الأدوية فقط",
-          "العلاج الجماعي فقط",
+          "المبنى فقط كتفسير محتمل",
+          "الأدوية فقط في سياق المتابعة المنتظمة",
+          "العلاج الجماعي فقط طوال فترة العلاج الحالية",
           "الاستخدام المتعمد لكل الجناح كعلاج"
         ],
         correctIndex: 3,
@@ -8574,15 +8574,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي جزء من البيئة العلاجية؟",
         options: [
           "Predictable routines kept as promised",
-          "Frequent rule changes",
-          "Unplanned activity",
-          "Staff inconsistency"
+          "Frequent rule changes in this setting",
+          "Unplanned activity in this clinical context",
+          "Staff inconsistency during care"
         ],
         optionsAr: [
           "الروتين المتوقع الذي يُحافظ عليه كما وُعِد",
-          "التغييرات المتكررة في القواعد",
-          "النشاط غير التخطيطي",
-          "عدم اتساق الطاقم"
+          "التغييرات المتكررة في القواعد في هذا السياق",
+          "النشاط غير التخطيطي في هذا السياق السريري",
+          "عدم اتساق الطاقم أثناء الرعاية"
         ],
         correctIndex: 0,
         explanation: "Predictability provides safety. Inconsistent routines can increase anxiety and disorientation, hindering therapeutic progress.",
@@ -8593,16 +8593,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Safety rounds are:",
         questionAr: "جولات السلامة:",
         options: [
-          "A formality",
+          "A formality during the initial period of care",
           "A practical way to find risk before harm occurs",
-          "Done once a year",
-          "Optional"
+          "Done once a year after the last drink",
+          "Optional as part of the diagnostic picture"
         ],
         optionsAr: [
-          "شكلية",
+          "شكلية أثناء الفترة الأولية من الرعاية",
           "طريقة عملية لإيجاد الخطر قبل وقوع الضرر",
-          "تُجرى مرة في السنة",
-          "اختيارية"
+          "تُجرى مرة في السنة بعد آخر مشروب",
+          "اختيارية كجزء من الصورة التشخيصية"
         ],
         correctIndex: 1,
         explanation: "Safety rounds are an active way of finding risk before harm. They allow staff to identify environmental hazards and intervene early.",
@@ -8613,16 +8613,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which item requires a clear belongings policy?",
         questionAr: "أي شيء يحتاج سياسة واضحة للمتعلقات؟",
         options: [
-          "Books",
-          "Socks",
+          "Books in routine care",
+          "Socks in this context",
           "Lighters, sharps and glass",
-          "Pillows"
+          "Pillows in this clinical context"
         ],
         optionsAr: [
-          "الكتب",
-          "الجوارب",
+          "الكتب في الرعاية الروتينية",
+          "الجوارب في هذا السياق السريري",
           "الولاعات، الأدوات الحادة والزجاج",
-          "الوسائد"
+          "الوسائد في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Lighters, sharps and glass are common ward risks. A clear policy reduces access to potential weapons or self-harm tools.",
@@ -8633,15 +8633,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Groups on a ward should be:",
         questionAr: "يجب أن تكون المجموعات في القسم:",
         options: [
-          "Compulsory and large",
-          "Unstructured",
-          "Without confidentiality",
+          "Compulsory and large during the session",
+          "Unstructured during episodes of the disorder",
+          "Without confidentiality during treatment",
           "Small, predictable and voluntary where possible"
         ],
         optionsAr: [
-          "إجبارية وكبيرة",
-          "غير منظمة",
-          "بدون سرية",
+          "إجبارية وكبيرة أثناء الجلسة",
+          "غير منظمة أثناء نوبات الاضطراب",
+          "بدون سرية أثناء فترة العلاج",
           "صغيرة، متوقعة وطوعية حيثما أمكن"
         ],
         correctIndex: 3,
@@ -8654,15 +8654,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي خرق للحدود؟",
         options: [
           "Accepting a valuable gift from a patient",
-          "Explaining ward rules",
-          "Attending handover",
-          "Keeping appointments"
+          "Explaining ward rules during the session",
+          "Attending handover as a first step",
+          "Keeping appointments at assessment"
         ],
         optionsAr: [
           "قبول هدية ثمينة من مريض",
-          "شرح قواعد القسم",
-          "حضور التسليم",
-          "الالتزام بالمواعيد"
+          "شرح قواعد القسم أثناء الجلسة",
+          "حضور التسليم كخطوة أولى",
+          "الالتزام بالمواعيد عند التقييم"
         ],
         correctIndex: 0,
         explanation: "Accepting valuable gifts exploits the therapeutic relationship. It creates power imbalances and compromises professional boundaries.",
@@ -8673,16 +8673,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why involve patients in chores and planning?",
         questionAr: "لماذا نشرك المرضى في المهام والتخطيط؟",
         options: [
-          "To save staff time",
+          "To save staff time during the session",
           "Contribution builds self worth and reduces passivity",
-          "To punish them",
-          "To fill the day"
+          "To punish them as part of everyday clinical practice",
+          "To fill the day in response to the current presentation"
         ],
         optionsAr: [
-          "لتوفير وقت الطاقم",
+          "لتوفير وقت الطاقم أثناء الجلسة",
           "المساهمة تبني احترام الذات وتقلل السلبية",
-          "لمعاقبتهم",
-          "لملء اليوم"
+          "لمعاقبتهم كجزء من الممارسة السريرية اليومية",
+          "لملء اليوم استجابة للحالة الحالية المعروضة"
         ],
         correctIndex: 1,
         explanation: "Participation itself is part of the treatment. Involving patients in meaningful activities fosters a sense of purpose and reduces reliance on staff.",
@@ -8693,16 +8693,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which staff behaviour matters most?",
         questionAr: "أي سلوك للطاقم أهم؟",
         options: [
-          "Individual brilliance",
-          "Strictness",
+          "Individual brilliance in practice",
+          "Strictness during treatment",
           "Consistency between all staff",
-          "Distance"
+          "Distance in this setting"
         ],
         optionsAr: [
-          "التميز الفردي",
-          "الصرامة",
+          "التميز الفردي في الممارسة",
+          "الصرامة أثناء فترة العلاج",
           "الاتساق بين جميع أفراد الطاقم",
-          "المسافة"
+          "المسافة في هذا السياق"
         ],
         correctIndex: 2,
         explanation: "Consistency between staff is what builds trust. Mixed messages from staff can confuse patients and undermine therapeutic alliances.",
@@ -8713,15 +8713,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Long unstructured periods on a ward tend to:",
         questionAr: "الفترات الطويلة بلا بنية في القسم:",
         options: [
-          "Improve recovery",
-          "Reduce risk",
-          "Replace therapy",
+          "Improve recovery at each contact",
+          "Reduce risk at assessment",
+          "Replace therapy during care",
           "Increase anxiety and conflict"
         ],
         optionsAr: [
-          "تحسن التعافي",
-          "تقلل الخطر",
-          "تحل محل العلاج",
+          "تحسن التعافي في كل تواصل",
+          "تقلل الخطر عند التقييم",
+          "تحل محل العلاج أثناء الرعاية",
           "تزيد القلق والنزاع"
         ],
         correctIndex: 3,
@@ -8734,15 +8734,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض يطلب من ممرضة إخفاء هاتفه عن الطاقم. على الممرضة:",
         options: [
           "Explain the policy honestly and involve the team",
-          "Hide the phone",
-          "Confiscate it without explanation",
-          "Ignore the request"
+          "Hide the phone during the session",
+          "Confiscate it without explanation at review",
+          "Ignore the request to avoid distressing the patient"
         ],
         optionsAr: [
           "شرح السياسة بصدق وإشراك الفريق",
-          "إخفاء الهاتف",
-          "مصادرته دون توضيح",
-          "تجاهل الطلب"
+          "إخفاء الهاتف أثناء الجلسة",
+          "مصادرته دون توضيح عند المراجعة",
+          "تجاهل الطلب لتجنب إزعاج المريض"
         ],
         correctIndex: 0,
         explanation: "Honesty and consistency protect safety. Concealing items can compromise safety and erode trust, while transparency fosters collaboration.",
@@ -8753,16 +8753,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A nurse notices a colleague is unusually close to one patient. The nurse should:",
         questionAr: "ممرضة تلاحظ زميلاً قريباً بشكل غير معتاد من مريض. عليها:",
         options: [
-          "Ignore it",
+          "Ignore it instead of asking about the patient's experience",
           "Raise it with the colleague or supervisor as a boundary concern",
-          "Tell other patients",
-          "Join in"
+          "Tell other patients before checking the patient's understanding",
+          "Join in without asking what matters to the patient"
         ],
         optionsAr: [
-          "تجاهلها",
+          "تجاهلها بدلاً من السؤال عن تجربة المريض",
           "إثارتها مع الزميل أو المشرف كقضية حدود",
-          "إخبار المرضى الآخرين",
-          "المشاركة فيها"
+          "إخبار المرضى الآخرين قبل التحقق من فهم المريض",
+          "المشاركة فيها دون السؤال عما يهم المريض"
         ],
         correctIndex: 1,
         explanation: "Boundary issues need early, respectful action. Addressing concerns promptly prevents exploitation and maintains a professional therapeutic environment.",
@@ -8773,16 +8773,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which finding on a safety round needs immediate action?",
         questionAr: "أي موجودة في جولة السلامة تحتاج إجراء فورياً؟",
         options: [
-          "A crooked picture",
-          "A dull noticeboard",
+          "A crooked picture in this clinical context",
+          "A dull noticeboard at assessment",
           "An exposed ligature point in a bathroom",
-          "A cold cup of tea"
+          "A cold cup of tea as a clinical feature"
         ],
         optionsAr: [
-          "صورة معوجة",
-          "لوحة إعلانات باهتة",
+          "صورة معوجة في هذا السياق السريري",
+          "لوحة إعلانات باهتة عند التقييم",
           "نقطة ربط مكشوفة في الحمام",
-          "فنجان شاي بارد"
+          "فنجان شاي بارد كسمة سريرية"
         ],
         correctIndex: 2,
         explanation: "Ligature points are high risk. Immediate action is critical to prevent suicide attempts and ensure patient safety in vulnerable areas.",
@@ -8805,15 +8805,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الاكتئاب في العمر المتأخر يظهر غالباً كـ:",
         options: [
           "Physical complaints and weight loss",
-          "Euphoria",
-          "Hyperactivity",
-          "Grandiosity"
+          "Euphoria in this disorder",
+          "Hyperactivity during the session",
+          "Grandiosity during the illness"
         ],
         optionsAr: [
           "شكاوى جسدية وفقدان الوزن",
-          "نشوة",
-          "فرط نشاط",
-          "عظمة"
+          "نشوة في هذا الاضطراب",
+          "فرط نشاط أثناء الجلسة",
+          "عظمة أثناء مسار المرض"
         ],
         correctIndex: 0,
         explanation: "Physical complaints are a common presentation of depression. Older adults may somatize emotional distress, masking underlying mood disorders.",
@@ -8824,16 +8824,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Confusion in an older adult is:",
         questionAr: "التشوش عند مسن:",
         options: [
-          "Normal ageing",
+          "Normal ageing in the overall presentation",
           "Never normal for age and needs investigation",
-          "Always dementia",
-          "Untreatable"
+          "Always dementia during the initial period of care",
+          "Untreatable as a possible explanation"
         ],
         optionsAr: [
-          "شيخوخة طبيعية",
+          "شيخوخة طبيعية في الصورة العامة للحالة",
           "ليست طبيعية أبداً للعمر وتحتاج تحقيقاً",
-          "خرف دائماً",
-          "غير قابلة للعلاج"
+          "خرف دائماً أثناء الفترة الأولية من الرعاية",
+          "غير قابلة للعلاج كتفسير محتمل"
         ],
         correctIndex: 1,
         explanation: "There is always a cause to find. Confusion in older adults can stem from reversible conditions like infections or medication side effects.",
@@ -8847,13 +8847,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "Start high and fast",
           "Double the adult dose",
           "Start low and go slow",
-          "Avoid all drugs"
+          "Avoid all drugs on the ward"
         ],
         optionsAr: [
           "ابدأ بجرعة عالية وسريعة",
           "مضاعفة جرعة البالغين",
           "ابدأ بجرعة منخفضة وتقدم ببطء",
-          "تجنب جميع الأدوية"
+          "تجنب جميع الأدوية في الجناح"
         ],
         correctIndex: 2,
         explanation: "Sensitivity requires cautious titration. Older adults metabolize drugs differently, increasing risk of adverse effects at standard doses.",
@@ -8864,15 +8864,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which risk rises with sedative and anticholinergic drugs?",
         questionAr: "أي خطر يرتفع مع المهدئات ومضادات الكولين؟",
         options: [
-          "Hair loss",
-          "Weight loss",
-          "Hearing gain",
+          "Hair loss at each contact",
+          "Weight loss during the illness",
+          "Hearing gain in daily practice",
           "Falls, fractures and confusion"
         ],
         optionsAr: [
-          "تساقط الشعر",
-          "فقدان الوزن",
-          "تحسن السمع",
+          "تساقط الشعر في كل تواصل",
+          "فقدان الوزن أثناء مسار المرض",
+          "تحسن السمع في الممارسة اليومية",
           "السقوط، الكسور والتشوش"
         ],
         correctIndex: 3,
@@ -8885,15 +8885,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "فحص الإدراك أثناء مرض حاد يجب أن:",
         options: [
           "Repeated after recovery before labelling dementia",
-          "Used to diagnose dementia immediately",
-          "Avoided forever",
-          "Done only once"
+          "Used to diagnose dementia immediately in practice",
+          "Avoided forever in the course of regular follow-up",
+          "Done only once as a clinical feature"
         ],
         optionsAr: [
           "تُكرر بعد التعافي قبل تشخيص الخرف",
-          "تُستخدَم لتشخيص الخرف فوراً",
-          "تُتجنب للأبد",
-          "تُجرى مرة واحدة فقط"
+          "تُستخدَم لتشخيص الخرف فوراً في الممارسة",
+          "تُتجنب للأبد في سياق المتابعة المنتظمة",
+          "تُجرى مرة واحدة فقط كسمة سريرية"
         ],
         correctIndex: 0,
         explanation: "Acute illness distorts results. Cognitive testing during illness may overdiagnose dementia due to temporary impairment from medical conditions.",
@@ -8924,16 +8924,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Prescribing antipsychotics to an older person with dementia:",
         questionAr: "وصف مضادات الذهان لمسن مصاب بالخرف:",
         options: [
-          "Are first line long term",
-          "Are risk free",
+          "Are first line long term throughout the period of admission",
+          "Are risk free as part of everyday clinical practice",
           "Raise mortality and are used briefly for severe distress",
-          "Improve memory"
+          "Improve memory instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "خط أول طويل الأمد",
-          "خالية من المخاطر",
+          "خط أول طويل الأمد طوال فترة الإقامة العلاجية",
+          "خالية من المخاطر كجزء من الممارسة السريرية اليومية",
           "تزيد معدل الوفيات وتُستخدَم لفترة قصيرة للضغط الشديد",
-          "تحسن الذاكرة"
+          "تحسن الذاكرة بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 2,
         explanation: "Use only when necessary and briefly. Antipsychotics increase stroke and mortality risk in dementia.",
@@ -8944,15 +8944,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is part of dignified care?",
         questionAr: "أي مما يلي جزء من الرعاية الكريمة؟",
         options: [
-          "Deciding everything for them",
-          "Ignoring pain",
-          "Excluding them from conversations",
+          "Deciding everything for them in routine care",
+          "Ignoring pain during routine ward-based care",
+          "Excluding them from conversations during care",
           "Supporting decisions the person can still make"
         ],
         optionsAr: [
-          "تقرير كل شيء نيابة عنه",
-          "تجاهل الألم",
-          "استبعاده من المحادثات",
+          "تقرير كل شيء نيابة عنه في الرعاية الروتينية",
+          "تجاهل الألم أثناء الرعاية الروتينية في الجناح",
+          "استبعاده من المحادثات أثناء الرعاية",
           "دعم القرارات التي لا يزال الشخص قادراً على اتخاذها"
         ],
         correctIndex: 3,
@@ -8965,15 +8965,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "الألم غير المعالج عند مسن خرفي قد يظهر كـ:",
         options: [
           "Agitation and behaviour change",
-          "Improved sleep",
-          "Weight gain",
-          "Better appetite"
+          "Improved sleep during the session",
+          "Weight gain for the present",
+          "Better appetite at each contact"
         ],
         optionsAr: [
           "الهياج وتغير السلوك",
-          "تحسن النوم",
-          "زيادة الوزن",
-          "شهية أفضل"
+          "تحسن النوم أثناء الجلسة",
+          "زيادة الوزن في الوقت الحالي",
+          "شهية أفضل في كل تواصل"
         ],
         correctIndex: 0,
         explanation: "Behaviour often signals pain. Untreated pain can manifest as aggression, resistance, or withdrawal.",
@@ -8984,16 +8984,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "An 82 year old man with depression says life is not worth living. The nurse should:",
         questionAr: "مسن 82 عاماً باكتئاب يقول إن الحياة لا تستحق. على الممرضة:",
         options: [
-          "Assume it is normal for age",
+          "Assume it is normal for age in routine care",
           "Ask directly about suicidal thoughts, plan and means and escalate",
-          "Change the subject",
-          "Reassure and leave"
+          "Change the subject instead of reviewing the current care plan",
+          "Reassure and leave instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "افتراض أنه أمر طبيعي للعمر",
+          "افتراض أنه أمر طبيعي للعمر في الرعاية الروتينية",
           "السؤال مباشرة عن الأفكار الانتحارية، الخطة والوسيلة والتصعيد",
-          "تغيير الموضوع",
-          "الطمأنة والمغادرة"
+          "تغيير الموضوع بدلاً من مراجعة خطة الرعاية الحالية",
+          "الطمأنة والمغادرة بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 1,
         explanation: "Age does not lower the duty to assess risk. Direct questioning and escalation are critical for safety.",
@@ -9004,16 +9004,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on several sedating medicines is drowsy and has fallen twice. The nurse should:",
         questionAr: "مريض على عدة أدوية مهدئة نعسان وسقط مرتين. على الممرضة:",
         options: [
-          "Add another sedative",
-          "Restrain him",
+          "Add another sedative in the course of regular follow-up",
+          "Restrain him rather than exploring the underlying concern",
           "Review the medicines with the prescriber and address falls risk",
-          "Ignore the falls"
+          "Ignore the falls to avoid a difficult conversation"
         ],
         optionsAr: [
-          "إضافة مهدئ آخر",
-          "تقييده",
+          "إضافة مهدئ آخر في سياق المتابعة المنتظمة",
+          "تقييده بدلاً من استكشاف القلق الأساسي",
           "مراجعة الأدوية مع الوصف ومعالجة خطر السقوط",
-          "تجاهل حالات السقوط"
+          "تجاهل حالات السقوط لتجنب محادثة صعبة"
         ],
         correctIndex: 2,
         explanation: "Medication review prevents further falls. Polypharmacy increases sedation and fall-related injuries.",
@@ -9024,15 +9024,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A carer says she can no longer cope with her husband's dementia at home. The nurse should:",
         questionAr: "مقدمة رعاية تقول إنها لم تعد تتحمل خرف زوجها في المنزل. على الممرضة:",
         options: [
-          "Tell her to continue",
-          "Admit him without discussion",
-          "Ignore her",
+          "Tell her to continue instead of reviewing the current care plan",
+          "Admit him without discussion in routine care",
+          "Ignore her before discussing options with the patient",
           "Explore respite, support services and a care plan review"
         ],
         optionsAr: [
-          "إخبارها بالمتابعة",
-          "إدخاله دون مناقشة",
-          "تجاهلها",
+          "إخبارها بالمتابعة بدلاً من مراجعة خطة الرعاية الحالية",
+          "إدخاله دون مناقشة في الرعاية الروتينية",
+          "تجاهلها قبل مناقشة الخيارات مع المريض",
           "استكشاف الراحة، خدمات الدعم ومراجعة خطة الرعاية"
         ],
         correctIndex: 3,
@@ -9055,16 +9055,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Dual diagnosis means:",
         questionAr: "التشخيص المزدوج يعني:",
         options: [
-          "Two mental illnesses",
+          "Two mental illnesses as a possible explanation",
           "A mental illness and a substance use disorder together",
-          "Two physical illnesses",
-          "A single diagnosis"
+          "Two physical illnesses during the illness",
+          "A single diagnosis during episodes of the disorder"
         ],
         optionsAr: [
-          "مرضان عقليان",
+          "مرضان عقليان كتفسير محتمل",
           "مرض عقلي واضطراب تعاطي مواد معاً",
-          "مرضان جسديان",
-          "تشخيص واحد"
+          "مرضان جسديان أثناء مسار المرض",
+          "تشخيص واحد أثناء نوبات الاضطراب"
         ],
         correctIndex: 1,
         explanation: "A mental illness and a substance use disorder coexist. Dual diagnosis requires integrated care to address both.",
@@ -9095,15 +9095,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Integrated treatment means:",
         questionAr: "العلاج المتكامل يعني:",
         options: [
-          "Treating only the mental illness",
-          "Treating only the addiction",
-          "Referring elsewhere",
+          "Treating only the mental illness on the ward",
+          "Treating only the addiction at review",
+          "Referring elsewhere during the session",
           "One team treats both conditions together"
         ],
         optionsAr: [
-          "علاج المرض العقلي فقط",
-          "علاج الإدمان فقط",
-          "التحويل لمكان آخر",
+          "علاج المرض العقلي فقط في الجناح",
+          "علاج الإدمان فقط عند المراجعة",
+          "التحويل لمكان آخر أثناء الجلسة",
           "فريق واحد يعالج الحالتين معاً"
         ],
         correctIndex: 3,
@@ -9116,15 +9116,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي أسلوب يحقق أفضل انخراط؟",
         options: [
           "Motivational interviewing",
-          "Confrontation",
-          "Threats",
-          "Discharge"
+          "Confrontation in practice",
+          "Threats at follow-up",
+          "Discharge as a first step"
         ],
         optionsAr: [
           "المقابلة التحفيزية",
-          "المواجهة",
-          "التهديدات",
-          "التخريج"
+          "المواجهة في الممارسة",
+          "التهديدات عند المتابعة",
+          "التخريج كخطوة أولى"
         ],
         correctIndex: 0,
         explanation: "It explores the person's own reasons for change. Motivational interviewing builds trust and empowers individuals to seek recovery.",
@@ -9135,16 +9135,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why is abstinence a high risk period for overdose?",
         questionAr: "لماذا الامتناع فترة خطر عالٍ للجرعة الزائدة؟",
         options: [
-          "The drug becomes stronger",
+          "The drug becomes stronger in routine care",
           "Tolerance falls so the old dose can be fatal",
-          "The liver fails",
-          "Nothing changes"
+          "The liver fails during ordinary outpatient contact",
+          "Nothing changes during routine ward-based care"
         ],
         optionsAr: [
-          "يصبح الدواء أقوى",
+          "يصبح الدواء أقوى في الرعاية الروتينية",
           "تنخفض القدرة على التحمل لذا قد تكون الجرعة القديمة قاتلة",
-          "فشل الكبد",
-          "لا شيء يتغير"
+          "فشل الكبد أثناء التواصل العادي في العيادة الخارجية",
+          "لا شيء يتغير أثناء الرعاية الروتينية في الجناح"
         ],
         correctIndex: 1,
         explanation: "Tolerance loss makes the old dose dangerous. Abstinence reduces tolerance, increasing overdose risk if relapse occurs.",
@@ -9175,15 +9175,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Diagnosing psychosis during intoxication is unwise because:",
         questionAr: "تشخيص الذهان أثناء التسمم غير حكيم لأن:",
         options: [
-          "It is always correct",
-          "It saves time",
-          "It avoids follow up",
+          "It is always correct in response to the current presentation",
+          "It saves time when planning the next stage of care",
+          "It avoids follow up during ordinary outpatient contact",
           "Substance effects can mimic it and should be reassessed after abstinence"
         ],
         optionsAr: [
-          "إنه صحيح دائماً",
-          "يوفر الوقت",
-          "يتجنب المتابعة",
+          "إنه صحيح دائماً استجابة للحالة الحالية المعروضة",
+          "يوفر الوقت عند التخطيط للمرحلة التالية من الرعاية",
+          "يتجنب المتابعة أثناء التواصل العادي في العيادة الخارجية",
           "آثار المواد يمكن أن تحاكه ويجب إعادة تقييمه بعد الامتناع"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي خطر يتضاعف في التشخيص المزدوج؟",
         options: [
           "Suicide, overdose and homelessness",
-          "Hair loss",
-          "Myopia",
-          "Eczema"
+          "Hair loss in this clinical context",
+          "Myopia as a feature of mental illness",
+          "Eczema during treatment"
         ],
         optionsAr: [
           "الانتحار، الجرعة الزائدة، والتشرد",
-          "تساقط الشعر",
-          "قصر النظر",
-          "الإكزيما"
+          "تساقط الشعر في هذا السياق السريري",
+          "قصر النظر كسمة من سمات المرض النفسي",
+          "الإكزيما أثناء فترة العلاج"
         ],
         correctIndex: 0,
         explanation: "The risks of both conditions compound each other. Dual diagnosis increases vulnerability to severe outcomes.",
@@ -9217,14 +9217,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Only alcohol is used",
           "Opioids are involved",
-          "The patient is a child",
-          "Never"
+          "The patient is a child at review",
+          "Never at follow-up"
         ],
         optionsAr: [
           "عند استخدام الكحول فقط",
           "عند تورط المواد الأفيونية",
-          "المريض طفل",
-          "أبداً"
+          "المريض طفل عند المراجعة",
+          "أبداً عند المتابعة"
         ],
         correctIndex: 1,
         explanation: "It reverses opioid overdose. Naloxone is lifesaving in opioid emergencies, not for other substances.",
@@ -9235,16 +9235,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient misses two appointments and returns intoxicated. The nurse should:",
         questionAr: "مريض يتغيب عن موعدين ويعود مخموراً. على الممرضة:",
         options: [
-          "Discharge him",
-          "Lecture him",
+          "Discharge him instead of involving family or carers",
+          "Lecture him during ordinary outpatient contact",
           "Re-engage, review the plan and address barriers without blame",
-          "Refuse to see him"
+          "Refuse to see him instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "تخريجه",
-          "توبيخه",
+          "تخريجه بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "توبيخه أثناء التواصل العادي في العيادة الخارجية",
           "إعادة الانخراط، مراجعة الخطة ومعالجة العوائق بدون لوم",
-          "رفض رؤيته"
+          "رفض رؤيته بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 2,
         explanation: "Engagement itself is a core part of the treatment. Non-judgmental re-engagement fosters trust and retention.",
@@ -9255,15 +9255,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with schizophrenia and heavy cannabis use stops his antipsychotic. Priority action:",
         questionAr: "مريض فصام وتعاطي قنب كثيف يوقف مضاد الذهان. الإجراء الأول:",
         options: [
-          "Wait for him to ask",
-          "Discharge",
-          "Ignore it",
+          "Wait for him to ask instead of involving family or carers",
+          "Discharge instead of asking about the patient's experience",
+          "Ignore it instead of reviewing the current care plan",
           "Assess for relapse and risk and restart treatment collaboratively"
         ],
         optionsAr: [
-          "انتظار طلبه",
-          "التخريج",
-          "تجاهل الأمر",
+          "انتظار طلبه بدلاً من إشراك الأسرة أو مقدمي الرعاية",
+          "التخريج بدلاً من السؤال عن تجربة المريض",
+          "تجاهل الأمر بدلاً من مراجعة خطة الرعاية الحالية",
           "التقييم بحثاً عن الانتكاس والخطر وإعادة بدء العلاج بشكل ترافقي"
         ],
         correctIndex: 3,
@@ -9276,15 +9276,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي تنسيق يمنع تمرير الشخص بين الخدمات؟",
         options: [
           "A single key worker and one shared plan",
-          "Separate referrals with no contact",
-          "Repeated assessments",
-          "Waiting lists"
+          "Separate referrals with no contact during care",
+          "Repeated assessments at follow-up",
+          "Waiting lists to reassure the patient quickly"
         ],
         optionsAr: [
           "موظف رئيسي واحد وخطة مشتركة واحدة",
-          "تحويلات منفصلة بدون تواصل",
-          "تقييمات متكررة",
-          "قوائم الانتظار"
+          "تحويلات منفصلة بدون تواصل أثناء الرعاية",
+          "تقييمات متكررة عند المتابعة",
+          "قوائم الانتظار لطمأنة المريض بسرعة"
         ],
         correctIndex: 0,
         explanation: "One plan and one worker keep care coherent. Fragmented care increases disengagement and risk.",
@@ -9306,16 +9306,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Relapse usually begins:",
         questionAr: "الانتكاس يبدأ عادة:",
         options: [
-          "Suddenly with no warning",
-          "Only after discharge",
+          "Suddenly with no warning at review",
+          "Only after discharge in daily practice",
           "With subtle warning signs weeks before",
-          "Only with medication"
+          "Only with medication as part of the history"
         ],
         optionsAr: [
-          "فجأة بدون تحذير",
-          "فقط بعد الخروج",
+          "فجأة بدون تحذير عند المراجعة",
+          "فقط بعد الخروج في الممارسة اليومية",
           "مع علامات تحذير خفية قبل أسابيع",
-          "فقط مع الأدوية"
+          "فقط مع الأدوية كجزء من التاريخ المرضي"
         ],
         correctIndex: 2,
         explanation: "Early signs are recognisable. Relapse often starts subtly, allowing early intervention to prevent full crisis.",
@@ -9326,15 +9326,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a common early warning sign?",
         questionAr: "أي مما يلي علامة إنذار مبكرة شائعة؟",
         options: [
-          "Weight gain",
-          "Improved appetite",
-          "Regular exercise",
+          "Weight gain during the illness",
+          "Improved appetite in this setting",
+          "Regular exercise on the ward",
           "Sleep loss and withdrawal from people"
         ],
         optionsAr: [
-          "زيادة الوزن",
-          "تحسن الشهية",
-          "التمارين المنتظمة",
+          "زيادة الوزن أثناء مسار المرض",
+          "تحسن الشهية في هذا السياق",
+          "التمارين المنتظمة في الجناح",
           "فقدان النوم والانسحاب من الناس"
         ],
         correctIndex: 3,
@@ -9347,15 +9347,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أفضل وقت لكتابة خطة منع الانتكاس:",
         options: [
           "While the person is well",
-          "During the crisis",
-          "By staff alone",
-          "After discharge"
+          "During the crisis at follow-up",
+          "By staff alone at review",
+          "After discharge in practice"
         ],
         optionsAr: [
           "بينما يكون الشخص بصحة جيدة",
-          "أثناء الأزمة",
-          "من قبل الموظفين وحدهم",
-          "بعد الخروج"
+          "أثناء الأزمة عند المتابعة",
+          "من قبل الموظفين وحدهم عند المراجعة",
+          "بعد الخروج في الممارسة"
         ],
         correctIndex: 0,
         explanation: "It must reflect the person's own signs. Writing during wellness ensures clarity and personal input, not crisis confusion.",
@@ -9366,16 +9366,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which is a strong predictor of sustained recovery?",
         questionAr: "أي مما يلي منبئ قوي للتعافي المستدام؟",
         options: [
-          "Isolation",
+          "Isolation during the session",
           "Supported employment or education",
-          "Frequent moves",
-          "Avoiding follow up"
+          "Frequent moves at assessment",
+          "Avoiding follow up in practice"
         ],
         optionsAr: [
-          "العزلة",
+          "العزلة أثناء الجلسة",
           "العمل أو التعليم المدعوم",
-          "التحركات المتكررة",
-          "تجنب المتابعة"
+          "التحركات المتكررة عند التقييم",
+          "تجنب المتابعة في الممارسة"
         ],
         correctIndex: 1,
         explanation: "Meaningful roles sustain recovery. Supported employment or education fosters purpose, unlike isolation which increases risk.",
@@ -9386,16 +9386,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Discharge is high risk because:",
         questionAr: "الخروج عالي الخطر لأن:",
         options: [
-          "Medication stops working",
-          "The illness is cured",
+          "Medication stops working on the ward",
+          "The illness is cured during the illness",
           "Support and structure drop suddenly",
-          "Nothing changes"
+          "Nothing changes as a first step"
         ],
         optionsAr: [
-          "يتوقف الدواء عن العمل",
-          "المرض شُفي",
+          "يتوقف الدواء عن العمل في الجناح",
+          "المرض شُفي أثناء مسار المرض",
           "الدعم والهيكل ينخفاض فجأة",
-          "لا شيء يتغير"
+          "لا شيء يتغير كخطوة أولى"
         ],
         correctIndex: 2,
         explanation: "Transitions need active bridging. Sudden loss of structure raises risk, requiring gradual, supported transitions.",
@@ -9406,15 +9406,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "If a patient misses a follow up appointment the team should:",
         questionAr: "إذا غاب المريض عن موعد المتابعة على الفريق:",
         options: [
-          "Close the file",
-          "Wait a year",
-          "Send a letter only",
+          "Close the file as part of everyday clinical practice",
+          "Wait a year after the initial presentation",
+          "Send a letter only during routine ward-based care",
           "Contact him actively rather than closing the case"
         ],
         optionsAr: [
-          "إغلاق الملف",
-          "انتظار سنة",
-          "إرسال خطاب فقط",
+          "إغلاق الملف كجزء من الممارسة السريرية اليومية",
+          "انتظار سنة بعد العرض الأولي للحالة",
+          "إرسال خطاب فقط أثناء الرعاية الروتينية في الجناح",
           "الاعمال بنشاط للتواصل معه بدلاً من إغلاق الحالة"
         ],
         correctIndex: 3,
@@ -9427,15 +9427,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "ما يجب أن تشمله خطة الأزمة؟",
         options: [
           "Who cares for children or pets and how medication is secured",
-          "Only a phone number",
-          "Only the diagnosis",
-          "Nothing practical"
+          "Only a phone number during routine ward-based care",
+          "Only the diagnosis during ordinary outpatient contact",
+          "Nothing practical instead of involving family or carers"
         ],
         optionsAr: [
           "من يرعى الأطفال أو الحيوانات الأليفة وكيفية تأمين الأدوية",
-          "رقم هاتف فقط",
-          "التشخيص فقط",
-          "لاشيء عملي"
+          "رقم هاتف فقط أثناء الرعاية الروتينية في الجناح",
+          "التشخيص فقط أثناء التواصل العادي في العيادة الخارجية",
+          "لاشيء عملي بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 0,
         explanation: "Practical arrangements matter. Including care for dependents and medication safety ensures a holistic crisis plan.",
@@ -9446,16 +9446,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Why review the plan after a crisis?",
         questionAr: "لماذا تُراجع الخطة بعد الأزمة؟",
         options: [
-          "To assign blame",
+          "To assign blame at each contact",
           "What failed shows what to change",
-          "To close the case",
-          "It is a formality"
+          "To close the case as a first step",
+          "It is a formality at review"
         ],
         optionsAr: [
-          "لتوجيه اللوم",
+          "لتوجيه اللوم في كل تواصل",
           "ما فشل يوضح ما يجب تغييره",
-          "لإغلاق الحالة",
-          "إنه شكلية"
+          "لإغلاق الحالة كخطوة أولى",
+          "إنه شكلية عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "Review improves the next response. Identifying failures strengthens the plan, reducing future crisis severity.",
@@ -9466,16 +9466,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Peer support workers help because they:",
         questionAr: "يساعد عمال دعم الأقران لأنهم:",
         options: [
-          "Prescribe medication",
-          "Replace doctors",
+          "Prescribe medication during treatment",
+          "Replace doctors at each contact",
           "Bring lived experience and credibility",
-          "Enforce rules"
+          "Enforce rules as a clinical feature"
         ],
         optionsAr: [
-          "يصفون الأدوية",
-          "يحلون محل الأطباء",
+          "يصفون الأدوية أثناء فترة العلاج",
+          "يحلون محل الأطباء في كل تواصل",
           "يجلبون التجربة المعيشية والمصداقية",
-          "يفرضون القواعد"
+          "يفرضون القواعد كسمة سريرية"
         ],
         correctIndex: 2,
         explanation: "Lived experience builds trust. Peer support workers offer empathy and hope, enhancing engagement in recovery.",
@@ -9486,15 +9486,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient on antipsychotics says he stopped them because he feels well. The nurse should:",
         questionAr: "مريض على مضادات ذهان يقول إنه أوقفها لأنه بخير. على الممرضة:",
         options: [
-          "Agree he no longer needs them",
-          "Discharge him",
-          "Ignore it",
+          "Agree he no longer needs them to avoid upsetting the patient",
+          "Discharge him instead of asking about the patient's experience",
+          "Ignore it as the main focus of care throughout the current treatment episode",
           "Explore the reason, explain relapse risk and involve the prescriber"
         ],
         optionsAr: [
-          "الموافقة على أنه لم يعد بحاجة إليها",
-          "تخريجه",
-          "تجاهله",
+          "الموافقة على أنه لم يعد بحاجة إليها لتجنب مضايقة المريض",
+          "تخريجه بدلاً من السؤال عن تجربة المريض",
+          "تجاهله كمحور رئيسي للرعاية طوال فترة العلاج الحالية",
           "استكشاف السبب، شرح خطر الانتكاس وإشراك الوصف"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أسرة تسأل عما تراقبه بعد الخروج. على الممرضة:",
         options: [
           "Share the warning signs and crisis contacts with consent",
-          "Refuse to discuss",
-          "Say nothing will happen",
-          "Tell them to call the police only"
+          "Refuse to discuss before agreeing goals with the patient",
+          "Say nothing will happen without checking for physical causes",
+          "Tell them to call the police only at review"
         ],
         optionsAr: [
           "مشاركة علامات التحذير وجهات اتصال الأزمة بموافقة",
-          "رفض المناقشة",
-          "قول إن شيئاً لن يحدث",
-          "إخبارهم بالاتصال بالشرطة فقط"
+          "رفض المناقشة قبل الاتفاق على الأهداف مع المريض",
+          "قول إن شيئاً لن يحدث دون التحقق من الأسباب الجسدية",
+          "إخبارهم بالاتصال بالشرطة فقط عند المراجعة"
         ],
         correctIndex: 0,
         explanation: "Informed families catch relapse earlier. Early detection allows timely intervention, preventing severe episodes.",
@@ -9526,16 +9526,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which handover element prevents a gap in care?",
         questionAr: "أي عنصر تسليم يمنع فجوة في الرعاية؟",
         options: [
-          "Only the medication list",
+          "Only the medication list as a possible explanation",
           "A discharge summary naming diagnosis, risk and plan",
-          "Only the ward name",
-          "Nothing written"
+          "Only the ward name in this disorder",
+          "Nothing written to settle the situation quickly"
         ],
         optionsAr: [
-          "قائمة الأدوية فقط",
+          "قائمة الأدوية فقط كتفسير محتمل",
           "ملخص خروج يذكر التشخيص والخطر والخطة",
-          "اسم الجناح فقط",
-          "لا شيء مكتوب"
+          "اسم الجناح فقط في هذا الاضطراب",
+          "لا شيء مكتوب لتهدئة الموقف بسرعة"
         ],
         correctIndex: 1,
         explanation: "Written summaries bridge services. Clear documentation ensures continuity, reducing errors in post-discharge care.",
@@ -9557,15 +9557,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "When behaviour changes suddenly the nurse should first check:",
         questionAr: "عند تغير السلوك فجأة على الممرضة أن تفحص أولاً:",
         options: [
-          "The psychiatric history only",
-          "The family's opinion",
-          "The ward rules",
+          "The psychiatric history only in this context",
+          "The family's opinion during ordinary outpatient contact",
+          "The ward rules when planning the next stage of care",
           "Airway, breathing, circulation, glucose and consciousness"
         ],
         optionsAr: [
-          "التاريخ النفسي فقط",
-          "رأي الأسرة",
-          "قواعد الجناح",
+          "التاريخ النفسي فقط في هذا السياق السريري",
+          "رأي الأسرة أثناء التواصل العادي في العيادة الخارجية",
+          "قواعد الجناح عند التخطيط للمرحلة التالية من الرعاية",
           "مجرى الهواء، التنفس، الدورة الدموية، الجلوكوز والوعي"
         ],
         correctIndex: 3,
@@ -9578,15 +9578,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "تُحدد الأولويات بـ:",
         options: [
           "Threat to life and reversibility",
-          "Staff convenience",
-          "The order of admission",
-          "Patient age"
+          "Staff convenience on the ward",
+          "The order of admission at review",
+          "Patient age in practice"
         ],
         optionsAr: [
           "تهديد الحياة وقابلية العكس",
-          "راحة الموظفين",
-          "ترتيب القبول",
-          "عمر المريض"
+          "راحة الموظفين في الجناح",
+          "ترتيب القبول عند المراجعة",
+          "عمر المريض في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Threat to life always comes before other priorities. Staff convenience or admission order can delay critical care.",
@@ -9597,16 +9597,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Notes should be written so that:",
         questionAr: "تُكتب الملاحظات بحيث:",
         options: [
-          "Only the author understands",
+          "Only the author understands in routine care",
           "Another nurse could act on them",
-          "They hide uncertainty",
-          "They avoid facts"
+          "They hide uncertainty at review",
+          "They avoid facts during treatment"
         ],
         optionsAr: [
-          "الكاتب وحده يفهم",
+          "الكاتب وحده يفهم في الرعاية الروتينية",
           "تستطيع ممرضة أخرى التصرف بناءً عليها",
-          "تخفي عدم اليقين",
-          "تتجنب الحقائق"
+          "تخفي عدم اليقين عند المراجعة",
+          "تتجنب الحقائق أثناء فترة العلاج"
         ],
         correctIndex: 1,
         explanation: "Clear records ensure continuity. Ambiguous notes risk misinterpretation and unsafe care transitions.",
@@ -9617,16 +9617,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which finding must be excluded before calling agitation psychiatric?",
         questionAr: "أي موجودة يجب استبعادها قبل وصف الهياج بأنه نفسي؟",
         options: [
-          "Mild anxiety",
-          "Insomnia",
+          "Mild anxiety at review",
+          "Insomnia during treatment",
           "Hypoglycaemia and hypoxia",
-          "Sadness"
+          "Sadness in this context"
         ],
         optionsAr: [
-          "القلق الخفيف",
-          "الأرق",
+          "القلق الخفيف عند المراجعة",
+          "الأرق أثناء فترة العلاج",
           "نقص سكر الدم ونقص أوكسجين الدم",
-          "الحزن"
+          "الحزن في هذا السياق السريري"
         ],
         correctIndex: 2,
         explanation: "Low glucose and hypoxia both mimic agitation. Missing these risks misdiagnosis and delayed treatment.",
@@ -9637,15 +9637,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which order of priority is correct?",
         questionAr: "أي ترتيب للأولويات صحيح؟",
         options: [
-          "Long term plan first",
-          "Family requests first",
-          "Paperwork first",
+          "Long term plan first in the course of regular follow-up",
+          "Family requests first throughout ongoing community support",
+          "Paperwork first as part of the standard ward routine",
           "Physical danger, suicide risk, withdrawal, then longer term plan"
         ],
         optionsAr: [
-          "خطة طويلة المدى أولاً",
-          "طلبات العائلة أولاً",
-          "الأوراق أولاً",
+          "خطة طويلة المدى أولاً في سياق المتابعة المنتظمة",
+          "طلبات العائلة أولاً طوال الدعم المجتمعي المستمر",
+          "الأوراق أولاً كجزء من روتين الجناح المعتاد",
           "الخطر الجسدي، خطر الانتحار، الانسحاب، ثم خطة أطول مدى"
         ],
         correctIndex: 3,
@@ -9658,15 +9658,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "عند تنافس عدة مرضى على الانتباه على الممرضة:",
         options: [
           "Escalate to the nurse in charge",
-          "Choose silently",
-          "Ignore the quietest",
-          "Leave"
+          "Choose silently during the illness",
+          "Ignore the quietest on the ward",
+          "Leave to avoid upsetting the patient"
         ],
         optionsAr: [
           "التصعيد إلى الممرضة المسؤولة",
-          "الاختيار بصمت",
-          "تجاهل الأكثر هدوءاً",
-          "المغادرة"
+          "الاختيار بصمت أثناء مسار المرض",
+          "تجاهل الأكثر هدوءاً في الجناح",
+          "المغادرة لتجنب مضايقة المريض"
         ],
         correctIndex: 0,
         explanation: "Escalation shares the decision. Silent choices or ignoring patients can lead to unsafe care prioritization.",
@@ -9677,16 +9677,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Diagnosis in clinical reasoning is:",
         questionAr: "التشخيص في التفكير الإكلينيكي:",
         options: [
-          "The start of it",
+          "The start of it on the ward",
           "The end of the reasoning process",
-          "Irrelevant",
-          "Always obvious"
+          "Irrelevant during the session",
+          "Always obvious at each contact"
         ],
         optionsAr: [
-          "بدايتها",
+          "بدايتها في الجناح",
           "نهاية عملية التفكير",
-          "غير مهم",
-          "واضح دائماً"
+          "غير مهم أثناء الجلسة",
+          "واضح دائماً في كل تواصل"
         ],
         correctIndex: 1,
         explanation: "Reason first, label later. Diagnoses guide treatment but premature labels can misdirect care.",
@@ -9698,15 +9698,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي عنصر تسليم أساسي؟",
         options: [
           "The nurse's opinion of the patient",
-          "Ward gossip",
+          "Ward gossip in this disorder",
           "Risk, plan and triggers",
-          "Only the diagnosis"
+          "Only the diagnosis in practice"
         ],
         optionsAr: [
           "رأي الممرضة في المريض",
-          "نميمة الجناح",
+          "نميمة الجناح في هذا الاضطراب",
           "الخطر، الخطة والمحفزات",
-          "التشخيص فقط"
+          "التشخيص فقط في الممارسة"
         ],
         correctIndex: 2,
         explanation: "Risk and plan guide the next shift. Omitting these risks unsafe care and confusion.",
@@ -9717,15 +9717,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which language belongs in a record?",
         questionAr: "أي لغة تنتمي للسجل؟",
         options: [
-          "Manipulative and difficult",
-          "Personal opinions",
-          "Jokes",
+          "Manipulative and difficult during treatment",
+          "Personal opinions at follow-up",
+          "Jokes as part of the diagnostic picture",
           "Observed behaviour with time and context"
         ],
         optionsAr: [
-          "ملاعب وصعب",
-          "آراء شخصية",
-          "نكات",
+          "ملاعب وصعب أثناء فترة العلاج",
+          "آراء شخصية عند المتابعة",
+          "نكات كجزء من الصورة التشخيصية",
           "السلوك الملاحظ مع الوقت والسياق"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "مريض يصرخ ويتعرق ومشوش بعد يومين من دخوله لاكتئاب. على الممرضة:",
         options: [
           "Check vitals, glucose and temperature and consider delirium or withdrawal",
-          "Increase the antidepressant",
-          "Restrain immediately",
-          "Assume worsening depression"
+          "Increase the antidepressant during routine ward-based care",
+          "Restrain immediately instead of reviewing the current care plan",
+          "Assume worsening depression instead of involving family or carers"
         ],
         optionsAr: [
           "فحص العلامات الحيوية، الجلوكوز ودرجة الحرارة والنظر في الهذيان أو الانسحاب",
-          "زيادة مضاد الاكتئاب",
-          "التقييد فوراً",
-          "افتراض تفاقم الاكتئاب"
+          "زيادة مضاد الاكتئاب أثناء الرعاية الروتينية في الجناح",
+          "التقييد فوراً بدلاً من مراجعة خطة الرعاية الحالية",
+          "افتراض تفاقم الاكتئاب بدلاً من إشراك الأسرة أو مقدمي الرعاية"
         ],
         correctIndex: 0,
         explanation: "Acute change suggests a physical cause. Missing delirium or withdrawal risks severe harm.",
@@ -9757,16 +9757,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A junior nurse asks why a decision was made. The best response is:",
         questionAr: "ممرضة مبتدئة تسأل عن سبب قرار. أفضل رد:",
         options: [
-          "Say it is not her business",
+          "Say it is not her business during the session",
           "Explain the reasoning and the findings that drove it",
-          "Refer her to the policy only",
-          "Ignore the question"
+          "Refer her to the policy only to bring the contact to a close",
+          "Ignore the question during treatment"
         ],
         optionsAr: [
-          "القول بأن هذا ليس شأنها",
+          "القول بأن هذا ليس شأنها أثناء الجلسة",
           "شرح الاستدلال والنتائج التي أدت إليه",
-          "إحالتها للسياسة فقط",
-          "تجاهل السؤال"
+          "إحالتها للسياسة فقط لإنهاء التواصل بسرعة",
+          "تجاهل السؤال أثناء فترة العلاج"
         ],
         correctIndex: 1,
         explanation: "Explaining reasoning builds the team. Dismissing questions stifles growth and collaboration.",
@@ -9777,16 +9777,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which reflective question improves judgement most?",
         questionAr: "أي سؤال تأملي يحسن الحكم أكثر؟",
         options: [
-          "Who was to blame?",
-          "How fast was I?",
+          "Who was to blame for what happened?",
+          "How fast was I in finishing the task?",
           "What did I assume and what did I miss?",
-          "Did I finish the paperwork?"
+          "Did I finish all the paperwork on time?"
         ],
         optionsAr: [
-          "من كان الملوم؟",
-          "ما مدى سرعته؟",
+          "من كان الملوم عما حدث؟",
+          "ما مدى سرعتي في إنهاء المهمة؟",
           "ما الذي افترضته وما الذي فاتني؟",
-          "هل أنهيت الأوراق؟"
+          "هل أنهيت كل الأوراق في وقتها؟"
         ],
         correctIndex: 2,
         explanation: "Examining assumptions improves practice. Blaming others or focusing on speed hinders learning.",
@@ -9809,15 +9809,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "معظم أسئلة الصحة النفسية تسأل عن:",
         options: [
           "First action or priority",
-          "Drug dose calculation",
-          "Anatomy",
-          "History of psychiatry"
+          "Drug dose calculation at review",
+          "Anatomy during the session",
+          "History of psychiatry in practice"
         ],
         optionsAr: [
           "الإجراء الأول أو الأولوية",
-          "حساب جرعة الدواء",
-          "علم التشريح",
-          "تاريخ الطب النفسي"
+          "حساب جرعة الدواء عند المراجعة",
+          "علم التشريح أثناء الجلسة",
+          "تاريخ الطب النفسي في الممارسة"
         ],
         correctIndex: 0,
         explanation: "Judgement under priority is tested. Prioritizing actions ensures timely, effective care in clinical scenarios.",
@@ -9828,16 +9828,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which answer is usually correct when risk is present?",
         questionAr: "أي إجابة صحيحة عادة عند وجود خطر؟",
         options: [
-          "Reassure and leave",
+          "Reassure and leave at follow-up",
           "Assess risk and protect safety",
-          "Argue with the delusion",
-          "Promise secrecy"
+          "Argue with the delusion in practice",
+          "Promise secrecy at review"
         ],
         optionsAr: [
-          "الطمأنة والمغادرة",
+          "الطمأنة والمغادرة عند المتابعة",
           "تقييم الخطر وحماية السلامة",
-          "الجدال مع الضلالة",
-          "الوعد بالسرية"
+          "الجدال مع الضلالة في الممارسة",
+          "الوعد بالسرية عند المراجعة"
         ],
         correctIndex: 1,
         explanation: "Protecting safety comes before anything else. Reassurance alone may neglect immediate risks, compromising safety.",
@@ -9848,16 +9848,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Alcohol withdrawal seizures occur at:",
         questionAr: "اختلاج انسحاب الكحول يحدث عند:",
         options: [
-          "5 minutes",
-          "7 days",
+          "5 minutes in total",
+          "7 days of symptoms",
           "12 to 48 hours",
-          "1 month"
+          "1 month at review"
         ],
         optionsAr: [
-          "5 دقائق",
-          "7 أيام",
+          "5 دقائق إجمالاً",
+          "7 أيام من الأعراض",
           "12 إلى 48 ساعة",
-          "شهر واحد"
+          "شهر واحد عند المراجعة"
         ],
         correctIndex: 2,
         explanation: "This window needs precautions. This window needs close monitoring and seizure precautions.",
@@ -9869,14 +9869,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي متلازمة تظهر بحمى وتصلب واضطراب لاإرادي؟",
         options: [
           "Serotonin syndrome only",
-          "Refeeding syndrome",
-          "Wernicke encephalopathy",
+          "Refeeding syndrome on the ward",
+          "Wernicke encephalopathy at review",
           "Neuroleptic malignant syndrome"
         ],
         optionsAr: [
           "متلازمة السيروتونين فقط",
-          "متلازمة إعادة التغذية",
-          "اعتلال فيرنيك الدماغي",
+          "متلازمة إعادة التغذية في الجناح",
+          "اعتلال فيرنيك الدماغي عند المراجعة",
           "متلازمة الذهان الخبيثة"
         ],
         correctIndex: 3,
@@ -9890,14 +9890,14 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         options: [
           "Clonus and hyperreflexia",
           "Rigidity without clonus",
-          "Weight gain",
-          "Hair loss"
+          "Weight gain at assessment",
+          "Hair loss on the ward"
         ],
         optionsAr: [
           "ال clonus وفرط المنعكسات",
           "التصلب بدون clonus",
-          "زيادة الوزن",
-          "تساقط الشعر"
+          "زيادة الوزن عند التقييم",
+          "تساقط الشعر في الجناح"
         ],
         correctIndex: 0,
         explanation: "Neuromuscular excitability is typical. Rigidity without clonus suggests neuroleptic malignant syndrome, not serotonin syndrome.",
@@ -9911,13 +9911,13 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
           "The same for all decisions",
           "Decision specific",
           "Removed by diagnosis",
-          "Permanent"
+          "Permanent on the ward"
         ],
         optionsAr: [
           "نفسه لكل القرارات",
           "محدد بالقرار",
           "مزال بالتشخيص",
-          "دائم"
+          "دائم في الجناح"
         ],
         correctIndex: 1,
         explanation: "Capacity is assessed separately for each decision. Diagnosis alone doesn’t determine capacity, which is context-specific.",
@@ -9948,15 +9948,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Refeeding syndrome is detected by monitoring:",
         questionAr: "تُكتشف متلازمة إعادة التغذية بمراقبة:",
         options: [
-          "Height",
-          "Hair colour",
-          "Blood group",
+          "Height as part of the history",
+          "Hair colour in this context",
+          "Blood group for the present",
           "Phosphate, potassium and magnesium"
         ],
         optionsAr: [
-          "الطول",
-          "لون الشعر",
-          "فصيلة الدم",
+          "الطول كجزء من التاريخ المرضي",
+          "لون الشعر في هذا السياق السريري",
+          "فصيلة الدم في الوقت الحالي",
           "الفوسفات، البوتاسيوم والمغنيسيوم"
         ],
         correctIndex: 3,
@@ -9969,15 +9969,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         questionAr: "أي تحقق عند الخروج يمنع فجوة في الرعاية؟",
         options: [
           "Confirmed follow up, medication and who to call",
-          "A leaflet only",
-          "A taxi booking",
-          "A new diagnosis"
+          "A leaflet only as part of the standard ward routine",
+          "A taxi booking during the course of the illness",
+          "A new diagnosis within mental health practice"
         ],
         optionsAr: [
           "متابعة مؤكدة، دواء ومن يجب الاتصال به",
-          "منشور ورقي فقط",
-          "حجز سيارة أجرة",
-          "تشخيص جديد"
+          "منشور ورقي فقط كجزء من روتين الجناح المعتاد",
+          "حجز سيارة أجرة أثناء مسار المرض",
+          "تشخيص جديد ضمن ممارسة الصحة النفسية"
         ],
         correctIndex: 0,
         explanation: "Practical safety at transition. Confirming follow-up, medication, and emergency contacts ensures continuity and reduces relapse risk.",
@@ -9988,16 +9988,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "A patient with mania wants to leave to spend his savings. The nurse should:",
         questionAr: "مريض هوس يريد الخروج لإنفاق مدخراته. على الممرضة:",
         options: [
-          "Let him go immediately",
+          "Let him go immediately to avoid raising further concerns",
           "Assess capacity and risk, follow law and involve the team and family",
-          "Argue about money",
-          "Hide his clothes"
+          "Argue about money instead of reviewing the current care plan",
+          "Hide his clothes instead of asking about the patient's experience"
         ],
         optionsAr: [
-          "السماح له بالذهاب فوراً",
+          "السماح له بالذهاب فوراً لتجنب إثارة مخاوف إضافية",
           "تقييم الأهليّة والخطر، اتباع القانون وإشراك الفريق والعائلة",
-          "الجدال حول المال",
-          "إخفاء ملابسه"
+          "الجدال حول المال بدلاً من مراجعة خطة الرعاية الحالية",
+          "إخفاء ملابسه بدلاً من السؤال عن تجربة المريض"
         ],
         correctIndex: 1,
         explanation: "Capacity and legal process guide action. Balancing autonomy with safety ensures patient rights while managing mania-related risks.",
@@ -10008,16 +10008,16 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "In an exam stem, the word first signals that you should:",
         questionAr: "في سؤال الامتحان كلمة أولاً تعني أن عليك:",
         options: [
-          "Choose the long term plan",
-          "Ignore risk",
+          "Choose the long term plan at assessment",
+          "Ignore risk to reduce tension in the moment",
           "Choose the most immediate safe action",
-          "Pick any option"
+          "Pick any option in this disorder"
         ],
         optionsAr: [
-          "اختر خطة طويلة المدى",
-          "تجاهل الخطر",
+          "اختر خطة طويلة المدى عند التقييم",
+          "تجاهل الخطر لتقليل التوتر في اللحظة",
           "اختر الإجراء الآمن الأكثر فورية",
-          "اختر أي خيار"
+          "اختر أي خيار في هذا الاضطراب"
         ],
         correctIndex: 2,
         explanation: "First signals the most immediate safe action. Prioritizing urgent safety needs over long-term plans prevents harm in critical situations.",
@@ -10028,15 +10028,15 @@ export const LEVEL_12_QUIZZES: QuizSet[] = [
         question: "Which habit best protects a nurse's judgement over time?",
         questionAr: "أي عادة تحمي حكم الممرضة مع الوقت؟",
         options: [
-          "Working without breaks",
-          "Avoiding questions",
-          "Hiding mistakes",
+          "Working without breaks during the session",
+          "Avoiding questions at each contact",
+          "Hiding mistakes to avoid upsetting the patient",
           "Debriefing hard shifts and using supervision"
         ],
         optionsAr: [
-          "العمل بدون استراحات",
-          "تجنب الأسئلة",
-          "إخفاء الأخطاء",
+          "العمل بدون استراحات أثناء الجلسة",
+          "تجنب الأسئلة في كل تواصل",
+          "إخفاء الأخطاء لتجنب مضايقة المريض",
           "التصلب بدون رمع عضلي (clonus)"
         ],
         correctIndex: 3,

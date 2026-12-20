@@ -14,6 +14,8 @@ import { LEGACY_ENRICHMENT } from './legacy';
 import { EXTRA_SECTIONS } from './extra-sections';
 import { PHASE14_DEEPENING } from './phase14-deepening';
 import { PHASE15_DEEPENING } from './phase15-deepening';
+import { PHASE19_DEEPENING } from './phase19-deepening';
+import { PHASE20_DEEPENING } from './phase20-deepening';
 
 const BASE_ENRICHMENT: EnrichmentMap = {
   ...LEVEL_01_ENRICHMENT,
@@ -67,7 +69,7 @@ const WITH_PHASE14: EnrichmentMap = {
 };
 
 // Phase 15: deepen the 12 shortest lessons catalog-wide, appending sections.
-export const LESSON_ENRICHMENT: EnrichmentMap = {
+const WITH_PHASE15: EnrichmentMap = {
   ...WITH_PHASE14,
   ...Object.fromEntries(
     Object.entries(PHASE15_DEEPENING).map(([id, extra]) => [
@@ -76,6 +78,42 @@ export const LESSON_ENRICHMENT: EnrichmentMap = {
         ...WITH_PHASE14[id],
         extraSections: [
           ...(WITH_PHASE14[id]?.extraSections ?? []),
+          ...(extra.extraSections ?? []),
+        ],
+      },
+    ]),
+  ),
+};
+
+// Phase 19: deepen the next 12 shortest lessons plus the 6 safety-critical
+// thin lessons from the 2026-12-08 content audit, appending sections.
+const WITH_PHASE19: EnrichmentMap = {
+  ...WITH_PHASE15,
+  ...Object.fromEntries(
+    Object.entries(PHASE19_DEEPENING).map(([id, extra]) => [
+      id,
+      {
+        ...WITH_PHASE15[id],
+        extraSections: [
+          ...(WITH_PHASE15[id]?.extraSections ?? []),
+          ...(extra.extraSections ?? []),
+        ],
+      },
+    ]),
+  ),
+};
+
+// Phase 20: deepen the next 12 shortest lessons (374-379 EN words),
+// appending sections. Delivered to learners via enrichment/apply.ts.
+export const LESSON_ENRICHMENT: EnrichmentMap = {
+  ...WITH_PHASE19,
+  ...Object.fromEntries(
+    Object.entries(PHASE20_DEEPENING).map(([id, extra]) => [
+      id,
+      {
+        ...WITH_PHASE19[id],
+        extraSections: [
+          ...(WITH_PHASE19[id]?.extraSections ?? []),
           ...(extra.extraSections ?? []),
         ],
       },

@@ -19,16 +19,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The usual site of fertilisation is:",
         questionAr: "الموضع المعتاد للإخصاب هو:",
         options: [
-          "Uterus",
+          "Uterine cavity",
           "Fallopian tube",
-          "Cervix",
-          "Vagina"
+          "Cervical canal",
+          "Vaginal opening"
         ],
         optionsAr: [
-          "الرحم",
+          "تجويف الرحم",
           "قناة فالوب",
-          "عنق الرحم",
-          "المهبل"
+          "قناة عنق الرحم",
+          "فتحة المهبل"
         ],
         correctIndex: 1,
         explanation: "The ampulla of the tube is where sperm meets the ovum.",
@@ -99,16 +99,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The ligament that supports the uterus is:",
         questionAr: "الرباط الذي يدعم الرحم هو:",
         options: [
-          "Inguinal ligament",
+          "Groin inguinal ligament",
           "Cardinal ligament",
-          "Patellar ligament",
-          "Achilles tendon"
+          "Patellar ligament of knee",
+          "Achilles tendon of heel"
         ],
         optionsAr: [
-          "الرباط الإربي",
+          "الرباط الإربي في منطقة الأربية",
           "الرباط الرئيسي (الكردني)",
-          "رباط الرضفة",
-          "وتر أخيل"
+          "رباط الرضفة في مقدمة الركبة",
+          "وتر أخيل خلف الكاحل"
         ],
         correctIndex: 1,
         explanation: "The cardinal (Mackenrodt) ligament is the primary pelvic support preventing uterine prolapse.",
@@ -119,16 +119,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Bartholin glands secrete:",
         questionAr: "تفرز غدتا بارثولين:",
         options: [
-          "Blood",
-          "Urine",
+          "Blood from local vessels",
+          "Urine from the bladder",
           "Mucus for lubrication",
-          "Hormones"
+          "Hormones from endocrine glands"
         ],
         optionsAr: [
-          "الدم",
-          "البول",
+          "دم من الأوعية المحلية",
+          "بول من المثانة البولية",
           "مخاط للترطيب",
-          "الهرمونات"
+          "هرمونات من الغدد الصماء"
         ],
         correctIndex: 2,
         explanation: "They secrete mucus that lubricates the vestibule during sexual arousal.",
@@ -179,16 +179,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Pelvic floor exercises strengthen:",
         questionAr: "تمارين قاع الحوض تقوي:",
         options: [
-          "Abdominal fat",
+          "Abdominal fat stored beneath the skin",
           "Muscles supporting pelvic organs",
-          "Bone density",
-          "Cartilage"
+          "Bone density of the pelvis",
+          "Cartilage of the hip joints"
         ],
         optionsAr: [
-          "دهون البطن",
+          "دهون البطن المخزنة تحت الجلد",
           "العضلات الداعمة لأعضاء الحوض",
-          "كثافة العظام",
-          "الغضروف"
+          "كثافة عظام الحوض والعمود الفقري",
+          "غضروف مفاصل الوركين والحوض"
         ],
         correctIndex: 1,
         explanation: "Pelvic floor exercises strengthen the levator ani muscles, improving support to prevent organ prolapse and urinary incontinence.",
@@ -199,16 +199,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman reports a painful vulvar swelling that is worse on sitting. Which gland is involved?",
         questionAr: "امرأة تشكو تورماً مؤلماً في الفرج يزداد بالجلوس. أي غدة معنية؟",
         options: [
-          "Thyroid",
-          "Adrenal",
+          "Thyroid gland in the neck",
+          "Adrenal gland above kidney",
           "Bartholin gland",
-          "Pituitary"
+          "Pituitary gland in brain"
         ],
         optionsAr: [
-          "الغدة الدرقية",
-          "الغدة الكظرية",
+          "الغدة الدرقية في الرقبة",
+          "الغدة الكظرية فوق الكلية",
           "غدة بارثولين",
-          "الغدة النخامية"
+          "الغدة النخامية في الدماغ"
         ],
         correctIndex: 2,
         explanation: "A Bartholin gland cyst or abscess causes a painful swelling at the vaginal opening that worsens with sitting; the thyroid, adrenal and pituitary glands lie elsewhere.",
@@ -219,15 +219,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A nurse prepares a woman for a speculum examination. Best practice includes:",
         questionAr: "تحضير ممرضة لامرأة لفحص المنظار. أفضل ممارسة تشمل:",
         options: [
-          "No explanation",
-          "Open door",
-          "Rushed exam",
+          "Proceeding without explaining the examination first",
+          "Leaving the examination room door wide open",
+          "Rushing through the examination quickly",
           "Explaining the procedure, privacy and a chaperone"
         ],
         optionsAr: [
-          "بدون شرح",
-          "باب مفتوح",
-          "فحص متسرع",
+          "البدء دون شرح الفحص للمريضة",
+          "ترك باب غرفة الفحص مفتوحاً أثناء الكشف",
+          "إجراء الفحص بسرعة وبتسرع دون تمهل",
           "شرح الإجراء، والخصوصية، ووجود مرافق"
         ],
         correctIndex: 3,
@@ -240,15 +240,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "النتيجة بعد الولادة التي تحتاج إبلاغاً هي:",
         options: [
           "Extending perineal haematoma",
-          "Mild afterpains",
-          "Lochia",
-          "Breast fullness"
+          "Mild afterpains in the first days",
+          "Normal lochia after birth",
+          "Breast fullness before feeds"
         ],
         optionsAr: [
           "ورم دموي في العجان في حالة امتداد",
-          "تقلصات خفيفة بعد الولادة",
-          "الهلابة",
-          "امتلاء الثدي"
+          "تقلصات رحمية خفيفة طبيعية بعد الولادة",
+          "هلابة طبيعية تنزل بعد الولادة",
+          "امتلاء الثدي قبل الرضعات المعتاد"
         ],
         correctIndex: 0,
         explanation: "An expanding perineal haematoma causes severe pain and concealed blood loss, requiring prompt surgical or medical evaluation.",
@@ -270,16 +270,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Ovulation is triggered by:",
         questionAr: "الإباضة تُحفز بـ:",
         options: [
-          "FSH",
-          "Progesterone",
+          "FSH from pituitary gland",
+          "Progesterone from corpus luteum",
           "Luteinizing hormone",
-          "Prolactin"
+          "Prolactin from pituitary"
         ],
         optionsAr: [
-          "الهرمون المنبه لـلجريب (FSH)",
-          "البروجسترون",
+          "الهرمون المنبه للجريب (FSH)",
+          "البروجسترون من الجسم الأصفر",
           "هرمون الملوتن (LH)",
-          "البرولاكتين"
+          "البرولاكتين من الغدة النخامية"
         ],
         correctIndex: 2,
         explanation: "The LH surge ruptures the mature follicle and releases the ovum at mid-cycle.",
@@ -290,15 +290,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The corpus luteum secretes mainly:",
         questionAr: "يفرز الجسم الأصفر أساساً:",
         options: [
-          "Insulin",
-          "Oxytocin",
-          "Thyroxine",
+          "Pancreatic insulin",
+          "Pituitary oxytocin",
+          "Thyroid thyroxine",
           "Progesterone"
         ],
         optionsAr: [
-          "الأنسولين",
-          "الأكسيتوسين",
-          "الثيروكسين",
+          "الأنسولين من البنكرياس",
+          "الأكسيتوسين من الغدة النخامية",
+          "الثيروكسين من الغدة الدرقية",
           "البروجسترون بشكل رئيسي"
         ],
         correctIndex: 3,
@@ -416,10 +416,10 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Oestrogen"
         ],
         optionsAr: [
-          "الهرمون المنبه لجريب (FSH)",
+          "الهرمون المنبه لنمو جريبات المبيض (FSH)",
           "الهرمون المطلق لموجهة الغدد التناسلية (GnRH)",
-          "الهرمون الملوتن (LH)",
-          "الإستروجين"
+          "الهرمون الملوتن المحفز للإباضة من الغدة النخامية (LH)",
+          "الإستروجين المفرز من جريبات المبيض الناضجة"
         ],
         correctIndex: 1,
         explanation: "GnRH from the hypothalamus controls the release of FSH and LH from the pituitary.",
@@ -521,15 +521,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Primary dysmenorrhoea is caused by:",
         questionAr: "عسر الطمث الأولي سببه:",
         options: [
-          "Infection",
-          "Tumour",
-          "Pregnancy",
+          "Pelvic infection",
+          "Uterine tumour",
+          "Early pregnancy",
           "Prostaglandins"
         ],
         optionsAr: [
-          "عدوى",
-          "ورم",
-          "حمل",
+          "عدوى في الحوض",
+          "ورم في الرحم",
+          "حمل في مراحله الأولى",
           "البروستاجلاندين"
         ],
         correctIndex: 3,
@@ -542,15 +542,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "الدواء الأول لعسر الطمث:",
         options: [
           "NSAID",
-          "Antibiotic",
-          "Antifungal",
-          "Steroid cream"
+          "Antibiotic medicine",
+          "Antifungal medicine",
+          "Steroid cream on skin"
         ],
         optionsAr: [
           "مضاد التهاب غير ستيرويدي (NSAID)",
-          "مضاد حيوي",
-          "مضاد فطريات",
-          "مرهم ستيرويدي"
+          "مضاد حيوي لعلاج العدوى البكتيرية فقط",
+          "مضاد فطريات لعلاج العدوى الفطرية",
+          "مرهم ستيرويدي يوضع على الجلد"
         ],
         correctIndex: 0,
         explanation: "NSAIDs inhibit cyclooxygenase, reducing uterine prostaglandin synthesis which drives dysmenorrhea cramps.",
@@ -561,16 +561,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Secondary amenorrhoea means absence for:",
         questionAr: "انقطاع الطمث الثانوي يعني الغياب لمدة:",
         options: [
-          "1 day",
+          "1 day after a regular period",
           "3 months in a regular cycle",
-          "1 week",
-          "10 years"
+          "1 week after a regular period",
+          "10 years without any periods"
         ],
         optionsAr: [
-          "يوم واحد",
+          "يوم واحد بعد دورة منتظمة",
           "3 أشهر في دورة منتظمة",
-          "أسبوع واحد",
-          "10 سنوات"
+          "أسبوع واحد بعد دورة منتظمة",
+          "10 سنوات دون أي دورات شهرية"
         ],
         correctIndex: 1,
         explanation: "Secondary amenorrhea is defined as the absence of menses for 3 months in previously regular cyclers.",
@@ -601,14 +601,14 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Pain that worsens over time with deep dyspareunia suggests:",
         questionAr: "ألم يتزايد مع الزمن مع عسر جماع عميق يوحي بـ:",
         options: [
-          "Pain only on day 1",
-          "Pain since teens",
-          "Pain relieved by NSAIDs",
+          "Pain only on day 1 of bleeding",
+          "Period pain since teenage years",
+          "Pain relieved completely by taking NSAIDs",
           "Progressive pain with deep dyspareunia"
         ],
         optionsAr: [
-          "ألم في اليوم الأول فقط",
-          "ألم منذ سن المراهقة",
+          "ألم في اليوم الأول فقط من النزيف",
+          "ألم الدورة منذ سنوات المراهقة",
           "ألم يزول بمضادات الالتهاب غير الستيرويدية",
           "ألم متفاقم مع عسر جماع عميق"
         ],
@@ -661,16 +661,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which symptom accompanies dysmenorrhoea commonly?",
         questionAr: "أي عرض يرافق عسر الطمث عادة؟",
         options: [
-          "Jaundice",
-          "Chest pain",
+          "Yellow jaundice of skin",
+          "Central chest pain",
           "Nausea and diarrhoea",
-          "Haematuria"
+          "Blood in the urine"
         ],
         optionsAr: [
-          "يرقان",
-          "ألم في الصدر",
+          "يرقان واصفرار الجلد",
+          "ألم في منتصف الصدر",
           "غثيان وإسهال",
-          "بيلة دموية"
+          "دم ظاهر في البول"
         ],
         correctIndex: 2,
         explanation: "Excess systemic prostaglandins during dysmenorrhea can stimulate gastrointestinal smooth muscle, causing nausea.",
@@ -702,15 +702,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "رياضية 20 سنة بلا طمث 8 أشهر. أولوية تمريضية:",
         options: [
           "Bone density loss from low oestrogen",
-          "Fever",
-          "Infection",
-          "Constipation"
+          "Persistent high fever from chest infection",
+          "Urinary tract infection signs",
+          "Severe constipation and bloating"
         ],
         optionsAr: [
           "فقدان كثافة العظام بسبب انخفاض الإستروجين",
-          "حمى",
-          "عدوى",
-          "إمساك"
+          "حمى مرتفعة مستمرة بسبب عدوى في الصدر",
+          "علامات عدوى شديدة في المسالك البولية",
+          "إمساك شديد مستمر مع انتفاخ وألم وغثيان في البطن"
         ],
         correctIndex: 0,
         explanation: "Prolonged hypothalamic amenorrhea causes hypoestrogenemia, which rapidly threatens bone mineral density and bone health.",
@@ -741,16 +741,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which teaching is correct about NSAID timing?",
         questionAr: "أي تثقيف صحيح عن توقيت مضادات الالتهاب؟",
         options: [
-          "Start after pain peaks",
-          "Take once monthly",
+          "Start only after the pain peaks fully",
+          "Take once monthly with periods",
           "Start at the first sign of bleeding",
-          "Take with alcohol"
+          "Take together with alcohol drinks"
         ],
         optionsAr: [
-          "البدء بعد ذروة الألم",
-          "التناول مرة واحدة شهرياً",
+          "البدء فقط بعد وصول الألم إلى ذروته",
+          "التناول مرة واحدة فقط شهرياً مع الدورة",
           "البدء عند ملاحظة أول علامة للنزيف",
-          "التناول مع الكحول"
+          "التناول في الوقت نفسه مع الكحول"
         ],
         correctIndex: 2,
         explanation: "Starting NSAIDs at the first sign of bleeding blocks the prostaglandin surge early, reducing pain effectively compared to waiting.",
@@ -773,15 +773,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي سمة نمطية في PCOS؟",
         options: [
           "Irregular periods and hirsutism",
-          "Regular ovulation",
-          "Weight loss",
-          "Low androgens"
+          "Regular ovulation in every cycle",
+          "Steady weight loss over time",
+          "Low androgen levels in blood"
         ],
         optionsAr: [
           "دورات غير منتظمة وشعرانية",
-          "إباضة منتظمة",
-          "فقدان الوزن",
-          "أندروجينات منخفضة"
+          "إباضة منتظمة في كل دورة شهرية",
+          "فقدان مستمر للوزن مع مرور الوقت",
+          "انخفاض مستويات الأندروجينات في الدم"
         ],
         correctIndex: 0,
         explanation: "PCOS is characterized by irregular periods and hirsutism due to elevated androgens and erratic ovulation, unlike regular cycles.",
@@ -792,16 +792,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Rotterdam criteria require:",
         questionAr: "معايير روتردام تتطلب:",
         options: [
-          "All five",
+          "All five listed features",
           "Two of three features",
-          "One feature",
-          "No features"
+          "One feature on its own",
+          "No features at all present"
         ],
         optionsAr: [
-          "جميع السمات الخمس",
+          "جميع السمات الخمس المذكورة",
           "اثنتان من السمات الثلاث",
-          "سمة واحدة",
-          "لا توجد سمات"
+          "سمة واحدة بمفردها فقط",
+          "عدم وجود أي سمات إطلاقاً"
         ],
         correctIndex: 1,
         explanation: "Hyperandrogenism, ovulation dysfunction, polycystic morphology.",
@@ -832,15 +832,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "First-line lifestyle advice is:",
         questionAr: "أول نصيحة حياتية:",
         options: [
-          "Bed rest",
-          "Fasting",
-          "High sugar diet",
+          "Bed rest during the day",
+          "Fasting for long periods",
+          "High sugar diet every day",
           "Weight loss and exercise"
         ],
         optionsAr: [
-          "الراحة في الفراش",
-          "الصيام",
-          "نظام غذائي غني بالسكريات",
+          "الراحة في الفراش طوال اليوم",
+          "الصيام لفترات طويلة دون إشراف",
+          "نظام غذائي غني بالسكريات يومياً",
           "فقدان الوزن وممارسة الرياضة"
         ],
         correctIndex: 3,
@@ -912,15 +912,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which sign reflects hyperandrogenism?",
         questionAr: "أي علامة تعكس فرط الأندروجين؟",
         options: [
-          "Pallor",
-          "Oedema",
-          "Bradycardia",
+          "Pallor of skin and lips",
+          "Oedema of ankles and feet",
+          "Slow bradycardia at rest",
           "Hirsutism and acne"
         ],
         optionsAr: [
-          "شحب",
-          "وذمة",
-          "بطء القلب",
+          "شحوب الجلد والشفتين",
+          "وذمة في الكاحلين والقدمين",
+          "بطء ضربات القلب أثناء الراحة",
           "الشعرانية وحب الشباب"
         ],
         correctIndex: 3,
@@ -933,15 +933,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يكشف خطر السكري؟",
         options: [
           "Fasting glucose or HbA1c",
-          "Chest X-ray",
-          "ECG",
-          "Spirometry"
+          "Chest X-ray of the lungs",
+          "ECG tracing of the heart",
+          "Spirometry lung function test"
         ],
         optionsAr: [
           "الجلوكوز الصائم أو الهيموجلوبين السكري (HbA1c)",
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب (ECG)",
-          "قياس التنفس (Spirometry)"
+          "تصوير الصدر بالأشعة السينية لفحص الرئتين والقلب معاً",
+          "تخطيط كهربائية القلب لفحص النظم القلبي (ECG)",
+          "قياس التنفس لفحص وظائف الرئة وحجم الهواء"
         ],
         correctIndex: 0,
         explanation: "Insulin resistance predisposes to type 2 diabetes.",
@@ -952,16 +952,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with PCOS has 6 months without bleeding. The nurse should:",
         questionAr: "امرأة PCOS بلا نزف 6 أشهر. على الممرضة:",
         options: [
-          "Reassure it is harmless",
+          "Reassure her that it is completely harmless",
           "Ensure endometrial protection is discussed",
-          "Ignore",
-          "Advise weight gain"
+          "Ignore the months without bleeding",
+          "Advise her to gain more body weight"
         ],
         optionsAr: [
-          "الطمأنة بأنه غير ضار",
+          "طمأنتها بأن الأمر غير ضار ولا يحتاج إلى متابعة",
           "التأكد من مناقشة حماية بطانة الرحم",
-          "تجاهل",
-          "النصح بزيادة الوزن"
+          "تجاهل الأشهر دون حدوث نزيف",
+          "نصحها بزيادة وزن جسمها أكثر"
         ],
         correctIndex: 1,
         explanation: "Prolonged amenorrhoea with unopposed oestrogen increases endometrial cancer risk, making protection discussions essential.",
@@ -972,16 +972,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A patient is distressed about facial hair. Best response:",
         questionAr: "مريضة منزعجة من شعر الوجه. أفضل رد:",
         options: [
-          "Say it does not matter",
-          "Ignore",
+          "Tell her that it does not matter at all",
+          "Ignore her distress and change the subject completely",
           "Acknowledge distress and discuss treatment options",
-          "Blame her"
+          "Blame her for her hygiene and daily habits"
         ],
         optionsAr: [
-          "القول بأنه لا يهم",
-          "تجاهل",
+          "القول لها بأن الأمر لا يهم إطلاقاً ولا يستحق العلاج",
+          "تجاهل ضيقها وتغيير موضوع الحديث",
           "الاعتراف بالضيق ومناقشة خيارات العلاج",
-          "لومها"
+          "لومها على نظافتها وعاداتها اليومية"
         ],
         correctIndex: 2,
         explanation: "Acknowledging distress and discussing treatment options validates patient feelings and builds a trusting therapeutic relationship.",
@@ -1084,15 +1084,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي طريقة أكثر فعالية كمنع طارئ؟",
         options: [
           "Copper intrauterine device",
-          "Levonorgestrel",
-          "Condom",
-          "Withdrawal"
+          "Levonorgestrel emergency pill",
+          "Condom used after intercourse",
+          "Withdrawal before ejaculation"
         ],
         optionsAr: [
           "اللولب النحاسي الرحمي",
-          "ليفونورجيستريل",
-          "الواقي",
-          "الانسحاب"
+          "حبة ليفونورجيستريل الطارئة",
+          "الواقي الذكري بعد الجماع",
+          "الانسحاب قبل حدوث القذف"
         ],
         correctIndex: 0,
         explanation: "It works within five days and prevents implantation.",
@@ -1123,16 +1123,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A missed combined pill is usually managed by:",
         questionAr: "الحبة المركبة الفائتة تُدار عادة بـ:",
         options: [
-          "Stopping the pack",
-          "Doubling all doses",
+          "Stopping the rest of the pack completely and straight away",
+          "Doubling every remaining dose in the current pack",
           "Taking it as soon as remembered and using condoms if late",
-          "Waiting a month"
+          "Waiting a full month before taking any more pills"
         ],
         optionsAr: [
-          "إيقاف العلبة",
-          "مضاعفة جميع الجرعات",
+          "إيقاف بقية العلبة بالكامل على الفور وعدم تناول أي حبوب أخرى منها",
+          "مضاعفة جميع الجرعات المتبقية في العلبة الحالية",
           "تناولها فور تذكرها واستخدام الواقي الذكري في حال التأخير",
-          "الانتظار لمدة شهر"
+          "الانتظار شهراً كاملاً قبل تناول أي حبوب أخرى"
         ],
         correctIndex: 2,
         explanation: "Missing a combined pill requires taking it immediately and using barrier methods if multiple pills are late.",
@@ -1183,16 +1183,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which group should avoid combined hormonal methods?",
         questionAr: "أي فئة تتجنب المركبات الهرمونية؟",
         options: [
-          "Teenagers",
+          "Teenagers under eighteen",
           "Smokers over 35",
-          "Athletes",
-          "Vegetarians"
+          "Athletes who train daily",
+          "Vegetarians avoiding meat"
         ],
         optionsAr: [
-          "المراهقات",
+          "المراهقات دون سن الثامنة عشرة",
           "المدخنات فوق عمر 35 عاماً",
-          "الرياضيات",
-          "النباتيات"
+          "الرياضيات اللواتي يتدربن يومياً",
+          "النباتيات اللواتي يتجنبن اللحوم"
         ],
         correctIndex: 1,
         explanation: "Smokers over 35 face significantly higher cardiovascular and thrombotic risks with combined hormonal methods.",
@@ -1203,16 +1203,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman on the combined pill has sudden calf pain and swelling. The nurse should:",
         questionAr: "امرأة على الحبة المركبة لديها ألم وتورم مفاجئ بالساق. على الممرضة:",
         options: [
-          "Reassure",
-          "Advise exercise",
+          "Reassure her and send her home",
+          "Advise exercise and brisk walking on the leg",
           "Escalate urgently for suspected DVT",
-          "Ignore"
+          "Ignore the calf pain and swelling"
         ],
         optionsAr: [
-          "طمأنة المريضة",
-          "النصح بممارسة الرياضة",
+          "طمأنة المريضة وإرسالها إلى المنزل دون أي فحص أو تقييم إضافي",
+          "النصح بممارسة الرياضة والمشي السريع لتحريك الساق المصابة",
           "إحالة الحالة بشكل عاجل للاشتباه بالإصابة بالخثار الوريدي العميق",
-          "تجاهل الأمر"
+          "تجاهل ألم الساق وتورمها تماماً وعدم إجراء أي تقييم أو إحالة طبية عاجلة"
         ],
         correctIndex: 2,
         explanation: "Sudden calf pain and swelling in a pill user strongly suggest deep vein thrombosis, requiring urgent medical escalation.",
@@ -1223,15 +1223,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A teenager asks for contraception confidentially. The nurse should:",
         questionAr: "مراهقة تطلب منع حمل بسرية. على الممرضة:",
         options: [
-          "Tell parents",
-          "Refuse",
-          "Delay",
+          "Tell her parents about her request before helping",
+          "Refuse to provide her any contraception",
+          "Delay any help until she is much older",
           "Respect confidentiality and provide counselling"
         ],
         optionsAr: [
-          "إخبار الوالدين",
-          "الرفض",
-          "التأجيل",
+          "إخبار والديها بطلبها قبل تقديم الخدمة",
+          "الرفض التام لتقديم أي وسيلة منع حمل",
+          "تأجيل أي مساعدة حتى تكبر في السن أكثر",
           "احترام سرية المريضة وتقديم الاستشارة"
         ],
         correctIndex: 3,
@@ -1274,16 +1274,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Infertility is usually defined as no conception after:",
         questionAr: "يُعرّف العقم عادة بعدم الحمل بعد:",
         options: [
-          "1 month",
-          "5 years",
+          "1 month of regular unprotected sex",
+          "5 years of regular unprotected intercourse",
           "12 months of regular unprotected sex",
-          "1 week"
+          "1 week of regular unprotected sex"
         ],
         optionsAr: [
-          "شهر واحد",
-          "5 سنوات",
+          "شهر واحد من الجماع المنتظم دون استخدام موانع الحمل",
+          "5 سنوات من الجماع المنتظم دون استخدام موانع الحمل إطلاقاً",
           "12 شهراً من الجماع المنتظم دون استخدام موانع الحمل",
-          "أسبوع واحد"
+          "أسبوع واحد من الجماع المنتظم دون استخدام موانع الحمل"
         ],
         correctIndex: 2,
         explanation: "Infertility is medically defined as the failure to achieve a clinical pregnancy after 12 months of regular unprotected sex.",
@@ -1294,15 +1294,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which test assesses ovulation?",
         questionAr: "أي فحص يقيّم الإباضة؟",
         options: [
-          "Chest X-ray",
-          "ECG",
-          "Spirometry",
+          "Chest X-ray of the lungs",
+          "ECG tracing of the heart",
+          "Spirometry lung function",
           "Mid-luteal progesterone"
         ],
         optionsAr: [
           "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب الكهربائي",
-          "قياس التنفس",
+          "تخطيط القلب الكهربائي الكامل",
+          "قياس التنفس ووظائف الرئة",
           "بروجسترون منتصف الأصفري"
         ],
         correctIndex: 3,
@@ -1315,15 +1315,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "تحليل السائل المنوي يتطلب:",
         options: [
           "2 to 5 days of abstinence",
-          "No abstinence",
-          "Fasting",
-          "Exercise before"
+          "No abstinence before sample",
+          "Fasting overnight before test",
+          "Exercise immediately before"
         ],
         optionsAr: [
           "الامتناع عن الجماع لمدة تتراوح بين 2 إلى 5 أيام",
-          "عدم الامتناع عن الجماع",
-          "الصيام",
-          "ممارسة الرياضة قبل التحليل"
+          "عدم الامتناع عن الجماع قبل تقديم العينة للتحليل المخبري",
+          "الصيام طوال الليل قبل إجراء تحليل السائل المنوي",
+          "ممارسة الرياضة مباشرة قبل تقديم عينة التحليل"
         ],
         correctIndex: 0,
         explanation: "Semen analysis requires a standardized period of 2 to 5 days of sexual abstinence to ensure reliable sperm parameters.",
@@ -1334,16 +1334,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Folic acid before conception prevents:",
         questionAr: "حمض الفوليك قبل الحمل يمنع:",
         options: [
-          "Diabetes",
+          "Diabetes in later life",
           "Neural tube defects",
-          "Asthma",
-          "Gout"
+          "Asthma in childhood years",
+          "Gout in the big toe joint"
         ],
         optionsAr: [
-          "السكري",
+          "السكري في مراحل لاحقة",
           "عيوب الأنبوب العصبي",
-          "الربو",
-          "النقرس"
+          "الربو في سنوات الطفولة",
+          "النقرس في مفصل إصبع القدم"
         ],
         correctIndex: 1,
         explanation: "It is recommended before and in early pregnancy.",
@@ -1354,16 +1354,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which test checks tubal patency?",
         questionAr: "أي فحص يفحص انفتاح القناتين؟",
         options: [
-          "Bone scan",
-          "CT head",
+          "Bone scan of the skeleton",
+          "CT scan of the head",
           "Hysterosalpingography",
-          "Urine culture"
+          "Urine culture for bacteria"
         ],
         optionsAr: [
-          "مسح العظام",
-          "التصوير المقطعي للرأس",
+          "مسح عظام الهيكل العظمي",
+          "التصوير المقطعي للرأس والدماغ",
           "تصوير الرحم والأنابيب",
-          "زرع البول"
+          "زرع البول للكشف عن البكتيريا"
         ],
         correctIndex: 2,
         explanation: "Dye injected through the cervix outlines the tubes and shows whether they are open.",
@@ -1414,16 +1414,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which lifestyle advice applies to both partners?",
         questionAr: "أي نصيحة حياتية تنطبق على الشريكين؟",
         options: [
-          "Increase alcohol",
+          "Increase daily alcohol intake further",
           "Stop smoking and limit alcohol",
-          "Avoid sleep",
-          "High caffeine only"
+          "Avoid sleep late at night",
+          "High caffeine intake only"
         ],
         optionsAr: [
-          "زيادة استهلاك الكحول",
+          "زيادة استهلاك الكحول والمشروبات الكحولية يومياً",
           "الإقلاع عن التدخين وتقليل الكحول",
-          "تجنب النوم",
-          "تناول الكافيين بكثرة فقط"
+          "تجنب النوم الكافي أثناء الليل",
+          "تناول الكافيين بكثرة فقط يومياً"
         ],
         correctIndex: 1,
         explanation: "Smoking and alcohol reduce fertility in both partners, so both should be advised.",
@@ -1454,15 +1454,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A couple has unexplained infertility. The nurse should:",
         questionAr: "زوجان لديهما عقم غير مفسر. على الممرضة:",
         options: [
-          "Promise success",
-          "Advise stopping all tests",
-          "Blame the woman",
+          "Promise them guaranteed success with the treatment",
+          "Advise stopping all fertility tests and scans",
+          "Blame the woman alone for infertility",
           "Explain options and emotional impact honestly"
         ],
         optionsAr: [
-          "الوعد بالنجاح",
-          "النصح بوقف جميع الفحوصات",
-          "إلقاء اللوم على الزوجة",
+          "الوعد المؤكد بنجاح العلاج وتحقيق الحمل قريباً",
+          "النصح بوقف جميع فحوصات الخصوبة",
+          "إلقاء اللوم على الزوجة وحدها في العقم",
           "شرح الخيارات والتأثير العاطفي بكل أمانة"
         ],
         correctIndex: 3,
@@ -1475,15 +1475,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "امرأة على كلوميفين لديها انتفاخ وألم حوضي. على الممرضة:",
         options: [
           "Assess for ovarian hyperstimulation and report",
-          "Ignore",
-          "Double the dose",
-          "Advise fasting"
+          "Ignore her bloating and pelvic pain and reassure her",
+          "Double the next clomiphene dose she takes",
+          "Advise fasting until the symptoms settle down"
         ],
         optionsAr: [
           "تقييم احتمالية الإصابة بمتلازمة فرط تحفيز المبيض والإبلاغ عن ذلك",
-          "تجاهل الأمر",
-          "مضاعفة الجرعة",
-          "النصح بالصيام"
+          "تجاهل انتفاخ بطنها وألم الحوض وطمأنتها دون أي تقييم أو إبلاغ الطبيب",
+          "مضاعفة جرعة الكلوميفين التالية التي تتناولها دون مراجعة طبية",
+          "النصح بالصيام حتى تهدأ الأعراض وتختفي من تلقاء نفسها تماماً"
         ],
         correctIndex: 0,
         explanation: "Ovarian hyperstimulation is rare but can cause bloating, pain and fluid shifts, so it must be reported.",
@@ -1494,16 +1494,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Supportive practice for infertility is shown by saying:",
         questionAr: "الممارسة الداعمة في العقم تظهر بقول:",
         options: [
-          "I will talk only to the woman",
+          "I will talk only to the woman about treatment options",
           "I will involve both partners in every discussion",
-          "I will promise a baby",
-          "I will avoid questions"
+          "I will promise them a baby will come soon",
+          "I will avoid answering their questions"
         ],
         optionsAr: [
-          "سأتحدث إلى الزوجة وحدها",
+          "سأتحدث إلى الزوجة وحدها عن العلاج",
           "سأشرك الشريكين في كل مناقشة",
-          "سأعد بقدوم طفل",
-          "سأتجنب طرح الأسئلة"
+          "سأعدهما بأن طفلاً سيأتي قريباً",
+          "سأتجنب الإجابة عن أسئلتهما"
         ],
         correctIndex: 1,
         explanation: "Involving both partners in every discussion reflects supportive practice, recognizing that infertility impacts both equally.",
@@ -1546,15 +1546,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "تُحس حركة الجنين عادة نحو:",
         options: [
           "18 to 20 weeks",
-          "4 weeks",
-          "40 weeks",
-          "2 weeks"
+          "4 weeks of pregnancy",
+          "40 weeks of pregnancy",
+          "2 weeks of pregnancy"
         ],
         optionsAr: [
           "18 إلى 20 أسبوعاً",
-          "4 أسابيع",
-          "40 أسبوعاً",
-          "أسبوعان"
+          "4 أسابيع من الحمل",
+          "40 أسبوعاً من الحمل",
+          "أسبوعان من الحمل فقط"
         ],
         correctIndex: 0,
         explanation: "Quickening is the first fetal movement, felt between 18 and 20 weeks in a first pregnancy.",
@@ -1565,16 +1565,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Blood volume in pregnancy increases by:",
         questionAr: "حجم الدم في الحمل يزداد بنسبة:",
         options: [
-          "5 per cent",
+          "5 per cent increase only",
           "40 to 50 per cent",
-          "100 per cent",
-          "2 per cent"
+          "100 per cent increase total",
+          "2 per cent increase only"
         ],
         optionsAr: [
-          "5 بالمئة",
+          "زيادة بنسبة 5 بالمئة فقط",
           "40 إلى 50 بالمئة",
-          "100 بالمئة",
-          "2 بالمئة"
+          "زيادة إجمالية بنسبة 100 بالمئة",
+          "زيادة بنسبة 2 بالمئة فقط"
         ],
         correctIndex: 1,
         explanation: "Blood volume rises by 40 to 50 per cent to perfuse the placenta and meet maternal demand.",
@@ -1626,15 +1626,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "انقباضات براكستون هيكس هي:",
         options: [
           "Irregular practice contractions",
-          "True labour",
-          "Abruption",
-          "Infection"
+          "True labour with regular strong pains",
+          "Placental abruption bleeding",
+          "Uterine infection with fever"
         ],
         optionsAr: [
           "تقلصات تدريبية غير منتظمة",
-          "مخاض حقيقي",
-          "انفكاك المشيمة",
-          "عدوى"
+          "مخاض حقيقي مع آلام منتظمة وقوية",
+          "انفكاك المشيمة مع نزيف",
+          "عدوى في الرحم مع حمى"
         ],
         correctIndex: 0,
         explanation: "Braxton Hicks contractions are irregular, painless practice contractions that do not indicate true active labour.",
@@ -1725,16 +1725,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman reports reduced fetal movements at 34 weeks. Best action:",
         questionAr: "امرأة تشكو قلة حركة الجنين في 34 أسبوعاً. أفضل إجراء:",
         options: [
-          "Reassure",
+          "Reassure her without any assessment",
           "Arrange urgent assessment of fetal wellbeing",
-          "Wait a week",
-          "Advise exercise"
+          "Wait a full week and review her then",
+          "Advise vigorous exercise at home to wake baby"
         ],
         optionsAr: [
-          "الطمأنة",
+          "طمأنتها دون إجراء أي تقييم",
           "ترتيب تقييم عاجل لسلامة الجنين",
-          "الانتظار لمدة أسبوع",
-          "نصحها بممارسة الرياضة"
+          "الانتظار أسبوعاً كاملاً ثم مراجعتها",
+          "نصحها بممارسة رياضة عنيفة لإيقاظ الجنين"
         ],
         correctIndex: 1,
         explanation: "Reduced fetal movements at 34 weeks need an immediate assessment of fetal wellbeing to prevent adverse outcomes.",
@@ -1745,16 +1745,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which teaching helps constipation in pregnancy?",
         questionAr: "أي تثقيف يفيد الإمساك في الحمل؟",
         options: [
-          "Laxatives daily",
-          "No fluids",
+          "Laxatives taken daily over long term",
+          "No fluids during the daytime",
           "Fibre, fluids and gentle activity",
-          "Bed rest"
+          "Bed rest in bed all day at home"
         ],
         optionsAr: [
-          "الملينات يومياً",
-          "عدم تناول السوائل",
+          "الملينات يومياً على المدى الطويل",
+          "عدم تناول السوائل أثناء النهار",
           "الألياف، السوائل، والنشاط الخفيف",
-          "الراحة في الفراش"
+          "الراحة في الفراش طوال اليوم في المنزل"
         ],
         correctIndex: 2,
         explanation: "Fibre, fluids, and gentle activity help manage pregnancy-related constipation caused by progesterone slowing gut motility.",
@@ -1777,15 +1777,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "قاعدة نيغيله تحسب تاريخ الولادة بإضافة:",
         options: [
           "9 months and 7 days to the last period",
-          "3 months",
-          "1 year",
-          "40 days"
+          "3 months added to the date of last period",
+          "1 year added to the last period date",
+          "40 days added to the last period date"
         ],
         optionsAr: [
           "إضافة 9 أشهر و7 أيام إلى آخر دورة شهرية",
-          "3 أشهر",
-          "سنة واحدة",
-          "40 يوماً"
+          "إضافة 3 أشهر إلى تاريخ آخر دورة شهرية",
+          "إضافة سنة واحدة إلى تاريخ آخر دورة شهرية لها",
+          "إضافة 40 يوماً إلى تاريخ آخر دورة شهرية"
         ],
         correctIndex: 0,
         explanation: "Naegele rule adds 9 months and 7 days to the first day of the last period, assuming a 28-day cycle.",
@@ -1836,15 +1836,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which is recorded at booking?",
         questionAr: "ما يُسجّل عند الحجز؟",
         options: [
-          "Only weight",
-          "Only blood group",
-          "Only blood pressure",
+          "Only her weight at booking",
+          "Only her blood group result",
+          "Only her blood pressure reading",
           "Obstetric and medical history"
         ],
         optionsAr: [
-          "الوزن فقط",
-          "فصيلة الدم فقط",
-          "ضغط الدم فقط",
+          "الوزن فقط عند الحجز الأول",
+          "فصيلة الدم فقط عند الحجز",
+          "ضغط الدم فقط عند الحجز الأول",
           "التاريخ التوليدي والطبي"
         ],
         correctIndex: 3,
@@ -1896,16 +1896,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Vitamin D is advised because it supports:",
         questionAr: "يُنصح بفيتامين D لأنه يدعم:",
         options: [
-          "Blood pressure",
-          "Vision",
+          "Maternal blood pressure",
+          "Fetal vision development",
           "Fetal bone development",
-          "Hearing"
+          "Fetal hearing development"
         ],
         optionsAr: [
-          "ضغط الدم",
-          "الرؤية",
+          "ضغط دم الأم الحامل",
+          "تطور رؤية الجنين وبصره",
           "تطور عظام الجنين",
-          "السمع"
+          "تطور سمع الجنين وأذنيه"
         ],
         correctIndex: 2,
         explanation: "Vitamin D supports fetal bone development and is recommended daily in pregnancy.",
@@ -1937,15 +1937,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي تكرار زيارات يناسب الحمل الأول؟",
         options: [
           "About 8 to 10 visits",
-          "1 visit",
-          "30 visits",
-          "None"
+          "1 visit in whole pregnancy",
+          "30 visits in whole pregnancy",
+          "No visits during pregnancy"
         ],
         optionsAr: [
           "حوالي 8 إلى 10 زيارات",
-          "زيارة واحدة",
-          "30 زيارة",
-          "لا شيء"
+          "زيارة واحدة طوال الحمل",
+          "30 زيارة طوال فترة الحمل",
+          "لا زيارات أثناء فترة الحمل"
         ],
         correctIndex: 0,
         explanation: "About 8 to 10 visits balance clinical monitoring needs with the burden on the woman during a first pregnancy.",
@@ -1956,16 +1956,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman books at 10 weeks with bleeding. The nurse should:",
         questionAr: "امرأة تحجز في 10 أسابيع مع نزف. على الممرضة:",
         options: [
-          "Reassure",
+          "Reassure her without review",
           "Assess and arrange urgent review",
-          "Advise booking later",
-          "Ignore"
+          "Advise booking much later on",
+          "Ignore the bleeding completely at home"
         ],
         optionsAr: [
-          "الطمأنة",
+          "طمأنتها دون أي مراجعة طبية",
           "التقييم وترتيب مراجعة عاجلة",
-          "نصحها بالحجز لاحقاً",
-          "التجاهل"
+          "نصحها بالحجز في وقت لاحق جداً",
+          "تجاهل النزيف تماماً دون تقييم"
         ],
         correctIndex: 1,
         explanation: "Bleeding in early pregnancy requires prompt clinical assessment to rule out complications like miscarriage.",
@@ -1976,16 +1976,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman discloses domestic violence at booking. Best response:",
         questionAr: "امرأة تفصح عن عنف أسري عند الحجز. أفضل رد:",
         options: [
-          "Tell her partner",
-          "Ignore",
+          "Tell her partner everything she has disclosed today",
+          "Ignore her disclosure completely and carry on with booking as usual",
           "Listen, ensure safety and offer specialist support confidentially",
-          "Record publicly"
+          "Record the details publicly in her handheld maternity notes"
         ],
         optionsAr: [
-          "إخبار شريك حياتها",
-          "التجاهل",
+          "إخبار شريك حياتها بكل ما كشفته اليوم دون موافقتها",
+          "تجاهل ما كشفته ومتابعة زيارة الحجز كالمعتاد دون أي دعم",
           "الاستماع، ضمان السلامة، وتقديم دعم متخصص بسرية",
-          "التسجيل بشكل علني"
+          "التسجيل بشكل علني في ملاحظاتها التي تحملها معها إلى المنزل"
         ],
         correctIndex: 2,
         explanation: "Safety and confidentiality are paramount when a patient discloses domestic violence.",
@@ -1996,15 +1996,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with a BMI of 38 books for care. The nurse should:",
         questionAr: "امرأة بمؤشر كتلة 38 تحجز للرعاية. على الممرضة:",
         options: [
-          "Say nothing",
-          "Advise fasting",
-          "Delay care",
+          "Say nothing at all about her weight or its risks",
+          "Advise fasting regularly to lose weight",
+          "Delay her antenatal care until much later",
           "Discuss risks and refer for specialist input"
         ],
         optionsAr: [
-          "عدم قول شيء",
-          "نصحها بالصيام",
-          "تأخير الرعاية",
+          "عدم قول أي شيء عن وزن جسمها إطلاقاً",
+          "نصحها بالصيام بانتظام لإنقاص وزنها",
+          "تأخير رعاية ما قبل الولادة حتى وقت لاحق جداً من الحمل",
           "مناقشة المخاطر والتحويل لتلقي استشارة متخصصة"
         ],
         correctIndex: 3,
@@ -2027,16 +2027,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Anomaly ultrasound is usually done at:",
         questionAr: "إيكو الشذوذات يُجرى عادة في:",
         options: [
-          "4 weeks",
+          "4 weeks of pregnancy",
           "18 to 21 weeks",
-          "36 weeks",
-          "Birth"
+          "36 weeks of pregnancy",
+          "At birth after delivery"
         ],
         optionsAr: [
-          "4 أسابيع",
+          "4 أسابيع من الحمل",
           "18 إلى 21 أسبوعاً",
-          "36 أسبوعاً",
-          "الولادة"
+          "36 أسبوعاً من الحمل",
+          "عند الولادة بعد خروج الطفل"
         ],
         correctIndex: 1,
         explanation: "Organs are well visualised between 18 and 21 weeks, which is when the anomaly scan is done.",
@@ -2107,16 +2107,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Glucose tolerance testing is offered at:",
         questionAr: "يُعرض اختبار تحمل الغلوكوز في:",
         options: [
-          "4 weeks",
+          "4 weeks of pregnancy",
           "24 to 28 weeks",
-          "40 weeks",
-          "After birth"
+          "40 weeks of pregnancy",
+          "After birth of the baby"
         ],
         optionsAr: [
-          "4 أسابيع",
+          "4 أسابيع من الحمل",
           "24 إلى 28 أسبوعاً",
-          "40 أسبوعاً",
-          "بعد الولادة"
+          "40 أسبوعاً من الحمل",
+          "بعد ولادة الطفل مباشرة"
         ],
         correctIndex: 1,
         explanation: "Glucose tolerance testing is done at 24 to 28 weeks because insulin resistance peaks then.",
@@ -2187,16 +2187,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Doppler ultrasound assesses:",
         questionAr: "الدوبلر يقيّم:",
         options: [
-          "Bone density",
+          "Bone density of the growing fetus",
           "Umbilical artery blood flow",
-          "Heart valves",
-          "Kidney size"
+          "Heart valves of the mother",
+          "Kidney size of the mother"
         ],
         optionsAr: [
-          "كثافة العظام",
+          "كثافة عظام الجنين النامية داخل الرحم",
           "تدفق الدم في الشريان السري",
-          "صمامات القلب",
-          "حجم الكلى"
+          "صمامات قلب الأم الحامل",
+          "حجم كليتي الأم الحامل"
         ],
         correctIndex: 1,
         explanation: "Umbilical artery Doppler shows placental resistance and helps time delivery in growth restriction.",
@@ -2207,16 +2207,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman's combined screening shows high risk. The nurse should:",
         questionAr: "تحري امرأة مدمج يظهر خطراً عالياً. على الممرضة:",
         options: [
-          "Say the baby is affected",
-          "Advise termination",
+          "Tell her the baby is definitely affected",
+          "Advise termination of the pregnancy straight away now",
           "Explain it is a risk estimate and discuss options",
-          "Ignore"
+          "Ignore the high-risk screening result completely"
         ],
         optionsAr: [
-          "القول بأن الطفل مصاب",
-          "نصح بالإجهاض",
+          "القول لها بأن الطفل مصاب بالتأكيد",
+          "نصحها بإنهاء الحمل على الفور مباشرة",
           "شرح أنه تقدير للخطر ومناقشة الخيارات",
-          "التجاهل"
+          "تجاهل نتيجة الفحص عالية الخطورة تماماً"
         ],
         correctIndex: 2,
         explanation: "Combined screening provides a risk estimate rather than a definitive diagnosis, avoiding unnecessary pressure.",
@@ -2298,15 +2298,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Folic acid prevents:",
         questionAr: "حمض الفوليك يمنع:",
         options: [
-          "Diabetes",
-          "Asthma",
-          "Pre-eclampsia",
+          "Diabetes in later life",
+          "Asthma in childhood years",
+          "Pre-eclampsia in pregnancy",
           "Neural tube defects"
         ],
         optionsAr: [
-          "السكري",
-          "الربو",
-          "تسمم الحمل",
+          "السكري في مراحل لاحقة",
+          "الربو في سنوات الطفولة",
+          "تسمم الحمل أثناء الحمل",
           "عيوب الأنبوب العصبي"
         ],
         correctIndex: 3,
@@ -2418,16 +2418,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Recommended activity in pregnancy is:",
         questionAr: "النشاط الموصى به في الحمل:",
         options: [
-          "No activity",
+          "No physical activity at all",
           "150 minutes moderate weekly",
-          "Marathon training",
-          "Bed rest"
+          "Daily marathon training sessions",
+          "Bed rest throughout pregnancy"
         ],
         optionsAr: [
-          "بلا نشاط",
+          "عدم ممارسة أي نشاط بدني إطلاقاً",
           "150 دقيقة من النشاط المعتدل أسبوعياً",
-          "تدريب الماراثون",
-          "الراحة في الفراش"
+          "تدريب الماراثون الشاق كل يوم أثناء الحمل",
+          "الراحة في الفراش طوال فترة الحمل"
         ],
         correctIndex: 1,
         explanation: "150 minutes of moderate activity weekly improves maternal fitness and pregnancy outcomes.",
@@ -2458,15 +2458,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with a previous baby with spina bifida asks about folic acid. The nurse advises:",
         questionAr: "امرأة أنجبت طفلاً بشق الأنبوب العصبي تسأل عن الفوليك. تنصح الممرضة:",
         options: [
-          "400 micrograms only",
-          "No supplement",
-          "Start at 20 weeks",
+          "400 micrograms daily throughout, with no higher dose",
+          "No folic acid supplement before conception",
+          "Start taking it only at 20 weeks of pregnancy",
           "5 mg daily before conception and until 12 weeks"
         ],
         optionsAr: [
-          "400 ميكروغرام فقط",
-          "بدون مكملات",
-          "البدء في الأسبوع 20",
+          "400 ميكروغرام يومياً فقط دون زيادة",
+          "عدم تناول مكمل حمض الفوليك قبل الحمل",
+          "البدء بتناوله فقط في الأسبوع 20 من الحمل",
           "5 ملغ يومياً قبل الحمل وحتى 12 أسبوعاً"
         ],
         correctIndex: 3,
@@ -2529,15 +2529,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Hypertension in pregnancy is:",
         questionAr: "ارتفاع ضغط الدم في الحمل هو:",
         options: [
-          "120/70",
-          "160/60 only",
-          "100/60",
+          "120/70 mmHg or more",
+          "160/60 mmHg only ever",
+          "100/60 mmHg or more",
           "140/90 mmHg or more"
         ],
         optionsAr: [
-          "120/70",
-          "160/60 فقط",
-          "100/60",
+          "120/70 ملم زئبق أو أكثر",
+          "160/60 ملم زئبق فقط دائماً",
+          "100/60 ملم زئبق أو أكثر",
           "140/90 ملم زئبق أو أكثر"
         ],
         correctIndex: 3,
@@ -2609,15 +2609,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which symptom suggests pre-eclampsia?",
         questionAr: "أي عرض يوحي بما قبل الإرجاج؟",
         options: [
-          "Increased appetite",
-          "Mild backache",
-          "Frequent urination",
+          "Increased appetite and weight gain",
+          "Mild lower backache at night",
+          "Frequent urination at night",
           "Headache with visual disturbance"
         ],
         optionsAr: [
-          "زيادة الشهية",
-          "ألم خفيف في الظهر",
-          "تكرار التبول",
+          "زيادة الشهية لتناول الطعام",
+          "ألم خفيف في أسفل الظهر ليلاً",
+          "تكرار التبول أثناء الليل",
           "صداع مع اضطراب في الرؤية"
         ],
         correctIndex: 3,
@@ -2630,15 +2630,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "الإفراط في علاج الضغط في الحمل يخاطر بـ:",
         options: [
           "Reduced placental perfusion",
-          "Diabetes",
-          "Infection",
-          "Anaemia"
+          "Gestational diabetes onset",
+          "Urinary tract infection risk",
+          "Iron deficiency anaemia"
         ],
         optionsAr: [
           "انخفاض التروية المشيمية",
-          "السكري",
-          "العدوى",
-          "فقر الدم"
+          "ظهور سكري الحمل لاحقاً",
+          "خطر عدوى المسالك البولية",
+          "فقر الدم بسبب نقص الحديد"
         ],
         correctIndex: 0,
         explanation: "Over-treating maternal blood pressure risks compromising placental perfusion and fetal well-being.",
@@ -2649,16 +2649,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Gestational hypertension usually resolves:",
         questionAr: "الضغط الحملي يزول عادة:",
         options: [
-          "Never",
+          "Never resolves at any time after birth",
           "Within 12 weeks after birth",
-          "During labour",
-          "In 1 day"
+          "During labour itself only",
+          "In 1 day after the birth"
         ],
         optionsAr: [
-          "لا تتراجع أبداً",
+          "لا تتراجع أبداً في أي وقت بعد الولادة",
           "خلال 12 أسبوعاً بعد الولادة",
-          "أثناء المخاض",
-          "خلال يوم واحد"
+          "أثناء المخاض نفسه فقط",
+          "خلال يوم واحد بعد الولادة"
         ],
         correctIndex: 1,
         explanation: "Gestational hypertension typically resolves within 12 weeks postpartum; persistence indicates chronic disease.",
@@ -2669,16 +2669,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which test detects proteinuria?",
         questionAr: "أي فحص يكشف البروتين في البول؟",
         options: [
-          "Chest X-ray",
-          "ECG",
+          "Chest X-ray image of lungs and heart",
+          "ECG tracing of heart rhythm",
           "Urine protein to creatinine ratio",
-          "Spirometry"
+          "Spirometry lung function test"
         ],
         optionsAr: [
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط كهربية القلب",
+          "تصوير الصدر بالأشعة السينية للرئتين",
+          "تخطيط كهربية القلب لفحص النظم",
           "نسبة بروتين البول إلى الكرياتينين",
-          "قياس التنفس"
+          "قياس التنفس لفحص وظائف الرئة"
         ],
         correctIndex: 2,
         explanation: "The urine protein-to-creatinine ratio quantifies proteinuria accurately to assess renal involvement.",
@@ -2710,15 +2710,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "امرأة في 34 أسبوعاً ضغطها 165/110 ولديها صداع. على الممرضة:",
         options: [
           "Escalate urgently for severe hypertension",
-          "Reassure",
-          "Advise rest at home",
-          "Ignore"
+          "Reassure her and send her straight home",
+          "Advise complete rest at home in bed",
+          "Ignore headache and blood pressure readings"
         ],
         optionsAr: [
           "التصعيد العاجل لحالة ارتفاع ضغط الدم الشديد",
-          "الطمأنة",
-          "النصح بالراحة في المنزل",
-          "التجاهل"
+          "طمأنتها وإرسالها إلى المنزل مباشرة دون تقييم",
+          "النصح بالراحة التامة في الفراش بالمنزل",
+          "تجاهل الصداع وارتفاع ضغط الدم تماماً"
         ],
         correctIndex: 0,
         explanation: "Severe hypertension at 165/110 risks stroke and eclampsia, so it needs urgent treatment.",
@@ -2729,16 +2729,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman asks if she can stop labetalol when readings improve. The nurse should:",
         questionAr: "امرأة تسأل إن كان يمكنها إيقاف اللابيتالول عند التحسن. على الممرضة:",
         options: [
-          "Stop at once",
+          "Stop taking labetalol at once without telling her care team",
           "Advise continuing as prescribed and review with the team",
-          "Double the dose",
-          "Take only when unwell"
+          "Double the prescribed labetalol dose every day",
+          "Take labetalol only on days when she feels unwell"
         ],
         optionsAr: [
-          "التوقف فوراً",
+          "التوقف عن تناول اللابيتالول فوراً من اليوم",
           "النصح بالاستمرار كما وصف ومراجعة الفريق الطبي",
-          "مضاعفة الجرعة",
-          "الأخذ بها فقط عند الشعور بالتعب"
+          "مضاعفة جرعة اللابيتالول الموصوفة كل يوم",
+          "تناول اللابيتالول فقط في الأيام التي تشعر فيها بالتعب"
         ],
         correctIndex: 1,
         explanation: "Stopping antihypertensives abruptly can trigger rebound hypertension; doses must be reviewed safely.",
@@ -2749,16 +2749,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which follow-up advice is correct after gestational hypertension?",
         questionAr: "أي نصيحة متابعة صحيحة بعد الضغط الحملي؟",
         options: [
-          "No follow-up needed",
-          "Avoid all exercise",
+          "No follow-up or blood pressure checks needed ever again",
+          "Avoid all forms of exercise for the rest of her life",
           "Lifelong cardiovascular risk is higher, so follow-up matters",
-          "Stop all checks"
+          "Stop all blood pressure checks after the birth completely for good"
         ],
         optionsAr: [
-          "لا حاجة للمتابعة",
-          "تجنب جميع التمارين",
+          "لا حاجة لأي متابعة طبية أو فحوصات لضغط الدم أبداً في المستقبل إطلاقاً بعد الولادة",
+          "تجنب جميع أشكال التمارين الرياضية لبقية حياتها بالكامل دون استثناء",
           "مخاطر أمراض القلب والأوعية الدموية مدى الحياة أعلى، لذا فإن المتابعة مهمة",
-          "إيقاف جميع الفحوصات"
+          "إيقاف جميع فحوصات ضغط الدم بعد الولادة بشكل كامل ونهائي دون مراجعة"
         ],
         correctIndex: 2,
         explanation: "Later hypertension and cardiac disease are more likely.",
@@ -2781,15 +2781,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "ما قبل الإرجاج يحدث بعد:",
         options: [
           "20 weeks of pregnancy",
-          "4 weeks",
-          "Birth",
-          "Conception"
+          "4 weeks of pregnancy",
+          "Immediately after birth",
+          "At moment of conception"
         ],
         optionsAr: [
           "20 أسبوعاً من الحمل",
-          "4 أسابيع",
-          "الولادة",
-          "الإخصاب"
+          "4 أسابيع من الحمل",
+          "مباشرة بعد الولادة فقط",
+          "في لحظة حدوث الإخصاب"
         ],
         correctIndex: 0,
         explanation: "It is defined by timing and organ involvement.",
@@ -2800,16 +2800,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Severe hypertension in pre-eclampsia is:",
         questionAr: "الضغط الشديد في ما قبل الإرجاج:",
         options: [
-          "130/80",
+          "130/80 mmHg or more",
           "160/110 or more",
-          "100/60",
-          "120/70"
+          "100/60 mmHg or more",
+          "120/70 mmHg or more"
         ],
         optionsAr: [
-          "130/80",
+          "130/80 ملم زئبق أو أكثر",
           "160/110 أو أكثر",
-          "100/60",
-          "120/70"
+          "100/60 ملم زئبق أو أكثر",
+          "120/70 ملم زئبق أو أكثر"
         ],
         correctIndex: 1,
         explanation: "Severe hypertension is 160/110 or more and needs urgent treatment to prevent stroke.",
@@ -2820,16 +2820,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which medicine prevents seizures?",
         questionAr: "أي دواء يمنع النوبات؟",
         options: [
-          "Insulin",
-          "Paracetamol",
+          "Pancreatic insulin",
+          "Paracetamol pain relief",
           "Magnesium sulphate",
-          "Amoxicillin"
+          "Amoxicillin antibiotic"
         ],
         optionsAr: [
-          "الأنسولين",
-          "باراسيتامول",
+          "الأنسولين البنكرياسي",
+          "باراسيتامول لتسكين الألم",
           "كبريتات المغنيسيوم",
-          "أموكسيسيلين"
+          "أموكسيسيلين مضاد حيوي"
         ],
         correctIndex: 2,
         explanation: "Magnesium sulphate is the primary medication used to prevent seizures in severe pre-eclampsia.",
@@ -2861,15 +2861,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "تُراقب سمية المغنيزيوم بـ:",
         options: [
           "Respiratory rate and reflexes",
-          "Weight only",
-          "Hair growth",
-          "Appetite"
+          "Body weight measured on its own",
+          "Hair growth on the scalp",
+          "Appetite for food daily"
         ],
         optionsAr: [
           "معدل التنفس والمنعكسات",
-          "الوزن فقط",
-          "نمو الشعر",
-          "الشهية"
+          "وزن الجسم المقاس فقط",
+          "نمو شعر فروة الرأس",
+          "الشهية لتناول الطعام يومياً"
         ],
         correctIndex: 0,
         explanation: "Respiratory rate, reflexes and urine output are checked because reflexes fade first.",
@@ -2880,16 +2880,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Antidote for magnesium toxicity:",
         questionAr: "ترياق سمية المغنيزيوم:",
         options: [
-          "Naloxone",
+          "Naloxone for opioid overdose",
           "Calcium gluconate",
-          "Flumazenil",
-          "Atropine"
+          "Flumazenil for benzodiazepines",
+          "Atropine for slow heart rate"
         ],
         optionsAr: [
-          "نالوكسون",
+          "نالوكسون لجرعة الأفيون الزائدة",
           "غلوكونات الكالسيوم",
-          "فلومازينيل",
-          "أتروبين"
+          "فلومازينيل للبنزوديازيبينات",
+          "أتروبين لبطء ضربات القلب"
         ],
         correctIndex: 1,
         explanation: "Calcium gluconate acts as the specific antidote for magnesium toxicity and must be readily available.",
@@ -2960,16 +2960,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman on magnesium has respiratory rate 10 and absent reflexes. The nurse should:",
         questionAr: "امرأة على المغنيزيوم تنفسها 10 ومنعكساتها غائبة. على الممرضة:",
         options: [
-          "Continue infusion",
+          "Continue the magnesium infusion at exactly the same rate unchanged",
           "Stop infusion, call urgently and prepare calcium gluconate",
-          "Give more magnesium",
-          "Observe"
+          "Give additional magnesium through the infusion line",
+          "Observe her closely without stopping the infusion"
         ],
         optionsAr: [
-          "متابعة التسريب",
+          "متابعة تسريب المغنيسيوم بالمعدل نفسه دون أي تغيير أو إيقاف نهائياً",
           "إيقاف التسريب، والاتصال بشكل عاجل، وتحضير غلوكونات الكالسيوم",
-          "إعطاء المزيد من المغنيسيوم",
-          "المراقبة"
+          "إعطاء المزيد من المغنيسيوم عبر خط التسريب الوريدي",
+          "المراقبة عن قرب دون إيقاف التسريب أو استدعاء المساعدة"
         ],
         correctIndex: 1,
         explanation: "A respiratory rate of 10 with absent reflexes is magnesium toxicity; stop the infusion and call urgently.",
@@ -2980,16 +2980,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with pre-eclampsia has sudden epigastric pain and vomiting. Suspect:",
         questionAr: "امرأة بما قبل الإرجاج لديها ألم شرسوفي مفاجئ وقيء. اشتبه بـ:",
         options: [
-          "Gastritis",
-          "Reflux",
+          "Inflammation of the stomach lining only",
+          "Acid reflux rising from the stomach",
           "HELLP syndrome or hepatic involvement",
-          "Anxiety"
+          "Anxiety and panic attack symptoms"
         ],
         optionsAr: [
-          "التهاب المعدة",
-          "ارتجاع مريئي",
+          "التهاب بطانة المعدة الداخلي",
+          "ارتجاع حمض المعدة إلى المريء",
           "متلازمة هيلب أو إصابة الكبد",
-          "القلق"
+          "أعراض القلق ونوبات الهلع"
         ],
         correctIndex: 2,
         explanation: "Epigastric pain and vomiting in pre-eclampsia strongly suggest HELLP syndrome requiring urgent workup.",
@@ -3031,16 +3031,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Eclampsia is defined by:",
         questionAr: "يُعرّف الإرجاج بـ:",
         options: [
-          "Hypertension alone",
+          "Hypertension alone in pregnancy",
           "Seizures in pre-eclampsia",
-          "Proteinuria alone",
-          "Oedema only"
+          "Proteinuria alone in pregnancy",
+          "Oedema only in the ankles"
         ],
         optionsAr: [
-          "ارتفاع ضغط الدم وحده",
+          "ارتفاع ضغط الدم وحده أثناء الحمل دون نوبات",
           "النوبات التشنجية في حالات تسمم الحمل",
-          "بيلة بروتينية وحدها",
-          "وذمة فقط"
+          "بيلة بروتينية وحدها أثناء الحمل",
+          "وذمة فقط في الكاحلين والقدمين"
         ],
         correctIndex: 1,
         explanation: "Eclampsia is a seizure in a woman with pre-eclampsia once other causes are excluded.",
@@ -3071,15 +3071,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "HELLP stands for:",
         questionAr: "HELLP تعني:",
         options: [
-          "Head, eyes, legs, lungs",
-          "Heart, lungs, liver, pancreas",
-          "High energy, low protein",
+          "Head, eyes, legs, lungs, liver and pancreas",
+          "Heart, lungs, liver, pancreas and spleen",
+          "High energy, low protein, low fat and low salt intake",
           "Haemolysis, elevated liver enzymes, low platelets"
         ],
         optionsAr: [
-          "الرأس، العينين، الساقين، الرئتين",
-          "القلب، الرئتين، الكبد، البنكرياس",
-          "طاقة عالية، بروتين منخفض",
+          "الرأس، العينين، الساقين، الرئتين، الكبد والبنكرياس والطحال والكليتين",
+          "القلب، الرئتين، الكبد، البنكرياس والطحال والكليتين",
+          "طاقة عالية، بروتين منخفض، دهون منخفضة وملح منخفض",
           "انحلال الدم، ارتفاع إنزيمات الكبد، انخفاض الصفائح الدموية"
         ],
         correctIndex: 3,
@@ -3111,16 +3111,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A sign that suggests HELLP is:",
         questionAr: "من العلامات التي توحي بمتلازمة HELLP:",
         options: [
-          "Mild ankle swelling",
+          "Mild swelling of both ankles in pregnancy",
           "Right upper quadrant pain with low platelets",
-          "Increased appetite",
-          "Dry cough"
+          "Increased appetite and steady weight gain throughout",
+          "Persistent dry cough without any fever"
         ],
         optionsAr: [
-          "تورم خفيف في الكاحل",
+          "تورم خفيف في كلا الكاحلين أثناء الحمل المتقدم",
           "ألم الربع العلوي الأيمن مع انخفاض الصفائح الدموية",
-          "زيادة الشهية",
-          "سعال جاف"
+          "زيادة الشهية وزيادة ثابتة في الوزن أثناء فترة الحمل كاملة",
+          "سعال جاف مستمر دون أي حمى أو بلغم أو ضيق تنفس"
         ],
         correctIndex: 1,
         explanation: "Right upper quadrant pain reflects hepatic capsule distension, a hallmark sign of HELLP syndrome.",
@@ -3131,16 +3131,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Magnesium toxicity sign:",
         questionAr: "علامة سمية المغنيزيوم:",
         options: [
-          "Hypertension",
-          "Tachycardia",
+          "Raised blood pressure readings",
+          "Fast tachycardia heart rate",
           "Loss of deep tendon reflexes",
-          "Fever"
+          "High fever with sweating"
         ],
         optionsAr: [
-          "ارتفاع ضغط الدم",
-          "تسرع القلب",
+          "ارتفاع قراءات ضغط الدم الشرياني باستمرار",
+          "تسرع ضربات القلب السريع",
           "فقدان منعكسات الأوتار العميقة",
-          "حمى"
+          "حمى مرتفعة مع تعرق شديد"
         ],
         correctIndex: 2,
         explanation: "Reflexes disappear before respiratory depression.",
@@ -3151,15 +3151,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which complication may follow HELLP?",
         questionAr: "أي مضاعفة قد تتبع HELLP؟",
         options: [
-          "Asthma",
-          "Gout",
-          "Cataract",
+          "Asthma attacks in childhood",
+          "Gout in big toe joint",
+          "Cataract of eye lens",
           "Liver rupture"
         ],
         optionsAr: [
-          "الربو",
-          "النقرس",
-          "إعتام عدسة العين",
+          "نوبات الربو في الطفولة",
+          "النقرس في مفصل إصبع القدم",
+          "إعتام عدسة العين البلورية",
           "تمزق الكبد"
         ],
         correctIndex: 3,
@@ -3172,15 +3172,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "تُقلل محرضات النوبات بـ:",
         options: [
           "Quiet dark room and minimal stimulation",
-          "Bright lights",
-          "Loud noise",
-          "Frequent movement"
+          "Bright overhead lights left on all day and night",
+          "Loud noise from alarms and visitors",
+          "Frequent movement and handling of her"
         ],
         optionsAr: [
           "غرفة مظلمة هادئة وتحفيز أدنى",
-          "أضواء ساطعة",
-          "ضوضاء عالية",
-          "حركة متكررة"
+          "أضواء ساطعة علوية طوال اليوم",
+          "ضوضاء عالية من الإنذارات والزوار",
+          "حركة متكررة ولمس متكرر للمريضة"
         ],
         correctIndex: 0,
         explanation: "Minimizing environmental stimulation with a dark, quiet room helps prevent seizure activity.",
@@ -3191,16 +3191,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why monitor urine output closely?",
         questionAr: "لماذا يُراقب البول بدقة؟",
         options: [
-          "Measures fluid intake only",
+          "Measures total fluid intake only, nothing else at all each day",
           "Detects renal involvement and magnesium toxicity risk",
-          "Assesses glucose",
-          "Checks infection"
+          "Assesses blood glucose levels in the urine sample",
+          "Checks only for signs of urinary tract infection"
         ],
         optionsAr: [
-          "يقيس مدخول السوائل فقط",
+          "يقيس مدخول السوائل الكلي فقط دون أي شيء آخر",
           "يكشف الإصابة الكلوية وخطر تسمم المغنيسيوم",
-          "يقيم الجلوكوز",
-          "يفحص العدوى"
+          "يقيم مستويات جلوكوز الدم في عينة البول",
+          "يفحص فقط علامات عدوى المسالك البولية"
         ],
         correctIndex: 1,
         explanation: "Close urine output monitoring detects renal impairment and prevents dangerous magnesium accumulation.",
@@ -3211,16 +3211,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with pre-eclampsia has a seizure in the ward. First action:",
         questionAr: "امرأة بما قبل الإرجاج حدثت لها نوبة في القسم. الإجراء الأول:",
         options: [
-          "Give oral fluids",
-          "Leave her alone",
+          "Give oral fluids during the seizure itself",
+          "Leave her completely alone in the ward",
           "Call for help, protect airway and give oxygen",
-          "Record in notes first"
+          "Record everything in notes before calling help"
         ],
         optionsAr: [
-          "إعطاء سوائل فموية",
-          "تركها وحدها",
+          "إعطاء سوائل فموية أثناء النوبة نفسها مباشرة",
+          "تركها وحدها تماماً في الجناح دون مراقبة",
           "طلب المساعدة، حماية مجرى الهواء وإعطاء الأكسجين",
-          "التسجيل في الملاحظات أولاً"
+          "التسجيل في الملاحظات أولاً قبل طلب المساعدة الطبية"
         ],
         correctIndex: 2,
         explanation: "Immediate actions during a seizure include calling for help, securing the airway, and administering oxygen.",
@@ -3231,15 +3231,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman on magnesium has absent reflexes and respiratory rate 9. The nurse should:",
         questionAr: "امرأة على المغنيزيوم منعكساتها غائبة وتنفسها 9. على الممرضة:",
         options: [
-          "Increase magnesium",
-          "Observe",
-          "Give oxygen only",
+          "Increase the magnesium infusion rate still further and faster",
+          "Observe her closely without stopping magnesium",
+          "Give oxygen only and wait for her to recover fully",
           "Stop magnesium, call urgently, give calcium gluconate"
         ],
         optionsAr: [
-          "زيادة المغنيسيوم",
-          "المراقبة",
-          "إعطاء الأكسجين فقط",
+          "زيادة معدل تسريب المغنيسيوم أكثر من ذلك دون إيقافه أو مراجعة الطبيب",
+          "المراقبة عن قرب دون إيقاف المغنيسيوم أو طلب مساعدة",
+          "إعطاء الأكسجين فقط والانتظار حتى تتعافى تماماً بنفسها",
           "إيقاف المغنيسيوم، الطلب بشكل عاجل، إعطاء غلوكونات الكالسيوم"
         ],
         correctIndex: 3,
@@ -3252,15 +3252,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "امرأة تسأل هل يمكن أن يحدث الإرجاج بعد الولادة. تجيب الممرضة:",
         options: [
           "Yes, up to about four weeks after birth",
-          "Never after birth",
-          "Only in labour",
-          "Only before 20 weeks"
+          "Never at any time after the birth has occurred",
+          "Only during labour and delivery itself",
+          "Only before 20 weeks of pregnancy gestation"
         ],
         optionsAr: [
           "نعم، حتى حوالي أربعة أسابيع بعد الولادة",
-          "أبداً بعد الولادة",
-          "أثناء المخاض فقط",
-          "قبل 20 أسبوعاً فقط"
+          "أبداً في أي وقت بعد حدوث الولادة وانتهاء الحمل",
+          "أثناء المخاض والولادة نفسها فقط",
+          "قبل 20 أسبوعاً من الحمل فقط في البداية"
         ],
         correctIndex: 0,
         explanation: "Eclampsia can occur up to four weeks postpartum. Ongoing maternal surveillance is essential after birth.",
@@ -3282,16 +3282,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Gestational diabetes is usually screened at:",
         questionAr: "يُفحص سكري الحمل عادة في:",
         options: [
-          "4 weeks",
-          "40 weeks",
+          "4 weeks of pregnancy",
+          "40 weeks of pregnancy",
           "24 to 28 weeks",
-          "After birth"
+          "After birth of the baby"
         ],
         optionsAr: [
-          "4 أسابيع",
-          "40 أسبوعاً",
+          "4 أسابيع من الحمل",
+          "40 أسبوعاً من الحمل",
           "من 24 إلى 28 أسبوعاً",
-          "بعد الولادة"
+          "بعد ولادة الطفل مباشرة"
         ],
         correctIndex: 2,
         explanation: "Gestational diabetes screening typically occurs between 24 and 28 weeks. Insulin resistance peaks during this gestational window.",
@@ -3302,15 +3302,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which test is used?",
         questionAr: "أي فحص يُستخدم؟",
         options: [
-          "Chest X-ray",
-          "ECG",
-          "Urine dipstick only",
+          "Chest X-ray image of lungs and heart",
+          "ECG tracing of heart rhythm",
+          "Urine dipstick testing only",
           "75 g oral glucose tolerance test"
         ],
         optionsAr: [
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب الكهربائي",
-          "فحص البول بالشريط فقط",
+          "تصوير الصدر بالأشعة السينية للرئتين",
+          "تخطيط القلب الكهربائي لفحص النظم",
+          "فحص البول بالشريط فقط دون غيره",
           "اختبار تحمل الجلوكوز الفموي 75 g"
         ],
         correctIndex: 3,
@@ -3362,16 +3362,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "First-line management of GDM is:",
         questionAr: "العلاج الأول لسكري الحمل:",
         options: [
-          "Insulin immediately",
-          "No treatment",
+          "Insulin immediately at diagnosis",
+          "No treatment or monitoring",
           "Diet and exercise",
-          "Fasting"
+          "Fasting throughout the daytime"
         ],
         optionsAr: [
-          "الإنسولين فوراً",
-          "بدون علاج",
+          "الإنسولين فوراً عند التشخيص مباشرة دون تأخير",
+          "بدون أي علاج أو متابعة طبية",
           "النظام الغذائي والتمارين الرياضية",
-          "الصيام"
+          "الصيام طوال ساعات النهار كاملة"
         ],
         correctIndex: 2,
         explanation: "Diet and exercise are the first-line treatment. Lifestyle changes successfully control glucose for many pregnant women.",
@@ -3422,16 +3422,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Postnatal testing should occur at:",
         questionAr: "الفحص بعد الولادة يجب أن يكون في:",
         options: [
-          "6 months",
+          "6 months after the birth",
           "6 to 13 weeks",
-          "2 years",
-          "Never"
+          "2 years after the birth",
+          "Never at any time later"
         ],
         optionsAr: [
-          "6 أشهر",
+          "6 أشهر بعد الولادة مباشرة",
           "من 6 إلى 13 أسبوعاً",
-          "سنتين",
-          "أبداً"
+          "سنتين بعد الولادة مباشرة",
+          "أبداً في أي وقت لاحقاً"
         ],
         correctIndex: 1,
         explanation: "Postnatal testing at 6 to 13 weeks detects diabetes that has persisted after birth.",
@@ -3462,15 +3462,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn of a diabetic mother is jittery at 1 hour. The nurse should:",
         questionAr: "مولود أم سكرية يرتجف بعد ساعة. على الممرضة:",
         options: [
-          "Give water",
-          "Ignore",
-          "Give insulin",
+          "Give water instead of milk feeds",
+          "Ignore the jitteriness completely at home",
+          "Give insulin to the newborn",
           "Check blood glucose and feed early"
         ],
         optionsAr: [
-          "إعطاء الماء",
-          "التجاهل",
-          "إعطاء الإنسولين",
+          "إعطاء الماء بدلاً من الحليب",
+          "تجاهل الرعشة تماماً دون فحص",
+          "إعطاء الإنسولين للمولود الجديد",
           "فحص سكر الدم والإرضاع المبكر"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "امرأة على الأنسولين غلوكوزها 3.0 وتتعرق. على الممرضة:",
         options: [
           "Treat hypoglycaemia with fast carbohydrate and recheck",
-          "Give more insulin",
-          "Ignore",
-          "Advise fasting"
+          "Give her more insulin immediately by injection without food",
+          "Ignore the sweating and the low glucose reading",
+          "Advise fasting and skipping her next meal entirely"
         ],
         optionsAr: [
           "علاج نقص سكر الدم بكربوهيدرات سريعة وإعادة الفحص",
-          "إعطاء المزيد من الإنسولين",
-          "التجاهل",
-          "النصح بالصيام"
+          "إعطاء المزيد من الإنسولين فوراً بالحقن",
+          "تجاهل التعرق وقراءة الجلوكوز المنخفضة تماماً دون أي علاج",
+          "النصح بالصيام وتخطي وجبتها التالية بالكامل"
         ],
         correctIndex: 0,
         explanation: "Sweating and a blood glucose of 3.0 mmol/L indicate hypoglycaemia. Fast-acting carbohydrates must be given immediately.",
@@ -3502,16 +3502,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which advice reduces future type 2 diabetes risk?",
         questionAr: "أي نصيحة تقلل خطر السكري النوع الثاني؟",
         options: [
-          "No follow-up",
+          "No follow-up screening after pregnancy",
           "Weight loss, activity and regular screening",
-          "High sugar diet",
-          "Smoking"
+          "High sugar diet and sweet drinks daily",
+          "Smoking cigarettes heavily every single day of the week"
         ],
         optionsAr: [
-          "بدون متابعة",
+          "بدون متابعة أو فحص بعد الحمل",
           "فقدان الوزن، النشاط والفحص المنتظم",
-          "نظام غذائي عالي السكر",
-          "التدخين"
+          "نظام غذائي عالي السكر ومشروبات حلوة يومياً",
+          "تدخين السجائر بكثافة كل يوم"
         ],
         correctIndex: 1,
         explanation: "Weight loss, activity, and regular screening reduce future type 2 diabetes risk. Lifestyle habits protect long-term health.",
@@ -3554,15 +3554,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "نزف مؤلم مع رحم متوتر يوحي بـ:",
         options: [
           "Placental abruption",
-          "Praevia",
-          "Fibroid",
-          "Cystitis"
+          "Placenta praevia low lying",
+          "Uterine fibroid tumour",
+          "Bladder cystitis infection"
         ],
         optionsAr: [
           "انفكاك المشيمة",
-          "المشيمة المنزاحة",
-          "الورم الليفي",
-          "التهاب المثانة"
+          "المشيمة المنزاحة المنخفضة",
+          "الورم الليفي في الرحم",
+          "التهاب المثانة البولية"
         ],
         correctIndex: 0,
         explanation: "Painful bleeding with a tense, rigid uterus suggests placental abruption. Premature separation causes localized uterine hypertonus.",
@@ -3613,15 +3613,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which clotting change occurs in abruption?",
         questionAr: "أي تغير في التخثر يحدث في الانفصال؟",
         options: [
-          "Rising platelets",
-          "No change",
-          "Rising fibrinogen",
+          "Rising platelet count in the blood",
+          "No change in clotting factors at all",
+          "Rising fibrinogen level in the blood",
           "Falling fibrinogen and platelets"
         ],
         optionsAr: [
-          "ارتفاع الصفائح الدموية",
-          "لا تغيير",
-          "ارتفاع الفيبرينوجين",
+          "ارتفاع عدد الصفائح الدموية في الدم باستمرار",
+          "لا تغيير في عوامل التجلط إطلاقاً",
+          "ارتفاع مستوى الفيبرينوجين في الدم",
           "انخفاض الفيبرينوجين والصفائح الدموية"
         ],
         correctIndex: 3,
@@ -3693,15 +3693,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which sign indicates shock?",
         questionAr: "أي علامة تدل على الصدمة؟",
         options: [
-          "Warm dry skin",
-          "Slow pulse",
-          "Hypertension only",
+          "Warm dry skin with a pink colour",
+          "Slow pulse with a strong volume",
+          "Hypertension only, with nothing else at all",
           "Tachycardia, pallor and restlessness"
         ],
         optionsAr: [
-          "جلد دافئ وجاف",
-          "نبض بطيء",
-          "ارتفاع ضغط الدم فقط",
+          "جلد دافئ وجاف بلون وردي طبيعي",
+          "نبض بطيء قوي الامتلاء ومنتظم",
+          "ارتفاع ضغط الدم فقط دون أي علامات أخرى",
           "تسرع القلب، والشحوب، والتململ"
         ],
         correctIndex: 3,
@@ -3733,16 +3733,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with abruption becomes hypotensive with a rigid uterus. The nurse should:",
         questionAr: "امرأة بانفصال أصبحت منخفضة الضغط ورحمها صلب. على الممرضة:",
         options: [
-          "Give oral fluids",
+          "Give oral fluids by mouth and nothing else",
           "Resuscitate and prepare for urgent delivery",
-          "Observe",
-          "Discharge"
+          "Observe her closely without any resuscitation",
+          "Discharge her home from hospital today"
         ],
         optionsAr: [
-          "إعطاء سوائل عن طريق الفم",
+          "إعطاء سوائل عن طريق الفم فقط دون غيرها",
           "الإنعاش والتحضير للولادة العاجلة",
-          "المراقبة",
-          "الخروج من المستشفى"
+          "المراقبة عن قرب دون أي إنعاش أو تدخل",
+          "الخروج من المستشفى إلى المنزل اليوم"
         ],
         correctIndex: 1,
         explanation: "Hypotension and a rigid uterus in abruption signal severe shock and distress. Resuscitation and urgent delivery are critical.",
@@ -3753,16 +3753,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "In antepartum haemorrhage, what must the record capture?",
         questionAr: "في النزف قبل الولادة، ما الذي يجب أن يسجله السجل؟",
         options: [
-          "Only the diagnosis",
-          "Only the treatment",
+          "Only the diagnosis she was given on admission to hospital",
+          "Only the treatment she received during her hospital stay",
           "Estimated blood loss, observations and fetal monitoring",
-          "Only the time"
+          "Only the time the bleeding first started at home today"
         ],
         optionsAr: [
-          "التشخيص فقط",
-          "العلاج فقط",
+          "التشخيص فقط الذي أُعطي لها عند الدخول إلى المستشفى للعلاج",
+          "العلاج فقط الذي تلقته أثناء إقامتها في المستشفى للرعاية",
           "تقدير فقدان الدم، والعلامات الحيوية، ومراقبة الجنين",
-          "الوقت فقط"
+          "الوقت فقط الذي بدأ فيه النزيف أول مرة في المنزل اليوم"
         ],
         correctIndex: 2,
         explanation: "Accurate records of blood loss, vitals, and fetal monitoring guide resuscitation. Documentation ensures safe, timely clinical decisions.",
@@ -3844,15 +3844,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A sign of placental separation is:",
         questionAr: "من علامات انفصال المشيمة:",
         options: [
-          "Bradycardia",
-          "Fever",
-          "Vomiting",
+          "Slow maternal bradycardia pulse rate",
+          "High fever with heavy sweating and chills",
+          "Repeated vomiting and severe nausea",
           "A gush of blood and cord lengthening"
         ],
         optionsAr: [
-          "بطء القلب",
-          "حمى",
-          "التقيؤ",
+          "بطء نبض قلب الأم الحامل",
+          "حمى مرتفعة مع تعرق غزير",
+          "التقيؤ المتكرر مع الغثيان الشديد",
           "تدفق الدم وطول الحبل السري"
         ],
         correctIndex: 3,
@@ -3865,15 +3865,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "الأوكسيتوسين في المرحلة الثالثة يهدف لـ:",
         options: [
           "Reduce postpartum haemorrhage",
-          "Induce sleep",
-          "Lower BP",
-          "Relieve pain"
+          "Induce deep sleep after birth",
+          "Lower maternal blood pressure",
+          "Relieve labour pain completely"
         ],
         optionsAr: [
           "تقليل النزف التالي للوضع",
-          "تحفيز النوم",
-          "خفض ضغط الدم",
-          "تخفيف الألم"
+          "تحفيز النوم العميق بعد الولادة",
+          "خفض ضغط دم الأم الحامل",
+          "تخفيف ألم المخاض بشكل كامل"
         ],
         correctIndex: 0,
         explanation: "Oxytocin in the third stage reduces postpartum haemorrhage. It promotes sustained uterine contraction after delivery.",
@@ -3884,16 +3884,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Fetal heart in the second stage is checked:",
         questionAr: "يُفحص قلب الجنين في المرحلة الثانية:",
         options: [
-          "Every hour",
+          "Every hour throughout the second stage of labour",
           "Every 5 minutes or after each contraction",
-          "Once",
-          "Never"
+          "Once only at the start of the second stage",
+          "Never at any point during the second stage"
         ],
         optionsAr: [
-          "كل ساعة",
+          "كل ساعة أثناء المرحلة الثانية من المخاض",
           "كل 5 دقائق أو بعد كل انكماش",
-          "مرة واحدة",
-          "أبداً"
+          "مرة واحدة فقط عند بدء المرحلة الثانية",
+          "أبداً أثناء المرحلة الثانية من المخاض"
         ],
         correctIndex: 1,
         explanation: "Fetal heart rate is checked every 5 minutes during the second stage. Frequent checks catch contraction-related hypoxia early.",
@@ -3904,16 +3904,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which intrapartum finding needs reporting?",
         questionAr: "أي نتيجة أثناء المخاض تحتاج إبلاغاً؟",
         options: [
-          "Mild backache",
-          "Frequent urination",
+          "Mild lower backache in labour",
+          "Frequent urination during labour",
           "Meconium-stained liquor",
-          "Hunger"
+          "Hunger and wanting to eat food"
         ],
         optionsAr: [
-          "آلام الظهر الخفيفة",
-          "التبوّل المتكرر",
+          "آلام أسفل الظهر الخفيفة أثناء المخاض",
+          "التبوّل المتكرر أثناء فترة المخاض",
           "السائل الأمنيوسي الملون بالعقدي",
-          "الجوع"
+          "الجوع والرغبة في تناول الطعام"
         ],
         correctIndex: 2,
         explanation: "Meconium-stained liquor must be reported immediately. It can indicate fetal distress and compromise.",
@@ -3945,15 +3945,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي تدبير راحة يفيد في الولادة؟",
         options: [
           "Position change and warm compresses",
-          "Fasting strictly",
-          "Immobility",
-          "Bright lights"
+          "Fasting strictly throughout the whole labour",
+          "Complete immobility lying flat in bed",
+          "Bright overhead lights left on all the time"
         ],
         optionsAr: [
           "تغيير الوضعية والكمادات الدافئة",
-          "الصيام بصرامة",
-          "عدم الحركة",
-          "الأضواء الساطعة"
+          "الصيام بصرامة طوال فترة المخاض",
+          "عدم الحركة تماماً والرقود في الفراش",
+          "الأضواء الساطعة العلوية طوال الوقت"
         ],
         correctIndex: 0,
         explanation: "Changing position and warm compresses ease pain and reduce distress in labour.",
@@ -3964,16 +3964,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman at 8 cm has a fetal heart rate of 90 for 3 minutes. The nurse should:",
         questionAr: "امرأة في 8 سم ونبض الجنين 90 لمدة 3 دقائق. على الممرضة:",
         options: [
-          "Ignore",
+          "Ignore the slow fetal heart rate completely",
           "Reposition, give oxygen and escalate urgently",
-          "Give oral fluids",
-          "Wait an hour"
+          "Give oral fluids by mouth only and wait",
+          "Wait a full hour and recheck the trace again then"
         ],
         optionsAr: [
-          "التجاهل",
+          "تجاهل بطء معدل ضربات قلب الجنين تماماً دون أي تدخل أو تصعيد",
           "تغيير الوضعية، وإعطاء الأكسجين والتصعيد بشكل عاجل",
-          "إعطاء سوائل عن طريق الفم",
-          "الانتظار ساعة"
+          "إعطاء سوائل عن طريق الفم فقط لها والانتظار دون تصعيد الحالة",
+          "الانتظار ساعة كاملة ثم إعادة فحص التخطيط بعدها"
         ],
         correctIndex: 1,
         explanation: "Prolonged bradycardia needs immediate action.",
@@ -3984,16 +3984,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman feels an urge to push at 7 cm. The nurse should:",
         questionAr: "امرأة تشعر بالحاجة للدفع في 7 سم. على الممرضة:",
         options: [
-          "Tell her to push hard",
-          "Leave her",
+          "Tell her to push hard with every contraction she feels now today",
+          "Leave her alone without any support or guidance at all",
           "Encourage breathing and avoid pushing until full dilatation",
-          "Give sedative"
+          "Give a sedative medicine to stop her pushing urge"
         ],
         optionsAr: [
-          "إخبارها بالدفع بقوة",
-          "تركها",
+          "إخبارها بالدفع بقوة مع كل انقباضة تشعر بها الآن",
+          "تركها وحدها دون أي دعم أو توجيه على الإطلاق",
           "تشجيع التنفس وتجنب الدفع حتى الامتداد الكامل",
-          "إعطاء مهدئ"
+          "إعطاء دواء مهدئ لوقف رغبتها في الدفع أثناء المخاض"
         ],
         correctIndex: 2,
         explanation: "Pushing before full dilatation can swell the cervix.",
@@ -4004,15 +4004,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Dignity in labour is supported by:",
         questionAr: "تُدعم الكرامة في الولادة بـ:",
         options: [
-          "Many observers",
-          "Ignoring her wishes",
-          "Rushing decisions",
+          "Many observers watching her labour without consent",
+          "Ignoring her wishes and her written birth plan",
+          "Rushing decisions without explaining anything to her",
           "Explaining procedures and protecting privacy"
         ],
         optionsAr: [
-          "العديد من المراقبين",
-          "تجاهل رغباتها",
-          "الاستعجال في القرارات",
+          "العديد من المراقبين يشاهدون مخاضها",
+          "تجاهل رغباتها وخطة الولادة الخاصة بها",
+          "الاستعجال في القرارات دون أي شرح لها",
           "شرح الإجراءات وحماية الخصوصية"
         ],
         correctIndex: 3,
@@ -4055,16 +4055,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Nitrous oxide provides:",
         questionAr: "أكسيد النيتروز يعطي:",
         options: [
-          "Long deep sedation",
-          "Paralysis",
+          "Long deep sedation for hours",
+          "Complete muscle paralysis effect",
           "Rapid self-controlled relief",
-          "Amnesia for days"
+          "Amnesia lasting for several days"
         ],
         optionsAr: [
-          "تخدير عميق وطويل الأمد",
-          "شلل",
+          "تخدير عميق وطويل الأمد لساعات",
+          "شلل كامل في عضلات الجسم",
           "تسكين سريع ذاتي التحكم",
-          "فقدان الذاكرة لأيام"
+          "فقدان الذاكرة لعدة أيام متتالية"
         ],
         correctIndex: 2,
         explanation: "Nitrous oxide is inhaled by the woman as needed and gives rapid, self-controlled relief.",
@@ -4075,15 +4075,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Epidural analgesia requires monitoring of:",
         questionAr: "التسكين فوق الجافية يتطلب مراقبة:",
         options: [
-          "Hair growth",
-          "Weight",
-          "Vision only",
+          "Hair growth on the scalp only",
+          "Body weight measured daily",
+          "Vision and eyesight only checked",
           "Blood pressure and block level"
         ],
         optionsAr: [
-          "نمو الشعر",
-          "الوزن",
-          "الرؤية فقط",
+          "نمو شعر فروة الرأس فقط",
+          "وزن الجسم المقاس يومياً",
+          "فحص الرؤية والإبصار فقط دون غيره",
           "ضغط الدم ومستوى الإحصار"
         ],
         correctIndex: 3,
@@ -4096,15 +4096,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي أثر للأفيونات خطير على المولود؟",
         options: [
           "Respiratory depression",
-          "Rash",
-          "Constipation",
-          "Hiccups"
+          "Skin rash over the body",
+          "Constipation and hard stools",
+          "Persistent hiccups after feeds"
         ],
         optionsAr: [
           "تثبيط التنفس",
-          "طفح جلدي",
-          "إمساك",
-          "فواق (زغطة)"
+          "طفح جلدي منتشر على الجسم",
+          "إمساك وبراز صلب القوام",
+          "فواق مستمر بعد الرضعات"
         ],
         correctIndex: 0,
         explanation: "Opioids can depress the newborn's breathing, so the timing of the dose matters.",
@@ -4115,16 +4115,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Before an epidural the nurse should:",
         questionAr: "قبل فوق الجافية على الممرضة:",
         options: [
-          "Encourage walking",
+          "Encourage walking around the ward before the procedure starts",
           "Give a fluid bolus and check clotting if indicated",
-          "Give oral fluids only",
-          "Skip consent"
+          "Give oral fluids only and nothing through a vein at all",
+          "Skip consent and proceed without explaining the procedure"
         ],
         optionsAr: [
-          "تشجيع المشي",
+          "تشجيع المشي حول الجناح قبل بدء الإجراء الطبي",
           "إعطاء جرعة محملة من السوائل وفحص التجلط إن كان مؤشراً",
-          "إعطاء سوائل عن طريق الفم فقط",
-          "تخطي الموافقة المستنيرة"
+          "إعطاء سوائل عن طريق الفم فقط دون أي سوائل وريدية إطلاقاً",
+          "تخطي الموافقة المستنيرة والمضي دون شرح الإجراء لها"
         ],
         correctIndex: 1,
         explanation: "A fluid bolus and clotting check prevent epidural complications. They mitigate maternal hypotension and bleeding risks.",
@@ -4135,16 +4135,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A high epidural block may cause:",
         questionAr: "الحصار العالي قد يسبب:",
         options: [
-          "Hypertension",
-          "Fever",
+          "Raised blood pressure readings throughout",
+          "High fever with heavy sweating and chills",
           "Difficulty breathing and hypotension",
-          "Diarrhoea"
+          "Frequent watery diarrhoea stools daily"
         ],
         optionsAr: [
-          "ارتفاع ضغط الدم",
-          "حمى",
+          "ارتفاع قراءات ضغط الدم الشرياني باستمرار",
+          "حمى مرتفعة مع تعرق غزير شديد",
           "صعوبة في التنفس وانخفاض ضغط الدم",
-          "إسهال"
+          "إسهال مائي متكرر عدة مرات"
         ],
         correctIndex: 2,
         explanation: "Intercostal muscles and sympathetic tone are affected.",
@@ -4155,15 +4155,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Post-dural puncture headache is:",
         questionAr: "صداع ثقب الجافية هو:",
         options: [
-          "Mild and constant",
-          "Only at night",
-          "Always from dehydration",
+          "Mild and constant all day long without change",
+          "Only present during the night time while sleeping",
+          "Always caused by dehydration alone and nothing else",
           "Severe, worse on sitting upright"
         ],
         optionsAr: [
-          "خفيف وثابت",
-          "في الليل فقط",
-          "دائماً بسبب الجفاف",
+          "خفيف وثابت طوال اليوم دون أي تغيير في شدته إطلاقاً",
+          "موجود في الليل فقط أثناء النوم دون النهار",
+          "دائماً بسبب الجفاف وحده فقط دون أي سبب آخر",
           "شديد، ويزداد سوءاً عند الجلوس بوضع مستقيم"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي تدبير غير دوائي يخفف ألم الظهر في الولادة؟",
         options: [
           "Warm compress and massage",
-          "Cold room",
-          "Fasting",
-          "Lying still"
+          "Cold room with no covering blanket",
+          "Fasting throughout the whole labour",
+          "Lying completely still without moving"
         ],
         optionsAr: [
           "الكمادات الدافئة والتدليك",
-          "غرفة باردة",
-          "الصيام",
-          "الاستلقاء بثبات"
+          "غرفة باردة دون غطاء أو بطانية",
+          "الصيام طوال فترة المخاض كاملة",
+          "الاستلقاء بثبات تام دون أي حركة"
         ],
         correctIndex: 0,
         explanation: "Warm compresses and massage relieve back pain in labour. Heat and pressure ease muscle tension naturally.",
@@ -4215,16 +4215,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with an epidural becomes hypotensive with a fetal heart rate of 95. The nurse should:",
         questionAr: "امرأة فوق الجافية أصبحت منخفضة الضغط ونبض الجنين 95. على الممرضة:",
         options: [
-          "Sit her up",
-          "Give more epidural",
+          "Sit her upright in bed and wait for recovery",
+          "Give more epidural medicine through the catheter line",
           "Reposition left lateral, give fluids and escalate",
-          "Ignore"
+          "Ignore the low blood pressure and fetal heart rate"
         ],
         optionsAr: [
-          "إجلاسها",
-          "إعطاء المزيد من الإبيدورال",
+          "إجلاسها منتصبة في الفراش والانتظار حتى تتعافى بنفسها دون تدخل",
+          "إعطاء المزيد من دواء الإبيدورال عبر خط القسطرة الموجود",
           "تغيير الوضعية إلى الجانب الأيسر، وإعطاء السوائل والتصعيد",
-          "التجاهل"
+          "تجاهل انخفاض ضغط الدم وبطء ضربات قلب الجنين تماماً"
         ],
         correctIndex: 2,
         explanation: "Aortocaval compression and sympathetic block reduce perfusion.",
@@ -4256,15 +4256,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "يظهر فهم توقيت الأفيونات بقول:",
         options: [
           "Late doses can affect the newborn's breathing",
-          "Opioids never affect the baby",
-          "Opioids are always safe",
-          "Opioids are given hourly"
+          "Opioids never affect the baby at any stage of labour",
+          "Opioids are always completely safe for the newborn baby",
+          "Opioids are given every hour throughout labour routinely"
         ],
         optionsAr: [
           "الجرعات المتأخرة يمكن أن تؤثر على تنفس المولود الجديد",
-          "المواد الأفيونية لا تؤثر أبداً على الطفل",
-          "المواد الأفيونية آمنة دائماً",
-          "تُعطى المواد الأفيونية كل ساعة"
+          "المواد الأفيونية لا تؤثر أبداً على الطفل في أي مرحلة من المخاض",
+          "المواد الأفيونية آمنة دائماً بشكل كامل للمولود الجديد",
+          "تُعطى المواد الأفيونية كل ساعة طوال المخاض بشكل روتيني"
         ],
         correctIndex: 0,
         explanation: "Late opioid doses can cause respiratory depression in the newborn. Timing is crucial to avoid neonatal toxicity.",
@@ -4286,16 +4286,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Normal baseline fetal heart rate is:",
         questionAr: "خط أساس قلب الجنين الطبيعي:",
         options: [
-          "60 to 90",
-          "200 to 220",
+          "60 to 90 beats per minute at rest",
+          "200 to 220 beats per minute at rest",
           "110 to 160 beats per minute",
-          "30 to 60"
+          "30 to 60 beats per minute at rest"
         ],
         optionsAr: [
-          "60 إلى 90",
-          "200 إلى 220",
+          "60 إلى 90 نبضة في الدقيقة أثناء الراحة",
+          "200 إلى 220 نبضة في الدقيقة أثناء الراحة",
           "110 إلى 160 نبضة في الدقيقة",
-          "30 إلى 60"
+          "30 إلى 60 نبضة في الدقيقة أثناء الراحة"
         ],
         correctIndex: 2,
         explanation: "The normal baseline fetal heart rate is 110 to 160 beats per minute. Rates outside this range require clinical review.",
@@ -4366,16 +4366,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "First action for a non-reassuring trace:",
         questionAr: "أول إجراء لمخطط غير مطمئن:",
         options: [
-          "Increase oxytocin",
-          "Give oral fluids",
+          "Increase the oxytocin infusion rate further",
+          "Give oral fluids by mouth and continue as before",
           "Stop oxytocin and reposition",
-          "Leave the room"
+          "Leave the room and return much later on"
         ],
         optionsAr: [
-          "زيادة الأوكسيتوسين",
-          "إعطاء سوائل عن طريق الفم",
+          "زيادة معدل تسريب الأوكسيتوسين أكثر من ذلك",
+          "إعطاء سوائل عن طريق الفم والمتابعة كما قبل",
           "إيقاف الأوكسيتوسين وتغيير الوضعية",
-          "مغادرة الغرفة"
+          "مغادرة الغرفة والعودة بعد وقت طويل لاحقاً"
         ],
         correctIndex: 2,
         explanation: "Reduces uterine activity and improves perfusion.",
@@ -4426,16 +4426,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A sinusoidal pattern indicates:",
         questionAr: "النمط الجيبي يدل على:",
         options: [
-          "Normal sleep",
+          "Normal fetal sleep with healthy variability",
           "Severe fetal anaemia or hypoxia",
-          "Mild variability",
-          "Contractions"
+          "Mild variability within normal limits only",
+          "Regular uterine contractions of labour"
         ],
         optionsAr: [
-          "النوم الطبيعي",
+          "النوم الطبيعي للجنين مع تقلب صحي طبيعي تماماً",
           "فقر الدم الشديد أو نقص الأكسجين للجنين",
-          "تقلب طفيف",
-          "الانقباضات"
+          "تقلب طفيف ضمن الحدود الطبيعية فقط",
+          "انقباضات الرحم المنتظمة أثناء المخاض"
         ],
         correctIndex: 1,
         explanation: "A sinusoidal pattern suggests severe fetal anaemia or hypoxia and must be escalated at once.",
@@ -4466,15 +4466,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A trace shows late decelerations with minimal variability for 20 minutes. The nurse should:",
         questionAr: "المخطط يظهر تباطؤات متأخرة وتبايناً ضئيلاً لمدة 20 دقيقة. على الممرضة:",
         options: [
-          "Continue monitoring only",
-          "Give oxytocin",
-          "Reassure",
+          "Continue monitoring only without any escalation at all",
+          "Give oxytocin to strengthen contractions further still",
+          "Reassure her that the trace is completely normal",
           "Escalate urgently and prepare for expedited birth"
         ],
         optionsAr: [
-          "متابعة المراقبة فقط",
-          "إعطاء الأوكسيتوسين",
-          "الطمأنة",
+          "متابعة المراقبة فقط دون أي تصعيد على الإطلاق للحالة",
+          "إعطاء الأوكسيتوسين لتقوية الانقباضات أكثر من ذلك",
+          "الطمأنة بأن التخطيط طبيعي تماماً ولا يدعو للقلق",
           "التصعيد بشكل عاجل والتحضير لولادة عاجلة"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "امرأة تسأل لماذا تُستخدم المراقبة المستمرة. تشرح الممرضة:",
         options: [
           "It shows how the baby responds to labour but may increase caesarean rates",
-          "It guarantees a healthy baby",
-          "It replaces examinations",
-          "It is required for everyone"
+          "It guarantees a completely healthy baby will be born safely every single time",
+          "It replaces all examinations and clinical assessment of labour completely",
+          "It is required for every woman in labour without exception"
         ],
         optionsAr: [
           "يُظهر كيف يستجيب الجنين للمخاض ولكنه قد يزيد من معدلات الولادة القيصرية",
-          "يضمن ولادة طفل سليم",
-          "يستبدل الفحوصات",
-          "مطلوب للجميع"
+          "يضمن ولادة طفل سليم تماماً بشكل آمن دون أي مضاعفات في كل مرة على الإطلاق",
+          "يستبدل جميع الفحوصات والتقييم السريري أثناء المخاض بالكامل",
+          "مطلوب لكل امرأة في المخاض دون أي استثناء على الإطلاق في جميع الحالات"
         ],
         correctIndex: 0,
         explanation: "Continuous monitoring tracks fetal well-being during labor but correlates with higher cesarean rates, requiring balanced counseling.",
@@ -4506,16 +4506,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which documentation is essential after an abnormal trace?",
         questionAr: "أي توثيق أساسي بعد مخطط غير طبيعي؟",
         options: [
-          "Only the final outcome",
+          "Only the final outcome of the birth itself",
           "Interventions, timings and response",
-          "Only staff names",
-          "Nothing"
+          "Only the names of staff who were present",
+          "Nothing at all needs to be recorded"
         ],
         optionsAr: [
-          "النتيجة النهائية فقط",
+          "النتيجة النهائية فقط لعملية الولادة نفسها",
           "التدخلات، والأوقات، والاستجابة",
-          "أسماء الطاقم فقط",
-          "لا شيء"
+          "أسماء الطاقم فقط الذين كانوا حاضرين",
+          "لا شيء إطلاقاً يحتاج إلى تسجيله"
         ],
         correctIndex: 1,
         explanation: "Accurate records of clinical interventions, timestamps, and maternal-fetal responses ensure safety and care continuity.",
@@ -4617,15 +4617,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Perineal protection includes:",
         questionAr: "حماية العجان تشمل:",
         options: [
-          "Rapid pulling",
-          "Fundal pressure",
-          "Episiotomy for all",
+          "Rapid pulling of the head during birth of the baby",
+          "Fundal pressure applied to the uterus",
+          "Episiotomy performed for every woman",
           "Warm compress and controlled birth of the head"
         ],
         optionsAr: [
-          "سحب سريع",
-          "ضغط القاع",
-          "بضع العجان للجميع",
+          "سحب سريع لرأس الجنين أثناء ولادة الطفل",
+          "ضغط القاع المطبق على رحم الأم",
+          "بضع العجان الذي يُجرى لكل امرأة",
           "كمادة دافئة وولادة متحكم بها للرأس"
         ],
         correctIndex: 3,
@@ -4638,15 +4638,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة تحتاج مساعدة عاجلة في المرحلة الثانية؟",
         options: [
           "Abnormal fetal heart rate",
-          "Crowning",
-          "Urge to push",
-          "Sweating"
+          "Crowning of the fetal head at outlet",
+          "Strong urge to push with contractions",
+          "Sweating and feeling hot in labour"
         ],
         optionsAr: [
           "معدل ضربات قلب الجنين غير الطبيعي",
-          "ظهور رأس الجنين",
-          "الرغبة في الدفع",
-          "التعرق"
+          "ظهور رأس الجنين عند مخرج الولادة",
+          "الرغبة القوية في الدفع مع الانقباضات",
+          "التعرق والشعور بالحرارة أثناء المخاض"
         ],
         correctIndex: 0,
         explanation: "An abnormal fetal heart rate in the second stage suggests compromise and needs urgent help.",
@@ -4657,16 +4657,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Skin to skin contact helps:",
         questionAr: "التلامس جلداً لجلد يساعد في:",
         options: [
-          "Weight gain only",
+          "Weight gain only in the first days",
           "Thermoregulation and bonding",
-          "Sleep only",
-          "Feeding only"
+          "Sleep only, with no other benefit",
+          "Feeding only, with no other benefit"
         ],
         optionsAr: [
-          "زيادة الوزن فقط",
+          "زيادة الوزن فقط في الأيام الأولى",
           "تنظيم الحرارة والترابط العاطفي",
-          "النوم فقط",
-          "الرضاعة فقط"
+          "النوم فقط دون أي فائدة أخرى",
+          "الرضاعة فقط دون أي فائدة أخرى"
         ],
         correctIndex: 1,
         explanation: "It stabilises temperature and promotes feeding.",
@@ -4697,15 +4697,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Lochia and uterine tone are checked:",
         questionAr: "يُفحص الإفراز ومقوية الرحم:",
         options: [
-          "Once daily",
-          "Weekly",
-          "Never",
+          "Once daily during the postnatal stay",
+          "Weekly at the community clinic visit",
+          "Never checked after the birth at all",
           "Every 15 minutes initially"
         ],
         optionsAr: [
-          "مرة واحدة يومياً",
-          "أسبوعياً",
-          "أبداً",
+          "مرة واحدة يومياً أثناء الإقامة",
+          "أسبوعياً عند زيارة العيادة المجتمعية",
+          "لا تُفحص أبداً بعد الولادة إطلاقاً",
           "كل 15 دقيقة في البداية"
         ],
         correctIndex: 3,
@@ -4718,15 +4718,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "مولود رخو ونبضه 80 عند الولادة. على الممرضة:",
         options: [
           "Start newborn resuscitation steps and call for help",
-          "Wrap and observe",
-          "Give vitamin K first",
-          "Weigh the baby"
+          "Wrap the baby warmly and observe only without resuscitation",
+          "Give vitamin K injection before anything else",
+          "Weigh the baby on scales before resuscitation"
         ],
         optionsAr: [
           "البدء بخطوات إنعاش حديثي الولادة وطلب المساعدة",
-          "لفّه ومراقبته",
-          "إعطاء فيتامين K أولاً",
-          "وزن الطفل"
+          "لفّ الطفل بإحكام دافئ ومراقبته فقط دون إنعاش أو طلب مساعدة",
+          "إعطاء حقنة فيتامين K قبل أي شيء آخر تماماً",
+          "وزن الطفل على الميزان قبل بدء الإنعاش"
         ],
         correctIndex: 0,
         explanation: "A limp newborn with a heart rate of 80 bpm requires immediate resuscitation steps and prompt calls for help.",
@@ -4737,16 +4737,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman has a third-degree tear. The nurse should:",
         questionAr: "امرأة لديها تمزق من الدرجة الثالثة. على الممرضة:",
         options: [
-          "Ignore",
+          "Ignore the tear and leave it unrepaired",
           "Ensure specialist repair and follow-up",
-          "Apply cream only",
-          "Discharge without review"
+          "Apply antiseptic cream only to the tear",
+          "Discharge her home without any review"
         ],
         optionsAr: [
-          "التجاهل",
+          "تجاهل التمزق وتركه دون إصلاح جراحي أو متابعة",
           "ضمان الإصلاح بواسطة أخصائي والمتابعة",
-          "وضع مرهم فقط",
-          "الخروج دون مراجعة"
+          "وضع مرهم مطهر فقط على مكان التمزق",
+          "الخروج إلى المنزل دون أي مراجعة طبية"
         ],
         correctIndex: 1,
         explanation: "Third-degree tears involve the anal sphincter, necessitating expert surgical repair and structured follow-up care.",
@@ -4757,16 +4757,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which statement shows understanding of immediate newborn care?",
         questionAr: "أي عبارة تدل على فهم رعاية المولود الفورية؟",
         options: [
-          "Weigh before drying",
-          "Bath immediately",
+          "Weigh the baby before drying the skin",
+          "Bath the baby immediately after birth",
           "Dry, warm and skin to skin come first",
-          "Delay feeding for a day"
+          "Delay feeding for a full day after birth"
         ],
         optionsAr: [
-          "الوزن قبل التجفيف",
-          "الاستحمام فوراً",
+          "الوزن قبل تجفيف جلد الطفل المبلل وتدفئته جيداً",
+          "الاستحمام فوراً بعد الولادة مباشرة",
           "التجفيف والتدفئة والملامسة الجلدية تأتي أولاً",
-          "تأخير الرضاعة لمدة يوم"
+          "تأخير الرضاعة لمدة يوم كامل بعد الولادة"
         ],
         correctIndex: 2,
         explanation: "Drying, warming, and early skin-to-skin contact are immediate priorities to stabilize the newborn's temperature and breathing.",
@@ -4848,15 +4848,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Early mobilisation after caesarean reduces:",
         questionAr: "الحركة المبكرة بعد القيصرية تقلل:",
         options: [
-          "Wound healing",
-          "Breast milk",
-          "Pain",
+          "Speed of wound healing after surgery",
+          "Volume of breast milk produced daily",
+          "Severity of postoperative wound pain",
           "Thrombosis and ileus"
         ],
         optionsAr: [
-          "التئام الجروح",
-          "حليب الثدي",
-          "الألم",
+          "سرعة التئام الجروح بعد العملية الجراحية",
+          "حجم حليب الثدي المنتج يومياً",
+          "شدة ألم الجرح بعد العملية الجراحية",
           "الجلطة الدموية وعلوص الأمعاء"
         ],
         correctIndex: 3,
@@ -4888,16 +4888,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which complication needs urgent review?",
         questionAr: "أي مضاعفة تحتاج مراجعة عاجلة؟",
         options: [
-          "Mild itch",
+          "Mild itching around the wound edges",
           "Wound discharge with fever",
-          "Tiredness",
-          "Hunger"
+          "Tiredness after major abdominal surgery",
+          "Hunger after fasting before surgery"
         ],
         optionsAr: [
-          "حكة خفيفة",
+          "حكة خفيفة حول حواف الجرح الجراحي",
           "إفرازات الجرح مع حمى",
-          "التعب",
-          "الجوع"
+          "التعب بعد عملية جراحية كبرى بالبطن",
+          "الجوع بعد الصيام قبل العملية الجراحية"
         ],
         correctIndex: 1,
         explanation: "Wound discharge with fever suggests infection and needs urgent review.",
@@ -4908,16 +4908,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Thromboprophylaxis after caesarean prevents:",
         questionAr: "وقاية الخثار بعد القيصرية تمنع:",
         options: [
-          "Infection",
-          "Anaemia",
+          "Wound infection after the operation",
+          "Iron deficiency anaemia after birth",
           "Venous thromboembolism",
-          "Ileus"
+          "Paralytic ileus of the bowel loops"
         ],
         optionsAr: [
-          "العدوى",
-          "فقر الدم",
+          "عدوى الجرح بعد العملية الجراحية",
+          "فقر الدم بسبب نقص الحديد بعد الولادة",
           "الانصمام الخثاري الوريدي",
-          "علوص الأمعاء"
+          "علوص الأمعاء الشللي في حلقات الأمعاء"
         ],
         correctIndex: 2,
         explanation: "Thromboprophylaxis prevents venous thromboembolism, a serious risk heightened by pregnancy and pelvic surgery.",
@@ -4928,15 +4928,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why is a neonatal team present?",
         questionAr: "لماذا يحضر فريق حديثي الولادة؟",
         options: [
-          "To assist the surgeon",
-          "To document",
-          "To manage the ward",
+          "To assist the surgeon with the operation",
+          "To document the operation in the notes",
+          "To manage the ward and its staffing",
           "To support the newborn at birth"
         ],
         optionsAr: [
-          "مساعدة الجراح",
-          "التوثيق",
-          "إدارة الجناح",
+          "مساعدة الجراح في إجراء العملية الجراحية",
+          "التوثيق في ملاحظات العملية الجراحية",
+          "إدارة الجناح وطاقم التمريض العامل فيه",
           "دعم المولود الجديد عند الولادة"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "من العلامات التي توحي باحتباس البول:",
         options: [
           "Low urine output with a full bladder",
-          "High output",
-          "Thirst",
-          "Sweating"
+          "High urine output with empty bladder",
+          "Strong thirst and dry mouth feeling",
+          "Sweating heavily with raised temperature"
         ],
         optionsAr: [
           "انخفاض إخراج البول مع مثانة ممتلئة",
-          "إخراج عالٍ",
-          "العطش",
-          "التعرق"
+          "إخراج بول عالٍ مع مثانة فارغة",
+          "العطش الشديد والشعور بجفاف الفم",
+          "التعرق الغزير مع ارتفاع درجة الحرارة"
         ],
         correctIndex: 0,
         explanation: "Low urine output alongside a palpable, full bladder typically indicates acute postpartum urinary retention.",
@@ -4968,16 +4968,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman 24 hours after caesarean has tachycardia, fever and abdominal pain. The nurse should:",
         questionAr: "امرأة بعد 24 ساعة من القيصرية لديها تسرع وحمى وألم بطن. على الممرضة:",
         options: [
-          "Give analgesia only",
+          "Give analgesia only and reassess her again tomorrow morning",
           "Assess and escalate for possible infection",
-          "Discharge",
-          "Ignore"
+          "Discharge her home from hospital today without review",
+          "Ignore the fever and abdominal pain signs completely"
         ],
         optionsAr: [
-          "إعطاء المسكنات فقط",
+          "إعطاء المسكنات فقط وإعادة التقييم غداً",
           "التقييم والتصعيد لاحتمال وجود عدوى",
-          "الخروج من المستشفى",
-          "التجاهل"
+          "الخروج من المستشفى إلى المنزل اليوم",
+          "تجاهل علامات الحمى وألم البطن تماماً"
         ],
         correctIndex: 1,
         explanation: "Tachycardia, fever and abdominal pain after caesarean may be sepsis and must be escalated.",
@@ -4988,16 +4988,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman is distressed after an emergency caesarean. The nurse should:",
         questionAr: "امرأة منزعجة بعد قيصرية طارئة. على الممرضة:",
         options: [
-          "Dismiss feelings",
-          "Avoid discussion",
+          "Dismiss her feelings as unimportant and move on quickly",
+          "Avoid any discussion of what happened during birth",
           "Listen, explain what happened and offer support",
-          "Blame her"
+          "Blame her for needing the emergency caesarean birth"
         ],
         optionsAr: [
-          "رفض المشاعر",
-          "تجنب النقاش",
+          "رفض مشاعرها باعتبارها غير مهمة الآن",
+          "تجنب أي نقاش حول ما حدث لها",
           "الاستماع، وشرح ما حدث وتقديم الدعم",
-          "لومها"
+          "لومها على احتياجها للولادة القيصرية"
         ],
         correctIndex: 2,
         explanation: "Active listening and debriefing help mothers process trauma and support emotional recovery after an emergency birth.",
@@ -5008,15 +5008,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which advice about future births is correct?",
         questionAr: "أي نصيحة عن الولادات المستقبلية صحيحة؟",
         options: [
-          "Caesarean is mandatory",
-          "Vaginal birth is impossible",
-          "No discussion needed",
+          "Caesarean birth is mandatory in every future pregnancy",
+          "Vaginal birth is impossible after a previous caesarean",
+          "No discussion is needed about any future births at all ever",
           "Options should be discussed individually with the team"
         ],
         optionsAr: [
-          "الولادة القيصرية إلزامية",
-          "الولادة المهبلية مستحيلة",
-          "لا حاجة للنقاش",
+          "الولادة القيصرية إلزامية في كل مرة قادمة",
+          "الولادة المهبلية مستحيلة بعد القيصرية",
+          "لا حاجة للنقاش حول الولادات المستقبلية",
           "يجب مناقشة الخيارات بشكل فردي مع الفريق"
         ],
         correctIndex: 3,
@@ -5079,15 +5079,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The finding that needs urgent reporting is:",
         questionAr: "النتيجة التي تحتاج إبلاغاً عاجلاً هي:",
         options: [
-          "Mild afterpains",
-          "Lochia",
-          "Breast fullness",
+          "Mild afterpains in the first days",
+          "Normal lochia discharge after birth",
+          "Breast fullness before feeding baby",
           "Heavy bleeding with a soft fundus"
         ],
         optionsAr: [
-          "آلام ارتدادية خفيفة",
-          "الهلابة",
-          "امتلاء الثدي",
+          "آلام ارتدادية خفيفة في الأيام الأولى",
+          "إفرازات الهلابة الطبيعية بعد الولادة",
+          "امتلاء الثدي قبل إرضاع الطفل",
           "نزيف غزير مع قاع رحم رخو"
         ],
         correctIndex: 3,
@@ -5100,15 +5100,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "احتباس البول شائع بعد:",
         options: [
           "Epidural or instrumental birth",
-          "Normal walking",
-          "Eating",
-          "Sleeping"
+          "Normal walking around the postnatal ward after birth",
+          "Eating a normal meal after the birth of her baby",
+          "Sleeping through the night after birth of her baby"
         ],
         optionsAr: [
           "التخدير فوق الجافي (الإبيدورال) أو الولادة الآلية",
-          "المشي العادي",
-          "تناول الطعام",
-          "النوم"
+          "المشي العادي حول جناح ما بعد الولادة في المستشفى بعد حدوث الولادة",
+          "تناول وجبة عادية بعد حدوث الولادة وولادة طفلها الجديد",
+          "النوم طوال الليل بعد حدوث الولادة وولادة طفلها الجديد"
         ],
         correctIndex: 0,
         explanation: "Epidural anesthesia and instrumental deliveries blunt bladder sensation, frequently resulting in postpartum retention.",
@@ -5119,16 +5119,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Engorgement usually peaks on day:",
         questionAr: "يبلغ الامتلاء ذروته في اليوم:",
         options: [
-          "1",
+          "Day 1 after the birth",
           "3 to 5",
-          "14",
-          "30"
+          "Day 14 after the birth",
+          "Day 30 after the birth"
         ],
         optionsAr: [
-          "1",
+          "اليوم 1 بعد الولادة",
           "3 إلى 5",
-          "14",
-          "30"
+          "اليوم 14 بعد الولادة",
+          "اليوم 30 بعد الولادة"
         ],
         correctIndex: 1,
         explanation: "Breast engorgement typically peaks around days 3 to 5 as copious milk production and vascular swelling begin.",
@@ -5139,16 +5139,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which advice helps constipation?",
         questionAr: "أي نصيحة تفيد الإمساك؟",
         options: [
-          "Bed rest",
-          "Low fibre",
+          "Bed rest lying still all day long",
+          "Low fibre diet with little roughage",
           "Fluids, fibre and early walking",
-          "Withholding fluids"
+          "Withholding fluids throughout the day"
         ],
         optionsAr: [
-          "الراحة في السرير",
-          "ألياف منخفضة",
+          "الراحة في السرير دون حركة طوال اليوم",
+          "نظام غذائي منخفض الألياف وقليل الخشونة",
           "السوائل، الألياف، والمشي المبكر",
-          "الامتناع عن السوائل"
+          "الامتناع عن السوائل طوال ساعات النهار"
         ],
         correctIndex: 2,
         explanation: "Adequate fluids, dietary fiber, and early ambulation stimulate bowel motility to relieve postpartum constipation.",
@@ -5159,15 +5159,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Afterpains are stronger in women who:",
         questionAr: "آلام ما بعد الولادة تشتد عند النساء التي:",
         options: [
-          "Sleep a lot",
-          "Walk",
-          "Fast",
+          "Sleep a lot during the day",
+          "Walk around the ward often",
+          "Fast all day",
           "Breastfeed"
         ],
         optionsAr: [
-          "ينمن كثيراً",
-          "يمشين",
-          "يصمن",
+          "ينمن كثيراً أثناء النهار",
+          "يمشين حول الجناح كثيراً",
+          "يصمن طوال ساعات النهار",
           "يرضعن أطفالهن طبيعياً"
         ],
         correctIndex: 3,
@@ -5180,15 +5180,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "من العلامات التي توحي بعدوى ما بعد الولادة:",
         options: [
           "Fever with offensive lochia",
-          "Mild tiredness",
-          "Hunger",
-          "Lochia rubra"
+          "Mild tiredness after the birth",
+          "Hunger and wanting to eat food",
+          "Lochia rubra in first days"
         ],
         optionsAr: [
           "حمى مع هلابة ذات رائحة كريهة",
-          "تعب خفيف",
-          "جوع",
-          "هلابة حمراء"
+          "تعب خفيف بعد حدوث الولادة",
+          "الجوع والرغبة في تناول الطعام",
+          "الهلابة الحمراء في الأيام الأولى"
         ],
         correctIndex: 0,
         explanation: "Fever with offensive lochia suggests endometritis and needs urgent review.",
@@ -5199,16 +5199,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which leg symptom is a red flag?",
         questionAr: "أي عرض في الساق إشارة حمراء؟",
         options: [
-          "Bilateral mild ache",
+          "Bilateral mild ache in both of her legs",
           "Unilateral calf pain and swelling",
-          "Itching",
-          "Dry skin"
+          "Itching of the skin on both of her legs",
+          "Dry skin over the lower part of both legs"
         ],
         optionsAr: [
-          "ألم خفيف ثنائي الجانب",
+          "ألم خفيف ثنائي الجانب في كلتا ساقيها معاً",
           "ألم وتورم في ربلة الساق أحادية الجانب",
-          "حكة",
-          "جفاف الجلد"
+          "حكة في جلد كلتا الساقين دون ألم أو تورم",
+          "جفاف الجلد فوق الجزء الأسفل من كلتا الساقين"
         ],
         correctIndex: 1,
         explanation: "Unilateral calf pain and swelling are classic red flags for deep vein thrombosis requiring urgent evaluation.",
@@ -5219,16 +5219,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman day 2 postpartum has a boggy uterus and heavy bleeding. The nurse should:",
         questionAr: "امرأة في اليوم الثاني بعد الولادة رحمها رخو ونزفها غزير. على الممرضة:",
         options: [
-          "Give oral iron",
-          "Observe",
+          "Give oral iron tablets and observe her closely only",
+          "Observe the heavy bleeding without intervening at all",
           "Massage the fundus, give uterotonic and escalate",
-          "Discharge"
+          "Discharge her home from hospital today without review"
         ],
         optionsAr: [
-          "إعطاء حديد فموي",
-          "الملاحظة",
+          "إعطاء أقراص حديد فموية وملاحظتها فقط دون تدخل",
+          "الملاحظة دون التدخل لوقف النزيف الغزير إطلاقاً",
           "تدليك قاع الرحم، إعطاء مقبض رحمي، والتصعيد",
-          "الخروج من المستشفى"
+          "الخروج من المستشفى إلى المنزل اليوم"
         ],
         correctIndex: 2,
         explanation: "A boggy uterus and heavy bleeding indicate uterine atony; fundal massage and uterotonics are immediate priorities.",
@@ -5239,15 +5239,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman reports feeling hopeless and unable to care for her baby. The nurse should:",
         questionAr: "امرأة تشعر باليأس وعجز عن رعاية طفلها. على الممرضة:",
         options: [
-          "Say it is normal",
-          "Ignore",
-          "Advise sleep only",
+          "Say it is completely normal and dismiss all of her concerns",
+          "Ignore her hopeless feelings completely and change the subject",
+          "Advise sleep only and nothing further at all for her mood",
           "Ask sensitively about mood and safety, and refer for support"
         ],
         optionsAr: [
-          "القول بأن ذلك طبيعي",
-          "التجاهل",
-          "النصح بالنوم فقط",
+          "القول بأن ذلك طبيعي ورفض مخاوفها تماماً دون أي دعم",
+          "تجاهل مشاعر اليأس لديها تماماً وتغيير موضوع الحديث معها",
+          "النصح بالنوم فقط دون أي شيء آخر إطلاقاً لمزاجها",
           "السؤال بحساسية عن المزاج والسلامة، والتحويل للدعم"
         ],
         correctIndex: 3,
@@ -5260,15 +5260,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي تثقيف يدعم تعافي قاع الحوض؟",
         options: [
           "Regular pelvic floor exercises",
-          "Heavy lifting early",
-          "Long standing",
-          "Straining"
+          "Heavy lifting early after the birth",
+          "Long standing without rest breaks daily",
+          "Straining hard during bowel movements"
         ],
         optionsAr: [
           "تمارين قاع الحوض المنتظمة",
-          "حمل الأجسام الثقيلة مبكراً",
-          "الوقوف لفترات طويلة",
-          "الضغط أو الحذق"
+          "حمل الأجسام الثقيلة مبكراً بعد الولادة",
+          "الوقوف لفترات طويلة دون فترات راحة",
+          "الضغط أو الحذق بشدة أثناء التبرز"
         ],
         correctIndex: 0,
         explanation: "Regular pelvic floor exercises strengthen muscular support, reducing the long-term risk of incontinence and prolapse.",
@@ -5310,15 +5310,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Postpartum haemorrhage after vaginal birth is blood loss of:",
         questionAr: "نزف ما بعد الولادة المهبلية فقد:",
         options: [
-          "100 mL",
-          "5000 mL",
-          "50 mL",
+          "100 mL of blood loss total",
+          "5000 mL of blood loss total",
+          "50 mL of blood loss total",
           "500 mL or more"
         ],
         optionsAr: [
-          "100 مل",
-          "5000 مل",
-          "50 مل",
+          "100 مل من فقدان الدم إجمالاً",
+          "5000 مل من فقدان الدم إجمالاً",
+          "50 مل من فقدان الدم إجمالاً",
           "500 مل أو أكثر"
         ],
         correctIndex: 3,
@@ -5411,15 +5411,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "ارتفاع القاع مع رحم رخو يوحي بـ:",
         options: [
           "Concealed bleeding in the uterus",
-          "Normal involution",
-          "Infection",
-          "Retention of urine only"
+          "Normal involution of the uterus",
+          "Uterine infection with high fever",
+          "Retention of urine only, nothing else"
         ],
         optionsAr: [
           "ارتفاع قاع الرحم مع رحم رخو",
-          "التقهقر الطبيعي",
-          "عدوى",
-          "احتباس البول فقط"
+          "التقهقر الطبيعي لرحم الأم بعد الولادة",
+          "عدوى في الرحم مع حمى مرتفعة",
+          "احتباس البول فقط دون أي شيء آخر"
         ],
         correctIndex: 0,
         explanation: "A rising, boggy fundus indicates that blood is pooling inside the uterine cavity and displacing the fundus upward.",
@@ -5430,16 +5430,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Shock is suggested by:",
         questionAr: "توحي الصدمة بـ:",
         options: [
-          "Warm dry skin",
+          "Warm dry skin with pink colour",
           "Tachycardia and restlessness",
-          "Bradycardia",
-          "Hypertension"
+          "Slow bradycardia pulse at rest",
+          "Raised blood pressure readings"
         ],
         optionsAr: [
-          "جلد دافئ وجاف",
+          "جلد دافئ وجاف بلون وردي",
           "تسرع القلب والتململ",
-          "بطء القلب",
-          "ارتفاع ضغط الدم"
+          "بطء ضربات القلب أثناء الراحة",
+          "ارتفاع قراءات ضغط الدم"
         ],
         correctIndex: 1,
         explanation: "Tachycardia with restlessness means compensation is failing and shock is developing.",
@@ -5450,16 +5450,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why empty the bladder in atony?",
         questionAr: "لماذا تُفرغ المثانة في الوهن؟",
         options: [
-          "It reduces pain",
-          "It prevents infection",
+          "It reduces her pain after the birth of her baby",
+          "It prevents urinary tract infection",
           "A full bladder prevents contraction",
-          "It increases milk"
+          "It increases her breast milk supply"
         ],
         optionsAr: [
-          "يقلل الألم",
-          "يمنع العدوى",
+          "يقلل ألمها بعد حدوث الولادة وولادة طفلها",
+          "يمنع عدوى المسالك البولية",
           "المثانة الممتلئة تمنع الانقباض",
-          "يزيد الحليب"
+          "يزيد إمداد حليب الثدي لديها"
         ],
         correctIndex: 2,
         explanation: "A distended bladder displaces the uterus and physically prevents effective muscle contractions, worsening atony.",
@@ -5470,15 +5470,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman 30 minutes after birth has heavy bleeding and BP 85/50. The nurse should:",
         questionAr: "امرأة بعد 30 دقيقة من الولادة بنزف غزير وضغط 85/50. على الممرضة:",
         options: [
-          "Give oral iron",
-          "Observe",
-          "Weigh her",
+          "Give oral iron tablets and observe her closely only",
+          "Observe the heavy bleeding without intervening",
+          "Weigh her on the scales before any treatment",
           "Start resuscitation, massage uterus and escalate"
         ],
         optionsAr: [
-          "إعطاء حديد فموي",
-          "الملاحظة",
-          "وزنها",
+          "إعطاء أقراص حديد فموية وملاحظتها عن قرب",
+          "الملاحظة دون التدخل لوقف النزيف الغزير",
+          "وزنها على الميزان قبل أي علاج آخر",
           "بدء الإنعاش، تدليك الرحم، والتصعيد"
         ],
         correctIndex: 3,
@@ -5491,15 +5491,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "استمر النزف رغم المقويات. على الفريق التفكير بـ:",
         options: [
           "Balloon tamponade or surgery",
-          "More oral fluids",
-          "Discharge",
-          "Observation only"
+          "More oral fluids by mouth only",
+          "Discharge her home from hospital",
+          "Observation only without any intervention"
         ],
         optionsAr: [
           "بالون الاستمطاء أو الجراحة",
-          "المزيد من السوائل الفموية",
-          "الخروج من المستشفى",
-          "الملاحظة فقط"
+          "المزيد من السوائل الفموية عن طريق الفم",
+          "الخروج من المستشفى إلى المنزل",
+          "الملاحظة فقط دون أي تدخل طبي"
         ],
         correctIndex: 0,
         explanation: "When uterotonics fail, mechanical interventions like balloon tamponade or surgical options are required to stop bleeding.",
@@ -5510,16 +5510,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Psychological safety after haemorrhage is supported by:",
         questionAr: "تُدعم السلامة النفسية بعد النزف بـ:",
         options: [
-          "Avoid discussion",
+          "Avoid any discussion of what happened",
           "Explain events and offer debriefing",
-          "Dismiss fear",
-          "Rush discharge"
+          "Dismiss her fear as unimportant now",
+          "Rush her discharge home from hospital"
         ],
         optionsAr: [
-          "تجنب النقاش",
+          "تجنب أي نقاش حول ما حدث لها أثناء الولادة",
           "شرح الأحداث وتقديم جلسة استخلاص معلومات",
-          "التقليل من شأن الخوف",
-          "الاستعجال في الخروج"
+          "التقليل من شأن خوفها باعتباره غير مهم",
+          "الاستعجال في خروجها من المستشفى للمنزل"
         ],
         correctIndex: 1,
         explanation: "Explaining events and offering a debrief helps her understand and reduces distress.",
@@ -5562,15 +5562,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "من علامات الإسناد الجيد:",
         options: [
           "Wide mouth and slow deep sucks",
-          "Clicking sounds",
-          "Painful nipples",
-          "Shallow fast sucking"
+          "Clicking sounds during the feed",
+          "Painful cracked nipples after feeds",
+          "Shallow fast sucking at the breast"
         ],
         optionsAr: [
           "فم واسع ومص بطيء وعميق",
-          "أصوات نقر",
-          "حلمات مؤلمة",
-          "مص سطحي وسريع"
+          "أصوات نقر أثناء رضعة الطفل",
+          "حلمات مؤلمة متشققة بعد الرضعات",
+          "مص سطحي وسريع على الثدي"
         ],
         correctIndex: 0,
         explanation: "A wide mouth with slow deep sucks and audible swallowing shows good attachment.",
@@ -5601,16 +5601,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Engorgement is relieved by:",
         questionAr: "يخف الامتلاء بـ:",
         options: [
-          "Stopping feeding",
-          "Hot baths only",
+          "Stopping feeding from the breast completely",
+          "Hot baths only, with no feeding at all",
           "Frequent feeding and cold packs",
-          "Binding tightly"
+          "Binding the breasts tightly with cloth"
         ],
         optionsAr: [
-          "التوقف عن الرضاعة",
-          "حمامات ساخنة فقط",
+          "التوقف عن الرضاعة من الثدي بشكل كامل",
+          "حمامات ساخنة فقط دون أي رضاعة إطلاقاً",
           "الرضاعة المتكررة والكمادات الباردة",
-          "الربط بإحكام"
+          "الربط بإحكام للثديين بقطعة قماش"
         ],
         correctIndex: 2,
         explanation: "Frequent nursing removes milk effectively, while cold packs reduce edema and relieve engorgement discomfort.",
@@ -5642,15 +5642,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "التهاب الثدي يتطلب:",
         options: [
           "Continued feeding and medical review",
-          "Stopping feeding",
-          "Antibiotics only",
-          "Cold avoidance"
+          "Stopping feeding from the affected breast",
+          "Antibiotics only, without draining the breast",
+          "Cold avoidance and keeping breast covered"
         ],
         optionsAr: [
           "الاستمرار في الرضاعة والفحص الطبي",
-          "التوقف عن الرضاعة",
-          "المضادات الحيوية فقط",
-          "تجنب البرد"
+          "التوقف عن الرضاعة من الثدي المصاب",
+          "المضادات الحيوية فقط دون تفريغ الثدي",
+          "تجنب البرد وإبقاء الثدي مغطى دائماً"
         ],
         correctIndex: 0,
         explanation: "Mastitis management requires continued breast drainage alongside a prompt medical review for antibiotics if needed.",
@@ -5701,15 +5701,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Rooming in supports breastfeeding by:",
         questionAr: "إبقاء المولود مع الأم يدعم الرضاعة بـ:",
         options: [
-          "Reducing contact",
-          "Separating them",
-          "Limiting feeds",
+          "Reducing contact between mother and baby",
+          "Separating them into different rooms",
+          "Limiting feeds to fixed times only",
           "Allowing feeding on demand"
         ],
         optionsAr: [
-          "تقليل التواصل",
-          "فصلهما",
-          "تقييد الرضعات",
+          "تقليل التواصل بين الأم وطفلها",
+          "فصلهما في غرف مختلفة بالمستشفى",
+          "تقييد الرضعات بأوقات ثابتة فقط",
           "السماح بالرضاعة عند الطلب"
         ],
         correctIndex: 3,
@@ -5722,15 +5722,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أم لديها ثدي أحمر مؤلم وحمى 38.5. على الممرضة:",
         options: [
           "Advise continued feeding and arrange medical review",
-          "Stop feeding",
-          "Apply ice only",
-          "Ignore"
+          "Stop feeding from the painful red breast completely at once",
+          "Apply ice packs only and wait without any review",
+          "Ignore the fever and breast pain completely today"
         ],
         optionsAr: [
           "النصح بالاستمرار في الرضاعة وترتيب مراجعة طبية",
-          "إيقاف الرضاعة",
-          "وضع الثلج فقط",
-          "التجاهل"
+          "إيقاف الرضاعة من الثدي الأحمر المؤلم بشكل كامل فوراً",
+          "وضع كمادات الثلج فقط والانتظار دون أي مراجعة",
+          "تجاهل الحمى وألم الثدي تماماً اليوم دون تقييم"
         ],
         correctIndex: 0,
         explanation: "A red, painful breast with fever indicates mastitis, requiring continued milk removal and medical evaluation.",
@@ -5741,16 +5741,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A mother says she has no milk on day 2. The nurse should:",
         questionAr: "أم تقول لا يوجد حليب في اليوم الثاني. على الممرضة:",
         options: [
-          "Advise formula only",
+          "Advise formula milk only instead of breastfeeding her baby",
           "Explain colostrum volumes are small and support frequent feeding",
-          "Say supply failed",
-          "Stop feeding"
+          "Tell her that her milk supply has failed completely already",
+          "Stop feeding the baby at the breast altogether from now on today please"
         ],
         optionsAr: [
-          "النصح بالحليب الصناعي فقط",
+          "النصح بالحليب الصناعي فقط بدلاً من إرضاع طفلها طبيعياً",
           "شرح أن كميات اللبأ صغيرة ودعم الرضاعة المتكررة",
-          "القول إن الإمداد فشل",
-          "إيقاف الرضاعة"
+          "القول إن إمداد الحليب لديها قد فشل تماماً بالفعل",
+          "إيقاف إرضاع الطفل من الثدي تماماً من الآن فصاعداً"
         ],
         correctIndex: 1,
         explanation: "Early milk volumes are physiologically small. Explaining this and supporting frequent feeding reassures the mother.",
@@ -5761,16 +5761,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which response respects informed choice?",
         questionAr: "أي رد يحترم الخيار المستنير؟",
         options: [
-          "Pressure her to breastfeed",
-          "Refuse help",
+          "Pressure her strongly to breastfeed her baby",
+          "Refuse any help with her feeding choice",
           "Discuss benefits and support her decision",
-          "Judge her"
+          "Judge her harshly for her feeding decision"
         ],
         optionsAr: [
-          "الضغط عليها للرضاعة الطبيعية",
-          "رفض المساعدة",
+          "الضغط عليها بشدة للرضاعة الطبيعية لطفلها",
+          "رفض أي مساعدة في اختيارها لطريقة الرضاعة",
           "مناقشة الفوائد ودعم قرارها",
-          "إصدار الأحكام عليها"
+          "إصدار الأحكام القاسية عليها لقرار الرضاعة"
         ],
         correctIndex: 2,
         explanation: "Ethical nursing care requires discussing benefits and supporting the mother's informed decision without pressure.",
@@ -5793,15 +5793,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "كآبة النفاس عادة:",
         options: [
           "Resolve within days without treatment",
-          "Need admission",
-          "Last a year",
-          "Require antipsychotics"
+          "Need admission to a psychiatric ward",
+          "Last for a whole year after birth",
+          "Require antipsychotic medicines taken daily"
         ],
         optionsAr: [
           "تزول خلال أيام بدون علاج",
-          "تحتاج إلى تنويم",
-          "تستمر لمدة عام",
-          "تتطلب مضادات الذهان"
+          "تحتاج إلى تنويم في جناح نفسي",
+          "تستمر لمدة عام كامل بعد الولادة",
+          "تتطلب أدوية مضادة للذهان يومياً"
         ],
         correctIndex: 0,
         explanation: "Baby blues are transient and usually resolve within days without treatment.",
@@ -5832,16 +5832,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which tool screens for it?",
         questionAr: "أي أداة تتحرى عنه؟",
         options: [
-          "Glasgow Coma Scale",
-          "Braden scale",
+          "Glasgow Coma Scale for level of consciousness",
+          "Braden scale for pressure ulcer risk",
           "Edinburgh Postnatal Depression Scale",
-          "APGAR"
+          "APGAR score of the newborn baby"
         ],
         optionsAr: [
-          "مقياس غلاسكو للغيبوبة",
-          "مقياس برادين",
+          "مقياس غلاسكو لغيبوبة الوعي ومستوى الاستجابة",
+          "مقياس برادين لخطر قرح الفراش",
           "مقياس إدنبرة للاكتئاب ما بعد الولادة",
-          "أبجار"
+          "درجة أبجار لتقييم المولود الجديد"
         ],
         correctIndex: 2,
         explanation: "The Edinburgh Postnatal Depression Scale is specifically validated to screen for symptoms during the postnatal period.",
@@ -5873,15 +5873,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي عرض يوحي بالاكتئاب لا الكآبة؟",
         options: [
           "Persistent guilt and loss of interest for weeks",
-          "Tearfulness on day 3",
-          "Mild worry",
-          "Tiredness"
+          "Tearfulness on day 3 after the birth of her baby",
+          "Mild worry about coping with the new baby",
+          "Tiredness from broken sleep with newborn baby"
         ],
         optionsAr: [
           "الشعور المستمر بالذنب وفقدان الاهتمام لأسابيع",
-          "البكاء في اليوم الثالث",
-          "قلق خفيف",
-          "التعب"
+          "البكاء في اليوم الثالث بعد ولادة طفلها الجديد مباشرة",
+          "قلق خفيف حول التأقلم مع الطفل الجديد",
+          "التعب من النوم المتقطع مع المولود الجديد"
         ],
         correctIndex: 0,
         explanation: "Persistent guilt and loss of interest lasting for weeks indicate depression, unlike brief tearfulness of blues.",
@@ -5892,16 +5892,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Psychosis after birth requires:",
         questionAr: "الذهان بعد الولادة يحتاج:",
         options: [
-          "Reassurance only",
+          "Reassurance only, without any assessment",
           "Urgent psychiatric assessment",
-          "Sleep advice",
-          "No action"
+          "Sleep advice and rest at home only",
+          "No action needed at all for her"
         ],
         optionsAr: [
-          "طمأنة فقط",
+          "طمأنة فقط دون أي تقييم طبي",
           "تقييم نفسي عاجل",
-          "نصائح النوم",
-          "لا شيء"
+          "نصائح النوم والراحة في المنزل فقط",
+          "لا شيء يلزم القيام به إطلاقاً لها"
         ],
         correctIndex: 1,
         explanation: "Postpartum psychosis carries a high risk to mother and infant, requiring urgent psychiatric evaluation.",
@@ -5912,16 +5912,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which risk factor is modifiable?",
         questionAr: "أي عامل خطر قابل للتعديل؟",
         options: [
-          "Family history",
-          "Age",
+          "Family history of postnatal depression",
+          "Her age at the time of giving birth",
           "Lack of support and sleep deprivation",
-          "Genetics"
+          "Genetic inheritance from her parents"
         ],
         optionsAr: [
-          "التاريخ العائلي",
-          "العمر",
+          "التاريخ العائلي لاكتئاب ما بعد الولادة",
+          "عمرها وقت حدوث الولادة للطفل",
           "نقص الدعم والحرمان من النوم",
-          "الوراثة"
+          "الوراثة الجينية من والديها بالولادة"
         ],
         correctIndex: 2,
         explanation: "Practical support and protecting sleep are modifiable risks that help recovery.",
@@ -5932,15 +5932,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Asking about self-harm thoughts is:",
         questionAr: "السؤال عن أفكار إيذاء النفس:",
         options: [
-          "Harmful",
-          "Unnecessary",
-          "Rude",
+          "Harmful and likely to cause ideas",
+          "Unnecessary in postnatal assessment",
+          "Rude and offensive to ask about",
           "Essential and safe"
         ],
         optionsAr: [
-          "ضار",
-          "غير ضروري",
-          "وقح",
+          "ضار ويرجح أن يسبب أفكاراً",
+          "غير ضروري في تقييم ما بعد الولادة",
+          "وقح ومهين أن يُسأل عنه",
           "ضروري وآمن"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي علاج فعال؟",
         options: [
           "Cognitive behavioural therapy",
-          "Antibiotics",
-          "Physiotherapy",
-          "Diet only"
+          "Antibiotic medicines for infection",
+          "Physiotherapy exercises for mobility",
+          "Diet only, with no other treatment"
         ],
         optionsAr: [
           "العلاج المعرفي السلوكي",
-          "المضادات الحيوية",
-          "العلاج الطبيعي",
-          "النظام الغذائي فقط"
+          "المضادات الحيوية لعلاج العدوى",
+          "العلاج الطبيعي وتمارين الحركة",
+          "النظام الغذائي فقط دون علاج آخر"
         ],
         correctIndex: 0,
         explanation: "Talking therapies such as cognitive behavioural therapy are effective first-line treatments for postnatal depression.",
@@ -5972,16 +5972,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A mother says she cannot cope and sometimes wishes she were gone. The nurse should:",
         questionAr: "أم تقول إنها لا تستطيع التحمل وتتمنى أحياناً لو كانت غائبة. على الممرضة:",
         options: [
-          "Reassure and delay",
+          "Reassure her and delay any assessment until next week",
           "Assess risk directly and escalate the same day",
-          "Ignore",
-          "Advise a holiday"
+          "Ignore her statement and change the subject completely",
+          "Advise her to take a holiday away from her baby"
         ],
         optionsAr: [
-          "الطَمأنة والتأجيل",
+          "الطَمأنة والتأجيل لأي تقييم حتى الأسبوع القادم",
           "تقييم الخطر مباشرة وتصعيد الحالة في نفس اليوم",
-          "التجاهل",
-          "النصح بأخذ إجازة"
+          "تجاهل تصريحها وتغيير موضوع الحديث بشكل كامل",
+          "النصح بأخذ إجازة بعيداً عن طفلها الصغير"
         ],
         correctIndex: 1,
         explanation: "Suicidal ideation or expressing a wish to be gone requires direct risk assessment and same-day escalation.",
@@ -5992,16 +5992,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman is reluctant to take antidepressants while breastfeeding. The nurse should:",
         questionAr: "امرأة مترددة في تناول مضادات الاكتئاب أثناء الرضاعة. على الممرضة:",
         options: [
-          "Insist",
-          "Refuse care",
+          "Insist she takes the antidepressant medicine regardless",
+          "Refuse any further care until she agrees to take it",
           "Discuss risks and benefits and involve the specialist",
-          "Stop breastfeeding"
+          "Stop breastfeeding her baby immediately and completely"
         ],
         optionsAr: [
-          "الإصرار",
-          "رفض الرعاية",
+          "الإصرار على تناولها دواء مضاد الاكتئاب بغض النظر",
+          "رفض الرعاية حتى توافق على تناوله",
           "مناقشة المخاطر والفوائد وإشراك الأخصائي",
-          "إيقاف الرضاعة الطبيعية"
+          "إيقاف الرضاعة الطبيعية لطفلها فوراً وبشكل كامل"
         ],
         correctIndex: 2,
         explanation: "Discussing risks and benefits alongside specialists fosters shared decision-making and medication adherence.",
@@ -6012,15 +6012,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Recovery after postnatal depression is supported by:",
         questionAr: "يتعزز التعافي بعد اكتئاب النفاس بـ:",
         options: [
-          "Isolation",
-          "Minimising symptoms",
-          "Avoiding questions",
+          "Isolation from family and friends at home",
+          "Minimising her symptoms as unimportant now",
+          "Avoiding questions about how she is feeling",
           "Practical help, sleep and follow-up"
         ],
         optionsAr: [
-          "العزلة",
-          "تقليل شأن الأعراض",
-          "تجنب طرح الأسئلة",
+          "العزلة عن العائلة والأصدقاء في المنزل",
+          "تقليل شأن أعراضها باعتبارها غير مهمة",
+          "تجنب طرح الأسئلة حول شعورها الحالي",
           "المساعدة العملية، النوم والمتابعة"
         ],
         correctIndex: 3,
@@ -6063,16 +6063,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which substance lowers alveolar surface tension?",
         questionAr: "أي مادة تقلل التوتر السطحي السنخي؟",
         options: [
-          "Mucus",
-          "Bilirubin",
+          "Airway mucus",
+          "Bilirubin pigment",
           "Surfactant",
-          "Insulin"
+          "Pancreatic insulin"
         ],
         optionsAr: [
-          "المخاط",
-          "البيليروبين",
+          "المخاط المفرز من الغدد المخاطية في الجهاز التنفسي للمولود",
+          "البيليروبين الناتج عن تكسير خلايا الدم الحمراء القديمة",
           "المركب خافض التوتر السطحي (السورفاكتانت)",
-          "الإنسولين"
+          "الإنسولين المفرز من خلايا البنكرياس لتنظيم جلوكوز الدم"
         ],
         correctIndex: 2,
         explanation: "Surfactant coats the alveoli to reduce surface tension and successfully prevent respiratory collapse at birth.",
@@ -6123,16 +6123,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Meconium is normally passed within:",
         questionAr: "العقي يُطرح عادة خلال:",
         options: [
-          "7 days",
+          "Within 7 days after birth",
           "24 to 48 hours",
-          "1 hour",
-          "2 weeks"
+          "Within 1 hour after birth",
+          "Within 2 weeks after birth"
         ],
         optionsAr: [
-          "7 أيام",
+          "خلال 7 أيام بعد الولادة",
           "24 إلى 48 ساعة",
-          "ساعة واحدة",
-          "أسبوعان"
+          "خلال ساعة واحدة بعد الولادة",
+          "خلال أسبوعين بعد الولادة"
         ],
         correctIndex: 1,
         explanation: "Meconium is normally passed within the first 24 to 48 hours; delayed passage suggests bowel obstruction.",
@@ -6143,16 +6143,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why does the newborn risk hypoglycaemia?",
         questionAr: "لماذا يخاطر المولود بنقص السكر؟",
         options: [
-          "High insulin resistance",
-          "Large liver",
+          "High insulin resistance in the newborn baby tissues",
+          "Large liver with abundant glycogen stores available",
           "Limited glycogen stores and high metabolic rate",
-          "Low metabolism"
+          "Low metabolic rate and very low energy needs"
         ],
         optionsAr: [
-          "مقاومة عالية للإنسولين",
-          "كبد كبير",
+          "مقاومة عالية للإنسولين في أنسجة المولود الجديد",
+          "كبد كبير مع مخازن جليكوجين وفيرة متاحة",
           "مخازن جليكوجين محدودة ومعدل أُيضي مرتفع",
-          "أُيض منخفض"
+          "أُيض منخفض واحتياجات طاقة منخفضة جداً"
         ],
         correctIndex: 2,
         explanation: "Limited glycogen stores with a high metabolic rate make the newborn prone to hypoglycaemia.",
@@ -6163,15 +6163,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Physiological jaundice results from:",
         questionAr: "اليرقان الفسيولوجي ينتج عن:",
         options: [
-          "Liver failure",
-          "Biliary atresia",
-          "Sepsis always",
+          "Complete liver failure in newborn",
+          "Biliary atresia of the bile ducts",
+          "Sepsis always, in every newborn baby",
           "Immature liver conjugation"
         ],
         optionsAr: [
-          "فشل كبدي",
-          "رتق القنوات الصفراوية",
-          "تعفن الدم دائماً",
+          "فشل كبدي كامل عند المولود الجديد",
+          "رتق القنوات الصفراوية في الكبد",
+          "تعفن الدم دائماً في كل مولود جديد",
           "عدم نضج عملية الاقتران في الكبد"
         ],
         correctIndex: 3,
@@ -6184,15 +6184,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "من علامات ضيق النفس:",
         options: [
           "Grunting and chest recession",
-          "Pink skin",
-          "Quiet sleep",
-          "Feeding well"
+          "Pink skin colour with good perfusion",
+          "Quiet sleep with regular breathing",
+          "Feeding well at the breast each time"
         ],
         optionsAr: [
           "الأنين وانكماش عضلات الصدر",
-          "جلد وردي",
-          "نوم هادئ",
-          "رضاعة جيدة"
+          "جلد وردي اللون مع تروية جيدة",
+          "نوم هادئ مع تنفس منتظم طبيعي",
+          "رضاعة جيدة من الثدي في كل مرة"
         ],
         correctIndex: 0,
         explanation: "Grunting and chest recession are signs of respiratory distress needing urgent assessment.",
@@ -6203,16 +6203,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Ductus arteriosus closure is stimulated by:",
         questionAr: "إغلاق القناة الشريانية يُحفز بـ:",
         options: [
-          "Falling oxygen",
+          "Falling oxygen levels after the birth of the baby",
           "Rising oxygen and falling prostaglandins",
-          "Hypothermia",
-          "Feeding"
+          "Hypothermia with low body temperature in newborn",
+          "Feeding at the breast in the first hours of life"
         ],
         optionsAr: [
-          "انخفاض الأكسجين",
+          "انخفاض مستويات الأكسجين بعد ولادة الطفل مباشرة",
           "ارتفاع الأكسجين وانخفاض البروستاجلاندين",
-          "انخفاض حرارة الجسم",
-          "الرضاعة"
+          "انخفاض حرارة جسم المولود الجديد عن المعدل الطبيعي",
+          "الرضاعة من الثدي في الساعات الأولى من الحياة"
         ],
         correctIndex: 1,
         explanation: "Rising blood oxygen levels and falling prostaglandins stimulate the functional closure of the ductus arteriosus.",
@@ -6223,16 +6223,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn at 5 minutes has central cyanosis and heart rate 90. The nurse should:",
         questionAr: "مولود في 5 دقائق لديه زرقة مركزية ونبض 90. على الممرضة:",
         options: [
-          "Wrap and observe",
-          "Give vitamin K first",
+          "Wrap the baby warmly and observe only without any support",
+          "Give vitamin K injection before anything else at all",
           "Start newborn resuscitation support and call for help",
-          "Weigh"
+          "Weigh the baby on scales before starting any support"
         ],
         optionsAr: [
-          "التدفئة والمراقبة",
-          "إعطاء فيتامين K أولاً",
+          "التدفئة والمراقبة فقط دون أي دعم للتنفس أو مساعدة",
+          "إعطاء حقنة فيتامين K أولاً قبل أي شيء آخر إطلاقاً",
           "بدء دعم إنعاش حديثي الولادة وطلب المساعدة",
-          "الوزن"
+          "الوزن على الميزان قبل بدء أي دعم للتنفس"
         ],
         correctIndex: 2,
         explanation: "A heart rate below 100 beats per minute with central cyanosis indicates compromised transition needing resuscitation.",
@@ -6243,15 +6243,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn has not passed meconium at 48 hours. The nurse should:",
         questionAr: "مولود لم يطرح العقي في 48 ساعة. على الممرضة:",
         options: [
-          "Reassure",
-          "Give water",
-          "Ignore",
+          "Reassure parents and wait another few days",
+          "Give water to drink between breastfeeds",
+          "Ignore it and record nothing in notes",
           "Report for assessment of obstruction"
         ],
         optionsAr: [
-          "الطمأنة",
-          "إعطاء الماء",
-          "التجاهل",
+          "الطمأنة والانتظار بضعة أيام أخرى",
+          "إعطاء الماء للشرب بين الرضعات",
+          "التجاهل وعدم تسجيل أي شيء بالملاحظات",
           "الإبلاغ لتقييم وجود انسداد"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء أفضل لمنع فقد الحرارة عند الولادة؟",
         options: [
           "Dry and skin to skin with a warm cover",
-          "Bath immediately",
-          "Cold room",
-          "Open cot"
+          "Bath the baby immediately in warm water after birth",
+          "Cold room with draughts from open windows nearby",
+          "Open cot away from the mother in the nursery room"
         ],
         optionsAr: [
           "التجفيف والتلامس الجلد للجلد مع غطاء دافئ",
-          "الاستحمام فوراً",
-          "غرفة باردة",
-          "سرير مكشوف"
+          "الاستحمام فوراً في ماء دافئ بعد الولادة مباشرة",
+          "غرفة باردة مع تيارات هواء من النوافذ المفتوحة",
+          "سرير مكشوف بعيداً عن الأم في غرفة الحضانة"
         ],
         correctIndex: 0,
         explanation: "Drying the baby and providing skin-to-skin contact with a warm cover effectively prevents evaporation and conduction losses.",
@@ -6374,16 +6374,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A score of 3 at one minute means:",
         questionAr: "نتيجة 3 في الدقيقة الأولى تعني:",
         options: [
-          "Normal",
-          "Mild depression",
+          "Completely normal newborn transition at birth",
+          "Mild depression needing only observation",
           "Severe depression needing resuscitation",
-          "Excellent"
+          "Excellent condition with vigorous crying"
         ],
         optionsAr: [
-          "طبيعي",
-          "اكتئاب خفيف",
+          "طبيعي تماماً في انتقال المولود عند الولادة",
+          "اكتئاب خفيف يحتاج للمراقبة فقط",
           "اكتئاب حاد يستوجب الإنعاش",
-          "ممتاز"
+          "ممتاز مع بكاء قوي ونشاط واضح"
         ],
         correctIndex: 2,
         explanation: "A score of 3 at one minute means severe depression and immediate resuscitation.",
@@ -6454,16 +6454,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why is the trend important?",
         questionAr: "لماذا الاتجاه مهم؟",
         options: [
-          "It predicts IQ",
-          "It diagnoses sepsis",
+          "It predicts the child's future IQ level",
+          "It diagnoses sepsis infection in newborn",
           "It shows response to resuscitation",
-          "It measures weight"
+          "It measures the baby's birth weight"
         ],
         optionsAr: [
-          "إنه يتنبأ بمستوى الذكاء",
-          "إنه يشخص تعفن الدم",
+          "إنه يتنبأ بمستوى ذكاء الطفل مستقبلاً",
+          "إنه يشخص تعفن الدم عند المولود",
           "إنه يظهر الاستجابة للإنعاش",
-          "إنه يقيس الوزن"
+          "إنه يقيس وزن الطفل عند الولادة"
         ],
         correctIndex: 2,
         explanation: "The APGAR trend over time demonstrates whether the newborn is responding positively to resuscitation efforts.",
@@ -6474,15 +6474,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn scores 5 at one minute. The nurse should:",
         questionAr: "مولود نتيجته 5 في الدقيقة الأولى. على الممرضة:",
         options: [
-          "Wait until 5 minutes",
-          "Weigh first",
-          "Give a bath",
+          "Wait until 5 minutes without giving any breathing support",
+          "Weigh the baby first on the scales before any support",
+          "Give the baby a warm bath immediately after the birth",
           "Dry, stimulate, support breathing and rescore"
         ],
         optionsAr: [
-          "الانتظار حتى 5 دقائق",
-          "قياس الوزن أولاً",
-          "إعطاء حمام",
+          "الانتظار حتى 5 دقائق دون إعطاء أي دعم للتنفس إطلاقاً",
+          "قياس وزن الطفل أولاً على الميزان قبل أي دعم للتنفس",
+          "إعطاء حمام دافئ للطفل فوراً بعد حدوث الولادة مباشرة",
           "التجفيف، التحفيز، دعم التنفس، وإعادة التقييم"
         ],
         correctIndex: 3,
@@ -6495,15 +6495,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أحد الوالدين قلق من نتيجة 8. أفضل رد:",
         options: [
           "Explain 8 is reassuring and acrocyanosis is common",
-          "Say it is dangerous",
-          "Avoid explaining",
-          "Promise perfection"
+          "Tell them the score is dangerous and very alarming indeed",
+          "Avoid explaining the score to the worried parents at all",
+          "Promise absolute perfection in every single score obtained"
         ],
         optionsAr: [
           "شرح أن النتيجة 8 مطمئنة وأن ازرقاق الأطراف أمر شائع",
-          "القول إنه خطير",
-          "تجنب الشرح",
-          "الوعد بكمال مطلق"
+          "القول إنه خطير ومقلق جداً لهم ويستدعي القلق الشديد",
+          "تجنب الشرح للوالدين القلقين حول النتيجة إطلاقاً تماماً",
+          "الوعد بكمال مطلق في كل نتيجة يتم الحصول عليها دائماً"
         ],
         correctIndex: 0,
         explanation: "Explaining that an APGAR score of 8 is reassuring and acrocyanosis is normal greatly reduces parental anxiety.",
@@ -6545,15 +6545,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Average birth weight is about:",
         questionAr: "متوسط وزن الولادة نحو:",
         options: [
-          "1 kg",
-          "6 kg",
-          "500 g",
+          "About 1 kg at birth",
+          "About 6 kg at birth",
+          "About 500 g at birth",
           "2.5 to 4 kg"
         ],
         optionsAr: [
-          "1 كغم",
-          "6 كغم",
-          "500 غرام",
+          "حوالي 1 كغم عند الولادة",
+          "حوالي 6 كغم عند الولادة",
+          "حوالي 500 غرام عند الولادة",
           "2.5 إلى 4 كغم"
         ],
         correctIndex: 3,
@@ -6625,15 +6625,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Cephalohaematoma is:",
         questionAr: "الورم الدموي الرأسي هو:",
         options: [
-          "General swelling across sutures",
-          "A skin rash",
-          "A fracture",
+          "General scalp swelling spreading across the suture lines",
+          "A skin rash covering the scalp and face of baby",
+          "A fracture of the skull bone beneath the swelling",
           "Bleeding under the periosteum limited by sutures"
         ],
         optionsAr: [
-          "تورم عام عبر الدروز",
-          "طفح جلدي",
-          "كسر",
+          "تورم عام عبر دروز فروة الرأس",
+          "طفح جلدي يغطي فروة رأس الطفل ووجهه",
+          "كسر في عظم الجمجمة أسفل منطقة التورم",
           "نزيف تحت السمحاق محصور بالدروز"
         ],
         correctIndex: 3,
@@ -6646,15 +6646,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "غياب النبض الفخذي يوحي بـ:",
         options: [
           "Coarctation of the aorta",
-          "Normal finding",
-          "Sepsis",
-          "Jaundice"
+          "Normal finding in a healthy newborn baby",
+          "Severe sepsis infection in the newborn",
+          "Physiological jaundice of the newborn"
         ],
         optionsAr: [
           "تضيق الأبهر",
-          "نتيجة طبيعية",
-          "إنتان",
-          "يرقان"
+          "نتيجة طبيعية عند مولود جديد سليم",
+          "إنتان شديد عند المولود الجديد",
+          "يرقان فسيولوجي عند المولود الجديد"
         ],
         correctIndex: 0,
         explanation: "Absent or weak femoral pulses suggest coarctation of the aorta and require urgent cardiovascular assessment.",
@@ -6665,16 +6665,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Bilious vomiting in a newborn suggests:",
         questionAr: "القيء الصفراوي عند المولود يوحي بـ:",
         options: [
-          "Overfeeding",
+          "Overfeeding with too much milk at feeds",
           "Intestinal obstruction",
-          "Reflux",
-          "Normal"
+          "Gastro-oesophageal reflux after feeding",
+          "Normal finding in a healthy newborn"
         ],
         optionsAr: [
-          "فرط التغذية",
+          "فرط التغذية بكمية حليب كبيرة",
           "انسداد الأمعاء",
-          "ارتجاع",
-          "طبيعي"
+          "ارتجاع معدي مريئي بعد الرضاعة",
+          "طبيعي عند مولود جديد سليم تماماً"
         ],
         correctIndex: 1,
         explanation: "Bilious (green) vomiting in a newborn signifies intestinal obstruction and demands an urgent surgical review.",
@@ -6685,16 +6685,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Hip examination checks for:",
         questionAr: "فحص الورك يكشف:",
         options: [
-          "Fracture only",
-          "Infection",
+          "Fracture of the femur only, nothing else",
+          "Hip joint infection with fever present",
           "Developmental dysplasia",
-          "Jaundice"
+          "Jaundice affecting the skin and eyes"
         ],
         optionsAr: [
-          "كسر فقط",
-          "عدوى",
+          "كسر فقط في عظم الفخذ دون غيره",
+          "عدوى في مفصل الورك مع حمى",
           "خلل التنسج الوركي التنموي",
-          "يرقان"
+          "يرقان يؤثر على الجلد والعينين"
         ],
         correctIndex: 2,
         explanation: "Routine neonatal hip examination checks specifically for developmental dysplasia to enable early intervention.",
@@ -6705,15 +6705,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The finding that needs reporting is:",
         questionAr: "النتيجة التي تحتاج إبلاغاً هي:",
         options: [
-          "Milia on the nose",
-          "Mild acrocyanosis",
-          "Erythema toxicum",
+          "Milia spots on the nose and cheeks of baby",
+          "Mild acrocyanosis of hands and feet only",
+          "Erythema toxicum rash over the trunk skin",
           "Dimple with hair tuft on the spine"
         ],
         optionsAr: [
-          "دخينات على الأنف",
-          "ازرقاق أطراف خفيف",
-          "حمامى سُميّة",
+          "دخينات على أنف الطفل وخديه الصغيرين",
+          "ازرقاق أطراف خفيف في اليدين والقدمين",
+          "حمامى سُميّة طفح على جلد الجذع",
           "نقرة مع خصلة شعر على العمود الفقري"
         ],
         correctIndex: 3,
@@ -6726,15 +6726,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "مولود في 12 ساعة لديه يرقان وضعف تغذية. على الممرضة:",
         options: [
           "Report urgently for bilirubin and sepsis assessment",
-          "Reassure",
-          "Advise sunlight only",
-          "Ignore"
+          "Reassure the parents and wait until tomorrow morning",
+          "Advise sunlight exposure only, with no blood tests",
+          "Ignore the jaundice and poor feeding completely"
         ],
         optionsAr: [
           "إبلاغ عاجل لتقييم البيليروبين والإنتان",
-          "طمأنة",
-          "نصح بأشعة الشمس فقط",
-          "تجاهل"
+          "طمأنة الوالدين والانتظار حتى صباح الغد دون فحوصات",
+          "نصح بأشعة الشمس فقط دون أي فحوصات دم",
+          "تجاهل اليرقان وسوء الرضاعة بشكل كامل"
         ],
         correctIndex: 0,
         explanation: "Early jaundice may indicate haemolysis or infection.",
@@ -6745,16 +6745,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn has a heart murmur and tachypnoea. The nurse should:",
         questionAr: "مولود لديه لغط قلبي وتسارع تنفس. على الممرضة:",
         options: [
-          "Ignore",
+          "Ignore the murmur and fast breathing completely",
           "Escalate for cardiac assessment",
-          "Give a bath",
-          "Feed more"
+          "Give the baby a warm bath straight away now",
+          "Feed the baby more milk at every feed time"
         ],
         optionsAr: [
-          "تجاهل",
+          "تجاهل النفخة وسرعة التنفس بشكل كامل",
           "التصعيد لتقييم القلب",
-          "إعطاء حمام",
-          "إطعام أكثر"
+          "إعطاء حمام دافئ للطفل فوراً الآن",
+          "إطعام الطفل حليباً أكثر في كل رضعة"
         ],
         correctIndex: 1,
         explanation: "A heart murmur combined with tachypnoea points to congenital heart disease, requiring immediate cardiac escalation.",
@@ -6765,16 +6765,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which practice reduces stress during examination?",
         questionAr: "أي ممارسة تقلل الإجهاد أثناء الفحص؟",
         options: [
-          "Frequent handling",
-          "Cold room",
+          "Frequent handling by many different staff members throughout",
+          "Cold room temperature during the whole examination",
           "Warm environment, gentle handling and clustering care",
-          "Loud noise"
+          "Loud noise from alarms and people talking nearby"
         ],
         optionsAr: [
-          "تعامل متكرر",
-          "غرفة باردة",
+          "تعامل متكرر من العديد من أعضاء الطاقم المختلفين",
+          "غرفة باردة الحرارة طوال فترة الفحص الكاملة",
           "بيئة دافئة، تعامل لطيف، وجمع إجراءات الرعاية",
-          "ضوضاء عالية"
+          "ضوضاء عالية من الإنذارات وأحاديث الناس القريبة"
         ],
         correctIndex: 2,
         explanation: "Newborns tire easily, so a warm room, gentle handling and clustered care reduce stress.",
@@ -6836,16 +6836,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Brown fat provides:",
         questionAr: "الدهن البني يوفر:",
         options: [
-          "Shivering",
-          "Sweating",
+          "Shivering of skeletal muscles in the cold",
+          "Sweating from the skin glands when hot",
           "Non-shivering thermogenesis",
-          "Insulation only"
+          "Insulation only, like a layer of clothing"
         ],
         optionsAr: [
-          "الارتجاف",
-          "التعرق",
+          "الارتجاف في العضلات الهيكلية عند البرد",
+          "التعرق من غدد الجلد عند الحرارة",
           "توليد الحرارة بدون ارتجاف",
-          "العزل فقط"
+          "العزل فقط مثل طبقة من الملابس"
         ],
         correctIndex: 2,
         explanation: "Brown adipose tissue metabolism provides non-shivering thermogenesis since newborns cannot shiver effectively.",
@@ -6856,15 +6856,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Recommended room temperature for birth is about:",
         questionAr: "حرارة الغرفة الموصى بها للولادة نحو:",
         options: [
-          "15 degrees",
-          "35 degrees",
-          "10 degrees",
+          "About 15 degrees Celsius in the room",
+          "About 35 degrees Celsius in the room",
+          "About 10 degrees Celsius in the room",
           "25 to 28 degrees Celsius"
         ],
         optionsAr: [
-          "15 درجة",
-          "35 درجة",
-          "10 درجات",
+          "حوالي 15 درجة مئوية في الغرفة",
+          "حوالي 35 درجة مئوية في الغرفة",
+          "حوالي 10 درجات مئوية في الغرفة",
           "25 إلى 28 درجة مئوية"
         ],
         correctIndex: 3,
@@ -6896,16 +6896,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which baby is at highest risk of hypothermia?",
         questionAr: "أي مولود أعلى خطراً لانخفاض الحرارة؟",
         options: [
-          "Term healthy baby",
+          "Term healthy baby of normal birth weight",
           "Preterm low birth weight baby",
-          "Large baby",
-          "Older child"
+          "Large baby born at full term gestation",
+          "Older child beyond the newborn period"
         ],
         optionsAr: [
-          "الوليد السليم بتمام الحمل",
+          "الوليد السليم بتمام الحمل ووزن طبيعي",
           "الوليد الخديج منخفض الوزن عند الولادة",
-          "الوليد كبير الحجم",
-          "الطفل الأكبر سنّاً"
+          "الوليد كبير الحجم المولود بتمام الحمل",
+          "الطفل الأكبر سنّاً بعد فترة حديثي الولادة"
         ],
         correctIndex: 1,
         explanation: "Preterm and low birth weight babies have less subcutaneous fat and immature thermoregulation, increasing hypothermia risk.",
@@ -6916,16 +6916,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which action prevents convection loss?",
         questionAr: "أي إجراء يمنع الفقد بالحمل؟",
         options: [
-          "Warming the scale",
-          "Drying the skin",
+          "Warming the weighing scale before use",
+          "Drying the baby skin thoroughly first",
           "Avoiding draughts",
-          "Covering the head"
+          "Covering the baby head with a hat"
         ],
         optionsAr: [
-          "تدفئة الميزان",
-          "تجفيف الجلد",
+          "تدفئة الميزان قبل استخدامه للوزن",
+          "تجفيف جلد الوليد جيداً أولاً",
           "تجنب التيارات الهوائية",
-          "تغطية الرأس"
+          "تغطية رأس الوليد بقبعة دافئة"
         ],
         correctIndex: 2,
         explanation: "Avoiding draughts prevents convection loss, where air currents carry heat away from the infant's skin.",
@@ -6936,15 +6936,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which action prevents radiation loss?",
         questionAr: "أي إجراء يمنع الفقد بالإشعاع؟",
         options: [
-          "Drying the baby",
-          "Warming the stethoscope",
-          "Bathing quickly",
+          "Drying the baby skin thoroughly after birth",
+          "Warming the stethoscope before examination",
+          "Bathing the baby quickly in warm water",
           "Keeping the cot away from cold walls"
         ],
         optionsAr: [
-          "تجفيف الوليد",
-          "تدفئة السماعة الطبية",
-          "الاستحمام بسرعة",
+          "تجفيف جلد الوليد جيداً بعد الولادة مباشرة تماماً",
+          "تدفئة السماعة الطبية قبل إجراء الفحص",
+          "الاستحمام بسرعة في ماء دافئ للوليد",
           "إبقاء السرير بعيداً عن الجدران الباردة"
         ],
         correctIndex: 3,
@@ -6957,15 +6957,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "علامات انخفاض الحرارة الشديد تشمل:",
         options: [
           "Lethargy and poor feeding",
-          "Sweating",
-          "Fever",
-          "Hypertension"
+          "Sweating heavily with warm flushed skin",
+          "High fever with a raised temperature",
+          "Hypertension with raised blood pressure"
         ],
         optionsAr: [
           "الخمول وسوء الرضاعة",
-          "التعرق",
-          "الحمى",
-          "ارتفاع ضغط الدم"
+          "التعرق الغزير مع جلد دافئ محمر",
+          "الحمى المرتفعة مع ارتفاع الحرارة",
+          "ارتفاع ضغط الدم الشرياني باستمرار"
         ],
         correctIndex: 0,
         explanation: "Severe hypothermia causes lethargy and poor feeding as metabolism slows.",
@@ -6976,16 +6976,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A preterm baby's temperature is 35.8 degrees Celsius. The nurse should:",
         questionAr: "حرارة مولود مبتسر 35.8. على الممرضة:",
         options: [
-          "Bath in warm water",
+          "Bath the baby in warm water straight away now",
           "Rewarm gradually, check glucose and escalate",
-          "Overheat quickly",
-          "Ignore"
+          "Overheat the baby quickly with high incubator heat",
+          "Ignore the low temperature and do nothing at all"
         ],
         optionsAr: [
-          "الاستحمام بماء دافئ",
+          "الاستحمام بماء دافئ فوراً الآن للوليد الخديج",
           "إعادة التدفئة تدريجياً، فحص السكر والتصعيد",
-          "الفرط السريع في التدفئة",
-          "تجاهل"
+          "الفرط السريع في التدفئة بحرارة حضانة عالية",
+          "تجاهل انخفاض الحرارة وعدم فعل أي شيء إطلاقاً"
         ],
         correctIndex: 1,
         explanation: "Rewarming gradually prevents rapid vasodilation and apnoea, while checking glucose manages cold-induced consumption.",
@@ -6996,16 +6996,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why delay the first bath?",
         questionAr: "لماذا يؤخر الحمام الأول؟",
         options: [
-          "It prevents infection only",
-          "It improves feeding",
+          "It prevents skin infection only, nothing else",
+          "It improves breastfeeding in the first days",
           "It reduces heat loss and stress",
-          "It is required by law"
+          "It is required by law in every hospital"
         ],
         optionsAr: [
-          "يمنع العدوى فقط",
-          "يحسن الرضاعة",
+          "يمنع عدوى الجلد فقط دون أي شيء آخر",
+          "يحسن الرضاعة الطبيعية في الأيام الأولى",
           "يقلل فقد الحرارة والإجهاد",
-          "مطلوب قانوناً"
+          "مطلوب قانوناً في كل مستشفى للولادة"
         ],
         correctIndex: 2,
         explanation: "Delaying the first bath preserves vernix and prevents rapid heat loss from wet skin, reducing cold stress.",
@@ -7016,15 +7016,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Exposure during procedures is reduced by:",
         questionAr: "يُقلل التعرض أثناء الإجراءات بـ:",
         options: [
-          "Frequent handling",
-          "Open doors",
-          "Cold hands",
+          "Frequent handling by different staff members",
+          "Open doors letting cold draughts into room",
+          "Cold hands during every examination procedure",
           "Clustering care and using a warm surface"
         ],
         optionsAr: [
-          "التعامل المتكرر",
-          "الأبواب المفتوحة",
-          "الأيدي الباردة",
+          "التعامل المتكرر من أعضاء طاقم مختلفين",
+          "الأبواب المفتوحة التي تدخل تيارات باردة",
+          "الأيدي الباردة أثناء كل إجراء فحص",
           "جمع إجراءات الرعاية واستخدام سطح دافئ"
         ],
         correctIndex: 3,
@@ -7087,15 +7087,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Phototherapy works by:",
         questionAr: "العلاج الضوئي يعمل بـ:",
         options: [
-          "Cooling the baby",
-          "Increasing red cells",
-          "Blocking feeding",
+          "Cooling the baby skin down with light exposure",
+          "Increasing red blood cell production in marrow",
+          "Blocking feeding so bilirubin falls faster",
           "Converting bilirubin to water-soluble forms"
         ],
         optionsAr: [
-          "تبريد الرضيع",
-          "زيادة خلايا الدم الحمراء",
-          "منع الرضاعة",
+          "تبريد جلد الرضيع بالتعرض للضوء العلاجي",
+          "زيادة خلايا الدم الحمراء المنتجة في نخاع العظم لدى الرضيع",
+          "منع الرضاعة حتى ينخفض البيليروبين أسرع",
           "تحويل البيليروبين إلى أشكال قابلة للذوبان في الماء"
         ],
         correctIndex: 3,
@@ -7108,15 +7108,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "من النتائج التي توحي برتق القنوات الصفراوية:",
         options: [
           "Pale stools and dark urine",
-          "Acrocyanosis",
-          "Milia",
-          "Hiccups"
+          "Acrocyanosis of hands and feet",
+          "Milia spots on the nose and cheeks",
+          "Hiccups after feeding at the breast"
         ],
         optionsAr: [
           "براز شاحب وبول داكن",
-          "ازرقاق الأطراف",
-          "الدخنيات",
-          "الفواق"
+          "ازرقاق الأطراف في اليدين والقدمين",
+          "الدخنيات على الأنف والخدين الصغيرين",
+          "الفواق بعد الرضاعة من الثدي"
         ],
         correctIndex: 0,
         explanation: "Pale stools and dark urine indicate conjugated hyperbilirubinemia due to blocked bile flow in biliary atresia.",
@@ -7147,16 +7147,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Kernicterus signs include:",
         questionAr: "علامات اليرقان النووي تشمل:",
         options: [
-          "Normal cry",
-          "Good feeding",
+          "Normal cry with good muscle tone",
+          "Good feeding at the breast each time",
           "High-pitched cry and hypotonia",
-          "Pink skin"
+          "Pink skin colour with warm extremities"
         ],
         optionsAr: [
-          "صراخ طبيعي",
-          "رضاعة جيدة",
+          "صراخ طبيعي مع توتر عضلي جيد ونشاط واضح",
+          "رضاعة جيدة من الثدي في كل مرة",
           "صراخ حاد النبرة ونقص التوتر العضلي",
-          "جلد وردي"
+          "جلد وردي اللون مع أطراف دافئة"
         ],
         correctIndex: 2,
         explanation: "Kernicterus occurs when bilirubin deposits in the brain, causing neurological signs like hypotonia and high-pitched cries.",
@@ -7188,15 +7188,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي مراقبة لازمة أثناء العلاج الضوئي؟",
         options: [
           "Temperature, weight and hydration",
-          "Hair growth",
-          "Vision only",
-          "Blood pressure only"
+          "Hair growth on the scalp of the baby",
+          "Vision and eyesight only, nothing else",
+          "Blood pressure only, measured once daily"
         ],
         optionsAr: [
           "درجة الحرارة، والوزن، والتروية",
-          "نمو الشعر",
-          "الرؤية فقط",
-          "ضغط الدم فقط"
+          "نمو شعر فروة رأس الطفل الصغير وطوله",
+          "الرؤية فقط دون أي شيء آخر",
+          "ضغط الدم فقط المقاس مرة يومياً"
         ],
         correctIndex: 0,
         explanation: "Phototherapy increases insensible fluid loss, requiring close monitoring of temperature, weight, and hydration.",
@@ -7227,16 +7227,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A baby at 36 hours has bilirubin above the treatment line and is feeding poorly. The nurse should:",
         questionAr: "مولود في 36 ساعة بيليروبينه فوق خط العلاج وتغذيته ضعيفة. على الممرضة:",
         options: [
-          "Reassure only",
-          "Stop feeding",
+          "Reassure the parents only and wait until tomorrow without treatment",
+          "Stop feeding the baby completely until the jaundice settles down",
           "Start phototherapy as prescribed, support feeding and escalate",
-          "Discharge"
+          "Discharge the baby home from hospital without any follow-up plan"
         ],
         optionsAr: [
-          "الطمأنة فقط",
-          "إيقاف الرضاعة",
+          "الطمأنة فقط والانتظار حتى الغد دون أي علاج ضوئي أو متابعة للبيليروبين",
+          "إيقاف الرضاعة تماماً حتى يهدأ اليرقان ويختفي من تلقاء نفسه",
           "بدء العلاج الضوئي حسب الوصفة الطبية، ودعم الرضاعة، وتصعيد الإجراءات",
-          "الخروج من المستشفى"
+          "الخروج من المستشفى إلى المنزل دون أي خطة متابعة أو مراجعة"
         ],
         correctIndex: 2,
         explanation: "High bilirubin and poor feeding require prompt initiation of phototherapy and clinical escalation.",
@@ -7247,15 +7247,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Parents ask if they can stop phototherapy to cuddle. Best response:",
         questionAr: "الوالدان يسألان هل يمكن إيقاف العلاج للحضن. أفضل رد:",
         options: [
-          "Stop completely",
-          "Refuse all contact",
-          "Ignore the question",
+          "Stop the phototherapy completely for the rest of the day and night today",
+          "Refuse all contact between parents and baby during treatment",
+          "Ignore the question and walk away without answering parents",
           "Explain short breaks are allowed with monitoring and continue treatment"
         ],
         optionsAr: [
-          "التوقف تماماً",
-          "رفض كل تواصل",
-          "تجاهل السؤال",
+          "التوقف تماماً عن العلاج الضوئي لبقية اليوم والليلة الحالية بأكملها",
+          "رفض كل تواصل بين الوالدين والطفل أثناء فترة العلاج",
+          "تجاهل السؤال والمغادرة دون إجابة الوالدين عن استفسارهم",
           "شرح أن فترات الاستراحة القصيرة مسموحة مع المراقبة ومواصلة العلاج"
         ],
         correctIndex: 3,
@@ -7268,15 +7268,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة تدل على فهم رعاية اليرقان؟",
         options: [
           "I will feed frequently and attend follow-up",
-          "I will stop feeding",
-          "I will avoid sunlight checks",
-          "I will ignore pale stools"
+          "I will stop feeding my baby until jaundice clears",
+          "I will avoid all sunlight checks on my baby skin",
+          "I will ignore pale stools if they appear later"
         ],
         optionsAr: [
           "سأرضع بشكل متكرر وأحضر المواعيد المتابعة",
-          "سأوقف الرضاعة",
-          "سأتجنب فحص ضوء الشمس",
-          "سأتجاهل البراز الشاحب"
+          "سأوقف الرضاعة لطفلي حتى يختفي اليرقان تماماً",
+          "سأتجنب فحص ضوء الشمس على جلد طفلي الصغير",
+          "سأتجاهل البراز الشاحب إذا ظهر في وقت لاحق"
         ],
         correctIndex: 0,
         explanation: "Frequent feeding and keeping follow-up appointments ensure early detection and prevention of jaundice complications.",
@@ -7298,16 +7298,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which is the first step in newborn resuscitation?",
         questionAr: "ما الخطوة الأولى في إنعاش المولود؟",
         options: [
-          "Give adrenaline",
-          "Intubate",
+          "Give adrenaline injection immediately at birth",
+          "Intubate the trachea before drying the baby",
           "Dry, warm and stimulate",
-          "Chest compressions"
+          "Chest compressions before assessing breathing"
         ],
         optionsAr: [
-          "إعطاء الأدرينالين",
-          "تنبيب الرغامى",
+          "إعطاء الأدرينالين بالحقن فوراً عند الولادة",
+          "تنبيب الرغامى قبل تجفيف جسم الطفل",
           "التجفيف، والتدفئة، والتحفيز",
-          "ضغط الصدر"
+          "ضغط الصدر قبل تقييم تنفس الطفل"
         ],
         correctIndex: 2,
         explanation: "Drying, warming, and stimulation are the essential initial steps of resuscitation that often stimulate breathing.",
@@ -7419,15 +7419,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي معدات يجب أن تكون جاهزة قبل الولادة؟",
         options: [
           "Warm resuscitaire, bag-mask and suction",
-          "Only a stethoscope",
-          "Only a scale",
-          "Only a bottle"
+          "Only a stethoscope for listening to the heart",
+          "Only a weighing scale for the newborn baby",
+          "Only a feeding bottle with formula milk inside"
         ],
         optionsAr: [
           "سرير إنعاش دافئ، وجهاز القناع والبالون، وشفاط",
-          "سماعة طبية فقط",
-          "ميزان فقط",
-          "زجاجة رضاعة فقط"
+          "سماعة طبية فقط للاستماع إلى نبض قلب الطفل الصغير",
+          "ميزان فقط لوزن المولود الجديد الصغير",
+          "زجاجة رضاعة فقط بها حليب صناعي بداخلها"
         ],
         correctIndex: 0,
         explanation: "A warm resuscitaire, bag-mask and suction ready before birth save critical seconds.",
@@ -7438,16 +7438,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why start a timer at birth?",
         questionAr: "لماذا يبدأ مؤقت عند الولادة؟",
         options: [
-          "To measure weight",
+          "To measure the baby birth weight accurately",
           "To record times of each intervention",
-          "To time feeding",
-          "To measure crying"
+          "To time the first breastfeed after birth",
+          "To measure how long the baby cries loudly"
         ],
         optionsAr: [
-          "لقياس الوزن",
+          "لقياس الوزن عند الولادة بدقة عالية",
           "لتسجيل أوقات كل تدخل",
-          "لتوقيت الرضاعة",
-          "لقياس البكاء"
+          "لتوقيت الرضاعة الأولى بعد حدوث الولادة",
+          "لقياس مدة بكاء الطفل بصوت عالٍ"
         ],
         correctIndex: 1,
         explanation: "Starting a timer at birth accurately records the exact elapsed time for each resuscitation intervention.",
@@ -7458,16 +7458,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which assessment is done immediately?",
         questionAr: "أي تقييم يُجرى فوراً؟",
         options: [
-          "Weight",
-          "Length",
+          "Body weight measured on the weighing scales",
+          "Body length measured from head to heel",
           "Breathing, heart rate and tone",
-          "Head circumference"
+          "Head circumference measured with a tape"
         ],
         optionsAr: [
-          "الوزن",
-          "الطول",
+          "الوزن المقاس على ميزان وزن الأطفال حديثي الولادة",
+          "الطول المقاس من الرأس حتى الكعب",
           "التنفس، ومعدل ضربات القلب، والتوتر العضلي",
-          "محيط الرأس"
+          "محيط الرأس المقاس بشريط قياس مرن"
         ],
         correctIndex: 2,
         explanation: "Breathing, heart rate and tone are assessed at once to decide the need for support.",
@@ -7478,15 +7478,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn is apnoeic with heart rate 70 at 1 minute. The nurse should:",
         questionAr: "مولود منقطع النفس ونبضه 70 في الدقيقة الأولى. على الممرضة:",
         options: [
-          "Start compressions",
-          "Give glucose",
-          "Weigh the baby",
+          "Start chest compressions before any ventilation breaths",
+          "Give glucose solution to the newborn baby immediately",
+          "Weigh the baby on scales before starting support",
           "Start positive pressure ventilation with a good seal"
         ],
         optionsAr: [
-          "بدء الضغطات الصدرية",
-          "إعطاء الجلوكوز",
-          "وزن الرضيع",
+          "بدء الضغطات الصدرية قبل أي أنفاس تهوية للطفل الصغير",
+          "إعطاء الجلوكوز للمولود الجديد فوراً بالفم",
+          "وزن الرضيع على الميزان قبل بدء الدعم",
           "بدء التهوية بالضغط الإيجابي مع إحكام الإغلاق"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "بعد 30 ثانية من التهوية النبض 50. على الممرضة:",
         options: [
           "Ensure effective ventilation and start compressions",
-          "Continue only ventilation",
-          "Stop resuscitation",
-          "Give a bath"
+          "Continue only ventilation without any chest compressions",
+          "Stop resuscitation completely and give up efforts",
+          "Give the baby a warm bath to stimulate breathing"
         ],
         optionsAr: [
           "التأكد من فعالية التهوية وبدء ضغطات الصدر",
-          "مواصلة التهوية فقط",
-          "إيقاف الإنعاش",
-          "إعطاء حمام"
+          "مواصلة التهوية فقط دون أي ضغطات صدرية للطفل",
+          "إيقاف الإنعاش تماماً والتخلي عن الجهود",
+          "إعطاء حمام دافئ للطفل لتحفيز التنفس"
         ],
         correctIndex: 0,
         explanation: "A heart rate below 60 after effective ventilation indicates the need to start chest compressions.",
@@ -7629,15 +7629,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Tube feeding continues until:",
         questionAr: "تستمر التغذية بالأنبوب حتى:",
         options: [
-          "The baby weighs 5 kg",
-          "Discharge always",
-          "One month",
+          "The baby weighs 5 kg on the scales",
+          "Discharge home always, whatever the feeding",
+          "One month of age has been reached",
           "Suck-swallow coordination develops"
         ],
         optionsAr: [
-          "وزن الطفل 5 كغم",
-          "الخروج دائماً",
-          "شهر واحد",
+          "وزن الطفل 5 كغم على الميزان",
+          "الخروج دائماً مهما كانت حالة الرضاعة",
+          "شهر واحد من العمر قد اكتمل",
           "تطور تناسق المص والبلع"
         ],
         correctIndex: 3,
@@ -7650,15 +7650,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "يقل خطر النزف داخل البطينات بـ:",
         options: [
           "Gentle handling and clustered care",
-          "Frequent loud handling",
-          "Rapid position changes",
-          "Cold environment"
+          "Frequent loud handling by many staff members",
+          "Rapid position changes during nursing care",
+          "Cold environment around the incubator cot"
         ],
         optionsAr: [
           "التعامل اللطيف والرعاية المجمعة",
-          "التعامل الصاخب المتكرر",
-          "تغييرات الوضعيات السريعة",
-          "البيئة الباردة"
+          "التعامل الصاخب المتكرر من طاقم كثير",
+          "تغييرات الوضعيات السريعة أثناء الرعاية",
+          "البيئة الباردة حول سرير الحضانة"
         ],
         correctIndex: 0,
         explanation: "Gentle handling and clustered care prevent sudden blood pressure shifts that can cause intraventricular haemorrhage.",
@@ -7669,16 +7669,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "High humidity in the incubator reduces:",
         questionAr: "الرطوبة العالية في الحاضنة تقلل:",
         options: [
-          "Feeding",
+          "Feeding tolerance of milk feeds given",
           "Insensible water loss",
-          "Sleep",
-          "Growth"
+          "Sleep duration during day and night",
+          "Growth rate of weight and length"
         ],
         optionsAr: [
-          "التغذية",
+          "التغذية وتحمل رضعات الحليب المعطاة",
           "فقدان السوائل غير المحسوس",
-          "النوم",
-          "النمو"
+          "النوم ومدته أثناء النهار والليل",
+          "النمو ومعدل زيادة الوزن والطول"
         ],
         correctIndex: 1,
         explanation: "High incubator humidity decreases evaporation through the immature stratum corneum, reducing water loss.",
@@ -7689,16 +7689,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which sign indicates stress in a preterm infant?",
         questionAr: "أي علامة تدل على الإجهاد عند الخديج؟",
         options: [
-          "Pink colour",
-          "Quiet sleep",
+          "Pink colour of skin with good perfusion",
+          "Quiet sleep with regular calm breathing",
           "Desaturation and grimacing",
-          "Good weight gain"
+          "Good weight gain over recent days"
         ],
         optionsAr: [
-          "اللون الوردي",
-          "النوم الهادئ",
+          "اللون الوردي للجلد مع تروية جيدة",
+          "النوم الهادئ مع تنفس هادئ منتظم",
           "انخفاض التشبع والتقطيب",
-          "زيادة الوزن الجيدة"
+          "زيادة الوزن الجيدة خلال الأيام الأخيرة"
         ],
         correctIndex: 2,
         explanation: "Desaturation and grimacing are stress signs, so care should pause and let the baby recover.",
@@ -7709,15 +7709,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Oxygen targets are set to prevent:",
         questionAr: "أهداف الأكسجين تُحدد لمنع:",
         options: [
-          "Jaundice",
-          "Hypothermia",
-          "Infection",
+          "Physiological jaundice of the newborn baby",
+          "Hypothermia with low body temperature",
+          "Hospital infection acquired during admission",
           "Retinopathy of prematurity"
         ],
         optionsAr: [
-          "اليرقان",
-          "انخفاض حرارة الجسم",
-          "العدوى",
+          "اليرقان الفسيولوجي عند المولود الجديد",
+          "انخفاض حرارة جسم الوليد الخديج",
+          "العدوى المكتسبة أثناء الإقامة بالمستشفى",
           "اعتلال شبكية الخدج"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "خديج ينخفض إشباعه أثناء المناولة. على الممرضة:",
         options: [
           "Stop, give comfort and allow recovery before continuing",
-          "Continue quickly",
-          "Increase handling",
-          "Ignore"
+          "Continue the handling quickly to finish the procedure sooner",
+          "Increase handling and stimulation to wake the baby up fully",
+          "Ignore the desaturation and carry on regardless of readings"
         ],
         optionsAr: [
           "التوقف، وتوفير الراحة، والسماح بالتعافي قبل المتابعة",
-          "المتابعة بسرعة",
-          "زيادة التعامل",
-          "التجاهل"
+          "المتابعة بسرعة لإنهاء الإجراء في وقت أقرب دون أي توقف",
+          "زيادة التعامل والتحفيز لإيقاظ الطفل بشكل كامل الآن",
+          "تجاهل انخفاض التشبع والمتابعة بغض النظر عن القراءات"
         ],
         correctIndex: 0,
         explanation: "Clustered gentle care prevents deterioration.",
@@ -7749,16 +7749,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A parent fears touching the fragile baby. The nurse should:",
         questionAr: "أحد الوالدين يخشى لمس الطفل الهش. على الممرضة:",
         options: [
-          "Discourage contact",
+          "Discourage any contact with her fragile baby at all",
           "Support gradual involvement and kangaroo care",
-          "Limit visits",
-          "Say touch is harmful"
+          "Limit her visits to very short times each day",
+          "Tell her that touching her baby is harmful to him"
         ],
         optionsAr: [
-          "تثبيط التلامس",
+          "تثبيط التلامس مع طفلها الهش على الإطلاق تماماً",
           "دعم المشاركة التدريجية ورعاية الكنغر",
-          "تقييد الزيارات",
-          "القول بأن اللمس ضار"
+          "تقييد الزيارات لأوقات قصيرة جداً كل يوم",
+          "القول بأن اللمس ضار لطفلها الصغير الهش"
         ],
         correctIndex: 1,
         explanation: "Supporting parents through gradual involvement and kangaroo care helps overcome fears and builds parenting confidence.",
@@ -7769,16 +7769,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "In a preterm baby, which new finding must be reported at once?",
         questionAr: "عند مبتسر، أي نتيجة جديدة يجب إبلاغها فوراً؟",
         options: [
-          "Mild weight loss",
-          "Loose stool once",
+          "Mild weight loss in the first days of life",
+          "Loose stool passed once during the day today",
           "New apnoea with bradycardia",
-          "Hiccups"
+          "Hiccups after feeding at the breast each time"
         ],
         optionsAr: [
-          "فقدان وزن خفيف",
-          "براز رخو لمرة واحدة",
+          "فقدان وزن خفيف في الأيام الأولى من الحياة",
+          "براز رخو لمرة واحدة خلال اليوم الحالي",
           "انقطاع تنفس جديد مع بطء القلب",
-          "الفواق"
+          "الفواق بعد الرضاعة من الثدي في كل مرة"
         ],
         correctIndex: 2,
         explanation: "New apnoea accompanied by bradycardia is a classic red flag for neonatal sepsis or clinical deterioration.",
@@ -7881,15 +7881,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "متى يُفحص المعرضون؟",
         options: [
           "2 to 4 hours after birth and before feeds",
-          "At 24 hours only",
-          "After one week",
-          "Only if symptomatic"
+          "At 24 hours only, once in the first day",
+          "After one week of age, at the clinic visit",
+          "Only if symptomatic with obvious signs present"
         ],
         optionsAr: [
           "من ساعتين إلى 4 ساعات بعد الولادة وقبل الرضعات",
-          "في غضون 24 ساعة فقط",
-          "بعد أسبوع واحد",
-          "فقط في حال ظهور أعراض"
+          "في غضون 24 ساعة فقط مرة واحدة في اليوم الأول بعد الولادة",
+          "بعد أسبوع واحد من العمر عند زيارة العيادة",
+          "فقط في حال ظهور أعراض واضحة على الطفل"
         ],
         correctIndex: 0,
         explanation: "At-risk infants are screened at 2 to 4 hours of life and before feeds to detect asymptomatic hypoglycaemia early.",
@@ -7900,16 +7900,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "If glucose stays low, the nurse expects:",
         questionAr: "إن بقي الغلوكوز منخفضاً تتوقع الممرضة:",
         options: [
-          "Oral water",
+          "Oral water given by mouth between feeds",
           "Intravenous glucose",
-          "No treatment",
-          "Discharge"
+          "No treatment needed at all for baby",
+          "Discharge home from hospital today"
         ],
         optionsAr: [
-          "ماء عن طريق الفم",
+          "ماء عن طريق الفم بين الرضعات",
           "جلوكوز في الوريد",
-          "بدون علاج",
-          "الخروج"
+          "بدون علاج على الإطلاق للطفل",
+          "الخروج من المستشفى إلى المنزل"
         ],
         correctIndex: 1,
         explanation: "IV glucose corrects hypoglycemia quickly and safely when blood glucose remains dangerously low.",
@@ -7920,16 +7920,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why avoid sugar water alone?",
         questionAr: "لماذا يُتجنب ماء السكر وحده؟",
         options: [
-          "It causes fever",
-          "It causes rash",
+          "It causes a high fever in the newborn baby after feeding",
+          "It causes a skin rash over the baby body and face",
           "It gives brief rise without sustained nutrition",
-          "It lowers glucose"
+          "It lowers blood glucose further below the safe level"
         ],
         optionsAr: [
-          "لأنه يسبب الحمى",
-          "لأنه يسبب طفحاً جلدياً",
+          "لأنه يسبب الحمى المرتفعة عند المولود الجديد بعد الرضاعة",
+          "لأنه يسبب طفحاً جلدياً على جسم الطفل ووجهه الصغير",
           "لأنه يمنح ارتفاعاً لفترة قصيرة دون تغذية مستدامة",
-          "لأنه يخفض الجلوكوز"
+          "لأنه يخفض الجلوكوز أكثر دون المستوى الآمن للطفل"
         ],
         correctIndex: 2,
         explanation: "Sugar water provides only a brief rise in glucose without the sustained nutrition newborns need.",
@@ -7940,15 +7940,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which care helps prevent hypoglycaemia?",
         questionAr: "أي رعاية تساعد في منع نقص السكر؟",
         options: [
-          "Fasting",
-          "Cold environment",
-          "Delayed feeding",
+          "Fasting the baby between feeds for long periods",
+          "Cold environment around the cot in the nursery",
+          "Delayed feeding until several hours after birth",
           "Early frequent feeding and warmth"
         ],
         optionsAr: [
-          "الصيام",
-          "البيئة الباردة",
-          "تأخير التغذية",
+          "الصيام للطفل بين الرضعات لفترات طويلة",
+          "البيئة الباردة حول السرير في غرفة الحضانة",
+          "تأخير التغذية حتى ساعات عديدة بعد الولادة",
           "التغذية المبكرة المتكررة والدفء"
         ],
         correctIndex: 3,
@@ -7961,15 +7961,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "نقص السكر المتكرر قد يحتاج:",
         options: [
           "Investigation for metabolic or endocrine causes",
-          "No action",
-          "More fasting",
-          "Formula only"
+          "No action or investigation needed at all for baby",
+          "More fasting between feeds to rest the gut fully",
+          "Formula milk only, with no other investigation"
         ],
         optionsAr: [
           "التحري عن أسباب استقلابية أو صماء",
-          "بدون إجراء",
-          "المزيد من الصيام",
-          "الحليب الاصطناعي فقط"
+          "بدون إجراء أو تحرٍّ على الإطلاق للطفل",
+          "المزيد من الصيام بين الرضعات لإراحة الأمعاء",
+          "الحليب الاصطناعي فقط دون أي تحرٍّ آخر"
         ],
         correctIndex: 0,
         explanation: "Recurrent hypoglycemia requires specialist investigation to identify underlying metabolic or endocrine causes.",
@@ -7980,16 +7980,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A baby has a seizure with glucose 1.8 mmol/L. The nurse should:",
         questionAr: "مولود لديه نوبة وغلوكوزه 1.8. على الممرضة:",
         options: [
-          "Feed orally",
+          "Feed the baby orally at the breast during the seizure episode",
           "Give IV glucose as prescribed and escalate urgently",
-          "Observe",
-          "Give water"
+          "Observe the seizure without giving any treatment",
+          "Give water to drink by mouth during the seizure"
         ],
         optionsAr: [
-          "الإطعام عن طريق الفم",
+          "الإطعام عن طريق الفم من الثدي أثناء حدوث نوبة التشنج للطفل",
           "إعطاء الجلوكوز الوريدي حسب الوصفة والتصعيد بشكل عاجل",
-          "الملاحظة",
-          "إعطاء الماء"
+          "الملاحظة للنوبة دون إعطاء أي علاج للطفل",
+          "إعطاء الماء للشرب بالفم أثناء حدوث النوبة"
         ],
         correctIndex: 1,
         explanation: "Symptomatic hypoglycemia with seizure is an emergency requiring immediate IV glucose and urgent escalation.",
@@ -8000,16 +8000,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Parents ask why their baby is tested despite being well. Best answer:",
         questionAr: "الوالدان يسألان لماذا يُفحص المولود رغم أنه بحالة جيدة. أفضل رد:",
         options: [
-          "Testing is unnecessary",
-          "It is for research",
+          "Testing is unnecessary and should not really be done on well babies at all",
+          "It is done only for research purposes and not for your baby care",
           "Many babies have no symptoms, so screening detects low glucose early",
-          "It replaces feeding"
+          "It replaces feeding your baby, so feeds can safely be skipped now"
         ],
         optionsAr: [
-          "الاختبار غير ضروري",
-          "إنه لأغراض البحث",
+          "الاختبار غير ضروري ولا ينبغي إجراؤه حقاً على الأطفال الأصحاء ظاهرياً إطلاقاً",
+          "إنه لأغراض البحث فقط وليس من أجل رعاية طفلك الصحية المباشرة",
           "العديد من الأطفال ليس لديهم أعراض، لذا يكشف الفحص عن انخفاض الجلوكوز مبكراً",
-          "إنه يحل محل التغذية"
+          "إنه يحل محل التغذية لطفلك لذا يمكن تخطي الرضعات بأمان الآن"
         ],
         correctIndex: 2,
         explanation: "Screening detects low glucose early because many affected babies show no outward symptoms.",
@@ -8020,15 +8020,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which documentation is essential?",
         questionAr: "أي توثيق أساسي؟",
         options: [
-          "Only the lowest value",
-          "Only the treatment",
-          "Only the weight",
+          "Only the lowest glucose value recorded in the notes",
+          "Only the treatment that was given to the baby",
+          "Only the baby weight measured on the scales",
           "Glucose value, time, feeding and symptoms"
         ],
         optionsAr: [
-          "أقل قيمة فقط",
-          "العلاج فقط",
-          "الوزن فقط",
+          "أقل قيمة فقط للجلوكوز المسجلة في الملاحظات",
+          "العلاج فقط الذي أُعطي للطفل الصغير",
+          "الوزن فقط المقاس للطفل على الميزان",
           "قيمة الجلوكوز، الوقت، التغذية والأعراض"
         ],
         correctIndex: 3,
@@ -8071,16 +8071,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which organism commonly causes early-onset sepsis?",
         questionAr: "أي كائن يسبب عادة الإنتان المبكر؟",
         options: [
-          "Candida",
-          "Varicella",
+          "Candida fungal infection of the newborn",
+          "Varicella chickenpox viral infection",
           "Group B streptococcus",
-          "Mumps"
+          "Mumps viral infection of salivary glands"
         ],
         optionsAr: [
-          "المبيضات",
-          "الجدري المائي",
+          "المبيضات عدوى فطرية عند المولود",
+          "الجدري المائي عدوى فيروسية معدية",
           "العقدية من المجموعة ب",
-          "النكاف"
+          "النكاف عدوى فيروسية في الغدد اللعابية"
         ],
         correctIndex: 2,
         explanation: "Group B Streptococcus is a common pathogen because it frequently colonizes the maternal genital tract.",
@@ -8091,15 +8091,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which sign is typical?",
         questionAr: "أي علامة نمطية؟",
         options: [
-          "Good feeding",
-          "Weight gain",
-          "Loud cry",
+          "Good feeding at the breast with steady weight gain",
+          "Weight gain steadily over the first days of life",
+          "Loud cry with vigorous activity and pink colour",
           "Temperature instability and poor feeding"
         ],
         optionsAr: [
-          "رضاعة جيدة",
-          "زيادة الوزن",
-          "بكاء بصوت عالٍ",
+          "رضاعة جيدة من الثدي مع زيادة وزن ثابتة",
+          "زيادة الوزن بثبات خلال الأيام الأولى للحياة",
+          "بكاء بصوت عالٍ مع نشاط قوي ولون وردي",
           "عدم استقرار درجة الحرارة وسوء الرضاعة"
         ],
         correctIndex: 3,
@@ -8131,16 +8131,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Blood cultures should be taken:",
         questionAr: "تُؤخذ مزارع الدم:",
         options: [
-          "After a week",
+          "After a week of antibiotic treatment has finished",
           "Before antibiotics when possible",
-          "Never",
-          "Only if febrile"
+          "Never taken, because they are not useful at all",
+          "Only if febrile with a high temperature reading"
         ],
         optionsAr: [
-          "بعد أسبوع",
+          "بعد أسبوع من انتهاء العلاج بالمضادات الحيوية",
           "قبل بدء المضادات الحيوية إن أمكن",
-          "أبداً",
-          "فقط في حال وجود حمى"
+          "أبداً لا تؤخذ لأنها غير مفيدة على الإطلاق",
+          "فقط في حال وجود حمى مع قراءة حرارة مرتفعة"
         ],
         correctIndex: 1,
         explanation: "Blood cultures are taken before antibiotics when possible, because antibiotics reduce the yield.",
@@ -8151,16 +8151,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which maternal factor increases risk?",
         questionAr: "أي عامل أمومي يزيد الخطر؟",
         options: [
-          "Normal delivery",
-          "Short labour",
+          "Normal vaginal delivery at full term gestation",
+          "Short labour with rapid progress to delivery",
           "Prolonged rupture of membranes",
-          "Breastfeeding"
+          "Breastfeeding the baby in the first hours"
         ],
         optionsAr: [
-          "ولادة طبيعية",
-          "مخاض قصير",
+          "ولادة طبيعية مهبلية عند تمام فترة الحمل",
+          "مخاض قصير مع تقدم سريع نحو الولادة",
           "تمزق الأغشية المبكر لفترة طويلة",
-          "الرضاعة الطبيعية"
+          "الرضاعة الطبيعية للطفل في الساعات الأولى"
         ],
         correctIndex: 2,
         explanation: "Prolonged rupture of membranes increases sepsis risk by facilitating ascending infection into the uterus.",
@@ -8171,15 +8171,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Late-onset sepsis is often linked to:",
         questionAr: "الإنتان المتأخر يرتبط غالباً بـ:",
         options: [
-          "Birth canal only",
-          "Genetics",
-          "Feeding",
+          "Birth canal organisms only, from delivery itself",
+          "Genetic inheritance passed from both parents",
+          "Feeding method used for the newborn baby",
           "Central lines and skin sources"
         ],
         optionsAr: [
-          "قناة الولادة فقط",
-          "الوراثة",
-          "الرضاعة",
+          "قناة الولادة فقط من عملية الولادة نفسها",
+          "الوراثة الجينية المنتقلة من كلا الوالدين",
+          "الرضاعة وطريقتها المستخدمة للمولود الجديد",
           "القسطرة المركزية ومصادر الجلد"
         ],
         correctIndex: 3,
@@ -8192,15 +8192,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي مراقبة أساسية؟",
         options: [
           "Perfusion, glucose and temperature",
-          "Hair growth",
-          "Vision",
-          "Hearing"
+          "Hair growth on the scalp of the newborn baby",
+          "Vision and eyesight development of the baby",
+          "Hearing responses to sounds around the cot"
         ],
         optionsAr: [
           "التروية، الجلوكوز ودرجة الحرارة",
-          "نمو الشعر",
-          "الرؤية",
-          "السمع"
+          "نمو الشعر على فروة رأس المولود الجديد",
+          "الرؤية وتطور إبصار الطفل الصغير الجديد",
+          "السمع والاستجابة للأصوات حول سرير الطفل"
         ],
         correctIndex: 0,
         explanation: "Perfusion, glucose and temperature deteriorate early in neonatal sepsis, so they are monitored.",
@@ -8231,16 +8231,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A 5-day-old baby is lethargic, feeding poorly and cold. The nurse should:",
         questionAr: "مولود 5 أيام خامل وضعيف التغذية وبارد. على الممرضة:",
         options: [
-          "Reassure",
-          "Give a bath",
+          "Reassure the parents and wait until tomorrow",
+          "Give the baby a warm bath to wake him up",
           "Screen for sepsis and escalate urgently",
-          "Delay review"
+          "Delay review until the next routine ward round"
         ],
         optionsAr: [
-          "الطمأنة",
-          "إعطاء حمام",
+          "الطمأنة للوالدين والانتظار حتى يوم الغد",
+          "إعطاء حمام دافئ للطفل لإيقاظه من الخمول",
           "فحص التحري عن الإنتان والتصعيد العاجل",
-          "تأخير التقييم"
+          "تأخير التقييم حتى جولة الجناح الروتينية"
         ],
         correctIndex: 2,
         explanation: "Lethargy, poor feeding, and coldness in a 5-day-old strongly suggest sepsis, requiring urgent screening.",
@@ -8251,15 +8251,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A mother asks why her baby needs a lumbar puncture. Best answer:",
         questionAr: "أم تسأل لماذا يحتاج طفلها بزلاً قطنيّاً. أفضل رد:",
         options: [
-          "It is routine for all",
-          "It treats sepsis",
-          "It is for research",
+          "It is a routine procedure done for every single newborn baby admitted here",
+          "It treats the sepsis infection directly by removing infected fluid from body",
+          "It is done only for research purposes and not for your baby treatment",
           "It identifies infection in the fluid around the brain to guide treatment"
         ],
         optionsAr: [
-          "إجراء روتيني للجميع",
-          "يعالج الإنتان",
-          "لأغراض البحث العلمي",
+          "إجراء روتيني للجميع يُجرى لكل مولود جديد يتم إدخاله هنا",
+          "يعالج الإنتان مباشرة بإزالة السائل المصاب بالعدوى من الجسم",
+          "لأغراض البحث العلمي فقط وليس من أجل علاج طفلك المباشر",
           "يحدد العدوى في السائل المحيط بالدماغ لتوجيه العلاج"
         ],
         correctIndex: 3,
@@ -8272,15 +8272,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "يُقلل الإجهاد أثناء علاج الإنتان بـ:",
         options: [
           "Clustering procedures and minimal handling",
-          "Frequent handling",
-          "Loud environment",
-          "Cold room"
+          "Frequent handling by many different staff members",
+          "Loud environment with alarms and talking nearby",
+          "Cold room temperature during all procedures"
         ],
         optionsAr: [
           "تجميع الإجراءات والتعامل الأدنى",
-          "التعامل المتكرر",
-          "بيئة صاخبة",
-          "غرفة باردة"
+          "التعامل المتكرر من أعضاء طاقم مختلفين كثيرين",
+          "بيئة صاخبة مع إنذارات وأحاديث قريبة",
+          "غرفة باردة الحرارة أثناء جميع الإجراءات"
         ],
         correctIndex: 0,
         explanation: "Clustering nursing procedures and minimizing handling reduce physiological stress in sick newborns.",
@@ -8322,15 +8322,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Over-diluted formula causes:",
         questionAr: "الحليب المخفف زائداً يسبب:",
         options: [
-          "Dehydration",
-          "Hypernatraemia",
-          "Constipation",
+          "Dehydration with dry mucous membranes and thirst",
+          "Hypernatraemia with high serum sodium levels",
+          "Constipation with hard infrequent stools passed",
           "Water intoxication and hyponatraemia"
         ],
         optionsAr: [
-          "الجفاف",
-          "فرط صوديوم الدم",
-          "الإمساك",
+          "الجفاف مع جفاف الأغشية المخاطية والعطش",
+          "فرط صوديوم الدم مع مستويات صوديوم عالية",
+          "الإمساك مع براز صلب قليل التكرار",
           "تسمم الماء ونقص صوديوم الدم"
         ],
         correctIndex: 3,
@@ -8382,16 +8382,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Under-diluted formula causes:",
         questionAr: "الحليب المركز زائداً يسبب:",
         options: [
-          "Water intoxication",
-          "Hyponatraemia",
+          "Water intoxication from excess free water",
+          "Hyponatraemia with low serum sodium levels",
           "Dehydration and renal overload",
-          "Overhydration"
+          "Overhydration of body tissues with oedema"
         ],
         optionsAr: [
-          "تسمم الماء",
-          "نقص صوديوم الدم",
+          "تسمم الماء من فرط الماء الحر",
+          "نقص صوديوم الدم مع مستويات منخفضة",
           "الجفاف والعبء الكلوي",
-          "فرط ترطيب الجسم"
+          "فرط ترطيب الجسم مع وذمة الأنسجة"
         ],
         correctIndex: 2,
         explanation: "Under-diluted formula has a high solute load and causes dehydration and renal overload.",
@@ -8402,15 +8402,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Cow's milk before 12 months risks:",
         questionAr: "حليب البقر قبل 12 شهراً يخاطر بـ:",
         options: [
-          "Obesity only",
-          "Allergy only",
-          "Vitamin D excess",
+          "Obesity only, with no other nutritional risks",
+          "Allergy only, with no other nutritional risks",
+          "Vitamin D excess from too much cow milk",
           "Iron deficiency and electrolyte imbalance"
         ],
         optionsAr: [
-          "السمنة فقط",
-          "الحساسية فقط",
-          "فائض فيتامين د",
+          "السمنة فقط دون أي مخاطر غذائية أخرى",
+          "الحساسية فقط دون أي مخاطر غذائية أخرى",
+          "فائض فيتامين د من كثرة حليب البقر",
           "نقص الحديد واختلال الكهارل"
         ],
         correctIndex: 3,
@@ -8423,15 +8423,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي صيغة تناسب حساسية حليب البقر؟",
         options: [
           "Extensively hydrolysed formula",
-          "Standard formula",
-          "Soy only always",
-          "Cow's milk"
+          "Standard cow milk based formula for infants",
+          "Soy formula only always, for every baby",
+          "Whole cow milk given directly to the baby"
         ],
         optionsAr: [
           "حليب مكيف مهدرج بشكل مكثف",
-          "حليب قياسي",
-          "فول الصويا فقط دائماً",
-          "حليب البقر"
+          "حليب قياسي أساسه حليب البقر للرضع",
+          "فول الصويا فقط دائماً لكل طفل رضيع",
+          "حليب البقر الكامل المعطى مباشرة للطفل"
         ],
         correctIndex: 0,
         explanation: "Extensively hydrolysed formula breaks the protein down for babies with cow's milk allergy.",
@@ -8442,16 +8442,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which cleaning is needed for bottles?",
         questionAr: "أي تنظيف يلزم للزجاجات؟",
         options: [
-          "Rinse with water only",
+          "Rinse with plain water only after each feed",
           "Sterilise or clean thoroughly",
-          "Wipe with cloth",
-          "No cleaning"
+          "Wipe inside with a cloth and reuse bottle",
+          "No cleaning needed between feeds at all"
         ],
         optionsAr: [
-          "الشطف بالماء فقط",
+          "الشطف بالماء فقط بعد كل رضعة للطفل",
           "التعقيم أو التنظيف الشامل",
-          "المسح بقطعة قماش",
-          "بدون تنظيف"
+          "المسح بقطعة قماش وإعادة استخدام الزجاجة",
+          "بدون تنظيف بين الرضعات على الإطلاق"
         ],
         correctIndex: 1,
         explanation: "Bottles must be thoroughly cleaned and sterilized because residual milk fosters rapid bacterial growth.",
@@ -8462,16 +8462,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why discard unfinished feed?",
         questionAr: "لماذا يُتخلص من الوجبة غير المكتملة؟",
         options: [
-          "It is expensive",
-          "It loses colour",
+          "It is expensive to waste prepared formula milk",
+          "It loses its colour standing in the bottle",
           "Bacteria multiply in leftover milk",
-          "It becomes cold"
+          "It becomes cold and less pleasant to drink"
         ],
         optionsAr: [
-          "إنه مكلف",
-          "يفقد لونه",
+          "إنه مكلف إهدار الحليب الصناعي المحضر",
+          "يفقد لونه عند بقائه في الزجاجة",
           "تتكاثر البكتيريا في الحليب المتبقي",
-          "يصبح بارداً"
+          "يصبح بارداً وأقل قبولاً للشرب للطفل"
         ],
         correctIndex: 2,
         explanation: "Unfinished feeds must be discarded because bacteria rapidly multiply in leftover milk at room temperature.",
@@ -8482,15 +8482,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A mother adds extra scoops to help the baby grow. The nurse should:",
         questionAr: "أم تضيف ملاعق زائدة لمساعدة الطفل على النمو. على الممرضة:",
         options: [
-          "Agree",
-          "Ignore",
-          "Advise water only",
+          "Agree with her that extra scoops help the baby grow faster and stronger",
+          "Ignore what she is doing and say nothing about preparation technique",
+          "Advise giving water only instead of formula milk feeds to the baby",
           "Explain the risks of over-concentration and correct technique"
         ],
         optionsAr: [
-          "الموافقة",
-          "التجاهل",
-          "النصح بالماء فقط",
+          "الموافقة على أن الملاعق الإضافية تساعد الطفل على النمو أسرع وأقوى",
+          "التجاهل لما تفعله وعدم قول أي شيء عن تقنية التحضير الصحيحة",
+          "النصح بالماء فقط بدلاً من رضعات الحليب الصناعي للطفل الصغير",
           "شرح مخاطر التركيز الزائد وتقويم التقنية الصحيحة"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "مولود يتغذى صناعياً لديه إسهال وجفاف. على الممرضة:",
         options: [
           "Assess hydration and review preparation and hygiene",
-          "Increase concentration",
-          "Stop all fluids",
-          "Ignore"
+          "Increase the concentration of formula in every bottle feed given",
+          "Stop all fluids completely until the diarrhoea settles down",
+          "Ignore the diarrhoea and dehydration signs completely today"
         ],
         optionsAr: [
           "تقييم حالة التروية ومراجعة طريقة التحضير والنظافة",
-          "زيادة التركيز",
-          "إيقاف جميع السوائل",
-          "التجاهل"
+          "زيادة التركيز للحليب الصناعي في كل زجاجة رضعة معطاة",
+          "إيقاف جميع السوائل تماماً حتى يهدأ الإسهال ويتوقف",
+          "تجاهل الإسهال وعلامات الجفاف بشكل كامل اليوم"
         ],
         correctIndex: 0,
         explanation: "Contamination or wrong dilution may be the cause.",
@@ -8522,16 +8522,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which response respects feeding choice?",
         questionAr: "أي رد يحترم خيار التغذية؟",
         options: [
-          "Pressure to breastfeed",
+          "Pressure her strongly to breastfeed her baby instead of formula",
           "Provide unbiased information and support the decision",
-          "Refuse help",
-          "Judge"
+          "Refuse any help with her chosen feeding method",
+          "Judge her harshly for not breastfeeding her baby"
         ],
         optionsAr: [
-          "الضغط للرضاعة الطبيعية",
+          "الضغط للرضاعة الطبيعية بشدة على الأم بدلاً من ذلك",
           "توفير معلومات حيادية ودعم القرار",
-          "رفض المساعدة",
-          "إصدار الأحكام"
+          "رفض المساعدة في طريقة الرضاعة التي اختارتها الأم",
+          "إصدار الأحكام القاسية عليها لعدم إرضاع طفلها"
         ],
         correctIndex: 1,
         explanation: "Providing unbiased information and supporting parental choice ensures respectful, informed infant feeding.",
@@ -8574,15 +8574,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "فيتامين K يمنع:",
         options: [
           "Haemorrhagic disease of the newborn",
-          "Jaundice",
-          "Sepsis",
-          "Hypoglycaemia"
+          "Physiological jaundice of the newborn baby",
+          "Neonatal sepsis infection in first days",
+          "Hypoglycaemia with low blood glucose levels"
         ],
         optionsAr: [
           "المرض النزفي لدى حديثي الولادة",
-          "اليرقان",
-          "الإنتان",
-          "نقص سكر الدم"
+          "اليرقان الفسيولوجي لدى حديثي الولادة",
+          "الإنتان عند حديثي الولادة في الأيام الأولى",
+          "نقص سكر الدم مع مستويات جلوكوز منخفضة"
         ],
         correctIndex: 0,
         explanation: "Vitamin K is administered intramuscularly at birth to prevent hemorrhagic disease of the newborn.",
@@ -8633,15 +8633,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which condition is detected by blood spot screening?",
         questionAr: "أي حالة يكشفها فحص قطرة الدم؟",
         options: [
-          "Asthma",
-          "Gout",
-          "Eczema",
+          "Childhood asthma with wheezing episodes",
+          "Gout affecting the big toe joint",
+          "Eczema rash on the skin of the baby",
           "Congenital hypothyroidism"
         ],
         optionsAr: [
-          "الربو",
-          "النقرس",
-          "الأكزيما",
+          "الربو في الطفولة مع نوبات صفير",
+          "النقرس الذي يؤثر على مفصل إصبع القدم",
+          "الأكزيما طفح على جلد الطفل الصغير",
           "قصور الغدة الدرقية الخلقي"
         ],
         correctIndex: 3,
@@ -8693,16 +8693,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why record batch numbers?",
         questionAr: "لماذا تُسجل أرقام التشغيلات؟",
         options: [
-          "For billing",
-          "For research",
+          "For billing the parents for the vaccine given",
+          "For research studies on vaccine effectiveness",
           "For traceability and safety",
-          "For statistics"
+          "For statistics collected by the health service"
         ],
         optionsAr: [
-          "للفوترة",
-          "للبحث العلمي",
+          "للفوترة للوالدين عن اللقاح المعطى",
+          "للبحث العلمي حول فعالية اللقاحات المعطاة",
           "لإمكانية التتبع والتوثيق الآمن",
-          "للإحصاءات"
+          "للإحصاءات التي تجمعها الخدمة الصحية"
         ],
         correctIndex: 2,
         explanation: "Recording vaccine batch numbers ensures full traceability and safety if product recalls become necessary.",
@@ -8734,15 +8734,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "الوالدان يرفضان فحص قطرة الدم. على الممرضة:",
         options: [
           "Explore concerns, give information and document the decision",
-          "Force the test",
-          "Ignore them",
-          "Discharge without discussion"
+          "Force the test on the baby despite parental refusal of screening",
+          "Ignore them completely and record nothing about the refusal",
+          "Discharge them home without any discussion of the risks"
         ],
         optionsAr: [
           "استكشاف المخاوف، وتقديم المعلومات، وتوثيق القرار",
-          "إجبار الوالدين على إجراء الاختبار",
-          "تجاهلهما",
-          "الخروج من المستشفى دون مناقشة"
+          "إجبار الوالدين على إجراء الاختبار رغم رفضهما للفحص",
+          "تجاهلهما تماماً وعدم تسجيل أي شيء عن الرفض",
+          "الخروج من المستشفى دون مناقشة المخاطر المترتبة"
         ],
         correctIndex: 0,
         explanation: "If parents refuse screening, the nurse must explore concerns, provide education, and document the decision.",
@@ -8753,16 +8753,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A screening result is positive for congenital hypothyroidism. The nurse should:",
         questionAr: "نتيجة الفحص إيجابية لقصور الدرقية الخلقي. على الممرضة:",
         options: [
-          "Wait a year",
+          "Wait a whole year before starting any treatment for baby",
           "Ensure urgent specialist review and treatment start",
-          "Repeat at school",
-          "Ignore"
+          "Repeat the test at school age in several years time",
+          "Ignore the positive screening result completely today"
         ],
         optionsAr: [
-          "الانتظار لمدة عام",
+          "الانتظار لمدة عام كامل قبل بدء أي علاج للطفل",
           "ضمان مراجعة أخصائي عاجلة وبدء العلاج",
-          "الإعادة في المدرسة",
-          "التجاهل"
+          "الإعادة في المدرسة بعد عدة سنوات من العمر",
+          "تجاهل نتيجة الفحص الإيجابية بشكل كامل اليوم"
         ],
         correctIndex: 1,
         explanation: "Early treatment prevents intellectual disability.",
@@ -8773,16 +8773,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which comfort measure reduces pain at heel prick?",
         questionAr: "أي تدبير راحة يقلل الألم عند وخز الكعب؟",
         options: [
-          "No comfort",
-          "Cold hands",
+          "No comfort measures offered during the heel prick",
+          "Cold hands handling the baby during procedure",
           "Feeding or skin to skin during the procedure",
-          "Loud noise"
+          "Loud noise from alarms during the procedure"
         ],
         optionsAr: [
-          "بدون وسائل راحة",
-          "أيدي باردة",
+          "بدون وسائل راحة مقدمة أثناء وخز الكعب",
+          "أيدي باردة تتعامل مع الطفل أثناء الإجراء",
           "الرضاعة أو التلامس الجلدي أثناء الإجراء",
-          "صوت عالٍ"
+          "صوت عالٍ من الإنذارات أثناء إجراء الفحص"
         ],
         correctIndex: 2,
         explanation: "Breastfeeding or skin-to-skin contact effectively provides non-pharmacological pain relief during heel pricks.",
@@ -8824,16 +8824,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Prostaglandin infusion is used to:",
         questionAr: "يُستخدم البروستاغلاندين لـ:",
         options: [
-          "Close the ductus",
+          "Close the ductus arteriosus after birth",
           "Keep the ductus arteriosus open",
-          "Lower blood pressure",
-          "Treat infection"
+          "Lower the baby blood pressure readings",
+          "Treat infection in the newborn baby"
         ],
         optionsAr: [
-          "إغلاق القناة الشريانية",
+          "إغلاق القناة الشريانية بعد الولادة",
           "إبقاء القناة الشريانية مفتوحة",
-          "خفض ضغط الدم",
-          "علاج العدوى"
+          "خفض ضغط الدم عند الطفل الصغير",
+          "علاج العدوى عند المولود الجديد"
         ],
         correctIndex: 1,
         explanation: "Prostaglandin infusion keeps the ductus arteriosus open to maintain crucial pulmonary or systemic blood flow.",
@@ -8844,16 +8844,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Frothy secretions and choking on feeds suggest:",
         questionAr: "الإفرازات الرغوية والاختناق بالرضعة يوحيان بـ:",
         options: [
-          "Cleft palate",
+          "Cleft palate defect",
           "Pyloric stenosis",
           "Oesophageal atresia",
           "Hirschsprung disease"
         ],
         optionsAr: [
-          "الحنك المشقوق",
-          "تضيق البواب",
+          "الحنك المشقوق في سقف فم المولود الجديد الصغير",
+          "تضيق البواب في مخرج معدة المولود الجديد الصغير",
           "رغوة وإفرازات والاختناق أثناء الرضاعة",
-          "مرض هيرشسبرونغ"
+          "مرض هيرشسبرونغ في أمعاء المولود الجديد الصغير"
         ],
         correctIndex: 2,
         explanation: "Frothy secretions and feeding choking suggest oesophageal atresia where the upper pouch ends blindly.",
@@ -8865,14 +8865,14 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي عيب يحتاج ضماداً ملحياً دافئاً؟",
         options: [
           "Cleft lip",
-          "Talipes",
-          "Milia",
+          "Talipes foot deformity",
+          "Milia spots",
           "Gastroschisis"
         ],
         optionsAr: [
-          "الشفة المشقوقة",
-          "الحُدَب أو القدم الحنفاء",
-          "الدخينات",
+          "الشفة المشقوقة في شفة المولود الجديد العلوية",
+          "الحُدَب أو القدم الحنفاء عند المولود الجديد",
+          "الدخينات بقع صغيرة على أنف المولود الجديد",
           "عيوب جدار البطن (انشقاق البطن الخلقي)"
         ],
         correctIndex: 3,
@@ -8885,15 +8885,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "مولود يتقيأ سائلاً أخضر بعد التغذية. هذا يوحي بـ:",
         options: [
           "Intestinal obstruction",
-          "Overfeeding",
-          "Reflux",
-          "Normal"
+          "Overfeeding with too much milk",
+          "Gastro-oesophageal reflux disease",
+          "Normal finding in healthy newborn"
         ],
         optionsAr: [
           "انسداد معوي",
-          "فرط الرضاعة",
-          "الارتجاع المريئي",
-          "حالة طبيعية"
+          "فرط الرضاعة بكمية حليب كبيرة",
+          "الارتجاع المريئي المعدي عند الطفل",
+          "حالة طبيعية عند مولود سليم"
         ],
         correctIndex: 0,
         explanation: "Green (bilious) vomit after feeds indicates intestinal obstruction and requires urgent surgical evaluation.",
@@ -8924,16 +8924,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Myelomeningocele care includes:",
         questionAr: "رعاية القيلة النخاعية تشمل:",
         options: [
-          "Supine with no cover",
-          "Bathing the sac",
+          "Supine position with no cover over sac",
+          "Bathing the sac in warm water daily",
           "Prone position and sterile cover",
-          "Massage"
+          "Massaging the sac gently with hands"
         ],
         optionsAr: [
-          "الوضع على الظهر بدون غطاء",
-          "غسيل الكيس",
+          "الوضع على الظهر بدون غطاء فوق الكيس",
+          "غسيل الكيس في ماء دافئ يومياً",
           "الوضع على البطن وغطاء معقم",
-          "التدليك"
+          "التدليك للكيس بلطف باستخدام اليدين"
         ],
         correctIndex: 2,
         explanation: "A sterile cover and prone position protect the exposed neural tissue from infection and damage.",
@@ -8984,16 +8984,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A newborn becomes cyanosed with feeds and has a murmur. The nurse should:",
         questionAr: "مولود يزرق عند التغذية ولديه لغط. على الممرضة:",
         options: [
-          "Reassure",
+          "Reassure the parents and wait until tomorrow",
           "Escalate urgently for cardiac assessment",
-          "Give more feeds",
-          "Discharge"
+          "Give more milk feeds to settle the baby down",
+          "Discharge the baby home from hospital today"
         ],
         optionsAr: [
-          "طمأنة الوالدين",
+          "طمأنة الوالدين والانتظار حتى يوم الغد",
           "التصعيد العاجل للتقييم القلبي",
-          "تقديم المزيد من الرضعات",
-          "الخروج من المستشفى"
+          "تقديم المزيد من الرضعات لتهدئة الطفل",
+          "الخروج من المستشفى إلى المنزل اليوم"
         ],
         correctIndex: 1,
         explanation: "Feeding cyanosis and a murmur indicate potential critical congenital heart disease, requiring urgent escalation.",
@@ -9004,16 +9004,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A baby has an open sac on the back. The nurse should:",
         questionAr: "مولود لديه كيس مفتوح على الظهر. على الممرضة:",
         options: [
-          "Lay supine",
-          "Press the sac",
+          "Lay the baby supine directly on the open sac on his back in the cot",
+          "Press the sac firmly with hands to push it back inside",
           "Place prone, cover with sterile saline dressing and escalate",
-          "Bath it"
+          "Bath the open sac in warm water to clean it thoroughly"
         ],
         optionsAr: [
-          "الاستلقاء على الظهر",
-          "الضغط على الكيس",
+          "الاستلقاء على الظهر مباشرة فوق الكيس المفتوح في ظهره داخل السرير",
+          "الضغط على الكيس بقوة باليدين لدفعه إلى الداخل مجدداً",
           "الوضع على البطن، والتغطية بضمادة ملحية معقمة، والتصعيد الطبي",
-          "تحميمه"
+          "تحميم الكيس المفتوح في ماء دافئ لتنظيفه بشكل شامل"
         ],
         correctIndex: 2,
         explanation: "Rupture risks infection and neurological damage.",
@@ -9024,15 +9024,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which communication approach is best for parents of a baby with an anomaly?",
         questionAr: "أي نهج تواصل أفضل لوالدي مولود بشذوذ؟",
         options: [
-          "Avoid information",
-          "Blame them",
-          "Promise full recovery",
+          "Avoid giving parents any information about the anomaly found",
+          "Blame them for causing the baby congenital anomaly themselves",
+          "Promise full recovery with no treatment needed at all ever for baby",
           "Honest, sensitive information with support and hope for treatment"
         ],
         optionsAr: [
-          "تجنب إعطاء المعلومات",
-          "إلقاء اللوم عليهم",
-          "الوعد بالتعافي التام",
+          "تجنب إعطاء المعلومات للوالدين حول التشوه المكتشف",
+          "إلقاء اللوم عليهم لتسببهم في تشوه الطفل الخلقي",
+          "الوعد بالتعافي التام دون أي علاج مطلوب إطلاقاً",
           "معلومات صادقة وحساسة مع الدعم والأمل بالعلاج"
         ],
         correctIndex: 3,
@@ -9116,15 +9116,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أي رعاية تبقي المولود دافئاً؟",
         options: [
           "Skin to skin and a hat",
-          "Cold cot",
-          "Open window",
-          "Wet towel"
+          "Cold cot away from the mother in nursery",
+          "Open window with cold draughts blowing in",
+          "Wet towel wrapped around the baby body"
         ],
         optionsAr: [
           "التلامس الجلد للجلد وقبعة",
-          "سرير بارد",
-          "نافذة مفتوحة",
-          "منشفة مبللة"
+          "سرير بارد بعيداً عن الأم في الحضانة",
+          "نافذة مفتوحة مع تيارات هواء باردة",
+          "منشفة مبللة ملفوفة حول جسم الطفل"
         ],
         correctIndex: 0,
         explanation: "Skin to skin contact with a hat prevents rapid heat loss.",
@@ -9175,15 +9175,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which daily measurements guide care of the small baby?",
         questionAr: "أي قياسات يومية توجه رعاية المولود الصغير؟",
         options: [
-          "Hair colour",
-          "Vision",
-          "Hearing only",
+          "Hair colour of the small baby at birth",
+          "Vision development of the small baby",
+          "Hearing only, tested once at discharge",
           "Daily weight and glucose"
         ],
         optionsAr: [
-          "لون الشعر",
-          "الرؤية",
-          "السمع فقط",
+          "لون الشعر للطفل الصغير عند الولادة",
+          "الرؤية وتطور إبصار الطفل الصغير",
+          "السمع فقط المفحوص مرة عند الخروج",
           "الوزن اليومي ومستوى الجلوكوز"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "المتابعة طويلة الأمد تركز على:",
         options: [
           "Growth and development",
-          "Only weight",
-          "Only feeding",
-          "Only sleep"
+          "Only weight gain measured at clinic visits",
+          "Only feeding method used by the parents",
+          "Only sleep pattern during day and night"
         ],
         optionsAr: [
           "النمو والتطور",
-          "الوزن فقط",
-          "التغذية فقط",
-          "النوم فقط"
+          "الوزن فقط المقاس عند زيارات العيادة",
+          "التغذية فقط وطريقتها المستخدمة من الوالدين",
+          "النوم فقط ونمطه أثناء النهار والليل"
         ],
         correctIndex: 0,
         explanation: "Long-term follow-up focuses on growth and development because developmental delay is a major risk.",
@@ -9215,16 +9215,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Meconium aspiration risk is higher when:",
         questionAr: "خطر استنشاق العقي أعلى عندما:",
         options: [
-          "The baby is large",
+          "The baby is large for gestational age",
           "Growth restriction was severe",
-          "Labour is short",
-          "Mother is well"
+          "Labour is short with rapid delivery",
+          "Mother is well with no complications"
         ],
         optionsAr: [
-          "الطفل كبير الحجم",
+          "الطفل كبير الحجم بالنسبة لعمر الحمل",
           "كان تقييد النمو حاداً",
-          "المخاض قصير",
-          "الأم بصحة جيدة"
+          "المخاض قصير مع ولادة سريعة جداً",
+          "الأم بصحة جيدة دون أي مضاعفات"
         ],
         correctIndex: 1,
         explanation: "Chronic hypoxia from severe growth restriction can cause the fetus to pass meconium in utero.",
@@ -9235,16 +9235,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A small baby at 6 hours is jittery with glucose 2.1. The nurse should:",
         questionAr: "مولود صغير في 6 ساعات يرتجف وغلوكوزه 2.1. على الممرضة:",
         options: [
-          "Give water",
-          "Ignore",
+          "Give water to drink instead of a milk feed now",
+          "Ignore the jitteriness and low glucose reading completely",
           "Feed and recheck, escalate if still low",
-          "Delay feeding"
+          "Delay feeding the baby until the next routine feed time"
         ],
         optionsAr: [
-          "إعطاء الماء",
-          "التجاهل",
+          "إعطاء الماء للشرب بدلاً من رضعة حليب الآن للطفل الصغير",
+          "تجاهل الرعشة وقراءة الجلوكوز المنخفضة بشكل كامل تماماً دون أي تدخل",
           "إطعام الطفل وإعادة فحص مستوى الجلوكوز، والتصعيد إذا ظل منخفضاً",
-          "تأخير التغذية"
+          "تأخير التغذية للطفل حتى موعد الرضعة الروتينية التالية"
         ],
         correctIndex: 2,
         explanation: "Hypoglycaemia requires prompt feeding followed by glucose rechecking and escalation if it remains low.",
@@ -9255,15 +9255,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A mother worries her baby is too small. Best response:",
         questionAr: "أم قلقة أن طفلها صغير جداً. أفضل رد:",
         options: [
-          "Say it does not matter",
-          "Avoid the topic",
-          "Blame her diet",
+          "Tell her that the baby size does not matter at all to anyone here",
+          "Avoid the topic and change subject when she asks",
+          "Blame her diet during pregnancy for the small size of her baby",
           "Acknowledge concern, explain monitoring and support feeding"
         ],
         optionsAr: [
-          "القول بأن الأمر لا يهم",
-          "تجنب الموضوع",
-          "لوم نظامها الغذائي",
+          "القول بأن الأمر لا يهم إطلاقاً حجم طفلها الصغير لأي شخص هنا",
+          "تجنب الموضوع وتغيير الحديث عندما تسأل عنه",
+          "لوم نظامها الغذائي أثناء الحمل لحجم الطفل",
           "الاعتراف بالقلق، وشرح آلية المتابعة ودعم التغذية"
         ],
         correctIndex: 3,
@@ -9306,16 +9306,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Kangaroo care means:",
         questionAr: "الرعاية الكنغرية تعني:",
         options: [
-          "Incubator care only",
-          "Tube feeding",
+          "Incubator care only, without parental contact",
+          "Tube feeding through a nasogastric tube",
           "Skin to skin contact with a parent",
-          "Isolation"
+          "Isolation of baby away from both parents"
         ],
         optionsAr: [
-          "العناية داخل الحاضنة فقط",
-          "التغذية أنبوبية",
+          "العناية داخل الحاضنة فقط دون تواصل والدين",
+          "التغذية أنبوبية عبر أنبوب أنفي معدي",
           "التلامس الجلد للجلد مع أحد الوالدين",
-          "العزل"
+          "العزل للطفل بعيداً عن كلا الوالدين"
         ],
         correctIndex: 2,
         explanation: "Kangaroo care fundamentally relies on continuous skin-to-skin contact between infant and parent.",
@@ -9326,15 +9326,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which baby benefits most?",
         questionAr: "أي مولود يستفيد أكثر؟",
         options: [
-          "Healthy term toddler",
-          "Older child",
-          "Mother",
+          "Healthy term toddler walking independently now",
+          "Older child attending primary school classes",
+          "Mother herself after delivery of her baby",
           "Stable preterm low birth weight infant"
         ],
         optionsAr: [
-          "طفل دارج سليم مكتمل النمو",
-          "طفل أكبر سنّاً",
-          "الأم",
+          "طفل دارج سليم مكتمل النمو يمشي مستقلاً بنفسه في المنزل",
+          "طفل أكبر سنّاً يحضر دروس المدرسة الابتدائية",
+          "الأم نفسها بعد ولادة طفلها الصغير في المستشفى",
           "الرضيع الخديج المستقر منخفض الوزن عند الولادة"
         ],
         correctIndex: 3,
@@ -9347,15 +9347,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "الرعاية الكنغرية تساعد في الحفاظ على:",
         options: [
           "Temperature and breathing",
-          "Blood glucose only",
-          "Weight only",
-          "Vision"
+          "Blood glucose level only, nothing else",
+          "Body weight only, measured daily here",
+          "Vision development of the preterm baby"
         ],
         optionsAr: [
           "درجة الحرارة والتنفس",
-          "سكر الدم فقط",
-          "الوزن فقط",
-          "الرؤية"
+          "سكر الدم فقط دون أي شيء آخر",
+          "الوزن فقط المقاس يومياً في الحضانة",
+          "الرؤية وتطور إبصار الطفل الخديج"
         ],
         correctIndex: 0,
         explanation: "Skin-to-skin contact stabilizes the infant's core temperature and respiratory patterns.",
@@ -9366,16 +9366,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which position is correct?",
         questionAr: "أي وضعية صحيحة؟",
         options: [
-          "Flat on the back",
+          "Flat on the back in a cot away from mother",
           "Upright between the breasts, head turned",
-          "Face down on a pillow",
-          "Standing"
+          "Face down on a soft pillow in the cot",
+          "Standing upright supported by nurse hands"
         ],
         optionsAr: [
-          "مسطح على الظهر",
+          "مسطح على الظهر في سرير بعيد عن الأم تماماً",
           "وضع مستقيم بين الثديين، مع إدارة الرأس للجانب",
-          "الوجه لأسفل على وسادة",
-          "واقف"
+          "الوجه لأسفل على وسادة ناعمة في سرير الطفل الصغير",
+          "واقف منتصب مدعوم بيدي الممرضة طوال الوقت"
         ],
         correctIndex: 1,
         explanation: "The baby lies upright between the breasts with the head turned to keep the airway open.",
@@ -9386,16 +9386,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which benefit is supported by evidence?",
         questionAr: "أي فائدة تدعمها الأدلة؟",
         options: [
-          "Faster hair growth",
-          "Higher birth weight",
+          "Faster hair growth on the baby scalp",
+          "Higher birth weight recorded at delivery",
           "Improved breastfeeding rates",
-          "Longer labour"
+          "Longer labour duration for the mother"
         ],
         optionsAr: [
-          "نمو أسرع للشعر",
-          "وزن ولادة أعلى",
+          "نمو أسرع للشعر على فروة رأس الطفل",
+          "وزن ولادة أعلى مسجل عند حدوث الولادة",
           "تحسن معدلات الرضاعة الطبيعية",
-          "مخاض أطول"
+          "مخاض أطول مدة للأم أثناء الولادة"
         ],
         correctIndex: 2,
         explanation: "Evidence shows that early skin-to-skin contact significantly stimulates and improves breastfeeding rates.",
@@ -9406,15 +9406,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "What should be monitored during kangaroo care?",
         questionAr: "ما يجب مراقبته أثناء الرعاية الكنغرية؟",
         options: [
-          "Hair",
-          "Nails",
-          "Length",
+          "Hair growth on the scalp of the baby",
+          "Nails on fingers and toes of baby",
+          "Length measured from head to heel",
           "Temperature, breathing and colour"
         ],
         optionsAr: [
-          "الشعر",
-          "الأظافر",
-          "الطول",
+          "الشعر ونموه على فروة رأس الطفل",
+          "الأظافر في أصابع يدي وقدمي الطفل",
+          "الطول المقاس من الرأس حتى الكعب",
           "درجة الحرارة والتنفس واللون"
         ],
         correctIndex: 3,
@@ -9427,15 +9427,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "تُدعم راحة الوالد أثناء رعاية الكنغر بـ:",
         options: [
           "Comfortable chair, privacy and breaks",
-          "Long unsupported sessions",
-          "No food or drink",
-          "No explanation"
+          "Long unsupported sessions without any breaks",
+          "No food or drink allowed during sessions",
+          "No explanation given to parents beforehand"
         ],
         optionsAr: [
           "كرسي مريح، والخصوصية، وفترات الراحة",
-          "جلسات طويلة دون دعم",
-          "بدون طعام أو شراب",
-          "بدون شرح"
+          "جلسات طويلة دون دعم أو فترات راحة",
+          "بدون طعام أو شراب أثناء الجلسات",
+          "بدون شرح مقدم للوالدين مسبقاً إطلاقاً"
         ],
         correctIndex: 0,
         explanation: "Providing a comfortable chair, privacy, and breaks enables parents to sustain kangaroo care longer.",
@@ -9466,16 +9466,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Why involve both parents?",
         questionAr: "لماذا يُشرك الوالدان كليهما؟",
         options: [
-          "To reduce staff",
-          "To save money",
+          "To reduce the number of nursing staff needed",
+          "To save money on hospital care costs daily",
           "Bonding and shared confidence",
-          "To shorten shifts"
+          "To shorten nursing shifts on the neonatal unit"
         ],
         optionsAr: [
-          "لتقليل عدد الموظفين",
-          "لتوفير المال",
+          "لتقليل عدد الموظفين التمريضيين المطلوبين",
+          "لتوفير المال في تكاليف رعاية المستشفى",
           "الترابط وتعزيز الثقة المشتركة",
-          "لتقصير نوبات العمل"
+          "لتقصير نوبات العمل التمريضية في الوحدة"
         ],
         correctIndex: 2,
         explanation: "Involving both parents promotes parental bonding and builds shared confidence in handling the baby.",
@@ -9486,15 +9486,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A preterm baby desaturates during kangaroo care. The nurse should:",
         questionAr: "خديج ينخفض إشباعه أثناء الرعاية الكنغرية. على الممرضة:",
         options: [
-          "Continue regardless",
-          "Stop all future sessions",
-          "Ignore",
+          "Continue kangaroo care regardless of the desaturation readings shown",
+          "Stop all future kangaroo care sessions permanently for this baby",
+          "Ignore the desaturation and carry on without checking the baby",
           "Reposition, support breathing and return to the incubator if needed"
         ],
         optionsAr: [
-          "المتابعة بغض النظر عن ذلك",
-          "إيقاف جميع الجلسات المستقبلية",
-          "التجاهل",
+          "المتابعة بغض النظر عن ذلك رغم قراءات انخفاض تشبع الأكسجين الظاهرة",
+          "إيقاف جميع الجلسات المستقبلية لرعاية الكنغر نهائياً لهذا الطفل",
+          "تجاهل انخفاض التشبع والمتابعة دون فحص حالة الطفل الصغير",
           "تعديل الوضعية، ودعم التنفس، والعودة إلى الحاضنة إذا لزم الأمر"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أحد الوالدين يقول إن حضن الطفل قد يؤذيه. أفضل رد:",
         options: [
           "Explain that gentle holding and skin to skin are safe and beneficial",
-          "Agree",
-          "Discourage contact",
-          "Limit visits"
+          "Agree with him that holding the baby will hurt him and should be avoided",
+          "Discourage any contact between parent and baby until discharge home",
+          "Limit visits from parents to very short times each day only"
         ],
         optionsAr: [
           "شرح أن الحمل برفق والتلامس الجلد للجلد آمن ومفيد",
-          "الموافقة",
-          "التحذير من التواصل",
-          "تقييد الزيارات"
+          "الموافقة على أن حمل الطفل سيؤذيه ويجب تجنبه تماماً دائماً",
+          "التحذير من التواصل بين الوالد والطفل حتى الخروج للمنزل",
+          "تقييد الزيارات من الوالدين لأوقات قصيرة جداً كل يوم"
         ],
         correctIndex: 0,
         explanation: "Accurate reassurance regarding safe, gentle holding and skin-to-skin benefits encourages parental involvement.",
@@ -9526,16 +9526,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which statement shows understanding?",
         questionAr: "أي عبارة تدل على الفهم؟",
         options: [
-          "It is only for comfort",
+          "It is only for comfort of parents, with no treatment benefit at all",
           "Kangaroo care is part of treatment for stable preterm babies",
-          "It delays discharge",
-          "It replaces feeding"
+          "It delays discharge home from hospital for preterm babies",
+          "It replaces feeding the baby by breast or by tube"
         ],
         optionsAr: [
-          "إنها للراحة فقط",
+          "إنها للراحة فقط للوالدين دون أي فائدة علاجية للطفل الصغير",
           "رعاية الكنغر هي جزء من علاج الأطفال الخدج المستقرين",
-          "إنها تؤخر الخروج من المستشفى",
-          "إنها تحل محل التغذية"
+          "إنها تؤخر الخروج من المستشفى للأطفال الخدج الصغار",
+          "إنها تحل محل التغذية للطفل بالثدي أو الأنبوب"
         ],
         correctIndex: 1,
         explanation: "Kangaroo care is part of treatment for stable preterm babies and improves outcomes.",
@@ -9557,15 +9557,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which criterion supports discharge readiness?",
         questionAr: "أي معيار يدعم جاهزية الخروج؟",
         options: [
-          "One feed taken",
-          "Weight loss",
-          "Apnoea yesterday",
+          "One feed taken successfully at the breast today",
+          "Weight loss continuing over recent days at home",
+          "Apnoea episodes occurring yesterday during sleep",
           "Stable temperature in an open cot"
         ],
         optionsAr: [
-          "تناول رضعة واحدة",
-          "فقدان الوزن",
-          "نوبات انقطاع التنفس البارحة",
+          "تناول رضعة واحدة ناجحة من الثدي اليوم",
+          "فقدان الوزن المستمر خلال الأيام الأخيرة",
+          "نوبات انقطاع التنفس البارحة أثناء النوم",
           "درجة حرارة مستقرة في سرير مفتوح"
         ],
         correctIndex: 3,
@@ -9580,13 +9580,13 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
           "Teach-back",
           "Giving a leaflet only",
           "Silence",
-          "Rushing"
+          "Rushing through"
         ],
         optionsAr: [
           "أسلوب الاسترجاع والتلخيص (Teach-back)",
-          "إعطاء مطوية فقط",
-          "الصمت",
-          "الاستعجال"
+          "إعطاء مطوية فقط للوالدين دون أي شرح أو مناقشة معهما إطلاقاً",
+          "الصمت التام دون طرح أي أسئلة على الوالدين حول فهمهما",
+          "الاستعجال في الشرح دون التأكد من فهم الوالدين للمعلومات"
         ],
         correctIndex: 0,
         explanation: "Teach-back confirms understanding because the parent explains it back in their own words.",
@@ -9597,16 +9597,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which sign needs urgent review?",
         questionAr: "أي علامة تحتاج مراجعة عاجلة؟",
         options: [
-          "Hiccups",
+          "Hiccups after feeding at the breast",
           "Bilious vomiting",
-          "Sneezing",
-          "Mild rash"
+          "Sneezing occasionally during the daytime",
+          "Mild rash on the cheeks and trunk"
         ],
         optionsAr: [
-          "الفواق (الحازوقة)",
+          "الفواق (الحازوقة) بعد الرضاعة من الثدي",
           "قيء صفراوي",
-          "العطس",
-          "طفح جلدي خفيف"
+          "العطس أحياناً أثناء ساعات النهار",
+          "طفح جلدي خفيف على الخدين والجذع"
         ],
         correctIndex: 1,
         explanation: "Bilious vomiting suggests obstruction and needs urgent surgical review.",
@@ -9677,16 +9677,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A safeguarding concern is:",
         questionAr: "من مسائل الحماية:",
         options: [
-          "Breastfeeding",
+          "Breastfeeding the baby on demand each day",
           "Domestic violence in the home",
-          "Vaccination",
-          "Early discharge"
+          "Vaccination given according to the schedule",
+          "Early discharge home with follow-up arranged"
         ],
         optionsAr: [
-          "الرضاعة الطبيعية",
+          "الرضاعة الطبيعية للطفل عند الطلب يومياً",
           "العنف الأسري في المنزل",
-          "التطعيم",
-          "الخروج المبكر من المستشفى"
+          "التطعيم المعطى وفق الجدول المحدد رسمياً",
+          "الخروج المبكر من المستشفى مع متابعة مرتبة"
         ],
         correctIndex: 1,
         explanation: "Domestic violence in the home represents an immediate safeguarding concern directly affecting infant safety.",
@@ -9697,16 +9697,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which appointment must be confirmed?",
         questionAr: "أي موعد يجب تأكيده؟",
         options: [
-          "Haircut",
-          "Photography",
+          "Haircut appointment for the newborn baby",
+          "Photography session for baby pictures taken in hospital",
           "Newborn screening and immunisation follow-up",
-          "Nursery tour"
+          "Nursery tour visit for the parents to see"
         ],
         optionsAr: [
-          "قص الشعر",
-          "التصوير الفوتوغرافي",
+          "قص الشعر موعد للمولود الجديد الصغير",
+          "التصوير الفوتوغرافي جلسة لصور الطفل",
           "فحص حديثي الولادة ومتابعة التطعيمات",
-          "جولة فيضان الحضانة"
+          "جولة فيضان الحضانة زيارة للوالدين لرؤيتها"
         ],
         correctIndex: 2,
         explanation: "Confirming newborn screening and immunisation follow-up prevents missing crucial early treatments.",
@@ -9717,15 +9717,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which behaviour is normal in a newborn?",
         questionAr: "أي سلوك طبيعي عند المولود؟",
         options: [
-          "No crying ever",
-          "Constant sleep",
-          "Refusing all feeds",
+          "No crying ever, day or night at home",
+          "Constant sleep without waking for feeds",
+          "Refusing all feeds offered at the breast",
           "Cluster feeding and crying"
         ],
         optionsAr: [
-          "عدم البكاء أبداً",
-          "النوم المستمر",
-          "رفض جميع الرضعات",
+          "عدم البكاء أبداً ليلاً أو نهاراً",
+          "النوم المستمر دون الاستيقاظ للرضعات",
+          "رفض جميع الرضعات المقدمة من الثدي",
           "الرضاعة العنقودية والبكاء"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أحد الوالدين لا يستطيع إظهار تغذية آمنة قبل الخروج. على الممرضة:",
         options: [
           "Provide more teaching and support, and delay discharge if needed",
-          "Discharge anyway",
-          "Ignore",
-          "Blame the parent"
+          "Discharge the baby home anyway without safe feeding demonstrated at all",
+          "Ignore the feeding difficulty and record nothing in the notes",
+          "Blame the parent for not learning feeding technique properly"
         ],
         optionsAr: [
           "تقديم المزيد من التعليم والدعم، وتأخير الخروج إذا لزم الأمر",
-          "الخروج على أي حال",
-          "التجاهل",
-          "لوم الوالدين"
+          "الخروج على أي حال دون إثبات رضاعة آمنة للطفل الصغير في المنزل",
+          "تجاهل صعوبة الرضاعة وعدم تسجيل أي شيء في الملاحظات",
+          "لوم الوالدين لعدم تعلم تقنية الرضاعة بشكل صحيح"
         ],
         correctIndex: 0,
         explanation: "Demonstrating competence prevents readmission; thus, extra teaching and delayed discharge are necessary if lacking.",
@@ -9777,16 +9777,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which statement shows safe sleep understanding?",
         questionAr: "أي عبارة تدل على فهم النوم الآمن؟",
         options: [
-          "I will use a pillow",
-          "I will cover the head",
+          "I will use a pillow under my baby head in cot",
+          "I will cover the head with a blanket for warmth",
           "I will place my baby on the back in a clear cot",
-          "I will sleep on the sofa with my baby"
+          "I will sleep on the sofa with my baby beside me all night"
         ],
         optionsAr: [
-          "سأستخدم وسادة",
-          "سأقوم بتغطية الرأس",
+          "سأستخدم وسادة تحت رأس طفلي في السرير",
+          "سأقوم بتغطية الرأس ببطانية من أجل الدفء",
           "سأضع طفلي على ظهره في سرير خالٍ من المشتتات",
-          "سأنام على الأريكة مع طفلي"
+          "سأنام على الأريكة مع طفلي بجانبي طوال الليل كله"
         ],
         correctIndex: 2,
         explanation: "Placing the baby on the back in a clear cot significantly reduces the risk of sudden infant death syndrome.",
@@ -9828,16 +9828,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A safe cot contains:",
         questionAr: "السرير الآمن يحتوي:",
         options: [
-          "Pillows",
+          "Pillows placed around the baby head in cot",
           "A firm mattress and fitted sheet",
-          "Bumpers",
-          "Soft toys"
+          "Bumpers padded around the inside of the cot",
+          "Soft toys placed beside the sleeping baby"
         ],
         optionsAr: [
-          "وسائد",
+          "وسائد موضوعة حول رأس الطفل في السرير",
           "مرتبة ثابتة وشرشف مبيت محكم",
-          "حواجز حماية مبطنة",
-          "ألعاب لينة"
+          "حواجز حماية مبطنة حول داخل سرير الطفل",
+          "ألعاب لينة موضوعة بجانب الطفل النائم"
         ],
         correctIndex: 1,
         explanation: "A firm mattress with a fitted sheet is safe, whereas soft items like pillows increase suffocation risk.",
@@ -9889,15 +9889,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "مشاركة السرير غير آمنة خاصة عندما:",
         options: [
           "Someone has taken alcohol or sedatives",
-          "The baby is breastfed",
-          "The room is warm",
-          "The baby is term"
+          "The baby is breastfed during the night feeds",
+          "The room is warm with heating turned on",
+          "The baby is term and healthy at birth"
         ],
         optionsAr: [
           "تناول شخص ما للكحولات أو المهدئات",
-          "رضاعة الطفل طبيعياً",
-          "كون الغرفة دافئة",
-          "كون الطفل مولوداً بتمام الحمل"
+          "رضاعة الطفل طبيعياً أثناء رضعات الليل",
+          "كون الغرفة دافئة مع تشغيل التدفئة",
+          "كون الطفل مولوداً بتمام الحمل وسليماً"
         ],
         correctIndex: 0,
         explanation: "Alcohol or sedatives reduce arousal, so bed sharing becomes especially unsafe.",
@@ -9908,16 +9908,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Overheating is avoided by:",
         questionAr: "يُتجنب فرط التدفئة بـ:",
         options: [
-          "Thick duvets",
+          "Thick duvets covering the baby up to chin",
           "Light bedding and uncovered head",
-          "Hats indoors always",
-          "Hot rooms"
+          "Hats worn indoors always during sleep time",
+          "Hot rooms with heating turned up high"
         ],
         optionsAr: [
-          "ألحفة سميكة",
+          "ألحفة سميكة تغطي الطفل حتى الذقن",
           "أغطية خفيفة ورأس مكشوف",
-          "ارتداء القبعات داخل المنزل دائماً",
-          "الغرف الحارة"
+          "ارتداء القبعات داخل المنزل دائماً أثناء النوم",
+          "الغرف الحارة مع تدفئة مرتفعة جداً"
         ],
         correctIndex: 1,
         explanation: "Using light bedding and leaving the head uncovered prevents infant overheating, a known risk factor.",
@@ -9948,15 +9948,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which advice is correct for a cold room?",
         questionAr: "أي نصيحة صحيحة لغرفة باردة؟",
         options: [
-          "Use a thick duvet",
-          "Cover the head",
-          "Use a hot water bottle",
+          "Use a thick heavy duvet over the baby in the cot at night",
+          "Cover the baby head with blanket to keep warm",
+          "Use a hot water bottle inside the baby cot beside him",
           "Use layers and a lightweight blanket up to the shoulders"
         ],
         optionsAr: [
-          "استخدام لحاف سميك",
-          "تغطية الرأس",
-          "استخدام زجاجة ماء ساخن",
+          "استخدام لحاف سميك ثقيل فوق الطفل في سريره أثناء الليل",
+          "تغطية الرأس ببطانية للحفاظ على دفء الطفل",
+          "استخدام زجاجة ماء ساخن داخل سرير الطفل",
           "استخدام طبقات متعددة بطانية خفيفة تصل إلى الكتفين"
         ],
         correctIndex: 3,
@@ -9988,16 +9988,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A parent says grandparents put babies on their side. Best response:",
         questionAr: "أحد الوالدين يقول إن الأجداد يضعون الرضع على الجانب. أفضل رد:",
         options: [
-          "Ignore",
+          "Ignore the comment and say nothing about safe sleep position",
           "Explain current evidence respectfully and offer to discuss with family",
-          "Blame grandparents",
-          "Say it does not matter"
+          "Blame grandparents for outdated and dangerous baby care practices they used",
+          "Say it does not matter which position the baby sleeps in"
         ],
         optionsAr: [
-          "التجاهل",
+          "التجاهل للتعليق وعدم قول أي شيء عن وضعية النوم الآمنة",
           "شرح الأدلة الحالية باحترام وعرض مناقشة الأمر مع العائلة",
-          "لوم الأجداد",
-          "القول بأن الأمر لا يهم"
+          "لوم الأجداد على ممارسات رعاية طفل قديمة وخطيرة جداً استخدموها",
+          "القول بأن الأمر لا يهم أي وضعية ينام فيها الطفل"
         ],
         correctIndex: 1,
         explanation: "Respectfully explaining current evidence-based safety guidelines helps change outdated family practices without friction.",
@@ -10008,16 +10008,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A family has one room and a cold home. The nurse should:",
         questionAr: "أسرة لديها غرفة واحدة ومنزل بارد. على الممرضة:",
         options: [
-          "Insist on separate rooms",
-          "Refuse advice",
+          "Insist on separate rooms for mother and baby at home whatever their circumstances",
+          "Refuse to give any advice about safer sleep arrangements for the family",
           "Discuss practical safer options such as a cot beside the bed",
-          "Ignore"
+          "Ignore the cold home and overcrowding completely without discussion"
         ],
         optionsAr: [
-          "الإصرار على غرف منفصلة",
-          "رفض تقديم المشورة",
+          "الإصرار على غرف منفصلة للأم والطفل في المنزل مهما كانت ظروفهما المعيشية",
+          "رفض تقديم المشورة حول ترتيبات نوم أكثر أماناً للعائلة الصغيرة",
           "مناقشة خيارات عملية وأكثر أماناً مثل وضع سرير الأطفال بجانب السرير",
-          "التجاهل"
+          "التجاهل للمنزل البارد والازدحام بشكل كامل دون أي مناقشة"
         ],
         correctIndex: 2,
         explanation: "Discussing practical options like a bedside cot provides a safer alternative tailored to constrained living spaces.",
@@ -10028,15 +10028,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which parent statement about the cot and sleep is correct?",
         questionAr: "أي عبارة للوالد عن السرير والنوم صحيحة؟",
         options: [
-          "I will use a pillow for comfort",
-          "I will let my baby sleep on the sofa",
-          "I will cover the head",
+          "I will use a pillow for comfort under my baby head in the cot",
+          "I will let my baby sleep on the sofa beside me at night",
+          "I will cover the head with a blanket to keep baby warm",
           "I will keep the cot clear and put my baby on the back"
         ],
         optionsAr: [
-          "سأستخدم وسادة من أجل الراحة",
-          "سأترك طفلي ينام على الأريكة",
-          "سأقوم بتغطية الرأس",
+          "سأستخدم وسادة من أجل الراحة تحت رأس طفلي في السرير",
+          "سأترك طفلي ينام على الأريكة بجانبي أثناء الليل",
+          "سأقوم بتغطية الرأس ببطانية للحفاظ على دفء الطفل",
           "سأبقي سرير الأطفال خالياً وأضع طفلي على ظهره"
         ],
         correctIndex: 3,
@@ -10139,16 +10139,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman bleeds 900 mL after delivery. Which action comes first?",
         questionAr: "امرأة تنزف 900 مل بعد الولادة. أي إجراء أولاً؟",
         options: [
-          "Wait for the next shift",
+          "Wait for the next nursing shift to take over care",
           "Call for help and massage the uterus",
-          "Give oral iron",
-          "Send her to the ward"
+          "Give oral iron tablets and observe her closely",
+          "Send her to the postnatal ward without treatment"
         ],
         optionsAr: [
-          "انتظار المناوبة التالية",
+          "انتظار المناوبة التالية لتولي رعاية المريضة",
           "طلب المساعدة وتدليك الرحم",
-          "إعطاء حديد فموي",
-          "إرسالها إلى الجناح"
+          "إعطاء حديد فموي وملاحظتها عن قرب شديد",
+          "إرسالها إلى الجناح دون أي علاج للنزيف"
         ],
         correctIndex: 1,
         explanation: "Help and uterine massage start the response to atonic haemorrhage.",
@@ -10179,15 +10179,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "The baby of a mother with severe pre-eclampsia is born preterm. The baby should be:",
         questionAr: "مولود أمها لديها ما قبل تسمم حمل شديد وُلد مبتسراً. يجب أن يكون المولود:",
         options: [
-          "Given oral water only",
-          "Left unwrapped to cool",
-          "Fed solid food",
+          "Given oral water only instead of milk feeds in the first hours after birth",
+          "Left unwrapped in a cold cot to cool down slowly without any monitoring",
+          "Fed solid food from a spoon in the first hours of life after delivery",
           "Kept warm, monitored for respiratory distress and hypoglycaemia"
         ],
         optionsAr: [
-          "إعطاء ماء فموي فقط",
-          "تركه مكشوفاً ليبرد",
-          "إطعامه طعاماً صلباً",
+          "إعطاء ماء فموي فقط بدلاً من رضعات الحليب في الساعات الأولى بعد الولادة",
+          "تركه مكشوفاً ليبرد في سرير بارد ببطء شديد دون أي مراقبة لحالته",
+          "إطعامه طعاماً صلباً بالملعقة في الساعات الأولى من الحياة بعد الولادة",
           "الحفاظ على دفئه، ومراقبة الضائقة التنفسية ونقص سكر الدم"
         ],
         correctIndex: 3,
@@ -10200,15 +10200,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أم تسأل لماذا يُقاس ضغطها بعد الولادة. أفضل رد:",
         options: [
           "Pre-eclampsia can worsen or appear in the first days after birth",
-          "It is only routine paperwork",
-          "Her pressure cannot change now",
-          "It checks the baby's pressure"
+          "It is only routine paperwork with no clinical purpose at all for her care",
+          "Her blood pressure cannot change now that her baby has been born safely",
+          "It checks the baby blood pressure through the mother arm during feeding"
         ],
         optionsAr: [
           "يمكن أن يتفاقم تسمم الحمل أو يظهر في الأيام الأولى بعد الولادة",
-          "أنه مجرد عمل روتيني ورقي",
-          "لا يمكن لضغطها أن يتغير الآن",
-          "إنه يتحقق من ضغط الطفل"
+          "أنه مجرد عمل روتيني ورقي دون أي غرض سريري إطلاقاً لرعايتها الصحية",
+          "لا يمكن لضغطها أن يتغير الآن بعد ولادة طفلها بأمان وسلامة",
+          "إنه يتحقق من ضغط الطفل عبر ذراع الأم نفسها أثناء الرضاعة"
         ],
         correctIndex: 0,
         explanation: "Postpartum pre-eclampsia is a real risk, so monitoring continues.",
@@ -10219,16 +10219,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which finding in a 35-week baby most needs urgent review?",
         questionAr: "أي نتيجة عند مولود في الأسبوع 35 تحتاج مراجعة عاجلة؟",
         options: [
-          "A wet nappy",
+          "A wet nappy changed after a good breastfeed today",
           "Temperature 36.2 with poor feeding and lethargy",
-          "Hiccups after feeds",
-          "A startle reflex"
+          "Hiccups after feeds at the breast each time",
+          "A startle reflex when a loud noise occurs nearby"
         ],
         optionsAr: [
-          "حفاضة مبللة",
+          "حفاضة مبللة تم تغييرها بعد رضعة جيدة اليوم",
           "درجة الحرارة 36.2 مع ضعف الرضاعة والخمول",
-          "الفواق (الزغطة) بعد الرضعات",
-          "منعكس الجففل"
+          "الفواق (الزغطة) بعد الرضعات من الثدي كل مرة",
+          "منعكس الجففل عند حدوث صوت عالٍ بالقرب منه"
         ],
         correctIndex: 1,
         explanation: "Hypothermia with poor feeding and lethargy suggests sepsis or another serious problem.",
@@ -10239,16 +10239,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "During a complicated delivery the fetal heart rate drops while the mother is hypotensive. Best action:",
         questionAr: "أثناء ولادة معقدة يهبط نبض الجنين بينما الأم منخفضة الضغط. أفضل إجراء:",
         options: [
-          "Ignore the fetal trace",
-          "Deliver by any means at once without treating the mother",
+          "Ignore the fetal heart trace completely and do nothing for mother or baby at all",
+          "Deliver by any means at once without treating the mother hypotension first at all",
           "Correct maternal blood pressure and position, then reassess the fetal heart rate",
-          "Give the mother oral fluids"
+          "Give the mother oral fluids to drink and wait for spontaneous improvement"
         ],
         optionsAr: [
-          "تجاهل التخطيط الجنيني",
-          "التوليد بأي وسيلة فوراً دون علاج الأم",
+          "تجاهل التخطيط الجنيني تماماً وعدم فعل أي شيء للأم أو الطفل إطلاقاً",
+          "التوليد بأي وسيلة فوراً دون علاج الأم من انخفاض ضغط الدم أولاً إطلاقاً",
           "تصحيح ضغط الدم الأمومي ووضعيتها، ثم إعادة تقييم معدل ضربات قلب الجنين",
-          "إعطاء الأم سوائل فموية"
+          "إعطاء الأم سوائل فموية للشرب والانتظار حتى يحدث تحسن تلقائي"
         ],
         correctIndex: 2,
         explanation: "Fetal oxygenation depends on maternal circulation, so treat her first and reassess.",
@@ -10259,15 +10259,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with a retained placenta is bleeding. Which combination is safest?",
         questionAr: "امرأة لديها مشيمة محتبسة وتنزف. أي توليفة أسلم؟",
         options: [
-          "Pull the cord hard",
-          "Give oxytocin and send her home",
-          "Wait 6 hours before acting",
+          "Pull the umbilical cord hard to drag the retained placenta out by force today",
+          "Give oxytocin and send her home without removing the retained placenta",
+          "Wait 6 hours before acting, whatever the amount of bleeding she has",
           "Escalate for manual removal with analgesia, IV access and blood available"
         ],
         optionsAr: [
-          "سحب الحبل السري بقوة",
-          "إعطاء الأوكسيتوسين وإرسالها إلى المنزل",
-          "انتظار 6 ساعات قبل التصرف",
+          "سحب الحبل السري بقوة لجر المشيمة المحتجزة إلى الخارج بالقوة",
+          "إعطاء الأوكسيتوسين وإرسالها إلى المنزل دون إزالة المشيمة المحتجزة",
+          "انتظار 6 ساعات قبل التصرف مهما كانت كمية النزيف لديها",
           "التصعيد للإزالة اليدوية مع المسكنات، وتوفير الوريد والدم"
         ],
         correctIndex: 3,
@@ -10280,15 +10280,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "أم تعرضت لنزف تقول إنها فشلت. أفضل رد:",
         options: [
           "Listen, explain what happened simply and reassure her that care was appropriate",
-          "Tell her not to think about it",
-          "Change the subject to feeding",
-          "Say haemorrhage is her fault"
+          "Tell her not to think about it and to forget the whole experience completely now",
+          "Change the subject to feeding her baby whenever she mentions the haemorrhage",
+          "Say the haemorrhage was her fault because of something she did wrong herself"
         ],
         optionsAr: [
           "الاستماع، وشرح ما حدث ببساطة وطمأنتها بأن الرعاية كانت مناسبة",
-          "إخبارها ألا تفكر في الأمر",
-          "تغيير الموضوع إلى الرضاعة",
-          "القول بأن النزيف خطؤها"
+          "إخبارها ألا تفكر في الأمر وأن تنسى التجربة بأكملها تماماً الآن",
+          "تغيير الموضوع إلى الرضاعة كلما ذكرت حدوث النزيف لها أثناء الحديث",
+          "القول بأن النزيف خطؤها بسبب شيء فعلته بشكل خاطئ بنفسها"
         ],
         correctIndex: 0,
         explanation: "A short, honest debrief supports emotional recovery and trust.",
@@ -10310,16 +10310,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which assessment is essential at every antenatal visit?",
         questionAr: "أي تقييم أساسي في كل زيارة قبل الولادة؟",
         options: [
-          "Chest X-ray",
-          "Bone density scan",
+          "Chest X-ray image of lungs and heart together",
+          "Bone density scan of hips and spine together",
           "Blood pressure and urine protein",
-          "Vision test only"
+          "Vision test only, checked at booking visit"
         ],
         optionsAr: [
-          "تصوير الصدر بالأشعة السينية",
-          "فحص كثافة العظام",
+          "تصوير الصدر بالأشعة السينية للرئتين والقلب",
+          "فحص كثافة العظام للوركين والعمود الفقري",
           "ضغط الدم وبروتين البول",
-          "فحص النظر فقط"
+          "فحص النظر فقط المفحوص عند زيارة الحجز"
         ],
         correctIndex: 2,
         explanation: "Blood pressure and urine protein screen for pre-eclampsia at every visit.",
@@ -10370,16 +10370,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "In labour, which observation detects fetal compromise?",
         questionAr: "أثناء الولادة أي ملاحظة تكشف تأثر الجنين؟",
         options: [
-          "Maternal hair loss",
+          "Maternal hair loss during pregnancy months",
           "Fetal heart rate pattern",
-          "Fundal height",
-          "Nipple colour"
+          "Fundal height measured with tape measure",
+          "Nipple colour change in pregnancy time"
         ],
         optionsAr: [
-          "تساقط شعر الأم",
+          "تساقط شعر الأم أثناء أشهر الحمل",
           "نمط معدل ضربات قلب الجنين",
-          "ارتفاع قاع الرحم",
-          "لون الحلمة"
+          "ارتفاع قاع الرحم المقاس بشريط القياس",
+          "لون الحلمة وتغيره أثناء فترة الحمل"
         ],
         correctIndex: 1,
         explanation: "The fetal heart rate pattern is the main intrapartum window on fetal wellbeing.",
@@ -10390,16 +10390,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman with a headache and blood pressure 170/110 after birth needs:",
         questionAr: "امرأة لديها صداع وضغط 170/110 بعد الولادة تحتاج:",
         options: [
-          "Rest and review tomorrow",
-          "Oral iron",
+          "Rest at home and review tomorrow morning in clinic as a routine appointment",
+          "Oral iron tablets given for presumed anaemia symptoms without assessment",
           "Urgent antihypertensive treatment and magnesium sulfate assessment",
-          "Discharge home"
+          "Discharge home from hospital without any treatment or follow-up today"
         ],
         optionsAr: [
-          "الراحة والمراجعة غداً",
-          "حديد فموي",
+          "الراحة والمراجعة غداً صباحاً في العيادة كموعد روتيني عادي",
+          "حديد فموي معطى لأعراض فقر دم مفترضة لديها دون تقييم",
           "علاج طارئ خافض للضغط وتقييم كبريتات المغنيسيوم",
-          "الخروج إلى المنزل"
+          "الخروج إلى المنزل دون أي علاج أو متابعة اليوم إطلاقاً"
         ],
         correctIndex: 2,
         explanation: "A hypertensive crisis after birth can progress to eclampsia within hours.",
@@ -10410,15 +10410,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which handover detail best prevents harm?",
         questionAr: "أي تفصيل في التسليم يمنع الضرر أكثر؟",
         options: [
-          "The number of visitors",
-          "The room number only",
-          "The baby's clothing",
+          "The number of visitors she had during the day",
+          "The room number only, with no clinical details",
+          "The baby clothing colour and size worn today",
           "The specific observation to escalate"
         ],
         optionsAr: [
-          "عدد الزوار",
-          "رقم الغرفة فقط",
-          "ملابس الطفل",
+          "عدد الزوار الذين زاروها أثناء اليوم",
+          "رقم الغرفة فقط دون أي تفاصيل سريرية",
+          "ملابس الطفل لونها ومقاسها الملبوس اليوم",
           "الملاحظة المحددة الواجب تصعيدها"
         ],
         correctIndex: 3,
@@ -10431,15 +10431,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "إفرازات الأم تصبح غزيرة وحمراء فاتحة في اليوم الثامن. على الممرضة:",
         options: [
           "Assess for haemorrhage and retained products, and escalate",
-          "Reassure and document only",
-          "Advise more walking",
-          "Give a laxative"
+          "Reassure her and document only, without any assessment or escalation",
+          "Advise more walking around to help the lochia drain away",
+          "Give a laxative medicine to treat presumed constipation first"
         ],
         optionsAr: [
           "التقييم للبحث عن نزيف ومواد محتجزة، والتصعيد",
-          "الطمأنة والتوثيق فقط",
-          "النصح بالمزيد من المشي",
-          "إعطاء ملين"
+          "الطمأنة والتوثيق فقط دون أي تقييم أو تصعيد للحالة",
+          "النصح بالمزيد من المشي للمساعدة في تصريف الهلابة",
+          "إعطاء ملين لعلاج إمساك مفترض أولاً قبل التقييم"
         ],
         correctIndex: 0,
         explanation: "Heavy bright bleeding after the first week is abnormal and needs review.",
@@ -10450,16 +10450,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which action shows safe newborn thermoregulation care?",
         questionAr: "أي إجراء يدل على رعاية آمنة لحرارة المولود؟",
         options: [
-          "Bath immediately after birth",
+          "Bath the baby immediately after birth in warm water in a cold room",
           "Dry, cover the head and use skin-to-skin or a warm cot",
-          "Leave unwrapped for observation",
-          "Use a cold compress"
+          "Leave the baby unwrapped for observation in a cold room near window",
+          "Use a cold compress on the baby skin to cool him down quickly"
         ],
         optionsAr: [
-          "الاستحمام فوراً بعد الولادة",
+          "الاستحمام فوراً بعد الولادة في ماء دافئ للطفل في غرفة باردة الحرارة",
           "التجفيف، وتغطية الرأس، واستخدام التلامس الجلد للجلد أو سرير دافئ",
-          "الترك مكشوفاً للمراقبة",
-          "استخدام كمادة باردة"
+          "الترك مكشوفاً للمراقبة في غرفة باردة الحرارة قرب النافذة",
+          "استخدام كمادة باردة على جلد الطفل لتبريده بسرعة كبيرة"
         ],
         correctIndex: 1,
         explanation: "Drying, head covering and warmth prevent cold stress.",
@@ -10470,16 +10470,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A question asks what the nurse does first when a baby is not breathing at birth. The answer is:",
         questionAr: "سؤال يسأل عما تفعله الممرضة أولاً عند مولود لا يتنفس عند الولادة. الجواب:",
         options: [
-          "Weigh the baby",
-          "Give an oral feed",
+          "Weigh the baby on the scales before starting any resuscitation steps at all today now",
+          "Give an oral feed of milk to stimulate the baby to breathe by himself now",
           "Start the newborn resuscitation algorithm with warmth, drying and airway positioning",
-          "Call the parents first"
+          "Call the parents first to come and see the baby before starting resuscitation"
         ],
         optionsAr: [
-          "وزن الطفل",
-          "إعطاء رضاعة فموية",
+          "وزن الطفل على الميزان قبل بدء أي خطوات إنعاش على الإطلاق اليوم تماماً",
+          "إعطاء رضاعة فموية من الحليب لتحفيز الطفل على التنفس بنفسه الآن",
           "بدء خوارزمية إنعاش الوليد بالدفء، والتجفيف، وتعديل وضعية مجرى الهواء",
-          "الاتصال بالوالدين أولاً"
+          "الاتصال بالوالدين أولاً للحضور ورؤية الطفل قبل بدء الإنعاش"
         ],
         correctIndex: 2,
         explanation: "Newborn resuscitation begins with warmth, drying, stimulation and airway positioning.",
@@ -10490,15 +10490,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "A woman at 39 weeks has a fever of 38.6, pulse 118 and fetal heart rate 175. Best action:",
         questionAr: "امرأة في الأسبوع 39 لديها حرارة 38.6 ونبض 118 ونبض جنين 175. أفضل إجراء:",
         options: [
-          "Give paracetamol and wait",
-          "Send home",
-          "Stop monitoring to let her rest",
+          "Give paracetamol for the fever and wait several hours without any monitoring or escalation at all today",
+          "Send her home to rest in bed and return only if she feels much worse tomorrow morning",
+          "Stop fetal monitoring completely to let her rest undisturbed in a quiet dark room alone",
           "Treat as possible chorioamnionitis: cultures, antibiotics, fluids and fetal monitoring with escalation"
         ],
         optionsAr: [
-          "إعطاء باراسيتامول والانتظار",
-          "الإرسال إلى المنزل",
-          "إيقاف المراقبة لتركها ترتاح",
+          "إعطاء باراسيتامول والانتظار عدة ساعات دون مراقبة أو تصعيد للحالة إطلاقاً على الإطلاق اليوم كاملاً دون متابعة",
+          "الإرسال إلى المنزل للراحة في الفراش والعودة فقط إذا شعرت بسوء أكبر غداً صباحاً",
+          "إيقاف المراقبة لتركها ترتاح دون إزعاج في غرفة هادئة مظلمة وحدها تماماً دون أي متابعة",
           "التعامل معها كاحتمال التهاب المشيماء والسلوس: مزارع، مضادات حيوية، سوائل ومراقبة الجنين مع التصعيد"
         ],
         correctIndex: 3,
@@ -10511,15 +10511,15 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         questionAr: "طالب يسأل لماذا تُبلّغ الأخطاء الوشيكة. أفضل رد:",
         options: [
           "They reveal system gaps before a patient is harmed",
-          "They are only for legal records",
-          "They punish individuals",
-          "They replace incident reviews"
+          "They are only for legal records kept by hospital management",
+          "They punish individuals who made mistakes during clinical care",
+          "They replace incident reviews and learning from adverse events"
         ],
         optionsAr: [
           "إنها تكشف الثغرات النظامية قبل أن يتعرض المريض للضرر",
-          "هي فقط للسجلات القانونية",
-          "إنها تعاقب الأفراد",
-          "إنها تحل محل مراجعات الحوادث"
+          "هي فقط للسجلات القانونية التي تحتفظ بها إدارة المستشفى",
+          "إنها تعاقب الأفراد الذين ارتكبوا أخطاء أثناء الرعاية",
+          "إنها تحل محل مراجعات الحوادث والتعلم من الأحداث"
         ],
         correctIndex: 0,
         explanation: "Near-miss reporting finds the gap that the next patient would fall into.",
@@ -10530,16 +10530,16 @@ export const LEVEL_10_QUIZZES: QuizSet[] = [
         question: "Which statement best summarises maternal and newborn safety?",
         questionAr: "أي عبارة تلخص سلامة الأم والمولود؟",
         options: [
-          "Treat the baby first in every situation",
+          "Treat the baby first in every situation, whatever the mother condition may be at the time",
           "Assess both, treat the mother's physiology first, escalate early and communicate clearly",
-          "Wait for the doctor before any assessment",
-          "Document after the shift ends"
+          "Wait for the doctor to arrive before doing any assessment of mother or baby at all",
+          "Document everything only after the nursing shift ends and handover is complete"
         ],
         optionsAr: [
-          "معالجة الطفل أولاً في كل موقف",
+          "معالجة الطفل أولاً في كل موقف مهما كانت حالة الأم في ذلك الوقت الحرج جداً للغاية",
           "تقييم كتلتهما، معالجة فسيولوجيا الأم أولاً، التصعيد المبكر والتواصل بوضوح",
-          "انتظار الطبيب قبل أي تقييم",
-          "التوثيق بعد انتهاء المناوبة"
+          "انتظار الطبيب قبل أي تقييم للأم أو الطفل على الإطلاق تماماً",
+          "التوثيق بعد انتهاء المناوبة واكتمال تسليم الرعاية للطاقم التالي"
         ],
         correctIndex: 1,
         explanation: "Two patients, one physiology, and clear escalation tie the whole level together.",

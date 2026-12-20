@@ -39,16 +39,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "At what age does a social smile usually appear?",
         questionAr: "في أي عمر تظهر الابتسامة الاجتماعية عادة؟",
         options: [
-          "At birth",
-          "6 months",
+          "At birth, immediately",
+          "About 6 months old",
           "About 2 months",
-          "12 months"
+          "About 12 months old"
         ],
         optionsAr: [
-          "عند الولادة",
-          "6 أشهر",
+          "عند الولادة مباشرة",
+          "حوالي 6 أشهر من العمر",
           "حوالي شهرين",
-          "12 شهراً"
+          "حوالي 12 شهراً من العمر"
         ],
         correctIndex: 2,
         explanation: "A responsive social smile is expected by six to eight weeks, reflecting visual tracking and caregiver attachment.",
@@ -99,16 +99,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Head circumference increases most rapidly during:",
         questionAr: "يزداد محيط الرأس أسرع ما يكون خلال:",
         options: [
-          "The second year",
+          "During the second year",
           "The first 3 months",
-          "School age",
-          "Puberty"
+          "At school age years",
+          "During puberty growth"
         ],
         optionsAr: [
-          "السنة الثانية",
+          "خلال السنة الثانية من العمر",
           "الأشهر الثلاثة الأولى",
-          "سن المدرسة",
-          "البلوغ"
+          "في سن المدرسة الابتدائية",
+          "أثناء نمو مرحلة البلوغ"
         ],
         correctIndex: 1,
         explanation: "Head growth is fastest in early infancy due to rapid brain development in the first three months.",
@@ -119,16 +119,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding is a red flag at 9 months?",
         questionAr: "أي موجودة علامة حمراء في الشهر التاسع؟",
         options: [
-          "Babbling",
-          "Stranger anxiety",
+          "Babbling with consonant sounds",
+          "Stranger anxiety with unfamiliar people",
           "Unable to sit without support",
-          "Pincer grasp emerging"
+          "Pincer grasp emerging between fingers"
         ],
         optionsAr: [
-          "الغمغمة",
-          "قلق الغرباء",
+          "الغمغمة بأصوات الحروف الساكنة",
+          "قلق الغرباء من الأشخاص غير المألوفين",
           "غير قادر على الجلوس بلا سند",
-          "ظهور قبضة الكماشة"
+          "ظهور قبضة الكماشة بين الأصابع"
         ],
         correctIndex: 2,
         explanation: "Inability to sit unsupported by nine to ten months needs assessment as it indicates potential motor delay.",
@@ -179,16 +179,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is the nurse's best action when a parent reports a 15 month old with no words and no babbling?",
         questionAr: "ما أفضل تصرف للممرضة عندما تذكر الأم طفلاً عمره 15 شهراً بلا كلمات ولا غمغمة؟",
         options: [
-          "Reassure that boys talk late",
+          "Reassure parents that boys always talk late and need no assessment",
           "Arrange developmental assessment and hearing test",
-          "Advise waiting until school",
-          "Start speech exercises only"
+          "Advise waiting until school age before assessing speech development",
+          "Start speech exercises only, without hearing or developmental checks"
         ],
         optionsAr: [
-          "طمأنة بأن الأولاد يتأخرون في الكلام",
+          "طمأنة بأن الأولاد يتأخرون في الكلام دائماً",
           "ترتيب تقييم تطوري واختبار سمع",
-          "نصح بالانتظار حتى المدرسة",
-          "بدء تمارين النطق فقط"
+          "نصح بالانتظار حتى المدرسة قبل تقييم تطور الكلام",
+          "بدء تمارين النطق فقط دون فحص السمع أو التطور"
         ],
         correctIndex: 1,
         explanation: "Absent babbling and words at 15 months needs hearing and developmental review to rule out sensory loss.",
@@ -199,16 +199,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 10 month old who sat at 7 months now cannot sit and no longer reaches for toys. This suggests:",
         questionAr: "طفل عمره 10 أشهر جلس في السابع والآن لا يجلس ولا يمد يده للألعاب. هذا يشير إلى:",
         options: [
-          "Normal variation",
-          "Tiredness only",
+          "Normal variation in development between individual babies",
+          "Tiredness only, after a busy day of playing",
           "Developmental regression needing urgent review",
-          "Teething"
+          "Teething discomfort causing temporary unsettled behaviour"
         ],
         optionsAr: [
-          "تباين طبيعي",
-          "تعب فقط",
+          "تباين طبيعي في التطور بين الأطفال الأفراد",
+          "تعب فقط بعد يوم مزدحم من اللعب",
           "تراجع تطوري يتطلب مراجعة عاجلة",
-          "تسنين"
+          "تسنين يسبب انزعاجاً مؤقتاً وسلوكاً مضطرباً"
         ],
         correctIndex: 2,
         explanation: "Loss of previously gained skills is a serious red flag requiring urgent neurological evaluation.",
@@ -240,15 +240,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي نصيحة تدعم تطور اللغة في الشهر السادس أكثر؟",
         options: [
           "Talk, sing and read face to face every day",
-          "Television in the background",
-          "Silence during feeds",
-          "Only recorded sounds"
+          "Television playing in the background all day long",
+          "Silence during feeds with no talking to baby",
+          "Only recorded sounds played from a device"
         ],
         optionsAr: [
           "التحدث والغناء والقراءة وجهاً لوجه كل يوم",
-          "تلفزيون في الخلفية",
-          "صمت أثناء الرضاعة",
-          "أصوات مسجلة فقط"
+          "تلفزيون في الخلفية طوال اليوم بأكمله",
+          "صمت أثناء الرضاعة دون التحدث للطفل",
+          "أصوات مسجلة فقط مشغلة من جهاز إلكتروني طوال اليوم"
         ],
         correctIndex: 0,
         explanation: "Responsive face to face interaction builds language skills far better than passive recorded sounds.",
@@ -350,16 +350,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is the best first response to a tantrum in a shop?",
         questionAr: "ما أفضل استجابة أولى لنوبة غضب في متجر؟",
         options: [
-          "Shout back",
-          "Buy the toy to stop it",
+          "Shout back at the child loudly in the shop to stop the tantrum",
+          "Buy the toy immediately to stop the tantrum and crying quickly",
           "Stay calm, keep the child safe and wait it out",
-          "Leave the child alone in the shop"
+          "Leave the child alone in the shop and walk away from him"
         ],
         optionsAr: [
-          "الصراخ بالمثل",
-          "شراء اللعبة لإيقافه",
+          "الصراخ بالمثل على الطفل بصوت عالٍ في المتجر لإيقاف نوبة الغضب",
+          "شراء اللعبة لإيقافه فوراً ووقف البكاء بسرعة كبيرة",
           "البقاء هادئة، الحفاظ على سلامة الطفل والانتظار حتى ينتهي",
-          "ترك الطفل وحده في المتجر"
+          "ترك الطفل وحده في المتجر والمغادرة بعيداً عنه"
         ],
         correctIndex: 2,
         explanation: "Calm consistent response avoids rewarding the behaviour, helping the toddler learn emotional control.",
@@ -370,15 +370,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Toilet training readiness is best judged by:",
         questionAr: "تُقدَّر جاهزية التدريب على الحمام بأفضل شكل بـ:",
         options: [
-          "Age of exactly 18 months",
-          "Parent's work schedule",
-          "Ability to read",
+          "Age of exactly 18 months, whatever the child signs",
+          "Parent work schedule and convenience for the family",
+          "Ability to read simple words in a picture book",
           "Dry for two hours and interest in the toilet"
         ],
         optionsAr: [
-          "عمر 18 شهراً بالضبط",
-          "جدول عمل الأم",
-          "القدرة على القراءة",
+          "عمر 18 شهراً بالضبط مهما كانت علامات الطفل الظاهرة",
+          "جدول عمل الأم وراحة العائلة في التدريب",
+          "القدرة على القراءة لكلمات بسيطة في كتاب",
           "جاف لساعة ونصف أو ساعتين والاهتمام بالحمام"
         ],
         correctIndex: 3,
@@ -450,15 +450,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 2 year old is dry by day but wets at night. The nurse should explain that:",
         questionAr: "طفل عمره سنتان جاف نهاراً ويبلل ليلاً. تشرح الممرضة أن:",
         options: [
-          "This is abnormal and needs surgery",
-          "He should be woken hourly",
-          "Fluids must be stopped after noon",
+          "This is abnormal and needs surgery to correct the bladder problem",
+          "He should be woken hourly throughout the night for toilet",
+          "Fluids must be stopped completely after noon every day",
           "Night control often comes later, up to 3 to 4 years"
         ],
         optionsAr: [
-          "هذا غير طبيعي ويحتاج جراحة",
-          "يجب إيقاظه كل ساعة",
-          "يجب إيقاف السوائل بعد الظهر",
+          "هذا غير طبيعي ويحتاج جراحة لتصحيح مشكلة المثانة",
+          "يجب إيقاظه كل ساعة طوال الليل للحمام",
+          "يجب إيقاف السوائل بعد الظهر تماماً كل يوم",
           "التحكم الليلي غالباً يتأخر حتى 3 إلى 4 سنوات"
         ],
         correctIndex: 3,
@@ -471,15 +471,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "تسأل أم عن طفل عمره 20 شهراً لا يركض بعد. أفضل جواب:",
         options: [
           "Running usually appears between 18 and 24 months, so review at the next visit",
-          "He needs immediate brain imaging",
-          "This means cerebral palsy",
-          "Ignore all movement concerns"
+          "He needs immediate brain imaging today to look for a serious neurological cause of delay",
+          "This definitely means cerebral palsy and a lifelong disability for the child ahead",
+          "Ignore all movement concerns completely and never review his development again at all"
         ],
         optionsAr: [
           "الركض يظهر عادة بين 18 و24 شهراً، لذا تتم المراجعة في الزيارة القادمة",
-          "يحتاج تصوير دماغ فوري",
-          "هذا يعني شلل دماغي",
-          "تجاهل كل مخاوف الحركة"
+          "يحتاج تصوير دماغ فوري اليوم للبحث عن سبب عصبي خطير جداً للتأخر في النمو",
+          "هذا يعني شلل دماغي بالتأكيد وإعاقة مدى الحياة للطفل مستقبلاً",
+          "تجاهل كل مخاوف الحركة تماماً وعدم مراجعة تطوره مجدداً إطلاقاً"
         ],
         correctIndex: 0,
         explanation: "Running is expected around eighteen to twenty four months, so a 20 month old is still on track.",
@@ -490,16 +490,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which anticipatory guidance matters most at 18 months?",
         questionAr: "أي توجيه مسبق أهم في 18 شهراً؟",
         options: [
-          "Driving lessons",
+          "Driving lessons for road safety awareness in toddlers",
           "Childproofing for poisons, stairs and drowning",
-          "School readiness",
-          "Sports registration"
+          "School readiness testing for formal education entry",
+          "Sports registration for organised team activities"
         ],
         optionsAr: [
-          "دروس قيادة",
+          "دروس قيادة للوعي بسلامة الطريق للأطفال",
           "حماية الطفل من السموم، السلالم والغرق",
-          "الاستعداد للمدرسة",
-          "تسجيل رياضي"
+          "الاستعداد للمدرسة واختبار الدخول للتعليم",
+          "تسجيل رياضي لأنشطة فريق منظمة للأطفال"
         ],
         correctIndex: 1,
         explanation: "Mobility without danger awareness makes injury prevention and home safety the primary nursing focus.",
@@ -601,15 +601,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which play pattern is typical at four years?",
         questionAr: "أي نمط لعب نمطي في الرابعة؟",
         options: [
-          "Solitary play only",
-          "Onlooker play only",
-          "Competitive team sport",
+          "Solitary play only, beside other children quietly",
+          "Onlooker play only, watching others play games",
+          "Competitive team sport with formal league rules",
           "Cooperative play with roles and rules"
         ],
         optionsAr: [
-          "اللعب الانفرادي فقط",
-          "اللعب المراقب فقط",
-          "رياضة فريق تنافسية",
+          "اللعب الانفرادي فقط بجانب أطفال آخرين",
+          "اللعب المراقب فقط مشاهدة الآخرين يلعبون",
+          "رياضة فريق تنافسية بقواعد دوري رسمية",
           "اللعب التعاوني بالأدوار والقواعد"
         ],
         correctIndex: 3,
@@ -661,16 +661,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A typical vocabulary at five years is:",
         questionAr: "الحصيلة اللغوية النمطية في خمس سنوات:",
         options: [
-          "50 words",
-          "200 words",
+          "About 50 words in total vocabulary",
+          "About 200 words in total vocabulary",
           "About 2000 words or more",
-          "10 000 words"
+          "About 10 000 words in total vocabulary"
         ],
         optionsAr: [
-          "50 كلمة",
-          "200 كلمة",
+          "حوالي 50 كلمة في المفردات الكلية",
+          "حوالي 200 كلمة في المفردات الكلية",
           "حوالي 2000 كلمة أو أكثر",
-          "10000 كلمة"
+          "حوالي 10000 كلمة في المفردات الكلية"
         ],
         correctIndex: 2,
         explanation: "Language explodes during early childhood, and a typical five-year-old commands a rich expressive vocabulary of roughly 2000 words or more.",
@@ -741,16 +741,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding at the five year check needs referral?",
         questionAr: "أي موجودة في فحص الخامسة تستدعي الإحالة؟",
         options: [
-          "Asks many questions",
-          "Hopping on one foot",
+          "Asks many questions about everything around him",
+          "Hopping on one foot across the room floor",
           "Cannot be understood by strangers",
-          "Drawing a person"
+          "Drawing a person with head, body and limbs"
         ],
         optionsAr: [
-          "يسأل أسئلة كثيرة",
-          "القفز على قدم واحدة",
+          "يسأل أسئلة كثيرة عن كل شيء حوله",
+          "القفز على قدم واحدة عبر أرضية الغرفة",
           "لا يمكن فهمه من قِبل الغرباء",
-          "رسم شخص"
+          "رسم شخص برأس وجسم وأطراف واضحة"
         ],
         correctIndex: 2,
         explanation: "Speech that remains completely unintelligible to strangers at age five deviates from normal articulation milestones and requires formal speech referral.",
@@ -952,16 +952,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 10 year old has new onset bedwetting, falling school marks and withdrawn behaviour. The nurse should first consider:",
         questionAr: "طفل عمره 10 سنوات بدأ يبلل الفراش وتراجعت درجاته وانطوى. على الممرضة التفكير أولاً في:",
         options: [
-          "Normal development",
+          "Normal development expected at this age in boys",
           "Psychosocial stress or bullying, plus physical causes",
-          "Attention seeking",
-          "Laziness"
+          "Attention seeking behaviour only, nothing more serious",
+          "Laziness and lack of effort at school work"
         ],
         optionsAr: [
-          "نمو طبيعي",
+          "نمو طبيعي متوقع في هذا العمر للأولاد في المدرسة",
           "ضغط نفسي أو تنمر، بالإضافة إلى أسباب جسدية",
-          "لفت الانتباه",
-          "الكسل"
+          "لفت الانتباه فقط دون أي شيء أخطر",
+          "الكسل وقلة الجهد في العمل المدرسي"
         ],
         correctIndex: 1,
         explanation: "Secondary enuresis paired with sudden academic decline and social withdrawal flags potential psychosocial stressors, bullying, or underlying pathology.",
@@ -992,15 +992,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent asks when scoliosis screening matters. The best answer is:",
         questionAr: "تسأل أم متى يهم فحص الجنف. أفضل جواب:",
         options: [
-          "At 2 years",
-          "Only after symptoms",
-          "Never",
+          "At 2 years of age, during toddler checks",
+          "Only after symptoms of back pain appear in the adolescent child",
+          "Never, because screening has no value at all",
           "Around 10 to 12 years where the service provides it"
         ],
         optionsAr: [
-          "في عمر سنتين",
-          "فقط بعد ظهور الأعراض",
-          "أبداً",
+          "في عمر سنتين أثناء فحوصات الطفل الدارج",
+          "فقط بعد ظهور الأعراض لألم الظهر عند الطفل المراهق",
+          "أبداً لأن الفحص لا قيمة له إطلاقاً",
           "حوالي 10 إلى 12 سنة حيث توفر الخدمة ذلك"
         ],
         correctIndex: 3,
@@ -1043,16 +1043,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The first sign of puberty in boys is:",
         questionAr: "أول علامة بلوغ عند الأولاد هي:",
         options: [
-          "Voice change",
-          "Facial hair",
+          "Voice change deepening noticeably",
+          "Facial hair growth on chin and lip",
           "Testicular enlargement",
-          "Growth spurt"
+          "Growth spurt in height rapidly"
         ],
         optionsAr: [
-          "تغير الصوت",
-          "شعر الوجه",
+          "تغير الصوت وازدياد خشونته بوضوح",
+          "شعر الوجه النامي على الذقن والشفة",
           "تكبر الخصيتين",
-          "قفزة النمو"
+          "قفزة النمو في الطول بسرعة كبيرة"
         ],
         correctIndex: 2,
         explanation: "Testicular volume increases first. Testicular enlargement signals the onset of male puberty before voice changes or growth spurts occur.",
@@ -1084,15 +1084,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يحدث الحيض عادة بعد كم من برعم الثدي؟",
         options: [
           "About 2 to 2.5 years",
-          "2 months",
-          "6 years",
-          "The same week"
+          "About 2 months later on",
+          "About 6 years later on",
+          "The same week as budding"
         ],
         optionsAr: [
           "نحو سنتين إلى سنتين ونصف",
-          "شهرين",
-          "6 سنوات",
-          "نفس الأسبوع"
+          "نحو شهرين في وقت لاحق",
+          "نحو 6 سنوات في وقت لاحق",
+          "نفس الأسبوع الذي يحدث فيه التبرعم"
         ],
         correctIndex: 0,
         explanation: "Menarche follows thelarche by about two years. This timeline allows secondary sexual characteristics to mature before the first menstrual cycle.",
@@ -1164,15 +1164,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي أسلوب يفتح حواراً مع مراهق عمره 15؟",
         options: [
           "Ask open, normalising questions privately",
-          "Interview only the parent",
-          "Read a lecture on risks",
-          "Demand eye contact"
+          "Interview only the parent without the teenager present",
+          "Read a long lecture on risks to the teenager",
+          "Demand constant eye contact throughout conversation"
         ],
         optionsAr: [
           "اطرح أسئلة مفتوحة ومعيارية على انفراد",
-          "قابل الوالدين فقط",
-          "اقرأ محاضرة عن المخاطر",
-          "اططلب تواصل بصري"
+          "قابل الوالدين فقط دون حضور المراهق نفسه",
+          "اقرأ محاضرة عن المخاطر طويلة للمراهق",
+          "اططلب تواصل بصري مستمر طوال المحادثة"
         ],
         correctIndex: 0,
         explanation: "Private, non-judgemental questions get honest answers. Adolescents share sensitive health details more freely when interviewed alone without parents.",
@@ -1223,15 +1223,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "An adolescent discloses self-harm but asks the nurse to keep it secret. The correct action is:",
         questionAr: "مراهق يفصح عن إيذاء نفسه ويطلب السرية. التصرف الصحيح:",
         options: [
-          "Promise complete secrecy",
-          "Ignore it to preserve trust",
-          "Tell the whole class",
+          "Promise complete secrecy and tell absolutely nobody about the self-harm disclosure",
+          "Ignore it completely to preserve trust and say nothing to the clinical team",
+          "Tell the whole school class about it so they can watch over them",
           "Explain the limits of confidentiality and involve the team to keep them safe"
         ],
         optionsAr: [
-          "اعد بصرامة تامة",
-          "تجاهل الأمر للحفاظ على الثقة",
-          "أخبر الفصل كله",
+          "اعد بصرامة تامة وعدم إخبار أي شخص إطلاقاً عن إفصاح إيذاء النفس",
+          "تجاهل الأمر للحفاظ على الثقة وعدم قول أي شيء للفريق السريري",
+          "أخبر الفصل كله بذلك حتى يتمكنوا من مراقبته في المدرسة",
           "اشرح حدود السرية وأشرك الفريق للحفاظ على سلامتهم"
         ],
         correctIndex: 3,
@@ -1244,15 +1244,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة توحي بتأخر البلوغ عند الولد؟",
         options: [
           "No testicular enlargement by 14 years",
-          "Voice change at 14",
-          "Pubic hair at 13",
-          "Growth spurt at 14"
+          "Voice change deepening at 14 years of age",
+          "Pubic hair appearing at 13 years of age",
+          "Growth spurt in height at 14 years old"
         ],
         optionsAr: [
           "عدم تكبر الخصيتين بحلول عمر 14 سنة",
-          "تغير الصوت عند 14",
-          "شعر العانة عند 13",
-          "قفزة النمو عند 14"
+          "تغير الصوت عند 14 سنة من العمر وازدياد خشونته",
+          "شعر العانة عند 13 سنة من العمر",
+          "قفزة النمو عند 14 سنة من العمر"
         ],
         correctIndex: 0,
         explanation: "Absent testicular growth by fourteen warrants assessment. Boys who show no pubertal signs by age 14 require investigation for delayed development.",
@@ -1294,15 +1294,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Bradycardia in a child usually indicates:",
         questionAr: "بطء القلب عند الطفل يعني عادة:",
         options: [
-          "Good fitness",
-          "Pain",
-          "Normal sleep",
+          "Good physical fitness in an athletic child",
+          "Pain causing distress and crying in child",
+          "Normal sleep in a healthy resting child",
           "Hypoxia and impending arrest"
         ],
         optionsAr: [
-          "اللياقة البدنية الجيدة",
-          "الألم",
-          "النوم الطبيعي",
+          "اللياقة البدنية الجيدة عند طفل رياضي",
+          "الألم المسبب للضيق والبكاء عند الطفل",
+          "النوم الطبيعي عند طفل سليم مستريح",
           "نقص الأكسجين وتوقف قريب"
         ],
         correctIndex: 3,
@@ -1334,16 +1334,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Respirations in an infant should be counted for:",
         questionAr: "يُعد تنفس الرضيع لمدة:",
         options: [
-          "5 seconds",
+          "For 5 seconds only",
           "A full minute",
-          "15 seconds",
-          "10 seconds"
+          "For 15 seconds only",
+          "For 10 seconds only"
         ],
         optionsAr: [
-          "5 ثوانٍ",
+          "لمدة 5 ثوانٍ فقط",
           "لمدة دقيقة كاملة",
-          "15 ثانية",
-          "10 ثوانٍ"
+          "لمدة 15 ثانية فقط",
+          "لمدة 10 ثوانٍ فقط"
         ],
         correctIndex: 1,
         explanation: "Irregular breathing makes short counts inaccurate. Infants have periodic breathing patterns, so a full sixty-second count is clinically required.",
@@ -1395,15 +1395,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "معدل القلب الطبيعي لطفل سن المدرسة نحو:",
         options: [
           "70 to 110 beats per minute",
-          "40 to 60",
-          "140 to 160",
-          "180"
+          "40 to 60 beats per minute at rest",
+          "140 to 160 beats per minute at rest",
+          "About 180 beats per minute at rest"
         ],
         optionsAr: [
           "70 إلى 110 نبضات في الدقيقة",
-          "40 إلى 60",
-          "140 إلى 160",
-          "180"
+          "40 إلى 60 نبضة في الدقيقة أثناء الراحة",
+          "140 إلى 160 نبضة في الدقيقة أثناء الراحة",
+          "حوالي 180 نبضة في الدقيقة أثناء الراحة"
         ],
         correctIndex: 0,
         explanation: "School-age resting rate is lower than in infancy. As children grow older, normal baseline heart rates gradually decrease toward adult values.",
@@ -1434,16 +1434,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which set of findings means shock is present even with normal blood pressure?",
         questionAr: "أي مجموعة موجودات تعني وجود صدمة رغم ضغط طبيعي؟",
         options: [
-          "Warm dry skin and bradycardia",
-          "Normal perfusion and urine output",
+          "Warm dry skin and slow bradycardia pulse with good perfusion throughout",
+          "Normal perfusion and good urine output with warm pink skin colour",
           "Tachycardia, cool mottled skin and capillary refill over 3 seconds",
-          "Hypertension and flushing"
+          "Hypertension and flushing of the face with bounding peripheral pulses"
         ],
         optionsAr: [
-          "جلد دافئ جاف وبطء القلب",
-          "التروية الطبيعية وإخراج البول",
+          "جلد دافئ جاف وبطء القلب مع تروية جيدة في جميع أنحاء الجسم والأطراف والوجه",
+          "التروية الطبيعية وإخراج البول الجيد مع جلد وردي دافئ اللون",
           "تسرع القلب، الجلد البارد المبرقش وإعادة الامتلاء الشعري لأكثر من 3 ثوانٍ",
-          "ارتفاع ضغط الدم والاحمرار"
+          "ارتفاع ضغط الدم والاحمرار في الوجه مع نبضات محيطية قوية"
         ],
         correctIndex: 2,
         explanation: "Perfusion signs reveal compensated shock. Tachycardia, cool extremities, and prolonged capillary refill occur while blood pressure remains normal.",
@@ -1494,16 +1494,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which change should be reported at once in a child with gastroenteritis?",
         questionAr: "أي تغير يجب الإبلاغ عنه فوراً في طفل مصاب بنزلة معوية؟",
         options: [
-          "One loose stool",
+          "One loose stool passed during the day today",
           "Capillary refill of 4 seconds with lethargy",
-          "Mild thirst",
-          "Temperature 37.5"
+          "Mild thirst with normal urine output maintained",
+          "Temperature 37.5 degrees with child playing"
         ],
         optionsAr: [
-          "تبرز لين واحد",
+          "تبرز لين واحد حدث أثناء اليوم الحالي دون خمول",
           "إعادة الامتلاء الشعري لـ 4 ثوانٍ مع خمول",
-          "عطش خفيف",
-          "درجة الحرارة 37.5"
+          "عطش خفيف مع إخراج بول طبيعي محفوظ",
+          "درجة الحرارة 37.5 مع لعب الطفل"
         ],
         correctIndex: 1,
         explanation: "Poor perfusion with lethargy suggests decompensated shock. Delayed refill and altered mental status require immediate emergency escalation.",
@@ -1546,15 +1546,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي تسلسل فحص يناسب الطفل الصغير أكثر؟",
         options: [
           "Inspect, auscultate, percuss, palpate last",
-          "Palpate first, then inspect",
-          "Auscultate after palpation",
-          "Start with the painful area"
+          "Palpate first, then inspect the child afterwards",
+          "Auscultate only after palpation is completed",
+          "Start with the painful area before anything else"
         ],
         optionsAr: [
           "افحص، استمع، اطرق، واجس أخيراً",
-          "جس أولاً، ثم افحص",
-          "استمع بعد جس",
-          "ابدأ بالمنطقة المؤلمة"
+          "جس أولاً، ثم افحص الطفل بعد ذلك",
+          "استمع بعد جس البطن واكتمال الفحص",
+          "ابدأ بالمنطقة المؤلمة قبل أي شيء آخر"
         ],
         correctIndex: 0,
         explanation: "Palpation and painful procedures are done last. This reduces child anxiety, crying, and muscle guarding for accuracy.",
@@ -1565,16 +1565,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A bulging fontanelle in an infant suggests:",
         questionAr: "اليافوخ المنتفخ عند الرضيع يوحي بـ:",
         options: [
-          "Dehydration",
+          "Dehydration with sunken fontanelle and dry mouth",
           "Raised intracranial pressure",
-          "Normal variation",
-          "Malnutrition"
+          "Normal variation in a healthy thriving infant",
+          "Malnutrition with poor weight gain over time"
         ],
         optionsAr: [
-          "الجفاف",
+          "الجفاف مع يافوخ غائر وفم جاف",
           "ارتفاع الضغط داخل القحف",
-          "تغير طبيعي",
-          "سوء النشوء والتغذية"
+          "تغير طبيعي عند رضيع سليم ينمو جيداً",
+          "سوء النشوء والتغذية مع ضعف زيادة الوزن"
         ],
         correctIndex: 1,
         explanation: "A bulging fontanelle reflects raised intracranial pressure. A sunken fontanelle typically indicates dehydration.",
@@ -1605,15 +1605,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "An infant should be examined:",
         questionAr: "يُفحص الرضيع:",
         options: [
-          "Alone on a cold couch",
-          "Restrained by four staff",
-          "After a long fast",
+          "Alone on a cold examination couch without carer",
+          "Restrained firmly by four staff members holding",
+          "After a long fast without any milk feeds",
           "On the carer's lap, warm and settled"
         ],
         optionsAr: [
-          "وحيداً على سرير بارد",
-          "مقيداً بأربعة موظفين",
-          "بعد صيام طويل",
+          "وحيداً على سرير بارد دون وجود المرافق",
+          "مقيداً بأربعة موظفين يمسكون به بقوة",
+          "بعد صيام طويل دون أي رضعات حليب",
           "على حجر المرافق، دافئاً ومستقراً"
         ],
         correctIndex: 3,
@@ -1665,16 +1665,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Asymmetry of the Moro reflex in a newborn suggests:",
         questionAr: "عدم تماثل منعكس مورو عند الوليد يوحي بـ:",
         options: [
-          "Normal finding",
-          "Dehydration",
+          "Normal finding in a healthy newborn baby",
+          "Dehydration with poor skin turgor and thirst",
           "Possible brachial plexus injury or fracture",
-          "Sepsis only"
+          "Sepsis infection only, with no other cause"
         ],
         optionsAr: [
-          "موجودة طبيعية",
-          "الجفاف",
+          "موجودة طبيعية عند مولود جديد سليم تماماً نشيط",
+          "الجفاف مع ضعف مرونة الجلد والعطش",
           "عدم تماثل منعكس مورو عند الوليد يوحي بـ",
-          "الإنتان فقط"
+          "الإنتان فقط دون أي سبب آخر ممكن"
         ],
         correctIndex: 2,
         explanation: "Asymmetry of the Moro reflex suggests trauma such as a clavicle fracture or a brachial plexus injury.",
@@ -1685,15 +1685,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Petechiae that do not blanch should prompt:",
         questionAr: "الحبرات التي لا تبيض تستدعي:",
         options: [
-          "Reassurance only",
-          "Delayed review",
-          "Topical cream",
+          "Reassurance only, with no assessment or blood tests needed at all",
+          "Delayed review at a routine appointment next week sometime",
+          "Topical cream applied to the rash and discharge home",
           "Urgent assessment for serious infection or bleeding disorder"
         ],
         optionsAr: [
-          "طمأنة فقط",
-          "مراجعة متأخرة",
-          "مرهم موضعي",
+          "طمأنة فقط دون أي تقييم أو فحوصات دم مطلوبة إطلاقاً",
+          "مراجعة متأخرة في موعد روتيني الأسبوع القادم",
+          "مرهم موضعي يوضع على الطفح والخروج للمنزل",
           "تقييم عاجل لعدوى خطيرة أو اضطراب نزفي"
         ],
         correctIndex: 3,
@@ -1796,16 +1796,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A dose calculated above the maximum adult dose should be:",
         questionAr: "الجرعة المحسوبة فوق الجرعة القصوى للبالغ يجب أن:",
         options: [
-          "Given as calculated",
+          "Given as calculated without any further checking",
           "Treated as a stop signal and checked",
-          "Rounded up",
-          "Doubled"
+          "Rounded up to the nearest whole vial amount",
+          "Doubled to be certain the dose is enough"
         ],
         optionsAr: [
-          "تعطى كما حُسبت",
+          "تعطى كما حُسبت دون أي تحقق إضافي",
           "تعامل كإشارة توقف وتتحقق منها",
-          "تقرب لأعلى",
-          "تضاعف"
+          "تقرب لأعلى لأقرب كمية قارورة كاملة",
+          "تضاعف للتأكد من كفاية الجرعة المعطاة"
         ],
         correctIndex: 1,
         explanation: "A dose exceeding the adult maximum suggests a calculation error. Stop and verify with the prescriber.",
@@ -1996,15 +1996,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which practice best prevents a tenfold error?",
         questionAr: "أي ممارسة تمنع خطأ عشرة أضعاف أكثر؟",
         options: [
-          "Checking alone quickly",
-          "Relying on memory",
-          "Skipping unit conversion",
+          "Checking the calculation alone quickly by yourself",
+          "Relying on memory of previous dose calculations",
+          "Skipping unit conversion steps to save time",
           "An independent double check of the calculation"
         ],
         optionsAr: [
-          "الفحص بمفردك بسرعة",
-          "الاعتماد على الذاكرة",
-          "تخطي تحويل الوحدات",
+          "الفحص بمفردك بسرعة دون مساعدة أي شخص",
+          "الاعتماد على الذاكرة لحسابات جرعات سابقة",
+          "تخطي تحويل الوحدات لتوفير الوقت المتاح",
           "مراجعة ثانية مستقلة للحساب"
         ],
         correctIndex: 3,
@@ -2027,16 +2027,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The main reason children are vulnerable to medication error is that:",
         questionAr: "السبب الرئيسي لهشاشة الأطفال أمام أخطاء الأدوية هو أن:",
         options: [
-          "They metabolise all drugs faster",
+          "They metabolise all drugs much faster than adults do in every case",
           "Doses depend on a measured weight and small errors scale up",
-          "Their kidneys are mature",
-          "Adult doses always apply"
+          "Their kidneys are fully mature from birth onwards",
+          "Adult doses always apply unchanged to every child"
         ],
         optionsAr: [
-          "تستقلب كل الأدوية بشكل أسرع",
+          "تستقلب كل الأدوية بشكل أسرع بكثير من الكبار في كل الحالات",
           "تعتمد الجرعات على الوزن المقاس والأخطاء الصغيرة تتفاقم",
-          "كلاها ناضجة",
-          "جرعات الكبار تنطبق دائماً"
+          "كلاها ناضجة تماماً منذ الولادة فصاعداً مثل الكبار",
+          "جرعات الكبار تنطبق دائماً دون تغيير لكل طفل"
         ],
         correctIndex: 1,
         explanation: "Because doses are calculated from measured weight, a small weighing or decimal error scales into a large dose error in a small body.",
@@ -2047,16 +2047,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "An independent double check means the second nurse:",
         questionAr: "التحقق المزدوج المستقل يعني أن الممرضة الثانية:",
         options: [
-          "Copies the first calculation",
-          "Signs without calculating",
+          "Copies the first calculation exactly as written down",
+          "Signs the chart without calculating anything herself",
           "Recalculates from the order without seeing the first answer",
-          "Checks only the label"
+          "Checks only the medicine label on the bottle and nothing else"
         ],
         optionsAr: [
-          "تنسخ الحساب الأول",
-          "توقع دون حساب",
+          "تنسخ الحساب الأول تماماً كما هو مكتوب",
+          "توقع دون حساب أي شيء بنفسها إطلاقاً",
           "تعيد الحساب من الوصفة دون رؤية الإجابة الأولى",
-          "تتحقق من الملصق فقط"
+          "تتحقق من الملصق فقط على زجاجة الدواء دون أي شيء آخر"
         ],
         correctIndex: 2,
         explanation: "Recalculating independently ensures errors in the first calculation are caught, unlike copying, signing, or label-only checks.",
@@ -2127,16 +2127,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which measuring device prevents overdose at home?",
         questionAr: "أي أداة قياس تمنع الجرعة الزائدة في المنزل؟",
         options: [
-          "A soup spoon",
-          "A medicine glass",
+          "A soup spoon from the kitchen drawer at home",
+          "A medicine glass with markings on its side",
           "The oral syringe supplied with the medicine",
-          "A baby bottle"
+          "A baby bottle teat used as a measure"
         ],
         optionsAr: [
-          "ملعقة حساء",
-          "كأس دواء",
+          "ملعقة حساء من درج المطبخ في المنزل",
+          "كأس دواء به علامات على جانبه",
           "محقنة الفم المرفقة مع الدواء",
-          "رضّاعة أطفال"
+          "رضّاعة أطفال حلمتها تستخدم كمقياس"
         ],
         correctIndex: 2,
         explanation: "Oral syringes provide accurate measurement, unlike household spoons, medicine glasses, or baby bottles which vary.",
@@ -2147,15 +2147,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which two products should never be combined without checking?",
         questionAr: "أي منتجين لا يُجمعان دون تحقق؟",
         options: [
-          "Paracetamol and water",
-          "Ibuprofen and food",
-          "Antibiotic and juice",
+          "Paracetamol medicine and a glass of water",
+          "Ibuprofen medicine taken together with food",
+          "Antibiotic medicine and a glass of juice",
           "Two products containing paracetamol"
         ],
         optionsAr: [
-          "الباراسيتامول والماء",
-          "الإيبوبروفين والطعام",
-          "المضاد الحيوي والعصير",
+          "الباراسيتامول والماء في كأس للشرب",
+          "الإيبوبروفين والطعام المتناول معه",
+          "المضاد الحيوي والعصير في كأس للشرب",
           "منتجان يحتويان على الباراسيتامول"
         ],
         correctIndex: 3,
@@ -2187,16 +2187,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which action should follow a medication error?",
         questionAr: "أي إجراء يتبع خطأ دوائي؟",
         options: [
-          "Hide it to avoid blame",
+          "Hide the error to avoid blame from colleagues and managers",
           "Assess the child, inform the team and report it",
-          "Wait for the next shift",
-          "Only document if harm occurs"
+          "Wait for the next nursing shift to deal with the error",
+          "Only document it if harm occurs to the child afterwards"
         ],
         optionsAr: [
-          "إخفاؤه لتجنب اللوم",
+          "إخفاؤه لتجنب اللوم من الزملاء والمديرين في العمل",
           "تقييم الطفل، إبلاغ الفريق والإبلاغ عن الخطأ",
-          "الانتظار للنوبة القادمة",
-          "التوثيق فقط في حال حدوث ضرر"
+          "الانتظار للنوبة القادمة للتعامل مع الخطأ الحادث",
+          "التوثيق فقط في حال حدوث ضرر للطفل بعد ذلك"
         ],
         correctIndex: 1,
         explanation: "Assessment and reporting protect the child by addressing harm and preventing recurrence, unlike hiding or waiting.",
@@ -2207,16 +2207,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A nurse calculates 0.5 mL of morphine oral solution for a 10 kg child and the syringe reads 5 mL. The safest action is:",
         questionAr: "حسبت الممرضة 0.5 مل من محلول المورفين الفموي لطفل 10 كغم والمحقنة تقرأ 5 مل. أسلم تصرف:",
         options: [
-          "Give the 5 mL",
-          "Give half of the 5 mL",
+          "Give the 5 mL dose as drawn up in the syringe to the child",
+          "Give half of the 5 mL drawn up in the syringe to the child",
           "Stop, do not give, and recalculate with a second nurse",
-          "Ask the parent"
+          "Ask the parent to decide which dose should be given to child"
         ],
         optionsAr: [
-          "أعطِ الـ 5 مل",
-          "أعطِ نصف الـ 5 مل",
+          "أعطِ الـ 5 مل كما هي مسحوبة بالمحقنة للطفل الصغير",
+          "أعطِ نصف الـ 5 مل المسحوبة بالمحقنة للطفل الصغير",
           "توقف، لا تُعطِ، وأعد الحساب مع ممرضة ثانية",
-          "اسأل الوالد"
+          "اسأل الوالد ليقرر أي جرعة تُعطى للطفل الصغير"
         ],
         correctIndex: 2,
         explanation: "A tenfold discrepancy requires double-checking to prevent overdose, not administration or partial dosing.",
@@ -2227,15 +2227,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is the best evidence that a family can dose safely at home?",
         questionAr: "ما أفضل دليل على أن الأسرة تستطيع الجرعة بأمان في المنزل؟",
         options: [
-          "They repeat the number back",
-          "They sign the leaflet",
-          "They buy a spoon",
+          "They repeat the dose number back to the nurse correctly twice",
+          "They sign the information leaflet they received from pharmacy",
+          "They buy a kitchen spoon to measure doses at home daily",
           "They demonstrate measuring the dose with the syringe"
         ],
         optionsAr: [
-          "يرددون الرقم",
-          "يوقعون على النشرة",
-          "يشترون ملعقة",
+          "يرددون الرقم للجرعة على الممرضة بشكل صحيح مرتين",
+          "يوقعون على النشرة المعلوماتية المستلمة من الصيدلية",
+          "يشترون ملعقة مطبخ لقياس الجرعات في المنزل",
           "يوضحون قياس الجرعة بالمحقنة"
         ],
         correctIndex: 3,
@@ -2248,15 +2248,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "الحادثة الكادئة يجب أن:",
         options: [
           "Reported like an error, because it reveals a system weakness",
-          "Ignored since no harm occurred",
-          "Kept in the ward diary only",
-          "Blamed on the prescriber"
+          "Ignored completely since no harm occurred to anyone at all today",
+          "Kept only in the ward diary and nowhere else in the records",
+          "Blamed entirely on the prescriber who wrote the original order"
         ],
         optionsAr: [
           "يُبلّغ عنه مثل الخطأ لأنه يكشف ضعفاً في النظام",
-          "يتجاهل لعدم حدوث ضرر",
-          "يُحفظ في سجل القسم فقط",
-          "يُلام الوصف للكاتب"
+          "يتجاهل لعدم حدوث ضرر لأي شخص إطلاقاً اليوم تماماً",
+          "يُحفظ في سجل القسم فقط دون غيره في السجلات",
+          "يُلام الوصف للكاتب الذي كتب الوصفة الأصلية"
         ],
         correctIndex: 0,
         explanation: "Reporting near misses identifies system flaws before harm, unlike ignoring or blaming, which miss improvements.",
@@ -2358,16 +2358,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which reaction is common after vaccination?",
         questionAr: "أي تفاعل شائع بعد التحصين؟",
         options: [
-          "Anaphylaxis",
-          "Permanent paralysis",
+          "Anaphylaxis severe allergic reaction immediately",
+          "Permanent paralysis of the vaccinated leg",
           "Low grade fever and a sore leg",
-          "Sepsis"
+          "Sepsis infection spreading through bloodstream"
         ],
         optionsAr: [
-          "الحساسية المفرطة",
-          "شلل دائم",
+          "الحساسية المفرطة رد فعل تحسسي شديد",
+          "شلل دائم في الساق التي تم تطعيمها",
           "حرارة خفيفة وساق مؤلمة",
-          "إنتان"
+          "إنتان عدوى منتشرة عبر مجرى الدم"
         ],
         correctIndex: 2,
         explanation: "Local soreness and mild fever are common post-vaccination, indicating immune response; severe reactions like anaphylaxis are rare.",
@@ -2399,15 +2399,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أفضل موضع للقاح العضلي عند الرضيع:",
         options: [
           "Anterolateral thigh",
-          "Deltoid",
-          "Buttock",
-          "Abdomen"
+          "Deltoid muscle of the upper arm",
+          "Buttock muscle in the gluteal region",
+          "Abdomen wall beside the umbilicus"
         ],
         optionsAr: [
           "الفخذ الأمامي الوحشي",
-          "الدلتية",
-          "الألية",
-          "البطن"
+          "الدلتية عضلة أعلى الذراع الصغيرة",
+          "الألية عضلة منطقة الألوية الخلفية",
+          "البطن جداره بجانب سرة الطفل"
         ],
         correctIndex: 0,
         explanation: "The anterolateral thigh is best as infants have adequate muscle mass here, unlike the deltoid or buttock which are less developed.",
@@ -2438,16 +2438,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent refuses vaccination. The nurse should:",
         questionAr: "يرفض والد التحصين. على الممرضة:",
         options: [
-          "Argue until the parent agrees",
-          "Vaccinate secretly",
+          "Argue with the parent until they agree to vaccination for their child",
+          "Vaccinate the child secretly without parental consent or knowledge",
           "Listen, explain with local data and document the refusal",
-          "Discharge the family"
+          "Discharge the family from clinic without any discussion at all"
         ],
         optionsAr: [
-          "جادل حتى يوافق الوالد",
-          "حَصّن سرّاً",
+          "جادل حتى يوافق الوالد على التطعيم لطفله الصغير",
+          "حَصّن سرّاً دون موافقة الوالدين على ذلك أو علمهما",
           "استمع، اشرح ببيانات محلية ووثق الرفض",
-          "صرف العائلة"
+          "صرف العائلة من العيادة دون أي مناقشة إطلاقاً"
         ],
         correctIndex: 2,
         explanation: "Listening, explaining with local data, and documenting refusal is correct, while arguing or secretive actions are unethical.",
@@ -2458,15 +2458,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 2 month old has a temperature of 39 degrees and is lethargic on the day of vaccination. The nurse should:",
         questionAr: "رضيع عمره شهران حرارته 39 وخامل يوم التحصين. على الممرضة:",
         options: [
-          "Vaccinate anyway",
-          "Give half the dose",
-          "Give the vaccine orally",
+          "Vaccinate anyway despite fever and lethargy today",
+          "Give half the vaccine dose to reduce reactions",
+          "Give the vaccine orally instead of by injection",
           "Postpone vaccination and assess the illness"
         ],
         optionsAr: [
-          "حَصّن بغض النظر",
-          "أعطِ نصف الجرعة",
-          "أعطِ اللقاح فموياً",
+          "حَصّن بغض النظر عن الحمى والخمول اليوم",
+          "أعطِ نصف الجرعة من اللقاح لتقليل التفاعلات",
+          "أعطِ اللقاح فموياً بدلاً من الحقن العضلي",
           "تأجيل التحصين وتقييم المرض"
         ],
         correctIndex: 3,
@@ -2479,15 +2479,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تهم مناعة القطيع لطفل مصاب بابيضاض الدم؟",
         options: [
           "He cannot receive live vaccines and depends on others being vaccinated",
-          "He is immune to all diseases",
-          "Vaccines do not work in children",
-          "It reduces cost only"
+          "He is naturally immune to all infectious diseases around him in the community",
+          "Vaccines do not work at all in children with any illness or condition",
+          "It reduces the cost of vaccination programmes only for health services"
         ],
         optionsAr: [
           "لا يمكنه تلقي اللقاحات الحية ويعتمد على تحصين الآخرين",
-          "هو منيع ضد كل الأمراض",
-          "اللقاحات لا تعمل عند الأطفال",
-          "يقلل التكلفة فقط"
+          "هو منيع ضد كل الأمراض المعدية من حوله طبيعياً في المجتمع",
+          "اللقاحات لا تعمل عند الأطفال المصابين بأي مرض أو حالة",
+          "يقلل التكلفة فقط لبرامج التطعيم للخدمات الصحية العامة"
         ],
         correctIndex: 0,
         explanation: "Herd immunity protects the child with leukaemia who cannot receive live vaccines, relying on others' vaccination.",
@@ -2498,16 +2498,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A vaccine vial has been at 12 degrees overnight. The nurse should:",
         questionAr: "قارورة لقاح بقيت عند 12 درجة ليلة كاملة. على الممرضة:",
         options: [
-          "Use it immediately",
+          "Use it immediately before it warms up any further in the fridge",
           "Not use it and follow the cold chain incident policy",
-          "Freeze it and use it",
-          "Use it only for adults"
+          "Freeze it solid and then use it for vaccination of children",
+          "Use it only for adults attending the same clinic that day"
         ],
         optionsAr: [
-          "استخدمه فوراً",
+          "استخدمه فوراً قبل أن يسخن أكثر من ذلك في الثلاجة",
           "لا تستخدمه واتبع سياسة حادثة سلسلة التبريد",
-          "جمّده واستخدمه",
-          "استخدمه للكبار فقط"
+          "جمّده واستخدمه بعد ذلك للتطعيم للأطفال الصغار",
+          "استخدمه للكبار فقط المراجعين لنفس العيادة ذلك اليوم"
         ],
         correctIndex: 1,
         explanation: "The vaccine should not be used as potency cannot be assumed outside the cold chain range; follow incident policy.",
@@ -2569,16 +2569,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which sign suggests epiglottitis rather than croup?",
         questionAr: "أي علامة توحي بالتهاب لسان المزمار لا الخانوق؟",
         options: [
-          "Barking cough",
+          "Barking cough like a seal at night time",
           "Drooling and sitting forward",
-          "Hoarse cry",
-          "Rash"
+          "Hoarse cry with a barking cough present",
+          "Rash spreading over trunk and limbs skin"
         ],
         optionsAr: [
-          "سعال نباحي",
+          "سعال نباحي مثل الفقمة أثناء الليل",
           "سيلان اللعاب والجلوس إلى الأمام",
-          "صوت أجش",
-          "طفح"
+          "صوت أجش مع سعال نباحي موجود",
+          "طفح منتشر على جلد الجذع والأطراف"
         ],
         correctIndex: 1,
         explanation: "Drooling and sitting forward indicate epiglottitis, as they suggest upper airway obstruction, unlike croup's barking cough.",
@@ -2630,15 +2630,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي سائل صحيح للجفاف الخفيف؟",
         options: [
           "Oral rehydration solution",
-          "Fizzy drinks",
-          "Fruit juice only",
-          "Plain water only"
+          "Fizzy drinks with high sugar content given",
+          "Fruit juice only, without any added salts",
+          "Plain water only, without any added salts"
         ],
         optionsAr: [
           "محلول الإماهة الفموي",
-          "المشروبات الغازية",
-          "عصير الفواكه فقط",
-          "الماء العادي فقط"
+          "المشروبات الغازية عالية السكر المعطاة",
+          "عصير الفواكه فقط دون أي أملاح مضافة",
+          "الماء العادي فقط دون أي أملاح مضافة"
         ],
         correctIndex: 0,
         explanation: "Oral rehydration solution is best for mild dehydration as it provides balanced glucose and electrolytes, unlike fizzy drinks or plain water.",
@@ -2689,15 +2689,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding in a febrile child is a red flag?",
         questionAr: "أي موجودة في طفل محموم علامة حمراء؟",
         options: [
-          "A runny nose",
-          "Mild cough",
-          "One vomit",
+          "A runny nose with clear discharge",
+          "Mild cough without difficulty",
+          "One vomit after a large feed",
           "A non-blanching rash"
         ],
         optionsAr: [
-          "سيلان الأنف",
-          "سعال خفيف",
-          "قيء واحد",
+          "سيلان الأنف مع إفرازات أنفية صافية",
+          "سعال خفيف دون علامات صعوبة تنفس",
+          "قيء واحد بعد رضعة حليب كبيرة",
           "طفح لا يزول بالضغط"
         ],
         correctIndex: 3,
@@ -2710,15 +2710,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "طفل عمره 4 سنوات لديه كحة نباحية وصرير في الراحة وسحب بين الأضلاع. الأولوية:",
         options: [
           "Keep calm, give oxygen and dexamethasone and escalate",
-          "Examine the throat with a depressor",
-          "Send home with cough syrup",
-          "Start antibiotics"
+          "Examine the throat with a tongue depressor to see inside the airway",
+          "Send the child home with cough syrup medicine only and no review",
+          "Start antibiotics immediately without assessing the airway first at all"
         ],
         optionsAr: [
           "حافظ على الهدوء، أعطِ الأكسجين والديكساميثازون وصعد الحالة",
-          "افحص الحلق بخافض اللسان",
-          "أرسله للمنزل بشراب الكحة",
-          "ابدأ المضادات الحيوية"
+          "افحص الحلق بخافض اللسان لرؤية الداخل بوضوح كامل ومباشر تماماً",
+          "أرسله للمنزل بشراب الكحة فقط دون تقييم أو مراجعة لاحقة",
+          "ابدأ المضادات الحيوية فوراً دون تقييم المجرى الهوائي أولاً"
         ],
         correctIndex: 0,
         explanation: "Stridor at rest with recession indicates severe airway obstruction, needing oxygen, steroids and urgent escalation.",
@@ -2729,16 +2729,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A mother reports a 2 year old with fever, drooling and refusal to swallow. The nurse should:",
         questionAr: "تذكر أم طفلاً عمره سنتان بحرارة وسيلان لعاب ورفض البلع. على الممرضة:",
         options: [
-          "Use a tongue depressor to look",
+          "Use a tongue depressor to look inside the throat directly now",
           "Avoid throat examination and get urgent airway help",
-          "Give oral fluids",
-          "Reassure and discharge"
+          "Give oral fluids to drink despite refusal to swallow anything",
+          "Reassure the mother and discharge them home today without review"
         ],
         optionsAr: [
-          "استخدم خافض اللسان للنظر",
+          "استخدم خافض اللسان للنظر داخل الحلق مباشرة الآن بوضوح",
           "تجنب فحص الحلق واطلب مساعدة عاجلة للمجرى الهوائي",
-          "أعطِ سوائل فموية",
-          "طمئن واصرف"
+          "أعطِ سوائل فموية للشرب رغم رفض البلع لأي شيء",
+          "طمئن واصرف الأم والطفل للمنزل اليوم دون مراجعة"
         ],
         correctIndex: 1,
         explanation: "Epiglottitis risks airway compromise from examination. Priority is securing airway, not visual inspection.",
@@ -2749,16 +2749,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which advice reduces spread in a household with a child who has measles?",
         questionAr: "أي نصيحة تقلل الانتشار في منزل به طفل مصاب بالحصبة؟",
         options: [
-          "Sharing towels",
-          "Keeping windows closed",
+          "Sharing towels between all family members in the household bathroom every single day",
+          "Keeping all windows closed tightly throughout the whole illness at home always day and night",
           "Hand hygiene, respiratory etiquette and keeping the child away from unvaccinated contacts",
-          "Continuing school attendance"
+          "Continuing school attendance as normal while the child is still infectious to other children"
         ],
         optionsAr: [
-          "مشاركة المناشف",
-          "إبقاء النوافذ مغلقة",
+          "مشاركة المناشف بين جميع أفراد العائلة في حمام المنزل كل يوم دون استثناء",
+          "إبقاء النوافذ مغلقة بإحكام طوال فترة المرض في المنزل دائماً ليلاً ونهاراً",
           "نظافة اليدين، آداب الجهاز التنفسي وإبعاد الطفل عن المخالطين غير الملقحين",
-          "متابعة الحضور المدرسي"
+          "متابعة الحضور المدرسي كالمعتاد بينما الطفل ما زال معدياً للأطفال الآخرين"
         ],
         correctIndex: 2,
         explanation: "Hand hygiene and isolation prevent airborne/droplet spread. Sharing towels or closed windows increase risk.",
@@ -2820,16 +2820,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The preferred delivery device in most paediatric attacks is:",
         questionAr: "أداة الإعطاء المفضلة في معظم نوبات الأطفال:",
         options: [
-          "Nebuliser only",
-          "Oral syrup",
+          "Nebuliser machine only, for every attack",
+          "Oral syrup medicine given by spoon",
           "Inhaler with a valved spacer",
-          "Injection"
+          "Injection given into muscle or vein"
         ],
         optionsAr: [
-          "جهاز رذاذ فقط",
-          "شراب فموي",
+          "جهاز رذاذ فقط لكل نوبة ربو",
+          "شراب فموي يعطى بالملعقة للطفل",
           "بخاخ مع محدد صمامات",
-          "حقنة"
+          "حقنة تعطى في العضل أو الوريد"
         ],
         correctIndex: 2,
         explanation: "An inhaler with a spacer is as effective as a nebuliser, easier to use, and delivers medication directly. The nurse should educate on proper technique.",
@@ -2861,15 +2861,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "البخاخ الواقي يُستخدم:",
         options: [
           "Every day even when the child is well",
-          "Only during attacks",
-          "Only in winter",
-          "Once a month"
+          "Only during asthma attacks when wheezing",
+          "Only in winter months when colds occur",
+          "Once a month on a fixed calendar date"
         ],
         optionsAr: [
           "كل يوم حتى عندما يكون الطفل بحالة جيدة",
-          "أثناء النوبات فقط",
-          "في الشتاء فقط",
-          "مرة شهرياً"
+          "أثناء النوبات فقط عند حدوث الصفير وضيق التنفس",
+          "في الشتاء فقط عند حدوث نزلات البرد",
+          "مرة شهرياً في تاريخ ثابت بالتقويم"
         ],
         correctIndex: 0,
         explanation: "Daily preventer use controls inflammation, preventing attacks, not just treating them. The nurse educates on consistent use, even when asymptomatic.",
@@ -2880,16 +2880,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "How many breaths should a child take between puffs with a spacer?",
         questionAr: "كم نفساً يأخذ الطفل بين النفخات مع الحاجز؟",
         options: [
-          "One",
+          "About one breath",
           "About five",
-          "Twenty",
-          "None"
+          "About twenty breaths",
+          "No breaths at all"
         ],
         optionsAr: [
-          "واحدة",
+          "حوالي نفس واحد فقط",
           "حوالي خمسة",
-          "عشرون",
-          "لا شيء"
+          "حوالي عشرون نفساً كاملاً",
+          "لا شيء من الأنفاس إطلاقاً"
         ],
         correctIndex: 1,
         explanation: "Five breaths between puffs ensure medication reaches the airway, unlike one or none. The nurse demonstrates and supervises the technique.",
@@ -2900,16 +2900,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which trigger reduction measure is most important?",
         questionAr: "أي إجراء لتقليل المحرضات الأهم؟",
         options: [
-          "Removing all carpets",
-          "Keeping windows shut",
+          "Removing all carpets from every room at home",
+          "Keeping windows shut tightly all day and night",
           "A completely smoke free home and car",
-          "Avoiding all exercise"
+          "Avoiding all exercise and physical activity daily"
         ],
         optionsAr: [
-          "إزالة كل السجاد",
-          "إبقاء النوافذ مغلقة",
+          "إزالة كل السجاد من كل غرف المنزل",
+          "إبقاء النوافذ مغلقة بإحكام طوال اليوم",
           "منزل وسيارة خاليان تماماً من التدخين",
-          "تجنب كل التمارين"
+          "تجنب كل التمارين والنشاط البدني يومياً"
         ],
         correctIndex: 2,
         explanation: "A smoke-free environment reduces asthma triggers, because tobacco smoke is a proven trigger that worsens control and attacks.",
@@ -2920,15 +2920,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A written asthma action plan tells the family:",
         questionAr: "خطة الربو المكتوبة تخبر الأسرة:",
         options: [
-          "Only the diagnosis",
-          "The pharmacy address",
-          "Nothing about treatment",
+          "Only the diagnosis name written at the top of page",
+          "The pharmacy address and opening hours for collection",
+          "Nothing about treatment or what to do in attack",
           "What to do as symptoms change and when to get help"
         ],
         optionsAr: [
-          "التشخيص فقط",
-          "عنوان الصيدلية",
-          "لا شيء عن العلاج",
+          "التشخيص فقط الاسم المكتوب أعلى الصفحة الأولى للخطة العلاجية",
+          "عنوان الصيدلية وساعات عملها لاستلام الدواء",
+          "لا شيء عن العلاج أو ما يجب فعله بالنوبة",
           "ما يجب فعله عند تغير الأعراض ومتى تحصل على المساعدة"
         ],
         correctIndex: 3,
@@ -2941,15 +2941,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال يقيس التحكم في الربو أفضل؟",
         options: [
           "How many nights did your child wake with symptoms this week",
-          "What is the child's height",
-          "Has the child had a cold this year",
-          "Does the child like sport"
+          "What is the child height measured at the last clinic visit you attended",
+          "Has the child had a cold at any time during this year so far",
+          "Does the child like sport and playing games with friends at school"
         ],
         optionsAr: [
           "كم عدد المرات التي استيقظ فيها طفلك بأعراض ليلاً هذا الأسبوع",
-          "ما هو طول الطفل",
-          "هل أصيب الطفل بنزلة برد هذا العام",
-          "هل يحب الطفل الرياضة"
+          "ما هو طول الطفل المقاس في آخر زيارة عيادة حضرتموها معاً في المستشفى",
+          "هل أصيب الطفل بنزلة برد هذا العام حتى الآن في أي وقت",
+          "هل يحب الطفل الرياضة ولعب الألعاب مع الأصدقاء"
         ],
         correctIndex: 0,
         explanation: "Night waking reflects symptom control, unlike height, colds, or sport preference, which don't measure asthma severity.",
@@ -2960,16 +2960,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 6 year old with asthma has saturation 89 per cent, retractions and can speak only in words. The nurse should:",
         questionAr: "طفل عمره 6 سنوات تشبعه 89 بالمئة مع سحب ويتكلم بكلمات. على الممرضة:",
         options: [
-          "Give oral salbutamol and observe",
+          "Give oral salbutamol syrup and observe the child quietly in the waiting area",
           "Give oxygen, salbutamol with a spacer, ipratropium and steroids and escalate",
-          "Send home",
-          "Give antibiotics"
+          "Send the child home with advice to return if breathing gets worse overnight",
+          "Give antibiotics immediately without oxygen or bronchodilator treatment first"
         ],
         optionsAr: [
-          "أعطِ سالبوتامول فموي وراقب",
+          "أعطِ سالبوتامول فموي وراقب الطفل بهدوء في منطقة الانتظار بالمستشفى العام",
           "أعطِ الأكسجين، سالبوتامول بمباعد، إبراتروبيوم وستيرويدات وصعد الحالة",
-          "أرسل للمنزل",
-          "أعطِ مضادات حيوية"
+          "أرسل للمنزل مع نصيحة بالعودة إذا ساء التنفس ليلاً أثناء النوم",
+          "أعطِ مضادات حيوية فوراً دون أكسجين أو موسع قصبات أولاً"
         ],
         correctIndex: 1,
         explanation: "Low saturation, retractions, and word-only speech indicate severity, requiring urgent combined therapy, not observation or antibiotics.",
@@ -2980,16 +2980,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent says the child uses the reliever four times a day most weeks. This means:",
         questionAr: "تقول الأم إن الطفل يستخدم الموسع أربع مرات يومياً معظم الأسابيع. هذا يعني:",
         options: [
-          "Asthma is well controlled",
-          "The inhaler is faulty",
+          "Asthma is well controlled and no change is needed at all",
+          "The reliever inhaler is faulty and should be thrown away",
           "Control is poor and treatment should be reviewed",
-          "Nothing important"
+          "Nothing important, because reliever use does not matter"
         ],
         optionsAr: [
-          "الربو مضبوط جيداً",
-          "البخاخ معطل",
+          "الربو مضبوط جيداً ولا حاجة لأي تغيير إطلاقاً",
+          "البخاخ معطل ويجب التخلص منه فوراً الآن",
           "التحكم ضعيف ويجب مراجعة العلاج",
-          "لا شيء مهم"
+          "لا شيء مهم لأن استخدام المسكن لا يهم"
         ],
         correctIndex: 2,
         explanation: "Frequent reliever use indicates poor control, needing review, not implying good control or inhaler fault.",
@@ -3000,15 +3000,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which advice about exercise is correct?",
         questionAr: "أي نصيحة عن الرياضة صحيحة؟",
         options: [
-          "Forbid all sport",
-          "Allow sport only indoors",
-          "Stop the preventer before sport",
+          "Forbid all sport and physical exercise for the child completely",
+          "Allow sport only indoors in a heated sports hall building",
+          "Stop the preventer inhaler before sport to avoid side effects",
           "Encourage activity, with pre treatment if advised"
         ],
         optionsAr: [
-          "امنع كل الرياضة",
-          "اسمح بالرياضة داخلياً فقط",
-          "أوقف الواقي قبل الرياضة",
+          "امنع كل الرياضة والتمارين البدنية للطفل تماماً",
+          "اسمح بالرياضة داخلياً فقط في صالة رياضية مدفأة",
+          "أوقف الواقي قبل الرياضة لتجنب الآثار الجانبية",
           "شجع النشاط مع علاج مسبق إذا نُصح بذلك"
         ],
         correctIndex: 3,
@@ -3031,16 +3031,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Mild dehydration corresponds to a loss of:",
         questionAr: "الجفاف الخفيف يعادل فقداً:",
         options: [
-          "10 to 15 per cent",
+          "10 to 15 per cent of total body weight lost",
           "Under 5 per cent of body weight",
-          "20 per cent",
-          "Over 15 per cent"
+          "About 20 per cent of total body weight lost",
+          "Over 15 per cent of total body weight lost"
         ],
         optionsAr: [
-          "10 إلى 15 بالمئوية",
+          "10 إلى 15 بالمئوية من وزن الجسم الكلي",
           "أقل من 5 بالمئوية من وزن الجسم",
-          "20 بالمئوية",
-          "أكثر من 15 بالمئوية"
+          "20 بالمئوية تقريباً من وزن الجسم الكلي",
+          "أكثر من 15 بالمئوية من وزن الجسم الكلي"
         ],
         correctIndex: 1,
         explanation: "Under 5% is mild dehydration; higher losses classify as moderate or severe. This option correctly reflects the clinical definition.",
@@ -3051,16 +3051,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "First line treatment for moderate dehydration without shock is:",
         questionAr: "الخط الأول لعلاج الجفاف المتوسط بلا صدمة هو:",
         options: [
-          "Intravenous bolus",
-          "Antidiarrhoeal",
+          "Intravenous fluid bolus given rapidly by infusion",
+          "Antidiarrhoeal medicine to stop stool losses",
           "Oral rehydration solution",
-          "Antibiotic"
+          "Antibiotic medicine for presumed bowel infection"
         ],
         optionsAr: [
-          "بلعة وريدية",
-          "مضاد للإسهال",
+          "بلعة وريدية من السوائل تعطى بسرعة بالتسريب",
+          "مضاد للإسهال لوقف فقدان البراز السائل",
           "محلول الإماهة الفموية",
-          "مضاد حيوي"
+          "مضاد حيوي لعدوى أمعاء مفترضة عند الطفل"
         ],
         correctIndex: 2,
         explanation: "Oral rehydration is safe and effective for moderate dehydration without shock. Intravenous bolus is unnecessary and riskier here.",
@@ -3071,15 +3071,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which sign indicates severe dehydration?",
         questionAr: "أي علامة تدل على جفاف شديد؟",
         options: [
-          "Dry mouth only",
-          "Mild thirst",
-          "One loose stool",
+          "Dry mouth only, with normal perfusion and alertness",
+          "Mild thirst with normal urine output maintained",
+          "One loose stool passed during the day today",
           "Lethargy with poor perfusion"
         ],
         optionsAr: [
-          "جفاف الفم فقط",
-          "عطش خفيف",
-          "براز رخو واحد",
+          "جفاف الفم فقط مع تروية ويقظة طبيعية",
+          "عطش خفيف مع إخراج بول طبيعي محفوظ",
+          "براز رخو واحد حدث أثناء اليوم الحالي",
           "خمول مع ضعف التروية"
         ],
         correctIndex: 3,
@@ -3151,15 +3151,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Why is fasting avoided in gastroenteritis?",
         questionAr: "لماذا يُتجنب الصيام في النزلة المعوية؟",
         options: [
-          "It cures the infection",
-          "It prevents dehydration",
-          "It reduces fever",
+          "It cures the bowel infection causing the diarrhoea completely",
+          "It prevents dehydration by resting the gut completely",
+          "It reduces fever faster than giving fluids by mouth",
           "It prolongs diarrhoea and delays recovery"
         ],
         optionsAr: [
-          "لأنه يشفي العدوى",
-          "لأنه يمنع الجفاف",
-          "لأنه يخفض الحمى",
+          "لأنه يشفي العدوى المسببة للإسهال بشكل كامل",
+          "لأنه يمنع الجفاف بإراحة الأمعاء بشكل كامل",
+          "لأنه يخفض الحمى أسرع من إعطاء السوائل فموياً",
           "لأنه يطيل أمد الإسهال ويؤخر التعافي"
         ],
         correctIndex: 3,
@@ -3191,16 +3191,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests fluid overload during rehydration?",
         questionAr: "أي موجودة توحي بالحمل الزائد أثناء الإماهة؟",
         options: [
-          "Falling heart rate",
+          "Falling heart rate towards normal range for age",
           "Rising respiratory rate and new oedema",
-          "Increased urine output",
-          "Dry mouth improving"
+          "Increased urine output with improving perfusion signs",
+          "Dry mouth improving as rehydration progresses well"
         ],
         optionsAr: [
-          "انخفاض معدل ضربات القلب",
+          "انخفاض معدل ضربات القلب نحو الطبيعي",
           "ارتفاع معدل التنفس ووذمة جديدة",
-          "زيادة إخراج البول",
-          "تحسن جفاف الفم"
+          "زيادة إخراج البول مع تحسن علامات التروية",
+          "تحسن جفاف الفم مع تقدم الإماهة جيداً"
         ],
         correctIndex: 1,
         explanation: "Fluid overload manifests as rising respiratory rate and new oedema, not as improved urine output or dry mouth.",
@@ -3323,15 +3323,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "وضع القرفصاء عند طفل أكبر بمرض قلبي زرقاوي:",
         options: [
           "Increases systemic resistance and improves oxygenation",
-          "Worsens cyanosis",
-          "Indicates normal development",
-          "Means heart failure"
+          "Worsens the cyanosis and makes oxygen levels fall further down",
+          "Indicates normal development expected in every healthy older child",
+          "Means heart failure has developed and needs emergency treatment"
         ],
         optionsAr: [
           "يزيد المقاومة الجهازية ويحسن الأكسجة",
-          "يزيد الزرقة سوءاً",
-          "يدل على نمو طبيعي",
-          "يعني فشل القلب"
+          "يزيد الزرقة سوءاً ويجعل مستويات الأكسجين تنخفض أكثر",
+          "يدل على نمو طبيعي متوقع عند كل طفل سليم أكبر",
+          "يعني فشل القلب قد تطور ويحتاج علاجاً طارئاً"
         ],
         correctIndex: 0,
         explanation: "Squatting increases systemic vascular resistance, reducing the right to left shunt and temporarily improving oxygenation in cyanotic heart disease.",
@@ -3362,16 +3362,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "For a hypercyanotic spell the first action is:",
         questionAr: "في نوبة فرط الزرقة أول إجراء هو:",
         options: [
-          "Rapid fluid bolus",
-          "Lay flat and observe",
+          "Rapid intravenous fluid bolus given over few minutes",
+          "Lay the child flat and observe without oxygen given",
           "Knee to chest position with oxygen",
-          "Give antibiotics"
+          "Give antibiotics immediately for presumed chest infection"
         ],
         optionsAr: [
-          "بلعة سوائل سريعة",
-          "الاستلقاء ومراقبة",
+          "بلعة سوائل سريعة وريدية تعطى خلال دقائق",
+          "الاستلقاء ومراقبة الطفل دون إعطاء أكسجين",
           "وضعية الركبة للصدر مع الأكسجين",
-          "إعطاء مضادات حيوية"
+          "إعطاء مضادات حيوية فوراً لعدوى صدر مفترضة"
         ],
         correctIndex: 2,
         explanation: "Knee to chest position with oxygen is first-line to reduce the right to left shunt and alleviate symptoms during a hypercyanotic spell.",
@@ -3382,15 +3382,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Newborn screening for critical heart disease uses:",
         questionAr: "فحص الوليد لمرض القلب الحرج يستخدم:",
         options: [
-          "Chest X-ray",
-          "ECG only",
-          "Blood culture",
+          "Chest X-ray image of heart and lungs together",
+          "ECG tracing only, recorded from limb leads",
+          "Blood culture taken from a peripheral vein sample",
           "Pre and post ductal pulse oximetry"
         ],
         optionsAr: [
-          "صورة الصدر بالأشعة السينية",
-          "تخطيط القلب فقط",
-          "زرع الدم",
+          "صورة الصدر بالأشعة السينية للقلب والرئتين",
+          "تخطيط القلب فقط المسجل من أطراف الجسم",
+          "زرع الدم المأخوذ من عينة وريد محيطي",
           "قياس التأكسج النبضي قبل وبعد القناة"
         ],
         correctIndex: 3,
@@ -3403,15 +3403,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يُعطى تسريب البروستاغلاندين لـ:",
         options: [
           "Keep the ductus arteriosus open",
-          "Close the ductus",
-          "Lower blood pressure",
-          "Treat infection"
+          "Close the ductus arteriosus after birth",
+          "Lower the baby blood pressure readings",
+          "Treat infection in the newborn baby"
         ],
         optionsAr: [
           "إبقاء القناة الشريانية مفتوحة",
-          "إغلاق القناة",
-          "خفض ضغط الدم",
-          "علاج العدوى"
+          "إغلاق القناة الشريانية بعد الولادة",
+          "خفض ضغط الدم عند الطفل الصغير",
+          "علاج العدوى عند المولود الجديد"
         ],
         correctIndex: 0,
         explanation: "Keeping the ductus open maintains pulmonary or systemic blood flow, or mixing, in duct-dependent lesions until definitive treatment.",
@@ -3462,15 +3462,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 3 week old with a large VSD is sweaty and tachypnoeic during feeds and has gained no weight. The priority is:",
         questionAr: "رضيع عمره 3 أسابيع بعيب حاجز كبير يتعرق ويتسرع تنفسه أثناء الرضاعة ولم يزد وزنه. الأولوية:",
         options: [
-          "Increase feed volume only",
-          "Reassure and review in 3 months",
-          "Give antibiotics",
+          "Increase feed volume only, without assessing heart failure signs",
+          "Reassure parents and review again in 3 months at clinic",
+          "Give antibiotics immediately for presumed chest infection",
           "Assess for heart failure and support feeding and treatment"
         ],
         optionsAr: [
-          "زيادة كمية الرضاعة فقط",
-          "الطمأنة والمراجعة خلال 3 أشهر",
-          "إعطاء مضادات حيوية",
+          "زيادة كمية الرضاعة فقط دون تقييم علامات فشل القلب",
+          "الطمأنة والمراجعة خلال 3 أشهر في العيادة الخارجية",
+          "إعطاء مضادات حيوية فوراً لعدوى صدر مفترضة",
           "التقييم بحثاً عن فشل القلب ودعم الرضاعة والعلاج"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "رضيع برباعي فالو أصبح مزرقاً بشدة ومتهيجاً مع لغط أخفض. هذا يعني:",
         options: [
           "A hypercyanotic spell needing urgent treatment",
-          "A normal variant",
-          "Recovery",
-          "Sepsis only"
+          "A normal variant seen in healthy infants with tetralogy",
+          "Recovery from the heart condition without any treatment",
+          "Sepsis infection only, with no cardiac cause involved"
         ],
         optionsAr: [
           "نوبة فرط زرقة تحتاج علاجاً عاجلاً",
-          "متغير طبيعي",
-          "تعافي",
-          "انتان فقط"
+          "متغير طبيعي يرى عند رضع أصحاء مصابين برباعية",
+          "تعافي من حالة القلب دون أي علاج طبي",
+          "انتان فقط دون أي سبب قلبي مشارك"
         ],
         correctIndex: 0,
         explanation: "Deep cyanosis with a softer murmur indicates a hypercyanotic spell, requiring urgent treatment. It is not a normal variant or recovery sign.",
@@ -3554,15 +3554,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عرض يوحي بالحماض الكيتوني السكري؟",
         options: [
           "Vomiting, abdominal pain and deep breathing",
-          "Mild thirst only",
-          "Weight gain",
-          "Bradycardia"
+          "Mild thirst only, with normal breathing and alertness",
+          "Weight gain steadily over recent weeks and months",
+          "Bradycardia slow pulse with normal blood glucose"
         ],
         optionsAr: [
           "قيء وألم بطني وتفسس عميق",
-          "عطش خفيف فقط",
-          "زيادة الوزن",
-          "بطء القلب"
+          "عطش خفيف فقط مع تنفس ويقظة طبيعية",
+          "زيادة الوزن بثبات خلال الأسابيع الأخيرة",
+          "بطء القلب نبض بطيء مع جلوكوز طبيعي"
         ],
         correctIndex: 0,
         explanation: "Vomiting, abdominal pain, and deep Kussmaul breathing indicate DKA. Mild thirst or bradycardia aren't specific to DKA.",
@@ -3593,16 +3593,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "First treatment of a conscious hypoglycaemic child is:",
         questionAr: "أول علاج لطفل واعٍ بنقص السكر:",
         options: [
-          "A chocolate bar",
-          "Insulin",
+          "A chocolate bar eaten slowly over several minutes",
+          "Insulin injection given immediately by the nurse",
           "15 g of fast acting carbohydrate",
-          "Water only"
+          "Water only to drink, with no carbohydrate given"
         ],
         optionsAr: [
-          "لوح شوكولاتة",
-          "أنسولين",
+          "لوح شوكولاتة يؤكل ببطء خلال دقائق عديدة",
+          "أنسولين حقنة تعطى فوراً من الممرضة",
           "15 غ من الكربوهيدرات سريعة المفعول",
-          "ماء فقط"
+          "ماء فقط للشرب دون أي كربوهيدرات"
         ],
         correctIndex: 2,
         explanation: "Fast-acting carbohydrate raises glucose quickest. Chocolate or water are slower; insulin lowers glucose further.",
@@ -3634,15 +3634,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "الطفل الفاقد الوعي بنقص السكر يجب أن يتلقى:",
         options: [
           "Glucagon and emergency help",
-          "Oral glucose",
-          "Insulin",
-          "Juice by mouth"
+          "Oral glucose gel placed inside the mouth",
+          "Insulin injection given immediately by nurse",
+          "Juice by mouth poured into unconscious child"
         ],
         optionsAr: [
           "الجلوكاجون والمساعدة الطارئة",
-          "جلوكوز فموي",
-          "أنسولين",
-          "عصير عن طريق الفم"
+          "جلوكوز فموي جل يوضع داخل الفم",
+          "أنسولين حقنة تعطى فوراً من الممرضة",
+          "عصير عن طريق الفم يصب للطفل فاقد الوعي"
         ],
         correctIndex: 0,
         explanation: "Glucagon raises glucose safely in unconscious patients. Oral fluids risk aspiration; insulin lowers glucose further.",
@@ -3653,16 +3653,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "On a sick day with vomiting, insulin should be:",
         questionAr: "في يوم مرض مع قيء يجب أن يكون الأنسولين:",
         options: [
-          "Stopped completely",
+          "Stopped completely until vomiting settles down fully",
           "Continued with glucose and ketone checks",
-          "Doubled blindly",
-          "Given only if eating"
+          "Doubled blindly without checking glucose or ketones",
+          "Given only if eating normal meals that day"
         ],
         optionsAr: [
-          "التوقف تماماً",
+          "التوقف تماماً حتى يهدأ القيء بشكل كامل",
           "المتابعة مع فحوصات الجلوكوز والكيتون",
-          "المضاعفة بشكل أعمى",
-          "الإعطاء فقط عند الأكل"
+          "المضاعفة بشكل أعمى دون فحص الجلوكوز",
+          "الإعطاء فقط عند الأكل وجبات عادية"
         ],
         correctIndex: 1,
         explanation: "Insulin must continue to prevent DKA, even without food. Stopping it risks ketoacidosis, while checks guide adjustments.",
@@ -3714,15 +3714,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "طفل عمره 10 سنوات بسكري لديه قيء وسكر 22 وكيتونات 3.2. على الممرضة:",
         options: [
           "Treat as impending DKA and escalate for fluids and insulin",
-          "Give oral fluids at home",
-          "Stop insulin",
-          "Give a large snack"
+          "Give oral fluids at home and wait until tomorrow morning",
+          "Stop insulin injections completely until vomiting settles down",
+          "Give a large snack of carbohydrate food to the child"
         ],
         optionsAr: [
           "العلاج كحماض كيتوني وشيك والتصعيد للسوائل والأنسولين",
-          "إعطاء سوائل فموية في المنزل",
-          "إيقاف الأنسولين",
-          "إعطاء وجبة خفيفة كبيرة"
+          "إعطاء سوائل فموية في المنزل والانتظار حتى الغد صباحاً",
+          "إيقاف الأنسولين تماماً حتى يهدأ القيء ويتوقف",
+          "إعطاء وجبة خفيفة كبيرة من طعام كربوهيدراتي"
         ],
         correctIndex: 0,
         explanation: "High ketones with vomiting indicate impending DKA. Urgent fluids and insulin are critical, not home management.",
@@ -3733,16 +3733,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which school plan item is essential?",
         questionAr: "أي بند في الخطة المدرسية ضروري؟",
         options: [
-          "No physical activity",
+          "No physical activity allowed at school at any time of day",
           "Access to fast carbohydrate and glucagon with trained staff",
-          "Insulin stored in a locked office only",
-          "No meal timing"
+          "Insulin stored in a locked office only, far from the classroom",
+          "No meal timing plan needed during the school day"
         ],
         optionsAr: [
-          "عدم وجود نشاط بدني",
+          "عدم وجود نشاط بدني مسموح في المدرسة في أي وقت",
           "الوصول إلى الكربوهيدرات السريعة والجلوكاجون مع طاقم مدرب",
-          "تخزين الأنسولين في مكتب مقفل فقط",
-          "عدم توقيت الوجبات"
+          "تخزين الأنسولين في مكتب مقفل فقط بعيداً عن فصل الدراسة بالمدرسة",
+          "عدم توقيت الوجبات مطلوب أثناء اليوم الدراسي"
         ],
         correctIndex: 1,
         explanation: "Fast carbs and glucagon with trained staff enable immediate hypoglycaemia treatment. Other options delay care.",
@@ -3753,16 +3753,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent reports a child waking with high morning glucose despite good evening control. The nurse should consider:",
         questionAr: "تذكر أم طفلاً يستيقظ بسكر صباحي مرتفع رغم تحكم مسائي جيد. على الممرضة التفكير في:",
         options: [
-          "Stopping all insulin",
-          "Giving more sugar at night",
+          "Stopping all insulin doses in the evening before bed",
+          "Giving more sugar at night before going to sleep",
           "The dawn phenomenon and review basal insulin",
-          "Ignoring the pattern"
+          "Ignoring the pattern of high morning readings completely"
         ],
         optionsAr: [
-          "إيقاف كل الأنسولين",
-          "إعطاء المزيد من السكر ليلاً",
+          "إيقاف كل الأنسولين في المساء قبل النوم",
+          "إعطاء المزيد من السكر ليلاً قبل النوم",
           "ظاهرة الفجر ومراجعة الأنسولين القاعدي",
-          "تجاهل النمط"
+          "تجاهل النمط لقراءات الصباح المرتفعة تماماً"
         ],
         correctIndex: 2,
         explanation: "The dawn phenomenon raises glucose via growth hormone. Reviewing basal insulin addresses this, not stopping it.",
@@ -3824,16 +3824,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "During a seizure the nurse should:",
         questionAr: "أثناء التشنج على الممرضة:",
         options: [
-          "Put a spoon in the mouth",
-          "Restrain the limbs",
+          "Put a spoon in the mouth to protect the tongue from biting",
+          "Restrain the limbs firmly to stop movements",
           "Protect the child from injury and time the seizure",
-          "Give oral fluids"
+          "Give oral fluids to drink during the seizure"
         ],
         optionsAr: [
-          "وضع ملعقة في الفم",
-          "تقييد الأطراف",
+          "وضع ملعقة في الفم لحماية اللسان من العض",
+          "تقييد الأطراف بقوة لإيقاف الحركات",
           "حماية الطفل من الإصابة وتوقيت التشنج",
-          "إعطاء سوائل فموية"
+          "إعطاء سوائل فموية للشرب أثناء التشنج"
         ],
         correctIndex: 2,
         explanation: "Protecting the child from injury and timing the seizure are priorities to ensure safety and guide further management.",
@@ -3865,15 +3865,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "التشنج الحراري المعقد هو الذي يكون:",
         options: [
           "Focal or longer than 15 minutes",
-          "Always generalised",
-          "Shorter than 2 minutes",
-          "Afebrile"
+          "Always generalised involving the whole body every time",
+          "Shorter than 2 minutes in duration every time",
+          "Afebrile, occurring without any fever at all"
         ],
         optionsAr: [
           "بؤري أو أطول من 15 دقيقة",
-          "معمم دائماً",
-          "أقصر من دقيقتين",
-          "غير مصحوب بحمى"
+          "معمم دائماً يشمل الجسم بأكمله كل مرة",
+          "أقصر من دقيقتين في المدة كل مرة",
+          "غير مصحوب بحمى يحدث دون حمى"
         ],
         correctIndex: 0,
         explanation: "A complex febrile seizure is defined by focal features or lasting longer than 15 minutes, requiring further evaluation.",
@@ -3884,16 +3884,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Antipyretics in a child with febrile seizures:",
         questionAr: "خافضات الحرارة في طفل بتشنجات حرارية:",
         options: [
-          "Prevent all recurrences",
+          "Prevent all recurrences of febrile seizures in future",
           "Relieve discomfort but do not prevent seizures",
-          "Must be given round the clock",
-          "Are contraindicated"
+          "Must be given round the clock at fixed times",
+          "Are contraindicated in every child with febrile seizures"
         ],
         optionsAr: [
-          "تمنع كل النوبات المتكررة",
+          "تمنع كل النوبات المتكررة للتشنجات الحرارية",
           "تخفف الانزعاج لكنها لا تمنع التشنجات",
-          "يجب أن تُعطى على مدار الساعة",
-          "مضادة للاستطباب"
+          "يجب أن تُعطى على مدار الساعة بأوقات ثابتة",
+          "مضادة للاستطباب عند كل طفل مصاب بتشنجات"
         ],
         correctIndex: 1,
         explanation: "Antipyretics relieve fever discomfort but do not prevent febrile seizures, as fever control does not stop seizure occurrence.",
@@ -3964,16 +3964,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 10 month old has a first febrile seizure lasting 3 minutes. The priority is:",
         questionAr: "طفل عمره 10 أشهر لديه أول تشنج حراري استمر 3 دقائق. الأولوية:",
         options: [
-          "Discharge without review",
+          "Discharge home without any medical review or assessment",
           "Urgent assessment for possible CNS infection",
-          "Home observation only",
-          "Start anticonvulsants"
+          "Home observation only by parents without hospital review",
+          "Start anticonvulsant medicines immediately for long term"
         ],
         optionsAr: [
-          "الخروج دون مراجعة",
+          "الخروج دون مراجعة طبية أو تقييم لحالة الطفل الصغير",
           "تقييم عاجل لاحتمال عدوى الجهاز العصبي المركزي",
-          "مراقبة منزلية فقط",
-          "بدء مضادات الاختلاج"
+          "مراقبة منزلية فقط من الوالدين دون مراجعة",
+          "بدء مضادات الاختلاج فوراً على المدى الطويل"
         ],
         correctIndex: 1,
         explanation: "Urgent assessment is needed for infants under 12 months to rule out CNS infection, not immediate discharge or anticonvulsants.",
@@ -3984,16 +3984,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent asks whether the seizure damaged the brain. The best answer is:",
         questionAr: "تسأل أم إن كان التشنج أتلف دماغ الطفل. أفضل جواب:",
         options: [
-          "It always causes damage",
-          "It causes epilepsy in most children",
+          "It always causes permanent brain damage in every child",
+          "It causes epilepsy in most children who have one",
           "A simple febrile seizure does not cause brain damage",
-          "It requires lifelong medication"
+          "It requires lifelong anticonvulsant medication for child"
         ],
         optionsAr: [
-          "يسبب تلفاً دائماً",
-          "يسبب الصرع لدى معظم الأطفال",
+          "يسبب تلفاً دائماً للدماغ عند كل طفل مصاب به",
+          "يسبب الصرع لدى معظم الأطفال المصابين به",
           "التشنج الحراري البسيط لا يسبب تلفاً للدماغ",
-          "يتطلب أدوية مدى الحياة"
+          "يتطلب أدوية مدى الحياة مضادة للاختلاج"
         ],
         correctIndex: 2,
         explanation: "Reassure parents that simple febrile seizures do not cause brain damage, avoiding misinformation about epilepsy or medication.",
@@ -4004,15 +4004,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding after a febrile seizure needs immediate escalation?",
         questionAr: "أي موجودة بعد تشنج حراري تحتاج تصعيداً فورياً؟",
         options: [
-          "The child cries",
-          "The child wants water",
-          "The fever is 38.5",
+          "The child cries loudly and seeks comfort from his parent",
+          "The child wants water to drink after the seizure",
+          "The fever is 38.5 degrees after the seizure ends",
           "The child remains drowsy and does not return to normal"
         ],
         optionsAr: [
-          "يبكي الطفل",
-          "يريد الطفل ماء",
-          "الحرارة 38.5",
+          "يبكي الطفل بصوت عالٍ ويطلب راحة الوالد",
+          "يريد الطفل ماء للشرب بعد حدوث التشنج",
+          "الحرارة 38.5 درجة بعد انتهاء التشنج الحراري",
           "يبقى الطفل نعساً ولا يعود لحالته الطبيعية"
         ],
         correctIndex: 3,
@@ -4035,16 +4035,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "FLACC assesses pain using:",
         questionAr: "يقيس FLACC الألم باستخدام:",
         options: [
-          "Blood pressure and heart rate only",
+          "Blood pressure and heart rate only, measured by monitor",
           "Face, legs, activity, cry and consolability",
-          "A blood test",
-          "Pupil size only"
+          "A blood test taken from a vein in the arm",
+          "Pupil size only, checked with a torch light"
         ],
         optionsAr: [
-          "ضغط الدم ومعدل ضربات القلب فقط",
+          "ضغط الدم ومعدل ضربات القلب فقط بالمراقب الإلكتروني",
           "الوجه، الساقين، النشاط، البكاء، وقابلية التهدئة",
-          "تحليل دم",
-          "حجم البؤبؤ فقط"
+          "تحليل دم مأخوذ من وريد في ذراع الطفل",
+          "حجم البؤبؤ فقط المفحوص بضوء مصباح صغير في العين"
         ],
         correctIndex: 1,
         explanation: "FLACC measures face, legs, activity, cry, and consolability, assessing behaviour, not vital signs or tests, which are indirect pain markers.",
@@ -4115,16 +4115,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child lies still and withdrawn after surgery. This means:",
         questionAr: "طفل يستلقي ساكناً منسحباً بعد الجراحة. هذا يعني:",
         options: [
-          "He is comfortable",
+          "He is comfortable and completely pain free after surgery",
           "He may still be in pain and needs assessment",
-          "He is asleep",
-          "Pain is impossible"
+          "He is asleep deeply and should not be disturbed",
+          "Pain is impossible after this type of operation"
         ],
         optionsAr: [
-          "هو مرتاح",
+          "هو مرتاح وخالٍ تماماً من الألم بعد الجراحة الكبرى",
           "قد يكون ما زال يعاني من الألم ويحتاج إلى تقييم",
-          "هو نائم",
-          "الألم مستحيل"
+          "هو نائم بعمق ولا يجب إزعاجه إطلاقاً",
+          "الألم مستحيل بعد هذا النوع من العمليات"
         ],
         correctIndex: 1,
         explanation: "Withdrawal may indicate pain, not comfort or sleep, so assessment is needed to ensure adequate analgesia, not assuming resolution.",
@@ -4176,15 +4176,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة عن تبليغ الوالد عن الألم صحيحة؟",
         options: [
           "It is a strong secondary source, especially for non-verbal children",
-          "It should be ignored",
-          "It replaces the child's report always",
-          "It is unreliable in all cases"
+          "It should be ignored completely when assessing child pain levels in hospital",
+          "It replaces the child report always, even when child can speak clearly",
+          "It is unreliable in all cases and should never be used by nurses"
         ],
         optionsAr: [
           "إنه مصدر ثانوي قوي، خاصة للأطفال غير القادرين على الكلام",
-          "يجب تجاهله",
-          "يحل محل تقرير الطفل دائماً",
-          "غير موثوق به في جميع الحالات"
+          "يجب تجاهله تماماً عند تقييم مستويات ألم الطفل في المستشفى",
+          "يحل محل تقرير الطفل دائماً حتى عندما يستطيع الكلام بوضوح",
+          "غير موثوق به في جميع الحالات ولا يجب استخدامه أبداً"
         ],
         correctIndex: 0,
         explanation: "Parents' reports are valuable as they understand the child's normal behaviour, aiding assessment, especially in non-verbal children.",
@@ -4215,16 +4215,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 4 year old is scheduled for a blood test. The best preparation is:",
         questionAr: "طفل عمره 4 سنوات سيُسحب منه دم. أفضل تحضير:",
         options: [
-          "Telling him it will not hurt at all",
-          "No explanation",
+          "Telling him it will not hurt at all, when it may sting a little during test",
+          "No explanation given to the child before the blood test procedure starts",
           "An honest simple explanation with play and a choice of comfort position",
-          "Restraining without words"
+          "Restraining him firmly without any words of explanation or comfort given"
         ],
         optionsAr: [
-          "إخبار الطفل أنه لن يؤلم على الإطلاق",
-          "بدون شرح",
+          "إخبار الطفل أنه لن يؤلم على الإطلاق بينما قد يلسع قليلاً",
+          "بدون شرح مقدم للطفل قبل بدء إجراء فحص الدم إطلاقاً",
           "شرح بسيط وصادق مع اللعب واختيار وضعية مريحة",
-          "التثبيت بالقوة بدون كلام"
+          "التثبيت بالقوة بدون كلام أو شرح أو راحة مقدمة له"
         ],
         correctIndex: 2,
         explanation: "Honest explanations with play reduce anxiety, build trust, and empower the child, making the procedure less stressful.",
@@ -4256,15 +4256,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي تغيير يحسن رعاية الألم في قسم الأطفال أكثر؟",
         options: [
           "Documented tool, score, intervention and reassessment for every child",
-          "Assessing pain only when the child cries",
-          "Using vital signs alone",
-          "Recording a single score per admission"
+          "Assessing pain only when the child cries loudly on the ward during day",
+          "Using vital signs alone to judge pain in every child on the ward",
+          "Recording a single pain score per hospital admission for each child"
         ],
         optionsAr: [
           "أداة موثقة، الدرجة، التدخل، وإعادة التقييم لكل طفل",
-          "تقييم الألم فقط عندما يبكي الطفل",
-          "استخدام العلامات الحيوية وحدها",
-          "تسجيل درجة واحدة لكل دخول"
+          "تقييم الألم فقط عندما يبكي الطفل بصوت عالٍ في الجناح",
+          "استخدام العلامات الحيوية وحدها للحكم على الألم لكل طفل",
+          "تسجيل درجة واحدة لكل دخول للمستشفى لكل طفل مريض"
         ],
         correctIndex: 0,
         explanation: "Documenting tool, score, intervention, and reassessment ensures systematic pain management, improving care quality and outcomes.",
@@ -4346,16 +4346,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Paracetamol dose for a child is:",
         questionAr: "جرعة الباراسيتامول للطفل هي:",
         options: [
-          "50 mg/kg every 2 hours",
+          "50 mg/kg every 2 hours around the clock",
           "10 to 15 mg/kg every 4 to 6 hours",
-          "1 mg/kg daily",
-          "100 mg/kg once"
+          "1 mg/kg daily as a single dose only",
+          "100 mg/kg once as a single large dose"
         ],
         optionsAr: [
-          "50 ملغ/كغ كل ساعتين",
+          "50 ملغ/كغ كل ساعتين على مدار الساعة",
           "10 إلى 15 ملغ/كغ كل 4 إلى 6 ساعات",
-          "1 ملغ/كغ يومياً",
-          "100 ملغ/كغ مرة واحدة"
+          "1 ملغ/كغ يومياً كجرعة واحدة فقط",
+          "100 ملغ/كغ مرة واحدة كجرعة كبيرة"
         ],
         correctIndex: 1,
         explanation: "10-15 mg/kg every 4-6 hours is safe; higher or more frequent doses risk liver toxicity, so the daily maximum must also be checked.",
@@ -4366,16 +4366,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Ibuprofen should be avoided in:",
         questionAr: "يُتجنب الإيبوبروفين في:",
         options: [
-          "Mild fever",
-          "A healthy toddler",
+          "Mild fever in an otherwise well hydrated child",
+          "A healthy toddler with normal kidney function",
           "Dehydration and renal impairment",
-          "Post operative pain"
+          "Post operative pain after minor day surgery"
         ],
         optionsAr: [
-          "الحمى الخفيفة",
-          "طفل سليم في سن المشي",
+          "الحمى الخفيفة عند طفل مرطب جيداً",
+          "طفل سليم في سن المشي بوظائف كلى طبيعية",
           "الجفاف والقصور الكلوي",
-          "الألم بعد الجراحة"
+          "الألم بعد الجراحة البسيطة اليومية الصغرى"
         ],
         correctIndex: 2,
         explanation: "Ibuprofen can worsen renal function in dehydration or renal impairment, so it is avoided until perfusion and urine output recover.",
@@ -4407,15 +4407,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "بعد جرعة أفيون على الممرضة مراقبة:",
         options: [
           "Sedation score and respiratory rate",
-          "Blood glucose only",
-          "Urine colour only",
-          "Weight"
+          "Blood glucose level only, checked once daily",
+          "Urine colour only, observed in the nappy",
+          "Body weight measured on scales each morning"
         ],
         optionsAr: [
           "درجة التهدئة ومعدل التنفس",
-          "سكر الدم فقط",
-          "لون البول فقط",
-          "الوزن"
+          "سكر الدم فقط المفحوص مرة يومياً",
+          "لون البول فقط الملاحظ في الحفاضة",
+          "الوزن المقاس على الميزان كل صباح"
         ],
         correctIndex: 0,
         explanation: "Sedation score and respiratory rate are vital as opioids depress breathing, risking hypoxia. Urine colour is irrelevant here.",
@@ -4466,15 +4466,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child on morphine has a respiratory rate of 8 and is difficult to rouse. The nurse should:",
         questionAr: "طفل على المورفين معدل تنفسه 8 وصعب الإيقاظ. على الممرضة:",
         options: [
-          "Give another dose",
-          "Document and recheck in an hour",
-          "Give paracetamol",
+          "Give another morphine dose to settle the child further down into sleep",
+          "Document the findings and recheck the child in an hour",
+          "Give paracetamol medicine and leave the child to sleep",
           "Stop the opioid, support airway and breathing and give naloxone"
         ],
         optionsAr: [
-          "إعطاء جرعة أخرى",
-          "التوثيق وإعادة الفحص خلال ساعة",
-          "إعطاء باراسيتامول",
+          "إعطاء جرعة أخرى من المورفين لتهدئة الطفل أكثر نحو النوم العميق",
+          "التوثيق وإعادة الفحص خلال ساعة للطفل النائم",
+          "إعطاء باراسيتامول وترك الطفل ينام بهدوء دون مراقبة تنفسه",
           "إيقاف الأفيون، دعم مجرى الهواء والتنفس، وإعطاء النالوكسون"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي خطة تضبط الألم بعد جراحة كبرى عند طفل أفضل؟",
         options: [
           "Scheduled paracetamol and ibuprofen with opioid for breakthrough",
-          "Opioid only when the child screams",
-          "No analgesia until pain is severe",
-          "Non-drug measures only"
+          "Opioid medicine only when the child screams in severe pain after surgery",
+          "No analgesia at all until pain becomes severe and unbearable",
+          "Non-drug measures only, with no analgesic medicines given"
         ],
         optionsAr: [
           "باراسيتامول وإيبوبروفين بجدول زمني مع أفيون للألم الاختراقي",
-          "أفيون فقط عندما يصرخ الطفل",
-          "بدون مسكنات حتى يصبح الألم شديداً",
-          "تدابير غير دوائية فقط"
+          "أفيون فقط عندما يصرخ الطفل من ألم شديد بعد العملية الجراحية الكبرى",
+          "بدون مسكنات حتى يصبح الألم شديداً لا يحتمل على الإطلاق",
+          "تدابير غير دوائية فقط دون أي مسكنات معطاة للطفل بعد الجراحة"
         ],
         correctIndex: 0,
         explanation: "Scheduled paracetamol and ibuprofen with opioid for breakthrough pain provide consistent multimodal control. Opioid alone is inadequate.",
@@ -4506,16 +4506,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Prolonged opioid use requires:",
         questionAr: "الاستخدام المطول للأفيونات يستلزم:",
         options: [
-          "Abrupt stopping",
+          "Abrupt stopping of the opioid after prolonged use",
           "Gradual weaning to prevent withdrawal",
-          "Doubling the dose",
-          "No monitoring"
+          "Doubling the dose suddenly without medical review",
+          "No monitoring of sedation or withdrawal symptoms"
         ],
         optionsAr: [
-          "الإيقاف المفاجئ",
+          "الإيقاف المفاجئ للأفيون بعد استخدام طويل",
           "الفطام التدريجي لمنع الانسحاب",
-          "مضاعفة الجرعة",
-          "بدون مراقبة"
+          "مضاعفة الجرعة فجأة دون مراجعة طبية",
+          "بدون مراقبة للتهدئة أو أعراض الانسحاب"
         ],
         correctIndex: 1,
         explanation: "Gradual weaning prevents withdrawal symptoms from prolonged opioid use. Abrupt stopping causes severe symptoms, requiring careful management.",
@@ -4577,16 +4577,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Atraumatic care aims to:",
         questionAr: "تهدف الرعاية غير المؤلمة إلى:",
         options: [
-          "Speed up discharge only",
+          "Speed up discharge only, whatever the child distress",
           "Reduce physical and psychological distress",
-          "Reduce cost",
-          "Avoid all procedures"
+          "Reduce the cost of hospital care for services",
+          "Avoid all procedures that the child may need"
         ],
         optionsAr: [
-          "تسريع الخروج فقط",
+          "تسريع الخروج فقط مهما كان ضيق الطفل",
           "تقليل الضيق الجسدي والنفسي",
-          "تقليل التكلفة",
-          "تجنب جميع الإجراءات"
+          "تقليل التكلفة لرعاية المستشفى للخدمات",
+          "تجنب جميع الإجراءات التي قد يحتاجها الطفل"
         ],
         correctIndex: 1,
         explanation: "It minimises the trauma of care itself, addressing both physical pain and emotional distress, not just discharge speed or costs.",
@@ -4617,15 +4617,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is an example of giving a child control?",
         questionAr: "أي مثال على إعطاء الطفل تحكماً؟",
         options: [
-          "Deciding the drug dose",
-          "Refusing the procedure",
-          "Choosing to go home",
+          "Deciding the drug dose to be given by nurse",
+          "Refusing the procedure completely without discussion",
+          "Choosing to go home before treatment is finished",
           "Choosing which arm for the cannula"
         ],
         optionsAr: [
-          "تحديد جرعة الدواء",
-          "رفض الإجراء",
-          "اختيار العودة للمنزل",
+          "تحديد جرعة الدواء التي ستعطيها الممرضة",
+          "رفض الإجراء تماماً دون أي مناقشة",
+          "اختيار العودة للمنزل قبل انتهاء العلاج",
           "اختيار أي ذراع للكانولا"
         ],
         correctIndex: 3,
@@ -4657,16 +4657,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Siblings of a hospitalised child often need:",
         questionAr: "يحتاج أشقاء الطفل المنوّم غالباً إلى:",
         options: [
-          "To be kept away entirely",
+          "To be kept away entirely from the hospital ward",
           "Explanation in their language and a role",
-          "No information",
-          "Punishment for regression"
+          "No information about their brother or sister illness",
+          "Punishment for regression in behaviour at home"
         ],
         optionsAr: [
-          "إبعادهم تماماً",
+          "إبعادهم تماماً عن جناح المستشفى دائماً",
           "الشرح بلغتهم ومنحهم دوراً",
-          "بدون معلومات",
-          "العقاب على التراجع السلوكي"
+          "بدون معلومات عن مرض أخيهم أو أختهم",
+          "العقاب على التراجع السلوكي في المنزل"
         ],
         correctIndex: 1,
         explanation: "Explanation reduces fear and jealousy, while keeping siblings away increases isolation. Involving them with a role supports coping.",
@@ -4697,15 +4697,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Teach-back means asking the family to:",
         questionAr: "الشرح العكسي يعني أن تطلب من الأسرة:",
         options: [
-          "Sign a form",
-          "Repeat the ward rules",
-          "Pay the bill",
+          "Sign a form confirming they received written leaflets",
+          "Repeat the ward rules back to the nursing staff",
+          "Pay the hospital bill for treatment received here",
           "Explain or show the care in their own words"
         ],
         optionsAr: [
-          "التوقيع على استمارة",
-          "تكرار قواعد القسم",
-          "دفع الفاتورة",
+          "التوقيع على استمارة تؤكد استلام النشرات",
+          "تكرار قواعد القسم على طاقم التمريض",
+          "دفع الفاتورة لعلاج المستشفى المستلم هنا",
           "شرح أو إظهار الرعاية بكلماتهم الخاصة"
         ],
         correctIndex: 3,
@@ -4718,15 +4718,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يقول والد إن الأسرة لا تستطيع تحمل تكلفة السفر للمتابعة. أفضل رد:",
         options: [
           "Ask what would help and involve social work or community services",
-          "Tell them to find a way",
-          "Cancel follow up",
-          "Ignore the concern"
+          "Tell them to find a way to afford the journey themselves somehow or other",
+          "Cancel all follow up appointments for the child from now onwards",
+          "Ignore the concern about travel costs and change the subject"
         ],
         optionsAr: [
           "السؤال عما يمكن أن يساعد وإشراك الخدمة الاجتماعية أو مجتمع الخدمات",
-          "إخباره بأن يجد طريقة",
-          "إلغاء المتابعة",
-          "تجاهل القلق"
+          "إخباره بأن يجد طريقة لتحمل تكاليف الرحلة بنفسه بأي وسيلة ممكنة لديه",
+          "إلغاء المتابعة لجميع مواعيد الطفل من الآن فصاعداً دون بديل",
+          "تجاهل القلق حول تكاليف السفر وتغيير الموضوع لشيء آخر"
         ],
         correctIndex: 0,
         explanation: "Practical barriers like cost need practical solutions. Involving social work addresses the issue better than ignoring or cancelling follow up.",
@@ -4737,16 +4737,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 3 year old is admitted for a week. Which action best supports development?",
         questionAr: "طفل عمره 3 سنوات منوّم أسبوعاً. أي إجراء يدعم تطوره أكثر؟",
         options: [
-          "Keep the child in bed all day",
+          "Keep the child in bed all day without play or activities",
           "Keep routines, bring familiar toys and provide play",
-          "Avoid all visitors",
-          "Stop all naps"
+          "Avoid all visitors from family during the hospital stay",
+          "Stop all daytime naps so the child sleeps at night"
         ],
         optionsAr: [
-          "إبقاء الطفل في السرير طوال اليوم",
+          "إبقاء الطفل في السرير طوال اليوم دون لعب أو أنشطة ترفيهية",
           "الحفاظ على الروتين، إحضار الألعاب المألوفة وتوفير اللعب",
-          "منع جميع الزوار",
-          "إيقاف جميع قيلولات النوم"
+          "منع جميع الزوار من العائلة أثناء الإقامة في المستشفى",
+          "إيقاف جميع قيلولات النوم لينام الطفل ليلاً"
         ],
         correctIndex: 1,
         explanation: "Play and routine protect development during admission, while bed rest or stopping naps disrupts growth and well-being.",
@@ -4757,16 +4757,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A family's cultural practice conflicts with ward routine. The nurse should:",
         questionAr: "تتعارض ممارسة ثقافية للأسرة مع روتين القسم. على الممرضة:",
         options: [
-          "Refuse all requests",
-          "Report the family",
+          "Refuse all requests related to cultural practice on ward",
+          "Report the family to authorities for their practice",
           "Ask about the need and negotiate a safe plan",
-          "Ignore the family"
+          "Ignore the family wishes and enforce routine strictly"
         ],
         optionsAr: [
-          "رفض جميع الطلبات",
-          "التبليغ عن الأسرة",
+          "رفض جميع الطلبات المتعلقة بالممارسة الثقافية",
+          "التبليغ عن الأسرة للسلطات بسبب ممارستها",
           "السؤال عن الحاجة التفاوض على خطة آمنة",
-          "تجاهل الأسرة"
+          "تجاهل الأسرة ورغباتها وفرض الروتين بصرامة"
         ],
         correctIndex: 2,
         explanation: "Negotiation respects culture while keeping safety, unlike refusing requests or ignoring families which damages trust and care.",
@@ -4808,16 +4808,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Bruising in a non-mobile infant should be:",
         questionAr: "الكدمات عند رضيع لا يتحرك يجب أن:",
         options: [
-          "Ignored as normal",
+          "Ignored as a normal finding in a young infant baby",
           "Treated as suspicious and referred",
-          "Attributed to play",
-          "Covered up"
+          "Attributed to play with toys during the daytime hours",
+          "Covered up with clothing so nobody notices the bruising"
         ],
         optionsAr: [
-          "تجاهلها كأمر طبيعي",
+          "تجاهلها كأمر طبيعي عند رضيع صغير السن",
           "التعامل معها كأمر مشبوه وتحويلها",
-          "نسبها إلى اللعب",
-          "إخفاؤها"
+          "نسبها إلى اللعب بالألعاب أثناء ساعات النهار",
+          "إخفاؤها بالملابس حتى لا يلاحظ أحد الكدمات"
         ],
         correctIndex: 1,
         explanation: "A baby who cannot yet move independently cannot bruise themselves, so any bruising is suspicious and must be referred.",
@@ -4888,16 +4888,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which response is correct if a child asks the nurse to keep abuse secret?",
         questionAr: "أي رد صحيح إذا طلب الطفل إبقاء الإساءة سراً؟",
         options: [
-          "Promise secrecy",
+          "Promise complete secrecy and tell nobody about the abuse disclosure",
           "Explain gently that you must tell someone who can help",
-          "Say nothing to anyone",
-          "Ask the child to tell a friend"
+          "Say nothing to anyone and pretend the conversation never happened",
+          "Ask the child to tell a friend instead of a trusted adult"
         ],
         optionsAr: [
-          "الوعد بالسرية",
+          "الوعد بالسرية التامة وعدم إخبار أحد عن إفصاح الإيذاء للطفل",
           "الشرح بلطف أنه يجب عليك إخبار شخص يمكنه المساعدة",
-          "عدم قول أي شيء لأحد",
-          "طلب إخبار صديق"
+          "عدم قول أي شيء لأحد والتظاهر بعدم حدوث الحديث",
+          "طلب إخبار صديق بدلاً من شخص بالغ موثوق"
         ],
         correctIndex: 1,
         explanation: "Honest explanation prioritizes safety, ensuring help without breaking trust. Secrecy promises endanger the child.",
@@ -4908,16 +4908,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Patterned bruising from a belt is:",
         questionAr: "الكدمات المنمطة من حزام:",
         options: [
-          "A normal finding",
-          "A birthmark",
+          "A normal finding in an active toddler who plays outside",
+          "A birthmark present since birth on the child skin",
           "Highly suggestive of inflicted injury",
-          "A sign of infection"
+          "A sign of skin infection needing antibiotic treatment"
         ],
         optionsAr: [
-          "نتيجة طبيعية",
-          "وحمة",
+          "نتيجة طبيعية عند طفل دارج نشيط يلعب خارجاً",
+          "وحمة موجودة منذ الولادة على جلد الطفل",
           "توحي بشدة بوجود إصابة متعمدة",
-          "علامة عدوى"
+          "علامة عدوى تحتاج علاجاً بالمضادات الحيوية"
         ],
         correctIndex: 2,
         explanation: "Patterned bruising matches an object, indicating non-accidental injury, unlike birthmarks or infections which lack this pattern.",
@@ -4928,15 +4928,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is a sign of neglect?",
         questionAr: "أي علامة على الإهمال؟",
         options: [
-          "A healed graze",
-          "A single missed injection",
-          "A cold",
+          "A healed graze on the knee from falling outside",
+          "A single missed vaccination injection appointment once",
+          "A common cold with runny nose and mild cough",
           "Repeated missed appointments and poor growth"
         ],
         optionsAr: [
-          "سحجة ملتئمة",
-          "حقنة واحدة فائتة",
-          "نزلة برد",
+          "سحجة ملتئمة على الركبة من السقوط خارجاً",
+          "حقنة واحدة فائتة لموعد تطعيم واحد فقط",
+          "نزلة برد مع سيلان أنف وسعال خفيف",
           "المواعيد المتكررة الفائتة وسوء النمو"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "توثيق الممرضة يجب أن يكون:",
         options: [
           "Factual, timed and in the child's own words",
-          "Interpretive and diagnostic",
-          "Brief and vague",
-          "Written days later"
+          "Interpretive and diagnostic opinions of the nurse",
+          "Brief and vague notes with no times recorded",
+          "Written days later from memory of the event"
         ],
         optionsAr: [
           "واقعية، مؤرخة، وبكلمات الطفل نفسه",
-          "تفسيرية وتشخيصية",
-          "موجزة وغامضة",
-          "تُكتب بعد أيام"
+          "تفسيرية وتشخيصية آراء الممرضة الشخصية",
+          "موجزة وغامضة ملاحظات دون أوقات مسجلة",
+          "تُكتب بعد أيام من ذاكرة الحدث"
         ],
         correctIndex: 0,
         explanation: "Factual, timed records in the child's words ensure accuracy and objectivity, avoiding interpretation or delay in documentation.",
@@ -4968,16 +4968,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 6 month old has a spiral fracture and the parents give differing accounts. The priority is:",
         questionAr: "رضيع عمره 6 أشهر لديه كسر حلزوني والوالدان يعطيان روايتين مختلفتين. الأولوية:",
         options: [
-          "Send home with analgesia",
+          "Send the baby home with analgesia medicine only today",
           "Treat the injury and refer to safeguarding immediately",
-          "Question the parents alone",
-          "Wait for the next appointment"
+          "Question the parents alone to test their differing accounts",
+          "Wait for the next routine appointment to review fracture"
         ],
         optionsAr: [
-          "الإرسال للمنزل مع المسكنات",
+          "الإرسال للمنزل مع المسكنات فقط اليوم",
           "علاج الإصابة والتحويل للحماية فوراً",
-          "استجواب الوالدين بمفردهما",
-          "انتظار الموعد القادم"
+          "استجواب الوالدين بمفردهما لاختبار رواياتهما",
+          "انتظار الموعد القادم الروتيني لمراجعة الكسر"
         ],
         correctIndex: 1,
         explanation: "Any fracture in a non-mobile infant is concerning, and differing accounts require immediate safeguarding referral alongside injury treatment.",
@@ -4988,16 +4988,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which action is outside the nurse's role?",
         questionAr: "أي إجراء خارج دور الممرضة؟",
         options: [
-          "Recording observations",
-          "Referring to the safeguarding lead",
+          "Recording factual observations in the child clinical notes",
+          "Referring the concern to the safeguarding lead nurse",
           "Interviewing the family to test the abuse allegation",
-          "Treating the child's injuries"
+          "Treating the child injuries and providing pain relief"
         ],
         optionsAr: [
-          "تسجيل الملاحظات",
-          "التحويل لمسؤول الحماية",
+          "تسجيل الملاحظات الواقعية في ملاحظات الطفل",
+          "التحويل لمسؤول الحماية الممرضة المسؤولة",
           "مقابلة الأسرة لاختبار ادعاء الإيذاء",
-          "علاج إصابات الطفل"
+          "علاج إصابات الطفل وتوفير تسكين الألم"
         ],
         correctIndex: 2,
         explanation: "Interviewing to test allegations is investigative, outside nursing scope; focus on observation, referral, and treatment.",
@@ -5008,15 +5008,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child with repeated genital soreness and sexualised behaviour should be:",
         questionAr: "طفل لديه ألم تناسلي متكرر وسلوك جنسي يجب أن:",
         options: [
-          "Told off for behaviour",
-          "Given antibiotics and discharged",
-          "Ignored",
+          "Told off firmly for the sexualised behaviour shown",
+          "Given antibiotics and discharged home without referral",
+          "Ignored completely because children explore their bodies",
           "Assessed and referred under safeguarding procedures"
         ],
         optionsAr: [
-          "توبيخه على السلوك",
-          "إعطاؤه مضادات حيوية وتخريجه",
-          "تجاهله",
+          "توبيخه على السلوك الجنسي الظاهر منه",
+          "إعطاؤه مضادات حيوية وتخريجه دون تحويل",
+          "تجاهله تماماً لأن الأطفال يستكشفون أجسادهم",
           "التقييم والتحويل وفق إجراءات الحماية"
         ],
         correctIndex: 3,
@@ -5079,15 +5079,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Asking an adolescent directly about suicide:",
         questionAr: "السؤال المباشر للمراهق عن الانتحار:",
         options: [
-          "Increases the risk",
-          "Is forbidden",
-          "Should be avoided",
+          "Increases the risk of suicide in adolescents who are asked",
+          "Is forbidden practice for nurses in every clinical setting",
+          "Should be avoided completely to keep the teenager safe",
           "Does not plant the idea and can open honest discussion"
         ],
         optionsAr: [
-          "يزيد الخطر",
-          "ممنوع",
-          "يجب تجنبه",
+          "يزيد الخطر للانتحار عند المراهقين المسؤولين",
+          "ممنوع ممارسته للممرضات في كل بيئة سريرية",
+          "يجب تجنبه تماماً للحفاظ على سلامة المراهق",
           "لا يزرع الفكرة ويمكن أن يفتح نقاشاً صادقاً"
         ],
         correctIndex: 3,
@@ -5100,15 +5100,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "إيذاء الذات غير الانتحاري هو:",
         options: [
           "Deliberate harm without intent to die",
-          "Always a suicide attempt",
-          "Attention seeking only",
-          "A normal phase"
+          "Always a suicide attempt with intent to die present",
+          "Attention seeking only, with no distress behind behaviour",
+          "A normal phase of adolescence needing no assessment"
         ],
         optionsAr: [
           "أذى متعمد دون نية الموت",
-          "دائمًا محاولة انتحار",
-          "لفت انتباه فقط",
-          "مرحلة طبيعية"
+          "دائمًا محاولة انتحار مع نية موت موجودة",
+          "لفت انتباه فقط دون ضيق خلف السلوك",
+          "مرحلة طبيعية من المراهقة لا تحتاج تقييماً"
         ],
         correctIndex: 0,
         explanation: "Non-suicidal self-injury involves intentional harm without suicidal intent, unlike suicide attempts which aim to end life.",
@@ -5180,15 +5180,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "خطة الأمان يجب أن تشمل:",
         options: [
           "Warning signs, coping steps, contacts and access to means",
-          "Only a phone number",
-          "A promise to be happy",
-          "No family involvement"
+          "Only a phone number written on a card for crisis times at night",
+          "A promise to be happy and never feel distressed again",
+          "No family involvement in supporting the teenager at home"
         ],
         optionsAr: [
           "علامات تحذيرية، خطوات التأقلم، جهات الاتصال وإمكانية الوصول للوسائل",
-          "رقم هاتف فقط",
-          "وعد بأن يكون سعيداً",
-          "لا توجد مشاركة عائلية"
+          "رقم هاتف فقط مكتوب على بطاقة لأوقات الأزمة أثناء الليل دون غيره إطلاقاً",
+          "وعد بأن يكون سعيداً ولا يشعر بالضيق مجدداً في أي وقت لاحق",
+          "لا توجد مشاركة عائلية في دعم المراهق بالمنزل أو المدرسة إطلاقاً"
         ],
         correctIndex: 0,
         explanation: "A safety plan must include warning signs, coping steps, contacts, and restricting access to means, as a written plan reduces risk at the moment of crisis.",
@@ -5219,16 +5219,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 15 year old discloses cutting and asks the nurse not to tell anyone. The nurse should:",
         questionAr: "مراهق عمره 15 أفصح عن جرح نفسه وطلب ألا تخبر الممرضة أحداً. على الممرضة:",
         options: [
-          "Promise secrecy",
-          "Ignore the disclosure",
+          "Promise complete secrecy and tell nobody about the cutting disclosure at all",
+          "Ignore the disclosure completely and change subject to school work topics",
           "Explain the limits of confidentiality and involve the mental health team",
-          "Tell the whole school"
+          "Tell the whole school staff and students about the teenager self harm"
         ],
         optionsAr: [
-          "الوعد بالسرية",
-          "تجاهل الإفصاح",
+          "الوعد بالسرية التامة وعدم إخبار أحد عن إفصاح القطع إطلاقاً",
+          "تجاهل الإفصاح تماماً وتغيير الموضوع لمواضيع العمل المدرسي",
           "شرح حدود السرية وإشراك فريق الصحة النفسية",
-          "إخبار المدرسة بأكملها"
+          "إخبار المدرسة بأكملها طاقماً وطلاباً عن إيذاء المراهق لنفسه"
         ],
         correctIndex: 2,
         explanation: "The nurse should explain confidentiality limits and involve the mental health team, as risk of harm requires sharing with those who can help, not secrecy.",
@@ -5290,16 +5290,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The adolescent brain is more vulnerable to addiction because:",
         questionAr: "دماغ المراهق أكثر عرضة للإدمان لأن:",
         options: [
-          "The brain is fully mature",
-          "Dopamine is absent",
+          "The brain is fully mature by early adolescence years",
+          "Dopamine is absent from the adolescent brain reward system",
           "The reward system matures before the control system",
-          "Memory is poor"
+          "Memory is poor so consequences are forgotten quickly"
         ],
         optionsAr: [
-          "الدماغ ناضج بالكامل",
-          "الدوبامين غائب",
+          "الدماغ ناضج بالكامل في سنوات المراهقة المبكرة",
+          "الدوبامين غائب من نظام مكافأة دماغ المراهق",
           "نظام المكافأة ينضج قبل نظام التحكم",
-          "الذاكرة ضعيفة"
+          "الذاكرة ضعيفة لذا تُنسى العواقب بسرعة كبيرة"
         ],
         correctIndex: 2,
         explanation: "The reward system matures earlier, increasing addiction risk, while the control system lags, making impulse management harder.",
@@ -5331,15 +5331,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "تدخين النيكوتين الإلكتروني:",
         options: [
           "Not harmless and predicts later smoking",
-          "Completely safe",
-          "Free of nicotine",
-          "Recommended for stress"
+          "Completely safe for adolescent lungs and brain development",
+          "Free of nicotine in every vaping product sold",
+          "Recommended for stress relief in anxious teenagers daily"
         ],
         optionsAr: [
           "ليس غير ضار ويتنبأ بالتدخين لاحقاً",
-          "آمن تماماً",
-          "خالٍ من النيكوتين",
-          "موصى به للتوتر"
+          "آمن تماماً لرئتي المراهق وتطور دماغه",
+          "خالٍ من النيكوتين في كل منتج تدخين إلكتروني",
+          "موصى به للتوتر لتخفيفه عند المراهقين القلقين"
         ],
         correctIndex: 0,
         explanation: "Vaping delivers high nicotine levels, irritating airways, and is not harmless, contradicting claims of safety or stress relief.",
@@ -5350,16 +5350,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which approach is most effective for risky drinking?",
         questionAr: "أي أسلوب أنجح للشرب الخطر؟",
         options: [
-          "Lecturing and shaming",
+          "Lecturing and shaming the teenager about drinking behaviour",
           "Brief intervention with motivational interviewing",
-          "Ignoring it",
-          "Immediate discharge"
+          "Ignoring it completely and hoping it stops by itself",
+          "Immediate discharge from services without any support offered"
         ],
         optionsAr: [
-          "المحاضرات والتأنيب",
+          "المحاضرات والتأنيب للمراهق حول سلوك الشرب",
           "التدخل الموجز مع المقابلة التحفيزية",
-          "تجاهله",
-          "الخروج الفوري"
+          "تجاهله تماماً والأمل أن يتوقف من تلقاء نفسه",
+          "الخروج الفوري من الخدمات دون أي دعم مقدم"
         ],
         correctIndex: 1,
         explanation: "Motivational interviewing reduces harm by engaging adolescents, unlike lecturing, ignoring, or immediate discharge, which are ineffective.",
@@ -5370,16 +5370,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which harm reduction advice is correct?",
         questionAr: "أي نصيحة لتقليل الضرر صحيحة؟",
         options: [
-          "Use alone so no one sees",
-          "Mix substances to reduce dose",
+          "Use substances alone so no one sees what you are doing",
+          "Mix substances together to reduce the dose of each one",
           "Do not drive after using and never share needles",
-          "Use faster to finish sooner"
+          "Use faster and take more to finish sooner than others"
         ],
         optionsAr: [
-          "استخدم بمفردك كي لا يراك أحد",
-          "اخلط المواد لتقليل الجرعة",
+          "استخدم بمفردك كي لا يراك أحد ماذا تفعل في الخفاء وحيداً",
+          "اخلط المواد لتقليل الجرعة من كل واحدة منها",
           "لا تقد السيارة بعد الاستخدام ولا تشارك الإبر أبداً",
-          "استخدم بشكل أسرع للانتهاء مبكراً"
+          "استخدم بشكل أسرع للانتهاء مبكراً من الآخرين"
         ],
         correctIndex: 2,
         explanation: "Avoiding driving and sharing needles reduces overdose and infection risk, while other options increase harm.",
@@ -5411,15 +5411,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "الموافقة على النشاط الجنسي تشترط:",
         options: [
           "Freedom, information and capacity to understand",
-          "Being over 16 only",
-          "Parental permission always",
-          "Silence"
+          "Being over 16 only, with nothing else required at all",
+          "Parental permission always, whatever the young person wishes",
+          "Silence from the person, taken as agreement to activity"
         ],
         optionsAr: [
           "الحرية، المعلومات والقدرة على الفهم",
-          "كونه فوق 16 فقط",
-          "إذن الوالدين دائماً",
-          "الصمت"
+          "كونه فوق 16 فقط دون أي شيء آخر مطلوب",
+          "إذن الوالدين دائماً مهما كانت رغبة الشاب",
+          "الصمت من الشخص مأخوذ كموافقة على النشاط"
         ],
         correctIndex: 0,
         explanation: "Freedom and understanding ensure informed, voluntary consent, not just age or silence, which may hide coercion.",
@@ -5470,15 +5470,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 16 year old discloses unprotected sex and asks for confidential help. The nurse should:",
         questionAr: "مراهق عمره 16 أفصح عن جنس غير محمي وطلب مساعدة سرية. على الممرضة:",
         options: [
-          "Inform the parents immediately",
-          "Refuse to discuss it",
-          "Moralise about behaviour",
+          "Inform the parents immediately about the unprotected sex disclosure made",
+          "Refuse to discuss it with the teenager at all in clinic",
+          "Moralise about behaviour and lecture on right and wrong choices",
           "Offer confidential advice, testing and contraception within local law"
         ],
         optionsAr: [
-          "إبلاغ الوالدين فوراً",
-          "رفض مناقشتها",
-          "إعطاء عظات حول السلوك",
+          "إبلاغ الوالدين فوراً عن إفصاح الجنس غير المحمي الذي أخبرك به المراهق",
+          "رفض مناقشتها مع المراهق إطلاقاً في العيادة أو أي مكان آخر",
+          "إعطاء عظات حول السلوك والمحاضرة عن الصواب والخطأ الأخلاقي",
           "تقديم مشورة سرية، اختبارات ووسائل منع الحمل ضمن القانون المحلي"
         ],
         correctIndex: 3,
@@ -5492,14 +5492,14 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         options: [
           "Opioid use",
           "Anxiety only",
-          "Asthma",
-          "Diabetes"
+          "Asthma disease",
+          "Diabetes mellitus"
         ],
         optionsAr: [
           "استخدام المواد الأفيونية",
-          "القلق فقط",
-          "الربو",
-          "السكري"
+          "القلق فقط دون أي سبب آخر محتمل",
+          "الربو مرض في الجهاز التنفسي",
+          "السكري مرض استقلابي مزمن"
         ],
         correctIndex: 0,
         explanation: "Pinpoint pupils with weight loss and social withdrawal suggest opioid use, not anxiety, asthma, or diabetes, which lack these specific indicators.",
@@ -5510,16 +5510,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests exploitation rather than experimentation?",
         questionAr: "أي موجودة توحي بالاستغلال لا التجربة؟",
         options: [
-          "Trying alcohol once at a party",
+          "Trying alcohol once at a party with friends of similar age group",
           "An older boyfriend controlling money and phone plus unexplained gifts",
-          "Curiosity about vaping",
-          "Occasional cannabis at weekends"
+          "Curiosity about vaping products seen advertised on social media platforms",
+          "Occasional cannabis use at weekends with peers from school friendship group"
         ],
         optionsAr: [
-          "تجربة الكحول مرة في حفلة",
+          "تجربة الكحول مرة في حفلة مع أصدقاء من نفس العمر والمدرسة",
           "صديق أكبر سناً يتحكم بالمال والهاتف بالإضافة إلى هدايا غير مبررة",
-          "الفضول بشأن التدخين الإلكتروني",
-          "القنب العرضي في عطلات نهاية الأسبوع"
+          "الفضول بشأن التدخين الإلكتروني المعلن على منصات التواصل",
+          "القنب العرضي في عطلات نهاية الأسبوع مع أقران المدرسة والأصدقاء المقربين"
         ],
         correctIndex: 1,
         explanation: "Control, gifts, and unexplained items indicate exploitation, unlike experimentation, which lacks coercive elements.",
@@ -5541,15 +5541,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The paediatric assessment triangle includes:",
         questionAr: "يشمل مثلث تقييم الطفل:",
         options: [
-          "Weight, height and age",
-          "Blood tests",
-          "Urine output only",
+          "Weight, height and age measured at clinic appointment",
+          "Blood tests taken from vein for laboratory analysis",
+          "Urine output only, measured over twenty four hours",
           "Appearance, work of breathing and circulation"
         ],
         optionsAr: [
-          "الوزن، الطول والعمر",
-          "تحاليل الدم",
-          "إخراج البول فقط",
+          "الوزن، الطول والعمر المقاسة عند موعد العيادة",
+          "تحاليل الدم المأخوذة من الوريد للتحليل المخبري",
+          "إخراج البول فقط المقاس خلال أربع وعشرين ساعة",
           "المظهر، جهد التنفس والدورة الدموية"
         ],
         correctIndex: 3,
@@ -5642,15 +5642,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "لرضيع واعٍ مختنق على الممرضة أن تعطي:",
         options: [
           "Back blows and chest thrusts",
-          "Abdominal thrusts",
-          "A drink of water",
-          "A finger sweep"
+          "Abdominal thrusts given to the infant abdomen",
+          "A drink of water to wash object down",
+          "A finger sweep blindly inside the mouth"
         ],
         optionsAr: [
           "ضربات على الظهر وضغطات على الصدر",
-          "ضغطات على البطن",
-          "شرب الماء",
-          "مسح بالإصبع"
+          "ضغطات على البطن تعطى لبطن الرضيع",
+          "شرب الماء لغسل الجسم الغريب لأسفل",
+          "مسح بالإصبع بشكل أعمى داخل الفم"
         ],
         correctIndex: 0,
         explanation: "Back blows and chest thrusts clear infant airways safely, unlike abdominal thrusts or water, which are inappropriate for infants.",
@@ -5741,16 +5741,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 6 month old is floppy, mottled and has a capillary refill of 5 seconds. The nurse should:",
         questionAr: "رضيع عمره 6 أشهر مرتخٍ ومتبقع وامتلاء شعيراته 5 ثوانٍ. على الممرضة:",
         options: [
-          "Give oral fluids",
+          "Give oral fluids by mouth to the floppy infant",
           "Call for help, give oxygen and a fluid bolus",
-          "Wait for blood results",
-          "Arrange a routine review"
+          "Wait for blood test results before giving treatment",
+          "Arrange a routine review appointment next week sometime"
         ],
         optionsAr: [
-          "إعطاء سوائل فموية",
+          "إعطاء سوائل فموية بالفم للرضيع المترهل المبرقش الجلد",
           "طلب المساعدة، إعطاء الأكسجين وجرعة بلعة من السوائل",
-          "انتظار نتائج الدم",
-          "ترتيب مراجعة روتينية"
+          "انتظار نتائج الدم قبل إعطاء أي علاج للرضيع المترهل",
+          "ترتيب مراجعة روتينية الأسبوع القادم في وقت ما"
         ],
         correctIndex: 1,
         explanation: "Floppiness, mottling, and slow capillary refill indicate shock needing oxygen, fluids, and help, not waiting or oral fluids.",
@@ -5761,16 +5761,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which habit most reduces risk during a paediatric emergency?",
         questionAr: "أي عادة تقلل الخطر أكثر أثناء طارئ طفل؟",
         options: [
-          "Everyone acting independently",
-          "Silence during resuscitation",
+          "Everyone acting independently without communicating with team",
+          "Silence during resuscitation with no verbal updates given",
           "Closed loop communication with named roles",
-          "One person doing everything"
+          "One person doing everything alone without asking for help"
         ],
         optionsAr: [
-          "تصرف الجميع بشكل مستقل",
-          "الصمت أثناء الإنعاش",
+          "تصرف الجميع بشكل مستقل دون تواصل مع الفريق",
+          "الصمت أثناء الإنعاش دون تحديثات لفظية مقدمة",
           "التواصل المغلق مع أدوار محددة بالأسماء",
-          "شخص واحد يفعل كل شيء"
+          "شخص واحد يفعل كل شيء وحده دون طلب مساعدة"
         ],
         correctIndex: 2,
         explanation: "Closed loop communication with named roles reduces errors, unlike independent actions or silence which increase confusion.",
@@ -5852,15 +5852,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which treatment is indicated for croup with stridor at rest?",
         questionAr: "أي علاج يُشار إليه في الخانوق مع صرير في الراحة؟",
         options: [
-          "Antibiotics",
-          "Salbutamol alone",
-          "Chest physiotherapy",
+          "Antibiotic medicines for presumed bacterial infection",
+          "Salbutamol inhaler alone without steroid treatment",
+          "Chest physiotherapy with percussion and drainage",
           "Dexamethasone and nebulised adrenaline"
         ],
         optionsAr: [
-          "المضادات الحيوية",
-          "سالبوتامول بمفرده",
-          "العلاج الطبيعي للصدر",
+          "المضادات الحيوية لعدوى بكتيرية مفترضة في الحلق",
+          "سالبوتامول بمفرده دون علاج بالستيرويدات",
+          "العلاج الطبيعي للصدر مع الطرق والتصريف",
           "ديكساميثازون والأدرينالين المستنشق بالرذاذ"
         ],
         correctIndex: 3,
@@ -5892,16 +5892,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Oxygen is usually started in bronchiolitis when saturation falls below:",
         questionAr: "يُبدأ الأكسجين في التهاب القصيبات عادة عندما ينخفض التشبع تحت:",
         options: [
-          "98 per cent",
+          "Below 98 per cent saturation in air",
           "90 to 92 per cent",
-          "85 per cent",
-          "80 per cent"
+          "Below 85 per cent saturation in air",
+          "Below 80 per cent saturation in air"
         ],
         optionsAr: [
-          "98 بالمئة",
+          "أقل من 98 بالمئة تشبع في الهواء",
           "90 إلى 92 بالمئة",
-          "85 بالمئة",
-          "80 بالمئة"
+          "أقل من 85 بالمئة تشبع في الهواء",
+          "أقل من 80 بالمئة تشبع في الهواء"
         ],
         correctIndex: 1,
         explanation: "Oxygen is started at 90-92% saturation, balancing need and risk, unlike lower thresholds (80-85%) or higher (98%), which are less common.",
@@ -5953,15 +5953,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "دعم التغذية في التهاب القصيبات يجب أن يكون:",
         options: [
           "Small frequent feeds or a nasogastric tube",
-          "Large feeds once daily",
-          "No fluids",
-          "Only intravenous for all"
+          "Large milk feeds given once daily only",
+          "No fluids at all until breathing improves",
+          "Only intravenous fluids for all babies admitted"
         ],
         optionsAr: [
           "وجبات صغيرة ومتكررة أو أنبوب أنفي معدي",
-          "وجبات كبيرة مرة يومياً",
-          "لا سوائل",
-          "وريدي فقط للجميع"
+          "وجبات كبيرة مرة يومياً فقط للرضيع المصاب بالتهاب القصيبات",
+          "لا سوائل إطلاقاً حتى يتحسن التنفس",
+          "وريدي فقط للجميع من الأطفال المدخلين"
         ],
         correctIndex: 0,
         explanation: "Small frequent feeds or a nasogastric tube prevent dehydration and fatigue, unlike large feeds or no fluids.",
@@ -5972,16 +5972,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 3 month old with bronchiolitis has a respiratory rate of 70, grunting and is not feeding. The priority is:",
         questionAr: "رضيع عمره 3 أشهر بالتهاب قصيبات معدل تنفسه 70 مع شخير ولا يتغذى. الأولوية:",
         options: [
-          "Give salbutamol and observe",
+          "Give salbutamol inhaler and observe in waiting area",
           "Escalate for high flow oxygen and feeding support",
-          "Send home",
-          "Give antibiotics"
+          "Send the baby home with parents to watch breathing",
+          "Give antibiotics immediately without oxygen assessment"
         ],
         optionsAr: [
-          "إعطاء سالبوتامول والمراقبة",
+          "إعطاء سالبوتامول والمراقبة في منطقة الانتظار",
           "التصعيد لأكسجين عالي التدفق ودعم التغذية",
-          "الإرسال للمنزل",
-          "إعطاء المضادات الحيوية"
+          "الإرسال للمنزل مع الوالدين لمراقبة التنفس",
+          "إعطاء المضادات الحيوية فوراً دون تقييم أكسجين"
         ],
         correctIndex: 1,
         explanation: "High respiratory rate, grunting, and poor feeding indicate severe bronchiolitis needing oxygen and feeding support.",
@@ -6012,15 +6012,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests epiglottitis rather than croup?",
         questionAr: "أي موجودة توحي بلسان المزمار لا الخانوق؟",
         options: [
-          "Barking cough",
-          "Hoarse cry with a runny nose",
-          "Wheeze on expiration",
+          "Barking cough like a seal, worse at night time in bed",
+          "Hoarse cry with a runny nose and mild fever present",
+          "Wheeze heard on expiration with prolonged expiratory phase",
           "Drooling and a muffled voice in a child sitting forward"
         ],
         optionsAr: [
-          "سعال نباحي",
-          "صوت أجش مع سيلان أنفي",
-          "أزيز عند الزفير",
+          "سعال نباحي مثل الفقمة أسوأ ليلاً في الفراش أثناء النوم",
+          "صوت أجش مع سيلان أنفي وحمى خفيفة موجودة عند الطفل",
+          "أزيز عند الزفير مع مرحلة زفير مطولة وضيق تنفس",
           "سيلان اللعاب والصوت المكتوم في طفل يجلس مائلًا للأمام"
         ],
         correctIndex: 3,
@@ -6143,16 +6143,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which rule applies to intravenous potassium?",
         questionAr: "أي قاعدة تنطبق على البوتاسيوم الوريدي؟",
         options: [
-          "Give as a fast bolus",
-          "Give undiluted",
+          "Give as a fast intravenous bolus push injection",
+          "Give undiluted potassium directly from the ampoule",
           "Never give a bolus and always use a pump",
-          "Give before urine output"
+          "Give before urine output is established in child"
         ],
         optionsAr: [
-          "يُعطى كجرعة تحميلية سريعة",
-          "يُعطى بدون تمديد",
+          "يُعطى كجرعة تحميلية سريعة بالحقن الوريدي المباشر السريع",
+          "يُعطى بدون تمديد مباشرة من الأمبولة بالحقن الوريدي",
           "لا يُعطى أبداً كجرعة تحميلية ويُستخدم جهاز ضخ دائماً",
-          "يُعطى قبل إخراج البول"
+          "يُعطى قبل إخراج البول المؤكد عند الطفل المريض"
         ],
         correctIndex: 2,
         explanation: "Potassium boluses risk cardiac arrest; always infuse slowly via pump to maintain safe serum levels.",
@@ -6184,15 +6184,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة توحي بنقص الصوديوم؟",
         options: [
           "Headache, confusion and seizures",
-          "Polyuria with thirst",
-          "Peaked T waves",
-          "Doughy skin"
+          "Polyuria with excessive thirst and large urine volumes",
+          "Peaked T waves seen on electrocardiogram tracing",
+          "Doughy skin texture felt on palpation of abdomen"
         ],
         optionsAr: [
           "صداع، ارتباك واختلاجات",
-          "بولي تزايدي مع عطش",
-          "موجات T مرتفعة",
-          "جلد عجيني"
+          "بولي تزايدي مع عطش وكميات بول كبيرة",
+          "موجات T مرتفعة ترى على تخطيط القلب",
+          "جلد عجيني الملمس عند جس البطن"
         ],
         correctIndex: 0,
         explanation: "Headache, confusion and seizures indicate cerebral oedema from hyponatraemia and need urgent escalation and fluid review.",
@@ -6203,16 +6203,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which sign suggests hypernatraemia in an infant?",
         questionAr: "أي علامة توحي بفرط الصوديوم عند الرضيع؟",
         options: [
-          "Hypotonia only",
+          "Hypotonia only, with floppy limbs and poor tone",
           "A high pitched cry and doughy skin",
-          "Bradycardia",
-          "Weight loss only"
+          "Bradycardia slow heart rate below normal range",
+          "Weight loss only, with no other clinical signs"
         ],
         optionsAr: [
-          "نقص مقوية فقط",
+          "نقص مقوية فقط مع أطراف مترهلة وضعيفة",
           "صكوك عالي النبرة وجلد عجيني",
-          "بطء نبض",
-          "فقدان وزن فقط"
+          "بطء نبض القلب دون المعدل الطبيعي",
+          "فقدان وزن فقط دون علامات سريرية أخرى"
         ],
         correctIndex: 1,
         explanation: "High-pitched cry, doughy skin reflect hypernatraemia's irritability. Hypotonia links to hypovolaemia, not hypernatraemia.",
@@ -6223,16 +6223,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 12 kg child with gastroenteritis has failed oral fluid and is lethargic. The nurse should:",
         questionAr: "طفل وزنه 12 كغم بنزلة معوية فشل السوائل الفموية وهو خامل. على الممرضة:",
         options: [
-          "Continue oral fluid only",
-          "Give hypotonic fluid rapidly",
+          "Continue oral fluid only despite failed oral rehydration attempts",
+          "Give hypotonic fluid rapidly by intravenous infusion line",
           "Start intravenous isotonic fluid and monitor closely",
-          "Withhold fluids"
+          "Withhold all fluids completely until diarrhoea stops entirely"
         ],
         optionsAr: [
-          "الاستمرار بالسوائل الفموية فقط",
-          "إعطاء سوائل ناقصة التوتر بسرعة",
+          "الاستمرار بالسوائل الفموية فقط رغم فشل محاولات الإماهة الفموية",
+          "إعطاء سوائل ناقصة التوتر بسرعة بالتسريب الوريدي",
           "البدء بسوائل وريدية متوازنة التوتر والمراقبة عن كثب",
-          "حجب السوائل"
+          "حجب السوائل تماماً حتى يتوقف الإسهال كلياً"
         ],
         correctIndex: 2,
         explanation: "Intravenous isotonic fluid corrects dehydration and lethargy. Hypotonic fluid risks hyponatraemia, oral fluid insufficient.",
@@ -6243,15 +6243,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child on intravenous fluid has gained 1.5 kg in 24 hours and is tachypnoeic. The nurse should:",
         questionAr: "طفل على سوائل وريدية زاد 1.5 كغم في 24 ساعة ويتسرع تنفسه. على الممرضة:",
         options: [
-          "Increase the rate",
-          "Give a bolus",
-          "Ignore the weight",
+          "Increase the intravenous fluid rate further still",
+          "Give an extra fluid bolus by intravenous infusion",
+          "Ignore the weight gain and fast breathing signs",
           "Suspect fluid overload and escalate"
         ],
         optionsAr: [
-          "زيادة المعدل",
-          "إعطاء جرعة تحميلية",
-          "تجاهل الوزن",
+          "زيادة المعدل للسوائل الوريدية أكثر من ذلك",
+          "إعطاء جرعة تحميلية إضافية بالتسريب الوريدي",
+          "تجاهل الوزن المكتسب وعلامات سرعة التنفس",
           "الاشتباه بفرط الحمل السائلي والتصعيد"
         ],
         correctIndex: 3,
@@ -6294,16 +6294,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Exclusive breast feeding is recommended until:",
         questionAr: "يُوصى بالرضاعة الطبيعية الحصرية حتى:",
         options: [
-          "2 months",
-          "12 months",
+          "About 2 months of age",
+          "About 12 months of age",
           "About 6 months",
-          "2 years"
+          "About 2 years of age"
         ],
         optionsAr: [
-          "شهرين",
-          "12 شهراً",
+          "نحو شهرين من العمر",
+          "نحو 12 شهراً من العمر",
           "نحو 6 أشهر",
-          "سنتان"
+          "نحو سنتان من العمر"
         ],
         correctIndex: 2,
         explanation: "Solids start at about six months, as the infant's digestive system matures and nutrient needs increase, not earlier or later.",
@@ -6335,15 +6335,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "لا يُستخدم حليب البقر الكامل كمشروب أساسي قبل سنة لأنه:",
         options: [
           "High in protein and sodium and low in iron",
-          "Too low in protein",
-          "Free of calcium",
-          "Too high in iron"
+          "Too low in protein for growing infant needs",
+          "Free of calcium needed for bone growth",
+          "Too high in iron for infant kidney handling"
         ],
         optionsAr: [
           "عالي البروتينات والصوديوم ومنخفض الحديد",
-          "منخفض البروتينات جداً",
-          "خالٍ من الكالسيوم",
-          "عالي الحديد جداً"
+          "منخفض البروتينات جداً لاحتياجات الرضيع النامي",
+          "خالٍ من الكالسيوم اللازم لنمو العظام",
+          "عالي الحديد جداً لتعامل كلى الرضيع"
         ],
         correctIndex: 0,
         explanation: "It risks iron deficiency and renal solute load due to high protein and sodium, not low protein or high iron content.",
@@ -6354,16 +6354,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Complementary feeding should start when the infant:",
         questionAr: "تبدأ التغذية التكميلية عندما:",
         options: [
-          "Is 3 months old",
+          "Is 3 months old, whatever readiness signs show",
           "Shows readiness signs at about 6 months",
-          "Has all teeth",
-          "Refuses milk"
+          "Has all teeth erupted in upper and lower jaws",
+          "Refuses milk feeds at the breast or bottle"
         ],
         optionsAr: [
-          "عمره 3 أشهر",
+          "عمره 3 أشهر مهما كانت علامات الجاهزية",
           "تظهر علامات الجاهزية عند عمر 6 أشهر تقريباً",
-          "لديه كل الأسنان",
-          "يرفض الحليب"
+          "لديه كل الأسنان بزغت في الفكين العلوي والسفلي",
+          "يرفض الحليب رضعات الثدي أو الزجاجة"
         ],
         correctIndex: 1,
         explanation: "Readiness includes head control and interest in food at about 6 months, not age, teeth, or milk refusal alone.",
@@ -6434,16 +6434,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding in a feeding history suggests aspiration?",
         questionAr: "أي موجودة في تاريخ التغذية توحي بالشرقة؟",
         options: [
-          "Sleeping after feeds",
+          "Sleeping peacefully after feeds in the cot",
           "Coughing and cyanosis during feeds",
-          "Slow feeding once",
-          "Spitting small amounts"
+          "Slow feeding once during a tiring day",
+          "Spitting small amounts of milk after feeds"
         ],
         optionsAr: [
-          "نوم بعد الرضعات",
+          "نوم بعد الرضعات بهدوء في السرير",
           "سعال وزرقة أثناء الرضعات",
-          "بطء الرضاعة مرة واحدة",
-          "بصق كميات صغيرة"
+          "بطء الرضاعة مرة واحدة أثناء يوم متعب",
+          "بصق كميات صغيرة من الحليب بعد الرضعات"
         ],
         correctIndex: 1,
         explanation: "Coughing and cyanosis during feeds directly indicate aspiration risk. Other options are normal or nonspecific.",
@@ -6454,16 +6454,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Prevention of dental caries includes:",
         questionAr: "تشمل الوقاية من التسوس:",
         options: [
-          "Bottle at bedtime",
-          "Juice in a bottle",
+          "Bottle of milk given at bedtime in the cot overnight",
+          "Juice in a bottle given throughout the day",
           "Brushing twice daily with fluoride toothpaste",
-          "No dental review"
+          "No dental review appointments attended at all"
         ],
         optionsAr: [
-          "رضاعة عند النوم",
-          "عصير في زجاجة",
+          "رضاعة عند النوم في سرير الطفل طوال الليل",
+          "عصير في زجاجة يعطى طوال اليوم للطفل الصغير",
           "تنظيف الأسنان مرتين يومياً بمعجون فلورايد",
-          "لا توجد مراجعة أسنان"
+          "لا توجد مراجعة أسنان مواعيد محضورة"
         ],
         correctIndex: 2,
         explanation: "Fluoride toothpaste strengthens enamel and prevents caries. Bottles at bedtime or with juice increase sugar exposure.",
@@ -6474,15 +6474,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 9 month old takes 40 minutes per feed, coughs and has gained no weight. The priority is:",
         questionAr: "رضيع عمره 9 أشهر يستغرق 40 دقيقة في الرضعة ويسعل ولم يزد وزنه. الأولوية:",
         options: [
-          "Advise more milk",
-          "Change formula brand",
-          "Reassure only",
+          "Advise giving more milk at each feed time daily",
+          "Change formula brand to another manufacturer product",
+          "Reassure only and review at next routine visit",
           "Assess feeding and swallowing and refer"
         ],
         optionsAr: [
-          "نصح بمزيد من الحليب",
-          "تغيير ماركة الحليب الاصطناعي",
-          "طمأنة فقط",
+          "نصح بمزيد من الحليب في كل رضعة يومياً",
+          "تغيير ماركة الحليب الاصطناعي لمنتج آخر",
+          "طمأنة فقط والمراجعة في الزيارة الروتينية",
           "تقييم التغذية والبلع والتحويل"
         ],
         correctIndex: 3,
@@ -6495,15 +6495,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "تسأل أم عن فيتامين د لرضيع على الرضاعة الطبيعية. الجواب:",
         options: [
           "Supplement according to national guidance from soon after birth",
-          "No supplement is needed",
-          "Only after 2 years",
-          "Give sunlight only"
+          "No supplement is needed for breast fed infants at all in first year",
+          "Only after 2 years of age should vitamin supplement start for baby",
+          "Give sunlight exposure only, with no vitamin supplement given at all"
         ],
         optionsAr: [
           "مكمل حسب الإرشادات الوطنية منذ وقت قريباً من الولادة",
-          "لا حاجة لمكمل",
-          "فقط بعد سنتين",
-          "التعرض للشمس فقط"
+          "لا حاجة لمكمل للرضع الذين يرضعون طبيعياً في السنة الأولى",
+          "فقط بعد سنتين من العمر يبدأ مكمل الفيتامين للطفل",
+          "التعرض للشمس فقط دون مكمل فيتامين د معطى إطلاقاً"
         ],
         correctIndex: 0,
         explanation: "Breast milk lacks sufficient vitamin D; supplementation from soon after birth is advised in national guidance. Sunlight alone is unreliable.",
@@ -6514,16 +6514,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which approach best addresses childhood obesity?",
         questionAr: "أي أسلوب يعالج سمنة الأطفال أفضل؟",
         options: [
-          "A strict diet for the child alone",
+          "A strict calorie diet imposed on the child alone at home every day",
           "Family level changes in drinks, activity, screens and sleep",
-          "Weight loss pills",
-          "Skipping breakfast"
+          "Weight loss pills prescribed for the child to take daily at home",
+          "Skipping breakfast every day to reduce total calorie intake overall"
         ],
         optionsAr: [
-          "نظام غذائي صارم للطفل وحده",
+          "نظام غذائي صارم للطفل وحده في المنزل كل يوم دون مشاركة العائلة",
           "تغييرات على مستوى الأسرة في المشروبات والنشاط والشاشات والنوم",
-          "حبوب إنقاص الوزن",
-          "تخطي وجبة الإفطار"
+          "حبوب إنقاص الوزن الموصوفة للطفل يومياً في المنزل",
+          "تخطي وجبة الإفطار كل يوم لتقليل السعرات الكلية"
         ],
         correctIndex: 1,
         explanation: "Family changes address environmental factors driving obesity. Diets, pills, or skipping meals risk disordered eating.",
@@ -6545,15 +6545,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Faltering growth is best identified by:",
         questionAr: "يُكتشف تأخر النمو أفضل بـ:",
         options: [
-          "One weight measurement",
-          "The parent's impression only",
-          "A blood test",
+          "One weight measurement taken at a single clinic visit",
+          "The parent impression only, without any measurements taken",
+          "A blood test result taken from a vein sample",
           "Serial measurements plotted on a growth chart"
         ],
         optionsAr: [
-          "قياس وزن واحد",
-          "انطباع الوالدين فقط",
-          "فحص دم",
+          "قياس وزن واحد مأخوذ في زيارة عيادة",
+          "انطباع الوالدين فقط دون أي قياسات مأخوذة",
+          "فحص دم نتيجة مأخوذة من عينة وريدية",
           "قياسات متسلسلة مرسومة على مخطط نمو"
         ],
         correctIndex: 3,
@@ -6585,16 +6585,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A weight below which centile line is a concern?",
         questionAr: "الوزن تحت أي خط قيم مئوية مقلق؟",
         options: [
-          "The 50th",
+          "The 50th centile line on the growth chart",
           "The lowest centile line",
-          "The 91st",
-          "The 98th"
+          "The 91st centile line on the growth chart",
+          "The 98th centile line on the growth chart"
         ],
         optionsAr: [
-          "الخمسون",
+          "الخمسون خط المئوية على مخطط النمو",
           "خط المئوية الأدنى",
-          "الحادي والتسعون",
-          "الثامن والتسعون"
+          "الحادي والتسعون خط المئوية على المخطط",
+          "الثامن والتسعون خط المئوية على المخطط"
         ],
         correctIndex: 1,
         explanation: "A weight below the lowest centile line is a concern needing assessment, especially with a falling trend across lines.",
@@ -6605,16 +6605,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which question is most useful in the feeding history?",
         questionAr: "أي سؤال أنفع في تاريخ التغذية؟",
         options: [
-          "Whether the child likes the colour of the cup",
-          "The mother's height",
+          "Whether the child likes the colour of the cup used for drinking milk",
+          "The mother height measured accurately in centimetres at clinic visit",
           "How the formula is prepared and what is eaten in 24 hours",
-          "The child's shoe size"
+          "The child shoe size measured at the last shoe shop visit recently"
         ],
         optionsAr: [
-          "ما إذا كان الطفل يحب لون الكوب",
-          "طول الأم",
+          "ما إذا كان الطفل يحب لون الكوب المستخدم لشرب الحليب يومياً",
+          "طول الأم المقاس بدقة بالسنتيمترات في زيارة العيادة",
           "كيفية تحضير الحليب الاصطناعي وما يتم تناوله في 24 ساعة",
-          "مقاس حذاء الطفل"
+          "مقاس حذاء الطفل المقاس عند آخر زيارة متجر أحذية"
         ],
         correctIndex: 2,
         explanation: "Assessing preparation and intake identifies errors or insufficiencies, unlike irrelevant factors like cup colour.",
@@ -6646,15 +6646,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "الخطوة الأولى في التدبير عادة:",
         options: [
           "Increase energy density with dietitian support",
-          "Start growth hormone",
-          "Restrict fat",
-          "Admit for a full investigation"
+          "Start growth hormone injections immediately without dietitian review",
+          "Restrict fat in the diet to reduce calorie intake further",
+          "Admit for a full investigation before any feeding changes"
         ],
         optionsAr: [
           "زيادة كثافة الطاقة بدعم من اخصائي تغذية",
-          "البدء بهرمون النمو",
-          "تقييد الدهون",
-          "الإدخال لاستقصاء شامل"
+          "البدء بهرمون النمو حقناً فوراً دون مراجعة تغذية",
+          "تقييد الدهون في النظام لتقليل السعرات أكثر",
+          "الإدخال لاستقصاء شامل قبل أي تغييرات تغذية"
         ],
         correctIndex: 0,
         explanation: "Increasing energy density addresses inadequate intake, the commonest cause, before considering investigations or hormones.",
@@ -6726,15 +6726,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "رضيع عمره 10 أشهر وزنه على المئين الثاني وطوله على الخمسين وتطوره طبيعي. هذا النمط يوحي بـ:",
         options: [
           "Recent inadequate intake rather than long standing disease",
-          "Constitutional short stature",
-          "A genetic syndrome",
-          "Normal growth"
+          "Constitutional short stature inherited from both parents heights together",
+          "A genetic syndrome affecting growth and development together severely",
+          "Normal growth pattern expected for a healthy infant baby boy"
         ],
         optionsAr: [
           "مدخول غير كافي مؤرخ حديثاً بدلاً من مرض طويل الأمد",
-          "قامة قصيرة دستورية",
-          "متلازمة جينية",
-          "نمو طبيعي"
+          "قامة قصيرة دستورية موروثة من طول الوالدين معاً في العائلة",
+          "متلازمة جينية تؤثر على النمو والتطور معاً بشدة",
+          "نمو طبيعي نمط متوقع لرضيع سليم تماماً ذكر"
         ],
         correctIndex: 0,
         explanation: "Normal length with low weight suggests recent undernutrition, not chronic conditions or genetic syndromes.",
@@ -6745,16 +6745,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A family cannot afford formula and is diluting it. The nurse should:",
         questionAr: "أسرة لا تستطيع تحمل تكلفة التركيبة وتخففها. على الممرضة:",
         options: [
-          "Tell them to add water",
+          "Tell them to add extra water to make formula last longer",
           "Provide practical support and involve social services",
-          "Report them to the police",
-          "Stop the feeds"
+          "Report them to the police for diluting baby formula milk",
+          "Stop the feeds completely until they can afford formula"
         ],
         optionsAr: [
-          "إخبارهم بإضافة الماء",
+          "إخبارهم بإضافة الماء لجعل الحليب يدوم أطول",
           "تقديم دعم عملي وإشراك الخدمات الاجتماعية",
-          "الإبلاغ عنهم للشرطة",
-          "إيقاف الرضعات"
+          "الإبلاغ عنهم للشرطة لتخفيف حليب الرضيع",
+          "إيقاف الرضعات تماماً حتى يستطيعوا شراء الحليب"
         ],
         correctIndex: 1,
         explanation: "Practical support and social services address poverty, not blaming or stopping feeds.",
@@ -6797,15 +6797,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "الخطر التطوري الأساسي لطفل بمرض مزمن هو:",
         options: [
           "Interrupted play, school and friendships",
-          "Faster growth",
-          "Early puberty only",
-          "No risk"
+          "Faster growth than healthy children of same age group",
+          "Early puberty only, with no other developmental effects",
+          "No risk at all to development, school or friendships"
         ],
         optionsAr: [
           "اللعب والمدرسة والصداقات المتقطعة",
-          "نمو أسرع",
-          "بلوغ مبكر فقط",
-          "لا يوجد خطر"
+          "نمو أسرع من الأطفال الأصحاء بنفس العمر",
+          "بلوغ مبكر فقط دون آثار تطورية أخرى",
+          "لا يوجد خطر إطلاقاً على النمو أو المدرسة"
         ],
         correctIndex: 0,
         explanation: "Chronic illness disrupts normal activities like play, school, and friendships, hindering development. Faster growth or early puberty are not universal risks.",
@@ -6816,16 +6816,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Adherence in a child is best understood as:",
         questionAr: "يُفهم الالتزام عند الطفل أفضل على أنه:",
         options: [
-          "A test of willpower",
+          "A test of willpower in the child and parents together",
           "A family behaviour shaped by barriers",
-          "A sign of intelligence",
-          "Fixed and unchangeable"
+          "A sign of intelligence level in the child and family",
+          "Fixed and unchangeable whatever support is offered family"
         ],
         optionsAr: [
-          "اختبار للإرادة",
+          "اختبار للإرادة عند الطفل والوالدين معاً",
           "سلوك عائلي تشكله الحواجز",
-          "علامة ذكاء",
-          "ثابت وغير قابل للتغيير"
+          "علامة ذكاء مستوى عند الطفل والعائلة",
+          "ثابت وغير قابل للتغيير مهما قدم دعم"
         ],
         correctIndex: 1,
         explanation: "Adherence is a family behaviour shaped by barriers, not willpower or intelligence. Support and simplification address these barriers, improving adherence.",
@@ -6856,15 +6856,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Siblings of a child with chronic illness commonly experience:",
         questionAr: "يعاني أشقاء الطفل بمرض مزمن عادة من:",
         options: [
-          "No effect",
-          "Better health",
-          "More attention",
+          "No effect at all on siblings emotional wellbeing at home",
+          "Better health than siblings of healthy children generally",
+          "More attention from parents than the ill child receives",
           "Reduced attention and anxiety or guilt"
         ],
         optionsAr: [
-          "لا تأثير",
-          "صحة أفضل",
-          "انتباه أكثر",
+          "لا تأثير إطلاقاً على رفاه الإخوة العاطفي",
+          "صحة أفضل من إخوة الأطفال الأصحاء عموماً",
+          "انتباه أكثر من الوالدين مما يتلقاه الطفل",
           "انتباه أقل وقلق أو شعور بالذنب"
         ],
         correctIndex: 3,
@@ -6877,15 +6877,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي ممارسة تحمي النمو الطبيعي في المستشفى؟",
         options: [
           "Keep school work, play and routines",
-          "Cancel all play",
-          "Stop school work",
-          "Isolate the child"
+          "Cancel all play activities during hospital admission stay",
+          "Stop school work completely until discharge home again",
+          "Isolate the child away from other children on ward"
         ],
         optionsAr: [
           "الحفاظ على العمل المدرسي واللعب والروتين",
-          "إلغاء كل اللعب",
-          "إيقاف العمل المدرسي",
-          "عزل الطفل"
+          "إلغاء كل اللعب أثناء إقامة المستشفى",
+          "إيقاف العمل المدرسي تماماً حتى الخروج للمنزل",
+          "عزل الطفل بعيداً عن الأطفال الآخرين بالجناح"
         ],
         correctIndex: 0,
         explanation: "Maintaining school work, play, and routines in hospital preserves normal development. Cancelling play or isolating the child disrupts growth.",
@@ -6896,16 +6896,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Transition to adult services should begin:",
         questionAr: "يبدأ الانتقال لخدمات البالغين:",
         options: [
-          "At age 18 suddenly",
+          "At age 18 suddenly, with no preparation beforehand given to teenager",
           "In early adolescence with stepwise self management",
-          "In infancy",
-          "Only if requested"
+          "In infancy, before the child can understand anything about condition",
+          "Only if requested by parents at the last clinic visit appointment"
         ],
         optionsAr: [
-          "في سن 18 فجأة",
+          "في سن 18 فجأة دون تحضير مسبق مقدم للمراهق أو عائلته",
           "في المراهقة المبكرة مع الإدارة الذاتية التدريجية",
-          "في الرضاعة",
-          "فقط إذا طُلب"
+          "في الرضاعة قبل أن يفهم الطفل أي شيء عن حالته",
+          "فقط إذا طُلب من الوالدين بآخر زيارة عيادة"
         ],
         correctIndex: 1,
         explanation: "Starting transition in early adolescence with stepwise self-management ensures continuity. Sudden changes at 18 or delaying until requested risk care loss.",
@@ -6916,16 +6916,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which statement about palliative care is correct?",
         questionAr: "أي عبارة عن الرعاية التلطيفية صحيحة؟",
         options: [
-          "It means stopping all treatment",
-          "It is only for the last days",
+          "It means stopping all treatment for disease",
+          "It is only for the last days of life before death occurs",
           "It can run alongside curative treatment",
-          "It excludes symptom control"
+          "It excludes symptom control measures for pain and distress relief"
         ],
         optionsAr: [
-          "يعني إيقاف كل العلاج",
-          "هو للأيام الأخيرة فقط",
+          "يعني إيقاف كل العلاج للمرض الأساسي تماماً وكلياً",
+          "هو للأيام الأخيرة فقط من الحياة قبل حدوث الموت",
           "يمكن أن يعمل جنباً إلى جنب مع العلاج الشافي",
-          "يستبعد السيطرة على الأعراض"
+          "يستبعد السيطرة على الأعراض للألم وتخفيف الضيق"
         ],
         correctIndex: 2,
         explanation: "Palliative care alongside treatment improves life quality, not stopping it, as it includes symptom control throughout illness.",
@@ -6936,15 +6936,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which professional is essential for school liaison?",
         questionAr: "أي مهني ضروري للتواصل المدرسي؟",
         options: [
-          "The pharmacist only",
-          "The radiographer",
-          "The porter",
+          "The pharmacist only, dispensing medicines for the child",
+          "The radiographer taking imaging pictures of the child",
+          "The porter transporting patients around hospital corridors",
           "A named key worker coordinating the team"
         ],
         optionsAr: [
-          "الصيدلاني فقط",
-          "أخصائي الأشعة",
-          "حمال المستشفى",
+          "الصيدلاني فقط المصرف أدوية الطفل المريض",
+          "أخصائي الأشعة الملتقط صور تصوير الطفل",
+          "حمال المستشفى الناقل مرضى حول الممرات",
           "أخصائي رئيسي مسمى ينسق الفريق"
         ],
         correctIndex: 3,
@@ -6957,15 +6957,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يسأل والد عن تذكر أدوية معقدة. أفضل نصيحة:",
         options: [
           "Link doses to daily routines and use reminders",
-          "Take them all at bedtime",
-          "Stop when the child feels well",
-          "Double the dose if missed"
+          "Take them all together at bedtime every single night without fail",
+          "Stop medicines when the child feels well and healthy again",
+          "Double the dose if a dose is missed by accident once"
         ],
         optionsAr: [
           "ربط الجرعات بالروتين اليومي واستخدام التذكيرات",
-          "تناولها كلها عند النوم",
-          "التوقف عندما يشعر الطفل بتحسن",
-          "مضاعفة الجرعة إذا فُتِت"
+          "تناولها كلها عند النوم كل ليلة واحدة دون فشل أو نسيان",
+          "التوقف عندما يشعر الطفل بتحسن وصحة جيدة مجدداً",
+          "مضاعفة الجرعة إذا فُتِت جرعة بالخطأ مرة واحدة"
         ],
         correctIndex: 0,
         explanation: "Linking doses to routines and using reminders improves adherence, unlike taking all at bedtime or stopping when well.",
@@ -6976,16 +6976,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 14 year old with a chronic condition skips medication to feel normal with friends. The nurse should:",
         questionAr: "مراهق عمره 14 بمرض مزمن يتخطى الدواء ليشعر بأنه طبيعي مع أصدقائه. على الممرضة:",
         options: [
-          "Threaten admission",
+          "Threaten hospital admission if medication is skipped again by teenager",
           "Explore the reasons and negotiate a workable plan",
-          "Tell the parents only",
-          "Ignore it"
+          "Tell the parents only, without talking to teenager first about it",
+          "Ignore it completely and hope adherence improves by itself soon"
         ],
         optionsAr: [
-          "التهديد بالإدخال",
+          "التهديد بالإدخال إذا تخطى الدواء مجدداً من المراهق",
           "استكشاف الأسباب والتفاوض على خطة قابلة للتطبيق",
-          "إخبار الوالدين فقط",
-          "تجاهله"
+          "إخبار الوالدين فقط دون التحدث للمراهق أولاً عنه",
+          "تجاهله تماماً والأمل أن يتحسن الالتزام وحده قريباً"
         ],
         correctIndex: 1,
         explanation: "Exploring reasons and negotiating a plan addresses the motive, unlike threatening admission, telling parents only, or ignoring it.",
@@ -6996,16 +6996,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A mother says she has not slept for weeks caring for her child. The nurse should:",
         questionAr: "تقول أم إنها لم تنم أسابيع في رعاية طفلها. على الممرضة:",
         options: [
-          "Tell her to be stronger",
-          "Focus only on the child",
+          "Tell her to be stronger and cope without any help or respite care",
+          "Focus only on the child needs and ignore mother exhaustion completely",
           "Treat her exhaustion as part of the plan and arrange respite",
-          "Discharge them quickly"
+          "Discharge them quickly home without arranging any support services"
         ],
         optionsAr: [
-          "إخبارها بأن تكون أقوى",
-          "التركيز على الطفل فقط",
+          "إخبارها بأن تكون أقوى وتتأقلم دون أي مساعدة أو استراحة",
+          "التركيز على الطفل فقط وتجاهل إرهاق الأم بشكل كامل",
           "معالجة إرهاقها كجزء من الخطة وترتيب استراحة",
-          "تخريجهم بسرعة"
+          "تخريجهم بسرعة للمنزل دون ترتيب أي خدمات دعم"
         ],
         correctIndex: 2,
         explanation: "Treating exhaustion and arranging respite supports carer wellbeing, which affects child outcomes, unlike ignoring it or rushing discharge.",
@@ -7016,15 +7016,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests the family is carrying the whole burden of coordination?",
         questionAr: "أي موجودة توحي بأن الأسرة تحمل عبء التنسيق كله؟",
         options: [
-          "A named key worker",
-          "A written care plan",
-          "Shared records",
+          "A named key worker coordinating care across different teams",
+          "A written care plan shared with family and all teams",
+          "Shared records accessible to every professional involved here",
           "Conflicting advice from different teams"
         ],
         optionsAr: [
-          "أخصائي رئيسي مسمى",
-          "خطة رعاية مكتوبة",
-          "سجلات مشتركة",
+          "أخصائي رئيسي مسمى ينسق الرعاية عبر فرق مختلفة",
+          "خطة رعاية مكتوبة مشتركة مع العائلة والفرق",
+          "سجلات مشتركة متاحة لكل مهني مشارك هنا",
           "نصائح متضاربة من فرق مختلفة"
         ],
         correctIndex: 3,
@@ -7067,16 +7067,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests pancreatic insufficiency?",
         questionAr: "أي موجودة توحي بالقصور البنكرياسي؟",
         options: [
-          "Constipation with hard stools",
-          "Bloody diarrhoea",
+          "Constipation with hard infrequent stools passed with straining",
+          "Bloody diarrhoea with mucus and abdominal pain present",
           "Bulky greasy stools with poor weight gain",
-          "Clear watery stool"
+          "Clear watery stool with no fat globules visible"
         ],
         optionsAr: [
-          "إمساك مع براز صلب",
-          "إسهال مدمى",
+          "إمساك مع براز صلب قليل التكرار مع حزق",
+          "إسهال مدمى مع مخاط وألم بطني موجود",
           "براز غزير دهني مع ضعف في زيادة الوزن",
-          "براز مائي صافٍ"
+          "براز مائي صافٍ دون كريات دهن ظاهرة"
         ],
         correctIndex: 2,
         explanation: "Greasy stools with poor weight gain indicate fat malabsorption, a key sign of pancreatic insufficiency, not constipation or diarrhoea.",
@@ -7129,14 +7129,14 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         options: [
           "Dilating the bronchi",
           "Thinning DNA in sputum",
-          "Killing bacteria",
+          "Killing bacteria in sputum",
           "Reducing inflammation"
         ],
         optionsAr: [
-          "بتوسيع القصبات",
+          "بتوسيع القصبات الهوائية في رئتي الطفل المصاب بالتليف الكيسي",
           "بتقليل لزوجة الحمض النووي (DNA) في البلغم",
-          "قتل البكتيريا",
-          "تقليل الالتهاب"
+          "قتل البكتيريا الموجودة في إفرازات الجهاز التنفسي للطفل",
+          "تقليل الالتهاب في جدران الشعب الهوائية عند الطفل"
         ],
         correctIndex: 1,
         explanation: "Dornase alfa reduces sputum viscosity by breaking down DNA in mucus, not by dilating bronchi or reducing inflammation.",
@@ -7227,16 +7227,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child with CF has increased cough, more sputum and a fall in spirometry. The nurse should:",
         questionAr: "طفل بالتليف لديه كحة أكثر وبلغم أكثر وانخفاض في قياس التنفس. على الممرضة:",
         options: [
-          "Reassure and review in a month",
-          "Stop enzymes",
+          "Reassure parents and review again in a month at routine clinic",
+          "Stop pancreatic enzyme capsules until cough settles down",
           "Escalate for an exacerbation review and antibiotics",
-          "Reduce fluids"
+          "Reduce fluid intake to dry up sputum production daily"
         ],
         optionsAr: [
-          "الطمأنة والمراجعة خلال شهر",
-          "إيقاف الأنزيمات",
+          "الطمأنة والمراجعة خلال شهر في العيادة الروتينية",
+          "إيقاف الأنزيمات كبسولات البنكرياس حتى يهدأ السعال",
           "التصعيد لمراجعة التفاقم ووصف المضادات الحيوية",
-          "تقليل السوائل"
+          "تقليل السوائل لتجفيف إنتاج البلغم اليومي"
         ],
         correctIndex: 2,
         explanation: "Increased cough, sputum, and spirometry decline indicate exacerbation, requiring urgent review and antibiotics. Other actions delay care.",
@@ -7247,15 +7247,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent crushes enzymes into apple puree. The nurse should:",
         questionAr: "يطحن والد الإنزيمات في هريس التفاح. على الممرضة:",
         options: [
-          "Praise the technique",
-          "Recommend hot milk instead",
-          "Double the dose",
+          "Praise the technique of crushing enzymes into apple puree food for baby",
+          "Recommend mixing enzymes with hot milk instead of apple puree",
+          "Double the enzyme dose because crushing reduces its effect",
           "Explain that enzymes must be swallowed whole with a cold drink"
         ],
         optionsAr: [
-          "الإشادة بالتقنية",
-          "التوصية بالحليب الساخن بدلاً من ذلك",
-          "مضاعفة الجرعة",
+          "الإشادة بالتقنية لسحق الأنزيمات في هريس التفاح للطفل",
+          "التوصية بالحليب الساخن بدلاً من ذلك لخلط الأنزيمات",
+          "مضاعفة الجرعة لأن السحق يقلل تأثير الأنزيم",
           "شرح أن الأنزيمات يجب أن تُبتلع كاملة مع مشروب بارد"
         ],
         correctIndex: 3,
@@ -7268,15 +7268,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي مشكلة أكثر احتمالاً في مراهقة التليف الكيسي؟",
         options: [
           "Falling adherence as independence grows",
-          "Complete resolution",
-          "No psychosocial impact",
-          "Early menopause only"
+          "Complete resolution of cystic fibrosis during adolescence years",
+          "No psychosocial impact on teenager or family life at all",
+          "Early menopause only, with no other adolescent issues arising"
         ],
         optionsAr: [
           "تراجع الالتزام مع تنامي استقلالية المراهق",
-          "الشفاء التام",
-          "عدم وجود تأثير نفسي اجتماعي",
-          "انقطاع الطمث المبكر فقط"
+          "الشفاء التام من التليف الكيسي أثناء المراهقة",
+          "عدم وجود تأثير نفسي اجتماعي على المراهق",
+          "انقطاع الطمث المبكر فقط دون قضايا مراهقة أخرى"
         ],
         correctIndex: 0,
         explanation: "Adolescents with CF often reduce treatment adherence as they seek independence. Other options contradict CF progression.",
@@ -7298,16 +7298,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "The commonest childhood cancer is:",
         questionAr: "أشيع سرطان في الطفولة هو:",
         options: [
-          "Lung cancer",
-          "Colorectal cancer",
+          "Lung cancer arising in bronchial tissue of children",
+          "Colorectal cancer of colon and rectum in childhood",
           "Acute lymphoblastic leukaemia",
-          "Melanoma"
+          "Melanoma skin cancer from pigmented moles changing"
         ],
         optionsAr: [
-          "سرطان الرئة",
-          "سرطان القولون والمستقيم",
+          "سرطان الرئة الناشئ في نسيج القصبات",
+          "سرطان القولون والمستقيم في مرحلة الطفولة",
           "سرطان الدم الليمفاوي الحاد",
-          "الورم الميلانيني"
+          "الورم الميلانيني سرطان جلد من شامات مصطبغة"
         ],
         correctIndex: 2,
         explanation: "Acute lymphoblastic leukaemia is the most common childhood cancer, unlike lung or colorectal cancers, which are rare in children.",
@@ -7339,15 +7339,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عرض يثير الاشتباه بورم دماغي؟",
         options: [
           "Morning vomiting and headache that wakes the child",
-          "A runny nose",
-          "A single vomit",
-          "Mild fatigue"
+          "A runny nose with clear discharge and sneezing during daytime hours",
+          "A single vomit after eating a large meal at a party celebration",
+          "Mild fatigue after a busy day at school with sports activities"
         ],
         optionsAr: [
           "قيء صباحي وصداع يوقظ الطفل",
-          "سيلان الأنف",
-          "نوبة قيء واحدة",
-          "إرهاق خفيف"
+          "سيلان الأنف مع إفرازات صافية وعطس أثناء النهار",
+          "نوبة قيء واحدة بعد تناول وجبة كبيرة في حفلة",
+          "إرهاق خفيف بعد يوم مزدحم في المدرسة مع رياضة"
         ],
         correctIndex: 0,
         explanation: "Morning vomiting and headache suggest raised intracranial pressure from a brain tumour, not mild fatigue or a runny nose.",
@@ -7358,16 +7358,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Myelosuppression from chemotherapy causes:",
         questionAr: "يسبب تثبيط النقي من العلاج الكيميائي:",
         options: [
-          "Hair growth",
+          "Hair growth becoming thicker",
           "Anaemia, infection and bleeding",
-          "Weight gain only",
-          "Hypertension"
+          "Weight gain only, with no blood count changes occurring",
+          "Hypertension raised blood pressure"
         ],
         optionsAr: [
-          "نمو الشعر",
+          "نمو الشعر يصبح أكثر كثافة أثناء العلاج الكيميائي",
           "فقر الدم، والعدوى، والنزيف",
-          "زيادة الوزن فقط",
-          "ارتفاع ضغط الدم"
+          "زيادة الوزن فقط دون تغيرات في تعداد الدم",
+          "ارتفاع ضغط الدم قراءات مرتفعة باستمرار عالياً"
         ],
         correctIndex: 1,
         explanation: "Myelosuppression reduces red cells, white cells, and platelets, causing anaemia, infection, and bleeding, not hair growth or weight gain.",
@@ -7398,15 +7398,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Extravasation of a vesicant drug is:",
         questionAr: "تسرب دواء حارق هو:",
         options: [
-          "A routine event",
-          "Harmless",
-          "Only a cosmetic issue",
+          "A routine event needing no action or documentation at all",
+          "Harmless leakage with no tissue damage risk to the child",
+          "Only a cosmetic issue affecting appearance of the skin",
           "An emergency needing immediate action"
         ],
         optionsAr: [
-          "حدث روتيني",
-          "غير ضار",
-          "مجرد مشكلة تجميلية",
+          "حدث روتيني لا يحتاج إجراء أو توثيق إطلاقاً",
+          "غير ضار تسرب دون خطر تلف أنسجة الطفل",
+          "مجرد مشكلة تجميلية تؤثر على مظهر الجلد",
           "حالة طارئة تتطلب تدخلاً فورياً"
         ],
         correctIndex: 3,
@@ -7458,16 +7458,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Why is fertility discussed early?",
         questionAr: "لماذا تُناقش الخصوبة مبكراً؟",
         options: [
-          "It is irrelevant in children",
-          "It is legally required only at 18",
+          "It is irrelevant in children receiving cancer treatment at any age",
+          "It is legally required only at 18 years of age by law",
           "Treatment may affect fertility and options exist",
-          "It reduces costs"
+          "It reduces costs of treatment for hospital services overall"
         ],
         optionsAr: [
-          "إنه غير ذي صلة بالأطفال",
-          "مطلوب قانونياً فقط في عمر 18",
+          "إنه غير ذي صلة بالأطفال الذين يتلقون علاج سرطان",
+          "مطلوب قانونياً فقط في عمر 18 سنة بالقانون",
           "قد يؤثر العلاج على الخصوبة وتوجد خيارات متاحة",
-          "إنه يقلل التكاليف"
+          "إنه يقلل التكاليف لعلاج خدمات المستشفى عموماً"
         ],
         correctIndex: 2,
         explanation: "Early discussion allows fertility preservation options before treatment impacts fertility, unlike delaying, which limits choices.",
@@ -7478,15 +7478,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child on chemotherapy has a temperature of 38.4 with a neutrophil count of 0.2. The nurse should:",
         questionAr: "طفل على الكيميائي حرارته 38.4 وعدلاته 0.2. على الممرضة:",
         options: [
-          "Give paracetamol and observe",
-          "Wait for the next ward round",
-          "Send home",
+          "Give paracetamol for fever and observe the child on ward overnight",
+          "Wait for the next ward round tomorrow morning to review child",
+          "Send the child home with parents to watch temperature there",
           "Take cultures and give intravenous antibiotics within an hour"
         ],
         optionsAr: [
-          "إعطاء الباراسيتامول والمراقبة",
-          "انتظار جولة العنابر القادمة",
-          "الإرسال إلى المنزل",
+          "إعطاء الباراسيتامول والمراقبة للطفل في الجناح ليلاً دون مضادات",
+          "انتظار جولة العنابر القادمة غداً صباحاً لمراجعة الطفل",
+          "الإرسال إلى المنزل مع الوالدين لمراقبة الحرارة",
           "أخذ المزارع وإعطاء المضادات الحيوية الوريدية خلال ساعة"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "طفل لديه تقرحات فم مؤلمة ولا يستطيع الأكل. أفضل خطة:",
         options: [
           "Oral care, topical analgesia, systemic analgesia and nutrition support",
-          "Stop all oral intake indefinitely",
-          "Only cold drinks",
-          "Antibiotics alone"
+          "Stop all oral intake indefinitely until mouth ulcers heal completely by themselves",
+          "Only cold drinks offered, with no analgesia or nutrition support given",
+          "Antibiotics alone prescribed, without oral care or pain relief measures"
         ],
         optionsAr: [
           "العناية بالفم، المسكنات الموضعية، المسكنات الجهازية ودعم التغذية",
-          "إيقاف جميع المدخلات الفموية لأجل غير مسمى",
-          "المشروبات الباردة فقط",
-          "المضادات الحيوية وحدها"
+          "إيقاف جميع المدخلات الفموية لأجل غير مسمى حتى تلتئم قرح الفم تماماً",
+          "المشروبات الباردة فقط دون مسكنات أو دعم تغذية مقدم",
+          "المضادات الحيوية وحدها دون عناية فم أو تسكين ألم"
         ],
         correctIndex: 0,
         explanation: "Combined oral care, topical and systemic analgesia, and nutrition support manage mucositis, unlike antibiotics alone or stopping intake.",
@@ -7518,16 +7518,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which statement about palliative care in childhood cancer is correct?",
         questionAr: "أي عبارة عن التلطيفية في سرطان الأطفال صحيحة؟",
         options: [
-          "It means stopping chemotherapy",
+          "It means stopping chemotherapy treatment completely from that point onwards",
           "It can be introduced at diagnosis alongside curative treatment",
-          "It is only for the final week",
-          "It excludes the family"
+          "It is only for the final week of life before death occurs",
+          "It excludes the family from discussions about care planning decisions"
         ],
         optionsAr: [
-          "يعني إيقاف العلاج الكيميائي",
+          "يعني إيقاف العلاج الكيميائي تماماً من تلك النقطة فصاعداً",
           "يمكن إدخاله عند التشخيص جنباً إلى جنب مع العلاج الشافٍ",
-          "إنه للأسبوع الأخير فقط",
-          "إنه يستثني العائلة"
+          "إنه للأسبوع الأخير فقط من الحياة قبل حدوث الموت",
+          "إنه يستثني العائلة من مناقشات قرارات تخطيط الرعاية"
         ],
         correctIndex: 1,
         explanation: "Early palliative care alongside curative treatment improves quality of life, unlike delaying until the final week or excluding family.",
@@ -7570,15 +7570,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة بعد استئصال اللوزتين توحي بنزف؟",
         options: [
           "Frequent swallowing and vomiting fresh blood",
-          "Mild sore throat",
-          "Sleeping",
-          "Hoarse voice"
+          "Mild sore throat pain after tonsillectomy operation recovery",
+          "Sleeping peacefully in bed after returning from theatre",
+          "Hoarse voice when speaking after anaesthetic tube removal"
         ],
         optionsAr: [
           "البلع المتكرر وتقيء دم طازج",
-          "التهاب حلق خفيف",
-          "النوم",
-          "بح صوت"
+          "التهاب حلق خفيف ألم بعد عملية استئصال اللوزتين",
+          "النوم بهدوء في الفراش بعد العودة من العمليات",
+          "بح صوت عند التحدث بعد إزالة أنبوب التخدير"
         ],
         correctIndex: 0,
         explanation: "Frequent swallowing and vomiting fresh blood indicate bleeding post-tonsillectomy. Mild sore throat is normal, not a bleeding sign.",
@@ -7589,16 +7589,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Pyloric stenosis typically presents with:",
         questionAr: "يظهر تضيق البواب عادة بـ:",
         options: [
-          "Bilious vomiting at birth",
+          "Bilious vomiting at birth within first hours of life",
           "Projectile non-bilious vomiting at 3 to 6 weeks",
-          "Bloody diarrhoea",
-          "Constipation"
+          "Bloody diarrhoea with mucus in stools passed frequently",
+          "Constipation with hard stools and straining to pass"
         ],
         optionsAr: [
-          "قيء مصحوب بالصفراء عند الولادة",
+          "قيء مصحوب بالصفراء عند الولادة بالساعات الأولى من الحياة",
           "قيء نافوري غير مصحوب بالصفراء في عمر 3 إلى 6 أسابيع",
-          "إسهال مدمى",
-          "إمساك"
+          "إسهال مدمى مع مخاط في البراز المتكرر عند الرضيع",
+          "إمساك مع براز صلب وحزق للإخراج عند الرضيع الصغير"
         ],
         correctIndex: 1,
         explanation: "Projectile non-bilious vomiting at 3 to 6 weeks is classic for pyloric stenosis. Bilious vomiting suggests bowel obstruction, not pyloric stenosis.",
@@ -7609,16 +7609,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which action keeps a child warm after anaesthesia?",
         questionAr: "أي إجراء يدفئ الطفل بعد التخدير؟",
         options: [
-          "Cold fluids",
-          "Open windows",
+          "Cold intravenous fluids given",
+          "Open windows letting cold draughts in",
           "Active warming and covering",
-          "Ice packs"
+          "Ice packs applied to skin to cool the child down"
         ],
         optionsAr: [
-          "السوائل الباردة",
-          "النوافذ المفتوحة",
+          "السوائل الباردة الوريدية المعطاة بسرعة بعد التخدير",
+          "النوافذ المفتوحة التي تدخل تيارات باردة لغرفة الإفاقة",
           "التدفئة والتغطية النشطة",
-          "كمادات الثلج"
+          "كمادات الثلج الموضوعة على الجلد لتبريد الطفل"
         ],
         correctIndex: 2,
         explanation: "Active warming and covering prevent hypothermia post-anaesthesia, as children lose heat quickly. Cold fluids worsen heat loss.",
@@ -7689,16 +7689,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Preoperative fasting should not be prolonged unnecessarily because:",
         questionAr: "لا يُطوَّل الصيام قبل العملية بلا داعٍ لأن:",
         options: [
-          "It improves sleep",
-          "It prevents infection",
+          "It improves sleep quality the night before surgery operation",
+          "It prevents wound infection after the surgical operation",
           "It dehydrates the child and complicates induction",
-          "It reduces pain"
+          "It reduces postoperative pain after anaesthesia recovery period"
         ],
         optionsAr: [
-          "لانه يحسن النوم",
-          "لانه يمنع العدوى",
+          "لانه يحسن النوم جودة الليلة قبل عملية الجراحة للطفل",
+          "لانه يمنع العدوى للجرح بعد العملية الجراحية",
           "لأنه يسبب جفاف الطفل ويزيد من تعقيد عملية الإحداث",
-          "لانه يقلل الألم"
+          "لانه يقلل الألم بعد الجراحة وفترة الإفاقة"
         ],
         correctIndex: 2,
         explanation: "Prolonged fasting risks dehydration and induction issues. It doesn't improve sleep, prevent infection, or reduce pain.",
@@ -7709,15 +7709,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which teaching method best confirms understanding?",
         questionAr: "أي طريقة تعليم تؤكد الفهم أفضل؟",
         options: [
-          "A single verbal explanation",
-          "A leaflet only",
-          "A phone call later",
+          "A single verbal explanation given once by the nurse",
+          "A leaflet only handed to parents without any discussion",
+          "A phone call later after discharge home from hospital",
           "Teach-back with written information"
         ],
         optionsAr: [
-          "شرح شفهي واحد",
-          "منشور ورقي فقط",
-          "مكالمة هاتفية لاحقاً",
+          "شرح شفهي واحد مقدم مرة واحدة من الممرضة للوالدين",
+          "منشور ورقي فقط مسلم للوالدين دون مناقشة",
+          "مكالمة هاتفية لاحقاً بعد الخروج للمنزل",
           "إعادة الشرح (Teach-back) مع معلومات مكتوبة"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "طفل يتقيأ دماً طازجاً بعد 6 ساعات من استئصال اللوزتين وشاحب بمعدل قلب 140. على الممرضة:",
         options: [
           "Call for urgent surgical help and prepare for resuscitation",
-          "Give oral fluids",
-          "Send home",
-          "Reassure the parent"
+          "Give oral fluids to drink despite vomiting fresh blood now today",
+          "Send the child home with parents to watch bleeding",
+          "Reassure the parent that bleeding is normal after surgery"
         ],
         optionsAr: [
           "طلب مساعدة جراحية عاجلة والاستعداد للإنعاش",
-          "إعطاء سوائل فموية",
-          "الإرسال إلى المنزل",
-          "طمأنة الوالدين"
+          "إعطاء سوائل فموية للشرب رغم تقيء دم طازج",
+          "الإرسال إلى المنزل مع الوالدين لمراقبة النزيف",
+          "طمأنة الوالدين بأن النزيف طبيعي بعد الجراحة"
         ],
         correctIndex: 0,
         explanation: "Fresh blood vomiting post-tonsillectomy signals severe bleeding. Urgent surgical help and resuscitation prep are critical.",
@@ -7749,16 +7749,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A neonate has projectile vomiting but no bile. The priority is:",
         questionAr: "وليد لديه قيء نافوري بلا صفراء. الأولوية:",
         options: [
-          "Feed more",
+          "Feed the baby more milk at every feed time offered",
           "Assess hydration and electrolytes before surgery",
-          "Start antibiotics",
-          "Discharge"
+          "Start antibiotics immediately for presumed stomach infection",
+          "Discharge the neonate home without surgical assessment review"
         ],
         optionsAr: [
-          "إطعام المزيد",
+          "إطعام المزيد من الحليب في كل رضعة مقدمة",
           "تقييم الترطيب والشوارد قبل الجراحة",
-          "بدء المضادات الحيوية",
-          "الخروج من المستشفى"
+          "بدء المضادات الحيوية فوراً لعدوى معدة مفترضة",
+          "الخروج من المستشفى دون تقييم جراحي للمولود"
         ],
         correctIndex: 1,
         explanation: "Projectile non-bilious vomiting suggests gastric outlet obstruction; correct dehydration and electrolytes before surgery, not after.",
@@ -7801,15 +7801,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يفهم سن المشي التواصل أفضل عندما يكون:",
         options: [
           "Short, concrete and one idea at a time",
-          "Long and detailed",
-          "Abstract and metaphorical",
-          "Written only"
+          "Long and detailed explanations with many ideas together",
+          "Abstract and metaphorical language beyond toddler understanding",
+          "Written only instructions handed to the toddler child"
         ],
         optionsAr: [
           "قصير، ملموس وفكرة واحدة في كل مرة",
-          "طويل ومفصل",
-          "مجرد ومجازي",
-          "مكتوب فقط"
+          "طويل ومفصل شروحات بأفكار كثيرة معاً",
+          "مجرد ومجازي لغة تفوق فهم الطفل الدارج",
+          "مكتوب فقط تعليمات مسلمة للطفل الدارج"
         ],
         correctIndex: 0,
         explanation: "Short, concrete messages match toddlers' cognitive development; longer explanations overwhelm their limited attention and memory.",
@@ -7820,16 +7820,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Threatening a child with a needle:",
         questionAr: "تهديد الطفل بالإبرة:",
         options: [
-          "Improves cooperation",
+          "Improves cooperation with procedures",
           "Destroys trust in care",
-          "Is recommended",
-          "Has no effect"
+          "Is recommended practice for behaviour",
+          "Has no effect on child trust at all"
         ],
         optionsAr: [
-          "يحسن التعاون",
+          "يحسن التعاون مع إجراءات مستقبلية بالمستشفى",
           "يدمر الثقة في الرعاية",
-          "موصى به",
-          "ليس له تأثير"
+          "موصى به ممارسة لإدارة سلوك طفل صعب",
+          "ليس له تأثير على ثقة الطفل مستقبلاً"
         ],
         correctIndex: 1,
         explanation: "Threats create fear-based compliance, damaging trust and future cooperation with healthcare providers.",
@@ -7900,16 +7900,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Medical play is used to:",
         questionAr: "يُستخدم اللعب الطبي لـ:",
         options: [
-          "Distract staff",
+          "Distract staff from watching the child during procedures",
           "Help children process experiences",
-          "Replace consent",
-          "Test intelligence"
+          "Replace consent discussions with parents",
+          "Test intelligence level of children admitted to hospital"
         ],
         optionsAr: [
-          "إلهاء الطاقم",
+          "إلهاء الطاقم عن مراقبة الطفل أثناء الإجراءات",
           "مساعدة الأطفال على معالجة التجارب",
-          "استبدال الموافقة",
-          "اختبار الذكاء"
+          "استبدال الموافقة مناقشات مع الوالدين قبل العلاج",
+          "اختبار الذكاء مستوى الأطفال المدخلين للمستشفى"
         ],
         correctIndex: 1,
         explanation: "Medical play allows children to express and process healthcare experiences through their natural language of play.",
@@ -7940,15 +7940,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "How should a young child be prepared for a procedure?",
         questionAr: "كيف يُحضّر الطفل الصغير لإجراء؟",
         options: [
-          "Days in advance in detail",
-          "Not at all",
-          "By another child",
+          "Days in advance in great detail about every step",
+          "Not at all, with no explanation given to child",
+          "By another child patient explaining what will happen",
           "Shortly before with honest simple words"
         ],
         optionsAr: [
-          "قبل أيام بالتفصيل",
-          "ليس على الإطلاق",
-          "بواسطة طفل آخر",
+          "قبل أيام بالتفصيل الكبير عن كل خطوة للإجراء",
+          "ليس على الإطلاق دون شرح مقدم للطفل",
+          "بواسطة طفل آخر مريض يشرح ما سيحدث",
           "قبل الإجراء بقليل بكلمات بسيطة وصادقة"
         ],
         correctIndex: 3,
@@ -7980,16 +7980,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 5 year old says she is being punished for being naughty. The nurse should:",
         questionAr: "طفلة عمرها 5 سنوات تقول إنها تُعاقب لأنها كانت شقية. على الممرضة:",
         options: [
-          "Agree with her",
+          "Agree with her that illness is punishment for being naughty at home",
           "Correct the belief clearly and reassure her she did nothing wrong",
-          "Ignore the comment",
-          "Tell her to be good"
+          "Ignore the comment completely and change subject to toys in room",
+          "Tell her to be good from now on so she gets better quickly"
         ],
         optionsAr: [
-          "الموافقة عليها",
+          "الموافقة عليها بأن المرض عقاب لكونها شقية بالمنزل مع أهلها",
           "تصحيح الاعتقاد بوضوح وطمأنتها بأنها لم تفعل شيئاً خاطئاً",
-          "تجاهل التعليق",
-          "إخبارها بأن تكون عاقلة"
+          "تجاهل التعليق تماماً وتغيير الموضوع لألعاب الغرفة",
+          "إخبارها بأن تكون عاقلة من الآن لتتحسن بسرعة"
         ],
         correctIndex: 1,
         explanation: "Correcting self-blame reduces distress. Agreeing or ignoring reinforces harmful beliefs.",
@@ -8000,16 +8000,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 15 year old refuses a dressing change and wants to be asked first. The best response is:",
         questionAr: "مراهق عمره 15 يرفض تغيير الضمادة ويريد أن يُسأل أولاً. أفضل رد:",
         options: [
-          "Hold him down",
-          "Ask the parent to insist",
+          "Hold him down firmly and change dressing against his wishes",
+          "Ask the parent to insist he complies without any discussion",
           "Negotiate, explain the reason and give him control",
-          "Skip the dressing indefinitely"
+          "Skip the dressing change indefinitely until he agrees someday"
         ],
         optionsAr: [
-          "تثبيته بالقوة",
-          "طلب إصرار الوالدين",
+          "تثبيته بالقوة وتغيير الضماد ضد رغباته",
+          "طلب إصرار الوالدين على امتثاله دون مناقشة",
           "التفاوض، شرح السبب ومنحه السيطرة",
-          "تخطي تغيير الضماد لأجل غير مسمى"
+          "تخطي تغيير الضماد لأجل غير مسمى حتى يوافق"
         ],
         correctIndex: 2,
         explanation: "Negotiation respects autonomy and ensures care. Forcing or skipping harms dignity and health.",
@@ -8091,15 +8091,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Medical play is characterised by:",
         questionAr: "يتميز اللعب الطبي بـ:",
         options: [
-          "Staff instruction only",
-          "Written tests",
-          "Silent observation",
+          "Staff instruction only, directed by nurses throughout play session",
+          "Written tests completed by child about hospital procedures",
+          "Silent observation of child by staff without any interaction",
           "Real or toy equipment and child-led exploration"
         ],
         optionsAr: [
-          "تعليمات الطاقم فقط",
-          "اختبارات كتابية",
-          "ملاحظة صامتة",
+          "تعليمات الطاقم فقط موجهة من الممرضات طوال اللعب",
+          "اختبارات كتابية يكملها الطفل حول إجراءات المستشفى",
+          "ملاحظة صامتة للطفل من الطاقم دون تفاعل",
           "معدات حقيقية أو ألعاب واستكشاف بقيادة الطفل"
         ],
         correctIndex: 3,
@@ -8131,16 +8131,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Teenagers in hospital need:",
         questionAr: "يحتاج المراهقون في المستشفى:",
         options: [
-          "Only toddler toys",
+          "Only toddler toys suitable for very young children play",
           "Space that is not childish, with privacy",
-          "No activities",
-          "Constant supervision"
+          "No activities provided during long hospital admission stay",
+          "Constant supervision by staff at all times day and night"
         ],
         optionsAr: [
-          "ألعاب الأطفال الصغار فقط",
+          "ألعاب الأطفال الصغار فقط مناسبة لصغار السن",
           "مساحة ليست طفولية، مع الخصوصية",
-          "لا توجد أنشطة",
-          "إشراف مستمر"
+          "لا توجد أنشطة مقدمة أثناء إقامة مستشفى طويلة",
+          "إشراف مستمر من الطاقم طوال الوقت ليلاً ونهاراً"
         ],
         correctIndex: 1,
         explanation: "Non-childish spaces foster autonomy. Privacy and peer interaction support adolescent emotional needs.",
@@ -8151,16 +8151,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is a therapeutic use of play before a procedure?",
         questionAr: "أي استخدام علاجي للعب قبل إجراء؟",
         options: [
-          "Promising it will not hurt",
-          "Skipping preparation",
+          "Promising it will not hurt at all during the procedure",
+          "Skipping preparation completely and surprising child at procedure",
           "Practising on a doll with safe equipment",
-          "Restraining quietly"
+          "Restraining quietly without explanation while procedure is done"
         ],
         optionsAr: [
-          "العد بـأن ذلك لن يؤلم",
-          "تخطي التحضير",
+          "العد بـأن ذلك لن يؤلم إطلاقاً أثناء الإجراء",
+          "تخطي التحضير تماماً ومفاجأة الطفل عند الإجراء",
           "التدرب على دمية باستخدام معدات آمنة",
-          "التثبيت بهدوء"
+          "التثبيت بهدوء دون شرح بينما يتم الإجراء"
         ],
         correctIndex: 2,
         explanation: "Practising on a doll with safe tools familiarises procedures. Promises or restraint increase anxiety.",
@@ -8171,15 +8171,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "After a distressing procedure, play should be:",
         questionAr: "بعد إجراء مؤلم يجب أن يكون اللعب:",
         options: [
-          "Stopped",
-          "Punished",
-          "Ignored",
+          "Stopped completely after the procedure",
+          "Punished if child replays procedure themes in play",
+          "Ignored by staff who focus only on physical care",
           "Used to replay and regain mastery"
         ],
         optionsAr: [
-          "التوقف",
-          "العقاب",
-          "التجاهل",
+          "التوقف تماماً بعد انتهاء الإجراء المؤلم للطفل",
+          "العقاب إذا أعاد الطفل تمثيل مواضيع الإجراء",
+          "التجاهل من الطاقم المركز فقط على الرعاية",
           "يُستخدم لإعادة التمثيل واستعادة السيطرة"
         ],
         correctIndex: 3,
@@ -8192,15 +8192,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي موضوع في اللعب يجب الإبلاغ عنه؟",
         options: [
           "Persistent themes of fear or aggression",
-          "Building a tower",
-          "Drawing a house",
-          "Playing with cars"
+          "Building a tower with wooden blocks on the floor",
+          "Drawing a house with family members inside it",
+          "Playing with cars racing around a toy track"
         ],
         optionsAr: [
           "مواضيع الخوف أو العدوان المستمرة",
-          "بناء برج",
-          "رسم منزل",
-          "اللعب بالسيارات"
+          "بناء برج بمكعبات خشبية على أرضية الغرفة",
+          "رسم منزل مع أفراد العائلة بداخله",
+          "اللعب بالسيارات تتسابق حول مسار لعبة"
         ],
         correctIndex: 0,
         explanation: "Persistent themes of fear or aggression may signal distress, unlike neutral play themes which are developmentally typical.",
@@ -8231,16 +8231,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 4 year old screams during dressing changes. The best plan is:",
         questionAr: "طفل عمره 4 سنوات يصرخ أثناء تغيير الضمادة. أفضل خطة:",
         options: [
-          "Holding him down without explanation",
-          "Skipping dressing changes",
+          "Holding him down without explanation during dressing changes",
+          "Skipping dressing changes altogether until wound heals itself",
           "Play preparation, a job to do and distraction",
-          "Sedation every time"
+          "Sedation every time a dressing change is due for child"
         ],
         optionsAr: [
-          "إمساكه بالقوة دون توضيح",
-          "تخطي تغيير الضمادات",
+          "إمساكه بالقوة دون توضيح أثناء تغيير الضمادات",
+          "تخطي تغيير الضمادات تماماً حتى يلتئم الجرح وحده",
           "التحضير باللعب، مهمة للقيام بها والإلهاء",
-          "المهدئ في كل مرة"
+          "المهدئ في كل مرة يحين تغيير ضماد الطفل"
         ],
         correctIndex: 2,
         explanation: "Play preparation and distraction reduce distress during procedures, rather than holding the child down, which adds trauma without addressing the fear.",
@@ -8251,15 +8251,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child refuses to touch a doll with a cannula. This suggests:",
         questionAr: "طفل يرفض لمس دمية بقسطرة. هذا يوحي:",
         options: [
-          "Nothing important",
-          "Aggression",
-          "A need for discipline",
+          "Nothing important that needs any attention from nursing staff",
+          "Aggression towards staff that must be punished immediately",
+          "A need for discipline and firmer boundaries from parents",
           "Fear that needs exploration and gentle play"
         ],
         optionsAr: [
-          "لا شيء مهم",
-          "العدوان",
-          "الحاجة إلى الانضباط",
+          "لا شيء مهم يحتاج أي اهتمام من التمريض",
+          "العدوان تجاه الطاقم الذي يجب معاقبته فوراً",
+          "الحاجة إلى الانضباط وحدود أكثر صرامة",
           "الخوف الذي يحتاج إلى استكشاف ولعب لطيف"
         ],
         correctIndex: 3,
@@ -8272,15 +8272,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تساعد الدراسة المستمرة الطفل في المستشفى؟",
         options: [
           "It maintains identity and normal life",
-          "It fills time only",
-          "It is required by law",
-          "It replaces play"
+          "It fills time only during long hospital admission days",
+          "It is required by law for every hospitalised child",
+          "It replaces play activities completely during admission stay"
         ],
         optionsAr: [
           "يحافظ على الهوية والحياة الطبيعية",
-          "يملأ الوقت فقط",
-          "مطلوب بموجب القانون",
-          "يستبدل اللعب"
+          "يملأ الوقت فقط أثناء أيام إقامة مستشفى طويلة",
+          "مطلوب بموجب القانون لكل طفل مدخل مستشفى",
+          "يستبدل اللعب أنشطة تماماً أثناء إقامة المستشفى"
         ],
         correctIndex: 0,
         explanation: "Continuing schoolwork maintains identity and normal life routines, supporting coping and development beyond mere time-filling.",
@@ -8362,16 +8362,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which statement about talking to a dying child is correct?",
         questionAr: "أي عبارة عن الحوار مع الطفل المحتضر صحيحة؟",
         options: [
-          "Promise they will recover",
+          "Promise they will recover completely from terminal illness",
           "Answer honestly at the child's level",
-          "Avoid all discussion",
-          "Let the child guess"
+          "Avoid all discussion about dying with the child always",
+          "Let the child guess what is happening to his body"
         ],
         optionsAr: [
-          "اعده أنه سيشفى",
+          "اعده أنه سيشفى تماماً من مرضه العضال",
           "أجب بصدق على مستوى الطفل",
-          "تجنب كل النقاش",
-          "اترك الطفل يخمن"
+          "تجنب كل النقاش حول الموت مع الطفل دائماً",
+          "اترك الطفل يخمن ما يحدث لجسمه"
         ],
         correctIndex: 1,
         explanation: "Honesty at the child's level preserves trust and prevents fear. False promises or avoidance harm.",
@@ -8402,15 +8402,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Memory making helps families because it:",
         questionAr: "صناعة الذكريات تساعد الأسر لأنها:",
         options: [
-          "Distracts from the child",
-          "Replaces bereavement support",
-          "Speeds up discharge",
+          "Distracts parents from spending time with dying child",
+          "Replaces bereavement support services after child death",
+          "Speeds up discharge home from hospital for family",
           "Provides something to hold after death"
         ],
         optionsAr: [
-          "يلهي عن الطفل",
-          "يستبدل دعم الفقد",
-          "يسرع الخروج",
+          "يلهي عن الطفل الوالدين عن قضاء الوقت",
+          "يستبدل دعم الفقد خدمات بعد وفاة الطفل",
+          "يسرع الخروج للمنزل من المستشفى للعائلة",
           "يوفر شيئاً للتمسك به بعد الموت"
         ],
         correctIndex: 3,
@@ -8423,15 +8423,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يجب إخبار الوالدين بتوقع:",
         options: [
           "Changes in breathing, colour and consciousness",
-          "Nothing at all",
-          "Sudden recovery",
-          "Only pain"
+          "Nothing at all changes before death in children",
+          "Sudden recovery and return to normal health again",
+          "Only pain increasing, with no other changes occurring"
         ],
         optionsAr: [
           "التغيرات في التنفس، اللون والوعي",
-          "لاشيء على الإطلاق",
-          "الشفاء المفاجئ",
-          "الألم فقط"
+          "لاشيء على الإطلاق يتغير قبل الموت",
+          "الشفاء المفاجئ والعودة للصحة الطبيعية مجدداً",
+          "الألم فقط المتزايد دون تغيرات أخرى تحدث"
         ],
         correctIndex: 0,
         explanation: "Parents need realistic expectations to prepare emotionally; incorrect options like 'sudden recovery' offer false hope, increasing distress.",
@@ -8442,16 +8442,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which professional supports bereaved families after death?",
         questionAr: "أي مهني يدعم الأسر المكلومة بعد الوفاة؟",
         options: [
-          "Only the porter",
+          "Only the porter who transported the child around the hospital corridors",
           "The multidisciplinary team including bereavement services",
-          "The finance office",
-          "No one"
+          "The finance office dealing with hospital bills and payment charges",
+          "No one at all supports bereaved families after child death occurs"
         ],
         optionsAr: [
-          "حامل الأمتعة فقط",
+          "حامل الأمتعة فقط الذي نقل الطفل بالمستشفى حول الممرات",
           "الفريق متعدد التخصصات بما في ذلك خدمات الفقد",
-          "مكتب الشؤون المالية",
-          "لا أحد"
+          "مكتب الشؤون المالية المتعامل مع فواتير المستشفى والدفع",
+          "لا أحد إطلاقاً يدعم العائلات بعد وفاة الطفل"
         ],
         correctIndex: 1,
         explanation: "Bereavement services are integral to holistic care, ensuring families receive ongoing support; other options neglect this critical need.",
@@ -8482,15 +8482,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A father asks the nurse not to tell his dying son the diagnosis. The nurse should:",
         questionAr: "يطلب والد ألا تخبر الممرضة ابنه المحتضر بالتشخيص. على الممرضة:",
         options: [
-          "Tell the child immediately regardless",
-          "Agree and never revisit",
-          "Ask the child to ask the father",
+          "Tell the child immediately regardless of family fears or child questions asked",
+          "Agree and never revisit the conversation with father or child again",
+          "Ask the child to ask the father directly about his diagnosis himself",
           "Explore the family's fears and the child's own questions before deciding"
         ],
         optionsAr: [
-          "إخبار الطفل فوراً بغض النظر",
-          "الموافقة وعدم العودة للأمر أبداً",
-          "طلب من الطفل سؤال الأب",
+          "إخبار الطفل فوراً بغض النظر عن مخاوف العائلة وأسئلته الخاصة",
+          "الموافقة وعدم العودة للأمر أبداً مع الأب أو الطفل",
+          "طلب من الطفل سؤال الأب مباشرة عن تشخيصه بنفسه",
           "استكشاف مخاوف العائلة وأسئلة الطفل الخاصة قبل اتخاذ القرار"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "طفل بمرض متقدم لديه ضيق نفس شديد وهلع. أفضل أسلوب:",
         options: [
           "Positioning, a fan, oxygen if hypoxic, low dose opioid and anxiety treatment",
-          "Only oxygen",
-          "Sedation first",
-          "Reassurance alone"
+          "Only oxygen given by mask, with no other symptom relief measures offered at all",
+          "Sedation first, before positioning or treating breathlessness and panic symptoms at all",
+          "Reassurance alone, without medicines or positioning to ease breathing difficulty at all"
         ],
         optionsAr: [
           "الوضعيات، المروحة، الأكسجين إذا كان هناك نقص أكسجين، أفيون بجرعة منخفضة وعلاج القلق",
-          "الأكسجين فقط",
-          "المهدئات أولاً",
-          "الطمأنة وحدها"
+          "الأكسجين فقط المعطى بقناع دون تدابير تخفيف أعراض مقدمة إطلاقاً للطفل المحتضر في سريره",
+          "المهدئات أولاً قبل الوضعيات أو علاج ضيق التنفس وأعراض الذعر عند الطفل المحتضر",
+          "الطمأنة وحدها دون أدوية أو وضعيات لتسهيل صعوبة التنفس إطلاقاً للطفل المحتضر"
         ],
         correctIndex: 0,
         explanation: "Multimodal management addresses physiological and psychological distress; single interventions like sedation alone may inadequately relieve symptoms.",
@@ -8553,15 +8553,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Injury prevention is most reliable when it uses:",
         questionAr: "الوقاية من الإصابة أكثر موثوقية عندما تستخدم:",
         options: [
-          "Education alone",
-          "Warning labels only",
-          "Parental memory",
+          "Education alone given to parents at clinic appointments",
+          "Warning labels only placed on dangerous household products",
+          "Parental memory relied upon to keep children safe daily",
           "Engineering and legislation with education"
         ],
         optionsAr: [
-          "التعليم وحده",
-          "لافتات التحذير فقط",
-          "ذاكرة الوالدين",
+          "التعليم وحده المقدم للوالدين بمواعيد العيادة",
+          "لافتات التحذير فقط الموضوعة على منتجات خطرة",
+          "ذاكرة الوالدين المعتمد عليها لحماية الأطفال يومياً",
           "الهندسة والتشريع مع التعليم"
         ],
         correctIndex: 3,
@@ -8654,15 +8654,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "تُفحص حرارة ماء الحمام:",
         options: [
           "With an elbow or thermometer before bathing",
-          "By hand after the child enters",
-          "Not at all",
-          "By the child"
+          "By hand after the child enters the bath water already filled",
+          "Not at all, because bath water is always safe temperature for baby",
+          "By the child dipping toes in and reporting temperature feeling"
         ],
         optionsAr: [
           "باستخدام الكوع أو مقياس الحرارة قبل الاستحمام",
-          "باليد بعد دخول الطفل",
-          "لا تُفحص إطلاقاً",
-          "بواسطة الطفل"
+          "باليد بعد دخول الطفل ماء الحمام بالفعل الممتلئ",
+          "لا تُفحص إطلاقاً لأن ماء الحمام آمن دائماً للطفل",
+          "بواسطة الطفل غمس أصابع قدميه والإبلاغ عن الحرارة"
         ],
         correctIndex: 0,
         explanation: "Checking bath water temperature with an elbow or thermometer before bathing prevents scalds, unlike checking by hand after the child enters or not checking at all.",
@@ -8693,16 +8693,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Education alone is weak because:",
         questionAr: "التعليم وحده ضعيف لأن:",
         options: [
-          "Parents do not care",
-          "Children are naughty",
+          "Parents do not care about safety of their children at home in general",
+          "Children are naughty and deliberately ignore all safety advice given them",
           "Behaviour changes only with specific repeated advice and design",
-          "It is too expensive"
+          "It is too expensive to provide safety education to families in community"
         ],
         optionsAr: [
-          "الوالدان لا يهتمان",
-          "الأطفال مشاغبون",
+          "الوالدان لا يهتمان بسلامة أطفالهم في المنزل عموماً",
+          "الأطفال مشاغبون ويتجاهلون عمداً كل نصائح السلامة المقدمة",
           "يتغير السلوك فقط مع النصيحة المتكررة المحددة والتصميم",
-          "إنه مكلف للغاية"
+          "إنه مكلف للغاية تقديم تعليم السلامة للعائلات بالمجتمع"
         ],
         correctIndex: 2,
         explanation: "Behaviour changes require specific, repeated advice and environmental design, not just knowledge, to effectively prevent injuries.",
@@ -8713,15 +8713,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests an injury is not accidental?",
         questionAr: "أي موجودة توحي بأن الإصابة ليست عرضية؟",
         options: [
-          "A fall while learning to walk",
-          "A grazed knee at play",
-          "A burn from a hot drink",
+          "A fall while learning to walk across living room floor at home",
+          "A grazed knee at play in the garden with other children",
+          "A burn from a hot drink spilled accidentally at table",
           "An injury that does not fit the developmental stage"
         ],
         optionsAr: [
-          "سقوط أثناء تعلم المشي",
-          "ركبة مجروحة أثناء اللعب",
-          "حرق من مشروب ساخن",
+          "سقوط أثناء تعلم المشي عبر أرضية غرفة المعيشة",
+          "ركبة مجروحة أثناء اللعب في الحديقة مع أطفال",
+          "حرق من مشروب ساخن انسكب بالخطأ على الطاولة",
           "إصابة لا تتناسب مع المرحلة النمائية"
         ],
         correctIndex: 3,
@@ -8734,15 +8734,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أسرة لا تستطيع تحمل مقعد سيارة. أفضل رد:",
         options: [
           "Offer practical help and local schemes",
-          "Tell them to hold the child",
-          "Advise no travel",
-          "Ignore it"
+          "Tell them to hold the child in arms while travelling by car",
+          "Advise no travel by car at all until child is much older",
+          "Ignore it completely and say nothing about car seat safety"
         ],
         optionsAr: [
           "تقديم مساعدة عملية وبرامج محلية",
-          "إخبارهما بحمل الطفل",
-          "النصح بعدم السفر",
-          "تجاهل الأمر"
+          "إخبارهما بحمل الطفل بالذراعين أثناء السفر بالسيارة",
+          "النصح بعدم السفر بالسيارة إطلاقاً حتى يكبر الطفل",
+          "تجاهل الأمر تماماً وعدم قول شيء عن سلامة المقعد"
         ],
         correctIndex: 0,
         explanation: "Offering practical help and local schemes addresses the issue directly, unlike unsafe advice or ignoring the problem.",
@@ -8753,16 +8753,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent is ashamed about a poisoning episode. The nurse should:",
         questionAr: "يشعر والد بالخجل من حادثة تسمم. على الممرضة:",
         options: [
-          "Scold the parent",
+          "Scold the parent harshly for allowing poisoning episode to happen",
           "Teach without blame and offer equipment",
-          "Report to the police",
-          "Ignore the cause"
+          "Report to the police immediately for negligence investigation",
+          "Ignore the cause of poisoning and offer no safety equipment"
         ],
         optionsAr: [
-          "توبيخ الوالد",
+          "توبيخ الوالد بقسوة للسماح بحدوث نوبة التسمم",
           "التعليم بدون لوم وتقديم المعدات",
-          "التبليغ للشرطة",
-          "تجاهل السبب"
+          "التبليغ للشرطة فوراً للتحقيق في الإهمال",
+          "تجاهل السبب للتسمم وعدم تقديم معدات سلامة"
         ],
         correctIndex: 1,
         explanation: "Teaching without blame encourages honesty and future safety, while scolding reduces trust and openness.",
@@ -8773,16 +8773,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which combination best prevents drowning in toddlers?",
         questionAr: "أي مزيج يمنع غرق سن المشي أفضل؟",
         options: [
-          "Swimming lessons alone",
-          "Warning signs",
+          "Swimming lessons alone without supervision around water at home",
+          "Warning signs placed beside ponds and buckets in garden",
           "Fencing, emptying buckets and constant supervision",
-          "A phone call"
+          "A phone call to parents reminding them about water safety"
         ],
         optionsAr: [
-          "دروس السباحة وحدها",
-          "علامات تحذيرية",
+          "دروس السباحة وحدها دون إشراف حول الماء بالمنزل",
+          "علامات تحذيرية موضوعة بجانب برك ودلاء الحديقة",
           "التسوير، تفريغ الدلاء والإشراف المستمر",
-          "مكالمة هاتفية"
+          "مكالمة هاتفية للوالدين تذكرهما بسلامة الماء"
         ],
         correctIndex: 2,
         explanation: "Fencing, emptying buckets, and constant supervision are most effective, unlike lessons or signs alone, which are insufficient.",
@@ -8824,16 +8824,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "During a tonic clonic seizure the nurse should:",
         questionAr: "أثناء التشنج على الممرضة:",
         options: [
-          "Insert a spoon in the mouth",
+          "Insert a spoon in the mouth between the child teeth",
           "Protect from injury and time the seizure",
-          "Restrain the limbs",
-          "Give oral medicine"
+          "Restrain the limbs firmly to stop seizure movements",
+          "Give oral medicine by mouth during tonic clonic seizure"
         ],
         optionsAr: [
-          "إدخال ملعقة في الفم",
+          "إدخال ملعقة في الفم بين أسنان الطفل",
           "الحماية من الإصابة وتوقيت التشنج",
-          "تقييد الأطراف",
-          "إعطاء دواء فموي"
+          "تقييد الأطراف بقوة لإيقاف حركات التشنج",
+          "إعطاء دواء فموي بالفم أثناء التشنج التوتري"
         ],
         correctIndex: 1,
         explanation: "Protecting from injury and timing the seizure is vital; inserting objects risks choking, restraining causes harm, and oral medicine is ineffective during seizures.",
@@ -8904,16 +8904,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A school plan for a child with epilepsy should include:",
         questionAr: "الخطة المدرسية لطفل مصاب بالصرع يجب أن تشمل:",
         options: [
-          "Only the diagnosis",
+          "Only the diagnosis name written on the school plan document for staff",
           "Rescue medicine, who gives it and when to call an ambulance",
-          "No sport",
-          "No school trips"
+          "No sport allowed for the child at school at any time whatsoever",
+          "No school trips allowed for child with epilepsy diagnosis at all"
         ],
         optionsAr: [
-          "التشخيص فقط",
+          "التشخيص فقط الاسم المكتوب على وثيقة خطة المدرسة للطاقم",
           "دواء الإنقاذ، من يعطيه ومتى يتم الاتصال بالإسعاف",
-          "بدون رياضة",
-          "بدون رحلات مدرسية"
+          "بدون رياضة مسموحة للطفل في المدرسة إطلاقاً أبداً",
+          "بدون رحلات مدرسية مسموحة لطفل مصاب بالصرع إطلاقاً"
         ],
         correctIndex: 1,
         explanation: "The plan must include rescue medicine details and ambulance criteria, not just diagnosis, as staff need practical guidance for emergency response.",
@@ -8945,14 +8945,14 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يدعم التاريخ ولا يغني عنه؟",
         options: [
           "Blood pressure",
-          "Weight",
+          "Body weight",
           "Urine dipstick",
           "EEG"
         ],
         optionsAr: [
-          "ضغط الدم",
-          "الوزن",
-          "شريط تحليل البول",
+          "ضغط الدم المقاس بجهاز قياس الضغط",
+          "الوزن المقاس على ميزان الأطفال",
+          "شريط تحليل البول المغموس بالعينة",
           "تخطيط الدماغ الكهربائي (EEG)"
         ],
         correctIndex: 3,
@@ -8965,15 +8965,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة عن الرياضة صحيحة؟",
         options: [
           "Most children with epilepsy can take part with precautions",
-          "Sport is forbidden",
-          "Only swimming is allowed",
-          "Only individual sport is allowed"
+          "Sport is forbidden completely for every child with epilepsy diagnosis confirmed",
+          "Only swimming is allowed, with no other sports permitted at school",
+          "Only individual sport is allowed, never team games with classmates"
         ],
         optionsAr: [
           "معظم الأطفال المصابين بالصرع يمكنهم المشاركة مع الاحتياطات",
-          "الرياضة ممنوعة",
-          "السباحة مسموحة فقط",
-          "الرياضة الفردية مسموحة فقط"
+          "الرياضة ممنوعة تماماً لكل طفل مصاب بتشخيص الصرع المؤكد طبياً",
+          "السباحة مسموحة فقط دون رياضات أخرى مسموحة بالمدرسة",
+          "الرياضة الفردية مسموحة فقط دون ألعاب جماعية مع الزملاء"
         ],
         correctIndex: 0,
         explanation: "Most children with epilepsy can safely participate in sports with precautions to manage risks, promoting inclusion and well-being.",
@@ -8984,16 +8984,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child has a seizure lasting 8 minutes at school. The correct action is:",
         questionAr: "طفل لديه تشنج يستمر 8 دقائق في المدرسة. التصرف الصحيح:",
         options: [
-          "Wait for it to stop",
+          "Wait for it to stop by itself however long seizure lasts",
           "Give the rescue medicine and call emergency services",
-          "Give water",
-          "Restrain the child"
+          "Give water to drink by mouth during ongoing seizure activity",
+          "Restrain the child limbs firmly to stop seizure movements"
         ],
         optionsAr: [
-          "انتظار توقفه",
+          "انتظار توقفه بنفسه مهما طالت مدة التشنج",
           "إعطاء دواء الإنقاذ والاتصال بخدمات الطوارئ",
-          "إعطاء الماء",
-          "تقييد الطفل"
+          "إعطاء الماء للشرب بالفم أثناء نشاط التشنج",
+          "تقييد الطفل أطرافه بقوة لإيقاف حركات التشنج"
         ],
         correctIndex: 1,
         explanation: "Prolonged seizures require immediate rescue medication to stop the seizure and emergency services to prevent complications.",
@@ -9004,16 +9004,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A 15 year old with epilepsy wants to learn to drive. The nurse should:",
         questionAr: "مراهق عمره 15 مصاب بالصرع يريد تعلم القيادة. على الممرضة:",
         options: [
-          "Say it is impossible forever",
-          "Ignore the question",
+          "Say it is impossible forever for anyone with epilepsy to drive a car",
+          "Ignore the question completely and change subject to school work",
           "Explain the legal seizure free period and review control",
-          "Tell him to lie about it"
+          "Tell him to lie about it on the driving licence application form"
         ],
         optionsAr: [
-          "القول إنه مستحيل للأبد",
-          "تجاهل السؤال",
+          "القول إنه مستحيل للأبد لأي مصاب بالصرع قيادة سيارة في المستقبل",
+          "تجاهل السؤال تماماً وتغيير الموضوع للعمل المدرسي",
           "شرح فترة الخلو من التشنجات القانونية ومراجعة السيطرة",
-          "إخباره بالكذب بشأن ذلك"
+          "إخباره بالكذب بشأن ذلك في نموذج طلب الرخصة"
         ],
         correctIndex: 2,
         explanation: "The nurse must explain the legal seizure-free period required before driving and review seizure control to ensure safety and compliance.",
@@ -9024,15 +9024,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which finding suggests a non-epileptic event?",
         questionAr: "أي موجودة توحي بحدث غير صرعي؟",
         options: [
-          "Tongue biting and confusion",
-          "Incontinence and drowsiness",
-          "A clear focal onset",
+          "Tongue biting and post ictal confusion after the event has finished",
+          "Incontinence of urine and drowsiness after the seizure event ends",
+          "A clear focal onset with jerking starting in one limb only",
           "Eyes closed, asynchronous movements and no post-ictal confusion"
         ],
         optionsAr: [
-          "قضم اللسان والارتباك",
-          "سلس البول والنعاس",
-          "بداية بؤرية واضحة",
+          "قضم اللسان والارتباك بعد انتهاء الحدث التشنجي عند المراهق المصاب",
+          "سلس البول والنعاس بعد انتهاء حدث التشنج عند الطفل المصاب",
+          "بداية بؤرية واضحة مع اهتزاز يبدأ بطرف واحد من الجسم",
           "العينان مغمضتان، حركات غير متزامنة ولا ارتباك ما بعد النوبة"
         ],
         correctIndex: 3,
@@ -9095,15 +9095,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Adrenaline is given into:",
         questionAr: "يُعطى الأدرينالين في:",
         options: [
-          "The deltoid",
-          "The buttock",
-          "The abdomen",
+          "The deltoid muscle of upper arm",
+          "The buttock gluteal muscle area",
+          "The abdomen wall beside umbilicus",
           "The anterolateral thigh"
         ],
         optionsAr: [
-          "العضلة الدالية",
-          "الألية",
-          "البطن",
+          "العضلة الدالية في أعلى الذراع",
+          "الألية منطقة عضلة الألوية الخلفية",
+          "البطن جداره بجانب سرة الطفل",
           "الجانب الأمامي الوحشي للفخذ"
         ],
         correctIndex: 3,
@@ -9135,16 +9135,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child in anaphylaxis should be positioned:",
         questionAr: "يُوضع الطفل في التأق:",
         options: [
-          "Standing",
+          "Standing upright and walking around the room during reaction",
           "Flat with legs raised, or sitting if breathless",
-          "Walking to the ambulance",
-          "Head down over a chair"
+          "Walking to the ambulance outside the building entrance doors",
+          "Head down over a chair with legs dangling below"
         ],
         optionsAr: [
-          "واقفاً",
+          "واقفاً منتصباً ويمشي حول الغرفة أثناء التفاعل التحسسي الشديد",
           "بشكل مسطح مع رفع الساقين، أو الجلوس في حال ضيق النفس",
-          "المشي إلى سيارة الإسعاف",
-          "الرأس للأسفل فوق كرسي"
+          "المشي إلى سيارة الإسعاف خارج أبواب المدخل",
+          "الرأس للأسفل فوق كرسي مع تدلي الساقين لأسفل"
         ],
         correctIndex: 1,
         explanation: "Flat with legs raised improves circulation, while standing risks hypotensive collapse.",
@@ -9215,16 +9215,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "An allergy action plan should be:",
         questionAr: "خطة عمل الحساسية يجب أن تكون:",
         options: [
-          "Verbal only",
+          "Verbal only instructions given once to parents at clinic",
           "Written, shared with school and rehearsed",
-          "Kept at home",
-          "Known only to the doctor"
+          "Kept at home in a drawer away from school staff",
+          "Known only to the doctor who prescribed adrenaline device"
         ],
         optionsAr: [
-          "لفظية فقط",
+          "لفظية فقط تعليمات مقدمة مرة للوالدين بالعيادة",
           "مكتوبة، مُشاركة مع المدرسة، ومُتدرَّب عليها",
-          "محفوظة في المنزل",
-          "معروفة لدى الطبيب فقط"
+          "محفوظة في المنزل بدرج بعيداً عن طاقم المدرسة",
+          "معروفة لدى الطبيب فقط الذي وصف جهاز الأدرينالين"
         ],
         correctIndex: 1,
         explanation: "Written plans shared with schools and rehearsed ensure carers know what to do, unlike verbal-only or home-kept plans.",
@@ -9255,15 +9255,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A parent asks when the adrenaline device expires. The nurse should:",
         questionAr: "تسأل أم عن انتهاء صلاحية حاقن الأدرينالين. على الممرضة:",
         options: [
-          "Say it never expires",
-          "Advise using it only if severe",
-          "Say one device is enough for school",
+          "Say it never expires and can be kept indefinitely at home",
+          "Advise using it only if reaction becomes severe and worsening",
+          "Say one device is enough for school and home use",
           "Advise checking dates regularly and carrying two devices"
         ],
         optionsAr: [
-          "القول إنه لا ينتهي صلاحيته أبداً",
-          "نصح باستخدامه فقط في الحالات الشديدة",
-          "القول إن جهازاً واحداً يكفي للمدرسة",
+          "القول إنه لا ينتهي صلاحيته أبداً ويحفظ للأبد",
+          "نصح باستخدامه فقط في الحالات الشديدة المتفاقمة",
+          "القول إن جهازاً واحداً يكفي للمدرسة والمنزل",
           "نصح بفحص التواريخ بانتظام وحمل جهازين"
         ],
         correctIndex: 3,
@@ -9276,15 +9276,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي نصيحة عن المطاعم صحيحة؟",
         options: [
           "Ask about ingredients and cross contamination every time",
-          "Assume safe if no nuts listed",
-          "Order fried food only",
-          "Avoid all restaurants"
+          "Assume safe if no nuts are listed on the menu description",
+          "Order fried food only from the restaurant menu choices",
+          "Avoid all restaurants completely for the rest of childhood"
         ],
         optionsAr: [
           "السؤال عن المكونات والتلوث التبادلي في كل مرة",
-          "افتراض الأمان إذا لم يتم ذكر المكسرات",
-          "طلب الطعام المقلي فقط",
-          "تجنب جميع المطاعم"
+          "افتراض الأمان إذا لم يتم ذكر المكسرات بالقائمة",
+          "طلب الطعام المقلي فقط من خيارات قائمة المطعم",
+          "تجنب جميع المطاعم تماماً لبقية مرحلة الطفولة"
         ],
         correctIndex: 0,
         explanation: "Hidden ingredients and shared equipment cause reactions, so always ask about them, not assuming safety or avoiding all restaurants.",
@@ -9326,15 +9326,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which information is the highest priority at discharge?",
         questionAr: "أي معلومة أعلى أولوية عند الخروج؟",
         options: [
-          "Visiting hours",
-          "Hospital history",
-          "Parking rules",
+          "Visiting hours for the ward during hospital admission stay",
+          "Hospital history and when the building was first opened",
+          "Parking rules for cars outside the hospital main entrance",
           "Medicines, warning signs and who to call"
         ],
         optionsAr: [
-          "ساعات الزيارة",
-          "التاريخ المرضي بالمستشفى",
-          "قواعد وقوف السيارات",
+          "ساعات الزيارة للجناح أثناء إقامة المستشفى",
+          "التاريخ المرضي بالمستشفى ومتى افتتح المبنى",
+          "قواعد وقوف السيارات خارج مدخل المستشفى الرئيسي",
           "الأدوية، علامات التحذير، ومن يجب الاتصال به"
         ],
         correctIndex: 3,
@@ -9347,15 +9347,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "يُستخدم الشرح العكسي لـ:",
         options: [
           "Confirm understanding by asking the family to explain",
-          "Test intelligence",
-          "Save time",
-          "Avoid written information"
+          "Test intelligence level of parents before discharge home",
+          "Save time for nursing staff during busy ward rounds",
+          "Avoid written information given to family at discharge"
         ],
         optionsAr: [
           "تأكيد الفهم من خلال طلب الشرح من العائلة",
-          "اختبار الذكاء",
-          "توفير الوقت",
-          "تجنب المعلومات المكتوبة"
+          "اختبار الذكاء مستوى الوالدين قبل الخروج للمنزل",
+          "توفير الوقت لطاقم التمريض أثناء جولات مزدحمة",
+          "تجنب المعلومات المكتوبة المقدمة للعائلة عند الخروج"
         ],
         correctIndex: 0,
         explanation: "Teach-back confirms understanding by asking families to explain, revealing gaps before discharge. It's not a test but a safety check.",
@@ -9366,16 +9366,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Written information should be:",
         questionAr: "المعلومات المكتوبة يجب أن تكون:",
         options: [
-          "In technical English only",
+          "In technical English only, with medical jargon throughout text",
           "In plain language and the family's language",
-          "Verbal only",
-          "Very long and complete"
+          "Verbal only instructions with nothing written down for family",
+          "Very long and complete with every possible detail included"
         ],
         optionsAr: [
-          "باللغة الإنجليزية التقنية فقط",
+          "باللغة الإنجليزية التقنية فقط مع مصطلحات طبية",
           "بلغة بسيطة وبلغة العائلة",
-          "لفظية فقط",
-          "طويلة جداً وشاملة"
+          "لفظية فقط تعليمات دون شيء مكتوب للعائلة",
+          "طويلة جداً وشاملة مع كل تفصيل ممكن مضمن"
         ],
         correctIndex: 1,
         explanation: "Plain language and the family's language ensure comprehension. Technical English or verbal-only info fails those with low literacy.",
@@ -9386,16 +9386,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A family cannot afford transport for follow up. The nurse should:",
         questionAr: "أسرة لا تستطيع تحمل مواصلات المتابعة. على الممرضة:",
         options: [
-          "Tell them to walk",
-          "Cancel follow up",
+          "Tell them to walk to follow up appointments however far away",
+          "Cancel follow up appointments completely",
           "Ask about barriers and involve social work",
-          "Discharge anyway"
+          "Discharge anyway without discussing transport difficulties with family"
         ],
         optionsAr: [
-          "إخبارهم بالمشي",
-          "إلغاء المتابعة",
+          "إخبارهم بالمشي لمواعيد المتابعة مهما بعدت المسافة",
+          "إلغاء المتابعة مواعيد تماماً دون ترتيبات بديلة",
           "السؤال عن العوائق وإشراك الخدمة الاجتماعية",
-          "الخروج على أي حال"
+          "الخروج على أي حال دون مناقشة صعوبات النقل"
         ],
         correctIndex: 2,
         explanation: "Asking about barriers and involving social work addresses practical issues. Ignoring transport costs or cancelling follow-up harms care continuity.",
@@ -9406,15 +9406,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which approach to health promotion works best?",
         questionAr: "أي أسلوب لتعزيز الصحة أنجع؟",
         options: [
-          "A long list of changes",
-          "A lecture",
-          "Written warnings only",
+          "A long list of changes given all at once to family",
+          "A lecture delivered to parents about healthy lifestyle choices",
+          "Written warnings only handed out without discussion or agreement",
           "One or two priority actions agreed with the family"
         ],
         optionsAr: [
-          "قائمة طويلة من التغييرات",
-          "محاضرة",
-          "تحذيرات مكتوبة فقط",
+          "قائمة طويلة من التغييرات مقدمة دفعة واحدة للعائلة في العيادة",
+          "محاضرة مقدمة للوالدين حول خيارات نمط حياة صحي",
+          "تحذيرات مكتوبة فقط مسلمة دون مناقشة أو اتفاق",
           "إجراء واحد أو إجراءان ذو أولوية متفق عليهما مع العائلة"
         ],
         correctIndex: 3,
@@ -9427,15 +9427,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عامل اجتماعي يهدد الخروج الآمن مباشرة؟",
         options: [
           "No heating or no food at home",
-          "A busy parent",
-          "A small flat",
-          "A pet"
+          "A busy parent working long hours during the week days",
+          "A small flat with limited space for child equipment",
+          "A pet dog or cat living inside the family home"
         ],
         optionsAr: [
           "عدم وجود تدفئة أو طعام في المنزل",
-          "أب أو أم مشغول",
-          "شقة صغيرة",
-          "حيوان أليف"
+          "أب أو أم مشغول يعمل ساعات طويلة أسبوعياً",
+          "شقة صغيرة بمساحة محدودة لمعدات الطفل",
+          "حيوان أليف كلب أو قطة يعيش بالمنزل"
         ],
         correctIndex: 0,
         explanation: "Lack of heating or food directly endangers health, unlike busy parents or small flats, which are indirect risks.",
@@ -9446,16 +9446,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which child most needs a follow up phone call?",
         questionAr: "أي طفل يحتاج مكالمة متابعة أكثر؟",
         options: [
-          "A child after a minor fall",
+          "A child after a minor fall with grazed knee injury",
           "A child with asthma admitted twice this year",
-          "A child with a new plaster",
-          "A child with a cold"
+          "A child with a new plaster cast on broken arm",
+          "A child with a common cold and runny nose symptoms"
         ],
         optionsAr: [
-          "طفل بعد سقوط بسيط",
+          "طفل بعد سقوط بسيط مع إصابة ركبة مجروحة خفيفة",
           "طفل مصاب بالربو تم قبوله مرتين هذا العام",
-          "طفل بجبيرة جديدة",
-          "طفل مصاب بالزكام"
+          "طفل بجبيرة جديدة على ذراع مكسورة العظم",
+          "طفل مصاب بالزكام وأعراض سيلان الأنف"
         ],
         correctIndex: 1,
         explanation: "Repeat admissions show ongoing risk, needing follow-up, while minor falls, plasters, or colds are low-risk.",
@@ -9486,15 +9486,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A family speaks little of the local language and the child needs complex medicines. The best plan is:",
         questionAr: "أسرة تتحدث القليل من اللغة المحلية والطفل يحتاج أدوية معقدة. أفضل خطة:",
         options: [
-          "Ask the child to translate",
-          "Give verbal instructions only",
-          "Delay discharge indefinitely",
+          "Ask the child to translate complex medicine instructions for his parents at home today",
+          "Give verbal instructions only in local language family barely speaks",
+          "Delay discharge indefinitely until family learns local language fluently",
           "Use a professional interpreter, written information in their language and teach-back"
         ],
         optionsAr: [
-          "طلب الترجمة من الطفل",
-          "إعطاء تعليمات لفظية فقط",
-          "تأجيل الخروج إلى أجل غير مسمى",
+          "طلب الترجمة من الطفل لتعليمات أدوية معقدة للوالدين بالمنزل",
+          "إعطاء تعليمات لفظية فقط بلغة محلية بالكاد يتحدثونها",
+          "تأجيل الخروج إلى أجل غير مسمى حتى يتعلموا اللغة",
           "استخدام مترجم محترف، معلومات مكتوبة بلغتهم، والشرح العكسي"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "تقول أم إنها لا تملك مقعد سيارة للعودة. على الممرضة:",
         options: [
           "Arrange a seat or an alternative safe transport plan before discharge",
-          "Let them travel without one",
-          "Advise holding the baby",
-          "Ignore it"
+          "Let them travel without one in the car journey home today from hospital",
+          "Advise holding the baby in arms during car journey home",
+          "Ignore it completely and say nothing about car seat safety"
         ],
         optionsAr: [
           "ترتيب مقعد أو خطة نقل آمنة بديلة قبل الخروج",
-          "السفر بدون مقعد",
-          "نصح بحمل الطفل",
-          "تجاهل الأمر"
+          "السفر بدون مقعد في رحلة السيارة للمنزل اليوم من المستشفى",
+          "نصح بحمل الطفل بالذراعين أثناء رحلة السيارة",
+          "تجاهل الأمر تماماً وعدم قول شيء عن سلامة المقعد"
         ],
         correctIndex: 0,
         explanation: "Arranging safe transport is essential for discharge safety, unlike ignoring it or advising unsafe practices.",
@@ -9526,16 +9526,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which action improves continuity of care?",
         questionAr: "أي إجراء يحسن استمرارية الرعاية؟",
         options: [
-          "A verbal message",
+          "A verbal message passed on by word of mouth only",
           "A written plan shared with the community team and school",
-          "No documentation",
-          "A single phone call after a month"
+          "No documentation shared with community team or school staff",
+          "A single phone call after a month from discharge date"
         ],
         optionsAr: [
-          "رسالة لفظية",
+          "رسالة لفظية منقولة شفهياً فقط دون توثيق مكتوب",
           "خطة مكتوبة مُشاركة مع فريق المجتمع والمدرسة",
-          "بدون توثيق",
-          "مكالمة هاتفية واحدة بعد شهر"
+          "بدون توثيق مشترك مع فريق المجتمع أو المدرسة",
+          "مكالمة هاتفية واحدة بعد شهر من تاريخ الخروج"
         ],
         correctIndex: 1,
         explanation: "Written plans shared with teams ensure consistent care, unlike verbal messages or single calls, which lack coordination.",
@@ -9557,15 +9557,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Clinical integration in paediatrics means:",
         questionAr: "التكامل الإكلينيكي في طب الأطفال يعني:",
         options: [
-          "Treating one diagnosis at a time",
-          "Ignoring social factors",
-          "Relying on one test",
+          "Treating one diagnosis at a time in isolation from others",
+          "Ignoring social factors affecting child and family health outcomes",
+          "Relying on one test result to decide all treatment plans",
           "Holding several problems together and deciding what harms first"
         ],
         optionsAr: [
-          "علاج تشخيص واحد في كل مرة",
-          "تجاهل العوامل الاجتماعية",
-          "الاعتماد على اختبار واحد",
+          "علاج تشخيص واحد في كل مرة بمعزل عن الآخرين تماماً",
+          "تجاهل العوامل الاجتماعية المؤثرة على صحة الطفل",
+          "الاعتماد على اختبار واحد لتقرير كل خطط العلاج",
           "ربط عدة مشكلات ببعضها وتحديد ما يسبب الضرر أولاً"
         ],
         correctIndex: 3,
@@ -9617,16 +9617,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which detail must be in every paediatric handover?",
         questionAr: "أي تفصيل يجب أن يكون في كل تسليم pediatric؟",
         options: [
-          "Favourite food",
-          "School name only",
+          "Favourite food the child likes eating at home meals",
+          "School name only, with no clinical details included",
           "Weight, allergies and access",
-          "Parent's job"
+          "Parent job occupation and workplace address details"
         ],
         optionsAr: [
-          "الطعام المفضل",
-          "اسم المدرسة فقط",
+          "الطعام المفضل الذي يحب الطفل تناوله بالمنزل",
+          "اسم المدرسة فقط دون تفاصيل سريرية مضمنة",
           "الوزن، الحساسية والوصول الوريدي",
-          "وظيفة الوالد"
+          "وظيفة الوالد مهنة وعنوان مكان العمل"
         ],
         correctIndex: 2,
         explanation: "Weight, allergies, access are critical for safe dosing. Other details like favourite food or school name are irrelevant to immediate care.",
@@ -9658,15 +9658,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال يتبع كل موجودة غير طبيعية؟",
         options: [
           "Is it airway, breathing or circulation, and is it worsening",
-          "Who is the parent",
-          "What is the room number",
-          "Has the child eaten"
+          "Who is the parent staying with the child on ward today",
+          "What is the room number where child is being nursed currently",
+          "Has the child eaten a meal since admission to hospital ward"
         ],
         optionsAr: [
           "هل هو مجرى الهواء أو التنفس أو الدورة الدموية، وهل تتدهور الحالة",
-          "من هو الوالد",
-          "ما هو رقم الغرفة",
-          "هل تناول الطفل طعاماً"
+          "من هو الوالد المقيم مع الطفل في الجناح اليوم أثناء ساعات الزيارة",
+          "ما هو رقم الغرفة حيث يرعى الطفل حالياً في المستشفى",
+          "هل تناول الطفل طعاماً منذ إدخاله جناح المستشفى للعلاج"
         ],
         correctIndex: 0,
         explanation: "Assessing airway, breathing, circulation and trend guides immediate action. Other questions lack urgency for abnormal findings.",
@@ -9697,16 +9697,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which is the best one sentence summary?",
         questionAr: "أي ملخص من جملة أفضل؟",
         options: [
-          "Sick child",
-          "Needs review",
+          "Sick child admitted to the paediatric ward for observation and treatment today",
+          "Needs review by a doctor at some point during the hospital admission stay",
           "Two year old with diarrhoea, shocked, responding to fluid",
-          "Unwell since yesterday"
+          "Unwell since yesterday with symptoms reported by parents at home overnight"
         ],
         optionsAr: [
-          "طفل مريض",
-          "بحاجة لمراجعة",
+          "طفل مريض مدخل لجناح الأطفال للمراقبة والعلاج اليوم في المستشفى",
+          "بحاجة لمراجعة من طبيب في وقت ما أثناء الإقامة",
           "طفل عمره سنتان مصاب بإسهال، في حالة صدمة، ويستجيب للسوائل",
-          "غير بحالة جيدة منذ الأمس"
+          "غير بحالة جيدة منذ الأمس مع أعراض أبلغها الوالدان"
         ],
         correctIndex: 2,
         explanation: "The correct summary highlights age, condition, and response to treatment, providing a clear clinical picture for action.",
@@ -9717,15 +9717,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Documenting the reasoning matters because:",
         questionAr: "توثيق الاستدلال مهم لأن:",
         options: [
-          "It fills space",
-          "It is legally required only",
-          "It replaces observation",
+          "It fills space in the notes so pages look complete and thorough",
+          "It is legally required only, with no clinical value for next nurse",
+          "It replaces observation of the child during subsequent nursing shifts",
           "The next nurse understands why the plan changed"
         ],
         optionsAr: [
-          "يملأ الفراغ فقط",
-          "مطلوب قانونياً فقط",
-          "يستبدل الملاحظة",
+          "يملأ الفراغ فقط في الملاحظات لتبدو الصفحات كاملة",
+          "مطلوب قانونياً فقط دون قيمة سريرية للممرضة التالية",
+          "يستبدل الملاحظة للطفل أثناء مناوبات تمريض لاحقة",
           "تدرك الممرضة التالية سبب تغير الخطة"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "مراهق بجرعة زائدة مستقر طبياً لكن منزله مضطرب وهناك قلق حماية. الخطة يجب أن:",
         options: [
           "Address medical, mental health and safeguarding needs together",
-          "Discharge once medically stable",
-          "Focus on the overdose only",
-          "Ignore the home situation"
+          "Discharge home once medically stable, whatever home situation may be like",
+          "Focus on the overdose only, ignoring mental health and safeguarding needs",
+          "Ignore the home situation completely because teenager is medically stable"
         ],
         optionsAr: [
           "معالجة الاحتياجات الطبية والنفسية وحماية الطفل معاً",
-          "الخروج بمجرد الاستقرار طبياً",
-          "التركيز على الجرعة الزائدة فقط",
-          "تجاهل وضع المنزل"
+          "الخروج بمجرد الاستقرار طبياً مهما كان وضع المنزل",
+          "التركيز على الجرعة الزائدة فقط متجاهلاً الصحة النفسية",
+          "تجاهل وضع المنزل تماماً لأن المراهق مستقر طبياً"
         ],
         correctIndex: 0,
         explanation: "Addressing all needs together prevents recurrence and ensures holistic care, unlike focusing solely on medical stability.",
@@ -9757,16 +9757,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A nurse notices the child looks worse but the observations are normal. The correct action is:",
         questionAr: "تلاحظ الممرضة أن الطفل يبدو أسوأ لكن الملاحظات طبيعية. التصرف الصحيح:",
         options: [
-          "Wait for abnormal numbers",
+          "Wait for abnormal numbers before escalating",
           "Escalate on clinical concern and reassess",
-          "Document and move on",
-          "Reassure the parent"
+          "Document normal observations and move on to next patient care",
+          "Reassure the parent that normal numbers mean child is fine"
         ],
         optionsAr: [
-          "انتظار الأرقام غير الطبيعية",
+          "انتظار الأرقام غير الطبيعية قبل تصعيد القلق للطبيب",
           "التصعيد بناءً على القلق الإكلينيكي وإعادة التقييم",
-          "التوثيق والابتعاد",
-          "طمأنة الوالد"
+          "التوثيق والابتعاد لرعاية المريض التالي في الجناح",
+          "طمأنة الوالد بأن الأرقام الطبيعية تعني سلامة الطفل"
         ],
         correctIndex: 1,
         explanation: "Escalating on clinical concern and reassessing ensures timely intervention, even with normal observations, avoiding potential delays.",
@@ -9777,16 +9777,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which handover closes the loop?",
         questionAr: "أي تسليم يغلق الحلقة؟",
         options: [
-          "Sending a message and leaving",
-          "Telling a colleague informally",
+          "Sending a message and leaving the ward without checking receipt",
+          "Telling a colleague informally in corridor with no documentation",
           "Confirming the message was received and documenting the response",
-          "Writing in the notes only"
+          "Writing in the notes only, without telling anyone responsible directly"
         ],
         optionsAr: [
-          "إرسال رسالة والمغادرة",
-          "إخبار الزميل شفهياً",
+          "إرسال رسالة والمغادرة للجناح دون التحقق من الاستلام",
+          "إخبار الزميل شفهياً في الممر دون أي توثيق مكتوب",
           "تأكيد استلام الرسالة وتوثيق الاستجابة",
-          "الكتابة في الملاحظات فقط"
+          "الكتابة في الملاحظات فقط دون إخبار مسؤول مباشرة"
         ],
         correctIndex: 2,
         explanation: "Confirming receipt and documenting the response ensures accountability and prevents requests from being overlooked or forgotten.",
@@ -9928,16 +9928,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which action prevents medication error most reliably?",
         questionAr: "أي إجراء يمنع الخطأ الدوائي أكثر؟",
         options: [
-          "Estimating weight",
-          "Using household spoons",
+          "Estimating child weight by looking at size and age appearance",
+          "Using household spoons to measure liquid medicine doses at home",
           "Weight in kilograms with an independent double check",
-          "Relying on memory"
+          "Relying on memory of dose calculations done previously before"
         ],
         optionsAr: [
-          "تقدير الوزن",
-          "استخدام ملاعق المنزل",
+          "تقدير الوزن بالنظر لحجم ومظهر عمر الطفل",
+          "استخدام ملاعق المنزل لقياس جرعات دواء سائل",
           "الوزن بالكิلوغرام مع التحقق المزدوج المستقل",
-          "الاعتماد على الذاكرة"
+          "الاعتماد على الذاكرة لحسابات جرعات سابقة منجزة"
         ],
         correctIndex: 2,
         explanation: "Accurate weight measurement and an independent double-check reduce errors more than estimation or memory, ensuring precise dosing.",
@@ -9948,15 +9948,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "In an exam question asking for the first action, the best answer usually:",
         questionAr: "في سؤال امتحان يطلب أول إجراء أفضل إجابة عادة:",
         options: [
-          "Gives a diagnosis",
-          "Calls the family",
-          "Documents",
+          "Gives a diagnosis of the underlying condition causing symptoms",
+          "Calls the family to inform them about child condition",
+          "Documents findings in notes before assessing airway breathing",
           "Addresses airway, breathing or circulation first"
         ],
         optionsAr: [
-          "يعطي تشخيصاً",
-          "يتصل بالعائلة",
-          "يوثق",
+          "يعطي تشخيصاً للحالة الأساسية المسببة للأعراض عند الطفل",
+          "يتصل بالعائلة لإبلاغهم عن حالة الطفل الصحية",
+          "يوثق النتائج بالملاحظات قبل تقييم مجرى الهواء",
           "يعالج مجرى الهواء أو التنفس أو الدورة الدموية أولاً"
         ],
         correctIndex: 3,
@@ -9969,15 +9969,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة عن السلامة صحيحة؟",
         options: [
           "Most harm comes from a small set of recurring errors",
-          "Errors are random and unavoidable",
-          "Only doctors cause harm",
-          "Documentation prevents all harm"
+          "Errors are random and unavoidable in every clinical setting always",
+          "Only doctors cause harm to patients in hospital care settings",
+          "Documentation alone prevents all harm to children in hospital"
         ],
         optionsAr: [
           "معظم الضرر يأتي من مجموعة صغيرة من الأخطاء المتكررة",
-          "الأخطاء عشوائية ولا يمكن تفاديها",
-          "الأطباء وحدهم يسببون الضرر",
-          "التوثيق يمنع كل الضرر"
+          "الأخطاء عشوائية ولا يمكن تفاديها في كل بيئة سريرية دائماً",
+          "الأطباء وحدهم يسببون الضرر للمرضى بالمستشفى",
+          "التوثيق يمنع كل الضرر للأطفال في المستشفى"
         ],
         correctIndex: 0,
         explanation: "Most harm stems from recurring errors, so systematic habits target these known issues, unlike random errors or documentation alone.",
@@ -9988,16 +9988,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child with a known allergy is prescribed the same drug class. The nurse should:",
         questionAr: "طفل بحساسية معروفة وُصف له الصنف الدوائي نفسه. على الممرضة:",
         options: [
-          "Give it and observe",
+          "Give it and observe child for allergic reaction afterwards closely",
           "Withhold the drug and query the prescriber",
-          "Give half the dose",
-          "Ask the parent to decide"
+          "Give half the dose prescribed to reduce allergy risk severity",
+          "Ask the parent to decide whether drug should be given"
         ],
         optionsAr: [
-          "إعطاؤه والمراقبة",
+          "إعطاؤه والمراقبة للطفل بحثاً عن تفاعل تحسسي",
           "حجب الدواء والاستعلام من الطبيب المعالج",
-          "إعطاء نصف الجرعة",
-          "طلب اتخاذ القرار من الوالد"
+          "إعطاء نصف الجرعة الموصوفة لتقليل خطر الحساسية",
+          "طلب اتخاذ القرار من الوالد بشأن إعطاء الدواء"
         ],
         correctIndex: 1,
         explanation: "Withholding the drug and querying the prescriber is essential when a known allergy exists, as giving it could cause severe harm.",
@@ -10008,16 +10008,16 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "A child is stable but the mother is distressed and demanding. Priority goes to:",
         questionAr: "الطفل مستقر والأم منزعجة ومطالبة. الأولوية:",
         options: [
-          "The mother's demands first",
-          "Discharging quickly",
+          "The mother demands first, before assessing child clinical safety needs",
+          "Discharging quickly home to avoid further conflict with mother",
           "The child's clinical safety first, then the mother's concerns",
-          "Ignoring both"
+          "Ignoring both child safety and mother concerns completely today"
         ],
         optionsAr: [
-          "مطالب الأم أولاً",
-          "الخروج السريع",
+          "مطالب الأم أولاً قبل تقييم احتياجات سلامة الطفل",
+          "الخروج السريع للمنزل لتجنب مزيد من النزاع",
           "السلامة الإكلينيكية للطفل أولاً، ثم مخاوف الأم",
-          "تجاهل الاثنين"
+          "تجاهل الاثنين سلامة الطفل ومخاوف الأم تماماً"
         ],
         correctIndex: 2,
         explanation: "The child's clinical safety must be addressed first, even if the mother is distressed, as safety supersedes comfort and conflict.",
@@ -10028,15 +10028,15 @@ export const LEVEL_11_QUIZZES: QuizSet[] = [
         question: "Which habit most reduces missed deterioration?",
         questionAr: "أي عادة تقلل تفويت التدهور أكثر؟",
         options: [
-          "Single observations per shift",
-          "Relying on the parent",
-          "Waiting for abnormal blood results",
+          "Single observations taken once per nursing shift on ward",
+          "Relying on the parent to notice deterioration in child",
+          "Waiting for abnormal blood results before escalating concern",
           "Trending early warning scores and escalating on concern"
         ],
         optionsAr: [
-          "ملاحظات فردية لكل مناوبة",
-          "الاعتماد على الوالد",
-          "انتظار نتائج الدم غير الطبيعية",
+          "ملاحظات فردية لكل مناوبة تمريضية في جناح الأطفال بالمستشفى",
+          "الاعتماد على الوالد لملاحظة تدهور حالة الطفل",
+          "انتظار نتائج الدم غير الطبيعية قبل تصعيد القلق",
           "متابعة اتجاهات درجات الإنذار المبكر والتصعيد عند القلق"
         ],
         correctIndex: 3,

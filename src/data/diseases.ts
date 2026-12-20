@@ -20,6 +20,22 @@ export const SYSTEMS: string[] = [
   'Emergencies, Shock & Toxicology',
 ];
 
+/** Arabic name per system, shown under the English system heading. */
+export const SYSTEM_AR: Record<string, string> = {
+  Cardiovascular: 'القلب والأوعية الدموية',
+  Respiratory: 'الجهاز التنفسي',
+  'Endocrine & Metabolic': 'الغدد الصماء والتمثيل الغذائي',
+  'Gastrointestinal & Liver': 'الجهاز الهضمي والكبد',
+  'Renal & Urinary': 'الكلى والمسالك البولية',
+  Neurology: 'الجهاز العصبي',
+  'Hematology, Immunity & Rheumatology': 'الدم والمناعة والروماتيزم',
+  'Infectious Diseases': 'الأمراض المعدية',
+  'Musculoskeletal, Skin, Eye & ENT': 'العضلات والعظام والجلد والعين والأنف والأذن',
+  Psychiatry: 'الطب النفسي',
+  'Obstetrics, Gynecology & Pediatrics': 'التوليد وأمراض النساء والأطفال',
+  'Emergencies, Shock & Toxicology': 'الطوارئ والصدمة والسموم',
+};
+
 export const DISEASES: Disease[] = [
   {
     id: 'cv-01',
