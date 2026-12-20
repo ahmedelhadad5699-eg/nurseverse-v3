@@ -30,9 +30,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'Care for the sickest patients, minute by minute',
     taglineAr: 'رعاية أشد المرضى خطورة، دقيقة بدقيقة',
     description:
-      'Critical care nursing is the continuous assessment and support of patients with life-threatening illness or injury. The ICU nurse watches trends, not single numbers: a falling blood pressure with a rising heart rate, a falling urine output, a change in consciousness. This track covers the ABCDE approach, early warning and escalation, and the basics of mechanical ventilation.',
+      'Critical care nursing is the continuous assessment and support of patients with life-threatening illness or injury. The ICU nurse watches trends, not single numbers: a falling blood pressure with a rising heart rate, a falling urine output, a change in consciousness. This track is the front door to the full ICU pathway below: 51 real lessons in 7 stages — recognise and respond, airway and ventilation, circulation, shock and sepsis, cardiac arrest, brain and metabolic emergencies, trauma, and ICU daily care with family and mastery — with simulations, quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'تمريض العناية المركزة هو التقييم والرعاية المستمران للمرضى المصابين بأمراض أو إصابات مهددة للحياة. ممرض العناية يراقب الاتجاهات لا الأرقام المنفردة: هبوط الضغط مع تسارع النبض، أو نقص إدرار البول، أو تغير الوعي. يغطي هذا المسار منهج ABCDE والإنذار المبكر والتصعيد وأساسيات التنفس الصناعي.',
+      'تمريض العناية المركزة هو التقييم والرعاية المستمران للمرضى المصابين بأمراض أو إصابات مهددة للحياة. ممرض العناية يراقب الاتجاهات لا الأرقام المنفردة: هبوط الضغط مع تسارع النبض، أو نقص إدرار البول، أو تغير الوعي. هذا المسار هو الباب الأمامي لمسار العناية المركزة الكامل أسفله: 51 درساً حقيقياً في 7 مراحل — التعرّف والاستجابة، ومجرى الهواء والتنفس الصناعي، والدورة والصدمة والإنتان، وتوقف القلب، وطوارئ الدماغ والأيض، والإصابات، والرعاية اليومية مع الأسرة والإتقان — مع محاكاة واختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -169,6 +169,42 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
               'حزمة VAP: رفع الرأس 30–45° والعناية بالفم ومراجعة التهدئة',
             ],
           },
+          {
+            title: 'The ABCDEF bundle: pain, sedation, delirium, mobility, family',
+            titleAr: 'حزمة ABCDEF: الألم والتهدئة والهذيان والحركة والأسرة',
+            bodyEn:
+              'Ventilation is only one part of ICU care. The ABCDEF bundle ties the rest together: Assess and treat pain first, because pain drives agitation and ventilator fighting; run Both spontaneous awakening and breathing trials daily where ordered; Choose light sedation over deep sedation whenever safe; assess Delirium every shift with a validated tool such as CAM-ICU and treat causes — pain, infection, hypoxia, retention, sleep loss; Early mobility, sitting out of bed and walking even while ventilated where the team judges it safe; and Family engagement, because relatives calm the patient, notice change first and carry decisions with the team. A patient who is comfortable, lightly sedated, delirium-free and moving leaves the ventilator and the ICU sooner.',
+            bodyAr:
+              'التنفس الصناعي جزء واحد فقط من رعاية العناية المركزة. حزمة ABCDEF تربط الباقي معاً: قيّم الألم وعالجه أولاً لأن الألم يقود الهياج ومقاومة الجهاز؛ واجرِ يومياً تجربتي الإيقاظ التلقائي والتنفس التلقائي حيث تُطلبان؛ واختر التهدئة الخفيفة بدل العميقة كلما كان ذلك آمناً؛ وقيّم الهذيان كل وردية بأداة معتمدة مثل CAM-ICU وعالج أسبابه — الألم والعدوى ونقص الأكسجين والاحتباس وقلة النوم؛ والحركة المبكرة والجلوس خارج السرير والمشي حتى أثناء التنفس الصناعي حيث يرى الفريق ذلك آمناً؛ وإشراك الأسرة لأن الأقارب يهدئون المريض ويلاحظون التغير أولاً ويشاركون القرارات مع الفريق. المريض المرتاح خفيف التهدئة الخالي من الهذيان المتحرك يترك الجهاز والعناية أسرع.',
+            keyPoints: [
+              'Treat pain before deepening sedation',
+              'Daily awakening + breathing trials where ordered; assess delirium every shift',
+              'Early mobility and family engagement shorten ventilation',
+            ],
+            keyPointsAr: [
+              'عالج الألم قبل تعميق التهدئة',
+              'إيقاظ وتنفس تلقائي يومياً حيث يُطلب؛ قيّم الهذيان كل وردية',
+              'الحركة المبكرة وإشراك الأسرة يقصّران مدة التنفس الصناعي',
+            ],
+          },
+          {
+            title: 'Weaning and extubation: readiness and the first hour after',
+            titleAr: 'الفطام ونزع الأنبوب: الجاهزية والساعة الأولى بعده',
+            bodyEn:
+              'Weaning starts when the cause of ventilation is improving: the patient is awake enough to protect the airway, coughs strongly, handles secretions, and breathes comfortably on low support during a spontaneous breathing trial. Before extubation the nurse confirms the plan, suction equipment, oxygen and re-intubation kit at the bedside, and that the patient is sat up and fasted as ordered. After the tube comes out, watch the first hour closely: voice, stridor, respiratory rate, saturation, work of breathing and consciousness. Stridor, rising rate or falling saturation is reported at once — post-extubation distress is treated early, never watched quietly. Encourage coughing, deep breathing, oral care and sitting out of bed the same day where safe.',
+            bodyAr:
+              'يبدأ الفطام عندما يتحسن سبب التنفس الصناعي: المريض مستيقظ بما يكفي لحماية مجرى الهواء، ويسعل بقوة، ويتعامل مع الإفرازات، ويتنفس براحة على دعم منخفض أثناء تجربة التنفس التلقائي. قبل نزع الأنبوب يؤكد الممرض الخطة ووجود الشفط والأكسجين وعدة إعادة الإدخال بجوار السرير، وأن المريض جالس وصائم كما هو مطلوب. بعد خروج الأنبوب راقب الساعة الأولى عن قرب: الصوت والصرير ومعدل التنفس والتشبع وجهد التنفس والوعي. الصرير أو ارتفاع المعدل أو هبوط التشبع يُبلَّغ فوراً — ضيق ما بعد النزع يُعالج مبكراً ولا يُراقب بصمت أبداً. شجّع السعال والتنفس العميق والعناية بالفم والجلوس خارج السرير في اليوم نفسه حيث يكون آمناً.',
+            keyPoints: [
+              'Readiness: awake, strong cough, handles secretions, comfortable on low support',
+              'Suction, oxygen and re-intubation kit at the bedside before extubation',
+              'Watch the first hour: stridor, rate, saturation, work of breathing',
+            ],
+            keyPointsAr: [
+              'الجاهزية: مستيقظ وسعال قوي ويتعامل مع الإفرازات ومرتاح على دعم منخفض',
+              'الشفط والأكسجين وعدة إعادة الإدخال بجوار السرير قبل النزع',
+              'راقب الساعة الأولى: الصرير والمعدل والتشبع وجهد التنفس',
+            ],
+          },
         ],
       },
     ],
@@ -221,16 +257,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'What is the purpose of PEEP on a ventilator?',
             questionAr: 'ما الغرض من الـ PEEP في جهاز التنفس الصناعي؟',
             options: [
-              'To deliver extra oxygen only',
+              'To deliver extra oxygen only, with no effect on alveoli',
               'To keep alveoli open at the end of each breath',
-              'To stop the patient breathing on their own',
-              'To measure blood pressure',
+              'To stop the patient breathing on their own completely',
+              'To measure blood pressure continuously through the ventilator',
             ],
             optionsAr: [
-              'لتوصيل أكسجين إضافي فقط',
+              'لتوصيل أكسجين إضافي فقط دون تأثير على الحويصلات',
               'لإبقاء الحويصلات مفتوحة في نهاية كل نفس',
-              'لإيقاف تنفس المريض بنفسه',
-              'لقياس ضغط الدم',
+              'لإيقاف تنفس المريض بنفسه بشكل كامل تماماً',
+              'لقياس ضغط الدم باستمرار عبر جهاز التنفس',
             ],
             correctIndex: 1,
             explanation:
@@ -243,16 +279,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A patient’s NEWS2 score is low, but they look different from their baseline and their family says "something is wrong". What should the nurse do?',
             questionAr: 'درجة NEWS2 للمريض منخفضة، لكنه يبدو مختلفاً عن أساسه وأسرته تقول «شيء ما خطأ». ماذا يفعل الممرض؟',
             options: [
-              'Wait for the next routine round',
+              'Wait for the next routine observation round before deciding anything',
               'Escalate now — clinical judgement and change from baseline matter',
-              'Discharge the patient',
-              'Repeat the score only and do nothing else',
+              'Discharge the patient home because the score itself is low',
+              'Repeat the score only and do nothing else for the patient',
             ],
             optionsAr: [
-              'انتظار الجولة الروتينية التالية',
+              'انتظار الجولة الروتينية التالية للملاحظات قبل اتخاذ قرار',
               'التصعيد الآن — الحكم السريري والتغير عن الأساس مهمان',
-              'خروج المريض',
-              'إعادة الدرجة فقط دون أي إجراء',
+              'خروج المريض للمنزل لأن الدرجة نفسها منخفضة',
+              'إعادة الدرجة فقط دون أي إجراء آخر للمريض',
             ],
             correctIndex: 1,
             explanation:
@@ -312,16 +348,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'During the circulation step, a capillary refill time of four seconds means what?',
             questionAr: 'أثناء خطوة الدورة الدموية، ماذا تعني إعادة امتلاء شعري لأربع ثوانٍ؟',
             options: [
-              'Normal perfusion',
+              'Normal perfusion with healthy circulation to the skin and organs',
               'Abnormal — suggests poor perfusion or shock',
-              'A nail-bed problem only',
-              'A reason to recheck in an hour',
+              'A nail-bed problem only, with no significance for circulation',
+              'A reason to recheck in an hour and do nothing now',
             ],
             optionsAr: [
-              'تروية طبيعية',
+              'تروية طبيعية مع دورة صحية للجلد والأعضاء',
               'غير طبيعي — يوحي بضعف التروية أو الصدمة',
-              'مشكلة في فراش الظفر فقط',
-              'سبب لإعادة الفحص بعد ساعة',
+              'مشكلة في فراش الظفر فقط دون أهمية للدورة',
+              'سبب لإعادة الفحص بعد ساعة وعدم فعل شيء',
             ],
             correctIndex: 1,
             explanation:
@@ -381,16 +417,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A ventilated patient suddenly shows high airway pressures. What does the nurse do first?',
             questionAr: 'مريض على التنفس الصناعي تظهر لديه فجأة ضغوط مجرى هوائي مرتفعة. ما أول ما يفعله الممرض؟',
             options: [
-              'Silence the alarm and watch for a minute',
-              'Increase the pressure limit on the ventilator',
+              'Silence the alarm and watch the patient for a minute first',
+              'Increase the pressure limit on the ventilator machine settings',
               'Assess the patient and check the tubing for kinks or secretions',
-              'Reduce the oxygen concentration',
+              'Reduce the oxygen concentration delivered through the ventilator circuit',
             ],
             optionsAr: [
-              'اكتم الإنذار وراقب دقيقة',
-              'ارفع حد الضغط على الجهاز',
+              'اكتم الإنذار وراقب المريض دقيقة أولاً بهدوء',
+              'ارفع حد الضغط على إعدادات جهاز التنفس الصناعي للمريض',
               'قيّم المريض وافحص الأنابيب عن التواءات أو إفرازات',
-              'خفّض تركيز الأكسجين',
+              'خفّض تركيز الأكسجين المقدم عبر دائرة جهاز التنفس',
             ],
             correctIndex: 2,
             explanation:
@@ -456,9 +492,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'First minutes, right priorities',
     taglineAr: 'الدقائق الأولى والأولويات الصحيحة',
     description:
-      'Emergency nursing is rapid assessment, triage and stabilisation when minutes matter. The emergency nurse sorts patients by urgency, recognises shock and deterioration early, and acts in a team under pressure. This track covers triage systems and the recognition and first response to shock.',
+      'Emergency nursing is rapid assessment, triage and stabilisation when minutes matter. The emergency nurse sorts patients by urgency, recognises shock and deterioration early, and acts in a team under pressure. This track covers triage systems and the recognition and first response to shock. This track is the front door to the full pathway below: 53 real lessons in 8 stages, with quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'تمريض الطوارئ هو التقييم السريع والفرز والتثبيت عندما تكون الدقائق حاسمة. ممرض الطوارئ يرتّب المرضى حسب الإلحاح ويكتشف الصدمة والتدهور مبكراً ويعمل ضمن فريق تحت الضغط. يغطي هذا المسار أنظمة الفرز والتعرف على الصدمة والاستجابة الأولى لها.',
+      'تمريض الطوارئ هو التقييم السريع والفرز والتثبيت عندما تكون الدقائق حاسمة. ممرض الطوارئ يرتّب المرضى حسب الإلحاح ويكتشف الصدمة والتدهور مبكراً ويعمل ضمن فريق تحت الضغط. يغطي هذا المسار أنظمة الفرز والتعرف على الصدمة والاستجابة الأولى لها. هذا المسار هو الباب الأمامي للمسار الكامل أسفله: 53 درساً حقيقياً في 8 مراحل، مع اختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -634,8 +670,8 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             id: 'emerg-q02',
             question: 'A patient arrives with face droop, arm weakness and slurred speech that started 30 minutes ago. What is the triage priority?',
             questionAr: 'وصل مريض بتدلي الوجه وضعف الذراع وثقل الكلام بدأ منذ 30 دقيقة. ما أولوية الفرز؟',
-            options: ['Non-urgent', 'Less urgent', 'Urgent — can wait hours', 'Emergent — immediate, minutes matter'],
-            optionsAr: ['غير عاجل', 'أقل إلحاحاً', 'عاجل — يمكنه الانتظار ساعات', 'طارئ — فوري، الدقائق مهمة'],
+            options: ['Non-urgent — can safely wait in the waiting room', 'Less urgent — review after other minor cases are seen', 'Urgent — can wait hours before medical assessment happens', 'Emergent — immediate, minutes matter'],
+            optionsAr: ['غير عاجل — يمكنه الانتظار بأمان بغرفة الانتظار', 'أقل إلحاحاً — مراجعة بعد الحالات البسيطة الأخرى', 'عاجل — يمكنه الانتظار ساعات قبل التقييم الطبي', 'طارئ — فوري، الدقائق مهمة'],
             correctIndex: 3,
             explanation:
               'Face droop, arm weakness and speech difficulty are stroke signs. Stroke is time-critical: emergent priority and immediate assessment.',
@@ -659,16 +695,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A shocked patient has a heart rate of 128 and cool, clammy skin, but blood pressure is still 118/78. What does this mean?',
             questionAr: 'مريض في صدمة نبضه 128 وجلده بارد رطب، لكن ضغطه ما زال 118/78. ماذا يعني هذا؟',
             options: [
-              'Shock is ruled out — blood pressure is normal',
+              'Shock is ruled out completely — blood pressure reading is still normal today in clinic',
               'Early compensated shock — the body is compensating and hypotension comes late',
-              'The patient is recovering',
-              'The heart rate reading must be wrong',
+              'The patient is recovering well and needs no further assessment or monitoring',
+              'The heart rate reading must be wrong and should simply be ignored now',
             ],
             optionsAr: [
-              'الصدمة مستبعدة — الضغط طبيعي',
+              'الصدمة مستبعدة تماماً — قراءة الضغط ما زالت طبيعية اليوم',
               'صدمة مبكرة معاوضة — الجسم يعوّض وهبوط الضغط يأتي متأخراً',
-              'المريض يتعافى',
-              'قراءة النبض لا بد أنها خاطئة',
+              'المريض يتعافى جيداً ولا يحتاج مزيداً من التقييم أو المراقبة',
+              'قراءة النبض لا بد أنها خاطئة ويجب تجاهلها الآن',
             ],
             correctIndex: 1,
             explanation:
@@ -774,16 +810,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'In first response to suspected shock, after calling for help, the nurse prioritises what?',
             questionAr: 'في الاستجابة الأولى لشك الصدمة، بعد طلب المساعدة، ما أولوية الممرض؟',
             options: [
-              'A full head-to-toe examination',
+              'A full head-to-toe examination before any resuscitation steps are started',
               'Airway, breathing and circulation, with the patient laid flat',
-              'A detailed medical history',
-              'Food and fluids to keep strength up',
+              'A detailed medical history taken from patient and family members first',
+              'Food and fluids by mouth to keep strength up during shock',
             ],
             optionsAr: [
-              'فحص كامل من الرأس للقدم',
+              'فحص كامل من الرأس للقدم قبل بدء أي خطوات إنعاش للمريض',
               'مجرى الهواء والتنفس والدورة مع إضجاع المريض مستوياً',
-              'تاريخ طبي مفصل',
-              'طعام وشراب للحفاظ على القوة',
+              'تاريخ طبي مفصل مأخوذ من المريض وأفراد العائلة',
+              'طعام وشراب بالفم للحفاظ على القوة أثناء الصدمة',
             ],
             correctIndex: 1,
             explanation:
@@ -797,16 +833,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A mother insists her quiet, listless child is "not himself", though his vital signs are borderline normal. What should the triage nurse do?',
             questionAr: 'أم تصر أن طفلها الهادئ الخامل "ليس على طبيعته" رغم أن علاماته الحيوية على حدود الطبيعي. ماذا تفعل ممرضة الفرز؟',
             options: [
-              'Reassure her the numbers are fine',
+              'Reassure her the vital sign numbers are fine and send them home today',
               'Treat the parental concern as a red flag and look again carefully',
-              'Ask them to wait their turn',
-              'Book a clinic appointment for next week',
+              'Ask them to wait their turn in the waiting room queue',
+              'Book a clinic appointment for next week and discharge them today',
             ],
             optionsAr: [
-              'طمئنها أن الأرقام سليمة',
+              'طمئنها أن أرقام العلامات الحيوية سليمة وأرسلهم إلى المنزل',
               'عامل قلق الأهل كعلامة حمراء وأعد الفحص بعناية',
-              'اطلب منهم انتظار دورهم',
-              'احجز موعد عيادة للأسبوع القادم',
+              'اطلب منهم انتظار دورهم في طابور غرفة الانتظار',
+              'احجز موعد عيادة للأسبوع القادم واصرفهم اليوم',
             ],
             correctIndex: 1,
             explanation:
@@ -872,9 +908,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'Small patients, different rules',
     taglineAr: 'مرضى صغار وقواعد مختلفة',
     description:
-      'Children are not small adults: their airways, vital signs, fluid needs and drug doses all change with age and weight, and their development shapes how they understand illness and pain. The paediatric nurse assesses the child and supports the family. This track covers paediatric assessment and the common problems of fever and dehydration.',
+      'Children are not small adults: their airways, vital signs, fluid needs and drug doses all change with age and weight, and their development shapes how they understand illness and pain. The paediatric nurse assesses the child and supports the family. This track covers paediatric assessment and the common problems of fever and dehydration. This track is the front door to the full pathway below: 42 real lessons in 8 stages, with quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'الأطفال ليسوا بالغين صغاراً: فمجرى الهواء والعلامات الحيوية واحتياجات السوائل وجرعات الأدوية كلها تتغير مع العمر والوزن، ونموهم يشكّل فهمهم للمرض والألم. ممرض الأطفال يقيّم الطفل ويدعم الأسرة. يغطي هذا المسار تقييم الأطفال والمشكلتين الشائعتين الحمى والجفاف.',
+      'الأطفال ليسوا بالغين صغاراً: فمجرى الهواء والعلامات الحيوية واحتياجات السوائل وجرعات الأدوية كلها تتغير مع العمر والوزن، ونموهم يشكّل فهمهم للمرض والألم. ممرض الأطفال يقيّم الطفل ويدعم الأسرة. يغطي هذا المسار تقييم الأطفال والمشكلتين الشائعتين الحمى والجفاف. هذا المسار هو الباب الأمامي للمسار الكامل أسفله: 42 درساً حقيقياً في 8 مراحل، مع اختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -1057,16 +1093,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'What is the first treatment for mild to moderate dehydration in a child?',
             questionAr: 'ما العلاج الأول للجفاف الخفيف والمتوسط عند الطفل؟',
             options: [
-              'Sugary fizzy drinks',
-              'Plain water only',
+              'Sugary fizzy drinks given in large volumes to replace fluid losses',
+              'Plain water only, with no salts or sugar added at all',
               'Oral rehydration solution (ORS) in small frequent sips',
-              'No fluids at all',
+              'No fluids at all until diarrhoea stops completely by itself',
             ],
             optionsAr: [
-              'مشروبات غازية سكرية',
-              'ماء وحده',
+              'مشروبات غازية سكرية بكميات كبيرة لتعويض سوائل الجسم المفقودة',
+              'ماء وحده دون أملاح أو سكر مضاف إطلاقاً',
               'محلول الإماهة الفموية (ORS) برشفات صغيرة متكررة',
-              'لا سوائل إطلاقاً',
+              'لا سوائل إطلاقاً حتى يتوقف الإسهال تماماً وحده',
             ],
             correctIndex: 2,
             explanation:
@@ -1104,15 +1140,15 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             questionAr: 'أي مجموعة نتائج توحي بالجفاف عند طفل صغير؟',
             options: [
               'Sunken eyes, dry mouth, few wet nappies, lethargy',
-              'High energy, moist mouth, frequent urination',
-              'Weight gain, oedema, bounding pulses',
-              'Rash, sneezing and itchy eyes',
+              'High energy, moist mouth, frequent urination and normal skin turgor',
+              'Weight gain, oedema, bounding pulses and raised blood pressure',
+              'Rash, sneezing and itchy eyes with clear nasal discharge present',
             ],
             optionsAr: [
               'عينان غائرتان وفم جاف وحفاضات مبللة قليلة وخمول',
-              'نشاط عالٍ وفم رطب وتبول متكرر',
-              'زيادة وزن ووذمة ونبضات واثبة',
-              'طفح وعطاس وحكة في العينين',
+              'نشاط عالٍ وفم رطب وتبول متكرر ومرونة جلد طبيعية تماماً',
+              'زيادة وزن ووذمة ونبضات واثبة وارتفاع ضغط الدم',
+              'طفح وعطاس وحكة في العينين مع إفرازات أنفية',
             ],
             correctIndex: 0,
             explanation:
@@ -1126,16 +1162,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A two-month-old baby has a measured temperature of 38.2 °C. Why does this matter?',
             questionAr: 'رضيع عمره شهران حرارته المقاسة 38.2 درجة. لماذا يهم هذا؟',
             options: [
-              'It is normal for this age',
+              'It is normal for this age and needs no medical review at all today or tomorrow',
               'Any fever in an infant under three months needs urgent medical review',
-              'It only matters above 40 °C',
-              'Fever this young is always teething',
+              'It only matters above 40 °C, so wait and watch at home',
+              'Fever this young is always teething and nothing more serious ever',
             ],
             optionsAr: [
-              'هذا طبيعي في هذا العمر',
+              'هذا طبيعي في هذا العمر ولا يحتاج مراجعة طبية إطلاقاً اليوم',
               'أي حمى في رضيع دون ثلاثة أشهر تحتاج مراجعة طبية عاجلة',
-              'يهم فقط فوق 40 درجة',
-              'الحمى في هذا العمر دائماً بسبب التسنين',
+              'يهم فقط فوق 40 درجة لذا انتظر وراقب بالمنزل',
+              'الحمى في هذا العمر دائماً بسبب التسنين لا أكثر',
             ],
             correctIndex: 1,
             explanation:
@@ -1270,9 +1306,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'Safe birth, supported mothers',
     taglineAr: 'ولادة آمنة وأمهات مدعومات',
     description:
-      'Maternity nursing supports women through pregnancy, labour, birth and the postnatal period — two patients at once, mother and baby. The maternity nurse knows normal labour, watches for the complications that can turn it dangerous, and supports bonding and breastfeeding. This track covers the stages of normal labour and the leading cause of maternal death worldwide: postpartum haemorrhage.',
+      'Maternity nursing supports women through pregnancy, labour, birth and the postnatal period — two patients at once, mother and baby. The maternity nurse knows normal labour, watches for the complications that can turn it dangerous, and supports bonding and breastfeeding. This track covers the stages of normal labour and the leading cause of maternal death worldwide: postpartum haemorrhage. This track is the front door to the full pathway below: 44 real lessons in 8 stages, with quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'تمريض الأمومة يدعم النساء خلال الحمل والمخاض والولادة وفترة ما بعد الولادة — مريضان في آن واحد: الأم والطفل. ممرض التوليد يعرف المخاض الطبيعي ويراقب المضاعفات التي قد تجعله خطيراً ويدعم الترابط والرضاعة الطبيعية. يغطي هذا المسار مراحل المخاض الطبيعي والسبب الأول لوفيات الأمهات عالمياً: نزيف ما بعد الولادة.',
+      'تمريض الأمومة يدعم النساء خلال الحمل والمخاض والولادة وفترة ما بعد الولادة — مريضان في آن واحد: الأم والطفل. ممرض التوليد يعرف المخاض الطبيعي ويراقب المضاعفات التي قد تجعله خطيراً ويدعم الترابط والرضاعة الطبيعية. يغطي هذا المسار مراحل المخاض الطبيعي والسبب الأول لوفيات الأمهات عالمياً: نزيف ما بعد الولادة. هذا المسار هو الباب الأمامي للمسار الكامل أسفله: 44 درساً حقيقياً في 8 مراحل، مع اختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -1413,16 +1449,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'What is the commonest cause of postpartum haemorrhage?',
             questionAr: 'ما السبب الأشهر لنزيف ما بعد الولادة؟',
             options: [
-              'A clotting problem (Thrombin)',
+              'A clotting problem (Thrombin) causing failure of blood to clot normally',
               'Uterine atony — the uterus does not contract (Tone)',
-              'A retained placenta only',
-              'A tear of the cervix only',
+              'A retained placenta only, with uterus contracting firmly and normally',
+              'A tear of the cervix only, with uterus contracting firmly normally',
             ],
             optionsAr: [
-              'مشكلة تخثر (Thrombin)',
+              'مشكلة تخثر (Thrombin) تسبب فشل تجلط الدم طبيعياً',
               'وهن الرحم — الرحم لا ينقبض (Tone)',
-              'مشيمة محتبسة فقط',
-              'تمزق عنق الرحم فقط',
+              'مشيمة محتبسة فقط مع انقباض الرحم بتماسك طبيعي',
+              'تمزق عنق الرحم فقط مع انقباض الرحم بتماسك طبيعي',
             ],
             correctIndex: 1,
             explanation:
@@ -1550,16 +1586,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'During the third stage, which sign warns that the placenta may be retained?',
             questionAr: 'خلال الطور الثالث، أي علامة تحذر من احتمال احتباس المشيمة؟',
             options: [
-              'A firmly contracted, round uterus',
+              'A firmly contracted, round uterus with bleeding stopped completely after birth',
               'Continued bleeding with the placenta undelivered after the expected time',
-              'A drop in the baby’s temperature',
-              'Mild cramping as the uterus shrinks',
+              'A drop in the baby temperature measured after delivery in theatre',
+              'Mild cramping as the uterus shrinks down after placenta delivery',
             ],
             optionsAr: [
-              'رحم منقبض بتماسك ومدور',
+              'رحم منقبض بتماسك ومدور مع توقف النزيف تماماً بعد الولادة',
               'استمرار النزيف مع عدم خروج المشيمة بعد الوقت المتوقع',
-              'انخفاض حرارة الجنين',
-              'تقلصات خفيفة مع انكماش الرحم',
+              'انخفاض حرارة الجنين المقاسة بعد الولادة في العمليات',
+              'تقلصات خفيفة مع انكماش الرحم بعد خروج المشيمة',
             ],
             correctIndex: 1,
             explanation:
@@ -1574,15 +1610,15 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             questionAr: 'بعد الولادة، تركز المراقبة الروتينية للأم على ماذا؟',
             options: [
               'Fundal tone, lochia, vital signs and urine output',
-              'Only the baby’s feeding',
-              'Her blood type',
-              'Her birth plan preferences',
+              'Only the baby feeding pattern and weight gain after delivery',
+              'Her blood type and antibody status recorded at booking visit',
+              'Her birth plan preferences discussed during antenatal clinic visits',
             ],
             optionsAr: [
               'تماسك القاع والسلى والعلامات الحيوية وكمية البول',
-              'رضاعة الطفل فقط',
-              'فصيلة دمها',
-              'تفضيلات خطة الولادة',
+              'رضاعة الطفل فقط ونمط زيادة وزنه بعد الولادة في المستشفى',
+              'فصيلة دمها وحالة الأجسام المضادة المسجلة بالحجز',
+              'تفضيلات خطة الولادة المناقشة بزيارات عيادة الحمل',
             ],
             correctIndex: 0,
             explanation:
@@ -1648,9 +1684,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'Listen first, judge never',
     taglineAr: 'استمع أولاً ولا تحكم أبداً',
     description:
-      'Mental health nursing is care for people whose thoughts, feelings or behaviour cause them distress or put them at risk. The mental health nurse builds trust, communicates therapeutically, de-escalates crises and keeps people safe. This track covers therapeutic communication and the assessment of suicide risk with safety planning.',
+      'Mental health nursing is care for people whose thoughts, feelings or behaviour cause them distress or put them at risk. The mental health nurse builds trust, communicates therapeutically, de-escalates crises and keeps people safe. This track covers therapeutic communication and the assessment of suicide risk with safety planning. This track is the front door to the full pathway below: 42 real lessons in 9 stages, with quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'تمريض الصحة النفسية هو رعاية الأشخاص الذين تسبب أفكارهم أو مشاعرهم أو سلوكهم ضيقاً أو خطراً عليهم. ممرض الصحة النفسية يبني الثقة ويتواصل علاجياً ويهدئ الأزمات ويحافظ على سلامة الناس. يغطي هذا المسار التواصل العلاجي وتقييم خطر الانتحار مع التخطيط للسلامة.',
+      'تمريض الصحة النفسية هو رعاية الأشخاص الذين تسبب أفكارهم أو مشاعرهم أو سلوكهم ضيقاً أو خطراً عليهم. ممرض الصحة النفسية يبني الثقة ويتواصل علاجياً ويهدئ الأزمات ويحافظ على سلامة الناس. يغطي هذا المسار التواصل العلاجي وتقييم خطر الانتحار مع التخطيط للسلامة. هذا المسار هو الباب الأمامي للمسار الكامل أسفله: 42 درساً حقيقياً في 9 مراحل، مع اختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -1767,16 +1803,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'Which is a therapeutic communication technique?',
             questionAr: 'أي مما يلي تقنية تواصل علاجي؟',
             options: [
-              'Giving false reassurance: "Everything will be fine"',
+              'Giving false reassurance: "Everything will be fine" whatever the person is describing to you',
               'Reflecting back what the person said to check understanding',
-              'Arguing with the person until they agree',
-              'Giving quick advice before listening',
+              'Arguing with the person until they agree with your view of their situation',
+              'Giving quick advice before listening properly to what the person is saying',
             ],
             optionsAr: [
-              'طمأنة كاذبة: «كل شيء سيكون بخير»',
+              'طمأنة كاذبة: «كل شيء سيكون بخير» مهما وصف الشخص لك',
               'إعادة صياغة ما قاله الشخص للتحقق من الفهم',
-              'الجدال مع الشخص حتى يوافق',
-              'تقديم نصيحة سريعة قبل الاستماع',
+              'الجدال مع الشخص حتى يوافق على وجهة نظرك لوضعه',
+              'تقديم نصيحة سريعة قبل الاستماع جيداً لما يقوله الشخص',
             ],
             correctIndex: 1,
             explanation:
@@ -1789,16 +1825,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A patient becomes agitated and aggressive. What is the best first approach?',
             questionAr: 'أصبح مريض مضطرباً وعدوانياً. ما أفضل نهج أول؟',
             options: [
-              'Crowd the patient and touch their shoulder to calm them',
+              'Crowd the patient closely and touch their shoulder to calm them down quickly',
               'Stay calm, keep distance and an exit, speak slowly and offer a choice',
-              'Raise your voice to match theirs',
-              'Leave the area without telling anyone',
+              'Raise your voice to match theirs so they hear you clearly',
+              'Leave the area without telling anyone where you have gone',
             ],
             optionsAr: [
-              'محاصرة المريض ولمس كتفه لتهدئته',
+              'محاصرة المريض عن قرب ولمس كتفه لتهدئته بسرعة رغم هياجه الشديد المتواصل',
               'البقاء هادئاً والحفاظ على مسافة ومخرج والتحدث ببطء وتقديم خيار',
-              'رفع الصوت لمطابقة صوتهم',
-              'مغادرة المكان دون إخبار أحد',
+              'رفع الصوت لمطابقة صوتهم حتى يسمعوك بوضوح فوق صراخهم',
+              'مغادرة المكان دون إخبار أحد أين ذهبت أو متى تعود',
             ],
             correctIndex: 1,
             explanation:
@@ -1811,16 +1847,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'Does asking a person directly about suicide put the idea in their head?',
             questionAr: 'هل السؤال المباشر عن الانتحار يزرع الفكرة في رأس الشخص؟',
             options: [
-              'Yes — never ask about it',
+              'Yes — never ask about it because asking directly causes suicidal thoughts to start',
               'No — asking opens the door to help and does not cause suicidal thoughts',
-              'Yes — but only if the person is depressed',
-              'No — but it should only be asked once a year',
+              'Yes — but only if the person is already depressed and distressed',
+              'No — but it should only be asked once a year at annual review appointment',
             ],
             optionsAr: [
-              'نعم — لا تسأل عنه أبداً',
+              'نعم — لا تسأل عنه أبداً لأن السؤال المباشر يسبب بدء أفكار انتحارية',
               'لا — السؤال يفتح باب المساعدة ولا يسبب أفكاراً انتحارية',
-              'نعم — لكن فقط إذا كان الشخص مكتئباً',
-              'لا — لكن يجب سؤاله مرة واحدة في السنة فقط',
+              'نعم — لكن فقط إذا كان الشخص مكتئباً ومضطرباً',
+              'لا — لكن يجب سؤاله مرة واحدة في السنة فقط عند المراجعة',
             ],
             correctIndex: 1,
             explanation:
@@ -1833,16 +1869,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'Which finding indicates the highest suicide risk?',
             questionAr: 'أي مما يلي يدل على أعلى خطر انتحار؟',
             options: [
-              'Vague thoughts with no plan and strong family support',
+              'Vague thoughts with no plan and strong family support around them at home',
               'A specific plan with access to means and a previous attempt',
-              'Feeling sad after a bad day',
-              'Worrying about the future',
+              'Feeling sad after a bad day at work with no thoughts of self harm',
+              'Worrying about the future and money problems without any plan or intent',
             ],
             optionsAr: [
-              'أفكار غامضة دون خطة ودعم أسري قوي',
+              'أفكار غامضة دون خطة ودعم أسري قوي حولهم بالمنزل',
               'خطة محددة مع وسيلة متاحة ومحاولة سابقة',
-              'شعور بالحزن بعد يوم سيئ',
-              'قلق بشأن المستقبل',
+              'شعور بالحزن بعد يوم سيئ دون أفكار إيذاء نفس',
+              'قلق بشأن المستقبل ومشاكل المال دون خطة أو نية',
             ],
             correctIndex: 1,
             explanation:
@@ -1856,16 +1892,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'When suicide risk is suspected, what does asking the patient directly about suicidal thoughts do?',
             questionAr: 'عند الاشتباه بخطر الانتحار، ماذا يفعل سؤال المريض مباشرة عن الأفكار الانتحارية؟',
             options: [
-              'It plants the idea and must be avoided',
+              'It plants the idea in their mind and must be avoided in every assessment',
               'It does not plant the idea — it opens the door to honest assessment',
-              'It is only allowed by psychiatrists',
-              'It is documented instead of asked',
+              'It is only allowed by psychiatrists, never by nursing staff',
+              'It is documented in notes instead of asked directly to patient',
             ],
             optionsAr: [
-              'يزرع الفكرة ويجب تجنبه',
+              'يزرع الفكرة في ذهنهم ويجب تجنبه في كل تقييم نفسي',
               'لا يزرع الفكرة — بل يفتح باب التقييم الصادق',
-              'مسموح للأطباء النفسيين فقط',
-              'يُوثَّق بدل أن يُسأل',
+              'مسموح للأطباء النفسيين فقط أبداً لطاقم التمريض',
+              'يُوثَّق بدل أن يُسأل مباشرة للمريض نفسه',
             ],
             correctIndex: 1,
             explanation:
@@ -1880,15 +1916,15 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             questionAr: 'مريض يعبّر عن نية انتحارية فعلية مع خطة. ما أولوية التمريض؟',
             options: [
               'Immediate safety: do not leave the patient alone and escalate to the mental health team',
-              'Schedule an outpatient review for next month',
-              'Ask the family to watch him at home',
-              'Offer a distraction activity and recheck tomorrow',
+              'Schedule an outpatient review for next month and send him home today alone now unsupervised',
+              'Ask the family to watch him at home without any professional assessment or follow up',
+              'Offer a distraction activity on the ward and recheck tomorrow morning during rounds',
             ],
             optionsAr: [
               'السلامة الفورية: لا تترك المريض وحده وصعّد للفريق النفسي',
-              'جدولة مراجعة خارجية للشهر القادم',
-              'اطلب من الأهل مراقبته في البيت',
-              'اعرض نشاط تشتيت وأعد الفحص غداً',
+              'جدولة مراجعة خارجية للشهر القادم وإرساله للمنزل اليوم وحده الآن',
+              'اطلب من الأهل مراقبته في البيت دون تقييم مهني',
+              'اعرض نشاط تشتيت وأعد الفحص غداً صباحاً بالجناح',
             ],
             correctIndex: 0,
             explanation:
@@ -1902,16 +1938,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'Which element belongs in a suicide safety plan?',
             questionAr: 'أي عنصر ينتمي إلى خطة سلامة من الانتحار؟',
             options: [
-              'A promise never to feel sad again',
+              'A promise never to feel sad again, signed by the patient and family members together',
               'Warning signs, coping steps, people and places for distraction, crisis contacts and means restriction',
-              'A list of everyone who upset the patient',
-              'A signed contract to be cheerful',
+              'A list of everyone who upset the patient, with reasons for each grievance recorded in full detail for review',
+              'A signed contract to be cheerful at all times, whatever the patient is feeling inside',
             ],
             optionsAr: [
-              'وعد بألا يحزن أبداً ثانية',
+              'وعد بألا يحزن أبداً ثانية موقع من المريض وأفراد العائلة معاً في خطة السلامة',
               'علامات الإنذار وخطوات التكيف وأشخاص وأماكن للتشتيت وجهات اتصال الأزمات وتقييد الوسائل',
-              'قائمة بكل من أزعج المريض',
-              'عقد موقع بأن يكون مرحاً',
+              'قائمة بكل من أزعج المريض مع أسباب كل شكوى مسجلة بالتفصيل الكامل في الملف الطبي للمريض النفسي',
+              'عقد موقع بأن يكون مرحاً في كل الأوقات مهما كان شعور المريض داخلياً',
             ],
             correctIndex: 1,
             explanation:
@@ -1926,15 +1962,15 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             questionAr: 'أثناء تهدئة مريض متهيج، ماذا يجب أن يفعل الممرض؟',
             options: [
               'Speak calmly, keep a safe distance and listen',
-              'Argue the patient out of their belief',
-              'Stand over the patient to show authority',
-              'Turn away and ignore the behaviour',
+              'Argue the patient out of their belief by contradicting everything they say',
+              'Stand over the patient closely to show authority and control the situation',
+              'Turn away and ignore the behaviour until calm',
             ],
             optionsAr: [
               'تكلم بهدوء وحافظ على مسافة آمنة واستمع',
-              'جادل المريض ليخرجه من اعتقاده',
-              'قف فوق المريض لإظهار السلطة',
-              'أدر ظهرك وتجاهل السلوك',
+              'جادل المريض ليخرجه من اعتقاده بمعارضة كل ما يقوله',
+              'قف فوق المريض عن قرب لإظهار السلطة والسيطرة',
+              'أدر ظهرك وتجاهل السلوك تماماً حتى يهدأ وحده',
             ],
             correctIndex: 0,
             explanation:
@@ -1948,16 +1984,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'Which change in a patient with depression can paradoxically signal rising suicide risk?',
             questionAr: 'أي تغير في مريض اكتئاب قد يشير — بشكل متناقض — إلى ارتفاع خطر الانتحار؟',
             options: [
-              'Gradual return of appetite',
+              'Gradual return of appetite and interest in food at mealtimes each day',
               'Sudden calm or lift in mood after deep despair',
-              'Sleeping longer than before',
-              'Asking more questions about medication',
+              'Sleeping longer than before through the night without waking early',
+              'Asking more questions about medication doses and side effects expected',
             ],
             optionsAr: [
-              'عودة تدريجية للشهية',
+              'عودة تدريجية للشهية والاهتمام بالطعام في أوقات الوجبات',
               'هدوء مفاجئ أو ارتفاع مزاج بعد يأس عميق',
-              'نوم أطول من قبل',
-              'أسئلة أكثر عن الدواء',
+              'نوم أطول من قبل خلال الليل دون استيقاظ مبكر',
+              'أسئلة أكثر عن الدواء وجرعاته وآثاره الجانبية المتوقعة',
             ],
             correctIndex: 1,
             explanation:
@@ -1971,16 +2007,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A patient asks the nurse to keep their suicidal thoughts "just between us". What is the correct response?',
             questionAr: 'مريض يطلب من الممرض إبقاء أفكاره الانتحارية "بيننا فقط". ما الرد الصحيح؟',
             options: [
-              'Promise secrecy to keep trust',
+              'Promise complete secrecy to keep trust, whatever risk the patient describes to you',
               'Explain honestly that safety information must be shared with the care team',
-              'Change the subject',
-              'Ask them to write it down instead',
+              'Change the subject quickly to something lighter and less distressing for both',
+              'Ask them to write it down instead of telling anyone on the team',
             ],
             optionsAr: [
-              'عِد بالسرية للحفاظ على الثقة',
+              'عِد بالسرية الكاملة للحفاظ على الثقة مهما وصف المريض من خطر لك',
               'اشرح بصدق أن معلومات السلامة يجب مشاركتها مع فريق الرعاية',
-              'غيّر الموضوع',
-              'اطلب منه كتابتها بدلاً من ذلك',
+              'غيّر الموضوع بسرعة لشيء أخف وأقل إزعاجاً لكليكما',
+              'اطلب منه كتابتها بدلاً من ذلك بدل إخبار أي عضو بالفريق',
             ],
             correctIndex: 1,
             explanation:
@@ -2046,9 +2082,9 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
     tagline: 'Health where people live',
     taglineAr: 'الصحة حيث يعيش الناس',
     description:
-      'Community health nursing brings care out of the hospital and into homes, schools and neighbourhoods. The community nurse prevents illness, promotes health, finds people at risk early and links them to care. This track covers immunisation — one of the most effective public health measures — and home visiting with health promotion.',
+      'Community health nursing brings care out of the hospital and into homes, schools and neighbourhoods. The community nurse prevents illness, promotes health, finds people at risk early and links them to care. This track covers immunisation — one of the most effective public health measures — and home visiting with health promotion. This track is the front door to the full pathway below: 42 real lessons in 8 stages, with quizzes and flashcards linked at every stage.',
     descriptionAr:
-      'تمريض صحة المجتمع يخرج الرعاية من المستشفى إلى البيوت والمدارس والأحياء. ممرض المجتمع يمنع المرض ويعزز الصحة ويكتشف المعرضين للخطر مبكراً ويربطهم بالرعاية. يغطي هذا المسار التطعيم — أحد أكثر إجراءات الصحة العامة فعالية — والزيارات المنزلية مع تعزيز الصحة.',
+      'تمريض صحة المجتمع يخرج الرعاية من المستشفى إلى البيوت والمدارس والأحياء. ممرض المجتمع يمنع المرض ويعزز الصحة ويكتشف المعرضين للخطر مبكراً ويربطهم بالرعاية. يغطي هذا المسار التطعيم — أحد أكثر إجراءات الصحة العامة فعالية — والزيارات المنزلية مع تعزيز الصحة. هذا المسار هو الباب الأمامي للمسار الكامل أسفله: 42 درساً حقيقياً في 8 مراحل، مع اختبارات وبطاقات مرتبطة في كل مرحلة.',
     standards: ['NCLEX', 'QSEN', 'ICN', 'WHO'],
     lessons: [
       {
@@ -2165,16 +2201,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'What is herd immunity?',
             questionAr: 'ما هي مناعة القطيع؟',
             options: [
-              'Immunity that only animals have',
+              'Immunity that only animals have naturally, with no equivalent protection occurring in human populations at all',
               'When enough people are immune that the germ cannot spread easily, protecting those who cannot be vaccinated',
-              'Immunity from one vaccine for life',
-              'Immunity that needs no vaccines at all',
+              'Immunity from one vaccine for life in every person, whatever disease the vaccine targets originally',
+              'Immunity that needs no vaccines at all because germs stop spreading by themselves over time',
             ],
             optionsAr: [
-              'مناعة توجد عند الحيوانات فقط',
+              'مناعة توجد عند الحيوانات فقط طبيعياً دون حماية مكافئة تحدث في التجمعات البشرية إطلاقاً أبداً',
               'عندما يكون عدد كافٍ من الناس محصنين فلا ينتشر الجرثومة بسهولة، فيحمي من لا يستطيعون التطعيم',
-              'مناعة من لقاح واحد مدى الحياة',
-              'مناعة لا تحتاج لقاحات إطلاقاً',
+              'مناعة من لقاح واحد مدى الحياة في كل شخص مهما كان المرض المستهدف أصلاً',
+              'مناعة لا تحتاج لقاحات إطلاقاً لأن الجراثيم تتوقف عن الانتشار وحدها مع الوقت',
             ],
             correctIndex: 1,
             explanation:
@@ -2257,16 +2293,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'A vaccine fridge is found at 14 °C with an unknown duration of failure. What happens to the vaccines?',
             questionAr: 'وُجدت ثلاجة لقاحات عند 14 درجة مع مدة عطل مجهولة. ماذا يحدث للقاحات؟',
             options: [
-              'Use them quickly before they warm further',
+              'Use them quickly before they warm further, starting with the most vulnerable patients first',
               'Quarantine them, label "do not use" and report to the vaccine coordinator',
-              'Refreeze them at -20 °C',
-              'Give them to adults only',
+              'Refreeze them at -20 °C overnight and return them to the fridge next morning',
+              'Give them to adults only, since adults need less vaccine potency than children do',
             ],
             optionsAr: [
-              'استخدمها بسرعة قبل مزيد من الدفء',
+              'استخدمها بسرعة قبل مزيد من الدفء بدءاً بالمرضى الأكثر ضعفاً أولاً',
               'اعزلها ووسمها "لا تُستخدم" وأبلغ منسق اللقاحات',
-              'أعد تجميدها عند -20',
-              'أعطها للبالغين فقط',
+              'أعد تجميدها عند -20 طوال الليل وأعدها للثلاجة صباح اليوم التالي',
+              'أعطها للبالغين فقط لأن البالغين يحتاجون فعالية لقاح أقل من الأطفال',
             ],
             correctIndex: 1,
             explanation:
@@ -2303,16 +2339,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'The first step of any community health promotion programme is what?',
             questionAr: 'الخطوة الأولى لأي برنامج تعزيز صحة مجتمعية هي ماذا؟',
             options: [
-              'Print leaflets',
+              'Print leaflets about the topic and distribute them locally first',
               'Assess the community’s own priorities and needs',
-              'Book a hall',
-              'Apply for funding',
+              'Book a hall for meetings and invite residents to attend sessions there',
+              'Apply for funding from local authorities before speaking to community members',
             ],
             optionsAr: [
-              'طباعة منشورات',
+              'طباعة منشورات عن الموضوع وتوزيعها حول الحي أولاً قبل أي شيء',
               'تقييم أولويات المجتمع واحتياجاته',
-              'حجز قاعة',
-              'التقدم للتمويل',
+              'حجز قاعة للاجتماعات ودعوة السكان لحضور جلسات هناك',
+              'التقدم للتمويل من السلطات المحلية قبل التحدث لأعضاء المجتمع',
             ],
             correctIndex: 1,
             explanation:
@@ -2349,16 +2385,16 @@ export const SPECIALTY_TRACKS: SpecialtyTrack[] = [
             question: 'During a home visit, the nurse’s assessment includes the home environment because of what?',
             questionAr: 'خلال الزيارة المنزلية، يشمل تقييم الممرض بيئة المنزل بسبب ماذا؟',
             options: [
-              'Curtains affect recovery',
+              'Curtains and decoration affect recovery speed more than any clinical treatment given',
               'Hazards such as loose rugs, poor lighting and stairs drive falls and injury risk',
-              'A tidy home proves compliance',
-              'It determines the visiting fee',
+              'A tidy home proves compliance with every medication and appointment scheduled for them',
+              'It determines the visiting fee charged for each home nursing visit made',
             ],
             optionsAr: [
-              'الستائر تؤثر في التعافي',
+              'الستائر والديكور تؤثر في سرعة التعافي أكثر من أي علاج سريري مقدم للمريض بالمنزل',
               'مخاطر كالسجاد المنزلق والإضاءة الضعيفة والسلالم ترفع خطر السقوط والإصابة',
-              'المنزل المرتب يثبت الالتزام',
-              'تحدد رسوم الزيارة',
+              'المنزل المرتب يثبت الالتزام بكل دواء وموعد مجدول لهم في العيادة والمستشفى',
+              'تحدد رسوم الزيارة المحصلة عن كل زيارة تمريض منزلي يقوم بها الفريق',
             ],
             correctIndex: 1,
             explanation:

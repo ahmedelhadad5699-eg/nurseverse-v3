@@ -143,6 +143,18 @@ export interface QuizQuestion {
   correctIndex: number;
   explanation: string;
   explanationAr: string;
+  /** Phase 20 depth (optional): short fictional clinical vignette, EN first. */
+  vignette?: string;
+  vignetteAr?: string;
+  /** Phase 20 depth (optional): one rationale per option, in option order. */
+  optionRationales?: { en: string; ar: string }[];
+  /**
+   * Set by balancedQuizSet (questionAudit) when option order was permuted
+   * at load: optionOrder[newIndex] = authoredIndex. Absent = authored
+   * order. Lets overlays keyed in authored order (authored option
+   * rationales) be permuted to match the displayed options.
+   */
+  optionOrder?: number[];
 }
 
 export interface QuizSet {
@@ -153,6 +165,8 @@ export interface QuizSet {
   descriptionAr?: string;
   category: string;
   level?: number;
+  /** Lesson this set was generated from (Mastery Expansion sets). */
+  lessonId?: string;
   questions: QuizQuestion[];
 }
 
