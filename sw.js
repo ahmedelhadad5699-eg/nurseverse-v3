@@ -76,7 +76,9 @@
 // for the session, so verified audio appears when it returns.
 // v102 (2026-12-21): composer drafts keep post type + poll options, so a
 // resumed poll/clinical-case draft restores as what it was.
-const SHELL_CACHE = 'nurseverse-v3-shell-v102';
+// v103 (2026-12-21): owner-only gate — every non-owner account is stopped
+// with 'The platform is currently under development.' (Ahmed's order).
+const SHELL_CACHE = 'nurseverse-v3-shell-v103';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -114,7 +116,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-194ed5ac935ee908f15096e8f37748f8.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-57be07d14300abb008f409cae54ffc62.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
