@@ -143,16 +143,12 @@ export default function CurriculumScreen({ navigation }: Props) {
     void refresh();
   }, [refresh]);
 
-  const now = useMemo(() => new Date().toISOString(), [records]);
-  const views = useMemo(() => competencyViews(records, now), [records, now]);
-  const recommendations = useMemo(
-    () => recommendNext(records, now, (id) => remediationPath(id)),
-    [records, now],
-  );
-
-  const recentChanges = useMemo(() => {
+  const { now, views, recommendations, recentChanges } = useMemo(() => {
+    const now = new Date().toISOString();
+    const views = competencyViews(records, now);
+    const recommendations = recommendNext(records, now, (id) => remediationPath(id));
     const cutoff = Date.parse(now) - 7 * DAY_MS;
-    return views
+    const recentChanges = views
       .map((view) => {
         const mine = records.filter((record) => record.competencyId === view.competencyId);
         const older = mine.filter((record) => Date.parse(record.atISO) < cutoff);
@@ -161,7 +157,8 @@ export default function CurriculumScreen({ navigation }: Props) {
         return compareReassessment(older, mine, view.competencyId, now);
       })
       .filter((item): item is NonNullable<typeof item> => item !== null);
-  }, [views, records, now]);
+    return { now, views, recommendations, recentChanges };
+  }, [records]);
 
   const openStep = (kind: string, id: string) => {
     if (kind === 'lesson') navigation?.navigate('LessonDetail', { lessonId: id });

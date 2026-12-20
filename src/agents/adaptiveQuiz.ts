@@ -10,7 +10,7 @@
  * own EN+AR explanation fields.
  */
 
-import type { Lesson, QuizQuestion } from '../data/types';
+import type { QuizQuestion } from '../data/types';
 
 /**
  * Order questions for a run: previously-missed questions first (in

@@ -9,7 +9,7 @@
 import React from 'react';
 import { Text } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import CodeBlueSimScreen from './CodeBlueSimScreen';
 import AnalyticsScreen from './AnalyticsScreen';

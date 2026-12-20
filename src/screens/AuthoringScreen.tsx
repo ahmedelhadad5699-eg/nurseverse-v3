@@ -15,7 +15,7 @@
  *     refuses an approval with no credentials behind it.
  */
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
@@ -30,7 +30,6 @@ import {
   authoringAdvance,
   buildPreview,
   errorCount,
-  nextVersionNumber,
   publishBlocker,
   reviseContent,
   rollback,
@@ -40,12 +39,7 @@ import {
   type AuthorableKind,
   type ValidationIssue,
 } from '../engine/authoring';
-import {
-  nextStage,
-  STAGE_LABELS,
-  type ClinicalRecord,
-  type ClinicalStage,
-} from '../engine/clinicalReview';
+import { nextStage, STAGE_LABELS, type ClinicalRecord } from '../engine/clinicalReview';
 import {
   fetchReviewRows,
   postDecision,

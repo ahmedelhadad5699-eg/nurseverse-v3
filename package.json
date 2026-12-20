@@ -16,7 +16,8 @@
     "lint": "tsc --noEmit && eslint . && node scripts/check-organization.mjs",
     "verify": "npm run lint && npm run format:check && npm test -- --runInBand",
     "format": "prettier --write \"src/**/*.{ts,tsx}\" App.tsx \"scripts/*.mjs\" eslint.config.mjs",
-    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" App.tsx \"scripts/*.mjs\" eslint.config.mjs"
+    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" App.tsx \"scripts/*.mjs\" eslint.config.mjs",
+    "publish:guard": "node scripts/check-publish-snapshot.mjs"
   },
   "dependencies": {
     "@expo/metro-runtime": "^4.0.1",

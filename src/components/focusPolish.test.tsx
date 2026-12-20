@@ -8,18 +8,19 @@
  */
 import React from 'react';
 import { Pressable, Text, TouchableOpacity, View } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import { Hit } from './DesignCanvas';
 import { Badge, CTA } from '../ui/kit2';
 import { COLORS } from '../theme';
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 const flat = (style: unknown) =>
   Object.assign({}, ...([] as unknown[]).concat(style as never).filter(Boolean));
@@ -63,8 +64,8 @@ describe('locked Badge label contrast', () => {
     );
     const labelled = root.findByProps({ accessibilityLabel: 'First quiz, locked' });
     expect(flat(labelled.props.style).opacity).toBeUndefined();
-    const label = root.findAllByType(Text).find((t: any) => t.props.children === 'First quiz');
-    expect(flat(label.props.style).color).toBe(COLORS.muted);
+    const label = root.findAllByType(Text).find((t: TestNode) => t.props.children === 'First quiz');
+    expect(flat(label!.props.style).color).toBe(COLORS.muted);
     // Disc still reads locked (dimmed) — state is not colour/opacity-only:
     // lock icon + ", locked" label carry it.
     const views = root.findAllByType(View);

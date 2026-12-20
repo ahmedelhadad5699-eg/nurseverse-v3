@@ -12,7 +12,6 @@ import {
   ScrollView,
   StyleSheet,
   Text,
-  TextInput,
   View,
 } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
@@ -130,10 +129,8 @@ const BOOT_LESSON: string | null =
 // The layouts are pixel-matched to the owner's artwork, so system font size
 // is honoured only up to 1.15x; beyond that the live text would spill out of
 // the art's boxes.
-const TextAny = Text as unknown as { defaultProps?: Record<string, unknown> };
 // Phase 8 QA: no global font-scaling cap — Dynamic Type / large text
 // must work for low-vision learners; layouts wrap instead.
-const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown> };
 
 /**
  * First-launch gating. "Signed in" means the on-device profile is

@@ -30,6 +30,7 @@ const required = [
   'docs/CODE-ORGANIZATION.md',
   'scripts/live-smoke.mjs',
   'scripts/verify-audio-index.mjs',
+  'scripts/check-publish-snapshot.mjs',
 ];
 for (const rel of required) {
   if (!existsSync(join(root, rel))) problems.push(`missing required file: ${rel}`);

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Image, Platform, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { COLORS, RADIUS, SPACING } from '../theme';
@@ -17,6 +17,33 @@ const titles: Record<CompleteSection, string> = {
   live: 'بث مباشر Q&A',
   search: 'بحث شامل',
 };
+type PanelPost = R.Row & {
+  id: string;
+  title?: string;
+  body?: string;
+  mine?: boolean;
+  videoUri?: string;
+  imageUri?: string;
+  extras?: { videoUri?: string };
+};
+type PanelRow = R.Row & {
+  id: string;
+  title?: string;
+  name?: string;
+  about?: string;
+  body?: string;
+  price?: number | string;
+  currency?: string;
+  starts_at?: string;
+  image_url?: string;
+  imageUri?: string;
+  video_url?: string;
+  videoUri?: string;
+  seller_id?: string;
+};
+type ChatMessage = R.Row & { id: string; body?: string; sender_id?: string };
+const text = (v: unknown): string => (typeof v === 'string' ? v : '');
+
 export default function CommunityCompletePanel({
   section,
   posts,
@@ -24,22 +51,26 @@ export default function CommunityCompletePanel({
   onOpenPost,
 }: {
   section: CompleteSection;
-  posts: any[];
+  posts: PanelPost[];
   onClose: () => void;
   onOpenPost?: (id: string) => void;
 }) {
-  const [rows, setRows] = useState<any[]>([]);
+  const [rows, setRows] = useState<PanelRow[]>([]);
   const [msg, setMsg] = useState('جارٍ التحميل…');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
   const [price, setPrice] = useState('');
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<any>(null);
-  const [conv, setConv] = useState<any[]>([]);
+  const [results, setResults] = useState<Record<string, R.Row[]> | null>(null);
+  const [conv, setConv] = useState<R.ConversationRow[]>([]);
   const [joined, setJoined] = useState<Record<string, boolean>>({});
-  const [activeConv, setActiveConv] = useState<any>(null);
-  const [chat, setChat] = useState<any[]>([]);
-  const load = async () => {
+  const [activeConv, setActiveConv] = useState<R.ConversationRow | null>(null);
+  const [chat, setChat] = useState<ChatMessage[]>([]);
+  const postsRef = useRef(posts);
+  useEffect(() => {
+    postsRef.current = posts;
+  }, [posts]);
+  const load = useCallback(async () => {
     setMsg('جارٍ التحميل…');
     if (section === 'messenger') {
       const r = await R.conversations();
@@ -51,7 +82,7 @@ export default function CommunityCompletePanel({
     }
     if (section === 'watch' || section === 'memories') {
       setRows(
-        posts.filter((p) =>
+        postsRef.current.filter((p) =>
           section === 'watch' ? p.videoUri || p.extras?.videoUri : p.mine !== false,
         ),
       );
@@ -69,15 +100,15 @@ export default function CommunityCompletePanel({
       section === 'events' || section === 'live' ? 'starts_at' : 'created_at',
     );
     if (r.ok) {
-      setRows(r.data);
+      setRows(r.data as PanelRow[]);
       setMsg(r.data.length ? '' : 'لا عناصر حقيقية بعد — أنشئ أول عنصر.');
     } else setMsg(r.message);
-  };
+  }, [section]);
   useEffect(() => {
     void load();
-  }, [section]);
+  }, [load]);
   const create = async () => {
-    let r: any;
+    let r: R.Res<R.Row>;
     if (section === 'marketplace') {
       if (!R.validateListing(title, price)) {
         setMsg('اكتب عنواناً وسعراً صحيحاً.');
@@ -114,10 +145,10 @@ export default function CommunityCompletePanel({
       setMsg('');
     } else setMsg(r.message);
   };
-  const openChat = async (c: any) => {
+  const openChat = async (c: R.ConversationRow) => {
     setActiveConv(c);
     const r = await R.messages(c.id);
-    if (r.ok) setChat(r.data);
+    if (r.ok) setChat(r.data as ChatMessage[]);
     else setMsg(r.message);
   };
   const send = async () => {
@@ -175,14 +206,14 @@ export default function CommunityCompletePanel({
           />
           <Button label="بحث" onPress={doSearch} />
           {results
-            ? Object.entries(results).map(([k, v]: any) => (
+            ? Object.entries(results).map(([k, v]) => (
                 <View key={k}>
                   <Text style={{ color: COLORS.cyan, fontWeight: '700', marginTop: 10 }}>
                     {k} ({v.length})
                   </Text>
-                  {v.map((x: any) => (
+                  {v.map((x) => (
                     <View
-                      key={x.id || x.slug}
+                      key={text(x.id) || text(x.slug)}
                       style={{
                         flexDirection: 'row-reverse',
                         justifyContent: 'space-between',
@@ -190,12 +221,12 @@ export default function CommunityCompletePanel({
                       }}
                     >
                       <Text style={{ color: COLORS.text }}>
-                        {x.display_name || x.title || x.name}
+                        {text(x.display_name) || text(x.title) || text(x.name)}
                       </Text>
                       {k === 'profiles' ? (
-                        <Button size="sm" label="مراسلة" onPress={() => startChat(x.id)} />
+                        <Button size="sm" label="مراسلة" onPress={() => startChat(text(x.id))} />
                       ) : k === 'posts' ? (
-                        <Button size="sm" label="فتح" onPress={() => onOpenPost?.(x.id)} />
+                        <Button size="sm" label="فتح" onPress={() => onOpenPost?.(text(x.id))} />
                       ) : null}
                     </View>
                   ))}
@@ -275,7 +306,7 @@ export default function CommunityCompletePanel({
           />
         </>
       ) : null}
-      {rows.map((x: any) => (
+      {rows.map((x) => (
         <View
           key={x.id}
           style={{ paddingVertical: 10, borderBottomWidth: 1, borderColor: COLORS.border }}
@@ -330,7 +361,11 @@ export default function CommunityCompletePanel({
               />
             ) : null}
             {section === 'marketplace' ? (
-              <Button size="sm" label="مراسلة البائع" onPress={() => startChat(x.seller_id)} />
+              <Button
+                size="sm"
+                label="مراسلة البائع"
+                onPress={() => startChat(x.seller_id ?? '')}
+              />
             ) : null}
             {section === 'watch' || section === 'memories' ? (
               <Button size="sm" label="فتح المنشور" onPress={() => onOpenPost?.(x.id)} />

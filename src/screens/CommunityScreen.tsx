@@ -1,4 +1,3 @@
-import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';

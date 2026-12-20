@@ -31,11 +31,12 @@ describe('responsive / touch', () => {
   });
 
   test('search inputs are a full 44pt touch target, not just the text line', () => {
-    expect(read('screens/HomeScreen.tsx')).toContain(
-      'accessibilityLabel="Search lessons, topics, or anything" style={{ flex: 1, minWidth: 0, minHeight: 44',
+    // Whitespace-tolerant: Prettier may wrap the style object.
+    expect(read('screens/HomeScreen.tsx')).toMatch(
+      /accessibilityLabel="Search lessons, topics, or anything"\s+style=\{\s*\{[^}]*minHeight: 44/,
     );
-    expect(read('screens/QuizzesScreen.tsx')).toContain(
-      'accessibilityLabel="Search quizzes" autoFocus style={{ flex: 1, minWidth: 0, minHeight: 44',
+    expect(read('screens/QuizzesScreen.tsx')).toMatch(
+      /accessibilityLabel="Search quizzes"\s+autoFocus\s+style=\{\s*\{[^}]*minHeight: 44/,
     );
   });
 });
@@ -63,12 +64,13 @@ describe('reduced motion', () => {
 describe('RTL / Arabic underneath', () => {
   test('every Arabic line in LessonDetail carries writingDirection rtl', () => {
     const lesson = read('screens/LessonDetailScreen.tsx');
-    const rightAligned = lesson
-      .split('\n')
-      .filter((l) => l.includes("textAlign: 'right'") && !l.includes('vital.value}</Text>'));
-    expect(rightAligned.length).toBeGreaterThan(20);
-    for (const line of rightAligned) {
-      expect(line).toContain("writingDirection: 'rtl'");
+    // Style objects may wrap across lines (Prettier): check each
+    // right-aligned style block, not each physical line.
+    const blocks = lesson.match(/\{[^{}]*textAlign: 'right'[^{}]*\}/g) ?? [];
+    const arabic = blocks.filter((b) => !b.includes('vital'));
+    expect(arabic.length).toBeGreaterThan(20);
+    for (const block of arabic) {
+      expect(block).toContain("writingDirection: 'rtl'");
     }
   });
 

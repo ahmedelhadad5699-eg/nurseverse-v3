@@ -8,13 +8,14 @@ jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
 import { Text, TouchableOpacity } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import CompetitionPanel from './CompetitionPanel';
 import { ProfileProvider, PROFILE_STORAGE_KEY } from '../state/ProfileContext';
 
-function allText(root: any): string {
+function allText(root: TestNode): string {
   const out: string[] = [];
   const walk = (node: unknown): void => {
     if (typeof node === 'string' || typeof node === 'number') out.push(String(node));
@@ -43,7 +44,7 @@ describe('CompetitionPanel college picker', () => {
         signedIn: true,
       }),
     );
-    let renderer: any;
+    let renderer!: TestRendererHandle;
     await TestRenderer.act(async () => {
       renderer = TestRenderer.create(
         <ProfileProvider>
@@ -58,10 +59,10 @@ describe('CompetitionPanel college picker', () => {
 
     const selector = renderer.root
       .findAllByType(TouchableOpacity)
-      .find((n: any) => n.props.accessibilityLabel === 'Choose your nursing college in Egypt');
+      .find((n: TestNode) => n.props.accessibilityLabel === 'Choose your nursing college in Egypt');
     expect(selector).toBeTruthy();
     await TestRenderer.act(async () => {
-      selector.props.onPress();
+      selector!.props.onPress();
     });
     const joined = allText(renderer.root);
     expect(joined).toMatch(/Faculty of Nursing, Mansoura University/);

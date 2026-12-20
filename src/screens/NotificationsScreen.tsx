@@ -26,7 +26,7 @@
 import PageShell from '../ui/PageShell';
 import { Glass, Pill as PillK, UI } from '../ui/kit2';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
@@ -46,10 +46,6 @@ import type { AppNotification, NotificationFilter } from '../agents/notification
 import { COLORS, FONT_SIZE, RADIUS, SPACING, CATEGORY, cyanAlpha } from '../theme';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import Button from '../components/Button';
-import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
-import AppShell, { NOTIF_LAYOUT } from '../components/AppShell';
-
-const CS = 1.0554;
 
 type NotificationsNavigation = NavigationProp<
   RootStackParamList &
@@ -104,8 +100,6 @@ async function saveStringSet(key: string, set: Set<string>): Promise<void> {
 }
 
 export default function NotificationsScreen({ navigation }: NotificationsScreenProps) {
-  const { width: winW } = useWindowDimensions();
-  const u = (n: number) => n * (Math.min(winW, 480) / 800) * CS;
   const { completedLessonIds, quizAttempts, activityDays, cardReviews, reviewItems } =
     useProgressOptional();
 
@@ -113,7 +107,6 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
   const [filter, setFilter] = useState<NotificationFilter>('all');
   const [readIds, setReadIds] = useState<Set<string>>(new Set());
   const [openedSpecialtyIds, setOpenedSpecialtyIds] = useState<Set<string>>(new Set());
-  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -125,7 +118,6 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
       if (cancelled) return;
       setReadIds(read);
       setOpenedSpecialtyIds(opened);
-      setLoaded(true);
     })();
     return () => {
       cancelled = true;
@@ -367,113 +359,3 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
     </PageShell>
   );
 }
-
-function cardStyle(unreadRow: boolean, k = 1) {
-  return {
-    borderRadius: 15 * k,
-    borderWidth: 1.4 * k,
-    borderColor: unreadRow ? CATEGORY.blue : CATEGORY.blue,
-    backgroundColor: unreadRow ? COLORS.surface2 : COLORS.surface2,
-    justifyContent: 'center' as const,
-  };
-}
-
-const styles = StyleSheet.create({
-  chipsRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: SPACING.sm,
-    marginBottom: SPACING.md,
-  },
-  rowCard: {
-    marginBottom: SPACING.sm,
-  },
-  rowCardUnread: {
-    borderColor: COLORS.cyan,
-    backgroundColor: COLORS.surface2,
-  },
-  row: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-  },
-  iconCircle: {
-    width: 44,
-    height: 44,
-    borderRadius: RADIUS.card,
-    borderWidth: 1,
-    backgroundColor: COLORS.surface,
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginRight: SPACING.md,
-  },
-  iconMark: {
-    fontSize: FONT_SIZE.xl,
-    fontWeight: '800',
-  },
-  rowText: {
-    flex: 1,
-  },
-  titleRow: {
-    flexDirection: 'row',
-    alignItems: 'center',
-  },
-  rowTitle: {
-    color: COLORS.text,
-    fontSize: FONT_SIZE.md,
-    fontWeight: '600',
-    flex: 1,
-    lineHeight: 21,
-  },
-  rowTitleUnread: {
-    fontWeight: '800',
-  },
-  unreadDot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-    backgroundColor: COLORS.cyan,
-    marginLeft: SPACING.sm,
-  },
-  rowBody: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 19,
-    marginTop: SPACING.xs,
-  },
-  rowBodyAr: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 22,
-    marginTop: SPACING.xxs,
-    textAlign: 'right',
-    writingDirection: 'rtl',
-  },
-  rowRight: {
-    alignItems: 'flex-end',
-    marginLeft: SPACING.sm,
-  },
-  rowTime: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.xs,
-  },
-  chevron: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.xl,
-    fontWeight: '700',
-    marginTop: SPACING.xxs,
-  },
-  footnote: {
-    color: COLORS.mutedDark,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
-    textAlign: 'center',
-    marginTop: SPACING.lg,
-  },
-  footnoteAr: {
-    color: COLORS.mutedDark,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
-    textAlign: 'center',
-    marginTop: SPACING.xs,
-  },
-});

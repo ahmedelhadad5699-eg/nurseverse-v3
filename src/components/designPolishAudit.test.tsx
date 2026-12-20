@@ -6,8 +6,9 @@
  */
 import React from 'react';
 import { Pressable, Text, TouchableOpacity, View } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import Chip from './Chip';
 import QuizOption from './QuizOption';
 import SearchBar from './SearchBar';
@@ -19,11 +20,11 @@ import { SkeletonBlock } from './Skeleton';
 import { COLORS, FONT_SIZE } from '../theme';
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 const flat = (style: unknown): Record<string, unknown> =>
   Array.isArray(style)
@@ -32,18 +33,18 @@ const flat = (style: unknown): Record<string, unknown> =>
       ? (style as Record<string, unknown>)
       : {};
 /** Deepest node carrying the props (host element, not composite wrapper). */
-const deepest = (root: any, props: Record<string, unknown>) => {
+const deepest = (root: TestNode, props: Record<string, unknown>) => {
   const nodes = root.findAllByProps(props);
   return nodes[nodes.length - 1];
 };
-const texts = (root: any) => root.findAllByType(Text).map((t: any) => t.props.children);
+const texts = (root: TestNode) => root.findAllByType(Text).map((t: TestNode) => t.props.children);
 
 describe('selected/disabled are not colour-only', () => {
   test('selected Chip shows ✓ + heavier label; Arabic chip mirrors the row', () => {
     const { root, unmount } = render(<Chip label="All" selected onPress={() => {}} />);
     expect(texts(root)).toContain('✓');
-    const label = root.findAllByType(Text).find((t: any) => t.props.children === 'All');
-    expect(flat(label.props.style).fontWeight).toBe('800');
+    const label = root.findAllByType(Text).find((t: TestNode) => t.props.children === 'All');
+    expect(flat(label!.props.style).fontWeight).toBe('800');
     unmount();
     const ar = render(<Chip label="الكل" selected onPress={() => {}} />);
     const style = flat(ar.root.findByType(Pressable).props.style({ pressed: false }));
@@ -130,8 +131,8 @@ describe('Arabic RTL mirroring', () => {
 describe('320px / corrupt-input guards', () => {
   test('StatCard very long value steps below md instead of ellipsising', () => {
     const { root, unmount } = render(<StatCard label="Questions" value="1,250,000" />);
-    const value = root.findAllByType(Text).find((t: any) => t.props.children === '1,250,000');
-    expect(flat(value.props.style).fontSize).toBe(FONT_SIZE.sm);
+    const value = root.findAllByType(Text).find((t: TestNode) => t.props.children === '1,250,000');
+    expect(flat(value!.props.style).fontSize).toBe(FONT_SIZE.sm);
     unmount();
   });
 
@@ -151,17 +152,20 @@ describe('320px / corrupt-input guards', () => {
       <FlashcardView front="Normal potassium?" back="3.5-5.0 mEq/L" />,
     );
     TestRenderer.act(() => root.findByType(TouchableOpacity).props.onPress());
-    const cardStyles = root.findAllByType(View).map((v: any) => flat(v.props.style));
+    const cardStyles = root.findAllByType(View).map((v: TestNode) => flat(v.props.style));
     expect(
       cardStyles.some(
-        (s: any) => s.borderTopColor === COLORS.cyan && s.borderColor === COLORS.cyan,
+        (s: Record<string, unknown>) =>
+          s.borderTopColor === COLORS.cyan && s.borderColor === COLORS.cyan,
       ),
     ).toBe(true);
     TestRenderer.act(() => root.findByType(TouchableOpacity).props.onFocus());
-    const focused = root.findAllByType(View).map((v: any) => flat(v.props.style));
-    expect(focused.some((s: any) => s.borderColor === COLORS.white && s.borderWidth === 2)).toBe(
-      true,
-    );
+    const focused = root.findAllByType(View).map((v: TestNode) => flat(v.props.style));
+    expect(
+      focused.some(
+        (s: Record<string, unknown>) => s.borderColor === COLORS.white && s.borderWidth === 2,
+      ),
+    ).toBe(true);
     unmount();
   });
 });

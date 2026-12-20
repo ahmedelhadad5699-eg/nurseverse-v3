@@ -7,7 +7,6 @@ import SideDrawer from '../components/SideDrawer';
 import { useDesktopSidebar } from '../components/shellLayout';
 import { Screen, Glass, Pill, UI } from '../ui/kit2';
 import { QUIZ_INDEX, TOTAL_QUESTIONS } from '../data/lessonIndex';
-import type { QuizSet } from '../data/types';
 import { useProgress } from '../state/ProgressContext';
 import { QUIZ_PASS_PCT, deriveQuizState, quizStats } from '../utils/quizStates';
 import { recommendNextSet } from '../engine/smartQuestionEngine';

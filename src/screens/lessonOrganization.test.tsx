@@ -1,20 +1,16 @@
 // Lesson organisation upgrade: objectives header, lesson map with checklist
 // and % read, study-sheet summary, and the Curriculum lesson finder.
 import React from 'react';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestRendererHandle } from '../test-utils/testTypes';
 import LessonDetailScreen from './LessonDetailScreen';
 import CurriculumScreen from './CurriculumScreen';
 import { ProgressProvider } from '../state/ProgressContext';
 import { registerLevel } from '../content/repository';
 import type { Lesson } from '../data/types';
 
-type Node = { props: Record<string, any> };
-type Renderer = {
-  root: { findAll: (fn: (node: Node) => boolean) => Node[] };
-  toJSON: () => unknown;
-  unmount: () => void;
-};
+type Renderer = TestRendererHandle;
 
 const fixture: Lesson = {
   id: 'test-lesson-org',

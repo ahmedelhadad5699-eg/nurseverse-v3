@@ -94,3 +94,26 @@ approval, full test suite + typecheck evidenced green on the committed tree.
   tsc clean, eslint 0 errors, prettier clean, jest partial — one
   formatting-broken registry regex found and fixed, suite timed out
   under shared CPU before completing).
+
+## Organization pass 2026-12-20 (continued, 9 → 10 attempt)
+- All **245 ESLint warnings cleared to 0** (119 any, 62 unused vars,
+  59 ban-ts-comment, 5 exhaustive-deps), safely: production `any` →
+  structural seam types (`Record<string, unknown>` rows narrowed at the
+  Supabase boundary, icon-name types), test `any` → shared
+  `src/test-utils/testTypes.ts` (`TestNode`/`TestRendererHandle`),
+  `@ts-ignore` → `@ts-expect-error` (tsc proves each is used), dead
+  imports/blocks removed, exhaustive-deps fixed via refs/useCallback
+  preserving load-once semantics. One behavior-restoring fix flagged:
+  ai-proxy `cleanText` truncation was inside a comment and never ran;
+  restored as written (session-id cap + trim).
+- Narration wipe root cause fixed at the publish boundary:
+  `scripts/check-publish-snapshot.mjs` (`npm run publish:guard`) rejects
+  full-build snapshots without complete `audio/` and any empty/
+  placeholder `audio/index.json`; live-smoke checks 9-10 fail on empty
+  index or missing sampled tracks. App builds publish additively only.
+- Workflows sync alternative documented in `docs/WORKFLOWS-SYNC.md`
+  (App lacks `workflows` permission; owner web-UI/local-clone routes).
+- Rating: **9.5/10** until full jest green end-to-end on this tree,
+  these changes published to `main`, and narration tracks restored
+  live (index currently {} — restore is 163 approval-gated batches,
+  index last, verified tracks only). 10/10 is claimed only then.

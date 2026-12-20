@@ -15,7 +15,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { STORE_CATEGORIES, STORE_CATEGORY_DEFS, STORE_PRODUCTS } from '../data/store';
+import { STORE_CATEGORIES, STORE_PRODUCTS } from '../data/store';
 import type { StoreProduct } from '../data/types';
 import {
   CONTENT_WIDTH,
@@ -123,7 +123,7 @@ export function StoreManage({
     const r = await R.listRows('marketplace_listings');
     if (isCancelled?.()) return;
     if (r.ok) {
-      setListings((r.data as Listing[]).filter((x) => x.status !== 'hidden'));
+      setListings((r.data as unknown as Listing[]).filter((x) => x.status !== 'hidden'));
       setMsg('');
     } else setMsg(r.message);
   };

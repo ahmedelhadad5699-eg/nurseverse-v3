@@ -13,7 +13,6 @@ import {
   GENERIC_SIGN_IN_ERROR,
   GENERIC_SIGN_UP_ERROR,
   checkAuthThrottle,
-  isPlausibleEmail,
   jwtExpiryMs,
   normalizeEmail,
   recordAuthEmailSent,

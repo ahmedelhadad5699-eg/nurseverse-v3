@@ -8,7 +8,7 @@ jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
 import { Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import SpecialtyDetailScreen from './SpecialtyDetailScreen';
 import { ProgressProvider } from '../state/ProgressContext';

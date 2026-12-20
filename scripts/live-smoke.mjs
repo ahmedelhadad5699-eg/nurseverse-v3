@@ -337,9 +337,13 @@ async function main() {
     record('build-version matches index + sw', false, describeError(err));
   }
 
-  // 9. Narration index must not be empty/shrunk (2026-12-20 incident:
-  // audio/ lives only on gh-pages, so a placeholder {} publish wiped
-  // narration while every shell check passed).
+  // 9. Narration index state. Empty is NOT automatically a wipe:
+  // narration was deliberately withdrawn 2026-12-10 (gh-pages fe07b54)
+  // because batch-split tracks taught the wrong lesson, and a guard
+  // keeps withdrawing tracks that are not on the verified allowlist.
+  // Never "restore" recovered tracks to make this pass — only tracks
+  // verified against their own lesson may be published. This check
+  // fails while narration is off so nobody claims it live.
   try {
     const res = await fetchWithTimeout(bust(resolve('audio/index.json')), {
       timeoutMs: opts.timeoutMs,
@@ -357,7 +361,40 @@ async function main() {
       'narration audio index not empty',
       tracks >= min,
       `${idx ? Object.keys(idx).length : 0} lessons / ${tracks} tracks (min ${min})` +
-        (tracks >= min ? '' : ' — narration wiped, restore before claiming live'),
+        (tracks >= min
+          ? ''
+          : ' — narration off/withdrawn; publish verified-allowlist tracks only, never recovered unverified audio'),
+    );
+    // 10. Sampled track files must actually exist (2026-12-20: index
+    // restored to 1299 tracks while the .b64 files were not on
+    // gh-pages — the index check alone passed over dead audio).
+    const refs = [];
+    if (idx && typeof idx === 'object') {
+      for (const e of Object.values(idx)) {
+        if (e?.en) refs.push(e.en);
+        if (e?.ar) refs.push(e.ar);
+      }
+    }
+    refs.sort();
+    const sample = [
+      ...new Set([refs[0], refs[Math.floor(refs.length / 2)], refs[refs.length - 1]]),
+    ].filter(Boolean);
+    const missing = [];
+    for (const ref of sample) {
+      const r = await fetchWithTimeout(bust(resolve(ref)), {
+        timeoutMs: opts.timeoutMs,
+        method: 'HEAD',
+      }).catch(() => null);
+      if (!r || r.status !== 200) missing.push(`${ref} (${r ? r.status : 'fetch failed'})`);
+    }
+    record(
+      'narration track files exist (sample)',
+      sample.length > 0 && missing.length === 0,
+      sample.length === 0
+        ? 'no tracks in index to sample'
+        : missing.length === 0
+          ? `${sample.length} sampled tracks 200 (first/middle/last of ${refs.length})`
+          : `missing: ${missing.join(', ')} — index points at absent files; do not claim narration live`,
     );
   } catch (err) {
     record('narration audio index not empty', false, describeError(err));

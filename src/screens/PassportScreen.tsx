@@ -55,11 +55,10 @@ export default function PassportScreen({ navigation }: Props) {
     void refresh();
   }, [refresh]);
 
-  const now = useMemo(() => new Date().toISOString(), [records]);
   const learnerName = profile?.profile?.name?.trim() || 'Learner';
   const passport = useMemo(
-    () => buildPassport(learnerName, records, now),
-    [learnerName, records, now],
+    () => buildPassport(learnerName, records, new Date().toISOString()),
+    [learnerName, records],
   );
 
   return (

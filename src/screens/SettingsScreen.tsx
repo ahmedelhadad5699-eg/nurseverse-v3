@@ -11,7 +11,7 @@ import {
   View,
 } from 'react-native';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import { CONTENT_WIDTH, COLORS, FONT_SIZE, SPACING, sharedStyles, RADIUS } from '../theme';
+import { CONTENT_WIDTH, COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
 import Button from '../components/Button';
 import { initials, useProfileOptional } from '../state/ProfileContext';

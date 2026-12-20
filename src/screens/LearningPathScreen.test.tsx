@@ -3,7 +3,7 @@ import mockAsyncStorage from '@react-native-async-storage/async-storage/jest/asy
 jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
 import LearningPathScreen, { buildLevelRows, currentLevelOf } from './LearningPathScreen';
 import { ProgressProvider } from '../state/ProgressContext';

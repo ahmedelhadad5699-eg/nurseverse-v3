@@ -69,7 +69,8 @@ async function sha256(input: string): Promise<string> {
 
 function cleanText(value: unknown, max: number): string {
   if (typeof value !== 'string') return '';
-  return value.replace(/\u0000/g, '') // eslint-disable-line no-control-regex -- strip NUL bytes from user text.slice(0, max).trim();
+  // eslint-disable-next-line no-control-regex -- strip NUL bytes from user text
+  return value.replace(/\u0000/g, '').slice(0, max).trim();
 }
 
 function validMessages(input: unknown): Msg[] {
@@ -139,8 +140,15 @@ async function callGemini(
   return null;
 }
 
-// deno-lint-ignore no-explicit-any
-type Sb = any;
+type SbQuery = PromiseLike<{ count: number | null }> & {
+  eq: (column: string, value: string) => SbQuery;
+  gte: (column: string, value: string) => SbQuery;
+};
+type Sb = {
+  from: (table: string) => {
+    select: (columns: string, options: { count: 'exact'; head: true }) => SbQuery;
+  };
+};
 
 async function countRows(sb: Sb, filter: (q: Sb) => Sb): Promise<number> {
   const { count } = await filter(sb.from('ai_usage').select('id', { count: 'exact', head: true }));

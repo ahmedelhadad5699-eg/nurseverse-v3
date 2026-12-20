@@ -10,32 +10,34 @@
  */
 import React from 'react';
 import { ActivityIndicator, Animated, Pressable, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import EmptyState from './EmptyState';
 import { SkeletonBlock, SkeletonList } from './Skeleton';
 import { motionDuration, useReducedMotion } from '../hooks/useReducedMotion';
 import { COLORS, MOTION, STATUS } from '../theme';
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 
 const flat = (style: unknown) =>
   Object.assign({}, ...([] as unknown[]).concat(style as never).filter(Boolean));
 
 /** Deepest node carrying the testID (host element, not our composite wrapper). */
-const byTestID = (root: any, testID: string) => {
+const byTestID = (root: TestNode, testID: string) => {
   const nodes = root.findAllByProps({ testID });
   return nodes[nodes.length - 1];
 };
 
 /** Numeric value behind an Animated.Value style entry. */
-const animatedNumber = (v: any) => (typeof v === 'number' ? v : v?._value);
+const animatedNumber = (v: unknown) =>
+  typeof v === 'number' ? v : (v as { _value?: unknown } | null | undefined)?._value;
 
 function withReducedMotion<T>(reduced: boolean, fn: () => T): T {
   const g = globalThis as { matchMedia?: unknown };
@@ -113,7 +115,8 @@ describe('Skeleton', () => {
       expect(list.props.accessibilityLiveRegion).toBe('polite');
       // 8 clamped cards, each hidden from assistive tech.
       const cards = root.findAll(
-        (n: any) => n.props?.importantForAccessibility === 'no-hide-descendants' && n.props?.style,
+        (n: TestNode) =>
+          n.props?.importantForAccessibility === 'no-hide-descendants' && Boolean(n.props?.style),
       );
       expect(cards.length).toBeGreaterThanOrEqual(8);
       unmount();
@@ -147,10 +150,10 @@ describe('EmptyState variants', () => {
       expect(animatedNumber(flat(card.props.style).opacity)).toBe(1);
 
       const icons = root.findAllByType('Ionicons' as never);
-      expect(icons.some((i: any) => i.props.name === 'alert-circle-outline')).toBe(true);
+      expect(icons.some((i: TestNode) => i.props.name === 'alert-circle-outline')).toBe(true);
       expect(icons[0].props.color).toBe(STATUS.danger.fg);
 
-      const texts = root.findAllByType(Text).map((t: any) => t.props.children);
+      const texts = root.findAllByType(Text).map((t: TestNode) => t.props.children);
       expect(texts).toContain('Lesson not downloaded yet');
       // English first, Arabic underneath.
       expect(texts.indexOf('Reconnect once, then try again.')).toBeLessThan(
@@ -158,11 +161,11 @@ describe('EmptyState variants', () => {
       );
       const arabic = root
         .findAllByType(Text)
-        .find((t: any) => t.props.children === 'اتصل بالإنترنت مرة واحدة ثم حاول مجدداً.');
-      expect(flat(arabic.props.style).writingDirection).toBe('rtl');
+        .find((t: TestNode) => t.props.children === 'اتصل بالإنترنت مرة واحدة ثم حاول مجدداً.');
+      expect(flat(arabic!.props.style).writingDirection).toBe('rtl');
 
       const buttons = root.findAllByType(Pressable);
-      expect(buttons.map((b: any) => b.props.accessibilityLabel)).toEqual([
+      expect(buttons.map((b: TestNode) => b.props.accessibilityLabel)).toEqual([
         'Try again',
         'Back to Lessons',
       ]);

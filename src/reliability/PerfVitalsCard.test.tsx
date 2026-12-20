@@ -4,24 +4,25 @@
  */
 import React from 'react';
 import { Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import PerfVitalsCard from './PerfVitalsCard';
 import { __resetPerfVitalsForTests, recordPerfVitalsSession } from './perfVitals';
 
 async function renderCard() {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   await TestRenderer.act(async () => {
     renderer = TestRenderer.create(<PerfVitalsCard />);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 
-const texts = (root: any): string =>
+const texts = (root: TestNode): string =>
   root
     .findAllByType(Text)
-    .map((t: any) =>
+    .map((t: TestNode) =>
       Array.isArray(t.props.children) ? t.props.children.join('') : String(t.props.children),
     )
     .join(' ');

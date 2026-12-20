@@ -85,7 +85,6 @@ import {
 import {
   setSaved,
   mySaved,
-  notifyUser,
   myNotifications,
   markNotificationsRead,
 } from '../community/remoteComplete';
@@ -744,7 +743,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         setNotifications((prev) =>
           mergeNotifications(
             prev,
-            r.data.map((n: any) =>
+            r.data.map((n) =>
               makeNotification('reply-to-my-post', n.kind, n.body, n.post_id || undefined),
             ),
           ),

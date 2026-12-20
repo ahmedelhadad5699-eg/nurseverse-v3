@@ -1,17 +1,12 @@
 import React from 'react';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../../test-utils/testTypes';
 import { NarrationPlayer, resetNarrationIndexCache } from './NarrationPlayer';
 import type { NarrationIndex } from './NarrationPlayer';
 
-type Node = { props: Record<string, any>; children?: unknown[] };
-type Renderer = {
-  root: {
-    findByProps: (props: Record<string, unknown>) => Node;
-    findAll: (fn: (node: Node) => boolean) => Node[];
-  };
-  unmount: () => void;
-};
+type Node = TestNode;
+type Renderer = TestRendererHandle;
 
 class MockAudio {
   static instances: MockAudio[] = [];
@@ -223,8 +218,8 @@ describe('NarrationPlayer', () => {
     (globalThis as { fetch?: unknown }).fetch = fetchMock;
     const createObjectURL = jest.fn(() => 'blob:mock');
     const revokeObjectURL = jest.fn();
-    (globalThis as any).URL.createObjectURL = createObjectURL;
-    (globalThis as any).URL.revokeObjectURL = revokeObjectURL;
+    (globalThis as { URL: { createObjectURL: unknown } }).URL.createObjectURL = createObjectURL;
+    (globalThis as { URL: { revokeObjectURL: unknown } }).URL.revokeObjectURL = revokeObjectURL;
 
     const r = await renderPlayer('NV-L01-001');
     await TestRenderer.act(async () => {
@@ -278,6 +273,34 @@ describe('NarrationPlayer', () => {
     expect(buttons(r)).toHaveLength(0);
     expect(textOf(r)).toContain('Audio coming soon');
     await TestRenderer.act(async () => r.unmount());
+  });
+
+  it('empty index is not cached: audio appears on a later lesson once verified tracks return', async () => {
+    // Narration can be legitimately withdrawn (index {}) and later
+    // restored from verified tracks; caching {} pinned "coming soon"
+    // for the whole session (v101).
+    let published = false;
+    const fetchMock = jest.fn(async () => ({
+      ok: true,
+      status: 200,
+      json: async () => (published ? INDEX : {}),
+    }));
+    (globalThis as { fetch?: unknown }).fetch = fetchMock;
+    const first = await renderPlayer('NV-L01-001');
+    expect(buttons(first)).toHaveLength(0);
+    expect(textOf(first)).toContain('Audio coming soon');
+    await TestRenderer.act(async () => first.unmount());
+
+    published = true;
+    const second = await renderPlayer('NV-L01-001');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(second.root.findByProps({ testID: 'narration-play-en' })).toBeTruthy();
+    await TestRenderer.act(async () => second.unmount());
+
+    // The non-empty index is cached again — no third fetch.
+    const third = await renderPlayer('NV-L01-002');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    await TestRenderer.act(async () => third.unmount());
   });
 
   it('without web Audio (native) shows the web-app note instead of dead buttons', async () => {

@@ -11,7 +11,7 @@
 //   2. No invented clinical fact: the system prompt forbids going beyond the
 //      passages, and the extractive fallback cannot go beyond them by design.
 
-import { agentById, routeAgent } from './agents';
+import { agentById } from './agents';
 import { availableProviders } from './providers';
 import { searchContent } from './retrieval';
 import type { AiAnswer, AiMessage, AiRequestOptions, ContentCitation } from './types';

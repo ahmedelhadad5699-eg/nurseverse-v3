@@ -1,5 +1,5 @@
 import { DetailFrame } from '../ui/PageShell';
-import React, { useMemo, useState } from 'react';
+import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';

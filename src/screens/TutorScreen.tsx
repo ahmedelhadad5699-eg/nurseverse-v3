@@ -18,16 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, UI } from '../ui/kit2';
-import {
-  COLORS,
-  FONT_SIZE,
-  RADIUS,
-  SPACING,
-  sharedStyles,
-  cyanAlpha,
-  whiteAlpha,
-  TOUCH,
-} from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, cyanAlpha, whiteAlpha, TOUCH } from '../theme';
 import { AGENTS, agentById } from '../ai/agents';
 import type { AgentId } from '../ai/agents';
 import { askTutor } from '../ai/tutor';

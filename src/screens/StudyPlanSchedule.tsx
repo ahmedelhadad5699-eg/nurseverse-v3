@@ -446,7 +446,7 @@ function StatB({
   tint,
   basis,
 }: {
-  icon: any;
+  icon: keyof typeof Ionicons.glyphMap;
   v: number;
   a: string;
   b: string;

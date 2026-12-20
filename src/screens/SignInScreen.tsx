@@ -63,7 +63,7 @@ interface SignInScreenProps {
  *   name and email the provider shared, with the learner role.
  */
 export default function SignInScreen({ navigation }: SignInScreenProps) {
-  const { profile, signIn, createProfile, adoptPasswordAndSignIn } = useProfileOptional();
+  const { profile, createProfile, adoptPasswordAndSignIn } = useProfileOptional();
   const [identifier, setIdentifier] = useState('');
   const [pin, setPin] = useState('');
   const [showPin, setShowPin] = useState(false);

@@ -30,7 +30,7 @@ jest.mock('react-native-svg', () => {
 
 import React from 'react';
 import { Text, TextInput } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
 import NclexDiagnosticScreen from './NclexDiagnosticScreen';
 import MoreScreen from './MoreScreen';

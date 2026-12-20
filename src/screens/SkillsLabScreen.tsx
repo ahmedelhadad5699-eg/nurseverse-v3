@@ -18,7 +18,7 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import Button from '../components/Button';
-import { Glass, Pill, UI } from '../ui/kit2';
+import { Glass, UI } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import { SKILLS, skillById } from '../data/skills';
 import type { Skill } from '../data/skills';

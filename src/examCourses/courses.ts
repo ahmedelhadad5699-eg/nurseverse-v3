@@ -95,9 +95,7 @@ const ADULT2 = ['Adult Health Nursing II'];
 const MAT = ['Maternal, Newborn & Reproductive Health'];
 const PEDS = ['Pediatric & Adolescent Nursing'];
 const PSYCH = ['Mental Health & Psychiatric Nursing'];
-const COMM = ['Community & Public Health Nursing'];
 const CRIT = ['Emergency & Critical Care Nursing'];
-const ASSESS = ['Health Assessment & Clinical Reasoning'];
 const INFECT = [
   'Infection Prevention & Control',
   'Microbiology & Pathogens',
@@ -105,12 +103,6 @@ const INFECT = [
 ];
 const NUTR = ['Nutrition, Hydration & Elimination'];
 const LEAD = ['Leadership, Management & Delegation', 'Quality, Patient Safety & Improvement'];
-const PERI = [
-  'Perioperative Nursing',
-  'Oncology, Palliative & End-of-Life Care',
-  'Rehabilitation & Chronic Care',
-];
-const ANAT = ['Anatomy & Physiology I', 'Anatomy & Physiology II'];
 const EXAM_PREP = [
   'Comprehensive Exam & OSCE Preparation',
   'Clinical Cases & Integrated Reasoning',

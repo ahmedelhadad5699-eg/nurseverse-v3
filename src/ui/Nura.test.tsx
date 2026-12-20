@@ -1,20 +1,12 @@
 import React from 'react';
 import { AccessibilityInfo, Animated } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestRendererHandle } from '../test-utils/testTypes';
 import { Nura, NURA_STATES } from './Nura';
 import type { NuraState } from './Nura';
 
-type Renderer = {
-  root: {
-    findByProps: (props: Record<string, unknown>) => { props: Record<string, any> };
-    findAll: (
-      fn: (node: { props: Record<string, any> }) => boolean,
-    ) => { props: Record<string, any> }[];
-  };
-  unmount: () => void;
-  update: (element: React.ReactElement) => void;
-};
+type Renderer = TestRendererHandle;
 
 function render(element: React.ReactElement): Renderer {
   let renderer: Renderer | undefined;

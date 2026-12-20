@@ -19,10 +19,6 @@ async function clickText(text) {
   }, text);
   await sleep(700); return ok;
 }
-async function fillInputs(values) {
-  const inputs = await page.$$('input');
-  for (let i = 0; i < values.length && i < inputs.length; i++) { await inputs[i].click({ clickCount: 3 }); await inputs[i].type(values[i], { delay: 5 }); }
-}
 await page.evaluateOnNewDocument(() => {
   localStorage.setItem('@nurseverse/profile/v1', JSON.stringify({ signedIn: true, profile: { name: 'Sarah Ahmed', email: 'sarah@example.com', role: 'Nursing Student', academic: { institution: 'Cairo University', program: 'Nursing', year: '3rd Year' }, localPin: '1234', createdAtISO: '2026-12-01T00:00:00.000Z' } }));
 });

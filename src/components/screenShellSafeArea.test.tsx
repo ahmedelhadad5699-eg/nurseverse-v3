@@ -4,8 +4,9 @@
  */
 import React from 'react';
 import { StyleSheet, Text } from 'react-native';
-// @ts-ignore - no @types/react-test-renderer in this repo
+// @ts-expect-error - no @types/react-test-renderer in this repo
 import TestRenderer, { act } from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import { SafeAreaInsetsContext } from 'react-native-safe-area-context';
 import ScreenShell from './ScreenShell';
 import { SPACING } from '../theme';
@@ -16,7 +17,7 @@ function renderHeaderPaddings(insets: {
   left: number;
   right: number;
 }) {
-  let renderer: any;
+  let renderer!: TestRendererHandle;
   act(() => {
     renderer = TestRenderer.create(
       <SafeAreaInsetsContext.Provider value={insets}>
@@ -27,8 +28,8 @@ function renderHeaderPaddings(insets: {
     );
   });
   const styles = renderer!.root
-    .findAll((node: any) => node.props && node.props.style)
-    .map((node: any) => StyleSheet.flatten(node.props.style))
+    .findAll((node: TestNode) => Boolean(node.props?.style))
+    .map((node: TestNode) => StyleSheet.flatten(node.props.style))
     .filter(Boolean) as Record<string, unknown>[];
   act(() => renderer!.unmount());
   return styles;

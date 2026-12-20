@@ -14,7 +14,7 @@
 // are shown, because the sources give no durations.
 import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
-import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, TOUCH } from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';

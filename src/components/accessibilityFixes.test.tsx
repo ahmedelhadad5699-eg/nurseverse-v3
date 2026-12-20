@@ -10,8 +10,9 @@
  */
 import React from 'react';
 import { Pressable, Text, TextInput, TouchableOpacity, View } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import QuizOption from './QuizOption';
 import SearchBar from './SearchBar';
 import LessonRow from './LessonRow';
@@ -25,11 +26,11 @@ import StatCard from './StatCard';
 import { COLORS } from '../theme';
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 
 describe('QuizOption semantics', () => {
@@ -41,7 +42,7 @@ describe('QuizOption semantics', () => {
     expect(btn.props.accessibilityState.selected).toBe(false);
     expect(btn.props.accessibilityLabel).toContain('correct answer');
     expect(btn.props.accessibilityLabel).not.toContain('your answer');
-    const texts = root.findAllByType(Text).map((t: any) => t.props.children);
+    const texts = root.findAllByType(Text).map((t: TestNode) => t.props.children);
     expect(texts).toContain('✓');
     unmount();
   });
@@ -53,7 +54,7 @@ describe('QuizOption semantics', () => {
     const btn = root.findByType(Pressable);
     expect(btn.props.accessibilityState.selected).toBe(true);
     expect(btn.props.accessibilityLabel).toContain('your answer, incorrect');
-    const texts = root.findAllByType(Text).map((t: any) => t.props.children);
+    const texts = root.findAllByType(Text).map((t: TestNode) => t.props.children);
     expect(texts).toContain('✗');
     unmount();
   });
@@ -70,7 +71,7 @@ describe('SearchBar', () => {
     expect(input.props.autoCapitalize).toBe('none');
     const clear = root.findByProps({ accessibilityLabel: 'Clear search' });
     const style = clear.props.style({ pressed: false });
-    const flat = Object.assign({}, ...[].concat(style).filter(Boolean));
+    const flat = Object.assign({}, ...([] as unknown[]).concat(style as never).filter(Boolean));
     expect(flat.width).toBeGreaterThanOrEqual(44);
     expect(flat.height).toBeGreaterThanOrEqual(44);
     TestRenderer.act(() => clear.props.onPress());
@@ -91,7 +92,7 @@ describe('LessonRow', () => {
       <LessonRow title="Hand hygiene" progress={1.7} status="Completed" onPress={() => {}} />,
     );
     const labelled = root.findAll(
-      (n: any) =>
+      (n: TestNode) =>
         n.props?.accessibilityRole === 'button' &&
         typeof n.props?.accessibilityLabel === 'string' &&
         n.props.accessibilityLabel.includes('Hand hygiene'),
@@ -236,19 +237,19 @@ describe('design-to-10 component polish', () => {
     const { root, unmount } = render(
       <SectionHeader title="دروس اليوم" actionLabel="عرض الكل" onAction={() => {}} />,
     );
-    const title = root.findAllByType(Text).find((t: any) => t.props.children === 'دروس اليوم');
-    const titleStyle = flat(title.props.style);
+    const title = root.findAllByType(Text).find((t: TestNode) => t.props.children === 'دروس اليوم');
+    const titleStyle = flat(title!.props.style);
     expect(titleStyle.writingDirection).toBe('rtl');
     expect(titleStyle.letterSpacing).toBe(0);
-    const texts = root.findAllByType(Text).map((t: any) => t.props.children);
+    const texts = root.findAllByType(Text).map((t: TestNode) => t.props.children);
     expect(texts.some((t: unknown) => typeof t === 'string' && t.startsWith('‹'))).toBe(true);
     unmount();
   });
 
   test('StatCard long value steps font down instead of ellipsising on web', () => {
     const { root, unmount } = render(<StatCard label="Lessons" value="1,250" />);
-    const value = root.findAllByType(Text).find((t: any) => t.props.children === '1,250');
-    expect(flat(value.props.style).fontSize).toBeLessThan(22);
+    const value = root.findAllByType(Text).find((t: TestNode) => t.props.children === '1,250');
+    expect(flat(value!.props.style).fontSize).toBeLessThan(22);
     unmount();
   });
 
@@ -256,7 +257,7 @@ describe('design-to-10 component polish', () => {
     const { root, unmount } = render(<ProgressRing progress={0} size={64} thickness={6} />);
     const colors = root
       .findAllByType(View)
-      .map((v: any) => flat(v.props.style).backgroundColor)
+      .map((v: TestNode) => flat(v.props.style).backgroundColor)
       .filter(Boolean);
     expect(colors).toContain(COLORS.glassStrong);
     expect(colors).not.toContain(COLORS.surface3);

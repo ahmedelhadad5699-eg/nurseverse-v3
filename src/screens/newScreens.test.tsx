@@ -16,7 +16,7 @@ jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
 import { Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
 import DoctorChannelsScreen, { DoctorChannelsDetail } from './DoctorChannelsScreen';
 import { CommunityDetail as CommunityScreen } from './CommunityScreen';

@@ -4,7 +4,7 @@
  */
 import React from 'react';
 import { Pressable, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import CompletionCertificates from './CompletionCertificates';
 import ShareInviteCard from '../components/ShareInviteCard';

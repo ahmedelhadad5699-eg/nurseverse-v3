@@ -151,7 +151,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
   const [showSafety, setShowSafety] = useState(false);
   const [showFilters, setShowFilters] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
-  const [featureNotice, setFeatureNotice] = useState('');
+  const [featureNotice] = useState('');
   const [completeSection, setCompleteSection] = useState<CompleteSection | null>(null);
   const pageScrollRef = useRef<ScrollView>(null);
   const closePanels = () => {

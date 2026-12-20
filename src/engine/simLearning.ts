@@ -44,13 +44,8 @@ import {
   competencyTitle,
   type CompetencyId,
 } from './competency';
-import type { FsrsGrade } from './fsrsScheduler';
 import { SIMULATION_SCENARIO_LABELS } from '../simulation/analytics';
-import {
-  SIMULATION_SCENARIO_IDS,
-  type SimulationProgress,
-  type SimulationScenarioId,
-} from '../simulation/progress';
+import { SIMULATION_SCENARIO_IDS, type SimulationScenarioId } from '../simulation/progress';
 import { RELATED_LESSON_IDS, SCENARIO_STEM, type Bilingual } from '../simulation/scenario';
 import { SEPSIS_RELATED_LESSON_IDS, SEPSIS_STEM } from '../simulation/sepsisScenario';
 import {

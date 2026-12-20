@@ -67,10 +67,10 @@ describe('drawer polish', () => {
   it('active item is an inset pill and the unread badge is a pill', () => {
     expect(src).toContain('marginLeft: safeEdgePadding(SPACING.sm, insets.left)');
     expect(src).toContain('borderRadius: RADIUS.pill');
-    expect(src).toMatch(/borderRadius: RADIUS\.pill, backgroundColor: SHELL\.badge/);
+    expect(src).toMatch(/borderRadius: RADIUS\.pill,\s+backgroundColor: SHELL\.badge/);
   });
   it('scrim is pointer-only (hidden from assistive tech, not focusable)', () => {
-    expect(src).toContain('accessible={false} focusable={false}');
+    expect(src).toMatch(/accessible=\{false\}\s+focusable=\{false\}/);
     expect(src).not.toContain('Dismiss menu');
   });
   it('Escape closes on web while open', () => {

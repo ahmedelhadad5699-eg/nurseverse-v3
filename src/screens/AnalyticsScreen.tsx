@@ -28,7 +28,7 @@ import type { EvidenceRecord } from '../engine/evidence';
 import { loadEvidence } from '../state/evidence';
 import { recommendFor } from '../data/graph';
 import { SKILLS } from '../data/skills';
-import { CLINICAL_REGISTRY, registrySummary } from '../data/clinicalRegistry';
+import { registrySummary } from '../data/clinicalRegistry';
 import { clinicalLabel, clinicalLine, stageCounts } from '../engine/clinicalReview';
 import {
   recordDecision,

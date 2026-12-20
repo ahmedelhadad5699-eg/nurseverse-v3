@@ -3,7 +3,7 @@ const React = require('react');
 const { Text } = require('react-native');
 
 function makeIcon(family) {
-  const Icon = ({ name, size, color, ...rest }) =>
+  const Icon = ({ name, size: _size, color: _color, ...rest }) =>
     React.createElement(Text, { ...rest, accessibilityLabel: family + ' icon ' + name }, '');
   Icon.displayName = family;
   return Icon;

@@ -464,7 +464,12 @@ export async function fetchForumPosts(
       .from('public_profiles')
       .select('id,display_name')
       .in('id', [...new Set(rows.map((r) => r.author_id))]);
-    const names = new Map(((profs.data || []) as any[]).map((x) => [x.id, x.display_name]));
+    const names = new Map(
+      ((profs.data || []) as { id: string; display_name: string }[]).map((x) => [
+        x.id,
+        x.display_name,
+      ]),
+    );
     return {
       ok: true,
       data: rows.map((row) => ({

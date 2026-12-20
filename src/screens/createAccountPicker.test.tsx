@@ -7,7 +7,7 @@
  */
 import React from 'react';
 import { Pressable, Text, TextInput } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import CreateAccountScreen, { graduationYears } from './CreateAccountScreen';
 import { ProfileProvider } from '../state/ProfileContext';

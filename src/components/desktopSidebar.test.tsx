@@ -8,8 +8,9 @@ import React from 'react';
 import fs from 'fs';
 import path from 'path';
 import { TouchableOpacity } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import { PersistentSidebar, SHELL_LABEL } from './SideDrawer';
 import {
   DESKTOP_SIDEBAR_WIDTH,
@@ -96,20 +97,22 @@ describe('one shared menu, no divergent copy', () => {
 describe('PersistentSidebar render', () => {
   function render(current = 'Store') {
     const navigate = jest.fn();
-    let renderer: { root: any; unmount: () => void } | null = null;
+    let renderer: TestRendererHandle | null = null;
     TestRenderer.act(() => {
       renderer = TestRenderer.create(
         <PersistentSidebar navigation={{ navigate }} current={current} />,
       );
     });
     return {
-      root: (renderer as never as { root: any }).root,
+      root: (renderer as never as { root: TestNode }).root,
       navigate,
       unmount: () => TestRenderer.act(() => renderer!.unmount()),
     };
   }
-  const byLabel = (root: any, label: string) =>
-    root.findAllByType(TouchableOpacity).filter((n: any) => n.props.accessibilityLabel === label);
+  const byLabel = (root: TestNode, label: string) =>
+    root
+      .findAllByType(TouchableOpacity)
+      .filter((n: TestNode) => n.props.accessibilityLabel === label);
 
   it('shows every drawer menu item plus profile and Log Out, no close button', () => {
     const { root, unmount } = render();
@@ -118,7 +121,7 @@ describe('PersistentSidebar render', () => {
       const found = root
         .findAllByType(TouchableOpacity)
         .some(
-          (n: any) =>
+          (n: TestNode) =>
             n.props.accessibilityLabel === label ||
             String(n.props.accessibilityLabel).startsWith(`${label}, `),
         );

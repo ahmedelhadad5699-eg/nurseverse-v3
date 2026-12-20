@@ -2,7 +2,7 @@ import { LESSON_IMAGES, lessonImage } from './lessonImages';
 import { ALL_LESSONS } from '../data/catalog';
 
 test('every illustration points at a lesson that exists', () => {
-  const ids = new Set(ALL_LESSONS.map((l: any) => l.id));
+  const ids = new Set(ALL_LESSONS.map((l) => l.id));
   const missing = Object.keys(LESSON_IMAGES).filter((id) => !ids.has(id));
   expect(missing).toEqual([]);
 });

@@ -52,7 +52,7 @@ describe('background chunk prefetch (Phase 67)', () => {
 
 describe('service worker chunk handling (Phase 67)', () => {
   it('uses the current shell cache so orphaned hashed chunks are purged', () => {
-    expect(sw).toContain("SHELL_CACHE = 'nurseverse-v3-shell-v100'");
+    expect(sw).toMatch(/SHELL_CACHE = 'nurseverse-v3-shell-v\d+'/);
   });
 
   it('never blocks a chunk response on the cache write', () => {

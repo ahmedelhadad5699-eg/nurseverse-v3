@@ -54,7 +54,7 @@ export default function CertificateScreen({ navigation }: Props) {
   const [message, setMessage] = useState<string | null>(null);
   const [issued, setIssued] = useState<Certificate[]>([]);
   const [shareMessage, setShareMessage] = useState<string | null>(null);
-  const [definition, setDefinition] = useState<CertificateDefinition>(FOUNDATIONS_CERTIFICATE);
+  const [definition] = useState<CertificateDefinition>(FOUNDATIONS_CERTIFICATE);
   // Desktop (>=1024): widen to CONTENT_WIDTH.wide, cards in two columns.
   // Below desktop gridItem is undefined, so phone/tablet layout is unchanged.
   const { isDesktopUp } = useResponsive();
@@ -76,10 +76,9 @@ export default function CertificateScreen({ navigation }: Props) {
   }, [session]);
 
   const learnerName = profile?.profile?.name?.trim() || session?.email.split('@')[0] || 'Learner';
-  const now = useMemo(() => new Date().toISOString(), [records]);
   const passport = useMemo(
-    () => buildPassport(learnerName, records, now),
-    [learnerName, records, now],
+    () => buildPassport(learnerName, records, new Date().toISOString()),
+    [learnerName, records],
   );
   const check = useMemo(() => checkRequirements(passport, definition), [passport, definition]);
 

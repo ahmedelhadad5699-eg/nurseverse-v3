@@ -40,14 +40,6 @@ async function click(t) {
     return true;
   }, t);
 }
-async function fill(labels, values) {
-  for (let i = 0; i < labels.length; i++) {
-    const h = await page.$(`input[aria-label="${labels[i]}"]`);
-    if (!h) continue;
-    await h.click({ clickCount: 3 });
-    await h.type(values[i], { delay: 3 });
-  }
-}
 const results = [];
 const check = (name, ok, detail = '') => {
   results.push({ name, ok, detail });

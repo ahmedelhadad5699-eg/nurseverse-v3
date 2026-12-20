@@ -1,8 +1,9 @@
 // Teach-back card in LessonDetail summary: real prompts from the
 // lesson's objectives/sections, working controls, local-only ticks.
 import React from 'react';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestRendererHandle } from '../test-utils/testTypes';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import LessonDetailScreen from './LessonDetailScreen';
 import { ProgressProvider } from '../state/ProgressContext';
@@ -10,12 +11,7 @@ import { registerLevel } from '../content/repository';
 import { teachBackStorageKey } from '../engine/teachBack';
 import type { Lesson } from '../data/types';
 
-type Node = { props: Record<string, any> };
-type Renderer = {
-  root: { findAll: (fn: (node: Node) => boolean) => Node[] };
-  toJSON: () => unknown;
-  unmount: () => void;
-};
+type Renderer = TestRendererHandle;
 
 const fixture: Lesson = {
   id: 'test-lesson-teachback',

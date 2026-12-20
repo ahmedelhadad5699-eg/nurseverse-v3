@@ -58,8 +58,16 @@ checks exist because of them.
 pipeline (`nv-voice-publish/`, fixed original voice, EN/AR separate).
 It is NOT in `public/` or `dist/`. Therefore: **never** create or publish a
 placeholder `audio/index.json`, and never include `audio/` in an app-build
-snapshot. Guard: `scripts/verify-audio-index.mjs` + live-smoke check 9 fail
-if tracks < 1,000. Restore source: `nv-voice-publish/audio/index.json`.
+snapshot. Guard: `scripts/verify-audio-index.mjs` + live-smoke checks 9-10 fail
+if tracks < 1,000 or sampled track files are absent. **Before any
+publish** run `npm run publish:guard -- <snapshot-dir>`
+(`scripts/check-publish-snapshot.mjs`): it rejects a full-build snapshot
+without complete `audio/` and any placeholder/empty `audio/index.json` —
+the exact 2026-12-20 wipe mechanism (tree-replacing snapshot without
+audio/). App builds publish additively by named paths only, `index.html`
+last; narration publishes tracks first, `audio/index.json` last, and only
+tracks verified against their own lesson (manifest), never recovered
+unverified audio. Restore source: `nv-voice-publish/audio/index.json`.
 
 ## Known limits (honest)
 Zero real users yet; no payment decision (store has no real checkout);

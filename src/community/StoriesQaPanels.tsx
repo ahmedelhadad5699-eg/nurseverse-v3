@@ -120,6 +120,10 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
   const [storiesSynced, setStoriesSynced] = useState(false);
   const [nowISO, setNowISO] = useState(() => new Date().toISOString());
   const hasLoadedRef = useRef(false);
+  const authorRef = useRef(author);
+  useEffect(() => {
+    authorRef.current = author;
+  }, [author]);
   const stateRef = useRef(state);
   stateRef.current = state;
 
@@ -140,7 +144,7 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
             ...prev,
             stories: mergeRemoteStories(prev.stories, remote.data, (story: RemoteTipStory) => ({
               id: story.id,
-              author: story.mine ? author : 'NurseVerse member',
+              author: story.mine ? authorRef.current : 'NurseVerse member',
               mine: story.mine,
               text: story.text,
               topic: story.topic,

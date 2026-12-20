@@ -4,8 +4,9 @@
  */
 import React from 'react';
 import { Pressable, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import ErrorBoundary from './ErrorBoundary';
 import { COLORS } from '../theme';
 
@@ -16,20 +17,15 @@ function Boom(): React.ReactElement {
 }
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; update: (n: React.ReactElement) => void; unmount: () => void } | null =
-    null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as {
-    root: any;
-    update: (n: React.ReactElement) => void;
-    unmount: () => void;
-  };
+  return renderer as unknown as TestRendererHandle;
 }
 
-const texts = (root: any): string[] =>
-  root.findAllByType(Text).map((t: any) => String(t.props.children));
+const texts = (root: TestNode): string[] =>
+  root.findAllByType(Text).map((t: TestNode) => String(t.props.children));
 
 describe('ErrorBoundary', () => {
   let consoleError: jest.SpyInstance;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import { ReferencesBox } from './StudyPanels';
 import { lessonReferenceSummary } from '../../content/referenceRegistry';

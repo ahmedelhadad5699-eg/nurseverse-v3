@@ -4,24 +4,25 @@
  */
 import React from 'react';
 import { Switch, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import ErrorLogCard from './ErrorLogCard';
 import { __resetErrorLogForTests, recordError } from './errorLog';
 
 async function renderCard() {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   await TestRenderer.act(async () => {
     renderer = TestRenderer.create(<ErrorLogCard />);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 
-const texts = (root: any): string =>
+const texts = (root: TestNode): string =>
   root
     .findAllByType(Text)
-    .map((t: any) => String(t.props.children))
+    .map((t: TestNode) => String(t.props.children))
     .join(' ');
 
 beforeEach(async () => {

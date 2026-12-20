@@ -7,6 +7,7 @@ import {
   mergeQuizAttempts,
   mergeReviewItems,
   mergeSnapshots,
+  progressFingerprint,
   reviewRows,
 } from './progressSync';
 import type { QuizAttemptSnapshot, ReviewItemSnapshot } from './progressSync';
@@ -262,5 +263,16 @@ describe('mergeSnapshots', () => {
     const merged = mergeSnapshots(local, { completedLessonIds: [], activityDays: [] });
     expect(merged.quizAttempts).toHaveLength(1);
     expect(merged.reviewItems).toHaveLength(1);
+  });
+});
+
+describe('progressFingerprint', () => {
+  it('is order-insensitive and changes with progress', () => {
+    const a = { completedLessonIds: ['L2', 'L1'], activityDays: ['2026-12-02', '2026-12-01'] };
+    const b = { completedLessonIds: ['L1', 'L2'], activityDays: ['2026-12-01', '2026-12-02'] };
+    expect(progressFingerprint(a)).toBe(progressFingerprint(b));
+    expect(progressFingerprint({ ...b, completedLessonIds: ['L1'] })).not.toBe(
+      progressFingerprint(b),
+    );
   });
 });

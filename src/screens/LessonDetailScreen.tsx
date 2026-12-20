@@ -1,14 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import {
-  Image,
-  Pressable,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
-} from 'react-native';
+import { Image, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, Glass, Hero, CTA, Pill, ProgressBar, UI } from '../ui/kit2';
@@ -598,6 +589,7 @@ function LessonBody({
                       fontWeight: '800',
                       flexShrink: 0,
                       textAlign: 'right',
+                      writingDirection: 'rtl',
                     }}
                   >
                     {vital.value}

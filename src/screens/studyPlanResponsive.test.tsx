@@ -6,8 +6,9 @@
  */
 import React from 'react';
 import { Pressable, StyleSheet, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled type declarations.
+// @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import StudyPlanSchedule, { scheduleLayoutForWidth } from './StudyPlanSchedule';
 import StudyPlanWeek from './StudyPlanWeek';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
@@ -91,14 +92,14 @@ const plan: WeekPlan = {
 };
 
 function render(element: React.ReactElement) {
-  let renderer: any = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(element);
   });
-  return renderer;
+  return renderer as unknown as TestRendererHandle;
 }
 
-function allText(root: any): string {
+function allText(root: TestNode): string {
   const out: string[] = [];
   const walk = (node: unknown): void => {
     if (typeof node === 'string' || typeof node === 'number') out.push(String(node));
@@ -112,9 +113,9 @@ function allText(root: any): string {
   return out.join(' ');
 }
 
-function expectReadableFonts(root: any) {
+function expectReadableFonts(root: TestNode) {
   for (const n of root.findAllByType(Text)) {
-    const style = StyleSheet.flatten(n.props.style) ?? {};
+    const style = StyleSheet.flatten<Record<string, unknown>>(n.props.style) ?? {};
     if (typeof style.fontSize === 'number') {
       expect(style.fontSize).toBeGreaterThanOrEqual(13);
     }
@@ -163,10 +164,10 @@ describe('StudyPlanSchedule (responsive)', () => {
     // Arabic lines are right-aligned RTL, not clipped LTR.
     const arabic = r.root
       .findAllByType(Text)
-      .filter((n: any) => JSON.stringify(n.props.children).includes('أساسيات'));
+      .filter((n: TestNode) => JSON.stringify(n.props.children).includes('أساسيات'));
     expect(arabic.length).toBeGreaterThan(0);
     for (const n of arabic) {
-      const style = StyleSheet.flatten(n.props.style);
+      const style = StyleSheet.flatten<Record<string, unknown>>(n.props.style);
       expect(style.textAlign).toBe('right');
       expect(style.writingDirection).toBe('rtl');
       expect(n.props.numberOfLines).toBeUndefined();
@@ -174,18 +175,18 @@ describe('StudyPlanSchedule (responsive)', () => {
 
     // Day header and task rows are real pressables with the real callbacks.
     const pressables = r.root.findAllByType(Pressable);
-    const tue = pressables.find((n: any) =>
+    const tue = pressables.find((n: TestNode) =>
       String(n.props.accessibilityLabel ?? '').startsWith('Tue Dec 8'),
     );
     expect(tue).toBeTruthy();
-    TestRenderer.act(() => tue.props.onPress());
+    TestRenderer.act(() => tue!.props.onPress());
     expect(onSelectDate).toHaveBeenCalledWith('2026-12-08');
 
-    const taskRow = pressables.find((n: any) =>
+    const taskRow = pressables.find((n: TestNode) =>
       String(n.props.accessibilityLabel ?? '').includes('Completed, 25 minutes'),
     );
     expect(taskRow).toBeTruthy();
-    TestRenderer.act(() => taskRow.props.onPress());
+    TestRenderer.act(() => taskRow!.props.onPress());
     expect(onOpenTask).toHaveBeenCalledWith(expect.objectContaining({ id: 'done1' }));
     r.unmount();
   });
@@ -220,9 +221,9 @@ describe('StudyPlanWeek (responsive)', () => {
 
     const mon = r.root
       .findAllByType(Pressable)
-      .find((n: any) => String(n.props.accessibilityLabel ?? '').startsWith('Mon Dec 7'));
+      .find((n: TestNode) => String(n.props.accessibilityLabel ?? '').startsWith('Mon Dec 7'));
     expect(mon).toBeTruthy();
-    TestRenderer.act(() => mon.props.onPress());
+    TestRenderer.act(() => mon!.props.onPress());
     expect(onDay).toHaveBeenCalledWith('2026-12-07');
     r.unmount();
   });

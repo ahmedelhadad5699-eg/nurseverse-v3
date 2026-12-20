@@ -28,7 +28,7 @@ import {
 import { signOutEverywhere } from '../student/account';
 import { pickProfilePhoto } from '../ui/profilePhoto';
 
-const BADGE_ICON: Record<string, any> = {
+const BADGE_ICON: Record<string, React.ComponentProps<typeof Ionicons>['name']> = {
   'first-lesson': 'footsteps',
   'streak-7': 'flame',
   'quiz-90': 'trophy',
@@ -1113,8 +1113,6 @@ const styles = StyleSheet.create({
 // quiz average and badges earned, skills are real study metrics, and the
 // activity list is the real local activity (or an empty-state line).
 // ---------------------------------------------------------------------------
-import DesignCanvas, { Box, DText, Hit, InitialsText } from '../components/DesignCanvas';
-import DesignShell from '../components/DesignShell';
 
 const PHB = {
   width: 44,
@@ -1133,59 +1131,7 @@ const PSEC = {
   marginTop: SPACING.xl,
   marginBottom: SPACING.md,
 } as const;
-const K = 1.0554;
 const CYN = COLORS.cyan;
-const SHELL_18 = {
-  items: [152, 190, 229, 268, 307, 347, 388, 428, 468, 509, 550, 592, 632, 682].map((y, i) => ({
-    y: Math.round(y * K),
-    ...([
-      { tab: 'Home' },
-      { tab: 'Learn' },
-      { stack: 'Specialties' },
-      { tab: 'Quizzes' },
-      { stack: 'ClinicalCases' },
-      { stack: 'SimulationLab' },
-      { stack: 'Store' },
-      { stack: 'Forum' },
-      { stack: 'DoctorChannels' },
-      { stack: 'Community' },
-      { stack: 'Library' },
-      { stack: 'Messages' },
-      { stack: 'Notifications' },
-      { stack: 'Settings' },
-    ][i] as object),
-  })),
-  tabs: [
-    { x: 237, tab: 'Home', label: 'Home' },
-    { x: 345, tab: 'Learn', label: 'Learn' },
-    { x: 444, stack: 'Store', label: 'Store' },
-    { x: 539, stack: 'Forum', label: 'Forum' },
-    { x: 641, stack: 'Community', label: 'Community' },
-    { x: 737, tab: 'More', label: 'More' },
-  ],
-  sidebarW: 177,
-  itemH: 41,
-  badgeX: 152,
-  badgeYs: [Math.round(592 * K), Math.round(632 * K)],
-  badgeR: 13,
-  user: {
-    nameX: 70,
-    nameY: 905,
-    roleY: 921,
-    avatarX: 41,
-    avatarY: 910,
-    w: 100,
-    cardY: 886,
-    cardH: 57,
-    size: 11,
-  },
-  logoutY: 971,
-  tabY: 1504,
-  tabH: 90,
-  current: 'Settings',
-};
-const kx = (n: number) => n * K;
-
 export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   const { profile } = useProfileOptional();
   const progress = useProgressOptional();
@@ -1282,36 +1228,6 @@ export default function ProfileScreen({ navigation }: ProfileScreenProps) {
   const a = profile?.academic ?? {};
   const roleLabel = ROLES.find((r) => r.id === profile?.role)?.title ?? 'Local profile';
   const dash = (s?: string) => (s && s.trim() ? s : '—');
-  const info: [number, number, string, string][] = [
-    [237, 388, 'Full Name', name],
-    [237, 471, 'Phone', dash(profile?.phone)],
-    [237, 430, 'Email', dash(profile?.email)],
-    [237, 513, 'Date of Birth', dash(profile?.dateOfBirth)],
-    [522, 388, 'Gender', dash(profile?.gender)],
-    [522, 430, 'Nationality', dash(profile?.country)],
-    [522, 471, 'Current Level', `Level ${level} - ${levelName}`],
-    [522, 513, 'Enrollment Date', profile ? formatDate(profile.createdAtISO) : '—'],
-  ];
-  const tiles: [number, number, string, string][] = [
-    [244, 274, String(done), 'Lessons Done'],
-    [399, 274, String(earned), 'Badges Earned'],
-    [527, 274, scores.length ? `${avgQuiz}%` : '—', 'Avg Quiz Score'],
-    [670, 274, String(streak), 'Day Streak'],
-  ];
-  const skills: [number, number, string, number, string][] = [
-    [236, 824, 'Lessons Completed', pct(done, total), `${pct(done, total)}%`],
-    [
-      236,
-      870,
-      'Quizzes Passed',
-      pct(passed, Math.max(1, Object.keys(quizAttempts).length)),
-      `${passed}`,
-    ],
-    [236, 917, 'Overall Progress', overall, `${overall}%`],
-    [522, 824, 'Quiz Average', avgQuiz, scores.length ? `${avgQuiz}%` : '—'],
-    [522, 870, 'Flashcards Known', pct(known, cards), `${pct(known, cards)}%`],
-    [522, 917, 'Study Streak', pct(streak, 30), `${streak}d`],
-  ];
   const nav = navigation as { navigate: (n: string, p?: object) => void } | undefined;
   const xp = totalXp(quizAttempts, done);
   const skillRows: [string, number, string][] = [

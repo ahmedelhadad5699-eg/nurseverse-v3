@@ -8,8 +8,9 @@
  */
 import React from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import Button from './Button';
 import type { ButtonSize, ButtonVariant } from './Button';
 import Card from './Card';
@@ -17,18 +18,18 @@ import Chip from './Chip';
 import { COLORS, TOUCH, sharedStyles } from '../theme';
 
 function render(node: React.ReactElement) {
-  let renderer: { root: any; unmount: () => void } | null = null;
+  let renderer: TestRendererHandle | null = null;
   TestRenderer.act(() => {
     renderer = TestRenderer.create(node);
   });
-  return renderer as unknown as { root: any; unmount: () => void };
+  return renderer as unknown as TestRendererHandle;
 }
 const flat = (style: unknown) =>
   Object.assign({}, ...([] as unknown[]).concat(style as never).filter(Boolean));
-const pressableStyle = (root: any, pressed = false) =>
+const pressableStyle = (root: TestNode, pressed = false) =>
   flat(root.findByType(Pressable).props.style({ pressed }));
-const labelStyle = (root: any, label: string) =>
-  flat(root.findAllByType(Text).find((t: any) => t.props.children === label).props.style);
+const labelStyle = (root: TestNode, label: string) =>
+  flat(root.findAllByType(Text).find((t: TestNode) => t.props.children === label)!.props.style);
 
 /** WCAG relative-luminance contrast for #RRGGBB pairs. */
 function contrast(fg: string, bg: string): number {
@@ -107,7 +108,9 @@ describe('Button disabled / loading / selected', () => {
     expect(btn.props.disabled).toBe(true);
     expect(btn.props.accessibilityState).toMatchObject({ disabled: true, busy: true });
     expect(root.findAllByType(ActivityIndicator)).toHaveLength(1);
-    expect(root.findAllByType(Text).map((t: any) => t.props.children)).toContain('Downloading…');
+    expect(root.findAllByType(Text).map((t: TestNode) => t.props.children)).toContain(
+      'Downloading…',
+    );
     unmount();
   });
 
@@ -153,7 +156,7 @@ describe('Button focus ring + bilingual label', () => {
     const { root, unmount } = render(
       <Button variant="secondary" label="Sure" labelAr="متأكد" onPress={() => {}} />,
     );
-    const texts = root.findAllByType(Text).map((t: any) => t.props.children);
+    const texts = root.findAllByType(Text).map((t: TestNode) => t.props.children);
     expect(texts.indexOf('Sure')).toBeLessThan(texts.indexOf('متأكد'));
     expect(labelStyle(root, 'متأكد').writingDirection).toBe('rtl');
     expect(root.findByType(Pressable).props.accessibilityLabel).toBe('Sure / متأكد');

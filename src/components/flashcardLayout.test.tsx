@@ -6,8 +6,9 @@
  */
 import React from 'react';
 import { StyleSheet, Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import FlashcardView from './FlashcardView';
 import { flashcardLayout } from './flashcardLayout';
 import { COLORS, FONT_SCALE_CAP, FONT_SIZE, SPACING } from '../theme';
@@ -67,7 +68,7 @@ describe('flashcardLayout', () => {
 
 describe('FlashcardView large-text contract', () => {
   it('long answer wraps uncapped, hints capped, no shrink-to-fit', () => {
-    let renderer: { root: any; unmount: () => void } | null = null;
+    let renderer: TestRendererHandle | null = null;
     TestRenderer.act(() => {
       renderer = TestRenderer.create(
         <FlashcardView
@@ -78,20 +79,20 @@ describe('FlashcardView large-text contract', () => {
         />,
       );
     });
-    const root = (renderer as unknown as { root: any }).root;
+    const root = (renderer as unknown as { root: TestNode }).root;
     const texts = root.findAllByType(Text);
-    const main = texts.find((t: any) => String(t.props.children).includes('bicarbonate'));
-    const hint = texts.find((t: any) => String(t.props.children).includes('Question'));
+    const main = texts.find((t: TestNode) => String(t.props.children).includes('bicarbonate'));
+    const hint = texts.find((t: TestNode) => String(t.props.children).includes('Question'));
     expect(main).toBeTruthy();
     // Learning text: never capped, never shrunk, no fixed leading to clip.
-    expect(main.props.maxFontSizeMultiplier).toBeUndefined();
-    expect(main.props.adjustsFontSizeToFit).toBeUndefined();
-    expect(main.props.numberOfLines).toBeUndefined();
-    const mainStyle = StyleSheet.flatten(main.props.style);
+    expect(main!.props.maxFontSizeMultiplier).toBeUndefined();
+    expect(main!.props.adjustsFontSizeToFit).toBeUndefined();
+    expect(main!.props.numberOfLines).toBeUndefined();
+    const mainStyle = StyleSheet.flatten<Record<string, unknown>>(main!.props.style);
     expect(mainStyle.lineHeight).toBeUndefined();
     expect(mainStyle.flexShrink).toBe(1);
     // Chrome hint is capped so it cannot crowd out the card at 320dp.
-    expect(hint.props.maxFontSizeMultiplier).toBe(FONT_SCALE_CAP.chrome);
+    expect(hint!.props.maxFontSizeMultiplier).toBe(FONT_SCALE_CAP.chrome);
     (renderer as unknown as { unmount: () => void }).unmount();
   });
 });

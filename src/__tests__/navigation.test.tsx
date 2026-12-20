@@ -8,7 +8,7 @@
  * installed for this task, so the render uses react-test-renderer,
  * which ships as a transitive dependency of jest-expo (18.3.1).
  * It has no TypeScript declarations installed (@types/react-test-renderer
- * is not a devDependency), so the import is intentionally @ts-ignored.
+ * is not a devDependency), so the import is intentionally suppressed with ts-expect-error.
  */
 
 // AsyncStorage mock FIRST: The navigator (via ProgressContext) uses
@@ -23,8 +23,7 @@ jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
 import { Text } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations;
-// it is present at runtime via jest-expo. See the header comment.
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations; present at runtime via jest-expo (see header).
 import TestRenderer from 'react-test-renderer';
 import AppNavigator from '../navigation/AppNavigator';
 import MoreScreen from '../screens/MoreScreen';

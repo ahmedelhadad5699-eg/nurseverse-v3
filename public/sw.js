@@ -72,7 +72,9 @@
 // build-version.json network-only for the page-side version check.
 // v100 (2026-12-20): sign-in resilience (30s deadline + one network retry
 // after owner screenshot 'Could not reach the server' on slow mobile data).
-const SHELL_CACHE = 'nurseverse-v3-shell-v100';
+// v101 (2026-12-20): narration index empty/failed result no longer cached
+// for the session, so verified audio appears when it returns.
+const SHELL_CACHE = 'nurseverse-v3-shell-v101';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -249,7 +251,7 @@ function stampedCopy(res) {
       statusText: res.statusText,
       headers,
     });
-  } catch (e) {
+  } catch {
     return res.clone();
   }
 }

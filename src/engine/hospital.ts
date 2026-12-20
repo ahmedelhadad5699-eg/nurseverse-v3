@@ -194,8 +194,6 @@ export function finishShift(
   });
 
   const seen = perPatient.filter((item) => item.seen);
-  const acuityOf = (patientId: string) =>
-    def.patients.find((item) => item.id === patientId)?.acuity ?? 4;
   const highAcuity = def.patients
     .filter((patient) => patient.acuity === 1)
     .map((patient) => patient.id);

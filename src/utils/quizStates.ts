@@ -17,8 +17,6 @@
  *   (Level 4 and Level 5 only — no other levels exist in the data).
  */
 
-import type { QuizSet } from '../data/types';
-
 /**
  * Structural view of a quiz set: state math needs the identity and the
  * category, never the questions themselves (the index ships without them).

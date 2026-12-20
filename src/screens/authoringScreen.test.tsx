@@ -11,9 +11,10 @@ import mockAsyncStorage from '@react-native-async-storage/async-storage/jest/asy
 jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
 import React from 'react';
-import { Text, TextInput } from 'react-native';
-// @ts-ignore — react-test-renderer has no bundled/installed type declarations.
+import { Text } from 'react-native';
+// @ts-expect-error — react-test-renderer has no bundled/installed type declarations.
 import TestRenderer from 'react-test-renderer';
+import type { TestNode, TestRendererHandle } from '../test-utils/testTypes';
 import AuthoringScreen from './AuthoringScreen';
 import * as remote from '../reviews/remote';
 
@@ -25,10 +26,10 @@ jest.mock('../reviews/remote', () => ({
   postDecision: jest.fn(),
 }));
 
-const texts = (tree: any): string[] =>
+const texts = (tree: { root: TestNode }): string[] =>
   tree.root
     .findAllByType(Text)
-    .map((node: any) =>
+    .map((node: TestNode) =>
       Array.isArray(node.props.children)
         ? node.props.children.join('')
         : String(node.props.children ?? ''),
@@ -42,7 +43,7 @@ describe('authoring screen', () => {
   });
 
   it('shows the validation errors on the seeded content', async () => {
-    let tree: any;
+    let tree!: TestRendererHandle;
     await TestRenderer.act(async () => {
       tree = TestRenderer.create(<AuthoringScreen />);
     });
@@ -52,30 +53,30 @@ describe('authoring screen', () => {
   });
 
   it('refuses to move a stage without a reviewer session', async () => {
-    let tree: any;
+    let tree!: TestRendererHandle;
     await TestRenderer.act(async () => {
       tree = TestRenderer.create(<AuthoringScreen />);
     });
     const moveButton = tree.root
       .findAllByType(require('react-native').Pressable)
-      .find((node: any) => texts({ root: node }).some((t) => /Move to/.test(t)));
+      .find((node: TestNode) => texts({ root: node }).some((t) => /Move to/.test(t)));
     await TestRenderer.act(async () => {
-      moveButton.props.onPress();
+      moveButton!.props.onPress();
     });
     expect(texts(tree).join('\n')).toMatch(/Sign in as a reviewer first/);
     expect(remote.postDecision).not.toHaveBeenCalled();
   });
 
   it('will not publish seeded content that fails validation', async () => {
-    let tree: any;
+    let tree!: TestRendererHandle;
     await TestRenderer.act(async () => {
       tree = TestRenderer.create(<AuthoringScreen />);
     });
     const publishButton = tree.root
       .findAllByType(require('react-native').Pressable)
-      .find((node: any) => texts({ root: node }).some((t) => /Publish/.test(t)));
+      .find((node: TestNode) => texts({ root: node }).some((t) => /Publish/.test(t)));
     await TestRenderer.act(async () => {
-      publishButton.props.onPress();
+      publishButton!.props.onPress();
     });
     const all = texts(tree).join('\n');
     expect(all).toMatch(/Cannot publish from Draft|Cannot publish:/);
@@ -83,15 +84,15 @@ describe('authoring screen', () => {
   });
 
   it('offers a preview with the review banner for unapproved content', async () => {
-    let tree: any;
+    let tree!: TestRendererHandle;
     await TestRenderer.act(async () => {
       tree = TestRenderer.create(<AuthoringScreen />);
     });
     const previewButton = tree.root
       .findAllByType(require('react-native').Pressable)
-      .find((node: any) => texts({ root: node }).some((t) => /Preview as a learner/.test(t)));
+      .find((node: TestNode) => texts({ root: node }).some((t) => /Preview as a learner/.test(t)));
     await TestRenderer.act(async () => {
-      previewButton.props.onPress();
+      previewButton!.props.onPress();
     });
     expect(texts(tree).join('\n')).toMatch(
       /REVIEW REQUIRED — this is a preview of unapproved content/,
@@ -117,7 +118,7 @@ describe('authoring screen', () => {
         decided_at: '2026-12-05T09:00:00Z',
       },
     ]);
-    let tree: any;
+    let tree!: TestRendererHandle;
     await TestRenderer.act(async () => {
       tree = TestRenderer.create(<AuthoringScreen />);
     });

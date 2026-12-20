@@ -440,7 +440,34 @@ export function mergeSnapshots(
  * newer rows the account already has. The merged view is pushed so the
  * account also receives whatever this device learned.
  */
+/** Stable fingerprint so an unchanged snapshot costs zero network calls. */
+export function progressFingerprint(snapshot: ProgressSnapshot): string {
+  return JSON.stringify({
+    lessons: [...snapshot.completedLessonIds].sort(),
+    days: [...snapshot.activityDays].sort(),
+    attempts: [...(snapshot.quizAttempts ?? [])].sort((a, b) =>
+      `${a.setId}:${a.dateISO}`.localeCompare(`${b.setId}:${b.dateISO}`),
+    ),
+    reviews: [...(snapshot.reviewItems ?? [])].sort((a, b) =>
+      a.questionId.localeCompare(b.questionId),
+    ),
+  });
+}
+
+let lastSync: { key: string; merged: ProgressSnapshot } | null = null;
+
+/** Test seam: forget the last-sync fingerprint. */
+export function resetProgressSyncCache(): void {
+  lastSync = null;
+}
+
 export async function syncProgress(snapshot: ProgressSnapshot): Promise<ProgressSnapshot | null> {
+  // Free-tier capacity (owner, 2026-12-20): progress is local-first, so
+  // re-syncing an identical snapshot must not burn Supabase requests.
+  // The cache key includes the account, so switching users still syncs.
+  const userId = await currentUserId();
+  const key = userId ? `${userId}:${progressFingerprint(snapshot)}` : null;
+  if (key && lastSync?.key === key) return lastSync.merged;
   const remote = await pullProgress();
   if (!remote) {
     await pushProgress(snapshot);
@@ -448,5 +475,10 @@ export async function syncProgress(snapshot: ProgressSnapshot): Promise<Progress
   }
   const merged = mergeSnapshots(snapshot, remote);
   await pushProgress(merged);
+  if (userId) {
+    // Cache under both the incoming and merged fingerprints: applying
+    // the merged view locally re-triggers sync with the merged shape.
+    lastSync = { key: `${userId}:${progressFingerprint(merged)}`, merged };
+  }
   return merged;
 }
