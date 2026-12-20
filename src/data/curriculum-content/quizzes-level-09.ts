@@ -21,14 +21,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Escherichia coli",
           "Helicobacter pylori",
-          "Candida",
-          "Salmonella"
+          "Candida albicans yeast",
+          "Salmonella enterica"
         ],
         optionsAr: [
           "الإشريكية القولونية",
           "الملوية البوابية",
-          "المبيضات",
-          "السالمونيلا"
+          "خميرة المبيضات البيضاء",
+          "سالمونيلا معوية المصدر"
         ],
         correctIndex: 1,
         explanation: "H. pylori damages the mucosal barrier and is treated with eradication therapy.",
@@ -39,16 +39,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The medicine class commonly prescribed to reduce acid is:",
         questionAr: "الصنف الدوائي الشائع لخفض الحمض هو:",
         options: [
-          "Diuretic",
-          "Beta blocker",
+          "Oral diuretic agent",
+          "Oral beta blocker",
           "Proton pump inhibitor",
-          "Statin"
+          "HMG-CoA statin drug"
         ],
         optionsAr: [
-          "مدر للبول",
-          "حاصر بيتا",
+          "عوامل مدرة للبول فموية",
+          "حاصرات بيتا الفموية",
           "مثبط مضخة البروتون",
-          "ستاتين"
+          "أدوية الستاتين القلبية"
         ],
         correctIndex: 2,
         explanation: "PPIs suppress acid secretion and allow ulcer healing.",
@@ -59,15 +59,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Upper GI bleeding is suggested by a stool that is:",
         questionAr: "النزف الهضمي العلوي يوحي به براز:",
         options: [
-          "Green stool",
+          "Green colored stool",
           "Pale stool only",
-          "Hard stool",
+          "Hard formed stool",
           "Black tarry stool"
         ],
         optionsAr: [
-          "براز أخضر",
+          "براز بلون أخضر ظاهري",
           "براز شاحب فقط",
-          "براز صلب",
+          "براز صلب متكتل القوام",
           "براز أسود لزج"
         ],
         correctIndex: 3,
@@ -81,14 +81,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Smoking and NSAIDs",
           "Regular meals",
-          "Taking PPI",
-          "Resting"
+          "Taking oral PPI medication",
+          "Resting quietly"
         ],
         optionsAr: [
           "التدخين ومضادات الالتهاب اللاستيرويدية",
           "الوجبات المنتظمة",
-          "تناول مثبطات مضخة البروتون",
-          "الراحة"
+          "تناول أدوية مثبطات مضخة البروتون الفموية",
+          "الراحة بهدوء تام"
         ],
         correctIndex: 0,
         explanation: "Smoking and NSAIDs impair mucosal healing and increase ulcer risk, so they must be avoided.",
@@ -101,13 +101,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Constipation",
           "Perforation",
-          "Gas",
+          "Intestinal gas",
           "Gastritis"
         ],
         optionsAr: [
           "الإمساك",
           "الانثقاب",
-          "الغازات",
+          "غازات الأمعاء",
           "التهاب المعدة"
         ],
         correctIndex: 1,
@@ -119,16 +119,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why should PPIs be stopped before H. pylori breath testing?",
         questionAr: "لماذا تُوقف المثبطات قبل اختبار النفس؟",
         options: [
-          "They cause diarrhoea",
-          "They cause fever",
+          "They cause frequent diarrhoea",
+          "They cause sudden body fever",
           "They can cause false negative results",
-          "They stain breath"
+          "They visibly stain breath odor"
         ],
         optionsAr: [
-          "تسبب إسهالاً",
-          "تسبب حمى",
+          "إنها تسبب حدوث الإسهال المتكرر",
+          "إنها تسبب حدوث الحمى الجسمية المفاجئة",
           "يمكن أن تسبب نتائج سلبية كاذبة",
-          "تصبغ التنفس"
+          "إنها تصبغ رائحة التنفس بشكل واضح"
         ],
         correctIndex: 2,
         explanation: "PPIs reduce bacterial load and may hide infection.",
@@ -140,14 +140,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ألم قرحة الاثني عشر عادة:",
         options: [
           "Worsens immediately with food",
-          "Occurs only on waking",
-          "Has no pattern",
+          "Occurs only upon waking up",
+          "Has no consistent pattern",
           "Occurs at night and eases with food"
         ],
         optionsAr: [
           "يسوء فوراً مع الطعام",
-          "يحدث عند الاستيقاظ فقط",
-          "ليس له نمط محدد",
+          "يحدث عند الاستيقاظ من النوم فقط",
+          "ليس له أي نمط زمني محدد وثابت",
           "يحدث ليلاً ويخف مع الطعام"
         ],
         correctIndex: 3,
@@ -160,15 +160,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "قيء طعام غير مهضوم بعد ساعات من الأكل يوحي بـ:",
         options: [
           "Gastric outlet obstruction",
-          "Appendicitis",
-          "Hepatitis",
-          "Cystitis"
+          "Appendiceal inflammation",
+          "Viral hepatitis",
+          "Bladder inflammation"
         ],
         optionsAr: [
           "انسداد مخرج المعدة",
           "التهاب الزائدة الدودية",
-          "التهاب الكبد",
-          "التهاب المثانة"
+          "التهاب الكبد الفيروسي",
+          "التهاب المثانة البولية"
         ],
         correctIndex: 0,
         explanation: "Scarring around the pylorus blocks gastric emptying.",
@@ -179,16 +179,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Correct teaching about antacids is:",
         questionAr: "التعليم الصحيح عن مضادات الحموضة هو:",
         options: [
-          "Take them with all medicines",
+          "Take them with all oral medicines",
           "Separate them from other medicines",
           "Take them only with antibiotics",
-          "Avoid always"
+          "Avoid taking them always daily"
         ],
         optionsAr: [
-          "تناولها مع جميع الأدوية",
+          "تناولها مع جميع الأدوية الفموية المختلفة",
           "الفصل بينها وبين الأدوية الأخرى",
           "تناولها مع المضادات الحيوية فقط",
-          "تجنبها دائماً"
+          "تجنب تناولها بشكل دائري ويومي دائماً"
         ],
         correctIndex: 1,
         explanation: "They can bind or reduce absorption of other drugs.",
@@ -199,16 +199,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on ibuprofen for arthritis has epigastric pain and dizziness with black stools. The nurse should:",
         questionAr: "مريض على إيبوبروفين لالتهاب المفاصل لديه ألم شرسوفي ودوار وبراز أسود. على الممرضة:",
         options: [
-          "Give more ibuprofen",
-          "Give antacid and wait",
+          "Give more ibuprofen tablets to settle the epigastric pain quickly",
+          "Give liquid antacid and wait",
           "Assess vital signs and report possible bleeding urgently",
-          "Encourage fluids only"
+          "Encourage oral fluid intake only"
         ],
         optionsAr: [
-          "إعطاء المزيد من الإيبوبروفين",
-          "إعطاء مضاد للحموضة والانتظار",
+          "إعطاء المزيد من أقراص الإيبوبروفين لتسكين ألم الشرسوف بسرعة وفعالية",
+          "إعطاء مضاد حموضة سائل والانتظار قليلاً",
           "تقييم العلامات الحيوية والإبلاغ عن احتمال حدوث نزف بشكل عاجل",
-          "تشجيع السوائل فقط"
+          "تشجيع تناول السوائل الفموية فقط حالياً"
         ],
         correctIndex: 2,
         explanation: "Melaena with dizziness suggests significant bleeding and hypovolaemia.",
@@ -219,15 +219,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient completing triple therapy has black tarry stool when taking bismuth. What is most appropriate?",
         questionAr: "مريض يكمل علاجاً ثلاثياً لديه براز أسود وهو يتناول بزموت. ما الأنسب؟",
         options: [
-          "Ignore",
-          "Double the dose",
-          "Stop all fluids",
+          "Ignore the dark stool finding",
+          "Double the oral tablet dose",
+          "Stop all oral fluid intake now",
           "Assess whether it is bismuth effect or bleeding"
         ],
         optionsAr: [
-          "تجاهل الأمر",
-          "مضاعفة الجرعة",
-          "إيقاف جميع السوائل",
+          "تجاهل علامة البراز الداكن تماماً",
+          "مضاعفة جرعة الأقراص الفموية",
+          "إيقاف تناول جميع السوائل الفموية حالاً",
           "تقييم ما إذا كان ذلك تأثير البزموت أم نزفاً"
         ],
         correctIndex: 3,
@@ -240,15 +240,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة تعني ضرورة مراجعة التئام قرحة معدية؟",
         options: [
           "Persistent weight loss and vomiting",
-          "Reduced pain",
-          "Improved appetite",
-          "Regular meals"
+          "Reduced epigastric pain symptoms",
+          "Improved daily food appetite",
+          "Regular daily meal schedules"
         ],
         optionsAr: [
           "فقدان الوزن المستمر والقيء",
-          "انخفاض الألم",
-          "تحسن الشهية",
-          "انتظام الوجبات"
+          "انخفاض أعراض الألم الشرسوفي الموضعي",
+          "تحسن الشهية اليومية لتناول الطعام",
+          "انتظام مواعيد وجبات الطعام اليومية"
         ],
         correctIndex: 0,
         explanation: "These may indicate malignancy or obstruction.",
@@ -270,16 +270,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The first priority in a patient vomiting blood is:",
         questionAr: "الأولوية الأولى عند مريض يتقيأ دماً:",
         options: [
-          "Diet history",
-          "Discharge plan",
+          "A detailed diet history covering the previous week of meals",
+          "Hospital discharge care plan",
           "Airway, breathing and circulation",
-          "Weight"
+          "Total body weight measurement"
         ],
         optionsAr: [
-          "تاريخ النظام الغذائي",
-          "خطة الخروج",
+          "تاريخ غذائي مفصل يغطي وجبات الأسبوع السابق بالكامل بدقة",
+          "خطة رعاية خروج المريض من المستشفى",
           "مجرى الهواء والتنفس والدورة الدموية",
-          "الوزن"
+          "قياس الوزن الكلي لجسم المريض"
         ],
         correctIndex: 2,
         explanation: "Life-threatening problems are managed in ABC order.",
@@ -290,15 +290,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Coffee-ground vomit indicates:",
         questionAr: "القيء الشبيه بالقهوة يدل على:",
         options: [
-          "Bile only",
-          "Food",
-          "Water",
+          "Hepatic bile secretion only",
+          "Undigested food particles",
+          "Plain oral tap water intake",
           "Blood partly digested by acid"
         ],
         optionsAr: [
-          "عصارة صفراوية فقط",
-          "طعام",
-          "ماء",
+          "إفراز عصارة الكبد الصفراوية فقط",
+          "جزيئات الطعام غير المهضومة تماماً",
+          "تناول ماء الصنبور العادي عن الفم",
           "دم مهضوم جزئياً بواسطة الحمض"
         ],
         correctIndex: 3,
@@ -311,15 +311,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "النزف الهضمي الكبير يتطلب:",
         options: [
           "Two large-bore IV cannulae",
-          "One small cannula",
-          "Oral fluids",
-          "Nasogastric feeding"
+          "One small peripheral cannula",
+          "Clear oral hydration fluids",
+          "Enteral nasogastric tube feeding"
         ],
         optionsAr: [
           "قسطرتان وريديتان كبيرتا الحجم",
-          "قسطرة صغيرة واحدة",
-          "سوائل عن طريق الفم",
-          "التغذية عن طريق الأنبوب الأنف المعدي"
+          "قسطرة وريدية طرفية صغيرة واحدة",
+          "سوائل ترطيب واضحة عن طريق الفم",
+          "التغذية عبر الأنبوب الأنفي المعدي"
         ],
         correctIndex: 0,
         explanation: "Rapid fluid and blood replacement needs large cannulae.",
@@ -330,16 +330,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The patient with active bleeding should be:",
         questionAr: "المريض النازف بنشاط يجب أن يكون:",
         options: [
-          "Eating normally",
+          "Regular food diet intake",
           "Nil by mouth",
-          "Given tea",
-          "Walking"
+          "Warm oral tea beverage",
+          "Active physical walking"
         ],
         optionsAr: [
-          "تناول الطعام بشكل طبيعي",
+          "تناول النظام الغذائي المعتاد",
           "الصيام التام عن الطعام والشراب",
-          "إعطاء الشاي",
-          "المشي"
+          "مشروب الشاي الدافئ بالفم",
+          "المشي البدني النشط للمريض"
         ],
         correctIndex: 1,
         explanation: "Patients with active bleeding need to be nil by mouth because urgent endoscopy or surgery may occur.",
@@ -350,16 +350,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Variceal bleeding is treated with:",
         questionAr: "نزف الدوالي يُعالج بـ:",
         options: [
-          "Furosemide",
-          "Digoxin",
+          "Intravenous furosemide diuretic",
+          "Oral digoxin medication pill",
           "Terlipressin",
-          "Warfarin"
+          "Oral warfarin anticoagulant drug"
         ],
         optionsAr: [
-          "فورسيميد",
-          "ديجوكسين",
+          "مدر بول فوريسميد الوريدي",
+          "حبوب دواء ديجوكسين الفموية",
           "تيرليبريسين",
-          "وارفارين"
+          "دواء وارفارين مضاد التخثر الفموي"
         ],
         correctIndex: 2,
         explanation: "It reduces portal pressure through splanchnic vasoconstriction.",
@@ -370,15 +370,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Rebleeding is suggested by a trend of:",
         questionAr: "إعادة النزف يوحي به اتجاه:",
         options: [
-          "Falling pulse",
-          "Rising BP",
-          "Stable",
+          "Progressively falling pulse rate",
+          "Progressively rising blood pressure",
+          "Completely stable vital signs",
           "Rising pulse and falling blood pressure"
         ],
         optionsAr: [
-          "انخفاض النبض",
-          "ارتفاع ضغط الدم",
-          "مستقر",
+          "معدل نبض متراجع تدريجياً للمريض",
+          "ضغط دم مرتفع تدريجياً للمريض",
+          "العلامات الحيوية المستقرة تماماً",
           "ارتفاع النبض وانخفاض ضغط الدم"
         ],
         correctIndex: 3,
@@ -391,15 +391,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تُعطى المضادات الوقائية في نزف الدوالي؟",
         options: [
           "Reduce infection and mortality in cirrhosis",
-          "Reduce pain",
-          "Lower fever",
-          "Increase appetite"
+          "Reduce localized pain intensity",
+          "Lower elevated body temperature",
+          "Increase daily patient food appetite"
         ],
         optionsAr: [
           "تقليل العدوى والوفيات في تليف الكبد",
-          "تقليل الألم",
-          "خفض الحمى",
-          "زيادة الشهية"
+          "تقليل شدة الألم الموضعي",
+          "خفض درجة حرارة الجسم المرتفعة",
+          "زيادة شهية طعام المريض اليومية"
         ],
         correctIndex: 0,
         explanation: "Cirrhotic patients with bleeding are prone to bacterial infection.",
@@ -410,16 +410,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Restrictive transfusion usually targets haemoglobin about:",
         questionAr: "النقل التقييدي يستهدف عادة هيموغلوبين نحو:",
         options: [
-          "30 g/L",
+          "Targeting 30 g/L value",
           "70 to 80 g/L",
-          "140 g/L",
-          "160 g/L"
+          "Targeting 140 g/L value",
+          "Targeting 160 g/L value"
         ],
         optionsAr: [
-          "30 غرام/لتر",
+          "استهداف قيمة 30 غرام/لتر",
           "70 إلى 80 غرام/لتر",
-          "140 غرام/لتر",
-          "160 غرام/لتر"
+          "استهداف قيمة 140 غرام/لتر",
+          "استهداف قيمة 160 غرام/لتر"
         ],
         correctIndex: 1,
         explanation: "Over-transfusion can raise portal pressure and rebleeding.",
@@ -430,16 +430,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A drowsy vomiting bleeding patient needs:",
         questionAr: "مريض نازف نعسان ويتقيأ يحتاج:",
         options: [
-          "Oral water",
-          "Lying flat on back",
+          "Clear water by oral route",
+          "Lying flat on the back",
           "Airway protection and positioning",
-          "Sedation"
+          "Sedation to stop the vomiting and keep the patient still"
         ],
         optionsAr: [
-          "ماء عن طريق الفم",
-          "الاستلقاء بشكل مسطح على الظهر",
+          "ماء صافٍ عن طريق الفم",
+          "الاستلقاء بوضع مسطح على الظهر",
           "حماية مجرى الهواء وتعديل وضعية المريض",
-          "التخدير"
+          "التهدئة لإيقاف القيء وإبقاء المريض ساكناً دون أي حركة"
         ],
         correctIndex: 2,
         explanation: "Aspiration risk is high with vomiting and reduced consciousness.",
@@ -450,15 +450,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on warfarin has haematemesis and INR 6. The team should:",
         questionAr: "مريض على وارفارين لديه قيء دم وINR 6. على الفريق:",
         options: [
-          "Continue warfarin",
-          "Give aspirin",
-          "Wait",
+          "Continue daily oral warfarin therapy",
+          "Administer oral aspirin medication dose",
+          "Wait for spontaneous recovery",
           "Reverse anticoagulation as prescribed and resuscitate"
         ],
         optionsAr: [
-          "متابعة الوارفارين",
-          "إعطاء الأسبرين",
-          "الانتظار",
+          "متابعة العلاج اليومي بالوارفارين بالفم",
+          "إعطاء جرعة دواء الأسبرين الفموية",
+          "انتظار حدوث التعافي التلقائي",
           "عكس تأثير مضادات التخثر كما هو موصوف والإنعاش"
         ],
         correctIndex: 3,
@@ -471,15 +471,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "بعد تنظير قرحة تقيأ المريض دماً طازجاً ونبضه 120. على الممرضة:",
         options: [
           "Call urgently, restart resuscitation and prepare for repeat intervention",
-          "Give oral fluids",
-          "Observe quietly",
-          "Discharge"
+          "Provide oral fluids for rehydration",
+          "Observe quietly without any intervention",
+          "Prepare rapid discharge documentation papers"
         ],
         optionsAr: [
           "الاستدعاء بشكل عاجل، وإعادة بدء الإنعاش، والاستعداد لتكرار التدخل",
-          "إعطاء السوائل عن طريق الفم",
-          "المراقبة بهدوء",
-          "الخروج"
+          "توفير السوائل الفموية لإعادة الترطيب",
+          "المراقبة بهدوء دون أي تدخل علاجى",
+          "تحضير أوراق مستندات الخروج السريع"
         ],
         correctIndex: 0,
         explanation: "This is rebleeding and needs immediate action.",
@@ -490,16 +490,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which patient has the highest risk of death from GI bleeding?",
         questionAr: "أي مريض أعلى خطر وفاة من النزف الهضمي؟",
         options: [
-          "Young healthy",
+          "Young healthy person without illness",
           "Elderly with cirrhosis and shock",
-          "Stable mild",
-          "Hungry patient"
+          "Stable mild clinical condition patient",
+          "Hungry patient waiting for meal"
         ],
         optionsAr: [
-          "الشاب السليم",
+          "شخص شاب سليم بلا أي مرض",
           "المسن الذي يعاني من تليف الكبد وصدمة",
-          "الحالة المستقرة البسيطة",
-          "المريض الجائع"
+          "مريض ذو حالة سريرية مستقرة وبسيطة",
+          "مريض جائع ينتظر وجبة الطعام"
         ],
         correctIndex: 1,
         explanation: "Comorbidity and haemodynamic instability worsen outcomes.",
@@ -521,15 +521,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Bright red blood per rectum usually suggests:",
         questionAr: "الدم الأحمر الفاتح من المستقيم يوحي عادة بـ:",
         options: [
-          "Gastric ulcer only",
-          "Oesophagitis",
-          "Hepatitis",
+          "Gastric ulcer condition",
+          "Oesophageal inflammation",
+          "Hepatocellular disorder",
           "Lower GI source"
         ],
         optionsAr: [
-          "قرحة معدية فقط",
-          "التهاب المريء",
-          "التهاب الكبد",
+          "حالة قرحة المعدة",
+          "التهاب المريء الحاد",
+          "اضطراب خلايا الكبد",
           "مصدر في الجهاز الهضمي السفلي"
         ],
         correctIndex: 3,
@@ -542,15 +542,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "سبب شائع لنزف سفلي غير مؤلم عند المسنين:",
         options: [
           "Diverticular disease",
-          "Appendicitis",
-          "Hepatitis",
-          "Pneumonia"
+          "Appendiceal inflammation",
+          "Hepatic tissue disease",
+          "Pulmonary infection"
         ],
         optionsAr: [
           "مرض الرتج",
-          "التهاب الزائدة الدودية",
-          "التهاب الكبد",
-          "التهاب رئوي"
+          "التهاب الزائدة",
+          "مرض النسيج الكبدي",
+          "العدوى الرئوية"
         ],
         correctIndex: 0,
         explanation: "Diverticular vessels in older adults can erode and bleed heavily without causing abdominal pain.",
@@ -561,16 +561,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Dietary advice that helps haemorrhoids is:",
         questionAr: "النصيحة الغذائية المفيدة للبواسير هي:",
         options: [
-          "Low fibre",
+          "Low dietary fibre intake",
           "High fibre and fluids",
-          "Dehydration",
-          "Constipation"
+          "Fluid deficit",
+          "Intestinal constipation"
         ],
         optionsAr: [
-          "ألياف منخفضة",
+          "تناول الألياف المنخفض",
           "ألياف وسوائل عالية",
-          "الجفاف",
-          "الإمساك"
+          "نقص السوائل",
+          "الإمساك المعوي المزمن"
         ],
         correctIndex: 1,
         explanation: "High fibre and adequate fluids soften stool and prevent straining, which helps manage haemorrhoids.",
@@ -581,16 +581,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In significant bleeding, the essential first assessment is:",
         questionAr: "في النزف الكبير، التقييم الأول الضروري هو:",
         options: [
-          "Height",
-          "Hair colour",
+          "Patient body height measurement",
+          "Scalp head hair colour assessment",
           "Pulse and blood pressure",
-          "Diet"
+          "Daily food nutritional diet intake"
         ],
         optionsAr: [
-          "الطول",
-          "لون الشعر",
+          "قياس طول جسم المريض",
+          "تقييم لون شعر رأس المريض",
           "النبض وضغط الدم",
-          "النظام الغذائي"
+          "تناول النظام الغذائي اليومي"
         ],
         correctIndex: 2,
         explanation: "Pulse and blood pressure assessments quickly reveal hemodynamic stability and determine bleeding severity.",
@@ -602,13 +602,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الفحص الذي يرى القولون مباشرة هو:",
         options: [
           "Chest X-ray",
-          "ECG",
+          "Standard resting electrocardiogram test",
           "Spirometry",
           "Colonoscopy"
         ],
         optionsAr: [
           "تصوير الصدر بالأشعة السينية",
-          "تخطيط كهربية القلب",
+          "فحص تخطيط القلب الكهربائي",
           "قياس التنفس",
           "تنظير القولون"
         ],
@@ -622,15 +622,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "نزف مستقيمي طازج غزير مع هبوط ضغط قد يأتي من:",
         options: [
           "A brisk upper GI source",
-          "Haemorrhoids only",
-          "Fissure",
-          "Skin tag"
+          "Internal haemorrhoids condition only",
+          "Anal fissure mucosal tear lesion",
+          "Cutaneous benign skin tag growth"
         ],
         optionsAr: [
           "مصدر نشط في الجهاز الهضمي العلوي",
-          "البواسير فقط",
-          "الشق الشرجي",
-          "زوائد جلدية"
+          "حالة البواسير الداخلية فقط",
+          "تمزق الغشاء المخاطي للشق الشرجي",
+          "نمو الزوائد الجلدية الحميدة"
         ],
         correctIndex: 0,
         explanation: "Rapid transit can make upper bleeding look red.",
@@ -641,16 +641,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In lower GI bleeding, the medicine to review is:",
         questionAr: "في النزف الهضمي السفلي، الدواء الذي يُراجع هو:",
         options: [
-          "Vitamin",
+          "Essential dietary vitamin",
           "Anticoagulant",
-          "Antacid",
-          "Laxative only"
+          "Stomach antacid medicine",
+          "Oral bowel laxative drug only"
         ],
         optionsAr: [
-          "فيتامين",
+          "فيتامين غذائي أساسي",
           "مضاد التخثر",
-          "مضاد الحموضة",
-          "ملين فقط"
+          "دواء مضاد حموضة المعدة",
+          "دواء ملين الأمعاء الفموي فقط"
         ],
         correctIndex: 1,
         explanation: "Anticoagulants exacerbate bleeding risk and must be reviewed immediately when lower GI bleeding occurs.",
@@ -661,16 +661,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The nurse prepares a patient for colonoscopy by:",
         questionAr: "تجهز الممرضة المريض للتنظير بـ:",
         options: [
-          "Eating a big meal",
-          "Taking iron only",
+          "Eating a large heavy meal",
+          "Taking iron supplement pills only",
           "Bowel preparation and fluids",
-          "No instructions"
+          "No preprocedure nursing instructions"
         ],
         optionsAr: [
-          "تناول وجبة كبيرة",
-          "تناول الحديد فقط",
+          "تناول وجبة طعام كبيرة وثقيلة",
+          "تناول حبوب مكملات الحديد فقط",
           "تحضير الأمعاء والسوائل",
-          "لا توجد تعليمات"
+          "عدم وجود تعليمات تمريضية مسبقة"
         ],
         correctIndex: 2,
         explanation: "Bowel preparation and clear fluids ensure a clean colon for optimal visualization during colonoscopy.",
@@ -681,15 +681,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A red flag for colorectal cancer is:",
         questionAr: "من علامات الإنذار لسرطان القولون والمستقيم:",
         options: [
-          "Mild cough",
-          "Headache",
-          "Rash",
+          "Mild upper respiratory tract cough symptom",
+          "Primary tension headache pain presentation",
+          "Non-specific cutaneous skin rash lesion",
           "Change in bowel habit with weight loss"
         ],
         optionsAr: [
-          "سعال خفيف",
-          "صداع",
-          "طفح جلدي",
+          "عراض سععال الجهاز التنفسي الخفيف",
+          "مظلم ألم صداع الرأس التوتري الأساسي",
+          "آفة طفح الجلد الجلدي غير المعينة",
           "تغير في عادات الأمعاء مع فقدان الوزن"
         ],
         correctIndex: 3,
@@ -702,15 +702,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض نزف شرجي دائخ عند الوقوف ونبضه 110. على الممرضة:",
         options: [
           "Lie him down, check vitals and escalate",
-          "Encourage walking",
-          "Give laxative",
-          "Wait"
+          "Encourage him to walk around the ward to improve circulation",
+          "Administer a prescribed oral laxative",
+          "Wait for the physician to arrive later"
         ],
         optionsAr: [
           "إرقاده، وفحص العلامات الحيوية، وتصعيد الرعاية",
-          "تشجيع المشي",
-          "إعطاء ملين",
-          "الانتظار"
+          "تشجيعه على المشي حول الجناح لتحسين الدورة الدموية في الجسم",
+          "إعطاء ملين فموي موصوف للمريض",
+          "الانتظار حتى وصول الطبيب لاحقاً"
         ],
         correctIndex: 0,
         explanation: "Dizziness and tachycardia on standing suggest significant volume loss; lie down and escalate care.",
@@ -721,16 +721,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which statement shows understanding of discharge teaching after diverticular bleeding?",
         questionAr: "أي عبارة تدل على فهم تثقيف الخروج بعد نزف الرتوج؟",
         options: [
-          "I will take NSAIDs freely",
+          "I will take NSAID pain relief medications",
           "I will report dizziness or large bleeding",
-          "I will avoid fluids",
-          "I will strain"
+          "I will restrict and avoid drinking fluids",
+          "I will strain hard during bowel movements"
         ],
         optionsAr: [
-          "سأتناول مضادات الالتهاب غير الستيرويدية بحرية",
+          "سأتناول مسكنات ألم مضادات الالتهاب",
           "سأبلغ عن الدوار أو النزيف الشديد",
-          "سأتجنب السوائل",
-          "سأقوم بالإجهاد"
+          "سأتقيد وأتجنب شرب السوائل تماماً",
+          "سأقوم بالإجهاد بشدة أثناء التبرز"
         ],
         correctIndex: 1,
         explanation: "Reporting dizziness or large bleeding ensures prompt intervention if diverticular rebleeding occurs.",
@@ -741,16 +741,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In a 70-year-old on aspirin with maroon stool, the most urgent finding is:",
         questionAr: "لمريض 70 عاماً على الأسبرين ببراز عنابي، أكثر موجودة عاجلة هي:",
         options: [
-          "Normal appetite",
-          "Mild itch",
+          "Normal daily nutritional appetite level",
+          "Mild dermal skin itch sensation",
           "BP 85/50 and confusion",
-          "Occasional cough"
+          "Occasional throat cough reflex"
         ],
         optionsAr: [
-          "شهية طبيعية",
-          "حكة خفيفة",
+          "مستوى شهية الغذاء اليومية الطبيعي",
+          "إحساس حكة الجلد الجلدي الخفيف",
           "ضغط الدم 85/50 والارتباك",
-          "سعال عرضي"
+          "منعكس سعال الحلق العرضي"
         ],
         correctIndex: 2,
         explanation: "Hypotension and confusion indicate hypovolemic shock, making this the most critical finding to address.",
@@ -775,13 +775,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Raise the head of the bed",
           "Lie flat after meals",
           "Eat large late meals",
-          "Drink alcohol"
+          "Consume recreational alcohol beverages"
         ],
         optionsAr: [
           "رفع رأس السرير",
           "الاستلقاء بشكل مسطح بعد الوجبات",
           "تناول وجبات كبيرة متأخرة",
-          "شرب الكحول"
+          "استهلاك المشروبات الكحولية الترفيهية"
         ],
         correctIndex: 0,
         explanation: "Raising the head of the bed uses gravity to prevent stomach acid from refluxing into the oesophagus.",
@@ -792,13 +792,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A classic GERD symptom is:",
         questionAr: "العرض الكلاسيكي لارتجاع المريء هو:",
         options: [
-          "Rash",
+          "Cutaneous rash",
           "Heartburn",
           "Joint pain",
           "Polyuria"
         ],
         optionsAr: [
-          "طفح جلدي",
+          "طفح جلدي ظاهري",
           "حرقة المعدة",
           "ألم المفاصل",
           "كثرة التبول"
@@ -815,13 +815,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Furosemide",
           "Warfarin",
           "Omeprazole",
-          "Insulin"
+          "Subcutaneous insulin hormone injection"
         ],
         optionsAr: [
           "فوروسيميد",
           "وارفارين",
           "أوميبرازول",
-          "إنسولين"
+          "حقن هرمون الإنسولين تحت الجلد"
         ],
         correctIndex: 2,
         explanation: "PPIs block the proton pump in parietal cells.",
@@ -853,15 +853,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "من علامات الإنذار التي تستدعي استقصاءً:",
         options: [
           "Difficulty swallowing and weight loss",
-          "Mild heartburn",
-          "Burping",
-          "Bloating after pizza"
+          "Mild occasional heartburn symptom",
+          "Benign intermittent burping reflex",
+          "Abdominal bloating after pizza meal"
         ],
         optionsAr: [
           "صعوبة البلع وفقدان الوزن",
-          "حرقة معدة خفيفة",
-          "تجشؤ",
-          "انتفاخ بعد تناول البيتزا"
+          "عرض حرقة المعدة الخفيفة العرضية",
+          "منعكس التجشؤ المتققطع الحميد",
+          "انتفاخ البطن بعد وجبة البيتزا"
         ],
         correctIndex: 0,
         explanation: "May indicate stricture or oesophageal cancer.",
@@ -872,16 +872,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Barrett oesophagus is:",
         questionAr: "مريء باريت هو:",
         options: [
-          "Peptic ulcer",
+          "Benign gastric peptic ulcer condition",
           "Change of lining that raises cancer risk",
-          "Hernia",
-          "Infection"
+          "Abdominal wall diaphragmatic hernia defect",
+          "Localized mucosal bacterial infection process"
         ],
         optionsAr: [
-          "قرحة هضمية",
+          "حالة القرحة الهضمية المعدية الحميدة",
           "تغير في بطانة المريء يزيد من خطر الإصابة بالسرطان",
-          "فتق",
-          "عدوى"
+          "عيب فتق الحجاب الحاجز لجدار البطن",
+          "عملية عدوى بكتيرية مخاطية موضعية"
         ],
         correctIndex: 1,
         explanation: "Chronic acid exposure changes squamous to columnar epithelium.",
@@ -893,13 +893,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "متى تُؤخذ مثبطات المضخة؟",
         options: [
           "After vomiting only",
-          "At random",
+          "At random irregular schedule times",
           "Before meals",
           "Only with milk"
         ],
         optionsAr: [
           "بعد القيء فقط",
-          "عشوائياً",
+          "في أوقات جدول عشوائية غير منتظمة",
           "قبل الوجبات",
           "مع الحليب فقط"
         ],
@@ -912,14 +912,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Chest pain in a patient with reflux should:",
         questionAr: "ألم الصدر عند مريض ارتجاع يجب أن:",
         options: [
-          "Be assumed reflux",
-          "Be ignored",
+          "Be assumed reflux condition presentation",
+          "Be completely ignored by clinician",
           "Be treated with antacid only",
           "Be assessed for cardiac cause"
         ],
         optionsAr: [
-          "يُفترض أنه ارتداد مريئي",
-          "يجب تجاهله",
+          "يُفترض أنه عرض حالة ارتداد",
+          "يتم تجاهله تماماً من قِبل الطبيب",
           "يجب علاجه بمضادات الحموضة فقط",
           "يجب تقييمه للأسباب القلبية"
         ],
@@ -933,15 +933,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "قد يتفاقم الارتجاع بـ:",
         options: [
           "Calcium channel blocker",
-          "Antacid",
-          "PPI",
-          "Alginate"
+          "Basic chemical neutralizing antacid agent",
+          "Oral proton pump inhibitor medication",
+          "Protective mucosal alginate barrier compound"
         ],
         optionsAr: [
           "حاصرات قناة الكالسيوم",
-          "مضاد الحموضة",
-          "مثبط مضخة البروتون",
-          "ألجينات"
+          "عامل مضاد للحموضة معادل كيميائي أساسي",
+          "دواء مثبط مضخة البروتون الفموي",
+          "مركب حاجز الألجينات المخاطي الواقي"
         ],
         correctIndex: 0,
         explanation: "Calcium channel blockers relax the lower oesophageal sphincter, allowing acid to reflux more easily.",
@@ -952,16 +952,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with persistent heartburn also has anaemia and weight loss. The nurse should:",
         questionAr: "مريض حرقة مستمرة لديه فقر دم وفقد وزن. على الممرضة:",
         options: [
-          "Reassure",
+          "Reassure the anxious client",
           "Report for urgent endoscopy",
-          "Give more antacids",
-          "Avoid"
+          "Give more oral liquid antacids",
+          "Avoid clinical intervention completely"
         ],
         optionsAr: [
-          "طمأنة المريض",
+          "طمأنة العميل القلق",
           "الإبلاغ لإجراء تنظير عاجل",
-          "إعطاء المزيد من مضادات الحموضة",
-          "التجنّب"
+          "إعطاء المزيد من مضادات الحموضة السائلة الفموية",
+          "تجنب التدخل السريري تماماً"
         ],
         correctIndex: 1,
         explanation: "Persistent heartburn with anaemia and weight loss are alarm features requiring urgent endoscopy.",
@@ -972,16 +972,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient says he takes omeprazole after dinner then goes to bed. The nurse should teach:",
         questionAr: "مريض يقول إنه يتناول أوميبرازول بعد العشاء ثم ينام. تعلّم الممرضة:",
         options: [
-          "Take at bedtime only",
-          "Lie flat",
+          "Take the medication at bedtime only",
+          "Lie flat horizontally on the bed",
           "Take before meals and stay upright after eating",
-          "Double dose"
+          "Double the prescribed daily medication dose"
         ],
         optionsAr: [
-          "تناوله في وقت النوم فقط",
-          "الاستلقاء بشكل مسطح",
+          "تناول الدواء في وقت النوم فقط",
+          "الاستلقاء بشكل أفقي مسطح على السرير",
           "تناوله قبل الوجبات والبقاء في وضع مستقيم بعد الأكل",
-          "مضاعفة الجرعة"
+          "مضاعفة جرعة الدواء اليومية الموصوفة"
         ],
         correctIndex: 2,
         explanation: "Timing improves efficacy and posture reduces reflux.",
@@ -992,15 +992,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The patient most at risk of gastritis is:",
         questionAr: "المريض الأكثر عرضة لالتهاب المعدة هو:",
         options: [
-          "Healthy teenager",
-          "Light sleeper",
-          "Vegetarian",
+          "Healthy young adolescent teenager person",
+          "Light sleeper individual person with insomnia",
+          "Strict vegetarian diet follower person",
           "Daily NSAID and alcohol user"
         ],
         optionsAr: [
-          "مراهق سليم",
-          "خفيف النوم",
-          "نباتي",
+          "شخص مراهق شاب سليم",
+          "شخص فرد خفيف النوم يعاني من الأرق",
+          "شخص مناتب يتبع نظاماً غذائياً نباتياً صارماً",
           "مستخدم يومي لمضادات الالتهاب غير الستيرويدية والكحول"
         ],
         correctIndex: 3,
@@ -1023,16 +1023,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Crohn disease most often affects the:",
         questionAr: "مرض كرون يصيب غالباً:",
         options: [
-          "Stomach only",
+          "Gastric region involvement only",
           "Terminal ileum",
-          "Rectum only",
-          "Oesophagus only"
+          "Rectal region involvement only",
+          "Oesophageal tissue involvement only"
         ],
         optionsAr: [
-          "المعدة فقط",
+          "إصابة منطقة المعدة فقط",
           "اللفائفي النهائي",
-          "المستقيم فقط",
-          "المريء فقط"
+          "إصابة منطقة المستقيم فقط",
+          "إصابة أنسجة المريء فقط"
         ],
         correctIndex: 1,
         explanation: "This is the most common site though any gut segment can be involved.",
@@ -1043,14 +1043,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The lifestyle factor that worsens Crohn disease is:",
         questionAr: "العامل الحياتي الذي يفاقم داء كرون هو:",
         options: [
-          "Walking",
-          "Sleep",
+          "Regular daily walking activity",
+          "Adequate daily sleep duration",
           "Smoking",
           "Fluids"
         ],
         optionsAr: [
-          "المشي",
-          "النوم",
+          "نشاط المشي اليومي المنتظم",
+          "مدة النوم اليومي الكافية",
           "التدخين",
           "السوائل"
         ],
@@ -1063,15 +1063,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Skip lesions describe:",
         questionAr: "الآفات المتخطية تصف:",
         options: [
-          "Continuous rectal disease",
-          "Polyps",
-          "Infection",
+          "Continuous inflammation starting in the rectum and spreading upwards",
+          "Benign mucosal polyps of the colon",
+          "Bacterial infection of the intestine",
           "Patchy inflammation with normal areas between"
         ],
         optionsAr: [
-          "مرض مستقيمي مستمر",
-          "السلائل",
-          "العدوى",
+          "التهاب مستمر يبدأ في المستقيم وينتشر إلى الأعلى دون انقطاع",
+          "السلائل المخاطية الحميدة للقولون",
+          "العدوى البكتيرية للأمعاء",
           "التهاب متفرق مع وجود مناطق سليمة بينه"
         ],
         correctIndex: 3,
@@ -1084,15 +1084,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "التهاب الأمعاء يظهر في البراز بـ:",
         options: [
           "Faecal calprotectin",
-          "Urine dipstick",
-          "Stool culture only",
-          "Occult blood only"
+          "Urine reagent strip analysis",
+          "Stool culture analysis only",
+          "Faecal occult blood test only"
         ],
         optionsAr: [
           "البروكتيكتين في البراز",
-          "شريط فحص البول",
-          "مزرعة البراز فقط",
-          "الدم الخفي فقط"
+          "تحليل شريط كاشف البول",
+          "تحليل مزرعة البراز فقط",
+          "اختبار الدم الخفي في البراز فقط"
         ],
         correctIndex: 0,
         explanation: "Calprotectin is released by neutrophils in inflamed bowel.",
@@ -1145,13 +1145,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Paracetamol",
           "Omeprazole",
-          "Loperamide",
+          "Oral loperamide medication",
           "Infliximab"
         ],
         optionsAr: [
           "باراسيتامول",
           "أوميبرازول",
-          "لوبيراميد",
+          "دواء لوبيراميد الفموي",
           "إينفليكسيماب"
         ],
         correctIndex: 3,
@@ -1164,15 +1164,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "لماذا التطعيم قبل كبت المناعة؟",
         options: [
           "To reduce infection risk",
-          "To lower fever",
-          "To increase appetite",
-          "To clear stool"
+          "To lower elevated body temperature",
+          "To increase daily dietary appetite",
+          "To completely clear bowel stool"
         ],
         optionsAr: [
           "لتقليل خطر العدوى",
-          "لخفض الحرارة",
-          "لزيادة الشهية",
-          "لتنظيف البراز"
+          "لخفض حرارة الجسم المرتفعة",
+          "لزيادة الشهية الغذائية اليومية",
+          "لتنظيف براز الأمعاء تماما"
         ],
         correctIndex: 0,
         explanation: "Live vaccines are unsafe once immunosuppressed.",
@@ -1183,16 +1183,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which diet suits a patient with a stricture during a flare?",
         questionAr: "أي حمية تناسب مريضاً بتضيق أثناء النوبة؟",
         options: [
-          "High fibre seeds",
+          "High fibre whole seeds diet",
           "Low residue and high energy",
-          "Raw vegetables",
-          "Nuts"
+          "Raw vegetables diet selection",
+          "Nuts dietary consumption"
         ],
         optionsAr: [
-          "ألياف وبذور عالية",
+          "نظام بذور الألياف العالية",
           "منخفض البقايا وعالي الطاقة",
-          "خضروات نيئة",
-          "المكسرات"
+          "اختيار نظام الخضروات النيئة",
+          "تناسب المكسرات الغذائي"
         ],
         correctIndex: 1,
         explanation: "A low-residue diet minimizes bowel bulk and lowers the risk of obstruction during a stricture flare.",
@@ -1203,16 +1203,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A Crohn patient has abdominal distension, vomiting and absent flatus. The nurse should:",
         questionAr: "مريض كرون لديه انتفاخ وقيء وغياب الريح. على الممرضة:",
         options: [
-          "Give laxative",
-          "Encourage fibre",
+          "Administer oral strong laxative medication",
+          "Encourage high dietary fibre intake",
           "Report suspected obstruction and keep nil by mouth",
-          "Wait"
+          "Wait for spontaneous symptom resolution"
         ],
         optionsAr: [
-          "إعطاء ملين",
-          "تشجيع تناول الألياف",
+          "إعطاء دواء ملين فموي قوي",
+          "تشجيع تناول الألياف الغذائية العالية",
           "الإبلاغ عن الاشتباه بوجود انسداد وإبقاء المريض صائماً عن طريق الفم",
-          "الانتظار"
+          "الانتظار لحدوث زوال تلقائي للأعراض"
         ],
         correctIndex: 2,
         explanation: "Strictures can cause obstruction requiring urgent review.",
@@ -1223,15 +1223,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on infliximab develops fever and chills. The nurse should:",
         questionAr: "مريض على إنفليكسيماب أصيب بحمى وقشعريرة. على الممرضة:",
         options: [
-          "Ignore",
-          "Give extra dose",
-          "Stop fluids",
+          "Ignore transient symptom reaction",
+          "Give extra intravenous drug dose",
+          "Stop all maintenance intravenous fluids",
           "Assess and report for possible infection"
         ],
         optionsAr: [
-          "التجاهل",
-          "إعطاء جرعة إضافية",
-          "إيقاف السوائل",
+          "تجاهل تفاعل الأعراض العابرة",
+          "إعطاء جرعة دواء وريدية إضافية",
+          "إيقاف جميع سوائل الوريد الداعمة",
           "التقييم والإبلاغ عن احتمال وجود عدوى"
         ],
         correctIndex: 3,
@@ -1244,15 +1244,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض يشكو ساقين حمراوين مؤلمتين وألم مفاصل مع نوبة كرون. هذا يوحي بـ:",
         options: [
           "Extra-intestinal manifestations",
-          "Allergy",
-          "Gout",
-          "Cellulitis only"
+          "Localized drug allergy reaction",
+          "Primary metabolic joint gout condition",
+          "Cellulitis skin infection only"
         ],
         optionsAr: [
           "مظاهر خارج الأمعاء",
-          "حساسية",
-          "نقرس",
-          "التهاب النسيج الخلوي فقط"
+          "تفاعل حساسية الدواء الموضعي",
+          "حالة نقرس المفاصل الأيضي الأساسية",
+          "التهاب الجلد الخلوي فقط"
         ],
         correctIndex: 0,
         explanation: "Erythema nodosum and arthritis often accompany active disease.",
@@ -1275,15 +1275,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يبدأ التهاب القولون التقرحي عادة في:",
         options: [
           "Duodenum",
-          "Stomach",
+          "Stomach mucosa",
           "Rectum",
-          "Oesophagus"
+          "Oesophageal tissue"
         ],
         optionsAr: [
           "الإثني عشر",
-          "المعدة",
+          "غشاء المعدة",
           "المستقيم",
-          "المريء"
+          "أنسجة المريء"
         ],
         correctIndex: 2,
         explanation: "Inflammation spreads continuously from the rectum.",
@@ -1294,15 +1294,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Typical symptom of ulcerative colitis:",
         questionAr: "عرض نمطي لالتهاب القولون التقرحي:",
         options: [
-          "Constipation only",
-          "Vomiting only",
-          "Jaundice only",
+          "Constipation only, with hard stools and straining",
+          "Vomiting episodes only",
+          "Jaundice signs only",
           "Bloody diarrhoea with mucus"
         ],
         optionsAr: [
-          "إمساك فقط",
-          "قيء فقط",
-          "يرقان فقط",
+          "الإمساك فقط مع براز صلب وحزق شديد أثناء التبرز",
+          "نوبات القيء فقط",
+          "علامات اليرقان فقط",
           "إسهال مصحوب بالدم والمخاط"
         ],
         correctIndex: 3,
@@ -1315,15 +1315,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الميسالازين هو:",
         options: [
           "5-aminosalicylate",
-          "Diuretic",
-          "Statin",
-          "Antibiotic"
+          "Diuretic agent",
+          "Statin medication",
+          "Antibiotic tablet drug"
         ],
         optionsAr: [
           "5-أمينيوساليسيلات",
-          "مدر للبول",
-          "ستاتين",
-          "مضاد حيوي"
+          "عامل مدر للبول",
+          "دواء ستاتين",
+          "دواء قرص مضاد حيوي"
         ],
         correctIndex: 0,
         explanation: "It reduces mucosal inflammation in mild disease.",
@@ -1334,16 +1334,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Long-standing colitis increases the risk of:",
         questionAr: "التهاب القولون الطويل يزيد خطر:",
         options: [
-          "Asthma",
+          "Asthma condition",
           "Colorectal cancer",
-          "Gout",
-          "Pneumonia"
+          "Gout disorder",
+          "Pneumonia illness"
         ],
         optionsAr: [
-          "الربو",
+          "حالة الربو",
           "سرطان القولون والمستقيم",
-          "النقرس",
-          "الالتهاب الرئوي"
+          "اضطراب النقرس",
+          "مرض الالتهاب الرئوي"
         ],
         correctIndex: 1,
         explanation: "This is why surveillance colonoscopy is needed.",
@@ -1354,16 +1354,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Toxic megacolon is suggested by:",
         questionAr: "التضخم القولوني السمي يوحي به:",
         options: [
-          "Hunger",
-          "Mild itch",
+          "Persistent hunger",
+          "Mild skin itch",
           "Distension, fever and tachycardia",
-          "Normal bowel"
+          "Normal bowel habit with soft formed stools daily"
         ],
         optionsAr: [
-          "الجوع",
-          "حكة خفيفة",
+          "الجوع المستمر",
+          "حكة الجلد الخفيفة",
           "الانتفاخ، والحمى، وتسرع القلب",
-          "أمعاء طبيعية"
+          "عادة أمعاء طبيعية مع براز لين متشكل كل يوم بانتظام"
         ],
         correctIndex: 2,
         explanation: "Colon dilation with systemic toxicity needs urgent action.",
@@ -1374,15 +1374,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Avoided in acute severe colitis:",
         questionAr: "يُتجنب في التهاب القولون الحاد الشديد:",
         options: [
-          "IV steroids",
-          "Fluids",
-          "Potassium",
+          "Intravenous steroids",
+          "Intravenous fluids",
+          "Potassium supplement",
           "Opioids and loperamide"
         ],
         optionsAr: [
           "الستيرويدات الوريدية",
-          "السوائل",
-          "البوتاسيوم",
+          "السوائل الوريدية",
+          "مكمل البوتاسيوم",
           "المسكنات الأفيونية ولوبيراميد"
         ],
         correctIndex: 3,
@@ -1395,15 +1395,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "لماذا وقاية الخثار في النوبة؟",
         options: [
           "Inflammation increases clotting risk",
-          "To stop bleeding",
-          "To treat pain",
-          "To raise haemoglobin"
+          "To stop gastrointestinal bleeding",
+          "To treat abdominal muscle pain",
+          "To raise low blood haemoglobin"
         ],
         optionsAr: [
           "الالتهاب يزيد من خطر التجلط",
-          "لوقف النزيف",
-          "لعلاج الألم",
-          "لرفع الهيموجلوبين"
+          "لوقف النزيف المعوي المعدي",
+          "لعلاج ألم عضلات البطن",
+          "لرفع هيموجلوبين الدم المنخفض"
         ],
         correctIndex: 0,
         explanation: "Active systemic inflammation in IBD creates a prothrombotic state, making VTE prophylaxis vital.",
@@ -1416,13 +1416,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Iron",
           "Potassium",
-          "Zinc only",
+          "Zinc supplement only",
           "Copper"
         ],
         optionsAr: [
           "الحديد",
           "البوتاسيوم",
-          "الزنك فقط",
+          "مكمل الزنك فقط",
           "النحاس"
         ],
         correctIndex: 1,
@@ -1454,15 +1454,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with colitis has HR 120, temperature 38.5 and distended tender abdomen. The nurse should:",
         questionAr: "مريض التهاب قولون نبضه 120 وحرارته 38.5 وبطنه منتفخ مؤلم. على الممرضة:",
         options: [
-          "Give loperamide",
-          "Walk him",
-          "Give fibre",
+          "Give loperamide to slow the bowel and reduce the diarrhoea",
+          "Ambulate the patient around ward",
+          "Provide dietary fibre supplement",
           "Escalate urgently for suspected toxic megacolon"
         ],
         optionsAr: [
-          "إعطاء لوبيراميد",
-          "إمشاؤه",
-          "إعطاء ألياف",
+          "إعطاء لوبيراميد لإبطاء حركة الأمعاء وتقليل الإسهال لدى المريض",
+          "إمشاء المريض حول العنابر",
+          "توفير مكمل الألياف الغذائية",
           "التصعيد بشكل عاجل للاشتباه بتضخم القولون السام"
         ],
         correctIndex: 3,
@@ -1475,15 +1475,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض بفغرة جديدة يسأل عن الحمية. أفضل تثقيف:",
         options: [
           "Eat gradually, chew well and keep fluids up",
-          "Fast",
-          "Avoid all food",
-          "Eat only raw foods"
+          "Fast completely from all foods",
+          "Avoid all types of food items",
+          "Eat only raw vegetable foods"
         ],
         optionsAr: [
           "تناول الطعام تدريجياً، والمضغ جيداً، والإكثار من السوائل",
-          "الصيام",
-          "تجنب كل الطعام",
-          "تناول الأطعمة النيئة فقط"
+          "الصيام تماما عن كل الأطعمة",
+          "تجنب كل أنواع العناصر الغذائية",
+          "تناول الأطعمة النباتية النيئة فقط"
         ],
         correctIndex: 0,
         explanation: "Good chewing and hydration reduce blockage and dehydration.",
@@ -1494,16 +1494,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding in a patient on mesalazine needs reporting?",
         questionAr: "أي موجودة عند مريض على ميسالازين تحتاج إبلاغاً؟",
         options: [
-          "Mild nausea",
+          "Experience mild nausea symptoms",
           "Sore throat and unexplained bruising",
-          "Better appetite",
-          "Reduced stools"
+          "Show a better daily appetite",
+          "Have reduced bowel stool frequency"
         ],
         optionsAr: [
-          "غثيان خفيف",
+          "اختبار أعراض الغثيان الخفيف",
           "التهاب الحلق والكدمات غير المبررة",
-          "تحسن الشهية",
-          "قلة التبرز"
+          "إظهار شهية يومية أفضل",
+          "امتلاك معدل تبرز معوي أقل"
         ],
         correctIndex: 1,
         explanation: "A sore throat and bruising on mesalazine can indicate severe bone marrow suppression and blood dyscrasia.",
@@ -1527,13 +1527,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Hepatitis",
           "Gastritis",
-          "Asthma",
+          "Asthma attack",
           "Adhesions"
         ],
         optionsAr: [
           "التهاب الكبد",
           "التهاب المعدة",
-          "الربو",
+          "نوبة الربو",
           "الالتصاقات"
         ],
         correctIndex: 3,
@@ -1547,14 +1547,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Obstruction",
           "Diarrhoea",
-          "Hunger",
-          "Reflux"
+          "Stomach hunger",
+          "Acid reflux"
         ],
         optionsAr: [
           "انسداد",
           "إسهال",
-          "جوع",
-          "ارتجاع"
+          "جوع المعدة",
+          "ارتجاع الحمض"
         ],
         correctIndex: 0,
         explanation: "Absolute constipation and failure to pass flatus are cardinal clinical signs of bowel obstruction.",
@@ -1567,14 +1567,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "On normal diet",
           "Nil by mouth",
-          "On laxatives",
-          "On fibre"
+          "On oral laxatives",
+          "On high fibre food"
         ],
         optionsAr: [
           "على نظام غذائي طبيعي",
           "الصيام التام عن الطعام والشراب",
-          "على ملينات",
-          "على ألياف"
+          "على ملينات فموية",
+          "على طعام غني بالألياف"
         ],
         correctIndex: 1,
         explanation: "Keeping suspected obstruction patients nil by mouth prevents worsening abdominal distension and vomiting.",
@@ -1588,13 +1588,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Feeding only",
           "Giving laxatives",
           "Decompression",
-          "Oxygen"
+          "Oxygen mask"
         ],
         optionsAr: [
           "التغذية فقط",
           "إعطاء ملينات",
           "إزالة الضغط",
-          "أكسجين"
+          "قناع الأكسجين"
         ],
         correctIndex: 2,
         explanation: "It drains gastric contents and reduces distension.",
@@ -1605,15 +1605,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Faeculent vomiting suggests:",
         questionAr: "القيء البرازي يوحي بـ:",
         options: [
-          "Gastritis",
-          "Reflux",
-          "Migraine",
+          "Gastric inflammation issue",
+          "Upper gastric reflux",
+          "Headache migraine pain",
           "Distal obstruction"
         ],
         optionsAr: [
-          "التهاب المعدة",
-          "ارتجاع",
-          "صداع نصفي",
+          "مشكلة التهاب المعدة",
+          "ارتجاع المعدة العلوي",
+          "ألم الصداع النصفي للرأس",
           "انسداد القناة الهضمية البعيدة"
         ],
         correctIndex: 3,
@@ -1626,15 +1626,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الاختناق يوحي به:",
         options: [
           "Constant severe pain, fever and tachycardia",
-          "Mild cramps",
-          "Good appetite",
-          "Normal vitals"
+          "Mild abdominal cramps",
+          "Good patient appetite",
+          "Normal baseline vital sign numbers"
         ],
         optionsAr: [
           "ألم حاد مستمر، حمى، وتسرع القلب",
-          "تقلصات خفيفة",
-          "شهية جيدة",
-          "علامات حيوية طبيعية"
+          "تقلصات البطن الخفيفة",
+          "شهية المريض الجيدة",
+          "أرقام العلامات الحيوية الأساسية الطبيعية"
         ],
         correctIndex: 0,
         explanation: "Ischaemia causes systemic signs and needs surgery.",
@@ -1645,16 +1645,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which condition causes paralytic ileus?",
         questionAr: "أي حالة تسبب العلوص الشللي؟",
         options: [
-          "Hunger",
+          "Stomach hunger feeling",
           "Post-operative opioid use and hypokalaemia",
-          "Exercise",
-          "Sleep"
+          "Regular vigorous exercise and early walking after surgery",
+          "Deep prolonged sleep"
         ],
         optionsAr: [
-          "جوع",
+          "شعور جوع المعدة",
           "استخدام المواد الأفيونية بعد الجراحة ونقص بوتاسيوم الدم",
-          "تمارين",
-          "نوم"
+          "التمارين القوية المنتظمة والمشي المبكر بعد إجراء الجراحة للمريض",
+          "النوم العميق لفترات طويلة"
         ],
         correctIndex: 1,
         explanation: "Both post-operative opioids and hypokalaemia decrease gastrointestinal smooth muscle motility, causing paralytic ileus.",
@@ -1685,7 +1685,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "First-line imaging for suspected obstruction is:",
         questionAr: "التصوير الأول لانسداد مشتبه هو:",
         options: [
-          "Chest X-ray only",
+          "Chest X-ray imaging only",
           "ECG",
           "Ultrasound of heart",
           "Abdominal X-ray or CT"
@@ -1706,15 +1706,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض بأنبوب أنفي معدي ناتجه 1200 مل ليلاً. على الممرضة:",
         options: [
           "Record and replace fluids and electrolytes as prescribed",
-          "Clamp the tube",
-          "Remove it",
-          "Ignore"
+          "Clamp the nasogastric tube",
+          "Completely remove the tube",
+          "Completely ignore the output"
         ],
         optionsAr: [
           "تسجيل السوائل وتعويض السوائل والكهارل حسب الوصفة الطبية",
-          "إغلاق الأنبوب بمشبك",
-          "إزالته",
-          "تجاهل"
+          "إغلاق الأنبوب الأنفي المعدي بمشبك",
+          "إتمام إزالة الأنبوب بشكل كامل",
+          "تجاهل إخراج السوائل بشكل تام"
         ],
         correctIndex: 0,
         explanation: "Large losses cause dehydration and electrolyte imbalance.",
@@ -1725,16 +1725,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with obstruction develops sudden rigid abdomen and BP 85/50. The nurse should:",
         questionAr: "مريض انسداد أصابه بطن صلب فجأة وضغطه 85/50. على الممرضة:",
         options: [
-          "Give laxative",
+          "Administer oral daily laxative",
           "Escalate urgently for suspected perforation",
-          "Encourage walking",
-          "Give food"
+          "Encourage active hospital hallway walking",
+          "Administer heavy solid food"
         ],
         optionsAr: [
-          "إعطاء ملين",
+          "إعطاء ملين فموي يومي بانتظام",
           "التصعيد العاجل لاحتمال وجود ثقب",
-          "تشجيع المشي",
-          "إعطاء طعام"
+          "تشجيع المشي النشط في ممر المستشفى",
+          "إعطاء طعام صلب ثقيل للمريض"
         ],
         correctIndex: 1,
         explanation: "A rigid abdomen and hypotension (85/50) strongly suggest bowel perforation and septic shock, needing urgent escalation.",
@@ -1745,16 +1745,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which nursing action reduces postoperative ileus?",
         questionAr: "أي إجراء تمريضي يقلل العلوص بعد الجراحة؟",
         options: [
-          "Strict bed rest",
-          "High-dose opioids",
+          "Strict bed rest without mobilisation for several days after surgery",
+          "Intravenous opioid medication",
           "Early mobilisation and electrolyte correction",
-          "Fasting for days"
+          "Prolonged fasting for days"
         ],
         optionsAr: [
-          "الراحة التامة في الفراش",
-          "جرعات عالية من المواد الأفيونية",
+          "الراحة التامة في الفراش دون تحرك لعدة أيام بعد الجراحة",
+          "دواء الأفيون الوريدي",
           "التحرك المبكر وتصحيح اضطرابات الكهارل",
-          "الصيام لأيام"
+          "الصيام المطول لعدة أيام متواصلة"
         ],
         correctIndex: 2,
         explanation: "Movement and normal potassium support peristalsis.",
@@ -1777,15 +1777,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ألم التهاب الزائدة الكلاسيكي ينتقل إلى:",
         options: [
           "Right iliac fossa",
-          "Left shoulder",
-          "Epigastrium",
-          "Back"
+          "Left shoulder region",
+          "Epigastric region",
+          "Lower back region"
         ],
         optionsAr: [
           "الحفرة الحرقفية اليمنى",
-          "الكتف الأيسر",
-          "الشراسيف",
-          "الظهر"
+          "منطقة الكتف الأيسر",
+          "منطقة الشراسيف",
+          "منطقة أسفل الظهر"
         ],
         correctIndex: 0,
         explanation: "Parietal peritoneum irritation localises pain.",
@@ -1798,13 +1798,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Left upper quadrant",
           "Right lower quadrant",
-          "Chest",
-          "Groin only"
+          "Anterior chest area",
+          "Inguinal area only"
         ],
         optionsAr: [
           "الربع العلوي الأيسر",
           "الربع السفلي الأيمن",
-          "الصدر",
+          "منطقة الصدر الأمامية",
           "المنطقة الأربية فقط"
         ],
         correctIndex: 1,
@@ -1816,14 +1816,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Before surgery appendicitis patients should be:",
         questionAr: "قبل الجراحة يجب أن يكون مريض الزائدة:",
         options: [
-          "Eating",
+          "Eating food",
           "Taking laxatives",
           "Nil by mouth",
           "Using heat packs"
         ],
         optionsAr: [
-          "تناول الطعام",
-          "تناول ملينات",
+          "تناول الأطعمة",
+          "تناول الملينات",
           "الصيام التام عن الطعام والشراب",
           "استخدام كمادات ساخنة"
         ],
@@ -1836,15 +1836,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which should be avoided in suspected appendicitis?",
         questionAr: "أي شيء يُتجنب في اشتباه الزائدة؟",
         options: [
-          "IV fluids",
-          "Analgesia",
-          "Antibiotics",
+          "Intravenous fluid therapy",
+          "Analgesic medication use",
+          "Antibiotic drug treatment",
           "Laxatives and heat packs"
         ],
         optionsAr: [
-          "السوائل الوريدية",
-          "المسكنات",
-          "المضادات الحيوية",
+          "العلاج بالسوائل الوريدية",
+          "استخدام الأدوية المسكنة",
+          "العلاج بالأدوية المضادة",
           "الملينات وكمادات الحرارة"
         ],
         correctIndex: 3,
@@ -1857,14 +1857,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "زوال الألم المفاجئ ثم حمى وبطن صلب يوحي بـ:",
         options: [
           "Perforation",
-          "Recovery",
-          "Gas",
+          "Full recovery",
+          "Bowel gas buildup",
           "Constipation"
         ],
         optionsAr: [
           "ثقب",
-          "تعافي",
-          "غازات",
+          "التعافي التام",
+          "تراكم الغازات المعوية",
           "إمساك"
         ],
         correctIndex: 0,
@@ -1876,16 +1876,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which blood result is typical?",
         questionAr: "أي نتيجة دم نمطية؟",
         options: [
-          "Low CRP",
+          "Low blood CRP level",
           "High WCC and CRP",
-          "Low WCC",
-          "High glucose only"
+          "Low white cell count",
+          "High blood glucose only"
         ],
         optionsAr: [
-          "انخفاض البروتين التفاعلي C",
+          "انخفاض مستوى بروتين C",
           "ارتفاع تعداد خلايا الدم البيضاء والبروتين التفاعلي C",
-          "انخفاض تعداد خلايا الدم البيضاء",
-          "ارتفاع الجلوكوز فقط"
+          "انخفاض كرات الدم البيضاء",
+          "ارتفاع جلوكوز الدم فقط"
         ],
         correctIndex: 1,
         explanation: "Inflammation from acute appendicitis triggers an elevated white cell count (WCC) and C-reactive protein (CRP).",
@@ -1896,16 +1896,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Laparoscopic surgery gives:",
         questionAr: "الجراحة بالمنظار تعطي:",
         options: [
-          "Longer stay always",
-          "More pain",
+          "Longer hospital stay",
+          "More severe post pain",
           "Faster recovery and less pain",
-          "More scars"
+          "More surgical scars"
         ],
         optionsAr: [
-          "إقامة أطول دائماً",
-          "ألم أكثر",
+          "فترة إقامة أطول بالمستشفى",
+          "ألم شديد لاحق أكثر",
           "تعافي أسرع وألم أقل",
-          "ندبات أكثر"
+          "ندبات جراحية أكثر عدداً"
         ],
         correctIndex: 2,
         explanation: "Laparoscopic surgery uses smaller incisions, which minimizes tissue trauma, leading to faster recovery and less pain.",
@@ -1916,15 +1916,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Shoulder-tip pain after laparoscopy is due to:",
         questionAr: "ألم رأس الكتف بعد المنظار سببه:",
         options: [
-          "Heart attack",
-          "Wound infection",
-          "Pneumonia",
+          "Acute myocardial infarct",
+          "Surgical wound infection",
+          "Bacterial pneumonia case",
           "Retained gas irritating the diaphragm"
         ],
         optionsAr: [
-          "نوبة قلبية",
-          "عدوى الجرح",
-          "التهاب رئوي",
+          "احتشاء عضلة القلب الحاد",
+          "عدوى الجرح الجراحي",
+          "حالة التهاب رئوي بكتيري",
           "الغازات المحتبسة التي تهيج الحجاب الحاجز"
         ],
         correctIndex: 3,
@@ -1937,15 +1937,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة بعد الجراحة تحتاج إبلاغاً؟",
         options: [
           "Fever with purulent wound discharge",
-          "Mild soreness",
-          "Good appetite",
-          "Walking"
+          "Mild surgical soreness",
+          "Good dietary appetite",
+          "Walking in corridors"
         ],
         optionsAr: [
           "الحمى مع إفرازات جرح صديدية",
-          "ألم خفيف",
-          "شهية جيدة",
-          "المشي"
+          "ألم جراحي خفيف بسيط",
+          "شهية غذائية جيدة طبيعية",
+          "المشي في الممرات العامة"
         ],
         correctIndex: 0,
         explanation: "Fever and purulent discharge indicate a surgical site infection or abscess that requires prompt clinical reporting.",
@@ -1956,16 +1956,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with right lower quadrant pain is hypotensive with rigid abdomen. The nurse should:",
         questionAr: "مريض ألم أسفل البطن الأيمن ضغطه منخفض وبطنه صلب. على الممرضة:",
         options: [
-          "Give oral fluids",
+          "Give oral fluids and encourage eating a light meal",
           "Escalate urgently for perforation and peritonitis",
-          "Give laxative",
-          "Observe"
+          "Administer laxatives",
+          "Observe patient state"
         ],
         optionsAr: [
-          "إعطاء سوائل عن طريق الفم",
+          "إعطاء سوائل فموية وتشجيع تناول وجبة خفيفة في الوقت الحالي",
           "التصعيد العاجل لاحتمال وجود ثقب والتهاب البريتون",
-          "إعطاء ملين",
-          "مراقبة"
+          "إعطاء الأدوية الملينة",
+          "مراقبة حالة المريض"
         ],
         correctIndex: 1,
         explanation: "Hypotension and a rigid abdomen indicate severe peritonitis from perforation, requiring immediate resuscitation and surgery.",
@@ -1976,16 +1976,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A woman of childbearing age has right iliac pain. Which must be excluded?",
         questionAr: "امرأة بسن الإنجاب لديها ألم حرقفي أيمن. ما الذي يجب استبعاده؟",
         options: [
-          "Hepatitis",
-          "Asthma",
+          "Viral hepatitis case",
+          "Bronchial asthma condition",
           "Ectopic pregnancy and ovarian causes",
-          "Gout"
+          "Acute gout arthropathy"
         ],
         optionsAr: [
-          "التهاب الكبد",
-          "الربو",
+          "حالة التهاب كبد فيروسي",
+          "حالة ربو تشعبي هوائي",
           "الحمل خارج الرحم والأسباب المبييضية",
-          "النقرس"
+          "اعتلال مفصلي نقرسي حاد"
         ],
         correctIndex: 2,
         explanation: "Ectopic pregnancy and ovarian pathology must be excluded because gynaecological conditions frequently mimic appendicitis.",
@@ -1996,15 +1996,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Day 2 after appendicectomy the patient has fever, increasing pain and absent bowel sounds. Suspect:",
         questionAr: "اليوم الثاني بعد الاستئصال حمى وألم متزايد وغياب أصوات الأمعاء. اشتبه بـ:",
         options: [
-          "Normal recovery",
-          "Hunger",
-          "Anxiety only",
+          "Normal recovery process",
+          "Physical hunger feeling",
+          "Anxiety condition only",
           "Infection, abscess or ileus"
         ],
         optionsAr: [
-          "تعافي طبيعي",
-          "جوع",
-          "قلق فقط",
+          "عملية التعافي الطبيعية",
+          "شعور بالجوع الجسدي",
+          "حالة قلق نفسي فقط",
           "عدوى، خراج، أو علوص"
         ],
         correctIndex: 3,
@@ -2027,16 +2027,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Most colorectal cancers arise from:",
         questionAr: "معظم سرطانات القولون تنشأ من:",
         options: [
-          "Haemorrhoids",
+          "Bleeding haemorrhoids",
           "Adenomatous polyps",
-          "Appendix",
-          "Gallstones"
+          "Inflamed appendix",
+          "Obstructing gallstones"
         ],
         optionsAr: [
-          "البواسير",
+          "البواسير النازفة",
           "السلائل الغدية",
-          "الزائدة الدودية",
-          "حصوات المرارة"
+          "الزائدة الدودية الملتهبة",
+          "حصوات المرارة المنسدة"
         ],
         correctIndex: 1,
         explanation: "The adenoma-carcinoma sequence is the main route.",
@@ -2047,16 +2047,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A healthy stoma is:",
         questionAr: "الفغرة السليمة:",
         options: [
-          "Black",
-          "Pale and dry",
+          "Necrotic black stoma",
+          "Pale dry stoma mucosa",
           "Pink to red and moist",
-          "Dusky"
+          "Dusky cyanotic stoma tissue"
         ],
         optionsAr: [
-          "أسود",
-          "شاحب وجاف",
+          "الغرغرينا السوداء في الثغرة",
+          "الغشاء المخاطي للثغرة الجاف والشاحب",
           "وردي إلى أحمر ورطب",
-          "داكن اللون"
+          "أنسجة الثغرة الزرقاء الداكنة"
         ],
         correctIndex: 2,
         explanation: "A healthy stoma is pink to red and moist, which directly indicates adequate vascular perfusion to the tissue.",
@@ -2067,15 +2067,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which test is used for screening?",
         questionAr: "أي فحص يُستخدم للكشف؟",
         options: [
-          "Chest X-ray",
-          "ECG",
-          "Spirometry",
+          "Diagnostic chest radiograph",
+          "Standard electrocardiogram",
+          "Pulmonary function spirometry",
           "Faecal immunochemical test"
         ],
         optionsAr: [
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط كهربية القلب",
-          "قياس التنفس",
+          "صورة الأشعة السينية التشخيصية للصدر",
+          "تخطيط كهربية القلب القياسي",
+          "قياس وظائف التنفس الرئوي",
           "اختبار الدم الخفي في البراز المناعي"
         ],
         correctIndex: 3,
@@ -2088,15 +2088,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي عامل يقلل خطر السرطان؟",
         options: [
           "High fibre diet and exercise",
-          "Processed meat",
-          "Smoking",
-          "Alcohol"
+          "Dietary processed meat intake",
+          "Regular cigarette smoking habits",
+          "Excessive daily alcohol consumption"
         ],
         optionsAr: [
           "نظام غذائي غني بالأنسجة الألياف وممارسة الرياضة",
-          "اللحوم المصنعة",
-          "التدخين",
-          "الكحول"
+          "تناول اللحوم المصنعة الغذائية",
+          "عادات التدخين المنتظم للسجائر",
+          "الاستهلاك اليومي المفرط للكحول"
         ],
         correctIndex: 0,
         explanation: "A high fibre diet and regular physical activity promote bowel health and significantly lower colorectal cancer risk.",
@@ -2107,16 +2107,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Right-sided colon cancer often presents with:",
         questionAr: "سرطان القولون الأيمن يتظاهر غالباً بـ:",
         options: [
-          "Obstruction early",
+          "Early bowel lumen obstruction",
           "Iron deficiency anaemia",
-          "Tenesmus",
-          "Diarrhoea only"
+          "Painful rectal tenesmus symptom",
+          "Intermittent watery diarrhoea only"
         ],
         optionsAr: [
-          "الانسداد المبكر",
+          "انسداد تجويف الأمعاء المبكر",
           "فقر الدم الناجم عن نقص الحديد",
-          "الزحير",
-          "الإسهال فقط"
+          "عرض الزحير المستقيمي المؤلم",
+          "الإسهال المائي المتقطع فقط"
         ],
         correctIndex: 1,
         explanation: "Wide caecal lumen allows slow occult bleeding.",
@@ -2127,16 +2127,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Left-sided tumours often cause:",
         questionAr: "الأورام اليسرى تسبب غالباً:",
         options: [
-          "Anaemia only",
-          "Jaundice",
+          "Systemic chronic anaemia only",
+          "Progressive jaundice with pale stools and dark urine",
           "Obstruction and change in bowel habit",
-          "Cough"
+          "Persistent chronic cough"
         ],
         optionsAr: [
-          "فقر الدم فقط",
-          "اليرقان",
+          "فقر الدم المزمن الجهازى فقط",
+          "يرقان متقدم مع براز شاحب وبول داكن اللون بشكل واضح",
           "الانسداد وتغير في عادات الأمعاء",
-          "السعال"
+          "السعال المزمن المستمر"
         ],
         correctIndex: 2,
         explanation: "Left-sided colon tumours cause obstruction and changes in bowel habits because the lumen is narrower and stool is solid.",
@@ -2147,13 +2147,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which marker is used to monitor treatment?",
         questionAr: "أي واسم يُستخدم لمتابعة العلاج؟",
         options: [
-          "CRP only",
+          "Inflammatory CRP level only",
           "TSH",
           "BNP",
           "CEA"
         ],
         optionsAr: [
-          "بروتين التفاعل C فقط",
+          "مستوى بروتين التفاعل C الالتهابي فقط",
           "هرمون تنشيط الغدة الدرقية (TSH)",
           "الببتيد الناتريوتريك البشري (BNP)",
           "مستضد السرطان المضغي (CEA)"
@@ -2169,14 +2169,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Dusky or black colour",
           "Pink moist mucosa",
-          "Mild odour",
-          "Flatus"
+          "Foul microbial odour",
+          "Passing intestinal flatus"
         ],
         optionsAr: [
           "اللون الداكن أو الأسود",
           "الغشاء المخاطي الوردي الرطب",
-          "رائحة خفيفة",
-          "الغازات المعوية"
+          "الرائحة المكروبية الكريهة",
+          "خروج الغازات المعوية"
         ],
         correctIndex: 0,
         explanation: "A dusky or black stoma indicates severe ischaemia and possible tissue necrosis, requiring urgent surgical notification.",
@@ -2187,16 +2187,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which teaching is appropriate for ileostomy?",
         questionAr: "أي تثقيف مناسب لفغرة اللفائفي؟",
         options: [
-          "Restrict all fluids",
+          "Aggressive fluid restriction plan",
           "Maintain hydration due to high output",
-          "Avoid salt",
-          "Skip meals"
+          "Strict dietary salt restriction",
+          "Skipping routine daily meals"
         ],
         optionsAr: [
-          "تقييد جميع السوائل",
+          "خطة تقييد السوائل العدوانية",
           "الحفاظ على الترطيب بسبب ارتفاع الإخراج",
-          "تجنب الملح",
-          "تخطي الوجبات"
+          "تقييد ملح الطعام الصارم",
+          "تخطي الوجبات اليومية الروتينية"
         ],
         correctIndex: 1,
         explanation: "Ileostomies produce high volumes of watery output, making patient education on maintaining hydration and sodium vital.",
@@ -2207,16 +2207,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with stoma has no output for 24 hours, vomiting and distension. The nurse should:",
         questionAr: "مريض بفغرة بلا ناتج 24 ساعة مع قيء وانتفاخ. على الممرضة:",
         options: [
-          "Give laxatives",
-          "Encourage food",
+          "Prescribing oral laxatives",
+          "Encourage normal food and fluids by mouth as usual",
           "Report suspected obstruction",
-          "Ignore"
+          "Ignoring reported symptoms"
         ],
         optionsAr: [
-          "إعطاء ملينات",
-          "تشجيع تناول الطعام",
+          "وصف الملينات الفموية",
+          "تشجيع الطعام والسوائل العادية عن طريق الفم كالمعتاد تماماً",
           "الإبلاغ عن الاشتباه في حدوث انسداد",
-          "التجاهل"
+          "تجاهل الأعراض المبلغ عنها"
         ],
         correctIndex: 2,
         explanation: "Lack of stoma output for 24 hours accompanied by vomiting and distension strongly suggests mechanical bowel obstruction.",
@@ -2227,15 +2227,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A 55-year-old man has new iron deficiency anaemia. Best action is:",
         questionAr: "رجل 55 سنة لديه فقر دم جديد بعوز الحديد. أفضل إجراء:",
         options: [
-          "Iron only without tests",
-          "Reassure",
-          "Diet only",
+          "Oral iron therapy without diagnostic tests",
+          "Reassuring without medical investigation",
+          "Dietary modification only without referral",
           "Refer for GI investigation"
         ],
         optionsAr: [
-          "الحديد فقط بدون فحوصات",
-          "الطمأنة",
-          "النظام الغذائي فقط",
+          "علاج الحديد الفموي بدون فحوصات تشخيصية",
+          "الطمأنة بدون تحقيق طبي",
+          "تعديل النظام الغذائي فقط بدون إحالة",
           "الإحالة لإجراء تقييم للجهاز الهضمي"
         ],
         correctIndex: 3,
@@ -2248,15 +2248,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض يسأل إن كانت الفغرة ستحدد هويته. أفضل رد:",
         options: [
           "Acknowledge feelings and arrange stoma nurse and peer support",
-          "Dismiss",
-          "Avoid topic",
-          "Say it is easy"
+          "Dismissing patient emotional concerns completely",
+          "Avoiding the difficult emotional topic entirely",
+          "Telling the patient stoma care is easy"
         ],
         optionsAr: [
           "الاعتراف بالمشاعر وترتيب ممرضة ستوما ودعم الأقران",
-          "الرفض",
-          "تجنب الموضوع",
-          "القول إنه أمر سهل"
+          "رفض المخاوف العاطفية للمريض تماما",
+          "تجنب الموضوع العاطفي الصعب كليا",
+          "إخبار المريض بأن العناية بالستوما سهلة"
         ],
         correctIndex: 0,
         explanation: "Psychological adjustment is a core part of stoma care.",
@@ -2278,16 +2278,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Diverticula most commonly occur in the:",
         questionAr: "الرتوج تحدث غالباً في:",
         options: [
-          "Duodenum",
-          "Oesophagus",
+          "Duodenal segment",
+          "Oesophageal region",
           "Sigmoid colon",
-          "Stomach"
+          "Stomach organ"
         ],
         optionsAr: [
-          "الإثنا عشر",
-          "المريء",
+          "جزء الإثنا عشر",
+          "منطقة المريء",
           "القولون السيني",
-          "المعدة"
+          "عضو المعدة"
         ],
         correctIndex: 2,
         explanation: "The sigmoid has the highest intraluminal pressure.",
@@ -2298,15 +2298,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Typical diverticulitis pain is in the:",
         questionAr: "ألم التهاب الرتوج النمطي في:",
         options: [
-          "Right shoulder",
+          "Right shoulder pain",
           "Epigastrium only",
-          "Chest",
+          "Chest wall pain",
           "Left iliac fossa"
         ],
         optionsAr: [
-          "الكتف الأيمن",
+          "ألم الكتف الأيمن",
           "المنطقة الشرسوفية فقط",
-          "الصَدْر",
+          "ألم جدار الصدر",
           "الحفرة الحرقفية اليسرى"
         ],
         correctIndex: 3,
@@ -2321,13 +2321,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "High fibre",
           "Low fibre",
           "High fat only",
-          "Fasting"
+          "Fasting therapy"
         ],
         optionsAr: [
           "عالي الألياف",
           "منخفض الألياف",
           "عالي الدهون فقط",
-          "الصيام"
+          "علاج الصيام"
         ],
         correctIndex: 0,
         explanation: "A high fibre diet softens stool and lowers intraluminal colonic pressure, helping to prevent diverticular disease.",
@@ -2338,15 +2338,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which test is preferred for acute diverticulitis?",
         questionAr: "أي فحص مفضل لالتهاب الرتوج الحاد؟",
         options: [
-          "Colonoscopy",
+          "Colonoscopy exam",
           "CT scan",
-          "Barium enema",
+          "Barium enema test",
           "Ultrasound of heart"
         ],
         optionsAr: [
-          "تنظير القولون",
+          "فحص تنظير القولون",
           "التصوير المقطعي المحوسب",
-          "حقنة الباريوم",
+          "اختبار حقنة الباريوم",
           "الموجات فوق الصوتية للقلب"
         ],
         correctIndex: 1,
@@ -2358,16 +2358,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why avoid colonoscopy during an acute attack?",
         questionAr: "لماذا يُتجنب التنظير أثناء النوبة الحادة؟",
         options: [
-          "It is painless",
-          "It is expensive",
+          "Procedure is painless",
+          "Test is very expensive",
           "Risk of perforation",
-          "It lowers fever"
+          "It lowers body fever"
         ],
         optionsAr: [
-          "إنه غير مؤلم",
-          "إنه مكلف",
+          "الإجراء غير مؤلم",
+          "الاختبار مكلف للغاية",
           "خطر الانثقاب",
-          "إنه خافض للحرارة"
+          "إنه يخفض حرارة الجسم"
         ],
         correctIndex: 2,
         explanation: "Colonoscopy is avoided during acute diverticulitis because the inflamed, fragile bowel wall carries a high perforation risk.",
@@ -2378,15 +2378,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A rigid abdomen with fever suggests:",
         questionAr: "بطن صلب مع حمى يوحي بـ:",
         options: [
-          "Gas",
-          "Hunger",
-          "Constipation",
+          "Intestinal gas buildup",
+          "Severe acute hunger",
+          "Bowel constipation issue",
           "Perforation and peritonitis"
         ],
         optionsAr: [
-          "الغازات",
-          "الجوع",
-          "الإمساك",
+          "تراكم الغازات المعوية",
+          "الجوع الشديد الحاد",
+          "مشكلة إمساك الأمعاء",
           "الانثقاب والتهاب البريتون"
         ],
         correctIndex: 3,
@@ -2399,15 +2399,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي عملية قد تعالج التهاب الصفاق العام من الرتوج؟",
         options: [
           "Hartmann procedure",
-          "Appendectomy",
+          "Appendectomy surgery",
           "Cholecystectomy",
-          "Hernia repair"
+          "Hernia repair surgery"
         ],
         optionsAr: [
           "عملية هارتمن",
-          "استئصال الزائدة الدودية",
+          "جراحة استئصال الزائدة",
           "استئصال المرارة",
-          "إصلاح الفتق"
+          "جراحة إصلاح الفتق"
         ],
         correctIndex: 0,
         explanation: "It removes the diseased segment with an end colostomy.",
@@ -2418,16 +2418,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication may present with passing gas in urine?",
         questionAr: "أي مضاعفة قد تظهر بخروج غاز في البول؟",
         options: [
-          "Abscess",
+          "An intra-abdominal abscess beside the sigmoid colon",
           "Colovesical fistula",
-          "Haemorrhoid",
-          "Polyp"
+          "Anal haemorrhoid",
+          "Colonic polyp"
         ],
         optionsAr: [
-          "الخراج",
+          "خراج داخل البطن بجوار القولون السيني في الجهة اليسرى",
           "الناسور القولوني المثاني",
-          "البواسير",
-          "السلائل"
+          "البواسير الشرجي",
+          "السلائل القولونية"
         ],
         correctIndex: 1,
         explanation: "Passing gas in the urine (pneumaturia) is a classic sign of a colovesical fistula connecting the bowel and bladder.",
@@ -2438,16 +2438,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which medicines should be avoided if possible?",
         questionAr: "أي أدوية تُتجنب إن أمكن؟",
         options: [
-          "Paracetamol",
-          "Fluids",
+          "Oral paracetamol drug",
+          "Intravenous fluids",
           "NSAIDs and opioids",
-          "Fibre"
+          "Dietary fibre intake"
         ],
         optionsAr: [
-          "الباراسيتامول",
-          "السوائل",
+          "دواء الباراسيتامول الفموي",
+          "السوائل الوريدية",
           "مضادات الالتهاب غير الستيرويدية والمواد الأفيونية",
-          "الألياف"
+          "تناول الألياف الغذائية"
         ],
         correctIndex: 2,
         explanation: "They are linked to complications and constipation.",
@@ -2458,15 +2458,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with diverticulitis has temperature 39, HR 120 and BP 88/50. The nurse should:",
         questionAr: "مريض التهاب رتوج حرارته 39 ونبضه 120 وضغطه 88/50. على الممرضة:",
         options: [
-          "Give oral fluids",
-          "Encourage fibre",
-          "Observe",
+          "Administer oral fluids",
+          "Encourage dietary fibre",
+          "Routine vital observe",
           "Start sepsis escalation immediately"
         ],
         optionsAr: [
-          "إعطاء سوائل عن طريق الفم",
-          "تشجيع الألياف",
-          "الملاحظة",
+          "إعطاء سوائل فموية",
+          "تشجيع الألياف الغذائية",
+          "ملاحظة العلامات الروتينية",
           "بدء تصعيد علاج تعفن الدم فوراً"
         ],
         correctIndex: 3,
@@ -2479,15 +2479,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض يسأل هل يتجنب المكسرات والبذور. النصيحة الحالية:",
         options: [
           "No need to avoid them",
-          "Avoid forever",
-          "Only eat seeds",
-          "Avoid all fibre"
+          "Avoid them forever",
+          "Only eat seed items",
+          "Avoid all fibre foods"
         ],
         optionsAr: [
           "لا حاجة لتجنبها",
           "تجنبها للأبد",
-          "تناول البذور فقط",
-          "تجنب جميع الألياف"
+          "تناول بذور فقط",
+          "تجنب طعام الألياف"
         ],
         correctIndex: 0,
         explanation: "Current evidence shows that patients with diverticular disease do not need to avoid nuts, seeds, or popcorn.",
@@ -2498,16 +2498,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After recovery a patient aged 60 should have:",
         questionAr: "بعد التعافي يجب أن يخضع مريض عمره 60 لـ:",
         options: [
-          "No follow-up",
+          "No clinical follow-up",
           "Colonoscopy to exclude cancer",
-          "Surgery always",
-          "Fasting"
+          "Required surgery always",
+          "Prolonged fasting with no further investigation planned"
         ],
         optionsAr: [
-          "بدون متابعة",
+          "بدون متابعة سريرية",
           "تنظير القولون لاستبعاد السرطان",
-          "الجراحة دائماً",
-          "الصيام"
+          "جراحة مطلوبة دائماً",
+          "الصيام المطول دون التخطيط لأي فحوصات إضافية لاحقة للمريض"
         ],
         correctIndex: 1,
         explanation: "A follow-up colonoscopy is recommended after acute diverticulitis recovery in older adults to rule out underlying malignancy.",
@@ -2529,15 +2529,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A rigid board-like abdomen suggests:",
         questionAr: "البطن الصلب كاللوح يوحي بـ:",
         options: [
-          "Gas",
-          "Hunger",
-          "Constipation",
+          "Bowel gas distension",
+          "Acute hunger state",
+          "Severe constipation",
           "Peritonitis"
         ],
         optionsAr: [
-          "غازات",
-          "الجوع",
-          "الإمساك",
+          "انتفاخ غازات الأمعاء",
+          "حالة الجوع الشديد",
+          "إمساك شديد وحاد",
           "التهاب البريتون"
         ],
         correctIndex: 3,
@@ -2550,13 +2550,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مرضى التهاب الصفاق عادة:",
         options: [
           "Lie still",
-          "Walk around",
+          "Active walking around",
           "Curl and roll",
           "Want to run"
         ],
         optionsAr: [
           "يستلقون بهدوء",
-          "يتجولون",
+          "التجول والتحرك بنشاط",
           "يتقورون ويتقلبون",
           "يرغبون في الجري"
         ],
@@ -2569,15 +2569,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "First priority in peritonitis with shock:",
         questionAr: "الأولوية الأولى في التهاب الصفاق مع صدمة:",
         options: [
-          "Feeding",
+          "Oral feeding",
           "ABC and IV access",
-          "Walking",
-          "Discharge"
+          "Ambulation walking",
+          "Hospital discharge"
         ],
         optionsAr: [
-          "التغذية",
+          "التغذية الفموية",
           "مجرى التنفس والتنفس والدورة الدموية والحصول على خط وريدي",
-          "المشي",
+          "المشي والحركة",
           "الخروج من المستشفى"
         ],
         correctIndex: 1,
@@ -2589,16 +2589,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Diet in suspected peritonitis:",
         questionAr: "الحمية في اشتباه التهاب الصفاق:",
         options: [
-          "Normal diet",
+          "Regular normal diet",
           "Fluids orally",
           "Nil by mouth",
-          "Snacks"
+          "Light snacks food"
         ],
         optionsAr: [
-          "نظام غذائي عادي",
+          "نظام غذائي عادي منتظم",
           "سوائل عن طريق الفم",
           "لا شيء عن طريق الفم",
-          "وجبات خفيفة"
+          "وجبات خفيفة خفيفة"
         ],
         correctIndex: 2,
         explanation: "Patients with suspected peritonitis must remain nil by mouth as emergency exploratory surgery is frequently required.",
@@ -2609,15 +2609,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Cloudy dialysate effluent suggests:",
         questionAr: "السائل الغائم في الغسيل يوحي بـ:",
         options: [
-          "Normal",
-          "Dehydration",
-          "Bleeding",
+          "Normal appearance",
+          "Body dehydration",
+          "Vascular bleeding",
           "Peritonitis"
         ],
         optionsAr: [
-          "طبيعي",
-          "الجفاف",
-          "النزيف",
+          "مظهر طبيعي عادي",
+          "جفاف الجسم الكامل",
+          "النزيف والأوعية الدموية",
           "التهاب البريتون"
         ],
         correctIndex: 3,
@@ -2630,15 +2630,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "SBP يُشخص بعدلات استسقاء فوق:",
         options: [
           "250 per microlitre",
-          "10",
-          "50",
-          "100000"
+          "10 neutrophils per microlitre",
+          "50 neutrophils per microlitre",
+          "100000 neutrophils per microlitre"
         ],
         optionsAr: [
           "250 لكل ميكرولتر",
-          "10",
-          "50",
-          "100000"
+          "10 عدلات لكل ميكرولتر من السائل",
+          "50 عدلة لكل ميكرولتر من السائل",
+          "100000 عدلة لكل ميكرولتر من السائل"
         ],
         correctIndex: 0,
         explanation: "This threshold confirms infection of ascites.",
@@ -2669,14 +2669,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests worsening shock?",
         questionAr: "أي علامة توحي بتفاقم الصدمة؟",
         options: [
-          "Good appetite",
-          "Warm skin",
+          "Healthy good appetite",
+          "Warm peripheral skin",
           "Falling urine output and BP",
-          "Normal HR"
+          "Normal heart rate"
         ],
         optionsAr: [
-          "شهية جيدة",
-          "جلد دافئ",
+          "شهية جيدة وصحية",
+          "جلد طرفي دافئ ودافئ",
           "انخفاض إخراج البول وضغط الدم",
           "معدل ضربات قلب طبيعي"
         ],
@@ -2689,15 +2689,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication follows postoperative bed rest?",
         questionAr: "أي مضاعفة تتبع الراحة بعد الجراحة؟",
         options: [
-          "Hunger",
-          "Rash",
-          "Eye strain",
+          "Acute hunger feeling",
+          "Cutaneous skin rash",
+          "Visual eye strain",
           "Atelectasis and thrombosis"
         ],
         optionsAr: [
-          "الجوع",
-          "طفح جلدي",
-          "إجهاد العين",
+          "شعور الجوع الشديد",
+          "طفح جلدي ظاهري",
+          "إجهاد العين البصري",
           "انكماش الرئة والجلطات"
         ],
         correctIndex: 3,
@@ -2710,15 +2710,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض بقرحة مثقوبة نبضه 130 وضغطه 80/50. على الممرضة:",
         options: [
           "Start resuscitation and escalate for emergency surgery",
-          "Give oral analgesia",
-          "Observe",
-          "Encourage fluids"
+          "Administer oral analgesia medication",
+          "Observe quietly and repeat the vital signs in a few hours",
+          "Encourage oral fluids consumption"
         ],
         optionsAr: [
           "بدء الإنعاش وإبلاغ الفريق الطبي لجراحة طارئة",
-          "إعطاء مسكنات عن طريق الفم",
-          "الملاحظة",
-          "تشجيع السوائل"
+          "إعطاء أدوية مسكنة عن طريق الفم",
+          "الملاحظة بهدوء وإعادة قياس العلامات الحيوية بعد بضع ساعات",
+          "تشجيع استهلاك السوائل الفموية"
         ],
         correctIndex: 0,
         explanation: "Tachycardia and hypotension in a perforated ulcer patient indicate septic shock, requiring immediate resuscitation and surgery.",
@@ -2729,16 +2729,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A cirrhotic patient with ascites has fever and abdominal pain. The nurse expects:",
         questionAr: "مريض تشمع مع استسقاء لديه حمى وألم بطن. تتوقع الممرضة:",
         options: [
-          "Discharge",
+          "Immediate hospital discharge",
           "Diagnostic paracentesis",
-          "No tests",
-          "High fibre diet"
+          "No diagnostic tests",
+          "High fibre meal diet"
         ],
         optionsAr: [
-          "الخروج من المستشفى",
+          "الخروج العاجل من المستشفى",
           "بزل تشخيصي للسوائل",
-          "بدون فحوصات",
-          "نظام غذائي عالي الألياف"
+          "بدون أي فحوصات تشخيصية",
+          "وجبة نظام غذائي غنية بالألياف"
         ],
         correctIndex: 1,
         explanation: "Fever and abdominal pain in a patient with cirrhosis and ascites require a diagnostic paracentesis to rule out spontaneous bacterial peritonitis.",
@@ -2749,16 +2749,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding after peritonitis surgery needs urgent reporting?",
         questionAr: "أي موجودة بعد جراحة الصفاق تحتاج إبلاغاً عاجلاً؟",
         options: [
-          "Mild soreness",
-          "Walking",
+          "Mild surgical soreness",
+          "Active patient walking",
           "Wound discharge, fever and rising pain",
-          "Appetite"
+          "Normal food appetite"
         ],
         optionsAr: [
-          "ألم خفيف",
-          "المشي",
+          "ألم جراحي طفيف وخفيف",
+          "مشي المريض ونشاطه",
           "إفرازات الجرح، الحمى وزيادة الألم",
-          "الشهية"
+          "شهية الطعام الطبيعية"
         ],
         correctIndex: 2,
         explanation: "Wound discharge, fever, and worsening pain postoperatively suggest deep infection, abscess formation, or wound dehiscence.",
@@ -2781,15 +2781,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "كتلة الفتق القابل للرد عادة:",
         options: [
           "Disappears on lying down",
-          "Is fixed",
-          "Is hot",
-          "Is black"
+          "Remains fixed in place",
+          "Feels hot to touch",
+          "Appears completely black"
         ],
         optionsAr: [
           "يختفي عند الاستلقاء",
-          "ثابت",
-          "ساخن",
-          "أسود"
+          "يبقى ثابتاً في مكانه",
+          "يشعر بأنه ساخن عند اللمس",
+          "يظهر بلون أسود تماماً"
         ],
         correctIndex: 0,
         explanation: "A reducible hernia lump typically flattens or disappears when the patient lies down as contents spontaneously return to the cavity.",
@@ -2820,16 +2820,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which activity raises hernia risk?",
         questionAr: "أي نشاط يرفع خطر الفتق؟",
         options: [
-          "Walking",
-          "Sleeping",
+          "Gentle physical walking activity",
+          "Extended resting in bed",
           "Heavy lifting and straining",
-          "Reading"
+          "Quiet book reading session"
         ],
         optionsAr: [
-          "المشي",
-          "النوم",
+          "نشاط المشي البدني الخفيف",
+          "الراحة الممتدة في السرير",
           "رفع الأثقال الثقيلة والجهد",
-          "القراءة"
+          "جلسة قراءة الكتب الهادئة"
         ],
         correctIndex: 2,
         explanation: "Heavy lifting and straining raise intra-abdominal pressure, sharply increasing hernia risk.",
@@ -2840,15 +2840,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After repair the patient should avoid:",
         questionAr: "بعد الإصلاح يجب أن يتجنب المريض:",
         options: [
-          "Walking",
-          "Fluids",
-          "Rest",
+          "Physical walking",
+          "Oral fluid drinks",
+          "Prolonged body rest",
           "Heavy lifting"
         ],
         optionsAr: [
-          "المشي",
-          "السوائل",
-          "الراحة",
+          "المشي البدني",
+          "مشروبات السوائل الفموية",
+          "الراحة المطولة للجسم",
           "رفع الأثقال الثقيلة"
         ],
         correctIndex: 3,
@@ -2880,16 +2880,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Signs of strangulated hernia include:",
         questionAr: "علامات الفتق المخنوق تشمل:",
         options: [
-          "Painless lump",
+          "A painless soft lump that reduces easily when lying down",
           "Severe pain, tender irreducible lump and vomiting",
-          "Reducible lump",
-          "Normal bowel"
+          "Reducible and non-tender mass",
+          "Normal bowel function and sounds"
         ],
         optionsAr: [
-          "كتلة غير مؤلمة",
+          "كتلة ناعمة غير مؤلمة تُرد بسهولة عند الاستلقاء على الظهر",
           "ألم شديد، كتلة مؤلمة وغير قابلة ردها مع قيء",
-          "كتلة قابلة للرد",
-          "أمعاء طبيعية"
+          "كتلة قابلة للرد وغير مؤلمة بالضغط",
+          "وظيفة وأصوات أمعاء طبيعية تماماً"
         ],
         correctIndex: 1,
         explanation: "Ischaemic bowel from a strangulated hernia causes severe pain, tenderness, and vomiting.",
@@ -2900,16 +2900,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why encourage cough support after repair?",
         questionAr: "لماذا ندعم الجرح عند السعال بعد الإصلاح؟",
         options: [
-          "Increase pain",
-          "Stop breathing",
+          "Increase surgical pain",
+          "Stop breathing pattern",
           "Reduce strain on the wound",
-          "Cause nausea"
+          "Cause frequent nausea"
         ],
         optionsAr: [
-          "زيادة الألم",
-          "وقف التنفس",
+          "زيادة الألم الجراحي",
+          "إيقاف نمط التنفس",
           "تقليل الضغط على الجرح",
-          "إحداث الغثيان"
+          "إحداث الغثيان المتكرر"
         ],
         correctIndex: 2,
         explanation: "Splinting the wound during coughing provides physical support and reduces strain on the repair.",
@@ -2920,15 +2920,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication needs reporting after groin repair?",
         questionAr: "أي مضاعفة تحتاج إبلاغاً بعد إصلاح الأربية؟",
         options: [
-          "Mild bruising",
-          "Tiredness",
-          "Appetite",
+          "Mild local bruising",
+          "General body tiredness",
+          "A temporary loss of appetite on the first day after surgery",
           "Inability to pass urine"
         ],
         optionsAr: [
-          "كدمات خفيفة",
-          "التعب",
-          "الشهية",
+          "كدمات موضعية خفيفة",
+          "التعب الجسدي العام",
+          "فقدان مؤقت للشهية في اليوم الأول بعد إجراء الجراحة",
           "عدم القدرة على التبول"
         ],
         correctIndex: 3,
@@ -2941,15 +2941,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أعراض الفتق الحجابي تشبه:",
         options: [
           "Reflux",
-          "Asthma only",
-          "Gout",
-          "Rash"
+          "Asthma-like symptoms",
+          "Gout symptoms",
+          "Skin rash condition"
         ],
         optionsAr: [
           "الارتجاع المريئي",
-          "الربو فقط",
-          "النقرس",
-          "طفح جلدي"
+          "أعراض تشبه الربو",
+          "أعراض النقرس",
+          "حالة الطفح الجلدي"
         ],
         correctIndex: 0,
         explanation: "A hiatus hernia allows stomach protrusion through the diaphragm, commonly triggering acid reflux.",
@@ -2960,16 +2960,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient has painful irreducible groin lump and vomiting. The nurse should:",
         questionAr: "مريض لديه كتلة أربية مؤلمة غير قابلة للرد وقيء. على الممرضة:",
         options: [
-          "Massage the lump",
+          "Firmly massage the irreducible lump",
           "Escalate urgently and keep nil by mouth",
-          "Give laxative",
-          "Observe"
+          "Give oral laxative medication to patient",
+          "Observe the patient condition in room"
         ],
         optionsAr: [
-          "تدليك الكتلة",
+          "تدليك الكتلة غير القابلة للرد بقوة",
           "إبلاغ الفريق الطبي فوراً والامتناع عن تناول أي شيء عن طريق الفم",
-          "إعطاء ملين",
-          "الملاحظة"
+          "إعطاء دواء ملين فموياً للمريض",
+          "ملاحظة حالة المريض في الغرفة"
         ],
         correctIndex: 1,
         explanation: "Suspected strangulation requires emergency surgery.",
@@ -2980,16 +2980,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A man after hernia repair has painful scrotal swelling. Likely cause:",
         questionAr: "رجل بعد إصلاح فتق لديه تورم صفني مؤلم. السبب المرجح:",
         options: [
-          "Normal",
+          "Normal postoperative finding",
           "Constipation",
           "Haematoma",
-          "Allergy"
+          "Allergic reaction"
         ],
         optionsAr: [
-          "طبيعي",
+          "نتيجة جراحية طبيعية",
           "الإمساك",
           "ورم دموي",
-          "حساسية"
+          "تفاعل تحسسي"
         ],
         correctIndex: 2,
         explanation: "Painful scrotal swelling post-repair often points to bleeding into tissue spaces forming a haematoma.",
@@ -3000,15 +3000,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which discharge advice is best?",
         questionAr: "أي نصيحة خروج هي الأفضل؟",
         options: [
-          "Heavy lifting at once",
-          "Lie flat for weeks",
-          "No fluids",
+          "Perform heavy lifting at once",
+          "Lie flat in bed for weeks",
+          "Consume no fluids at any time",
           "Avoid constipation, smoke cessation and gradual activity"
         ],
         optionsAr: [
-          "رفع الأثقال الثقيلة فوراً",
-          "الاستلقاء بشكل مسطح لأسابيع",
-          "بدون سوائل",
+          "القيام برفع الأثقال الثقيلة فوراً",
+          "الاستلقاء بشكل مسطح في السرير لأسابيع",
+          "عدم استهلاك أي سوائل في أي وقت",
           "تجنب الإمساك، الإقلاع عن التدخين والنشاط التدريجي"
         ],
         correctIndex: 3,
@@ -3051,16 +3051,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Steatorrhoea is stool that is:",
         questionAr: "الإسهال الدهني هو براز:",
         options: [
-          "Black",
-          "Watery clear",
+          "Dark tarry stool appearance",
+          "Watery clear fluid stool",
           "Pale, offensive and floating",
-          "Hard"
+          "Hard firm formed stool"
         ],
         optionsAr: [
-          "أسود",
-          "صافٍ مائي",
+          "مظهر براز قطرانى داكن اللون",
+          "براز سائل صافٍ مائي المظهر",
           "شاحب وذو رائحة كريهة وطافٍ",
-          "صلب"
+          "براز صلب متماسك وقوي القوام"
         ],
         correctIndex: 2,
         explanation: "Steatorrhoea features pale, foul-smelling, and floating stools due to fat malabsorption.",
@@ -3071,15 +3071,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Treatment of coeliac disease is:",
         questionAr: "علاج الداء الزلاقي:",
         options: [
-          "Steroids only",
-          "Surgery",
-          "Antibiotics",
+          "Corticosteroid therapy alone",
+          "Surgical bowel resection",
+          "Broad spectrum antibiotics",
           "Lifelong gluten-free diet"
         ],
         optionsAr: [
-          "مستحضرات الستيرويد فقط",
-          "جراحة",
-          "مضادات حيوية",
+          "علاج الكورتيكوستيرويد بمفرده",
+          "استئصال جراحي للأمعاء",
+          "مضادات حيوية واسعة النطاق",
           "حمية خالية من الجلوتين مدى الحياة"
         ],
         correctIndex: 3,
@@ -3092,15 +3092,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يُستخدم أولاً للكشف عن الزلاقي؟",
         options: [
           "Tissue transglutaminase antibodies",
-          "Chest X-ray",
-          "ECG",
-          "Spirometry"
+          "Routine chest radiograph scan",
+          "Standard 12 lead ECG tracing",
+          "Bedside spirometry lung test"
         ],
         optionsAr: [
           "أجسام مضادة للترانسغلوتاميناس النسيجي",
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب الكهربائي",
-          "قياس التنفس"
+          "فحص تصوير شعاعي روتيني للصدر",
+          "تخطيط قلب كهربائي قياسي بـ12 اتجاهاً",
+          "اختبار قياس وظائف الرئة بجانب السرير"
         ],
         correctIndex: 0,
         explanation: "Tissue transglutaminase antibodies are the most sensitive initial screening test for coeliac disease.",
@@ -3111,16 +3111,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why must patients eat gluten before testing?",
         questionAr: "لماذا يجب تناول الغلوتين قبل الفحص؟",
         options: [
-          "To reduce pain",
+          "To reduce abdominal pain and discomfort",
           "Antibodies and biopsy may be falsely normal otherwise",
-          "To lose weight",
-          "To check diet"
+          "To lose excess body weight safely",
+          "To check whether the usual diet is balanced and varied enough"
         ],
         optionsAr: [
-          "لتقليل الألم",
+          "لتقليل ألم البطن والانزعاج المرتبط به",
           "قد تكون الأجسام المضادة وخزعة الأنسجة طبيعية بشكل خاطئ بخلاف ذلك",
-          "لإنقاص الوزن",
-          "للتحقق من النظام الغذائي"
+          "لإنقاص الوزن الزائد للجسم بشكل آمن",
+          "للتحقق مما إذا كان النظام الغذائي المعتاد متوازناً ومتنوعاً بما يكفي"
         ],
         correctIndex: 1,
         explanation: "Without gluten exposure, results can be false negatives.",
@@ -3151,15 +3151,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which skin condition is linked with coeliac disease?",
         questionAr: "أي حالة جلدية ترتبط بالزلاقي؟",
         options: [
-          "Psoriasis only",
-          "Eczema only",
-          "Acne",
+          "Psoriasis skin condition only",
+          "Eczema skin dermatitis only",
+          "Acne vulgaris skin spots",
           "Dermatitis herpetiformis"
         ],
         optionsAr: [
-          "الصدفية فقط",
-          "الإكزيما فقط",
-          "حب الشباب",
+          "حالة الصدفية الجلدية فقط",
+          "التهاب الجلد الإكزيما فقط",
+          "بثور حب الشباب الشائع",
           "التهاب الجلد الهربسي الشكل"
         ],
         correctIndex: 3,
@@ -3191,16 +3191,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which ingredient may hide gluten?",
         questionAr: "أي مكون قد يخفي الغلوتين؟",
         options: [
-          "Fresh fruit",
+          "Fresh raw fruit snack items",
           "Sauces and some medicine fillers",
-          "Plain rice",
-          "Fresh meat"
+          "Plain cooked white rice food",
+          "Fresh raw meat protein cuts"
         ],
         optionsAr: [
-          "الفواكه الطازجة",
+          "وجبات الفواكه الطازجة النيئة خفيفة",
           "الصلصات وبعض حشوات الأدوية",
-          "الأرز العادي",
-          "اللحوم الطازجة"
+          "طعام الأرز الأبيض المطهو العادي",
+          "قطع بروتين اللحوم الطازجة النيئة"
         ],
         correctIndex: 1,
         explanation: "Hidden gluten is frequently found in processed sauces and some medication fillers, requiring label checks.",
@@ -3211,16 +3211,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A coeliac patient on a strict diet still has symptoms. The nurse should:",
         questionAr: "مريض زلاقي على حمية صارمة ما زالت لديه أعراض. على الممرضة:",
         options: [
-          "Stop diet",
-          "Increase gluten",
+          "Stop gluten free diet completely",
+          "Increase the amount of gluten eaten each day to build tolerance",
           "Explore hidden gluten and refer to a dietitian",
-          "Ignore"
+          "Ignore symptoms and wait"
         ],
         optionsAr: [
-          "إيقاف الحمية",
-          "زيادة الجلوتين",
+          "إيقاف الحمية الخالية من الجلوتين تماماً",
+          "زيادة كمية الجلوتين المتناولة يومياً لبناء قدرة على تحمله تدريجياً",
           "استقصاء الجلوتين الخفي والتحويل إلى أخصائي تغذية",
-          "تجاهل الأمر"
+          "تجاهل الأعراض والانتظار بدون تدخل"
         ],
         correctIndex: 2,
         explanation: "Persistent symptoms usually stem from cross-contamination; explore hidden gluten and refer to a dietitian.",
@@ -3231,15 +3231,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with untreated coeliac disease has bone pain and fractures. Likely cause:",
         questionAr: "مريض زلاقي غير معالج لديه ألم عظام وكسور. السبب المرجح:",
         options: [
-          "Gout",
-          "Tendinitis",
-          "Anxiety",
+          "Metabolic gout arthropathy arthritis",
+          "Chronic joint tendinitis inflammation",
+          "Generalized psychological anxiety stress",
           "Osteoporosis or osteomalacia from calcium and vitamin D malabsorption"
         ],
         optionsAr: [
-          "النقرس",
-          "التهاب الأوتار",
-          "القلق",
+          "التهاب المفاصل النقري الاستقلابي المرضي",
+          "التهاب الأوتار المفصلية المزمن المرتبط",
+          "التوتر والقلق النفسي العام المصاحب",
           "هشاشة العظام أو لين العظام الناتج عن سوء امتصاص الكالسيوم وفيتامين D"
         ],
         correctIndex: 3,
@@ -3252,15 +3252,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يُطعم مرضى الزلاقي ضد المكورات الرئوية؟",
         options: [
           "Hyposplenism increases infection risk",
-          "To lose weight",
-          "To treat rash",
-          "To reduce stool"
+          "To lose excess body weight safely",
+          "To treat skin rash lesions directly",
+          "To reduce bowel stool frequency daily"
         ],
         optionsAr: [
           "قصور الطحال يزيد من خطر العدوى",
-          "لإنقاص الوزن",
-          "لعلاج الطفح الجلدي",
-          "لتقليل البراز"
+          "لإنقاص الوزن الزائد للجسم بشكل آمن",
+          "لعلاج آفات الطفح الجلدي بشكل مباشر",
+          "لتقليل تكرار براز الأمعاء اليومي"
         ],
         correctIndex: 0,
         explanation: "Hyposplenism from coeliac disease impairs immune clearance, significantly increasing infection risk.",
@@ -3282,16 +3282,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Most common cause of cirrhosis in many countries:",
         questionAr: "أشيع أسباب التشمع في كثير من الدول:",
         options: [
-          "Asthma",
-          "Gout",
+          "Asthma pulmonary condition",
+          "Gout joint disease",
           "Alcohol and viral hepatitis",
-          "Anaemia"
+          "Anaemia blood disorder"
         ],
         optionsAr: [
-          "الربو",
-          "النقرس",
+          "حالة الربو الرئوية",
+          "مرض النقرس المفاصل",
           "الكحول والالتهاب الكبدي الفيروسي",
-          "فقر الدم"
+          "اضطراب الدم فقر الدم"
         ],
         correctIndex: 2,
         explanation: "Chronic injury from these causes leads to fibrosis.",
@@ -3302,15 +3302,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign shows liver disease?",
         questionAr: "أي علامة تدل على مرض كبدي؟",
         options: [
-          "Wheeze",
-          "Tremor",
-          "Barrel chest",
+          "Wheeze sound",
+          "Tremor action",
+          "Barrel chest shape",
           "Spider naevi"
         ],
         optionsAr: [
-          "الأزيز",
-          "الرعاش",
-          "الصدر البرميلي",
+          "صوت الأزيز",
+          "حركة الرعاش",
+          "شكل الصدر البرميلي",
           "الوحمات العنكبوتية"
         ],
         correctIndex: 3,
@@ -3323,15 +3323,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "المراقبة اليومية في الاستسقاء تشمل:",
         options: [
           "Weight and girth",
-          "Height",
-          "Vision",
-          "Hearing"
+          "Height metric",
+          "Vision acuity test",
+          "Hearing test"
         ],
         optionsAr: [
           "الوزن ومحيط البطن",
-          "الطول",
-          "الرؤية",
-          "السمع"
+          "مقياس الطول",
+          "اختبار حدة الرؤية",
+          "اختبار السمع"
         ],
         correctIndex: 0,
         explanation: "Daily weight and girth show fluid accumulation or loss.",
@@ -3342,16 +3342,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug is used for ascites?",
         questionAr: "أي دواء يُستخدم للاستسقاء؟",
         options: [
-          "Insulin",
+          "Insulin hormone",
           "Spironolactone",
-          "Warfarin",
-          "Digoxin"
+          "Warfarin pill",
+          "Digoxin drug"
         ],
         optionsAr: [
-          "الأنسولين",
+          "هرمون الأنسولين",
           "سبيرونولاكتون",
-          "وارفارين",
-          "ديجوكسين"
+          "دواء وارفارين",
+          "دواء ديجوكسين"
         ],
         correctIndex: 1,
         explanation: "It blocks aldosterone-driven sodium retention.",
@@ -3362,16 +3362,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why is a late evening snack advised?",
         questionAr: "لماذا تُنصح بوجبة مسائية؟",
         options: [
-          "Raises BP",
-          "Causes weight loss",
+          "Raises the blood pressure during the night while asleep",
+          "Causes body mass loss",
           "Reduces overnight catabolism",
-          "Prevents bleeding"
+          "Prevents vascular bleeding"
         ],
         optionsAr: [
-          "يرفع ضغط الدم",
-          "يسبب فقدان الوزن",
+          "يرفع ضغط الدم أثناء الليل خلال ساعات النوم العميق",
+          "يسبب فقدان كتلة الجسم",
           "يقلل من تقويض الأنسجة ليلاً",
-          "يمنع النزيف"
+          "يمنع النزيف الوعائي"
         ],
         correctIndex: 2,
         explanation: "Cirrhotic patients have depleted glycogen stores, so a late evening snack reduces overnight catabolism.",
@@ -3382,15 +3382,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication presents with fever and abdominal pain in ascites?",
         questionAr: "أي مضاعفة تظهر بحمى وألم بطن مع الاستسقاء؟",
         options: [
-          "Appendicitis",
-          "Hernia",
-          "Gastritis",
+          "Acute appendicitis inflammation",
+          "Abdominal wall hernia",
+          "Inflammatory gastritis condition",
           "Spontaneous bacterial peritonitis"
         ],
         optionsAr: [
-          "التهاب الزائدة الدودية",
-          "الفتق",
-          "التهاب المعدة",
+          "التهاب الزائدة الحاد",
+          "فتق جدار البطن",
+          "حالة التهاب المعدة",
           "التهاب البريتون البكتيري العفوي"
         ],
         correctIndex: 3,
@@ -3403,15 +3403,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يكشف سرطان الخلايا الكبدية؟",
         options: [
           "Ultrasound every six months",
-          "Chest X-ray",
-          "ECG",
-          "Spirometry"
+          "Thoracic X-ray imaging",
+          "Cardiac ECG rhythm test",
+          "Spirometry to measure the forced expiratory volume of the lungs"
         ],
         optionsAr: [
           "الموجات فوق الصوتية كل ستة أشهر",
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب الكهربائي",
-          "قياس التنفس"
+          "تصوير الصدر بالأشعة",
+          "اختبار نظم القلب الكهربائي",
+          "قياس التنفس لقياس حجم الزفير القسري في الرئتين بدقة"
         ],
         correctIndex: 0,
         explanation: "Cirrhosis carries a high risk for hepatocellular carcinoma, requiring regular ultrasound surveillance.",
@@ -3422,16 +3422,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug class should be avoided in cirrhosis?",
         questionAr: "أي صنف دوائي يُتجنب في التشمع؟",
         options: [
-          "Vitamins",
+          "Dietary supplement vitamins",
           "NSAIDs and sedatives",
-          "Lactulose",
-          "Spironolactone"
+          "Osmotic laxative lactulose",
+          "Diuretic spironolactone pill"
         ],
         optionsAr: [
-          "الفيتامينات",
+          "مكملات الفيتامينات الغذائية",
           "مضادات الالتهاب غير الستيرويدية والمهدئات",
-          "لاكتولوز",
-          "سبيرونولاكتون"
+          "ملين لاكتولوز الأسموزي",
+          "حبة سبيرونولاكتون المدرة"
         ],
         correctIndex: 1,
         explanation: "They risk renal failure, bleeding and encephalopathy.",
@@ -3442,16 +3442,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which lab finding shows reduced synthetic function?",
         questionAr: "أي موجودة مخبرية تدل على ضعف التصنيع؟",
         options: [
-          "High haemoglobin",
-          "Low CRP",
+          "Elevated red haemoglobin",
+          "Low inflammatory protein",
           "Prolonged INR and low albumin",
-          "High calcium"
+          "Elevated serum calcium"
         ],
         optionsAr: [
-          "ارتفاع الهيموجلوبين",
-          "انخفاض البروتين التفاعلي C",
+          "هيموجلوبين الأحمر المرتفع",
+          "بروتين الالتهاب المنخفض",
           "ارتفاع زمن INR وانخفاض الألبومين",
-          "ارتفاع الكالسيوم"
+          "كالسيوم المصل المرتفع"
         ],
         correctIndex: 2,
         explanation: "Clotting factors and albumin are made in the liver.",
@@ -3462,15 +3462,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A cirrhotic patient becomes confused and sleepy. The nurse suspects:",
         questionAr: "مريض تشمع أصبح مشوشاً ونعساناً. تشتبه الممرضة في:",
         options: [
-          "Anxiety",
-          "Hunger",
-          "Boredom",
+          "Anxiety about the illness and being admitted to hospital",
+          "Hunger nutritional state",
+          "Boredom mental state",
           "Hepatic encephalopathy and checks for triggers"
         ],
         optionsAr: [
-          "القلق",
-          "الجوع",
-          "الملل",
+          "القلق بشأن المرض والدخول إلى المستشفى للعلاج والمتابعة",
+          "الحالة الغذائية للجوع",
+          "الحالة العقلية للملل",
           "اعتلال الدماغ الكبدي والتحقق من المحفزات"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض استسقاء بوله 200 مل في 24 ساعة وكرياتينينه يرتفع. اشتبه بـ:",
         options: [
           "Hepatorenal syndrome or dehydration",
-          "Normal",
-          "Asthma",
-          "Gout"
+          "Normal renal function",
+          "Asthma respiratory condition",
+          "Gout metabolic joint disorder"
         ],
         optionsAr: [
           "متلازمة الكبد الكليوي أو الجفاف",
-          "طبيعي",
-          "الربو",
-          "النقرس"
+          "وظيفة الكلى الطبيعية",
+          "حالة الربو التنفسية",
+          "اضطراب المفاصل الاستقلابي النقرس"
         ],
         correctIndex: 0,
         explanation: "Needs urgent review and albumin or terlipressin.",
@@ -3505,13 +3505,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "I will drink wine moderately",
           "I will avoid alcohol and ibuprofen",
           "I will take ibuprofen for pain",
-          "I will skip lactulose"
+          "I will skip laxative syrup"
         ],
         optionsAr: [
           "سأشرب النبيذ باعتدال",
           "سأتجنب الكحول والإيبوبروفين",
           "سأتناول الإيبوبروفين للألم",
-          "سأتخلى عن اللاكتولوز"
+          "سأترك شراب الملين"
         ],
         correctIndex: 1,
         explanation: "Both alcohol and ibuprofen are hepatotoxic and can precipitate severe complications in liver disease.",
@@ -3535,13 +3535,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Calcium",
           "Insulin",
-          "Iron",
+          "Iron mineral element",
           "Ammonia"
         ],
         optionsAr: [
           "الكالسيوم",
           "الأنسولين",
-          "الحديد",
+          "عنصر الحديد المعدني",
           "الأمونيا"
         ],
         correctIndex: 3,
@@ -3554,15 +3554,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الرفرفة هي:",
         options: [
           "A flapping tremor of outstretched hands",
-          "A rash",
-          "A cough",
-          "A murmur"
+          "A skin rash lesion",
+          "A persistent cough reflex",
+          "A cardiac murmur sound"
         ],
         optionsAr: [
           "رعشة رفرافية في اليدين الممتدتين",
-          "طفح جلدي",
-          "سعال",
-          "نفخة قلبية"
+          "آفة طفح جلدي",
+          "منعكس سعال مستمر",
+          "صوت نفخة قلبية"
         ],
         correctIndex: 0,
         explanation: "Asterixis is a characteristic flapping tremor of outstretched hands seen in hepatic encephalopathy.",
@@ -3573,16 +3573,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Lactulose aims to produce:",
         questionAr: "اللاكتولوز يهدف إلى إنتاج:",
         options: [
-          "Hard stool",
+          "Hard formed stool consistency",
           "2 to 3 soft stools daily",
-          "No stool",
-          "Watery stool 10 times"
+          "No stool elimination output",
+          "Watery loose stool 10 times"
         ],
         optionsAr: [
-          "براز صلب",
+          "قوام براز صلب ومتشكل",
           "2 إلى 3 براز لين يومياً",
-          "لا براز",
-          "براز مائي 10 مرات"
+          "عدم إخراج أي براز",
+          "براز مائي رخو 10 مرات"
         ],
         correctIndex: 1,
         explanation: "Lactulose acidifies the gut lumen to trap ammonia, with the target of 2 to 3 soft stools daily.",
@@ -3613,15 +3613,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which is a common precipitant?",
         questionAr: "أي محرض شائع؟",
         options: [
-          "Walking",
-          "Good sleep",
-          "Hydration",
+          "Physical walking activity",
+          "Good restorative sleep",
+          "Fluid hydration status",
           "GI bleeding or infection"
         ],
         optionsAr: [
-          "المشي",
-          "النوم الجيد",
-          "الترطيب",
+          "نشاط المشي البدني",
+          "نوم تصحيحي جيد",
+          "حالة ترطيب السوائل",
           "نزيف الجهاز الهضمي أو العدوى"
         ],
         correctIndex: 3,
@@ -3655,14 +3655,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Cause diarrhoea",
           "Prevent recurrence",
-          "Treat pain",
-          "Treat gout"
+          "Treat physical pain",
+          "Treat joint gout condition"
         ],
         optionsAr: [
           "إحداث إسهال",
           "منع الانتكاس",
-          "علاج الألم",
-          "علاج النقرس"
+          "علاج الألم الجسدي",
+          "علاج حالة نقرس المفاصل"
         ],
         correctIndex: 1,
         explanation: "Rifaximin is a non-absorbable antibiotic that targets gut bacteria to reduce ammonia production.",
@@ -3674,15 +3674,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي نمط نوم علامة مبكرة؟",
         options: [
           "Insomnia only",
-          "Normal sleep",
+          "Normal sleep pattern",
           "Day-night reversal",
-          "Sleepwalking"
+          "Sleepwalking behavior"
         ],
         optionsAr: [
           "الأرق فقط",
-          "النوم الطبيعي",
+          "نمط النوم الطبيعي",
           "انعكاس الليل والنهار",
-          "المشي أثناء النوم"
+          "سلوك المشي أثناء النوم"
         ],
         correctIndex: 2,
         explanation: "Day-night sleep reversal is a classic early sign of grade 1 hepatic encephalopathy.",
@@ -3693,15 +3693,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which dietary advice is currently recommended?",
         questionAr: "أي نصيحة غذائية موصى بها حالياً؟",
         options: [
-          "Strict protein restriction",
-          "Starvation",
-          "High salt",
+          "Strict dietary protein restriction",
+          "Complete starvation period",
+          "High salt diet intake",
           "Adequate protein with late snack"
         ],
         optionsAr: [
-          "تقييد صارم للبروتين",
-          "الامتناع عن الطعام",
-          "ملح مرتفع",
+          "تقييد صارم للبروتين الغذائي",
+          "فترة امتناع تامة عن الطعام",
+          "تناول نظام غني بالملح",
           "بروتين كافٍ مع وجبة خفيفة متأخرة"
         ],
         correctIndex: 3,
@@ -3714,15 +3714,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض تشمع لديه تشوش جديد وبراز أسود. الإجراء الأول:",
         options: [
           "ABC, check vitals and escalate for GI bleed",
-          "Give sedative",
-          "Discharge",
-          "Give protein shake"
+          "Give a sedative to settle the confusion and help him sleep peacefully through the night",
+          "Discharge patient home now",
+          "Provide high protein shake drink"
         ],
         optionsAr: [
           "تقييم مجرى الهواء والتنفس والدورة الدموية، فحص العلامات الحيوية والتصعيد لنزيف الجهاز الهضمي",
-          "إعطاء مهدئ",
-          "خروج المريض",
-          "إعطاء مخفوق البروتين"
+          "إعطاء مهدئ لتهدئة الارتباك ومساعدته على النوم بهدوء طوال ساعات الليل دون إزعاج أو مراقبة بسلام",
+          "خروج المريض للمنزل الآن",
+          "توفير مشروب مخفوق بروتين عالي"
         ],
         correctIndex: 0,
         explanation: "Bleeding is a major trigger and life threatening.",
@@ -3733,16 +3733,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on lactulose has 6 watery stools and dizziness. The nurse should:",
         questionAr: "مريض على لاكتولوز لديه 6 براز مائي ودوار. على الممرضة:",
         options: [
-          "Increase dose",
+          "Double lactulose drug dose",
           "Report for dose review and check electrolytes and volume",
-          "Stop fluids",
-          "Ignore"
+          "Completely stop oral fluids",
+          "Completely ignore the symptoms"
         ],
         optionsAr: [
-          "زيادة الجرعة",
+          "مضاعفة جرعة دواء اللاكتولوز",
           "الإبلاغ لمراجعة الجرعة وفحص الكهارل والحجم",
-          "إيقاف السوائل",
-          "التجاهل"
+          "إيقاف السوائل الفموية تماماً",
+          "تجاهل الأعراض تماماً"
         ],
         correctIndex: 1,
         explanation: "Frequent watery stools indicate lactulose overdose, risking dehydration and severe electrolyte imbalance.",
@@ -3753,16 +3753,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A drowsy patient with grade 3 encephalopathy needs:",
         questionAr: "مريض نعسان بدرجة 3 يحتاج:",
         options: [
-          "Free walking",
-          "Sedatives",
+          "Unsupervised free walking activity",
+          "Sedatives to keep her asleep and prevent her wandering",
           "Airway monitoring and nursing supervision",
-          "Large meal"
+          "Eat a large meal portion"
         ],
         optionsAr: [
-          "المشي الحر",
-          "المهدئات",
+          "نشاط مشي حر بدون إشراف",
+          "المهدئات لإبقائها نائمة ومنعها من التجول خارج السرير ليلاً",
           "مراقبة مجرى الهواء والإشراف التمريضي",
-          "وجبة كبيرة"
+          "تناول وجبة طعام كبيرة الحجم"
         ],
         correctIndex: 2,
         explanation: "Aspiration risk rises with reduced consciousness.",
@@ -3804,16 +3804,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests portal hypertension?",
         questionAr: "أي علامة توحي بفرط الضغط البابي؟",
         options: [
-          "Wheeze",
+          "Respiratory wheeze sound",
           "Caput medusae",
-          "Clubbing only",
-          "Rash"
+          "Digital clubbing only",
+          "Dermal skin rash eruption"
         ],
         optionsAr: [
-          "أزيز",
+          "صوت أزيز تنفسي بالحالة",
           "رأس الميدوسا (توسع الأوردة البطنية)",
-          "تعقر الأصابع فقط",
-          "طفح جلدي"
+          "تعقر الأصابع باليد فقط",
+          "طفح جلدي ظاهر بالبشرة"
         ],
         correctIndex: 1,
         explanation: "Caput medusae consists of dilated periumbilical collateral veins caused by portal hypertension.",
@@ -3824,16 +3824,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "First action in variceal bleeding:",
         questionAr: "الإجراء الأول في نزف الدوالي:",
         options: [
-          "Oral fluids",
-          "Food",
+          "Oral fluid intake drinks",
+          "Solid food meal intake",
           "ABC and large-bore access",
-          "Discharge"
+          "Patient hospital discharge"
         ],
         optionsAr: [
-          "السوائل الفموية",
-          "الطعام",
+          "شرب السوائل عبر الفم",
+          "تناول وجبات الطعام الغذائية",
           "تقييم مجرى الهواء والتنفس والدورة الدموية وتوفير قنية وريدية واسعة",
-          "خروج المريض"
+          "خروج المريض من المستشفى"
         ],
         correctIndex: 2,
         explanation: "Life-threatening bleeding needs resuscitation.",
@@ -3844,15 +3844,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug is used for prophylaxis?",
         questionAr: "أي دواء يُستخدم للوقاية؟",
         options: [
-          "Insulin",
+          "Insulin injection hormone",
           "Furosemide",
-          "Digoxin",
+          "Digoxin medication drug",
           "Propranolol"
         ],
         optionsAr: [
-          "الأنسولين",
+          "هرمون حقن الأنسولين",
           "الفوروسيميد",
-          "الديجوكسين",
+          "دواء عقار الديجوكسين",
           "البروبرانولول"
         ],
         correctIndex: 3,
@@ -3865,15 +3865,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "العلاج التنظيري للدوالي هو:",
         options: [
           "Band ligation",
-          "Skin graft",
-          "Dialysis",
-          "Biopsy"
+          "Surgical skin graft area",
+          "Hemodialysis machine unit",
+          "Tissue biopsy procedure"
         ],
         optionsAr: [
           "ربط الدوالي",
-          "طعم جلدي",
-          "غسيل كلوي",
-          "خزعة"
+          "منطقة طعم جلدي جراحي",
+          "وحدة جهاز غسيل الكلى",
+          "إجراء أخذ خزعة نسيجية"
         ],
         correctIndex: 0,
         explanation: "Endoscopic band ligation mechanically obliterates oesophageal varices to control and prevent bleeding.",
@@ -3886,14 +3886,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Adrenaline",
           "Terlipressin",
-          "Dopamine",
-          "Atropine"
+          "Dopamine infusion drug",
+          "Atropine injection drug"
         ],
         optionsAr: [
           "الأدرينالين",
           "الترليبريسين",
-          "الدوبامين",
-          "الأتروبين"
+          "دواء تسريب الدوبامين",
+          "دواء حقن الأتروبين"
         ],
         correctIndex: 1,
         explanation: "It constricts splanchnic vessels and lowers portal inflow.",
@@ -3904,16 +3904,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why is over-transfusion avoided?",
         questionAr: "لماذا يُتجنب الإفراط في النقل؟",
         options: [
-          "It lowers BP",
-          "It causes fever",
+          "It significantly lowers blood pressure levels",
+          "It directly causes acute body fever episodes",
           "It raises portal pressure and rebleeding",
-          "It stops clotting"
+          "It completely stops normal blood clotting action"
         ],
         optionsAr: [
-          "يخفض ضغط الدم",
-          "يسبب حمى",
+          "إنه يخفض مستويات ضغط الدم بشكل ملحوظ",
+          "إنه يسبب نوبات حمى جسمية حادة مباشرة",
           "يرفع الضغط البابي ويعيد النزيف",
-          "يوقف التخثر"
+          "إنه يوقف عملية تخثر الدم الطبيعية تماماً"
         ],
         correctIndex: 2,
         explanation: "Over-transfusion increases portal venous pressure, which can dislodge clots and trigger rebleeding.",
@@ -3924,15 +3924,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication of banding needs reporting?",
         questionAr: "أي مضاعفة للربط تحتاج إبلاغاً؟",
         options: [
-          "Mild thirst",
-          "Better appetite",
-          "Walking",
+          "Mild throat thirst sensation",
+          "Better daily appetite status",
+          "Active patient walking motion",
           "Chest pain and dysphagia"
         ],
         optionsAr: [
-          "عطش خفيف",
-          "شهية أفضل",
-          "المشي",
+          "إحساس بالعطش الخفيف بالحلق",
+          "حالة شهية يومية أفضل حالاً",
+          "حركة مشي للمريض بنشاط تام",
           "ألم في الصدر وصعوبة في البلع"
         ],
         correctIndex: 3,
@@ -3964,16 +3964,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with varices vomits 500 mL blood and has HR 130. The nurse should:",
         questionAr: "مريض بدوالٍ قاء 500 مل دماً ونبضه 130. على الممرضة:",
         options: [
-          "Give oral fluids",
+          "Administer prescribed oral fluids by mouth route",
           "Start resuscitation and call for urgent endoscopy",
-          "Give aspirin",
-          "Observe"
+          "Administer oral aspirin medication pill for pain",
+          "Strictly observe vital signs without any action"
         ],
         optionsAr: [
-          "إعطاء سوائل فموية",
+          "إعطاء السوائل الموصوفة عن طريق الفم للمريض",
           "بدء الإنعاش وطلب منظار عاجل",
-          "إعطاء الأسبرين",
-          "المراقبة"
+          "إعطاء حبة دواء الأسبرين الفموية لتسكين الألم",
+          "مراقبة العلامات الحيوية بدقة دون أي إجراء علاجي"
         ],
         correctIndex: 1,
         explanation: "Massive variceal bleeding needs immediate action.",
@@ -3984,16 +3984,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which statement shows understanding of propranolol therapy?",
         questionAr: "أي عبارة تدل على فهم علاج البروبرانولول؟",
         options: [
-          "I can stop it when well",
-          "I take extra doses",
+          "I can safely stop taking it when feeling well again",
+          "I always take extra medication doses when needed badly",
           "I should not stop it suddenly and report dizziness",
-          "I avoid checking pulse"
+          "I avoid checking my daily heart pulse rate regularly"
         ],
         optionsAr: [
-          "يمكنني إيقافه عندما أكون بصحة جيدة",
-          "أخذ جرعات إضافية",
+          "يمكنني التوقف عن تناوله بأمان عندما أكون بصحة جيدة",
+          "دوماً آخذ جرعات دواء إضافية عندما تكون الحاجة ماسة",
           "يجب ألا أوقفه فجأة والإبلاغ عن الدوار",
-          "أتجنب قياس النبض"
+          "أتجنب فحص معدل نبض قلبي اليومي بصورة منتظمة تماماً"
         ],
         correctIndex: 2,
         explanation: "Abrupt stop raises risk; it lowers pulse and BP.",
@@ -4004,15 +4004,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After variceal bleeding the patient is confused. The nurse suspects:",
         questionAr: "بعد نزف الدوالي المريض مشوش. تشتبه الممرضة في:",
         options: [
-          "Anxiety only",
-          "Hunger",
-          "Boredom",
+          "Anxiety symptoms only",
+          "Stomach hunger feeling",
+          "Hospital room boredom",
           "Hepatic encephalopathy"
         ],
         optionsAr: [
-          "قلق فقط",
-          "جوع",
-          "ملل",
+          "أراض القلق النفسي فقط",
+          "شعور بجوع المعدة حقاً",
+          "ملل غرفة المستشفى طوال",
           "اعتلال الدماغ الكبدي"
         ],
         correctIndex: 3,
@@ -4035,16 +4035,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Hepatitis A is spread by:",
         questionAr: "ينتقل التهاب الكبد A عن طريق:",
         options: [
-          "Needles only",
+          "Contaminated needle exposure",
           "Faecal-oral route",
-          "Mosquitoes",
-          "Cough"
+          "Vector-borne mosquito bites",
+          "Airborne respiratory cough"
         ],
         optionsAr: [
-          "الإبر فقط",
+          "التعرض للإبر الملوثة",
           "الطريق البرازي الفموي",
-          "البعوض",
-          "السعال"
+          "لسعات البعوض الناقل للأمراض",
+          "السعال التنفسي المحمول جواً"
         ],
         correctIndex: 1,
         explanation: "Hepatitis A is primarily transmitted via the faecal-oral route through contaminated food or water.",
@@ -4056,15 +4056,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يمكن الوقاية من التهاب الكبد B بـ:",
         options: [
           "Antibiotics",
-          "Fluids",
+          "Oral hydration fluids",
           "Vaccination",
-          "Rest"
+          "Bedrest management"
         ],
         optionsAr: [
           "المضادات الحيوية",
-          "السوائل",
+          "سوائل التروية الفموية",
           "التطعيم",
-          "الراحة"
+          "إدارة الراحة في السرير"
         ],
         correctIndex: 2,
         explanation: "Vaccination induces active immunity, providing long-term protection against the hepatitis B virus.",
@@ -4075,15 +4075,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which urine and stool changes suggest jaundice?",
         questionAr: "أي تغيرات بول وبراز توحي باليرقان؟",
         options: [
-          "Clear urine",
-          "Black stool",
-          "Green urine",
+          "Clear renal urine output",
+          "Gastrointestinal black stool",
+          "Abnormal green urine excretion",
           "Dark urine and pale stool"
         ],
         optionsAr: [
-          "بول صافٍ",
-          "براز أسود",
-          "بول أخضر",
+          "إخراج البول الكلوي الصافي",
+          "البراز الأسود بالجهاز الهضمي",
+          "إفراز البول الأخضر غير الطبيعي",
           "بول داكن وبراز شاحب"
         ],
         correctIndex: 3,
@@ -4096,14 +4096,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "التهاب الكبد C الآن:",
         options: [
           "Curable with antivirals",
-          "Incurable",
-          "Treated with steroids",
+          "Permanently incurable condition",
+          "Managed with steroid therapy",
           "Vaccine-preventable"
         ],
         optionsAr: [
           "قابل للشفاء بمضادات الفيروسات",
-          "غير قابل للشفاء",
-          "يُعالج بالستيرويدات",
+          "حالة غير قابلة للشفاء نهائياً",
+          "يُدار بالعلاج بالستيرويدات",
           "يمكن الوقاية منه باللقاح"
         ],
         correctIndex: 0,
@@ -4135,16 +4135,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After a needlestick the nurse should first:",
         questionAr: "بعد وخزة إبرة تقوم الممرضة أولاً بـ:",
         options: [
-          "Ignore",
-          "Squeeze hard and wait",
+          "Ignore the puncture wound completely",
+          "Squeeze wound hard and wait",
           "Wash, report and seek post-exposure advice",
-          "Continue work"
+          "Continue your daily work routine"
         ],
         optionsAr: [
-          "التجاهل",
-          "العصر بقوة والانتظار",
+          "تجاهل وخزة الجرح تماماً",
+          "عصر الجرح بقوة والانتظار",
           "الغسل والتبليغ وطلب المشورة بعد التعرض",
-          "مواصلة العمل"
+          "مواصلة روتين العمل اليومي"
         ],
         correctIndex: 2,
         explanation: "Immediate washing and post-exposure prophylaxis significantly reduce the transmission risk after a needlestick.",
@@ -4155,15 +4155,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which precaution is used for hepatitis A?",
         questionAr: "أي احتياط يُستخدم لـ A؟",
         options: [
-          "Airborne",
-          "Droplet only",
-          "None",
+          "Strict airborne respiratory isolation",
+          "Droplet precaution measures only",
+          "No special infection control actions",
           "Standard and enteric precautions"
         ],
         optionsAr: [
-          "المحمولة جواً",
-          "القطرات فقط",
-          "لا شيء",
+          "العزل التنفسي الصارم جواً",
+          "تدابير احتياطات القطرات فقط",
+          "لا توجد إجراءات خاصة لمكافحة العدوى",
           "الاحتياطات القياسية واحتياطات الجهاز الهضمي"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي مجموعة تتلقى لقاح B والغلوبولين؟",
         options: [
           "Newborns of infected mothers",
-          "Healthy adults",
-          "Older adults only",
-          "Children with colds"
+          "Healthy adult community members",
+          "Older adult population only",
+          "Pediatric children with viral colds"
         ],
         optionsAr: [
           "حديثو الولادة لأمهات مصابات",
-          "البالغون الأصحاء",
-          "كبار السن فقط",
-          "الأطفال المصابون بنزلات البرد"
+          "أفراد مجتمع البالغين الأصحاء",
+          "فئة كبار السن فقط",
+          "الأطفال المصابون بنزلات البرد الفيروسية"
         ],
         correctIndex: 0,
         explanation: "Newborns of infected mothers receive both vaccine and immunoglobulin to prevent vertical transmission.",
@@ -4195,16 +4195,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug can damage the liver and should be avoided?",
         questionAr: "أي دواء قد يتلف الكبد ويُتجنب؟",
         options: [
-          "Vitamin C",
+          "Dietary vitamin C supplement",
           "Excess paracetamol",
-          "Water",
-          "Fibre"
+          "Pure drinking hydration water",
+          "Plant dietary nutrient fibre"
         ],
         optionsAr: [
-          "فيتامين C",
+          "مكمل فيتامين C الغذائي",
           "الباراسيتامول الزائد",
-          "الماء",
-          "الألياف"
+          "ماء تروية الشرب النقي",
+          "ألياف المغذيات النباتية الغذائية"
         ],
         correctIndex: 1,
         explanation: "Excess paracetamol causes severe hepatotoxicity and liver damage, so doses must be carefully monitored.",
@@ -4215,16 +4215,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with hepatitis develops confusion and bruising. The nurse should:",
         questionAr: "مريض التهاب كبد أصيب بتشوش وكدمات. على الممرضة:",
         options: [
-          "Reassure",
-          "Give sedative",
+          "Reassure the patient that bruising is expected and needs no review",
+          "Administer a prescribed central sedative",
           "Report urgently for suspected liver failure",
-          "Encourage fluids"
+          "Encourage oral intake of fluids"
         ],
         optionsAr: [
-          "الطمأنة",
-          "إعطاء مهدئ",
+          "طمأنة المريض بأن الكدمات متوقعة ولا تحتاج إلى أي مراجعة طبية",
+          "إعطاء مهدئ مركزي موصوف",
           "الإبلاغ بشكل عاجل للاشتباه في فشل كبدي",
-          "تشجيع تناول السوائل"
+          "تشجيع تناول السوائل عن طريق الفم"
         ],
         correctIndex: 2,
         explanation: "These indicate failing synthetic and detoxifying function.",
@@ -4235,15 +4235,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with chronic hepatitis B asks about family. Best advice:",
         questionAr: "مريض التهاب كبد B مزمن يسأل عن العائلة. أفضل نصيحة:",
         options: [
-          "Isolate",
-          "No action",
-          "Share razors",
+          "Isolate family members in room",
+          "No medical action is necessary",
+          "Share personal grooming razors safely",
           "Family should be screened and vaccinated"
         ],
         optionsAr: [
-          "العزل",
-          "لا يوجد إجراء",
-          "مشاركة أمواس الحلاقة",
+          "عزل أفراد العائلة في الغرفة",
+          "لا يوجد إجراء طبي ضروري",
+          "مشاركة أمواس الحلاقة الشخصية بأمان",
           "يجب فحص أفراد العائلة وتطعيمهم"
         ],
         correctIndex: 3,
@@ -4256,15 +4256,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة تدل على فهم وقاية A؟",
         options: [
           "I will wash hands and drink safe water",
-          "I will share cups",
-          "I will skip vaccines",
-          "I will eat street food only"
+          "I will share drinking cups daily",
+          "I will skip recommended vaccines entirely",
+          "I will eat street food vendors only"
         ],
         optionsAr: [
           "سأغسل يدي وأشرب ماءً آمناً",
-          "سأشارك الأكواب",
-          "سأتخلى عن اللقاحات",
-          "سأتناول طعام الشارع فقط"
+          "سأشارك أكواب الشرب يومياً",
+          "سأتخلى عن اللقاحات الموصى بها تماماً",
+          "سأتناول طعام باعة الشارع فقط"
         ],
         correctIndex: 0,
         explanation: "Handwashing and safe water eliminate the faecal-oral transmission route responsible for hepatitis A.",
@@ -4286,13 +4286,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which overdose commonly causes acute liver failure?",
         questionAr: "أي جرعة زائدة تسبب فشلاً كبدياً حاداً؟",
         options: [
-          "Vitamin C",
+          "Ascorbic acid",
           "Iron tablet only",
           "Paracetamol",
           "Insulin only"
         ],
         optionsAr: [
-          "فيتامين C",
+          "حمض الأسكوربيك",
           "أقراص الحديد فقط",
           "الباراسيتامول",
           "الأنسولين فقط"
@@ -4306,15 +4306,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Antidote for paracetamol overdose:",
         questionAr: "ترياق جرعة الباراسيتامول الزائدة:",
         options: [
-          "Naloxone",
-          "Flumazenil",
-          "Atropine",
+          "Opioid antidote",
+          "Benzodiazepine antagonist",
+          "Anticholinergic drug",
           "N-acetylcysteine"
         ],
         optionsAr: [
-          "نالوكسون",
-          "فلومازينيل",
-          "أتروبين",
+          "مضاد الأفيونات",
+          "ناهض البنزوديازيبين",
+          "دواء مضاد الكولين",
           "إن-أستيل سيستهين"
         ],
         correctIndex: 3,
@@ -4327,13 +4327,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يظهر فشل التصنيع الكبدي؟",
         options: [
           "Raised INR",
-          "Low CRP",
+          "Inflammation test",
           "High HbA1c",
           "High sodium"
         ],
         optionsAr: [
           "ارتفاع INR",
-          "انخفاض CRP",
+          "اختبار الالتهاب",
           "ارتفاع HbA1c",
           "ارتفاع الصوديوم"
         ],
@@ -4346,13 +4346,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Head of bed position in raised ICP:",
         questionAr: "وضعية رأس السرير في ارتفاع الضغط القحفي:",
         options: [
-          "Flat",
+          "Horizontal",
           "30 degrees",
           "90 degrees chair",
           "Head down"
         ],
         optionsAr: [
-          "مسطح",
+          "وضعية مسطحة",
           "30 درجة",
           "كرسي بزاوية 90 درجة",
           "الرأس للأسفل"
@@ -4366,14 +4366,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A key hourly check in acute liver failure:",
         questionAr: "فحص ساعي رئيسي في الفشل الكبدي الحاد:",
         options: [
-          "Weight",
-          "Height",
+          "Body mass",
+          "Patient body height",
           "Blood glucose",
           "Temperature of room"
         ],
         optionsAr: [
-          "الوزن",
-          "الطول",
+          "كتلة الجسم",
+          "طول جسم المريض",
           "سكر الدم",
           "درجة حرارة الغرفة"
         ],
@@ -4387,14 +4387,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة توحي بارتفاع الضغط القحفي؟",
         options: [
           "Hypotension and tachycardia",
-          "Fever only",
-          "Rash",
+          "Fever with increased body temperature",
+          "Skin rash with localized erythema",
           "Hypertension and bradycardia"
         ],
         optionsAr: [
           "انخفاض ضغط الدم وتسارع القلب",
-          "حمى فقط",
-          "طفح جلدي",
+          "حمى مع زيادة في درجات حرارة الجسم",
+          "طفح جلدي مع احمرار موضعي ظاهر",
           "ارتفاع ضغط الدم وبطء القلب"
         ],
         correctIndex: 3,
@@ -4408,13 +4408,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Sedatives",
           "Dextrose",
-          "NAC",
+          "Antidote infusion",
           "Antibiotics when indicated"
         ],
         optionsAr: [
           "المهدئات",
           "الدكستروز",
-          "NAC",
+          "تسريب الترياق",
           "المضادات الحيوية عند الإشارة إليها"
         ],
         correctIndex: 0,
@@ -4426,16 +4426,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication may require renal support?",
         questionAr: "أي مضاعفة قد تحتاج دعماً كلوياً؟",
         options: [
-          "Gout",
+          "Joint uric acid",
           "Acute kidney injury",
-          "Asthma",
-          "Eczema"
+          "Bronchial asthma",
+          "Skin eczema"
         ],
         optionsAr: [
-          "النقرس",
+          "حمض يوريك المفاصل",
           "قصور الكلى الحاد",
-          "الربو",
-          "الأكزيما"
+          "الربو القصباتي",
+          "أكزيما الجلد"
         ],
         correctIndex: 1,
         explanation: "Hepatorenal syndrome causes acute kidney injury, frequently requiring renal replacement therapy.",
@@ -4446,16 +4446,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why monitor lactate?",
         questionAr: "لماذا يُراقب اللاكتات؟",
         options: [
-          "Shows glucose",
-          "Shows sodium",
+          "Shows blood glucose level",
+          "Shows serum sodium level",
           "Marks severity and prognosis",
-          "Shows weight"
+          "Shows patient body weight"
         ],
         optionsAr: [
-          "يظهر الجلوكوز",
-          "يظهر الصوديوم",
+          "يظهر مستوى جلوكوز الدم",
+          "يظهر مستوى صوديوم المصل",
           "يحدد الشدة والإنذار",
-          "يظهر الوزن"
+          "يظهر وزن جسم المريض"
         ],
         correctIndex: 2,
         explanation: "Raised lactate indicates tissue hypoperfusion and cellular hypoxia, reflecting severe disease progression.",
@@ -4466,15 +4466,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with ALF becomes drowsy with pupils unequal. The nurse should:",
         questionAr: "مريض فشل كبدي أصبح نعساناً وحدقتاه غير متساويتين. على الممرضة:",
         options: [
-          "Give sedative",
-          "Observe",
-          "Give oral fluid",
+          "Administer calming sedative drug",
+          "Observe patient condition closely",
+          "Give oral fluid replacement therapy",
           "Escalate urgently for raised ICP"
         ],
         optionsAr: [
-          "إعطاء مهدئ",
-          "الملاحظة",
-          "إعطاء سائل عن طريق الفم",
+          "إعطاء دواء مهدئ مهدئ",
+          "ملاحظة حالة المريض عن كثب",
+          "إعطاء علاج تعويض السوائل الفموية",
           "التصعيد بشكل عاجل لارتفاع الضغط القحفي"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "السكر 2.5 عند مريض فشل كبدي. على الممرضة:",
         options: [
           "Give IV glucose per protocol and recheck",
-          "Give insulin",
-          "Give oral tea",
-          "Ignore"
+          "Administer subcutaneous insulin injection",
+          "Administer warm oral sweet tea drink",
+          "Ignore abnormal laboratory test result"
         ],
         optionsAr: [
           "إعطاء جلوكوز وريدي حسب البروتوكول وإعادة الفحص",
-          "إعطاء الأنسولين",
-          "إعطاء شاي فموي",
-          "التجاهل"
+          "إعطاء حقنة الأنسولين تحت الجلد",
+          "إعطاء مشروب الشاي الحلو الفموي الدافئ",
+          "تجاهل نتيجة اختبار المختبر غير الطبيعية"
         ],
         correctIndex: 0,
         explanation: "Failing livers cannot produce glucose; prompt IV glucose administration corrects severe hypoglycaemia.",
@@ -4506,16 +4506,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "When should transplant centre be contacted?",
         questionAr: "متى يُتصل بمركز الزرع؟",
         options: [
-          "After discharge",
+          "After hospital discharge",
           "Early in suspected ALF",
-          "Never",
-          "After one month"
+          "Never contact transplant unit",
+          "After one month follow-up"
         ],
         optionsAr: [
-          "بعد الخروج",
+          "بعد الخروج من المستشفى",
           "مبكراً عند الاشتباه بالفشل الكبدي الحاد",
-          "أبداً",
-          "بعد شهر واحد"
+          "عدم الاتصال بوحدة الزراعة أبداً",
+          "بعد متابعة لمدة شهر واحد"
         ],
         correctIndex: 1,
         explanation: "Rapid deterioration needs early listing decisions.",
@@ -4537,14 +4537,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Biliary colic typically follows:",
         questionAr: "المغص الصفراوي يتبع عادة:",
         options: [
-          "Exercise",
-          "Sleep",
+          "Physical exercise",
+          "Night sleep duration",
           "Cold drinks",
           "Fatty meals"
         ],
         optionsAr: [
-          "التمارين الرياضية",
-          "النوم",
+          "التمارين البدنية",
+          "مدة النوم الليلية",
           "المشروبات الباردة",
           "الوجبات الدسمة"
         ],
@@ -4559,14 +4559,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Ultrasound",
           "Chest X-ray",
-          "ECG",
-          "Bone scan"
+          "Cardiac ECG test",
+          "Skeletal bone scan"
         ],
         optionsAr: [
           "الموجات فوق الصوتية",
           "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب (ECG)",
-          "مسح العظام"
+          "فحص تخطيط القلب الكهربائي",
+          "فحص مسح العظام الهيكلية"
         ],
         correctIndex: 0,
         explanation: "Ultrasound is sensitive for gallstones, safe and widely available.",
@@ -4579,14 +4579,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Appendicitis",
           "Cholecystitis",
-          "Gastritis",
-          "Hernia"
+          "Stomach gastritis",
+          "Abdominal hernia wall"
         ],
         optionsAr: [
           "التهاب الزائدة الدودية",
           "التهاب المرارة",
-          "التهاب المعدة",
-          "الفتق"
+          "التهاب بطانة المعدة",
+          "فتق جدار البطن الأمامي"
         ],
         correctIndex: 1,
         explanation: "A positive Murphy sign causes inspiratory arrest during deep palpation, strongly indicating cholecystitis.",
@@ -4597,16 +4597,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Definitive treatment for symptomatic gallstones:",
         questionAr: "العلاج النهائي للحصى العرضية:",
         options: [
-          "Antacids",
-          "Diet only",
+          "Oral antacid drugs",
+          "Strict diet restriction only",
           "Cholecystectomy",
-          "Steroids"
+          "Oral steroid hormone drugs"
         ],
         optionsAr: [
-          "مضادات الحموضة",
-          "النظام الغذائي فقط",
+          "أدوية مضادات الحموضة الفموية",
+          "قيود النظام الغذائي الصارم فقط",
           "استئصال المرارة",
-          "الستيرويدات"
+          "أدوية هرمونات الستيرويد الفموية"
         ],
         correctIndex: 2,
         explanation: "Removing the gallbladder removes the source of stones and prevents recurrence.",
@@ -4638,15 +4638,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يزيل حصى القناة الجامعة؟",
         options: [
           "ERCP",
-          "Chest X-ray",
-          "ECG",
-          "CT head"
+          "Thoracic chest X-ray image test",
+          "Cardiac ECG rhythm strip tracing",
+          "Cranial head CT scan examination"
         ],
         optionsAr: [
           "تصوير الأقنية الصفراوية والبنكرياس بالمنظار (ERCP)",
-          "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب (ECG)",
-          "التصوير المقطعي للرأس"
+          "فحص تصوير الصدر بالأشعة السينية الصدرية",
+          "تخطيط إيقاع ضربات القلب الكهربائي السطحي",
+          "فحص التصوير المقطعي المحوسب لرأس الدماغ"
         ],
         correctIndex: 0,
         explanation: "Endoscopic retrograde procedure with stone extraction.",
@@ -4657,16 +4657,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pale stool and dark urine after gallstones suggest:",
         questionAr: "براز شاحب وبول داكن بعد الحصى يوحيان بـ:",
         options: [
-          "Gastritis",
+          "Stomach gastritis process",
           "Bile duct obstruction",
-          "Dehydration only",
-          "Anaemia"
+          "Dehydration fluid deficit state only",
+          "Systemic blood anaemia condition"
         ],
         optionsAr: [
-          "التهاب المعدة",
+          "عملية التهاب جدار المعدة",
           "انسداد القناة الصفراوية",
-          "الجفاف فقط",
-          "فقر الدم"
+          "حالة نقص السوائل والجفاف فقط",
+          "حالة فقر الدم في الجهاز الدوري"
         ],
         correctIndex: 1,
         explanation: "Bile duct obstruction prevents bilirubin excretion into the gut, resulting in pale stools and dark urine.",
@@ -4677,16 +4677,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After laparoscopic cholecystectomy the patient reports shoulder-tip pain. This is caused by:",
         questionAr: "بعد استئصال المرارة بالمنظار تشكو المريضة من ألم رأس الكتف. سببه:",
         options: [
-          "MI",
-          "Infection",
+          "Myocardial infarction heart event",
+          "Postoperative surgical wound infection",
           "Gas irritating the diaphragm",
-          "Stone"
+          "Residual common bile duct stone"
         ],
         optionsAr: [
-          "احتشاء عضلة القلب (MI)",
-          "عدوى",
+          "حدث احتشاء عضلة القلب القلبي",
+          "عدوى الجرح الجراحي بعد العملية",
           "تهيج الغشاء الحاجز بسبب الغازات",
-          "حصوة"
+          "حصوة القناة الصفراوية المشتركة المتبقية"
         ],
         correctIndex: 2,
         explanation: "Retained gas irritates the diaphragm and it resolves with mobilisation.",
@@ -4697,14 +4697,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which risk factor is modifiable?",
         questionAr: "أي عامل خطر قابل للتعديل؟",
         options: [
-          "Age",
-          "Sex",
+          "Chronological age",
+          "Biological sex",
           "Family history",
           "Obesity"
         ],
         optionsAr: [
-          "العمر",
-          "الجنس",
+          "العمر الزمني",
+          "الجنس البيولوجي",
           "التاريخ العائلي",
           "السمنة"
         ],
@@ -4718,15 +4718,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض التهاب مرارة لديه حمى ويرقان وهبوط ضغط. على الممرضة:",
         options: [
           "Escalate for suspected cholangitis and sepsis",
-          "Give oral diet",
-          "Observe",
-          "Discharge"
+          "Resume normal oral food diet feeding",
+          "Continue routine clinical observation monitoring",
+          "Process routine hospital discharge paperwork"
         ],
         optionsAr: [
           "إبلاغ الطبيب للاشتباه في التهاب القنوات الصفراوية والإنتان",
-          "إعطاء نظام غذائي عن طريق الفم",
-          "الملاحظة",
-          "الخروج من المستشفى"
+          "استئناف تغذية الطعام الفموي العادي الطبيعي",
+          "متابعة مراقبة الملاحظة السريرية الروتينية المستمرة",
+          "معالجة أوراق خروج المريض الروتينية من المستشفى"
         ],
         correctIndex: 0,
         explanation: "Ascending cholangitis with sepsis is a biliary emergency needing urgent drainage.",
@@ -4737,16 +4737,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After cholecystectomy a patient has increasing abdominal pain and bile in drain. Suspect:",
         questionAr: "بعد استئصال المرارة ألم بطن متزايد وصفراء في المصرف. اشتبه بـ:",
         options: [
-          "Normal",
+          "Normal postoperative healing",
           "Bile leak",
-          "Gas",
-          "Constipation"
+          "Intestinal gas bloating",
+          "Bowel constipation blockage"
         ],
         optionsAr: [
-          "طبيعي",
+          "التئام جراحي طبيعي بعد العملية",
           "تسرب عصارة صفراوية",
-          "غازات",
-          "إمساك"
+          "انتفاخ الغازات المعوية البطنية",
+          "انسداد الإمساك المعوي البرازي"
         ],
         correctIndex: 1,
         explanation: "A suspected bile leak needs urgent imaging and surgical review.",
@@ -4757,16 +4757,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A woman rapidly losing weight asks about gallstones. Best advice:",
         questionAr: "امرأة تفقد وزناً بسرعة تسأل عن الحصى. أفضل نصيحة:",
         options: [
-          "Fast diet is best",
-          "Avoid all food",
+          "Rapid weight loss crash diet",
+          "Complete starvation food avoidance plan",
           "Gradual weight loss reduces risk",
-          "Take fat only"
+          "High dietary fat intake consumption"
         ],
         optionsAr: [
-          "الحمية السريعة هي الأفضل",
-          "تجنب جميع الأطعمة",
+          "حمية فقدان الوزن السريع القاسية",
+          "خطة تجنب الطعام والصيام الكاملة",
           "فقدان الوزن التدريجي يقلل الخطر",
-          "تناول الدهون فقط"
+          "تناول استهلاك الدهون الغذائية العالية"
         ],
         correctIndex: 2,
         explanation: "Rapid weight loss increases biliary cholesterol saturation, whereas gradual weight loss lowers gallstone risk.",
@@ -4789,15 +4789,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أشيع سببين لالتهاب البنكرياس الحاد:",
         options: [
           "Gallstones and alcohol",
-          "Asthma and eczema",
-          "Gout and anaemia",
-          "Cold and cough"
+          "Severe asthma and eczema",
+          "Recurrent gout and anaemia",
+          "Severe cold and cough"
         ],
         optionsAr: [
           "حصوات المرارة والكحول",
-          "الربو والإكزيما",
-          "النقرس وفقر الدم",
-          "البرد والسعال"
+          "الربو الشديد والإكزيما",
+          "النقرس المتكرر وفقر الدم",
+          "البرد والسعال الشديد"
         ],
         correctIndex: 0,
         explanation: "Gallstones and alcohol abuse account for the vast majority of acute pancreatitis cases globally.",
@@ -4808,16 +4808,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pain is often relieved by:",
         questionAr: "الألم يخف غالباً بـ:",
         options: [
-          "Lying flat",
+          "Supine flat lying position",
           "Leaning forward",
-          "Exercise",
-          "Eating"
+          "Strenuous physical exercise",
+          "Heavy food eating process"
         ],
         optionsAr: [
-          "الاستلقاء بشكل مسطح",
+          "وضعية الاستلقاء المسطح",
           "الانحناء للأمام",
-          "التمارين الرياضية",
-          "تناول الطعام"
+          "التمارين الرياضية الشاقة",
+          "عملية تناول الطعام الثقيل"
         ],
         correctIndex: 1,
         explanation: "Leaning forward relieves pancreatitis pain by reducing retroperitoneal stretch on the inflamed organ.",
@@ -4829,9 +4829,9 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي إنزيم يرتفع؟",
         options: [
           "Troponin",
-          "TSH",
+          "Thyroid stimulating hormone",
           "Lipase",
-          "INR"
+          "International normalised ratio"
         ],
         optionsAr: [
           "التروبونين",
@@ -4848,15 +4848,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Cullen sign is:",
         questionAr: "علامة كولين هي:",
         options: [
-          "Facial rash",
-          "Joint swelling",
-          "Pupil change",
+          "Generalized facial skin rash",
+          "Painful joint swelling condition",
+          "Abnormal pupil light change",
           "Periumbilical bruising"
         ],
         optionsAr: [
-          "طفح وجهي",
-          "تورم المفاصل",
-          "تغير الحدقة",
+          "طفح جلدي وجهي عام",
+          "حالة تورم المفاصل المؤلمة",
+          "تغير ضوء الحدقة غير الطبيعي",
           "كدمات حول السرة"
         ],
         correctIndex: 3,
@@ -4869,15 +4869,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الأولوية الأولية في التهاب البنكرياس الشديد:",
         options: [
           "IV fluids and oxygen",
-          "Heavy meal",
-          "Walking",
-          "Laxatives"
+          "Consuming heavy food meal",
+          "Continuous fast walking exercise",
+          "Oral laxative medication intake"
         ],
         optionsAr: [
           "السوائل الوريدية والأكسجين",
-          "وجبة دسمة",
-          "المشي",
-          "الملينات"
+          "تناول وجبة طعام دسمة",
+          "تمرين المشي السريع المستمر",
+          "تناول أدوية الملينات الفموية"
         ],
         correctIndex: 0,
         explanation: "Aggressive fluid resuscitation and oxygen prevent hypovolaemic shock and organ failure from third-spacing.",
@@ -4891,13 +4891,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Chloride only",
           "Calcium",
           "Zinc only",
-          "Iron"
+          "Serum iron level"
         ],
         optionsAr: [
           "الكلوريد فقط",
           "الكالسيوم",
           "الزنك فقط",
-          "الحديد"
+          "مستوى حديد المصل"
         ],
         correctIndex: 1,
         explanation: "Fat necrosis and saponification bind free serum calcium, frequently causing hypocalcaemia in pancreatitis.",
@@ -4908,16 +4908,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Prophylactic antibiotics in mild pancreatitis are:",
         questionAr: "المضادات الوقائية في التهاب البنكرياس الخفيف:",
         options: [
-          "Always",
-          "Weekly",
+          "Always indicated prophylactically",
+          "Administered weekly routinely",
           "Not routinely recommended",
-          "Required"
+          "Required for all patients"
         ],
         optionsAr: [
-          "دائماً",
-          "أسبوعياً",
+          "مشار بها دائماً للوقاية",
+          "تعطى أسبوعياً بشكل روتينى",
           "لا يُنصح بها روتينياً",
-          "مطلوبة"
+          "مطلوبة لجميع المرضى"
         ],
         correctIndex: 2,
         explanation: "Routine antibiotics do not improve outcomes in mild disease.",
@@ -4928,15 +4928,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Nutrition in pancreatitis should start:",
         questionAr: "التغذية في التهاب البنكرياس تبدأ:",
         options: [
-          "After weeks",
-          "Never",
-          "Only IV",
+          "After many weeks",
+          "Never start nutrition",
+          "Only IV nutrition",
           "Early orally or enterally as tolerated"
         ],
         optionsAr: [
-          "بعد أسابيع",
-          "أبدًا",
-          "عن طريق الوريد فقط",
+          "بعد عدة أسابيع",
+          "عدم البدء بالتغذية أبدًا",
+          "التغذية الوريدية فقط",
           "مبكرًا عن طريق الفم أو التغذية المعوية حسب تحمل المريض"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي مضاعفة قد تسبب ضيق النفس؟",
         options: [
           "ARDS",
-          "Gout",
-          "Eczema",
-          "Constipation"
+          "Acute gout",
+          "Severe eczema",
+          "Bowel constipation"
         ],
         optionsAr: [
           "متلازمة الضائقة التنفسية الحادة (ARDS)",
-          "النقرس",
-          "الإكزيما",
-          "الإمساك"
+          "النقرس الحاد",
+          "الإكزيما الشديدة",
+          "إمساك الأمعاء"
         ],
         correctIndex: 0,
         explanation: "Systemic inflammation triggers acute respiratory distress syndrome (ARDS), causing severe breathlessness.",
@@ -4968,16 +4968,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with pancreatitis has RR 30, SpO2 88% and urine output falling. The nurse should:",
         questionAr: "مريض التهاب بنكرياس تنفسه 30 وإشباعه 88% وبوله يقل. على الممرضة:",
         options: [
-          "Give oral fluids",
+          "Give oral fluids and encourage deep breathing without oxygen",
           "Escalate urgently for organ failure and give oxygen",
-          "Observe",
-          "Walk"
+          "Observe patient",
+          "Walk patient"
         ],
         optionsAr: [
-          "إعطاء سوائل عن طريق الفم",
+          "إعطاء سوائل فموية وتشجيع التنفس العميق دون إعطاء أكسجين إضافي إضافي إطلاقاً",
           "إبلاغ الفريق الطبي عاجلاً للاشتباه في فشل الأعضاء وإعطاء الأكسجين",
-          "الملاحظة",
-          "المشي"
+          "ملاحظة المريض",
+          "مشي المريض"
         ],
         correctIndex: 1,
         explanation: "Tachypnoea, hypoxia, and oliguria indicate multi-organ failure and ARDS requiring immediate critical care.",
@@ -5008,15 +5008,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A woman with gallstone pancreatitis is stable. The best timing for cholecystectomy is:",
         questionAr: "امرأة التهاب بنكرياس حصوي مستقرة. أفضل توقيت لاستئصال المرارة:",
         options: [
-          "After years",
-          "Never",
-          "After alcohol",
+          "After many years",
+          "Never remove the gallbladder, whatever the future risk of recurrence",
+          "After alcohol cessation",
           "During the same admission for mild disease"
         ],
         optionsAr: [
-          "بعد سنوات",
-          "أبدًا",
-          "بعد الكحول",
+          "بعد سنوات عديدة",
+          "عدم استئصال المرارة أبداً مهما كان خطر تكرار النوبات مستقبلاً",
+          "بعد التوقف عن الكحول",
           "خلال نفس فترة التنويم للحالات الخفيفة"
         ],
         correctIndex: 3,
@@ -5039,16 +5039,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The main cause of chronic pancreatitis is:",
         questionAr: "السبب الرئيسي لالتهاب البنكرياس المزمن:",
         options: [
-          "Vitamin C",
+          "Dietary vitamin C intake",
           "Long-term alcohol use",
-          "Exercise",
-          "Hunger"
+          "Physical body exercise",
+          "Prolonged daily hunger state"
         ],
         optionsAr: [
-          "فيتامين سي",
+          "تناول فيتامين سي الغذائي",
           "استخدام الكحول على المدى الطويل",
-          "التمارين الرياضية",
-          "الجوع"
+          "التمارين البدنية للجسم",
+          "حالة الجوع اليومي المطول"
         ],
         correctIndex: 1,
         explanation: "Alcohol causes repeated injury and fibrosis of the pancreas.",
@@ -5059,16 +5059,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pancreatic enzymes should be taken:",
         questionAr: "تُؤخذ إنزيمات البنكرياس:",
         options: [
-          "After meals",
-          "At bedtime",
+          "Taken after main meals",
+          "Taken strictly at bedtime",
           "With the first mouthfuls of meals",
-          "Weekly"
+          "Taken once weekly schedule"
         ],
         optionsAr: [
-          "بعد الوجبات",
-          "عند وقت النوم",
+          "تؤخذ بعد الوجبات الرئيسية",
+          "تؤخذ بصرامة عند وقت النوم",
           "مع اللقمات الأولى من الوجبات",
-          "أسبوعياً"
+          "تؤخذ حسب جدول أسبوعي واحد"
         ],
         correctIndex: 2,
         explanation: "Pancreatic enzyme supplements must be taken with the first bites of meals to properly mix with food.",
@@ -5079,15 +5079,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Painless jaundice suggests:",
         questionAr: "اليرقان غير المؤلم يوحي بـ:",
         options: [
-          "Gastritis",
-          "Reflux",
-          "Constipation",
+          "Gastric mucosal inflammation",
+          "Gastroesophageal reflux",
+          "Bowel movement constipation",
           "Pancreatic head tumour"
         ],
         optionsAr: [
-          "التهاب المعدة",
-          "الارتجاع",
-          "الإمساك",
+          "التهاب الغشاء المخاطي للمعدة",
+          "الارتجاع المعدي المريئي",
+          "إمساك حركة الأمعاء",
           "ورم رأس البنكرياس"
         ],
         correctIndex: 3,
@@ -5119,16 +5119,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Steatorrhoea in chronic pancreatitis is due to:",
         questionAr: "الإسهال الدهني في التهاب البنكرياس المزمن سببه:",
         options: [
-          "Excess bile",
+          "Excess bile secretion",
           "Lipase deficiency",
-          "Infection",
-          "Low fibre"
+          "Gastrointestinal infection",
+          "Dietary low fibre intake"
         ],
         optionsAr: [
-          "فائض العصارة الصفراوية",
+          "فائض إفراز العصارة الصفراوية",
           "نقص إنزيم الإبيز",
-          "العدوى",
-          "انخفاض الألياف"
+          "العدوى المعدية المعوية",
+          "انخفاض تناول الألياف الغذائية"
         ],
         correctIndex: 1,
         explanation: "Lipase deficiency prevents adequate fat breakdown, resulting in pale, fatty, foul-smelling stools (steatorrhoea).",
@@ -5139,16 +5139,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Courvoisier sign is:",
         questionAr: "علامة كورفوازييه هي:",
         options: [
-          "Painful lump",
-          "Rash",
+          "Painful abdominal lump condition",
+          "Generalized dermal skin rash",
           "Palpable non-tender gallbladder with jaundice",
-          "Cough"
+          "Persistent dry cough symptom"
         ],
         optionsAr: [
-          "كتلة مؤلمة",
-          "طفح جلدي",
+          "حالة الكتلة البطنية المؤلمة",
+          "طفح الجلد الجلدي المعمم",
           "مرارة محسوسة غير مؤلمة مع اليرقان",
-          "سعال"
+          "عراض السعال الجاف المستمر"
         ],
         correctIndex: 2,
         explanation: "Courvoisier's law describes a palpable, non-tender gallbladder with jaundice, pointing to malignant obstruction.",
@@ -5159,15 +5159,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which operation is used for pancreatic head cancer?",
         questionAr: "أي عملية تُستخدم لسرطان رأس البنكرياس؟",
         options: [
-          "Appendectomy",
-          "Hernia repair",
-          "Colectomy",
+          "Surgical appendectomy",
+          "Abdominal hernia repair",
+          "Surgical bowel colectomy",
           "Whipple procedure"
         ],
         optionsAr: [
-          "استئصال الزائدة الدودية",
-          "إصلاح الفتق",
-          "استئصال القولون",
+          "استئصال الزائدة الجراحي",
+          "إصلاح فتق البطن",
+          "استئصال القولون المعوي الجراحي",
           "إجراء ويبل"
         ],
         correctIndex: 3,
@@ -5180,15 +5180,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي واسم ورمي يتابع سرطان البنكرياس؟",
         options: [
           "CA 19-9",
-          "PSA",
+          "Prostate specific antigen",
           "AFP only",
-          "TSH"
+          "Thyroid stimulating hormone"
         ],
         optionsAr: [
           "CA 19-9",
-          "PSA",
+          "مستضد البروستاتا النوعي",
           "AFP فقط",
-          "TSH"
+          "هرمون تحفيز الغدة الدرقية"
         ],
         correctIndex: 0,
         explanation: "CA 19-9 rises with tumour burden and is used to monitor response.",
@@ -5199,16 +5199,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which vitamin supplements are needed in malabsorption?",
         questionAr: "أي مكملات فيتامين مطلوبة في سوء الامتصاص؟",
         options: [
-          "C only",
+          "Vitamin C supplement only",
           "A, D, E and K",
-          "B6 only",
-          "None"
+          "Vitamin B6 supplement only",
+          "No vitamin supplements"
         ],
         optionsAr: [
-          "C فقط",
+          "مكمل فيتامين سي فقط",
           "A و D و E و K",
-          "B6 فقط",
-          "لاشيء"
+          "مكمل فيتامين B6 فقط",
+          "بلا مكملات فيتامينات"
         ],
         correctIndex: 1,
         explanation: "Malabsorption syndromes impair the uptake of fat-soluble vitamins, requiring routine supplementation of A, D, E, and K.",
@@ -5219,16 +5219,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with chronic pancreatitis continues to drink and has worsening pain. Best nursing response:",
         questionAr: "مريض التهاب بنكرياس مزمن يستمر بالشرب وألمه يزداد. أفضل استجابة:",
         options: [
-          "Scold",
-          "Increase opioids only",
+          "Scold patient for drinking behavior",
+          "Increase the opioid dose only, without any other support offered",
           "Non-judgemental support and addiction referral",
-          "Ignore"
+          "Ignore patient complaints completely"
         ],
         optionsAr: [
-          "التوبيخ",
-          "زيادة المسكنات فقط",
+          "توبيخ المريض على سلوك الشرب",
+          "زيادة جرعة الأفيون فقط دون تقديم أي دعم آخر للمريض إطلاقاً",
           "دعم خالٍ من الأحكام والإحالة لعلاج الإدمان",
-          "التجاهل"
+          "تجاهل شكاوى المريض تماما"
         ],
         correctIndex: 2,
         explanation: "Stopping alcohol is the most effective treatment.",
@@ -5239,15 +5239,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "After Whipple surgery the patient vomits repeatedly and is full early. Suspect:",
         questionAr: "بعد ويبل يتقيأ المريض مراراً ويشبع مبكراً. اشتبه بـ:",
         options: [
-          "Hunger",
-          "Normal",
-          "Anxiety",
+          "Sensation of physical hunger",
+          "Normal post-surgical recovery state",
+          "Situational patient anxiety state",
           "Delayed gastric emptying"
         ],
         optionsAr: [
-          "الجوع",
-          "طبيعي",
-          "القلق",
+          "الإحساس بالجوع الجسدي",
+          "حالة التعافي الطبيعي بعد الجراحة",
+          "حالة قلق المريض الظرفية",
           "تأخر تفريغ المعدة"
         ],
         correctIndex: 3,
@@ -5260,15 +5260,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض سرطان بنكرياس لديه ألم عصي. على الممرضة:",
         options: [
           "Request palliative care and analgesic review",
-          "Withhold opioids",
-          "Delay",
-          "Give paracetamol only"
+          "Withhold prescribed opioid medications",
+          "Delay pain management intervention",
+          "Administer paracetamol drug only"
         ],
         optionsAr: [
           "طلب الرعاية التلطيفية ومراجعة المسكنات",
-          "حجب المواد الأفيونية",
-          "التأخير",
-          "إعطاء الباراسيتامول فقط"
+          "حجب الأدوية الأفيونية الموصوفة",
+          "تأخير تدخل إدارة الألم",
+          "إعطاء دواء الباراسيتامول فقط"
         ],
         correctIndex: 0,
         explanation: "Effective pain control is the top priority in palliative care, requiring analgesic review to relieve intractable symptoms.",
@@ -5290,16 +5290,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "An open fracture has:",
         questionAr: "الكسر المفتوح فيه:",
         options: [
-          "Intact skin",
-          "No pain",
+          "Completely intact skin over the site of the broken bone",
+          "Absence of localized body pain",
           "A wound communicating with the break",
-          "No swelling"
+          "Absence of tissue swelling"
         ],
         optionsAr: [
-          "جلد سليم",
-          "لا يوجد ألم",
+          "جلد سليم تماماً فوق موضع العظم المكسور دون أي جرح",
+          "غياب ألم الجسم الموضعي",
           "جرح متواصل مع مكان الكسر",
-          "لا يوجد تورم"
+          "غياب تورم الأنسجة"
         ],
         correctIndex: 2,
         explanation: "An open fracture involves a skin wound communicating with the bone break, creating a very high risk of contamination and infection.",
@@ -5310,15 +5310,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "The five Ps assess:",
         questionAr: "الـ P الخمسة تقيّم:",
         options: [
-          "Pain only",
-          "Nutrition",
-          "Infection",
+          "Isolated patient pain assessment",
+          "Nutritional status assessment",
+          "Wound infection monitoring",
           "Neurovascular status"
         ],
         optionsAr: [
-          "الألم فقط",
-          "التغذية",
-          "العدوى",
+          "تقييم ألم المريض المعزول",
+          "تقييم الحالة الغذائية",
+          "مراقبة عدوى الجروح",
           "الحالة الوعائية العصبية"
         ],
         correctIndex: 3,
@@ -5331,14 +5331,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الإسعاف لكسر طرف يشمل:",
         options: [
           "Immobilising the limb",
-          "Massaging it",
-          "Weight bearing",
+          "Gentle massaging of the limb",
+          "Immediate weight bearing action",
           "Straightening forcefully"
         ],
         optionsAr: [
           "تثبيت الطرف",
-          "تدليكه",
-          "تحميل الوزن",
+          "تدليك الطرف اللطيف",
+          "إجراء تحمل الوزن الفوري",
           "التقويم بقوة"
         ],
         correctIndex: 0,
@@ -5370,16 +5370,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pain out of proportion and on passive stretch suggests:",
         questionAr: "ألم غير متناسب وعند الشد السلبي يوحي بـ:",
         options: [
-          "Normal healing",
-          "Muscle strain",
+          "Normal expected bone healing",
+          "Simple skeletal muscle strain",
           "Compartment syndrome",
-          "Anxiety"
+          "General patient psychological anxiety"
         ],
         optionsAr: [
-          "الالتئام الطبيعي",
-          "إجهاد عضلي",
+          "التئام العظام الطبيعي المتوقع",
+          "إجهاد العضلات الهيكلية البسيط",
           "متلازمة الحيز",
-          "القلق"
+          "قلق المريض النفسي العام"
         ],
         correctIndex: 2,
         explanation: "Raised compartment pressure threatens limb perfusion.",
@@ -5390,15 +5390,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Fat embolism typically occurs after fracture of:",
         questionAr: "الصمة الدهنية تحدث عادة بعد كسر:",
         options: [
-          "Finger",
-          "Rib only",
-          "Skull only",
+          "Small finger bone fracture",
+          "Isolated rib bone fracture",
+          "Isolated skull bone fracture",
           "Long bones such as femur"
         ],
         optionsAr: [
-          "الإصبع",
-          "الضلع فقط",
-          "الجمجمة فقط",
+          "كسر عظمة الإصبع الصغيرة",
+          "كسر عظمة الضلع المعزولة",
+          "كسر عظمة الجمجمة المعزولة",
           "العظام الطويلة مثل عظمة الفخذ"
         ],
         correctIndex: 3,
@@ -5411,15 +5411,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "رعاية الكسر المفتوح يجب أن تشمل:",
         options: [
           "Antibiotics, tetanus and sterile dressing",
-          "Washing with soap only",
-          "Leaving open",
-          "Weight bearing"
+          "Washing with sterile soap solution",
+          "Leaving open for natural drainage",
+          "Early weight bearing ambulation"
         ],
         optionsAr: [
           "المضادات الحيوية، الكزاز، والضماد المعقم",
-          "الغسيل بالماء والصابون فقط",
-          "الترك مفتوحاً",
-          "تحميل الوزن"
+          "الغسيل بمحلول الصابون المعقم",
+          "الترك مفتوحاً للتصريف الطبيعي",
+          "المشي مع تحمل الوزن المبكر"
         ],
         correctIndex: 0,
         explanation: "Antibiotics, tetanus cover and sterile dressings reduce infection risk.",
@@ -5430,16 +5430,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests arterial injury?",
         questionAr: "أي علامة توحي بإصابة شريانية؟",
         options: [
-          "Warm pink limb",
+          "Warm pink vascular extremity",
           "Pale cold limb with absent pulse",
-          "Bruising only",
-          "Itching"
+          "Localized bruising manifestation only",
+          "Isolated dermal itching sensation"
         ],
         optionsAr: [
-          "طرف دافئ وردي",
+          "طرف وعائي دافئ وردي",
           "طرف بارد شاحب مع غياب النبض",
-          "كدمات فقط",
-          "الحكة"
+          "تظهر كدمات موضعية فقط",
+          "إحساس حكة جلدي معزول"
         ],
         correctIndex: 1,
         explanation: "A pale cold limb with no pulse means perfusion is compromised.",
@@ -5450,16 +5450,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication occurs 24 to 72 hours after long bone fracture with petechiae?",
         questionAr: "أي مضاعفة بعد 24-72 ساعة من كسر عظم طويل مع نمشات؟",
         options: [
-          "Gout",
+          "Acute joint gout inflammation",
           "Cellulitis",
           "Fat embolism",
-          "Dehydration"
+          "Systemic cellular dehydration state"
         ],
         optionsAr: [
-          "النقرس",
+          "التهاب المفاصل النقري الحاد",
           "التهاب النسيج الخلوي",
           "الانسداد الدهني",
-          "الجفاف"
+          "حالة جفاف الخلايا الجهازية"
         ],
         correctIndex: 2,
         explanation: "Respiratory distress, neurological changes, and petechiae appearing 24 to 72 hours after a long bone fracture indicate fat embolism.",
@@ -5470,15 +5470,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A casted forearm patient reports severe worsening pain, tense swelling and tingling. The nurse should:",
         questionAr: "مريض بجبيرة ساعد يشكو ألماً شديداً متزايداً وتورماً متوتراً وتنميلاً. على الممرضة:",
         options: [
-          "Give more analgesia and wait",
-          "Tighten the cast",
-          "Apply heat",
+          "Administer oral analgesia and monitor vitals",
+          "Tighten the rigid plaster cast further",
+          "Apply localized warm thermal compress",
           "Report urgently as possible compartment syndrome"
         ],
         optionsAr: [
-          "إعطاء مسكنات إضافية والانتظار",
-          "شد الجبيرة",
-          "تطبيق الحرارة",
+          "إعطاء مسكنات فموية ومراقبة العلامات الحيوية",
+          "شد الجبيرة الجبسية الصلبة أكثر",
+          "تطبيق كمادة حرارية دافئة موضعية",
           "الإبلاغ بشكل عاجل كاحتمال الإصابة بمتلازمة الحيز"
         ],
         correctIndex: 3,
@@ -5491,15 +5491,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض كسر فخذ أصبح ضيق النفس ومشوشاً ولديه نمشات. اشتبه بـ:",
         options: [
           "Fat embolism",
-          "Asthma",
-          "Gout",
-          "Anxiety"
+          "Acute chronic asthma bronchospasm",
+          "Acute joint gout inflammation",
+          "General patient emotional anxiety state"
         ],
         optionsAr: [
           "الانسداد الدهني",
-          "الربو",
-          "النقرس",
-          "القلق"
+          "تشنج القصبات الربوي المزمن الحاد",
+          "التهاب المفاصل النقري الحاد",
+          "حالة القلق العاطفي العام للمريض"
         ],
         correctIndex: 0,
         explanation: "Breathlessness, confusion, and petechiae following a femur fracture strongly suggest fat embolism, requiring urgent oxygen and review.",
@@ -5510,16 +5510,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with suspected pelvic fracture is hypotensive. The nurse should:",
         questionAr: "مريض اشتباه كسر حوض ضغطه منخفض. على الممرضة:",
         options: [
-          "Walk him",
+          "Help the injured patient walk",
           "Start resuscitation, avoid pelvic rocking and apply binder per protocol",
-          "Roll him repeatedly",
-          "Give oral fluids"
+          "Roll him over repeatedly in bed",
+          "Give oral fluids quickly and sit the patient up to drink them comfortably"
         ],
         optionsAr: [
-          "إمشاؤه",
+          "مساعدة المريض المصاب على المشي",
           "بدء الإنعاش، وتجنب هز الحوض، ووضع حزام الحوض حسب البروتوكول",
-          "تدحرجه بشكل متكرر",
-          "إعطاء السوائل عن طريق الفم"
+          "تدحرجه مراراً وتكراراً في السرير",
+          "إعطاء سوائل فموية بسرعة وإجلاس المريض ليشربها براحة تامة دون مساعدة"
         ],
         correctIndex: 1,
         explanation: "Pelvic fractures can cause massive haemorrhage.",
@@ -5541,15 +5541,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A wet plaster cast should be handled with:",
         questionAr: "الجبس الرطب يُحمل بـ:",
         options: [
-          "Fingertips",
+          "Using active fingertips",
           "Hard objects",
-          "Pressure",
+          "Direct application of pressure",
           "Palms of hands"
         ],
         optionsAr: [
-          "أطراف الأصابع",
+          "استخدام أطراف الأصابع النشطة",
           "الأجسام الصلبة",
-          "الضغط",
+          "التطبيق المباشر للضغط",
           "باطن الكفين"
         ],
         correctIndex: 3,
@@ -5562,15 +5562,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الطرف المجبّر حديثاً يجب أن يكون:",
         options: [
           "Elevated above heart level",
-          "Hanging down",
-          "Covered tightly",
-          "Heated"
+          "Hanging down unsupported",
+          "Covered tightly with plastic",
+          "Heated directly with external lamps"
         ],
         optionsAr: [
           "مرفوعاً فوق مستوى القلب",
-          "متدلياً لأسفل",
-          "مغطى بإحكام",
-          "مُسخناً"
+          "متدلياً دون دعم كاف",
+          "مغطى بإحكام بالبلاستيك",
+          "مُسخناً مباشرة بمصابيح خارجية"
         ],
         correctIndex: 0,
         explanation: "Elevation above heart level reduces swelling inside the cast.",
@@ -5583,14 +5583,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Fingers moving",
           "Sharp objects to scratch",
-          "Elevation",
-          "Pillows outside"
+          "Elevation of the limb",
+          "Pillows outside the cast"
         ],
         optionsAr: [
           "تحريك الأصابع",
           "الأجسام الحادة للخدش",
-          "الرفع",
-          "الوسائد في الخارج"
+          "رفع الطرف المصاب",
+          "الوسائد خارج الجبيرة"
         ],
         correctIndex: 1,
         explanation: "Scratching damages skin and causes infection.",
@@ -5621,15 +5621,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests circulatory compromise in a cast?",
         questionAr: "أي علامة توحي بتأذي الدوران في الجبيرة؟",
         options: [
-          "Pink warm fingers",
-          "Mild itch",
-          "Dry cast",
+          "Pink warm fingers that move freely and feel normal",
+          "Mild localized skin itch",
+          "Completely dry hard cast",
           "Cold pale or blue fingers"
         ],
         optionsAr: [
-          "أصابع وردية دافئة",
-          "حكة خفيفة",
-          "جبيرة جافة",
+          "أصابع وردية دافئة تتحرك بحرية ويشعر بها المريض طبيعية",
+          "حكة جلدية خفيفة موضعية",
+          "جبيرة صلبة جافة تماماً",
           "أصابع باردة شاحبة أو زرقاء"
         ],
         correctIndex: 3,
@@ -5642,13 +5642,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "العناية بموضع المسمار في الجر العظمي تهدف لمنع:",
         options: [
           "Infection",
-          "Fever",
+          "Systemic fever",
           "Diarrhoea",
           "Weight loss"
         ],
         optionsAr: [
           "العدوى",
-          "الحمى",
+          "الحمى الجهازية",
           "الإسهال",
           "فقدان الوزن"
         ],
@@ -5661,16 +5661,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which care reduces DVT in traction?",
         questionAr: "أي رعاية تقلل الخثار في الجر؟",
         options: [
-          "Bed rest only",
+          "Maintaining strict bed rest only",
           "Leg exercises and thromboprophylaxis",
-          "Crossing legs",
-          "Avoid fluids"
+          "Crossing lower extremities together",
+          "Complete avoidance of oral fluids"
         ],
         optionsAr: [
-          "الراحة في السرير فقط",
+          "الحفاظ على الراحة التامة بالسرير فقط",
           "تمارين الساق والوقاية من الجلطات العميقة",
-          "تقاطع الساقين",
-          "تجنب السوائل"
+          "تقاطع الأطراف السفلية معاً",
+          "التجنب التام للسوائل الفموية"
         ],
         correctIndex: 1,
         explanation: "Leg exercises and thromboprophylaxis are essential to reduce deep vein thrombosis caused by immobility in traction.",
@@ -5681,16 +5681,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which diet supports bone healing?",
         questionAr: "أي حمية تدعم التئام العظم؟",
         options: [
-          "Sugar only",
-          "Low protein",
+          "High refined sugar intake only",
+          "Very low dietary protein intake",
           "Protein, calcium and vitamin D",
-          "Fat only"
+          "High dietary fat intake only"
         ],
         optionsAr: [
-          "السكر فقط",
-          "منخفض البروتين",
+          "تناول السكر المكرر العالي فقط",
+          "تناول البروتين الغذائي المنخفض جداً",
           "البروتين والكالسيوم وفيتامين د",
-          "الدهون فقط"
+          "تناول الدهون الغذائية العالية فقط"
         ],
         correctIndex: 2,
         explanation: "Protein, calcium, and vitamin D supply the necessary organic matrix and mineralisation required for optimal bone healing.",
@@ -5701,15 +5701,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A cast that smells foul suggests:",
         questionAr: "جبيرة ذات رائحة كريهة توحي بـ:",
         options: [
-          "Normal drying",
-          "Allergy",
-          "Cold",
+          "Normal cast material drying",
+          "Systemic allergic drug reaction",
+          "Mild environmental cold exposure",
           "Infection or pressure sore"
         ],
         optionsAr: [
-          "الجفاف الطبيعي",
-          "الحساسية",
-          "البرودة",
+          "جفاف مادة الجبيرة الطبيعي",
+          "تفاعل تحسسي جهازي للأدوية",
+          "التعرض للبرودة البيئية الخفيفة",
           "العدوى أو تقرح الضغط"
         ],
         correctIndex: 3,
@@ -5722,15 +5722,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض بجبيرة ساق جديدة ألمه يزداد ولا يخف بالمسكن وأصابع قدمه مخدرة. على الممرضة:",
         options: [
           "Elevate, check neurovascular status and report urgently",
-          "Wait",
-          "Give more fluids",
-          "Apply ice only"
+          "Wait for the next clinical shift",
+          "Give more intravenous fluids and wait for the pain to settle",
+          "Apply cold ice packs locally only"
         ],
         optionsAr: [
           "رفع الساق، وفحص الحالة العصبي وعائية، والإبلاغ بشكل عاجل",
-          "الانتظار",
-          "إعطاء المزيد من السوائل",
-          "وضع الثلج فقط"
+          "الانتظار حتى وردية العمل السريري التالية",
+          "إعطاء المزيد من السوائل الوريدية والانتظار حتى يخف الألم تدريجياً",
+          "وضع كمادات ثلج باردة محلياً فقط"
         ],
         correctIndex: 0,
         explanation: "Increasing unmanaged pain and numb toes in a new cast indicate acute neurovascular compromise like compartment syndrome.",
@@ -5741,16 +5741,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient in skeletal traction has red drainage at the pin site with fever. The nurse should:",
         questionAr: "مريض في الجر العظمي لديه إفراز أحمر عند المسمار وحمى. على الممرضة:",
         options: [
-          "Remove pin",
+          "Surgically remove the metal pin",
           "Report suspected pin site infection",
-          "Apply cream only",
-          "Ignore"
+          "Apply medicated topical cream only",
+          "Completely ignore the clinical finding"
         ],
         optionsAr: [
-          "إزالة الدبوس",
+          "إزالة الدبوس المعدني جراحياً",
           "الإبلاغ عن الاشتباه في عدوى موضع الدبوس",
-          "وضع الكريم فقط",
-          "التجاهل"
+          "وضع كريم موضعي علاجي فقط",
+          "تجاهل النتيجة السريرية تماماً"
         ],
         correctIndex: 1,
         explanation: "Suspected pin site infection needs a culture swab and antibiotics.",
@@ -5761,16 +5761,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which patient statement shows understanding of cast care?",
         questionAr: "أي عبارة من المريض تدل على فهم العناية بالجبيرة؟",
         options: [
-          "I will scratch with a knitting needle",
-          "I will get it wet",
+          "I will scratch inside with a knitting needle",
+          "I will get it wet during my daily shower",
           "I will move my toes and call if numb",
-          "I will trim it"
+          "I will trim the rough edges of it myself"
         ],
         optionsAr: [
-          "سأحك بإبرة حياكة",
-          "سأعرضها للبلل",
+          "سأحك من الداخل باستخدام إبرة حياكة",
+          "سأعرضها للبلل خلال استحمامي اليومي",
           "سأحرك أصابعي وأتصل إذا شعرت بتنميل",
-          "سأقوم بتقليمها"
+          "سأقوم بتقليم الحواف الخشنة بنفسي"
         ],
         correctIndex: 2,
         explanation: "Active movement and early reporting prevent complications.",
@@ -5793,15 +5793,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "وضعية الطرف النمطية لكسر الورك:",
         options: [
           "Shortened and externally rotated",
-          "Lengthened",
-          "Internally rotated",
-          "Normal"
+          "Permanently lengthened leg posture",
+          "Internally rotated foot position",
+          "Completely normal limb alignment"
         ],
         optionsAr: [
           "قصير ومُدار للخارج",
-          "طويل",
-          "مُدار للداخل",
-          "طبيعي"
+          "وضعية الساق المطولة بشكل دائم",
+          "وضع القدم المدارة للداخل",
+          "محاذاة الطرف الطبيعية تماماً"
         ],
         correctIndex: 0,
         explanation: "A typical hip fracture presents with the affected leg shortened and externally rotated due to unopposed muscle pull.",
@@ -5815,13 +5815,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "After 2 weeks",
           "Within 36 hours",
           "After 1 month",
-          "Never"
+          "Never performed surgically"
         ],
         optionsAr: [
           "بعد أسبوعين",
           "خلال 36 ساعة",
           "بعد شهر واحد",
-          "أبداً"
+          "لا يتم إجراؤها جراحياً أبداً"
         ],
         correctIndex: 1,
         explanation: "Performing hip fracture surgery within 36 hours significantly reduces systemic complications and mortality rates.",
@@ -5832,16 +5832,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which group has highest hip fracture risk?",
         questionAr: "أي فئة أعلى خطراً لكسر الورك؟",
         options: [
-          "Young athletes",
-          "Children",
+          "Young athletic individuals",
+          "Pediatric patients",
           "Older women with osteoporosis",
-          "Healthy men aged 20"
+          "Healthy men aged 20 years"
         ],
         optionsAr: [
-          "الرياضيون الشباب",
-          "الأطفال",
+          "الأفراد الرياضيون الشباب",
+          "المرضى الأطفال",
           "النساء الأكبر سناً المصابات بهشاشة العظام",
-          "الرجال الأصحاء في سن 20"
+          "رجال أصحاء تبلغ أعمارهم 20 عاماً"
         ],
         correctIndex: 2,
         explanation: "Older women with osteoporosis are at the highest risk for hip fractures due to age-related bone mineral density loss.",
@@ -5854,13 +5854,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "After one week",
           "After one month",
-          "Never",
+          "Never mobilized postop",
           "The day after"
         ],
         optionsAr: [
           "بعد أسبوع واحد",
           "بعد شهر واحد",
-          "أبداً",
+          "لا يتم تحريكه بعد الجراحة أبداً",
           "في اليوم التالي"
         ],
         correctIndex: 3,
@@ -5873,15 +5873,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي احتياط ورك ينطبق بعد نصف المفصل؟",
         options: [
           "Avoid flexion beyond 90 degrees",
-          "Cross legs",
-          "Deep squats",
-          "Sit low often"
+          "Cross the lower legs together",
+          "Perform deep squatting exercises",
+          "Sit on low furniture frequently"
         ],
         optionsAr: [
           "تجنب الثني لأكثر من 90 درجة",
-          "تقاطع الساقين",
-          "القرفصاء العميقة",
-          "الجلوس منخفضاً بشكل متكرر"
+          "تقاطع الساقين السفليين معاً",
+          "أداء تمارين القرفصاء العميقة",
+          "الجلوس على أثاث منخفض بشكل متكرر"
         ],
         correctIndex: 0,
         explanation: "Avoiding hip flexion beyond 90 degrees after hemiarthroplasty prevents the femoral head from dislodging from the socket.",
@@ -5892,15 +5892,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication is common in older hip fracture patients?",
         questionAr: "أي مضاعفة شائعة عند مسني كسر الورك؟",
         options: [
-          "Eczema",
+          "Eczema skin rash",
           "Delirium",
-          "Gout",
+          "Gout joint inflammation",
           "Migraine"
         ],
         optionsAr: [
-          "الإكزيما",
+          "طفح جلدي بالإكزيما",
           "الهذيان",
-          "النقرس",
+          "التهاب المفاصل النقرسي",
           "الصداع النصفي"
         ],
         correctIndex: 1,
@@ -5912,16 +5912,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which medicine prevents DVT postoperatively?",
         questionAr: "أي دواء يمنع الخثار بعد الجراحة؟",
         options: [
-          "Paracetamol",
-          "Antacid",
+          "Oral paracetamol analgesic tablet",
+          "Oral antacid suspension medicine",
           "Low-molecular-weight heparin",
-          "Insulin"
+          "Subcutaneous insulin injection dose"
         ],
         optionsAr: [
-          "باراسيتامول",
-          "مضاد الحموضة",
+          "قرص مسكن باراسيتامول عن طريق الفم",
+          "دواء معلق مضاد للحموضة بالفم",
           "هيبارين منخفض الوزن الجزيئي",
-          "إنسولين"
+          "جرعة حقن إنسولين تحت الجلد"
         ],
         correctIndex: 2,
         explanation: "Low-molecular-weight heparin provides standard pharmacological thromboprophylaxis to prevent DVT following orthopaedic surgery.",
@@ -5932,15 +5932,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which treatment reduces further fractures?",
         questionAr: "أي علاج يقلل الكسور اللاحقة؟",
         options: [
-          "Rest only",
-          "Steroids",
-          "Painkillers only",
+          "Complete physical rest only",
+          "Prescribed systemic steroid drugs",
+          "Strong painkiller medications only",
           "Bisphosphonate with calcium and vitamin D"
         ],
         optionsAr: [
-          "الراحة فقط",
-          "الستيرويدات",
-          "مسكنات الألم فقط",
+          "الراحة البدنية التامة فقط",
+          "أدوية الستيرويدات الجهازية الموصوفة",
+          "أدوية مسكنات الألم القوية فقط",
           "البايسفوسفونات مع الكالسيوم وفيتامين د"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي علامة توحي بخلع الورك المبدل؟",
         options: [
           "Sudden pain, shortening and rotation",
-          "Mild stiffness",
-          "Warmth",
-          "Itch"
+          "Mild joint stiffness feeling",
+          "Local skin warmth sensation",
+          "Localized skin itch sensation"
         ],
         optionsAr: [
           "ألم مفاجئ، وقصر، ودوران",
-          "تيبس خفيف",
-          "دفء",
-          "حكة"
+          "شعور بتيبس خفيف في المفصل",
+          "إحساس بالدفء الجلدي المحلي",
+          "إحساس بحكة جلدية موضعية"
         ],
         correctIndex: 0,
         explanation: "Sudden pain, limb shortening, and external rotation strongly suggest hip prosthesis dislocation requiring urgent orthopaedic review.",
@@ -5972,16 +5972,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "An older patient after hip surgery is newly confused. The nurse should:",
         questionAr: "مسن بعد جراحة ورك أصبح مشوشاً حديثاً. على الممرضة:",
         options: [
-          "Sedate",
+          "Administer a chemical sedative drug dose",
           "Look for causes such as pain, infection, constipation and retention",
-          "Ignore",
-          "Restrain"
+          "Ignore the cognitive confusion symptoms",
+          "Restrain him in bed until the confusion settles down by itself overnight"
         ],
         optionsAr: [
-          "تهدئة بمهدئ",
+          "إعطاء جرعة دواء مهدئ كيميائي",
           "البحث عن أسباب مثل الألم، والعدوى، والإمساك، واحتباس البول",
-          "التجاهل",
-          "التقييد"
+          "تجاهل أعراض الارتباك المعرفي",
+          "تقييده في السرير حتى يزول الارتباك من تلقاء نفسه تدريجياً ليلاً"
         ],
         correctIndex: 1,
         explanation: "Delirium is treatable if triggers are corrected.",
@@ -5992,16 +5992,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient 3 days post hip surgery has swollen painful calf and breathlessness. Suspect:",
         questionAr: "مريض بعد 3 أيام من جراحة ورك لديه ساق متورمة مؤلمة وضيق نفس. اشتبه بـ:",
         options: [
-          "Pain",
-          "Anxiety",
+          "Localized limb pain symptom",
+          "General anxiety disorder state",
           "DVT with pulmonary embolism",
-          "Gout"
+          "Acute gout flare-up"
         ],
         optionsAr: [
-          "الألم",
-          "القلق",
+          "عراض ألم الطرف الموضعي",
+          "حالة اضطراب القلق العام",
           "جلطة الأوردة العميقة مع الانسداد الرئوي",
-          "النقرس"
+          "نوبة نقرس حادة"
         ],
         correctIndex: 2,
         explanation: "Calf swelling with breathlessness means the DVT has embolised to the lungs.",
@@ -6012,15 +6012,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which discharge plan is best?",
         questionAr: "أي خطة خروج أفضل؟",
         options: [
-          "No follow-up",
-          "Bed rest only",
-          "Stop all activity",
+          "No medical follow-up care",
+          "Strict bed rest therapy only",
+          "Complete stop of physical activity",
           "Physiotherapy, home safety check and falls prevention"
         ],
         optionsAr: [
-          "بدون متابعة",
-          "الراحة في السرير فقط",
-          "إيقاف جميع الأنشطة",
+          "بدون رعاية متابعة طبية",
+          "علاج الراحة في السرير الصارمة فقط",
+          "إيقاف تام للنشاط البدني",
           "العلاج الطبيعي، وفحص سلامة المنزل، والوقاية من السقوط"
         ],
         correctIndex: 3,
@@ -6043,16 +6043,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Osteoporosis increases the risk of:",
         questionAr: "هشاشة العظام تزيد خطر:",
         options: [
-          "Asthma",
+          "Bronchial asthma",
           "Fragility fractures",
-          "Gout",
-          "Anaemia"
+          "Articular gouty arthritis",
+          "Iron deficiency anaemia"
         ],
         optionsAr: [
-          "الربو",
+          "الربو القصبي",
           "كسور هشاشة العظام",
-          "النقرس",
-          "فقر الدم"
+          "النقرس المفصل",
+          "فقر الدم الناجم عن نقص الحديد"
         ],
         correctIndex: 1,
         explanation: "Bones are weaker and break from minor trauma.",
@@ -6064,13 +6064,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُستخدم في التشخيص:",
         options: [
           "Chest X-ray",
-          "ECG",
+          "Cardiac ECG recording",
           "DXA scan",
           "Spirometry"
         ],
         optionsAr: [
           "تصوير الصدر بالأشعة السينية",
-          "تخطيط القلب (ECG)",
+          "تخطيط قلب كهربائي للقلب",
           "فحص قياس كثافة العظام (DXA)",
           "اختبار وظائف التنفس (قياس التنفس)"
         ],
@@ -6083,15 +6083,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which exercise helps bone strength?",
         questionAr: "أي تمرين يقوي العظم؟",
         options: [
-          "Swimming only",
-          "Bed rest",
-          "No exercise",
+          "Non-weight aquatic swimming",
+          "Complete prolonged bed rest",
+          "Absence of physical exercise",
           "Weight-bearing exercise"
         ],
         optionsAr: [
-          "السباحة فقط",
-          "الراحة في الفراش",
-          "بدون تمارين",
+          "السباحة المائية غير الحاملة للوزن",
+          "الراحة التامة في السرير لفترة طويلة",
+          "انعدام التمارين البدنية الرياضية",
           "تمارين تحمل الوزن"
         ],
         correctIndex: 3,
@@ -6106,13 +6106,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Low oestrogen",
           "High calcium",
           "High vitamin D",
-          "Exercise"
+          "Regular physical exercise"
         ],
         optionsAr: [
           "انخفاض الاستروجين",
           "ارتفاع الكالسيوم",
           "ارتفاع فيتامين د",
-          "التمارين الرياضية"
+          "التمارين الرياضية البدنية المنتظمة"
         ],
         correctIndex: 0,
         explanation: "Oestrogen protects bone, so its fall after menopause speeds bone loss.",
@@ -6123,16 +6123,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Alendronate should be taken:",
         questionAr: "يُؤخذ الأليندرونات:",
         options: [
-          "With coffee",
+          "Oral ingestion with warm coffee",
           "On waking with water, upright for 30 minutes",
-          "Before bed lying down",
-          "With food"
+          "Take it just before bed and lie flat straight afterwards to rest overnight",
+          "Oral ingestion alongside daily food"
         ],
         optionsAr: [
-          "مع القهوة",
+          "تناول الدواء الفموي مع القهوة الدافئة",
           "يُؤخذ عند الاستيقاظ مع الماء، مع البقاء في وضعية الجلوس أو الوقوف لمدة 30 دقيقة",
-          "قبل النوم في وضعية الاستلقاء",
-          "مع الطعام"
+          "تناوله قبل النوم مباشرة والاستلقاء فوراً بعده للراحة طوال الليل دون جلوس أو وقوف",
+          "تناول الدواء الفموي بالتزامن مع الطعام اليومي"
         ],
         correctIndex: 1,
         explanation: "Alendronate must be taken on waking with plain water while remaining upright for 30 minutes to prevent severe oesophagitis.",
@@ -6143,16 +6143,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A T-score of minus 2.5 or lower indicates:",
         questionAr: "درجة T سالب 2.5 أو أقل تدل على:",
         options: [
-          "Normal",
+          "Normal bone mass score",
           "Osteopenia",
           "Osteoporosis",
-          "Arthritis"
+          "Degenerative joint arthritis"
         ],
         optionsAr: [
-          "طبيعي",
+          "نتيجة كتلة عظمية طبيعية",
           "نقص كتلة العظام",
           "هشاشة العظام",
-          "التهاب المفاصل"
+          "التهاب المفاصل التنكسي المفصلي"
         ],
         correctIndex: 2,
         explanation: "A T-score of minus 2.5 or lower is the diagnostic threshold for osteoporosis.",
@@ -6163,15 +6163,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug class increases osteoporosis risk?",
         questionAr: "أي صنف دوائي يزيد خطر الهشاشة؟",
         options: [
-          "Vitamin D",
-          "Calcium",
-          "Bisphosphonates",
+          "Supplemental dietary vitamin D",
+          "Elemental calcium dietary supplements",
+          "Oral bisphosphonate medication drugs",
           "Long-term corticosteroids"
         ],
         optionsAr: [
-          "فيتامين د",
-          "الكالسيوم",
-          "البايوسفوسفونات",
+          "فيتامين د الغذائي المكمل",
+          "مكملات الكالسيوم الغذائية العنصرية",
+          "أدوية البايوسفوسفونات الفموية العلاجية",
           "الكورتيكوستيرويدات طويلة الأمد"
         ],
         correctIndex: 3,
@@ -6184,15 +6184,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مضاعفة نادرة للبيسفوسفونات:",
         options: [
           "Osteonecrosis of the jaw",
-          "Hearing loss",
-          "Diabetes",
-          "Gout"
+          "Sensorineural inner ear hearing loss",
+          "Endocrine metabolic diabetes mellitus",
+          "Metabolic articular crystal gout"
         ],
         optionsAr: [
           "نخر العظام في الفك",
-          "فقدان السمع",
-          "مرض السكري",
-          "النقرس"
+          "فقدان السمع العصبي الحسي الداخلي",
+          "مرض السكري الاستقلابي الغدي",
+          "مرض النقرس البلوري المفصلي الاستقلابي"
         ],
         correctIndex: 0,
         explanation: "Dental checks are advised before and during bisphosphonate therapy.",
@@ -6203,16 +6203,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Sudden back pain and height loss in an older woman suggests:",
         questionAr: "ألم ظهر مفاجئ وفقد طول عند مسنة يوحي بـ:",
         options: [
-          "Muscle strain",
+          "Acute dorsal muscle strain",
           "Vertebral compression fracture",
-          "Gout",
-          "Infection only"
+          "Acute podagra gout attack",
+          "Microbial bacterial infection only"
         ],
         optionsAr: [
-          "إجهاد عضلي",
+          "إجهاد عضلي ظهري حاد",
           "كسر انضغاطي في الفقرات",
-          "النقرس",
-          "عدوى فقط"
+          "نوبة نقرس قدمي حادة",
+          "عدوى بكتيرية جرثومية فقط"
         ],
         correctIndex: 1,
         explanation: "Weak vertebrae collapse under normal load, causing pain and height loss.",
@@ -6223,16 +6223,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient reports chest burning after taking alendronate lying down. The nurse should:",
         questionAr: "مريضة تشكو حرقة صدر بعد أخذ الأليندرونات مستلقية. على الممرضة:",
         options: [
-          "Increase dose",
-          "Ignore",
+          "Double the oral medication dose",
+          "Completely ignore the reported symptoms",
           "Re-teach upright technique and report symptoms",
-          "Stop all drugs"
+          "Immediately stop all prescribed drugs"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "التجاهل",
+          "مضاعفة جرعة الدواء الفموي الموصوف",
+          "تجاهل الأعراض التي تم الإبلاغ عنها تماماً",
           "إعادة توجيه التعليمات حول تقنية البقاء في وضعية الجلوس والإبلاغ عن الأعراض",
-          "إيقاف جميع الأدوية"
+          "إيقاف جميع الأدوية الموصوفة فوراً"
         ],
         correctIndex: 2,
         explanation: "Chest burning after taking bisphosphonates while lying down indicates oesophagitis, requiring reinforcement of upright instructions.",
@@ -6243,15 +6243,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which patient needs the most urgent osteoporosis assessment?",
         questionAr: "أي مريضة تحتاج تقييماً أعجل لهشاشة العظام؟",
         options: [
-          "Healthy 25-year-old",
-          "Child",
-          "Active 30-year-old",
+          "Healthy young adult aged 25 years",
+          "Growing pediatric young child patient",
+          "Physically active young adult aged 30",
           "Woman after a wrist fracture from standing height"
         ],
         optionsAr: [
-          "شخص سالم في عمر 25 عاماً",
-          "طفل",
-          "شخص نشط في عمر 30 عاماً",
+          "شخص بالغ بصحة جيدة عمره 25 عاماً",
+          "طفل صغير نمو طبيعي مريض",
+          "شخص بالغ نشيط بدنياً عمره 30 عاماً",
           "امرأة بعد تعرضها لكسر في الرسغ نتيجة السقوط من وضعية الوقوف"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي نصيحة وقاية من السقوط أفضل؟",
         options: [
           "Remove rugs, improve lighting and review sedatives",
-          "Wear loose slippers",
-          "Dim lights",
-          "Add sedatives"
+          "Wear loose textile indoor slippers",
+          "Dim interior household room lights",
+          "Add a sedative at night to help her sleep more deeply"
         ],
         optionsAr: [
           "إزالة السجاد، وتحسين الإضاءة، ومراجعة الأدوية المهدئة",
-          "ارتداء خف فضفاض",
-          "إخفات الإضاءة",
-          "إضافة أدوية مهدئة"
+          "ارتداء خف قماشي فضفاض داخلي",
+          "إخفات أضواء الغرف المنزلية الداخلية",
+          "إضافة مهدئ ليلاً لمساعدتها على النوم بعمق أكبر وهدوء أكثر"
         ],
         correctIndex: 0,
         explanation: "Removing environmental hazards like rugs, improving lighting, and reviewing sedatives effectively prevents falls in vulnerable patients.",
@@ -6295,15 +6295,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ألم الفصال العظمي عادة:",
         options: [
           "Is worst at rest",
-          "Is absent",
+          "Is totally absent",
           "Worsens with activity and eases with rest",
-          "Is only at night"
+          "Is only felt at night"
         ],
         optionsAr: [
           "يكون في أسوأ حالاته أثناء الراحة",
-          "غير موجود",
+          "يكون غائباً تماماً",
           "يتفاقم مع النشاط ويتحسن مع الراحة",
-          "يكون ليلاً فقط"
+          "يكون شعوره ليلاً فقط"
         ],
         correctIndex: 2,
         explanation: "Osteoarthritis pain is mechanical in nature, typically worsening with joint activity and easing with periods of rest.",
@@ -6314,15 +6314,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Morning stiffness in OA lasts:",
         questionAr: "التيبس الصباحي في الفصال يستمر:",
         options: [
-          "Hours",
-          "All day",
-          "Weeks",
+          "Persists for hours",
+          "Lasts all day",
+          "Lasts for weeks",
           "Under 30 minutes"
         ],
         optionsAr: [
-          "ساعات",
-          "طوال اليوم",
-          "أسابيع",
+          "يستمر لعدة ساعات",
+          "يستمر طوال اليوم",
+          "يستمر لأسابيع",
           "أقل من 30 دقيقة"
         ],
         correctIndex: 3,
@@ -6354,16 +6354,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which lifestyle change helps most?",
         questionAr: "أي تغيير نمط حياة يفيد أكثر؟",
         options: [
-          "Bed rest",
+          "Strict bed rest",
           "Weight loss and exercise",
           "Cold baths only",
-          "Smoking"
+          "Continuing to smoke heavily every day without cutting down"
         ],
         optionsAr: [
-          "الراحة في الفراش",
+          "الراحة التامة بالفراش",
           "إنقاص الوزن وممارسة التمارين الرياضية",
           "الحمامات الباردة فقط",
-          "التدخين"
+          "الاستمرار في التدخين بكثافة كل يوم دون أي تقليل للكمية"
         ],
         correctIndex: 1,
         explanation: "Weight loss combined with appropriate exercise decreases joint load and strengthens supporting muscles to alleviate OA symptoms.",
@@ -6374,16 +6374,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Heberden nodes affect:",
         questionAr: "عقيدات هيبردن تصيب:",
         options: [
-          "Knees",
-          "Spine",
+          "The knee joint areas",
+          "The spinal column joints",
           "Distal interphalangeal joints",
-          "Hips"
+          "The large hip joint structures"
         ],
         optionsAr: [
-          "الركبتين",
-          "العمود الفقري",
+          "مناطق مفاصل الركبتين",
+          "مفاصل العمود الفقري",
           "المفاصل بين السلالمية البعيدة",
-          "وركين"
+          "هياكل مفاصل الوركين الكبيرة"
         ],
         correctIndex: 2,
         explanation: "Heberden's nodes are characteristic hard bony enlargements that develop at the distal interphalangeal joints in osteoarthritis.",
@@ -6394,15 +6394,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "First-line medicine for knee OA:",
         questionAr: "الدواء الأول لفصال الركبة:",
         options: [
-          "Opioids",
-          "Antibiotics",
-          "Insulin",
+          "Strong opioid drugs",
+          "Oral antibiotic pills",
+          "Subcutaneous insulin",
           "Topical NSAID"
         ],
         optionsAr: [
-          "المخدرات الأفيونية",
-          "المضادات الحيوية",
-          "الإنسولين",
+          "أدوية الأفيون القوية",
+          "حبوب المضادات الحيوية",
+          "إنسولين تحت الجلد",
           "مضادات الالتهاب غير الستيرويدية الموضعية"
         ],
         correctIndex: 3,
@@ -6415,15 +6415,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مضادات الالتهاب الفموية في الفصال تُستخدم:",
         options: [
           "At lowest dose with gastroprotection",
-          "At high dose",
-          "With alcohol",
-          "Without review"
+          "At high therapeutic dose",
+          "Taken with heavy alcohol",
+          "Prescribed without medical review"
         ],
         optionsAr: [
           "بأقل جرعة فعالة مع حماية المعدة",
-          "بجرعة عالية",
-          "مع الكحول",
-          "بدون مراجعة طبية"
+          "بجرعة علاجية عالية",
+          "تؤخذ مع الكحول الثقيل",
+          "توصَف بدون مراجعة طبية"
         ],
         correctIndex: 0,
         explanation: "Oral NSAIDs should be prescribed at the lowest effective dose alongside gastroprotection to minimise gastrointestinal and renal risks.",
@@ -6434,16 +6434,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding suggests septic arthritis rather than OA?",
         questionAr: "أي موجودة توحي بالتهاب مفصل إنتاني لا فصال؟",
         options: [
-          "Mild stiffness",
+          "Mild morning stiffness",
           "Hot swollen painful joint with fever",
-          "Gradual pain",
-          "Crepitus"
+          "Gradual joint pain",
+          "Crepitus felt in the joint when it is moved passively"
         ],
         optionsAr: [
-          "تصلب خفيف",
+          "تصلب صباحي خفيف",
           "مفصل حار ومتورم ومؤلم مع وجود حمى",
-          "ألم تدريجي",
-          "صوت الطقطقة المفصلية"
+          "ألم تدريجي بالمفصل",
+          "طقطقة محسوسة في المفصل عند تحريكه بشكل سلبي متكرر"
         ],
         correctIndex: 1,
         explanation: "A hot swollen joint with fever is septic arthritis until it is aspirated.",
@@ -6454,16 +6454,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Joint replacement is considered when:",
         questionAr: "يُنظر في تبديل المفصل عندما:",
         options: [
-          "Mild pain",
-          "Stiffness for a day",
+          "When experiencing mild pain",
+          "Joint stiffness for a single day",
           "Severe pain and disability persist despite treatment",
-          "Patient is young and active"
+          "When the patient is young and active"
         ],
         optionsAr: [
-          "ألم خفيف",
-          "تصلب لمدة يوم واحد",
+          "عند المعاناة من ألم خفيف",
+          "تصلب مفصلي ليوم واحد فقط",
           "استمرار الألم الشديد والإعاقة بالرغم من العلاج",
-          "المريض صغير في السن ونشيط"
+          "عندما يكون المريض شاباً ونشطاً"
         ],
         correctIndex: 2,
         explanation: "Joint replacement surgery is indicated when conservative measures fail to relieve severe, disabling pain and functional loss.",
@@ -6474,15 +6474,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "An obese patient with knee OA asks about exercise. Best advice:",
         questionAr: "مريض فصال ركبة بدين يسأل عن التمارين. أفضل نصيحة:",
         options: [
-          "Avoid all exercise",
-          "Run daily",
-          "Bed rest",
+          "Strictly avoid all physical exercise",
+          "Run on hard surfaces daily",
+          "Complete and continuous bed rest",
           "Low-impact exercise with weight loss support"
         ],
         optionsAr: [
-          "تجنب جميع التمارين",
-          "الجري يومياً",
-          "الراحة في الفراش",
+          "تجنب جميع التمارين البدنية تماماً",
+          "الجري على الأسطح الصلبة يومياً",
+          "الراحة التامة والمستمرة بالفراش",
           "تمارين منخفضة التأثير مع دعم إنقاص الوزن"
         ],
         correctIndex: 3,
@@ -6495,15 +6495,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض فصال على مضادات التهاب لديه براز أسود. على الممرضة:",
         options: [
           "Report suspected GI bleeding urgently",
-          "Reassure",
-          "Increase dose",
-          "Ignore"
+          "Reassure the client calmly",
+          "Increase the drug dose",
+          "Ignore the black stools and reassure him they are harmless"
         ],
         optionsAr: [
           "الإبلاغ عن الاشتباه بنزيف الجهاز الهضمي بشكل عاجل",
-          "الطمأنة",
-          "زيادة الجرعة",
-          "التجاهل"
+          "طمأنة العميل بهدوء تام",
+          "زيادة جرعة الدواء الموصوف",
+          "تجاهل البراز الأسود وطمأنته بأنه غير ضار إطلاقاً دون مراجعة"
         ],
         correctIndex: 0,
         explanation: "NSAIDs can cause gastric ulcers and gastrointestinal bleeding, making black stools an urgent sign of internal bleeding.",
@@ -6514,16 +6514,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which statement shows joint protection learning?",
         questionAr: "أي عبارة تدل على تعلم حماية المفاصل؟",
         options: [
-          "I will avoid all movement",
+          "I will avoid all body movement",
           "I will pace activity and use a walking aid",
-          "I will lift heavy loads",
-          "I will ignore pain"
+          "I will lift heavy home loads",
+          "I will completely ignore pain"
         ],
         optionsAr: [
-          "سأتجنب جميع الحركات",
+          "سأتجنب جميع حركات الجسم",
           "سأقوم بتنظيم وتوزيع الأنشطة واستخدام مساعد على المشي",
-          "سأرفع أحمالاً ثقيلة",
-          "سأتجاهل الألم"
+          "سأتولى رفع الأحمال المنزلية الثقيلة",
+          "سأتجاهل الألم تماماً وبشكل كامل"
         ],
         correctIndex: 1,
         explanation: "Pacing activity and using walking aids reduce joint stress while helping the patient remain safely active.",
@@ -6552,7 +6552,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "جانب واحد فقط",
-          "العمود الفقري فقط",
+          "الفقرات فقط",
           "الوركان فقط",
           "بشكل متناظر"
         ],
@@ -6567,13 +6567,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Over 30 minutes",
           "5 minutes",
-          "None",
+          "No morning stiffness at all on waking",
           "1 minute"
         ],
         optionsAr: [
           "أكثر من 30 دقيقة",
-          "5 دقائق",
-          "لا يوجد",
+          "خمس دقائق",
+          "لا يوجد أي تصلب صباحي إطلاقاً عند الاستيقاظ من النوم",
           "دقيقة واحدة"
         ],
         correctIndex: 0,
@@ -6593,7 +6593,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         optionsAr: [
           "مضاد الحمض النووي ثنائي السلسلة (Anti-dsDNA)",
           "مضاد الببتيد السيتروليني الدائري (Anti-CCP)",
-          "الأجسام المضادة للسيتوبلازم المتعادلة (ANCA)",
+          "مضاد السيتوبلازم",
           "مضاد البيروبوكسيديز الدرقي (Anti-TPO)"
         ],
         correctIndex: 1,
@@ -6611,10 +6611,10 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Monthly"
         ],
         optionsAr: [
-          "يومياً",
+          "بشكل يومي",
           "كل ساعة",
           "أسبوعياً",
-          "شهرياً"
+          "بشكل شهري"
         ],
         correctIndex: 2,
         explanation: "Methotrexate is prescribed on a strict weekly schedule; daily dosing leads to severe, life-threatening toxicity.",
@@ -6627,13 +6627,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Iron",
           "Vitamin C",
-          "Zinc",
+          "Zinc mineral",
           "Folic acid"
         ],
         optionsAr: [
-          "الحديد",
+          "عنصر الحديد",
           "فيتامين C",
-          "الزنك",
+          "معدن الزنك",
           "حمض الفوليك"
         ],
         correctIndex: 3,
@@ -6652,9 +6652,9 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "صورة دم كاملة، وفحوصات الكبد والكلى",
-          "اختبار السمع",
-          "تخطيط القلب (ECG)",
-          "قياس التنفس (Spirometry) فقط"
+          "فحص السمع Audiometry",
+          "تخطيط القلب الكهربائي ECG",
+          "فحص وظائف التنفس فقط"
         ],
         correctIndex: 0,
         explanation: "Methotrexate causes bone marrow suppression and organ toxicity, requiring regular blood counts, liver, and kidney tests.",
@@ -6671,9 +6671,9 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Hypertension"
         ],
         optionsAr: [
-          "البالغين",
+          "فئة البالغين",
           "الحمل",
-          "السمنة",
+          "حالة السمنة",
           "ارتفاع ضغط الدم"
         ],
         correctIndex: 1,
@@ -6691,10 +6691,10 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Genu valgum"
         ],
         optionsAr: [
-          "القدم القوسية (Pes cavus)",
-          "الحداب (Kyphosis)",
+          "تشوه القدم",
+          "تقوس الظهر",
           "انحراف الزند (Ulnar deviation)",
-          "الركبة الروحاء (Genu valgum)"
+          "ركبة فحجاء"
         ],
         correctIndex: 2,
         explanation: "Chronic synovitis affects tendons and ligaments.",
@@ -6706,14 +6706,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي احتياط عدوى ينطبق على الأدوية الحيوية؟",
         options: [
           "Take extra doses",
-          "Avoid all vaccines",
+          "Avoid all vaccines of every type while on this treatment",
           "No precautions",
           "Avoid live vaccines and report fever"
         ],
         optionsAr: [
-          "تناول جرعات إضافية",
-          "تجنب جميع اللقاحات",
-          "لا توجد احتياطات",
+          "تناول جرعات دوائية إضافية",
+          "تجنب جميع اللقاحات بأنواعها كافة أثناء تلقي هذا العلاج البيولوجي",
+          "عدم اتخاذ أي تدابير وقائية",
           "تجنب اللقاحات الحية والإبلاغ عن الحمى"
         ],
         correctIndex: 3,
@@ -6732,9 +6732,9 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "الإبلاغ بشكل عاجل لفحص الدم",
-          "إعطاء أقراص مص فقط",
-          "التجاهل",
-          "زيادة الجرعة"
+          "مص قرص مهدئ للفم فقط",
+          "تجاهل هذه الأعراض تماماً",
+          "رفع مقدار جرعة الدواء"
         ],
         correctIndex: 0,
         explanation: "Sore throat and mouth ulcers during methotrexate therapy may indicate bone marrow suppression and require urgent blood counts.",
@@ -6745,16 +6745,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with RA has sudden single very hot swollen knee and fever. The nurse suspects:",
         questionAr: "مريضة روماتويدي لديها ركبة واحدة حارة متورمة وحمى. تشتبه الممرضة في:",
         options: [
-          "Normal flare",
+          "A normal flare of rheumatoid arthritis in a single joint",
           "Septic arthritis",
           "Gout",
           "Anxiety"
         ],
         optionsAr: [
-          "نوبة تهيج طبيعية",
+          "تهيج طبيعي لالتهاب المفاصل الروماتويدي في مفصل واحد فقط",
           "التهاب المفاصل الإنتاني",
-          "النقرس",
-          "القلق"
+          "مرض التهاب النقرس",
+          "حالة القلق النفسي"
         ],
         correctIndex: 1,
         explanation: "A single hot, swollen joint with fever in an RA patient strongly suggests septic arthritis, requiring urgent aspiration.",
@@ -6771,10 +6771,10 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Avoid review"
         ],
         optionsAr: [
-          "إيقاف الأدوية عند الشعور بالتحسن",
-          "البقاء في الفراش",
+          "التوقف عن الأدوية عند التحسن",
+          "الالتزام بالبقاء في الفراش",
           "تنظيم النشاط، وممارسة الرياضة، وحضور المتابعة",
-          "تجنب المراجعة الطبية"
+          "تجنب المراجعة الطبية الدورية"
         ],
         correctIndex: 2,
         explanation: "Pacing activity, exercising, and attending monitoring appointments help manage symptoms and prevent long-term joint damage.",
@@ -6798,14 +6798,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Monosodium urate",
           "Calcium oxalate",
-          "Cholesterol",
-          "Phosphate"
+          "Serum cholesterol lipids",
+          "Phosphate mineral salt"
         ],
         optionsAr: [
           "بلورات يورات أحادي الصوديوم",
           "بلورات أكسالات الكالسيوم",
-          "الكوليسترول",
-          "الفوسفات"
+          "دهون الكوليسترول في الدم",
+          "ملح الفوسفات المعدني"
         ],
         correctIndex: 0,
         explanation: "Hyperuricaemia leads to urate crystallisation.",
@@ -6816,16 +6816,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Gout classically affects:",
         questionAr: "النقرس يصيب كلاسيكياً:",
         options: [
-          "Elbow",
+          "The elbow joint of the upper arm",
           "First metatarsophalangeal joint",
-          "Shoulder",
-          "Spine"
+          "Shoulder joint of upper limb",
+          "Spine vertebral column bone"
         ],
         optionsAr: [
-          "المرفق",
+          "مفصل المرفق في الذراع العلوية من الطرف العلوي",
           "مفصل مشط القدم والإصبع الأول",
-          "الكتف",
-          "العمود الفقري"
+          "مفصل الكتف في الطرف العلوي",
+          "عظام العمود الفقري للظهر"
         ],
         correctIndex: 1,
         explanation: "The first metatarsophalangeal joint is the classic and most frequent initial site for acute gouty arthritis.",
@@ -6839,13 +6839,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Water",
           "Milk",
           "Beer",
-          "Tea"
+          "Herbal tea beverage"
         ],
         optionsAr: [
           "الماء",
           "الحليب",
           "البيرة",
-          "الشاي"
+          "مشروب الشاي بالأعشاب"
         ],
         correctIndex: 2,
         explanation: "Beer raises uric acid and is rich in purines.",
@@ -6856,15 +6856,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which diet change helps?",
         questionAr: "أي تغيير غذائي يفيد؟",
         options: [
-          "Increase beer",
-          "Add sugary drinks",
-          "Skip fluids",
+          "Increase alcoholic beer intake",
+          "Add sugary beverages to daily diet",
+          "Skip daily fluids and hydration",
           "Reduce red meat, seafood and alcohol"
         ],
         optionsAr: [
-          "الإكثار من البيرة",
-          "إضافة المشروبات السكرية",
-          "تجنب السوائل",
+          "زيادة تناول مشروب البيرة",
+          "إضافة المشروبات السكرية للنظام اليومي",
+          "تجنب السوائل والترطيب اليومي",
           "التقليل من اللحوم الحمراء والمأكولات البحرية والكحول"
         ],
         correctIndex: 3,
@@ -6877,15 +6877,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُبدأ الألوبورينول:",
         options: [
           "After the acute attack settles",
-          "During the attack",
-          "Never",
-          "With every NSAID"
+          "During the painful acute attack",
+          "Never during any joint flare",
+          "With every NSAID medication"
         ],
         optionsAr: [
           "بعد هدوء النوبة الحادة",
-          "أثناء النوبة",
-          "أبداً",
-          "مع كل مضاد للالتهاب غير استروئيدي (NSAID)"
+          "أثناء النوبة الحادة المؤلمة",
+          "أبداً خلال أي تهيج مفصلي",
+          "مع كل دواء مضاد للالتهاب"
         ],
         correctIndex: 0,
         explanation: "Starting allopurinol during an acute gout attack can mobilize urate crystals and prolong inflammation; wait until it settles.",
@@ -6916,16 +6916,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which drug may raise uric acid?",
         questionAr: "أي دواء قد يرفع حمض اليوريك؟",
         options: [
-          "Allopurinol",
-          "Colchicine",
+          "Allopurinol drug",
+          "Colchicine medication",
           "Thiazide diuretic",
-          "Vitamin C"
+          "Vitamin C supplement"
         ],
         optionsAr: [
-          "الألوبورينول",
-          "الكولشيسين",
+          "دواء الألوبورينول",
+          "دواء الكولشيسين",
           "مدر البول الثيازي",
-          "فيتامين C"
+          "مكمل فيتامين C"
         ],
         correctIndex: 2,
         explanation: "Thiazide diuretics reduce renal urate excretion, which can elevate blood uric acid levels and trigger gout.",
@@ -6936,15 +6936,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pseudogout is caused by:",
         questionAr: "النقرس الكاذب سببه:",
         options: [
-          "Uric acid",
-          "Iron",
-          "Calcium carbonate",
+          "Serum uric acid metabolic waste",
+          "Dietary iron trace mineral",
+          "Calcium carbonate mineral salt",
           "Calcium pyrophosphate crystals"
         ],
         optionsAr: [
-          "حمض اليوريك",
-          "الحديد",
-          "كربونات الكالسيوم",
+          "ففضات حمض اليوريك الاستقلابية",
+          "عنصر الحديد المعدني الغذائي",
+          "ملح كربونات الكالسيوم المعدني",
           "بلورات بيروفوسفات الكالسيوم"
         ],
         correctIndex: 3,
@@ -6957,15 +6957,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "التوفات هي:",
         options: [
           "Urate deposits under the skin",
-          "Blisters",
-          "Bruises",
-          "Cysts of fluid only"
+          "Cutaneous skin blisters",
+          "Subcutaneous skin bruises",
+          "Cysts of fluid accumulation"
         ],
         optionsAr: [
           "ترسبات اليورات تحت الجلد",
-          "بثور",
-          "كدمات",
-          "أكياس سائلة فقط"
+          "بثور الجلد السطحية",
+          "كدمات الجلد تحت الجلدية",
+          "أكياس تجمع السوائل فقط"
         ],
         correctIndex: 0,
         explanation: "Tophi are hard deposits of sodium urate crystals that accumulate under the skin in patients with chronic gout.",
@@ -6976,16 +6976,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with hot swollen joint and fever 39 has no history of gout. Priority:",
         questionAr: "مريض بمفصل ساخن متورم وحمى 39 بلا تاريخ نقرس. الأولوية:",
         options: [
-          "Start allopurinol",
+          "Start allopurinol today to bring the uric acid level down",
           "Urgent joint aspiration to exclude septic arthritis",
-          "Ice only",
-          "Discharge"
+          "Apply cold ice packs only",
+          "Discharge home from hospital"
         ],
         optionsAr: [
-          "بدء الألوبورينول",
+          "بدء الألوبورينول اليوم لخفض مستوى حمض اليوريك في الدم بدقة",
           "شفط المفصل بشكل عاجل لاستبعاد التهاب المفاصل الإنتاني",
-          "الثلج فقط",
-          "الخروج من المستشفى"
+          "وضع كمادات الثلج الباردة فقط",
+          "الخروج من المستشفى للمنزل"
         ],
         correctIndex: 1,
         explanation: "Septic arthritis can destroy the joint quickly.",
@@ -6996,16 +6996,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A gout patient with CKD asks for ibuprofen. The nurse should:",
         questionAr: "مريض نقرس مع قصور كلوي مزمن يطلب إيبوبروفين. على الممرضة:",
         options: [
-          "Give freely",
-          "Double the dose",
+          "Give ibuprofen freely without checking",
+          "Double the ibuprofen drug dose",
           "Advise to check with prescriber as NSAIDs may harm kidneys",
-          "Ignore"
+          "Ignore patient request completely"
         ],
         optionsAr: [
-          "الإعطاء بحرية",
-          "مضاعفة الجرعة",
+          "إعطاء الإيبروبروفين بحرية دون فحص",
+          "مضاعفة جرعة دواء الإيبروبروفين",
           "الاستشارة مع الطبيب المعالج لأن مضادات الالتهاب غير الاستروئيدية قد تضر الكلى",
-          "التجاهل"
+          "تجاهل طلب المريض بشكل تام"
         ],
         correctIndex: 2,
         explanation: "NSAIDs can impair renal blood flow and worsen chronic kidney disease, so prescribing them requires careful medical review.",
@@ -7016,15 +7016,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient stops allopurinol when symptoms vanish. The nurse should teach:",
         questionAr: "مريض أوقف الألوبورينول عند زوال الأعراض. تعلّم الممرضة:",
         options: [
-          "It is only for attacks",
-          "Stop forever",
-          "Take with alcohol",
+          "It is only for active attacks",
+          "Stop taking it forever",
+          "Take pill with alcohol beverage",
           "It is a long-term preventive treatment"
         ],
         optionsAr: [
-          "إنه للنوبات فقط",
-          "التوقف للأبد",
-          "التناول مع الكحول",
+          "إنه للنوبات النشطة فقط",
+          "التوقف عن تناوله للأبد",
+          "تناول الحبة مع مشروب كحولي",
           "إنه علاج وقائي طويل الأمد"
         ],
         correctIndex: 3,
@@ -7047,16 +7047,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Most low back pain is:",
         questionAr: "معظم ألم أسفل الظهر:",
         options: [
-          "Cancer",
+          "Malignant spinal cord tumor growth",
           "Non-specific mechanical",
-          "Infection",
-          "Fracture"
+          "Bacterial vertebral bone infection",
+          "Vertebral compression bone fracture"
         ],
         optionsAr: [
-          "سرطان",
+          "نمو الورم الخبيث في الحبل الشوكي",
           "ميكانيكي غير محدد",
-          "عدوى",
-          "كسر"
+          "عدوى عظام الفقرات البكتيرية",
+          "كسر عظمي انضغاطي فقري"
         ],
         correctIndex: 1,
         explanation: "Most low back pain is mechanical and non-specific, meaning serious underlying pathology is rare.",
@@ -7087,15 +7087,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Safe lifting technique includes:",
         questionAr: "تقنية الرفع الآمن تشمل:",
         options: [
-          "Bending the back",
-          "Twisting while lifting",
-          "Lifting alone always",
+          "Improperly flexing spinal column back",
+          "Rotating torso while lifting objects",
+          "Lifting heavy weights alone without help",
           "Bending knees and keeping load close"
         ],
         optionsAr: [
-          "ثني الظهر",
-          "الالتواء أثناء الرفع",
-          "الرفع بمفردك دائماً",
+          "ثني العمود الفقري الخلفي بشكل خاطئ",
+          "دوران الجذع أثناء رفع الأشياء الثقيلة",
+          "رفع الأجسام الثقيلة بمفردك دون مساعدة",
           "ثني الركبتين وإبقاء الحمل قريباً"
         ],
         correctIndex: 3,
@@ -7108,15 +7108,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "عرق النسا ألم في:",
         options: [
           "Leg following the sciatic nerve",
-          "Arm",
-          "Chest",
-          "Jaw"
+          "Radiating extremity pain into the upper arm",
+          "Radiating extremity pain into the chest wall",
+          "Radiating extremity pain into the lower jaw"
         ],
         optionsAr: [
           "الساق على مسار العصب الوركي",
-          "الذراع",
-          "الصدر",
-          "الفك"
+          "ألم الطرف الممتد إلى الذراع العلوي",
+          "ألم الطرف الممتد إلى جدار الصدر",
+          "ألم الطرف الممتد إلى الفك السفلي"
         ],
         correctIndex: 0,
         explanation: "Nerve root compression radiates down the leg.",
@@ -7127,16 +7127,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding is a red flag?",
         questionAr: "أي موجودة إشارة حمراء؟",
         options: [
-          "Muscle ache",
+          "Generalized benign skeletal muscle ache",
           "Saddle numbness and urinary retention",
-          "Stiffness after sitting",
-          "Mild pain"
+          "Musculoskeletal stiffness after prolonged sitting",
+          "Intermittent mild musculoskeletal back pain"
         ],
         optionsAr: [
-          "ألم عضلي",
+          "ألم العيكل العضلي الحميد العام",
           "خدر السرج واحتباس البول",
-          "تيبس بعد الجلوس",
-          "ألم خفيف"
+          "التيبس العضلي الهيكلي بعد الجلوس المطول",
+          "ألم الظهر العضلي الهيكلي الخفيف المتقطع"
         ],
         correctIndex: 1,
         explanation: "Saddle numbness and urinary retention are classic red flags indicating cauda equina syndrome, a surgical emergency.",
@@ -7148,15 +7148,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "التصوير غالباً غير لازم في:",
         options: [
           "Fever with back pain",
-          "Cancer history",
+          "Malignant cancer history in patient records",
           "Non-specific back pain",
-          "Trauma"
+          "Sudden physical trauma from an accident"
         ],
         optionsAr: [
           "الحمى مع ألام الظهر",
-          "التاريخ المرضي للسرطان",
+          "التاريخ المرضي للسرطان الخبيث في السجلات",
           "آلام الظهر غير المحددة",
-          "الإصابة الرضحية"
+          "الإصابة الرضحية المفاجئة من حادث"
         ],
         correctIndex: 2,
         explanation: "Imaging rarely changes management in non-specific back pain without red flags.",
@@ -7188,15 +7188,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "بعد جراحة العمود يُقلب المريض بـ:",
         options: [
           "Log-rolling",
-          "Twisting",
-          "Pulling arms",
-          "Sitting up fast"
+          "Sudden spinal twisting movement",
+          "Pulling upper extremity arms",
+          "Sitting up straight fast"
         ],
         optionsAr: [
           "الدحرجة كقطعة خشب واحدة",
-          "الالتواء",
-          "سحب الذراعين",
-          "الجلوس بسرعة"
+          "حركة التواء العمود الفقري المفاجئة",
+          "سحب أذرع الأطراف العلوية",
+          "الجلوس باستقامة بسرعة"
         ],
         correctIndex: 0,
         explanation: "Log-roll turning keeps the spine aligned after spinal surgery.",
@@ -7207,16 +7207,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which bladder finding needs urgent report?",
         questionAr: "أي موجودة مثانة تحتاج إبلاغاً عاجلاً؟",
         options: [
-          "Frequent drinking",
+          "Frequent daily fluid drinking",
           "Retention or new incontinence",
-          "Mild urgency",
-          "Normal voiding"
+          "Mild urinary urgency sensation",
+          "Normal physiological bladder voiding"
         ],
         optionsAr: [
-          "الإكثار من الشرب",
+          "الشرب المتكرر للسوائل يومياً",
           "احتباس البول أو سلس البول الجديد",
-          "الحاجة الملحة البسيطة",
-          "التبول الطبيعي"
+          "الإحساس باللحاجة الملحة للتبول البسيطة",
+          "إفراغ المثانة الفسيولوجي الطبيعي"
         ],
         correctIndex: 1,
         explanation: "New urinary retention or incontinence indicates spinal cord or nerve root compression requiring urgent medical evaluation.",
@@ -7227,16 +7227,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with back pain has fever and recent IV drug use. The nurse should:",
         questionAr: "مريض ألم ظهر لديه حمى وتعاطٍ وريدي حديث. على الممرضة:",
         options: [
-          "Give heat pack",
-          "Advise rest",
+          "Apply a heat pack to the back and reassess tomorrow",
+          "Advise physical rest in bed",
           "Report suspected spinal infection urgently",
-          "Discharge"
+          "Complete hospital discharge process"
         ],
         optionsAr: [
-          "وضع كمادة ساخنة",
-          "نصح بالراحة",
+          "وضع كمادة ساخنة على الظهر وإعادة التقييم في اليوم التالي",
+          "نصح بالراحة الجسدية في السرير",
           "الإبلاغ عن الاشتباه في عدوى شوكية بشكل عاجل",
-          "الخروج من المستشفى"
+          "إتمام عملية الخروج من المستشفى"
         ],
         correctIndex: 2,
         explanation: "Fever and IV drug use combined with back pain raise strong suspicion of a spinal infection like discitis or abscess.",
@@ -7247,15 +7247,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient after discectomy has new bilateral leg weakness and cannot void. The nurse should:",
         questionAr: "مريض بعد استئصال قرص أصيب بضعف ساقين وعدم تبول. على الممرضة:",
         options: [
-          "Give analgesia",
-          "Reassure",
-          "Observe",
+          "Administering oral pain relief medication",
+          "Offering emotional reassurance support",
+          "Continuous clinical neurological observation",
           "Escalate emergency for cauda equina"
         ],
         optionsAr: [
-          "إعطاء مسكنات للألم",
-          "طمأنة المريض",
-          "المراقبة",
+          "إعطاء دواء تخفيف الألم الفموي",
+          "تقديم دعم الطمأنة العاطفية للمريض",
+          "المراقبة العصبية السريرية المستمرة",
           "تصعيد الحالة كطوارئ لمتلازمة ذيل الفرس"
         ],
         correctIndex: 3,
@@ -7268,15 +7268,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة تدل على فهم الرعاية الذاتية؟",
         options: [
           "I will keep moving and report leg weakness",
-          "I will rest for weeks",
-          "I will lift quickly",
-          "I will ignore numbness"
+          "I will rest in bed for several weeks",
+          "I will lift heavy objects very quickly",
+          "I will completely ignore limb numbness"
         ],
         optionsAr: [
           "سأستمر في الحركة والإبلاغ عن ضعف الساقين",
-          "سأرتاح لأسابيع",
-          "سأرفع الأجسام بسرعة",
-          "سأتجاهل الخدر"
+          "سأرتاح في السرير لعدة أسابيع",
+          "سأرفع الأجسام الثقيلة بسرعة كبيرة",
+          "سأتجاهل خدر الأطراف تماماً"
         ],
         correctIndex: 0,
         explanation: "Activity helps but neurological change is urgent.",
@@ -7298,14 +7298,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In suspected spinal injury the airway is opened with:",
         questionAr: "في اشتباه إصابة العمود يُفتح الطريق الهوائي بـ:",
         options: [
-          "Head tilt",
-          "Neck flexion",
+          "Head tilt maneuver",
+          "Anterior neck flexion",
           "Jaw thrust",
           "Neck rotation"
         ],
         optionsAr: [
-          "إمالة الرأس",
-          "ثني الرقبة",
+          "مناورة إمالة الرأس",
+          "ثني الرقبة الأمامي",
           "مناورة دفع الفك",
           "دوران الرقبة"
         ],
@@ -7318,15 +7318,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Tetraplegia involves:",
         questionAr: "الشلل الرباعي يشمل:",
         options: [
-          "Legs only",
-          "Arms only",
-          "Face",
+          "Lower limbs only",
+          "Upper limbs only",
+          "Facial muscles only",
           "Arms, trunk and legs"
         ],
         optionsAr: [
           "الساقين فقط",
           "الذراعين فقط",
-          "الوجه",
+          "عضلات الوجه فقط",
           "الذراعين والجذع والساقين"
         ],
         correctIndex: 3,
@@ -7339,15 +7339,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الصدمة العصبية المنشأ تسبب:",
         options: [
           "Hypotension and bradycardia",
-          "Hypertension",
-          "Tachycardia",
-          "Fever"
+          "Arterial hypertension",
+          "Reflex tachycardia",
+          "A high fever with sweating and a fast pulse"
         ],
         optionsAr: [
           "انخفاض ضغط الدم وبطء القلب",
-          "ارتفاع ضغط الدم",
-          "سرعة القلب",
-          "الحمى"
+          "ارتفاع ضغط الدم الشرياني",
+          "سرعة القلب الانعكاسية",
+          "حمى عالية مع تعرق ونبض سريع في القلب"
         ],
         correctIndex: 0,
         explanation: "Neurogenic shock follows loss of sympathetic tone, causing hypotension and bradycardia.",
@@ -7358,16 +7358,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Turning a spinal injury patient requires:",
         questionAr: "تقليب مريض إصابة العمود يتطلب:",
         options: [
-          "Twisting",
+          "Trunk twisting",
           "Log-rolling",
-          "Pulling",
-          "Sitting up"
+          "Axial pulling",
+          "Upright sitting position"
         ],
         optionsAr: [
-          "الالتواء",
+          "التواء الجذع",
           "الدحرجة كقطعة خشب واحدة",
-          "السحب",
-          "الجلوس"
+          "السحب المحوري",
+          "وضع الجلوس المستقيم"
         ],
         correctIndex: 1,
         explanation: "Turning needs a coordinated log roll to keep the spine aligned.",
@@ -7378,16 +7378,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A key trigger of autonomic dysreflexia is:",
         questionAr: "محرض رئيسي لفرط المنعكسات الذاتية:",
         options: [
-          "Hunger",
-          "Cold",
+          "Stomach hunger",
+          "External cold exposure",
           "Bladder distension",
-          "Sleep"
+          "Normal sleep period"
         ],
         optionsAr: [
-          "الجوع",
-          "البرودة",
+          "الجوع المعدي",
+          "التعرض للبرودة الخارجية",
           "امتلاء المثانة",
-          "النوم"
+          "فترة النوم الطبيعية"
         ],
         correctIndex: 2,
         explanation: "Bladder distension is the most frequent noxious stimulus below the level of injury that triggers autonomic dysreflexia.",
@@ -7398,15 +7398,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "First action in dysreflexia:",
         questionAr: "الإجراء الأول في فرط المنعكسات:",
         options: [
-          "Lie flat",
-          "Give fluids",
-          "Give sedative",
+          "Immediate flat position lying",
+          "Intravenous fluid administration",
+          "Oral sedative administration",
           "Sit upright and look for the trigger"
         ],
         optionsAr: [
-          "الاستلقاء بشكل مسطح",
-          "إعطاء السوائل",
-          "إعطاء مهدئ",
+          "الاستلقاء في وضع مسطح فوري",
+          "إعطاء السوائل الوريدية",
+          "إعطاء المهدئ الفموي",
           "الجلوس في وضع مستقيم والبحث عن المسبب"
         ],
         correctIndex: 3,
@@ -7419,15 +7419,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي مضاعفة تحتاج تقليباً كل ساعتين؟",
         options: [
           "Pressure injury",
-          "Gout",
-          "Asthma",
-          "Anaemia"
+          "Joint gout flare",
+          "Bronchial asthma attack",
+          "Severe iron deficiency anemia"
         ],
         optionsAr: [
           "قرحة الضغط",
-          "النقرس",
-          "الربو",
-          "فقر الدم"
+          "نوبة النقرس المفصلي",
+          "نوبة الربو القصبي",
+          "فقر الدم الشديد بنقص الحديد"
         ],
         correctIndex: 0,
         explanation: "Insensate and immobile skin is highly vulnerable to ischemia, making regular turning every two hours essential.",
@@ -7440,14 +7440,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Permanent catheter always",
           "Intermittent catheterisation",
-          "No management",
-          "Tight clamping"
+          "Complete bladder management omission",
+          "Tight tubing clamping"
         ],
         optionsAr: [
           "القسطرة الدائمة دائماً",
           "القسطرة المتقطعة",
-          "بدون تدبير",
-          "الربط المحكم"
+          "الإغفال التام لتدبير المثانة",
+          "الربط المحكم للأنابيب"
         ],
         correctIndex: 1,
         explanation: "Intermittent catheterisation lowers infection risk compared with an indwelling catheter.",
@@ -7458,16 +7458,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "High cervical injury threatens:",
         questionAr: "الإصابة العنقية العليا تهدد:",
         options: [
-          "Hearing",
-          "Taste",
+          "Acoustic hearing sense",
+          "Lingual taste sense",
           "Breathing",
-          "Vision"
+          "Ocular vision sense"
         ],
         optionsAr: [
-          "السمع",
-          "التذوق",
+          "حاسة السمع الصوتية",
+          "حاسة التذوق اللسانية",
           "التنفس",
-          "الرؤية"
+          "حاسة الرؤية البصرية"
         ],
         correctIndex: 2,
         explanation: "High cervical spinal injuries can paralyze the phrenic nerve (C3-C5), threatening the patient's ability to breathe.",
@@ -7478,15 +7478,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with T4 injury has BP 220/120, headache and sweating. The nurse should:",
         questionAr: "مريض إصابة T4 ضغطه 220/120 وصداع وتعرق. على الممرضة:",
         options: [
-          "Lie flat",
-          "Give sedative",
-          "Wait",
+          "Immediate flat position lying down",
+          "Prescribed oral sedative medication",
+          "Wait quietly and repeat the blood pressure in a few hours",
           "Sit up, check catheter and bowel, and escalate"
         ],
         optionsAr: [
-          "الاستلقاء بشكل مسطح",
-          "إعطاء مهدئ",
-          "الانتظار",
+          "الاستلقاء في وضع مسطح بشكل مباشر",
+          "دواء المهدئ الفموي الموصوف للمريض",
+          "الانتظار بهدوء وإعادة قياس ضغط الدم بعد بضع ساعات",
           "الجلوس، وفحص القسطرة والأمعاء، والتصعيد"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض إصابة نخاع توقف بوله والقثطرة ملتوية. تقوم الممرضة أولاً بـ:",
         options: [
           "Check and unblock the catheter",
-          "Give laxative",
-          "Give fluids",
-          "Ignore"
+          "Oral laxative medication",
+          "Intravenous fluid infusion",
+          "Complete clinical condition ignoring"
         ],
         optionsAr: [
           "فحص القسطرة وإزالة الانسداد",
-          "إعطاء ملين",
-          "إعطاء سوائل",
-          "التجاهل"
+          "دواء الملينة الفموية",
+          "حقن السوائل الوريدية",
+          "التجاهل التام للحالة السريرية"
         ],
         correctIndex: 0,
         explanation: "A kinked catheter stops urine flow, causing bladder distension that can rapidly trigger autonomic dysreflexia.",
@@ -7518,16 +7518,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A newly injured patient is anxious about the future. The nurse should:",
         questionAr: "مريض مصاب حديثاً قلق بشأن المستقبل. على الممرضة:",
         options: [
-          "Dismiss",
+          "Complete patient emotional feelings dismissal",
           "Provide honest support and early psychology input",
-          "Avoid topic",
-          "Promise full recovery"
+          "Active emotional topic avoidance behavior",
+          "Guaranteed full clinical recovery promise"
         ],
         optionsAr: [
-          "الرفض",
+          "الرفض التام لمشاعر المريض العاطفية",
           "تقديم دعم صادق وإشراف نفسي مبكر",
-          "تجنب الموضوع",
-          "الوعد بالتعافي التام"
+          "سلوك تجنب موضوع المشاعر النشط",
+          "الوعد بتحقيق التعافي السريري التام"
         ],
         correctIndex: 1,
         explanation: "Psychological care is part of rehabilitation.",
@@ -7549,15 +7549,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Total hip replacement is mainly for:",
         questionAr: "تبديل الورك الكلي أساساً لـ:",
         options: [
-          "Mild stiffness",
-          "Cold",
-          "Cough",
+          "Joint stiffness ache",
+          "Environmental coldness",
+          "Respiratory cough",
           "Severe pain and disability"
         ],
         optionsAr: [
-          "اليبوسة الخفيفة",
-          "البرد",
-          "السعال",
+          "ألم تيبس المفاصل",
+          "البرودة البيئية",
+          "السعال التنفسي",
           "الألم الشديد والعجز"
         ],
         correctIndex: 3,
@@ -7570,14 +7570,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "بعد تبديل الورك الخلفي تجنب:",
         options: [
           "Flexion beyond 90 degrees",
-          "Walking",
-          "Lying on back",
-          "Deep breathing"
+          "Unassisted ambulation",
+          "Lying flat on the back with the legs straight",
+          "Deep pulmonary breathing"
         ],
         optionsAr: [
           "ثني الورك لأكثر من 90 درجة",
-          "المشي",
-          "الاستلقاء على الظهر",
+          "المشي بدون مساعدة",
+          "الاستلقاء على الظهر مع مد الساقين بشكل مستقيم تماماً",
           "التنفس العميق"
         ],
         correctIndex: 0,
@@ -7589,16 +7589,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which aid prevents excessive hip flexion?",
         questionAr: "أي معين يمنع الثني المفرط للورك؟",
         options: [
-          "Low chair",
+          "Low seating chair",
           "Raised toilet seat",
-          "Sofa",
-          "Floor cushion"
+          "Living room sofa",
+          "Floor sitting cushion"
         ],
         optionsAr: [
           "الكرسي المنخفض",
           "مقعد المرحاض المرتفع",
-          "الأريكة",
-          "وسادة الأرضية"
+          "أריكة غرفة المعيشة",
+          "وسادة الجلوس على الأرض"
         ],
         correctIndex: 1,
         explanation: "A raised toilet seat and abduction pillow keep the hip angle open.",
@@ -7609,16 +7609,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "DVT prophylaxis includes:",
         questionAr: "وقاية الخثار تشمل:",
         options: [
-          "Bed rest",
-          "Crossing legs",
+          "Prolonged bed rest period",
+          "Crossing lower extremities",
           "Anticoagulant and mobilisation",
-          "No fluids"
+          "Restriction of fluid intake"
         ],
         optionsAr: [
-          "الراحة في السرير",
-          "تقاطع الساقين",
+          "فترة الراحة الطويلة بالسرير",
+          "تقاطع الأطراف السفلية",
           "مضادات التخثر والتحرك",
-          "عدم تناول السوائل"
+          "تقييد تناول السوائل"
         ],
         correctIndex: 2,
         explanation: "Combining anticoagulants with early mobilisation significantly reduces the high risk of deep vein thrombosis post-surgery.",
@@ -7630,13 +7630,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ألم مفاجئ مع ساق قصيرة مدورة يوحي بـ:",
         options: [
           "Normal healing",
-          "Gout",
+          "Metabolic joint gout",
           "Muscle ache",
           "Dislocation"
         ],
         optionsAr: [
           "الالتئام الطبيعي",
-          "النقرس",
+          "النقرس المفصلي الاستقلابي",
           "ألم العضلات",
           "الخلع"
         ],
@@ -7650,15 +7650,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "وسادة بين الساقين تُستخدم لـ:",
         options: [
           "Maintain abduction",
-          "Cause rotation",
-          "Increase flexion",
-          "Add warmth"
+          "Inappropriate joint rotation",
+          "Excessive joint flexion",
+          "Added thermal warmth"
         ],
         optionsAr: [
           "الحفاظ على الإبعاد",
-          "تسبب الدوران",
-          "زيادة الثني",
-          "إضافة الدفء"
+          "الدوران المفصلابي غير المناسب",
+          "ثني المفاصل المفرط",
+          "الدفء الحراري المضاف"
         ],
         correctIndex: 0,
         explanation: "A pillow between the legs prevents adduction and dislocation.",
@@ -7669,16 +7669,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests wound infection?",
         questionAr: "أي علامة توحي بعدوى الجرح؟",
         options: [
-          "Mild bruising",
+          "Superficial tissue bruising",
           "Redness, discharge and fever",
-          "Dry scab",
-          "Itch only"
+          "Dry surgical wound scab",
+          "Local skin itch sensation"
         ],
         optionsAr: [
-          "الكدمات الخفيفة",
+          "الكدمات النسيجية السطحية",
           "الاحمرار والإفرازات والحمى",
-          "القشرة الجافة",
-          "الحكة فقط"
+          "قشرة الجرح الجراحي الجافة",
+          "إحساس حكة الجلد الموضعي"
         ],
         correctIndex: 1,
         explanation: "Redness, localized discharge, and fever are key clinical signs of wound infection that require prompt reporting.",
@@ -7689,16 +7689,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Calf pain and swelling after surgery suggests:",
         questionAr: "ألم الساق وتورمها بعد الجراحة يوحي بـ:",
         options: [
-          "Normal",
-          "Hunger",
+          "Normal physical state",
+          "Physiological hunger state",
           "DVT",
-          "Cold"
+          "Environmental cold feeling"
         ],
         optionsAr: [
-          "طبيعي",
-          "الجوع",
+          "الحالة الجسدية الطبيعية",
+          "حالة الجوع الفسيولوجية",
           "الجلطة الوريدية العميقة",
-          "البرد"
+          "شعور بالبرد البيئي"
         ],
         correctIndex: 2,
         explanation: "Calf pain and swelling after surgery need urgent assessment for deep vein thrombosis.",
@@ -7709,15 +7709,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "When should mobilisation start?",
         questionAr: "متى تبدأ الحركة؟",
         options: [
-          "After 2 weeks",
-          "After 1 month",
-          "Never",
+          "Delayed until after 2 weeks",
+          "Delayed until after 1 month",
+          "Complete absence ever",
           "Day of or day after surgery"
         ],
         optionsAr: [
-          "بعد أسبوعين",
-          "بعد شهر واحد",
-          "أبداً",
+          "التأجيل حتى ما بعد 2 أسبوع",
+          "التأجيل حتى ما بعد 1 شهر",
+          "الغياب التام أبداً",
           "يوم الجراحة أو اليوم التالي لها"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض بعد يومين من الجراحة لديه ألم صدر وضيق نفس. على الممرضة:",
         options: [
           "Give oxygen and escalate for possible PE",
-          "Give analgesia and wait",
-          "Walk him",
-          "Give fluids"
+          "Administer medication and wait",
+          "Walk him around the ward to improve his breathing and circulation",
+          "Administer IV fluid volume"
         ],
         optionsAr: [
           "إعطاء الأكسجين والتصعيد تحسباً لاحتمال الإصابة بالانصمام الرئوي",
-          "إعطاء مسكنات الألم والانتظار",
-          "مساعدته على المشي",
-          "إعطاء السوائل"
+          "إعطاء الأدوية والانتظار",
+          "تمشيته حول الجناح لتحسين تنفسه والدورة الدموية في جسمه بالكامل تماماً",
+          "إعطاء حجم السوائل الوريدية"
         ],
         correctIndex: 0,
         explanation: "Sudden chest pain and breathlessness post-surgery are classic signs of a pulmonary embolism, a life-threatening emergency.",
@@ -7749,15 +7749,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient crosses legs when sitting. The nurse should:",
         questionAr: "مريض يتصالب ساقيه جالساً. على الممرضة:",
         options: [
-          "Ignore",
+          "Completely ignore behavior",
           "Teach precautions and reposition",
-          "Scold",
+          "Scold the adult patient",
           "Move patient hurriedly"
         ],
         optionsAr: [
-          "التجاهل",
+          "تجاهل السلوك تماماً",
           "تعليم الاحتياطات وتعديل الوضعية",
-          "التوبيخ",
+          "توبيخ المريض البالغ",
           "نقل المريض على عجالة"
         ],
         correctIndex: 1,
@@ -7769,16 +7769,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which discharge teaching is best?",
         questionAr: "أي تثقيف خروج أفضل؟",
         options: [
-          "Bed rest",
-          "No follow-up",
+          "Prolonged bed rest period",
+          "Absolute lack of follow up",
           "Precautions, exercises, wound care and warning signs",
-          "Return to heavy lifting"
+          "Return immediately to heavy lifting and manual work at home"
         ],
         optionsAr: [
-          "الراحة في السرير",
-          "عدم المتابعة",
+          "فترة الراحة الطويلة بالسرير",
+          "الغياب التام للمتابعة الطبية",
           "الاحتياطات، التمارين، العناية بالجرح وعلامات التحذير",
-          "العودة إلى رفع الأجسام الثقيلة"
+          "العودة فوراً إلى رفع الأثقال والعمل اليدوي الشاق في المنزل"
         ],
         correctIndex: 2,
         explanation: "Discharge teaching should cover hip precautions, exercises and warning signs.",
@@ -7801,15 +7801,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "التأهيل المسبق يعني:",
         options: [
           "Exercise and preparation before surgery",
-          "Rest before surgery",
-          "Surgery only",
-          "Medication only"
+          "Physical inactivity and resting before surgery",
+          "Surgical intervention without physical preparation",
+          "Pharmacological therapy only without exercises"
         ],
         optionsAr: [
           "التمارين والتحضير قبل الجراحة",
-          "الراحة قبل الجراحة",
-          "الجراحة فقط",
-          "الأدوية فقط"
+          "الراحة البدنية وعدم النشاط قبل الجراحة",
+          "تدخل جراحي فقط دون تحضير بدني مسبق",
+          "العلاج الدوائي فقط دون أي تمارين بدنية"
         ],
         correctIndex: 0,
         explanation: "Prehabilitation involves structured exercise and education before surgery to improve overall functional recovery.",
@@ -7820,16 +7820,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "When should walking begin after knee replacement?",
         questionAr: "متى يبدأ المشي بعد تبديل الركبة؟",
         options: [
-          "After 1 month",
+          "Delayed ambulation after 1 month",
           "Day of or day after surgery",
-          "After 6 weeks",
-          "Never"
+          "Delayed mobilization after 6 weeks",
+          "Complete prohibition of all walking"
         ],
         optionsAr: [
-          "بعد شهر واحد",
+          "المشي المتأخر بعد شهر واحد تماماً",
           "يوم الجراحة أو اليوم التالي لها",
-          "بعد 6 أسابيع",
-          "أبداً"
+          "الحركة المتأخرة بعد 6 أسابيع كاملة",
+          "منع المشي نهائياً وعدم الحركة أبداً"
         ],
         correctIndex: 1,
         explanation: "Walking on the same or next day prevents clots and joint stiffness.",
@@ -7840,16 +7840,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Ice and elevation reduce:",
         questionAr: "الثلج والرفع يقللان:",
         options: [
-          "Fever",
-          "Cough",
+          "Elevated body temperature",
+          "Persistent breathing cough",
           "Swelling and pain",
-          "Weight"
+          "Total body weight gain"
         ],
         optionsAr: [
-          "الحمى",
-          "السعال",
+          "ارتفاع درجة حرارة الجسم",
+          "السعال التنفسي المستمر",
           "التورم والألم",
-          "الوزن"
+          "زيادة الوزن الكلي للجسم"
         ],
         correctIndex: 2,
         explanation: "Applying ice and elevating the affected limb are standard post-operative measures to control swelling and pain.",
@@ -7881,15 +7881,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "سقوط القدم بعد جراحة الركبة يوحي بـ:",
         options: [
           "Common peroneal nerve injury",
-          "Normal",
-          "Gout",
-          "Infection only"
+          "Normal neurological status",
+          "Metabolic joint gout flare",
+          "Bacterial wound infection only"
         ],
         optionsAr: [
           "إصابة العصب الشظوي المشترك",
-          "طبيعي",
-          "النقرس",
-          "العدوى فقط"
+          "الحالة العصبية السليمة والطبيعية",
+          "نوبة النقرس المفصلي الاستقلابي",
+          "العدوى الجرثومية في الجرح فقط"
         ],
         correctIndex: 0,
         explanation: "Foot drop suggests peroneal nerve injury and needs urgent review.",
@@ -7900,16 +7900,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication presents with calf swelling?",
         questionAr: "أي مضاعفة تظهر بتورم الساق؟",
         options: [
-          "Gout",
+          "Acute joint gout inflammation",
           "DVT",
-          "Asthma",
-          "Anaemia"
+          "Pulmonary bronchial asthma",
+          "Systemic iron deficiency anaemia"
         ],
         optionsAr: [
-          "النقرس",
+          "التهاب النقرس المفصلي الحاد",
           "الجلطة الوريدية العميقة",
-          "الربو",
-          "فقر الدم"
+          "الربو القصبي التنفسي الحاد",
+          "فقر الدم الناجم عن نقص الحديد"
         ],
         correctIndex: 1,
         explanation: "Unilateral calf swelling, pain, and tenderness are classic clinical presentations of deep vein thrombosis (DVT).",
@@ -7920,16 +7920,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why give analgesia before physiotherapy?",
         questionAr: "لماذا يُعطى المسكن قبل العلاج الطبيعي؟",
         options: [
-          "Cause sleep",
-          "Reduce BP",
+          "Induce deep patient sleep",
+          "Lower systemic blood pressure",
           "Enables movement and reduces stiffness",
-          "Treat nausea"
+          "Treat acute postoperative nausea"
         ],
         optionsAr: [
-          "يسبب النعاس",
-          "يخفض ضغط الدم",
+          "إحداث النوم العميق للمريض",
+          "خفض ضغط الدم الجهازى العام",
           "يتيح الحركة ويقلل اليبوسة",
-          "يعالج الغثيان"
+          "علاج الغثيان الجراحي الحاد"
         ],
         correctIndex: 2,
         explanation: "Analgesia reduces joint pain and stiffness, enabling the patient to participate effectively in physiotherapy.",
@@ -7940,15 +7940,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which activity is discouraged long term?",
         questionAr: "أي نشاط يُنصح بتجنبه على المدى الطويل؟",
         options: [
-          "Walking",
-          "Cycling",
-          "Swimming",
+          "Slow routine casual walking",
+          "Regular outdoor bicycle riding",
+          "Recreational indoor pool swimming",
           "High-impact sports"
         ],
         optionsAr: [
-          "المشي",
-          "ركوب الدراجات",
-          "السباحة",
+          "المشي الروتينى البطيء والعادي",
+          "ركوب الدراجات الهوائية بانتظام",
+          "السباحة الترفيهية في المسبح",
           "الرياضات عالية التأثير"
         ],
         correctIndex: 3,
@@ -7961,15 +7961,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "العمر المعتاد للمفصل الاصطناعي للركبة:",
         options: [
           "15 to 20 years",
-          "1 year",
-          "3 years",
-          "60 years"
+          "Short duration of 1 year",
+          "Early failure at 3 years",
+          "Extended period of 60 years"
         ],
         optionsAr: [
           "15 إلى 20 سنة",
-          "سنة واحدة",
-          "3 سنوات",
-          "60 سنة"
+          "مدة قصيرة تبلغ سنة واحدة",
+          "فشل مبكر بعد 3 سنوات كاملة",
+          "فترة طويلة تبلغ 60 سنة كاملة"
         ],
         correctIndex: 0,
         explanation: "Many knee prostheses last 15 to 20 years or more.",
@@ -7980,16 +7980,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient 3 days post knee replacement has fever and hot red wound with discharge. The nurse should:",
         questionAr: "مريض بعد 3 أيام من تبديل الركبة لديه حمى وجرح أحمر ساخن مع إفراز. على الممرضة:",
         options: [
-          "Apply ice",
+          "Apply cold local ice packs",
           "Report suspected infection urgently",
-          "Delay",
-          "Give fluids only"
+          "Delay nursing interventions",
+          "Administer IV fluid therapy only"
         ],
         optionsAr: [
-          "وضع الثلج",
+          "وضع كمادات الثلج الباردة محلياً",
           "الإبلاغ عن الاشتباه بوجود عدوى بشكل عاجل",
-          "التأخير",
-          "إعطاء السوائل فقط"
+          "تأخير التدخلات التمريضية اللازمة",
+          "إعطاء العلاج السائلي الوريدي فقط"
         ],
         correctIndex: 1,
         explanation: "Fever and hot, red discharge indicate a deep prosthetic infection requiring immediate medical reporting.",
@@ -8000,16 +8000,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient refuses to exercise due to pain. The nurse should:",
         questionAr: "مريض يرفض التمارين بسبب الألم. على الممرضة:",
         options: [
-          "Allow bed rest",
-          "Force movement",
+          "Permit continuous strict bed rest",
+          "Force aggressive passive movement",
           "Optimise analgesia and encourage gradual activity",
-          "Ignore"
+          "Ignore patient complaints totally"
         ],
         optionsAr: [
-          "السماح بالراحة في السرير",
-          "فرض الحركة",
+          "السماح بالراحة التامة والمستمرة بالسرير",
+          "فرض الحركة السلبية والعدوانية بشدة",
           "تحسين إدارة الألم وتشجيع النشاط التدريجي",
-          "التجاهل"
+          "تجاهل شكاوى المريض بالكامل تماماً"
         ],
         correctIndex: 2,
         explanation: "Optimizing analgesia controls pain, while gradual activity prevents joint stiffness and contractures.",
@@ -8020,15 +8020,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which statement shows learning?",
         questionAr: "أي عبارة تدل على التعلم؟",
         options: [
-          "I will kneel",
-          "I will skip exercises",
-          "I will ignore fever",
+          "I will kneel on the floor",
+          "I will skip my exercises until the leg feels completely normal",
+          "I will ignore the high fever",
           "I will do my exercises and report calf swelling"
         ],
         optionsAr: [
-          "سأركع",
-          "سأتخلى عن التمارين",
-          "سأتجاهل الحمى",
+          "سأركع على الأرض بشكل مباشر",
+          "سأتخطى تماريني حتى تبدو الساق طبيعية تماماً دون أي ألم",
+          "سأتجاهل الحمى المرتفعة تماماً",
           "سأقوم بتماريني وأبلغ عن تورم الساق"
         ],
         correctIndex: 3,
@@ -8051,16 +8051,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A common cause of lower limb amputation is:",
         questionAr: "سبب شائع لبتر الطرف السفلي:",
         options: [
-          "Asthma",
+          "Asthma condition",
           "Peripheral arterial disease and diabetes",
-          "Gout",
-          "Migraine"
+          "Gout arthritis disorder",
+          "Migraine headache neurological disorder"
         ],
         optionsAr: [
-          "الربو",
+          "حالة الربو",
           "مرض الشرايين المحيطية والسكري",
-          "النقرس",
-          "الصداع النصفي"
+          "اضطراب التهاب المفاصل النقرس",
+          "اضطراب الصداع النصفي العصبي"
         ],
         correctIndex: 1,
         explanation: "Poor perfusion and infection lead to tissue death.",
@@ -8071,14 +8071,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Phantom limb sensation is:",
         questionAr: "إحساس الطرف الشبح:",
         options: [
-          "Imaginary only",
-          "Rare",
+          "Imaginary feeling",
+          "Rare occurrence",
           "Common and real",
           "Always psychiatric"
         ],
         optionsAr: [
-          "خيالية فقط",
-          "نادرة",
+          "شعور خيالي",
+          "حدث نادر",
           "شائعة وحقيقية",
           "نفسية دائماً"
         ],
@@ -8092,14 +8092,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "تضميد الجذمور يستخدم:",
         options: [
           "Tight circular bandage at the top",
-          "No bandage",
-          "Loose wrap",
+          "Absence of bandage wrap",
+          "Loose wrap method",
           "Figure-of-eight technique"
         ],
         optionsAr: [
           "ضماد دائري ضيق في الأعلى",
-          "بدون ضماد",
-          "رباط فضفاض",
+          "غياب لفافة الضماد",
+          "طريقة لف فضفاضة",
           "تقنية الشكل الرقم ثمانية"
         ],
         correctIndex: 3,
@@ -8114,13 +8114,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Below knee",
           "Above knee",
           "Hip disarticulation",
-          "Same"
+          "Equal mobility outcome"
         ],
         optionsAr: [
           "تحت الركبة",
           "فوق الركبة",
           "فصل الورك",
-          "نفس الشيء"
+          "نتيجة حركة متساوية"
         ],
         correctIndex: 0,
         explanation: "Preserving the knee joint lowers energy expenditure and significantly improves future mobility outcomes.",
@@ -8133,13 +8133,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Amoxicillin",
           "Gabapentin",
-          "Insulin",
+          "Insulin hormone",
           "Warfarin"
         ],
         optionsAr: [
           "أموكسيسيلين",
           "غابابنتين",
-          "إنسولين",
+          "هرمون الإنسولين",
           "وارفارين"
         ],
         correctIndex: 1,
@@ -8154,13 +8154,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Heat therapy",
           "Radiotherapy",
           "Mirror therapy",
-          "Music"
+          "Music therapy intervention"
         ],
         optionsAr: [
           "العلاج بالحرارة",
           "العلاج الإشعاعي",
           "العلاج بالمرايا",
-          "الموسيقى"
+          "تدخل العلاج بالموسيقى"
         ],
         correctIndex: 2,
         explanation: "Mirror therapy provides visual feedback that helps trick the brain into reducing phantom limb pain.",
@@ -8171,15 +8171,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Avoid prolonged elevation of a below-knee stump because it:",
         questionAr: "يُتجنب رفع جذمور تحت الركبة طويلاً لأنه:",
         options: [
-          "Prevents swelling",
-          "Improves healing",
-          "Reduces pain",
+          "Prevents swelling from collecting in the residual limb tissues",
+          "Improves tissue healing",
+          "Reduces pain sensation",
           "Causes hip flexion contracture"
         ],
         optionsAr: [
-          "يمنع التورم",
-          "يحسن التئام الجروح",
-          "يقلل الألم",
+          "يمنع تجمع التورم في أنسجة الطرف المتبقي بعد البتر",
+          "يحسن التئام الأنسجة",
+          "يقلل الإحساس بالألم",
           "يسبب انقباض ثني الورك"
         ],
         correctIndex: 3,
@@ -8213,14 +8213,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Normal healing",
           "Neuroma",
-          "Gout",
-          "Hunger"
+          "Gout condition",
+          "Hunger sensation"
         ],
         optionsAr: [
           "التئام طبيعي",
           "ورم عصبي",
-          "النقرس",
-          "الجوع"
+          "حالة النقرس",
+          "إحساس الجوع"
         ],
         correctIndex: 1,
         explanation: "Localized sharp pain and tingling at one spot typically indicate a tender, entrapped neuroma.",
@@ -8231,16 +8231,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient after amputation says he still feels his foot cramping and thinks he is going mad. The nurse best says:",
         questionAr: "مريض بعد البتر يشعر بتشنج قدمه ويظن أنه يجنّ. أفضل رد:",
         options: [
-          "It is in your head",
-          "Ignore",
+          "It is entirely in your mind",
+          "Ignore the strange feeling",
           "Phantom sensations are common and treatable",
-          "Avoid topic"
+          "Avoid discussing this topic"
         ],
         optionsAr: [
-          "هذا في عقلك",
-          "تجاهل الأمر",
+          "الأمر في عقلك تماماً",
+          "تجاهل هذا الشعور الغريب",
           "الأحاسيس الوهمية شائعة وقابلة للعلاج",
-          "تجنب الموضوع"
+          "تجنب مناقشة هذا الموضوع"
         ],
         correctIndex: 2,
         explanation: "Reassuring the patient that phantom sensations are normal helps reduce anxiety and validates their experience.",
@@ -8251,15 +8251,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient has dusky stump edges and increasing pain. The nurse should:",
         questionAr: "مريض لديه حواف جذمور داكنة وألم متزايد. على الممرضة:",
         options: [
-          "Massage",
-          "Apply heat",
-          "Ignore",
+          "Perform gentle massage",
+          "Apply a warm heat pack to improve the local circulation",
+          "Ignore the dusky edges",
           "Report suspected ischaemia or infection"
         ],
         optionsAr: [
-          "التدليك",
-          "وضع الحرارة",
-          "تجاهل",
+          "إجراء تدليك لطیف",
+          "وضع كمادة دافئة لتحسين الدورة الدموية الموضعية في الجذعة",
+          "تجاهل الحواف الداكنة",
           "الإبلاغ عن الاشتباه بنقص الإروية أو العدوى"
         ],
         correctIndex: 3,
@@ -8273,14 +8273,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "I will check my stump daily and keep my knee straight",
           "I will rest with a pillow under my knee",
-          "I will skip the sock",
-          "I will ignore redness"
+          "I will skip the prosthetic stump sock",
+          "I will completely ignore mild skin redness"
         ],
         optionsAr: [
           "سأفحص جذعي يومياً وأبقي ركبتي مستقيمة",
           "سأرتاح مع وضع وسادة تحت ركبتي",
-          "سأتخلى عن الجورب",
-          "سأتجاهل الاحمرار"
+          "سأتخلى عن جورب الجذع الاصطناعي",
+          "سأتجاهل احمرار الجلد البسيط تماماً"
         ],
         correctIndex: 0,
         explanation: "Daily skin inspection prevents breakdown, and keeping the knee straight avoids flexion contractures.",
@@ -8305,13 +8305,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
           "Antibiotics",
           "Steroid tablets",
           "Emollients",
-          "Heat"
+          "Thermal heat"
         ],
         optionsAr: [
           "المضادات الحيوية",
           "حبوب الستيرويد",
           "الملطفات",
-          "الحرارة"
+          "المرارة الحرارية"
         ],
         correctIndex: 2,
         explanation: "Emollients are the foundation of eczema care because they hydrate and restore the damaged skin barrier.",
@@ -8322,15 +8322,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Psoriasis plaques have:",
         questionAr: "لويحات الصدفية فيها:",
         options: [
-          "Blisters",
-          "Pus",
-          "Hair",
+          "Fluid blisters",
+          "Purulent pus",
+          "Body hair",
           "Silvery scale"
         ],
         optionsAr: [
-          "بثور",
-          "قيح",
-          "شعر",
+          "البثور السائلية",
+          "القيح القيحي",
+          "شعر الجسم",
           "قشور فضية"
         ],
         correctIndex: 3,
@@ -8344,13 +8344,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Harsh soaps",
           "Emollients",
-          "Cotton",
+          "Cotton fabric",
           "Lukewarm water"
         ],
         optionsAr: [
           "الصابون القاسي",
           "الملطفات",
-          "القطن",
+          "قماش القطن",
           "الماء الفاتر"
         ],
         correctIndex: 0,
@@ -8362,13 +8362,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Bathing for eczema should be:",
         questionAr: "الاستحمام للأكزيما يجب أن يكون:",
         options: [
-          "Hot and long",
+          "Hot bath water",
           "Short and lukewarm",
           "With strong soap",
           "Daily scrubbing"
         ],
         optionsAr: [
-          "ساخن وطويل",
+          "ماء الحمام الساخن",
           "قصير وفاتر",
           "مع صابون قوي",
           "فرك يومي"
@@ -8382,16 +8382,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which skin sign suggests infected eczema?",
         questionAr: "أي علامة جلدية توحي بأكزيما مصابة؟",
         options: [
-          "Dryness",
-          "Mild redness",
+          "Cutaneous skin dryness",
+          "Mild localized redness",
           "Weeping and crusting",
-          "Scale"
+          "Epithelial scale"
         ],
         optionsAr: [
-          "الجفاف",
-          "احمرار خفيف",
+          "جفاف الجلد الجلدي",
+          "احمرار موضعي خفيف",
           "الترشح والتقشر",
-          "قشور"
+          "قشور ظرفية"
         ],
         correctIndex: 2,
         explanation: "Weeping, crusting and pustules suggest infected eczema needing antibiotics.",
@@ -8402,15 +8402,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Eczema herpeticum presents with:",
         questionAr: "الأكزيما الهربسية تظهر بـ:",
         options: [
-          "Mild itch",
-          "Dry skin",
-          "Scale",
+          "Mild dermal itch",
+          "Persistent dry skin",
+          "Epithelial scale",
           "Painful punched-out blisters and fever"
         ],
         optionsAr: [
-          "حكة خفيفة",
-          "جفاف الجلد",
-          "قشور",
+          "حكة جلدية خفيفة",
+          "جفاف جلد مستمر",
+          "قشور ظرفية",
           "بثور مؤلمة مقعرة وحمى"
         ],
         correctIndex: 3,
@@ -8442,16 +8442,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Topical steroid should be used as:",
         questionAr: "الستيرويد الموضعي يُستخدم:",
         options: [
-          "Strongest always",
+          "The strongest potency always, for as long as symptoms continue",
           "Weakest effective potency for shortest time",
-          "Daily forever",
-          "Never"
+          "Daily use forever",
+          "Never apply"
         ],
         optionsAr: [
-          "الأقوى دائماً",
+          "الأقوى فعالية دائماً طوال مدة استمرار الأعراض الجلدية لدى المريض",
           "أضعف قوة فعالة لأقصر وقت",
-          "يومياً إلى الأبد",
-          "أبداً"
+          "استخدام يومي للأبد",
+          "عدم التطبيق أبداً"
         ],
         correctIndex: 1,
         explanation: "Use the lowest effective potency for the shortest time to reduce skin thinning.",
@@ -8462,16 +8462,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Psoriasis is associated with:",
         questionAr: "الصدفية ترتبط بـ:",
         options: [
-          "Asthma",
-          "Gout",
+          "Pulmonary asthma",
+          "Articular gout",
           "Arthritis and depression",
-          "Anaemia"
+          "Systemic anaemia"
         ],
         optionsAr: [
-          "الربو",
-          "النقرس",
+          "الربو الرئوي",
+          "النقرس المفصلي",
           "التهاب المفاصل والاكتئاب",
-          "فقر الدم"
+          "فقر الدم الجهازية"
         ],
         correctIndex: 2,
         explanation: "Systemic inflammation affects joints and mood.",
@@ -8482,15 +8482,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A child with eczema has weeping skin and fever. The nurse should:",
         questionAr: "طفل أكزيما لديه جلد ناز وحمى. على الممرضة:",
         options: [
-          "Add more steroid",
-          "Ignore",
-          "Stop emollient",
+          "Apply more topical steroid cream to the weeping areas",
+          "Completely ignore",
+          "Stop topical emollient",
           "Report suspected infection"
         ],
         optionsAr: [
-          "إضافة المزيد من الستيرويد",
-          "تجاهل",
-          "إيقاف الملطف",
+          "وضع المزيد من كريم الستيرويد الموضعي على المناطق النازة",
+          "التجاهل التام تماماً",
+          "إيقاف الملطف الموضعي",
           "الإبلاغ عن الاشتباه بوجود عدوى"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض يضع كريم ستيرويد بكثافة يومياً على الوجه أشهراً. تعلّم الممرضة:",
         options: [
           "Use only as prescribed to avoid skin thinning",
-          "Use more",
-          "No change",
-          "Use on eyes"
+          "Use much more steroid",
+          "Make no clinical change",
+          "Use directly on eyes"
         ],
         optionsAr: [
           "استخدمه فقط حسب الوصفة لتجنب ترقق الجلد",
-          "استخدم المزيد",
-          "بدون تغيير",
-          "استخدمه على العينين"
+          "استخدم المزيد من الستيرويد",
+          "إحداث تغيير سريري بدون",
+          "استخدامه مباشرة على العينين"
         ],
         correctIndex: 0,
         explanation: "Facial skin is delicate; overuse of potent topical steroids quickly causes skin thinning and atrophy.",
@@ -8522,16 +8522,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with psoriasis has painful swollen finger joints. The nurse should:",
         questionAr: "مريض صدفية لديه مفاصل أصابع مؤلمة متورمة. على الممرضة:",
         options: [
-          "Ignore",
+          "Completely ignore symptoms",
           "Refer for psoriatic arthritis assessment",
-          "Add cream",
-          "Rest only"
+          "Add topical cream",
+          "Physical rest only"
         ],
         optionsAr: [
-          "تجاهل",
+          "تجاهل الأعراض بشكل تام",
           "التحويل لتقييم التهاب المفاصل الصدفي",
-          "إضافة كريم",
-          "الراحة فقط"
+          "إضافة كريم موضعي جديد",
+          "الراحة الفيزيائية فقط"
         ],
         correctIndex: 1,
         explanation: "Joint pain and swelling in a psoriasis patient suggest psoriatic arthritis requiring early rheumatology referral.",
@@ -8553,15 +8553,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pressure injuries most often occur over:",
         questionAr: "قرح الضغط تحدث غالباً فوق:",
         options: [
-          "Soft abdomen",
-          "Scalp hair",
-          "Eyelids",
+          "Soft abdominal area",
+          "Scalp hair region",
+          "Eyelid tissue areas",
           "Bony prominences"
         ],
         optionsAr: [
-          "البطن الرخوة",
-          "شعر فروة الرأس",
-          "الجفون",
+          "منطقة البطن الرخوة",
+          "منطقة شعر فروة الرأس",
+          "مناطق أنسجة الجفون",
           "النتوءات العظمية"
         ],
         correctIndex: 3,
@@ -8575,14 +8575,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Braden scale",
           "Glasgow scale",
-          "APGAR",
-          "MUST"
+          "APGAR scoring tool",
+          "MUST screening tool"
         ],
         optionsAr: [
           "مقياس برادين",
           "مقياس غلاسكو",
-          "مقياس أبجار",
-          "أداة فحص سوء التغذية"
+          "أداة تقييم مقياس أبجار",
+          "أداة فحص خطر سوء التغذية"
         ],
         correctIndex: 0,
         explanation: "The Braden scale scores risk factors to guide prevention.",
@@ -8593,16 +8593,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Stage 1 pressure injury is:",
         questionAr: "قرحة الضغط المرحلة 1:",
         options: [
-          "Open ulcer",
+          "Open ulcer lesion on the skin surface",
           "Non-blanchable erythema with intact skin",
-          "Exposed bone",
-          "Black eschar"
+          "Exposed bone tissue area at wound base",
+          "Black eschar covering the base of a full-thickness wound"
         ],
         optionsAr: [
-          "قرحة مفتوحة",
+          "آفة قرحة مفتوحة على سطح الجلد",
           "احمرار لا يبيض عند الضغط مع سلامة الجلد",
-          "عظم مكشوف",
-          "نسخ متيبس أسود"
+          "منطقة عسيج عظم مكشوف بقاعدة الجرح",
+          "نسيج أسود متيبس يغطي قاعدة جرح كامل السماكة في الجلد"
         ],
         correctIndex: 1,
         explanation: "Stage 1 is the earliest visible damage: non-blanching redness of intact skin.",
@@ -8613,16 +8613,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Repositioning should occur at least:",
         questionAr: "تغيير الوضعية يجب على الأقل:",
         options: [
-          "Daily",
-          "Weekly",
+          "Once every single day",
+          "Once every one week",
           "Every two hours",
-          "Never"
+          "Never repositioning"
         ],
         optionsAr: [
-          "يومياً",
-          "أسبوعياً",
+          "مرة واحدة كل يوم واحد",
+          "مرة واحدة كل أسبوع واحد",
           "كل ساعتين",
-          "أبداً"
+          "عدم تغيير الوضعية أبداً"
         ],
         correctIndex: 2,
         explanation: "Repositioning at least every 2 hours relieves sustained pressure.",
@@ -8633,15 +8633,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which technique reduces shear?",
         questionAr: "أي تقنية تقلل القص؟",
         options: [
-          "Dragging",
-          "Pulling arms",
-          "Slouching",
+          "Dragging patient along sheet",
+          "Pulling patient upper arms",
+          "Slouching position in bed",
           "Lifting instead of dragging"
         ],
         optionsAr: [
-          "السحب",
-          "شد الذراعين",
-          "الاسترخاء بانحناء",
+          "سحب المريض على طول الملاءة",
+          "شد ذراعين المريض العلويتين",
+          "وضعية الاسترخاء بانحناء في السرير",
           "الرفع بدلاً من السحب"
         ],
         correctIndex: 3,
@@ -8654,15 +8654,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "القرحة المرحلة 4 تظهر:",
         options: [
           "Exposed bone, tendon or muscle",
-          "Blister",
-          "Redness only",
-          "Dry skin"
+          "Fluid filled skin blister",
+          "Localized redness only area",
+          "Dry skin surface area"
         ],
         optionsAr: [
           "عظم أو وتر أو عضلة مكشوفة",
-          "نفاطة",
-          "احمرار فقط",
-          "جفاف الجلد"
+          "نفاطة جلدية مليئة بالسائل",
+          "منطقة احمرار موضعي فقط",
+          "منطقة سطح جلد جاف تماماً"
         ],
         correctIndex: 0,
         explanation: "Stage 4 pressure injuries involve full-thickness tissue loss with exposed bone, tendon, or muscle.",
@@ -8675,14 +8675,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "90 degrees",
           "30 degrees",
-          "Flat",
-          "Sitting"
+          "Flat lying position",
+          "Sitting up position"
         ],
         optionsAr: [
           "90 درجة",
           "30 درجة",
-          "مستوٍ",
-          "جلوس"
+          "وضعية الاستلقاء المستوي",
+          "وضعية الجلوس للأعلى"
         ],
         correctIndex: 1,
         explanation: "The 30-degree lateral position avoids direct, prolonged pressure on the vulnerable greater trochanter.",
@@ -8693,16 +8693,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which nutrition supports healing?",
         questionAr: "أي تغذية تدعم الالتئام؟",
         options: [
-          "Low protein",
-          "Sugar only",
+          "A low-protein diet with restricted calories and fluids",
+          "Dietary sugar intake only",
           "Protein, calories and fluids",
-          "Fasting"
+          "Strict fasting period"
         ],
         optionsAr: [
-          "بروتين منخفض",
-          "سكر فقط",
+          "نظام غذائي منخفض البروتين مع تقليل السعرات الحرارية والسوائل",
+          "تناول السكر الغذائي فقط",
           "البروتين والسعرات الحرارية والسوائل",
-          "الصيام"
+          "فترة صيام صارمة وتامّة"
         ],
         correctIndex: 2,
         explanation: "Adequate protein, calories, and hydration supply essential building blocks for wound healing and tissue repair.",
@@ -8713,15 +8713,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Massaging a red bony area is:",
         questionAr: "تدليك منطقة عظمية حمراء:",
         options: [
-          "Advised",
-          "Required",
-          "Therapeutic",
+          "Advised massage action",
+          "Required massage action",
+          "Therapeutic massage care",
           "Not recommended"
         ],
         optionsAr: [
-          "موصى به",
-          "مطلوب",
-          "علاجي",
+          "إجراء المساج الموصى به",
+          "إجراء المساج المطلوب تماماً",
+          "رعاية المساج ذات التأثير العلاجي",
           "غير موصى به"
         ],
         correctIndex: 3,
@@ -8734,15 +8734,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه جلد سليم أحمر أرجواني فوق العجز مع ألم. اشتبه بـ:",
         options: [
           "Deep tissue injury",
-          "Normal skin",
-          "Rash",
-          "Bruise only"
+          "Normal skin condition area",
+          "Skin rash lesion area",
+          "Bruise injury area only"
         ],
         optionsAr: [
           "إصابة الأنسجة العميقة",
-          "جلد طبيعي",
-          "طفح جلدي",
-          "كدمة فقط"
+          "منطقة حالة الجلد الطبيعية",
+          "منطقة آفة الطفح الجلدي",
+          "منطقة إصابة الكدمة فقط"
         ],
         correctIndex: 0,
         explanation: "Persistent dark red or purple discoloration of intact skin indicates deep tissue injury from sustained pressure.",
@@ -8753,16 +8753,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A sacral ulcer has black eschar covering base. The stage is:",
         questionAr: "قرحة عجزية بجلبة سوداء تغطي القاعدة. المرحلة:",
         options: [
-          "Stage 1",
+          "Stage 1 injury level",
           "Unstageable",
-          "Stage 2",
-          "Healed"
+          "Stage 2 injury level",
+          "Healed skin wound status"
         ],
         optionsAr: [
-          "المرحلة 1",
+          "مستوى إصابة المرحلة 1",
           "غير قابلة للتصنيف",
-          "المرحلة 2",
-          "ملتئمة"
+          "مستوى إصابة المرحلة 2",
+          "حالة جرح الجلد الملتئم تماماً"
         ],
         correctIndex: 1,
         explanation: "Eschar obscures the wound bed, making it impossible to accurately stage the pressure ulcer's depth.",
@@ -8773,16 +8773,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A pressure ulcer has pus, odour and fever. The nurse should:",
         questionAr: "قرحة ضغط فيها قيح ورائحة وحمى. على الممرضة:",
         options: [
-          "Apply cream",
-          "Ignore",
+          "Apply topical skin cream to wound base",
+          "Ignore wound symptoms and signs entirely",
           "Report suspected infection and obtain wound swab per protocol",
-          "Cover with plastic"
+          "Cover wound base completely with plastic"
         ],
         optionsAr: [
-          "وضع كريم",
-          "تجاهل",
+          "وضع كريم جلد موضعي على قاعدة الجرح",
+          "تجاهل أعراض وعلامات الجرح بشكل تام",
           "الإبلاغ عن الاشتباه بوجود عدوى وأخذ مسحة للجرح حسب البروتوكول",
-          "التغطية بالبلاستيك"
+          "تغطية قاعدة الجرح بالكامل بالبلاستيك"
         ],
         correctIndex: 2,
         explanation: "Pus, odor, and fever are classic signs of wound infection requiring prompt reporting and a swab culture.",
@@ -8805,15 +8805,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُبرد الحرق بـ:",
         options: [
           "Cool running water for 20 minutes",
-          "Ice",
-          "Butter",
-          "Toothpaste"
+          "Direct application of solid ice cubes",
+          "Household cooking butter spread",
+          "Household mint fluoride toothpaste"
         ],
         optionsAr: [
           "ماء بارد جارٍ لمدة 20 دقيقة",
-          "ثَلج",
-          "زبدة",
-          "معجون أسنان"
+          "التطبيق المباشر لمكعبات الثلج الصلبة",
+          "دهن زبدة الطبخ المنزلية",
+          "معجون الأسنان المنزلي بالفلورايد"
         ],
         correctIndex: 0,
         explanation: "Limits tissue damage without causing hypothermia.",
@@ -8844,16 +8844,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Full-thickness burn skin is:",
         questionAr: "جلد الحرق كامل السماكة:",
         options: [
-          "Red and painful",
-          "Blistered moist",
+          "Superficial red and painful skin",
+          "Blistered moist dermal tissue",
           "Leathery and painless",
-          "Pink"
+          "Superficial pink dermal area"
         ],
         optionsAr: [
-          "أحمر ومؤلم",
-          "متبلل بنفاطات",
+          "جلد سطحي أحمر ومؤلم",
+          "نسيج أدمة متبلل بنفاطات",
           "جلدي خشن وغير مؤلم",
-          "وردي"
+          "منطقة أدمية وردية سطحية"
         ],
         correctIndex: 2,
         explanation: "Full-thickness burns destroy nerve endings completely, presenting as leathery, painless, white, or charred skin.",
@@ -8864,15 +8864,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Rule of nines estimates:",
         questionAr: "قاعدة التسعات تقدّر:",
         options: [
-          "Burn depth",
-          "Pain",
-          "Age",
+          "Estimated burn tissue depth",
+          "Reported patient pain scale",
+          "Chronological patient age",
           "Burn surface area"
         ],
         optionsAr: [
-          "عمق الحرق",
-          "الألم",
-          "العمر",
+          "عمق الأنسجة المحترقة المقدر",
+          "مقياس ألم المريض المبلغ عنه",
+          "عمر المريض الزمني الحالي",
           "مساحة سطح الحروق"
         ],
         correctIndex: 3,
@@ -8885,15 +8885,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "شعر أنف محروق وبحة يوحيان بـ:",
         options: [
           "Inhalation injury",
-          "Dehydration",
-          "Gastritis",
-          "Asthma only"
+          "Severe systemic dehydration",
+          "Acute inflammatory gastritis",
+          "Chronic bronchial asthma only"
         ],
         optionsAr: [
           "إصابة استنشاقية",
-          "جفاف",
-          "التهاب المعدة",
-          "ربو فقط"
+          "جفاف جهازي شديد الحزم",
+          "التهاب المعدة الالتهابي الحاد",
+          "ربو شعبي مزمن فقط"
         ],
         correctIndex: 0,
         explanation: "Singed nasal hairs and hoarseness strongly suggest smoke inhalation, which risks life-threatening airway edema.",
@@ -8904,16 +8904,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which burn needs burns unit referral?",
         questionAr: "أي حرق يحتاج إحالة لوحدة الحروق؟",
         options: [
-          "Minor sunburn",
+          "Localized minor solar sunburn",
           "Facial or hand burns",
-          "Tiny blister",
-          "Small superficial burn"
+          "Single tiny fluid blister",
+          "Small superficial thermal burn"
         ],
         optionsAr: [
-          "حروق شمس خفيفة",
+          "حرق شمس شمسي طفيف موضعي",
           "حروق الوجه أو اليدين",
-          "نفاطة صغيرة",
-          "حرق سطحي صغير"
+          "نفاطة سائل صغيرة واحدة",
+          "حرق حراري سطحي صغير الحجم"
         ],
         correctIndex: 1,
         explanation: "Burns to the face or hands carry high risks of severe scarring and functional impairment, needing specialist care.",
@@ -8924,16 +8924,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Circumferential limb burn risks:",
         questionAr: "الحرق الدائري للطرف يخاطر بـ:",
         options: [
-          "Gout",
-          "Anaemia",
+          "Metabolic joint gout flare",
+          "Systemic iron deficiency anaemia",
           "Compartment syndrome",
-          "Obesity"
+          "General clinical body obesity"
         ],
         optionsAr: [
-          "النقرس",
-          "فقر الدم",
+          "نوبات نقرس المفاصل الأيضية",
+          "فقر دم نقص الحديد الجهازي",
           "متلازمة الحجرات",
-          "السمنة"
+          "سمنة الجسم السريرية العامة"
         ],
         correctIndex: 2,
         explanation: "A circumferential limb burn can raise tissue pressure and need escharotomy.",
@@ -8944,15 +8944,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Dry chemical powder should be:",
         questionAr: "المسحوق الكيميائي الجاف يجب:",
         options: [
-          "Washed with little water",
-          "Covered",
-          "Ignored",
+          "Washed off with a small amount of water straight away",
+          "Covered with dressing",
+          "Ignored entirely",
           "Brushed off before irrigation"
         ],
         optionsAr: [
-          "الغسل بقليل من الماء",
-          "التغطية",
-          "التجاهل",
+          "غسله بكمية صغيرة من الماء مباشرة دون إزالته أولاً",
+          "التغطية بالضمادة",
+          "التجاهل التام",
           "تنظيف المسحوق بالفرشاة قبل الغسل"
         ],
         correctIndex: 3,
@@ -8965,15 +8965,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي تسمم يحدث في حرائق الأماكن المغلقة؟",
         options: [
           "Carbon monoxide",
-          "Lead",
-          "Iron",
-          "Mercury"
+          "Heavy toxic lead metal",
+          "Essential dietary iron mineral",
+          "Toxic liquid mercury metal"
         ],
         optionsAr: [
           "أول أكسيد الكربون",
-          "الرصاص",
-          "الحديد",
-          "الزئبق"
+          "معدن الرصاص السام الثقيل",
+          "معادن الحديد الغذائية الأساسية",
+          "معدن الزئبق السائل السام"
         ],
         correctIndex: 0,
         explanation: "Carbon monoxide poisoning occurs in enclosed-space fires, so give 100 per cent oxygen.",
@@ -8984,16 +8984,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A burn patient is shivering and cold after prolonged cooling. The nurse should:",
         questionAr: "مريض حروق يرتجف وبارد بعد تبريد طويل. على الممرضة:",
         options: [
-          "Continue cooling",
+          "Continue cold water irrigation process",
           "Warm the patient and stop cooling",
-          "Apply ice",
-          "Remove blankets"
+          "Apply direct cold ice cubes",
+          "Remove protective warm blankets"
         ],
         optionsAr: [
-          "مواصلة التبريد",
+          "مواصلة عملية الري بالماء البارد",
           "تدفئة المريض وإيقاف التبريد",
-          "وضع الثلج",
-          "إزالة البطانيات"
+          "تطبيق مكعبات الثلج الباردة المباشرة",
+          "إزالة البطانيات الدافئة الواقية"
         ],
         correctIndex: 1,
         explanation: "Prolonged cooling causes hypothermia; shivering patients must have cooling stopped and warming initiated.",
@@ -9004,16 +9004,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Patient with facial burns has stridor. The nurse should:",
         questionAr: "مريض حروق وجه لديه صرير. على الممرضة:",
         options: [
-          "Give oral fluids",
-          "Observe",
+          "Give oral liquid refreshments",
+          "Observe the patient condition",
           "Call urgently for airway protection",
-          "Apply cream"
+          "Apply soothing topical cream"
         ],
         optionsAr: [
-          "إعطاء سوائل عن طريق الفم",
-          "المراقبة",
+          "إعطاء المرطبات السائلة الفموية",
+          "مراقبة حالة المريض السريرية",
           "طلب حماية مجرى الهواء بشكل عاجل",
-          "وضع كريم"
+          "وضع كريم موضعي مهدئ للجلد"
         ],
         correctIndex: 2,
         explanation: "Stridor after facial burns means the airway can close rapidly, so escalate at once.",
@@ -9024,15 +9024,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A burn appears initially superficial but later blisters and deepens. The nurse understands:",
         questionAr: "حرق يبدو سطحياً ثم تظهر فقاعات ويعمق. تفهم الممرضة:",
         options: [
-          "The first assessment was wrong",
-          "Burn is healed",
-          "Infection only",
+          "The first clinical assessment was wrong",
+          "Burn injury has completely healed",
+          "Secondary microbial infection only",
           "Burn depth can evolve over 48 hours"
         ],
         optionsAr: [
-          "التقييم الأول كان خاطئاً",
-          "الحرق قد التئم",
-          "عدوى فقط",
+          "التقييم السريري الأول كان خاطئاً تماماً",
+          "إصابة الحرق قد التئمت بشكل كامل",
+          "عدوى ميكروبية ثانوية فقط",
           "عمق الحرق يمكن أن يتطور خلال 48 ساعة"
         ],
         correctIndex: 3,
@@ -9055,16 +9055,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which fluid formula is commonly used for burns?",
         questionAr: "أي صيغة سوائل تُستخدم للحروق؟",
         options: [
-          "Apgar",
+          "Apgar scale",
           "Parkland formula",
-          "Glasgow",
-          "Braden"
+          "Glasgow scale",
+          "Braden scale"
         ],
         optionsAr: [
-          "أوبغار",
+          "مقياس أبغار",
           "صيغة باركلاند",
-          "غلاسكو",
-          "برادين"
+          "مقياس غلاسكو",
+          "مقياس برادين"
         ],
         correctIndex: 1,
         explanation: "It guides the first 24 hours of resuscitation.",
@@ -9075,16 +9075,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Target urine output in adult burn resuscitation:",
         questionAr: "هدف البول في إنعاش الحروق للبالغين:",
         options: [
-          "5 mL/kg/hour",
-          "0 mL",
+          "5 mL per kg per hour",
+          "0 mL per hour total",
           "0.5 to 1 mL/kg/hour",
-          "10 mL/kg/hour"
+          "10 mL per kg per hour"
         ],
         optionsAr: [
-          "5 مل/كغ/ساعة",
-          "0 مل",
+          "5 مل لكل كغ لكل ساعة",
+          "0 مل لكل ساعة إجمالاً",
           "0.5 إلى 1 مل/كغ/ساعة",
-          "10 مل/كغ/ساعة"
+          "10 مل لكل كغ لكل ساعة"
         ],
         correctIndex: 2,
         explanation: "Targeting 0.5-1 mL/kg/h urine output ensures adequate end-organ perfusion while avoiding fluid overload.",
@@ -9095,15 +9095,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Nutrition in burns should start:",
         questionAr: "التغذية في الحروق تبدأ:",
         options: [
-          "After one week",
-          "Never",
-          "Only IV",
+          "After one full week",
+          "Never start feeding",
+          "Only intravenous route",
           "Early within 24 hours"
         ],
         optionsAr: [
-          "بعد أسبوع",
-          "أبداً",
-          "وريدياً فقط",
+          "بعد أسبوع كامل",
+          "عدم البدء بالتغذية أبداً",
+          "الطريق الوريدي فقط",
           "مبجراً خلال 24 ساعة"
         ],
         correctIndex: 3,
@@ -9116,15 +9116,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "الحروق العميقة تحتاج عادة:",
         options: [
           "Excision and skin grafting",
-          "Dressings only",
-          "Ice",
-          "Nothing"
+          "Topical dressings only",
+          "Apply ice cube therapy",
+          "Do nothing for wound"
         ],
         optionsAr: [
           "الاستئصال وترقيع الجلد",
-          "الضمادات فقط",
-          "الثلج",
-          "لاشيء"
+          "الضمادات الموضعية فقط",
+          "تطبيق علاج مكعبات الثلج",
+          "عدم فعل أي شيء للجرح"
         ],
         correctIndex: 0,
         explanation: "Deep burns lack the dermal elements needed to heal spontaneously and require surgical excision and grafting.",
@@ -9135,16 +9135,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Parkland formula gives half the fluid in:",
         questionAr: "باركلاند يعطي نصف السوائل في:",
         options: [
-          "First hour",
+          "First hour of burn",
           "First 8 hours from burn",
-          "Last 8 hours",
-          "First week"
+          "Last 8 hours of the formula",
+          "First week of injury"
         ],
         optionsAr: [
-          "الساعة الأولى",
+          "الساعة الأولى من الحرق",
           "أول 8 ساعات من الحرق",
-          "آخر 8 ساعات",
-          "الأسبوع الأول"
+          "آخر 8 ساعات من حساب الصيغة",
+          "الأسبوع الأول للإصابة"
         ],
         correctIndex: 1,
         explanation: "The Parkland formula dictates giving half of the calculated resuscitation fluids in the first 8 hours post-burn.",
@@ -9155,16 +9155,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Over-resuscitation risks:",
         questionAr: "الإفراط في الإنعاش يخاطر بـ:",
         options: [
-          "Dehydration",
-          "Hypothermia",
+          "Systemic dehydration",
+          "Hypothermia from exposure during the initial burn assessment",
           "Oedema and compartment syndrome",
-          "Anaemia"
+          "Progressive anaemia"
         ],
         optionsAr: [
-          "الجفاف",
-          "انخفاض حرارة الجسم",
+          "الجفاف الجهازى",
+          "انخفاض حرارة الجسم بسبب التعرض أثناء التقييم الأولي للحرق",
           "الوذمة ومتلازمة الحيز",
-          "فقر الدم"
+          "فقر الدم التدريجي"
         ],
         correctIndex: 2,
         explanation: "Over-resuscitation with IV fluids causes severe tissue edema, increasing the risk of life-threatening compartment syndrome.",
@@ -9175,15 +9175,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which complication is reduced by early physiotherapy?",
         questionAr: "أي مضاعفة تقل بالعلاج الطبيعي المبكر؟",
         options: [
-          "Gout",
-          "Asthma",
-          "Anaemia",
+          "Joint gout",
+          "Bronchial asthma",
+          "Severe anaemia",
           "Contractures"
         ],
         optionsAr: [
-          "النقرس",
-          "الربو",
-          "فقر الدم",
+          "نقرس المفاصل",
+          "الربو القصبى",
+          "فقر الدم الشديد",
           "الانقباضات (التقلصات)"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ملابس الضغط تقلل:",
         options: [
           "Hypertrophic scarring",
-          "Fever",
-          "Cough",
-          "Diarrhoea"
+          "Systemic fever",
+          "Persistent cough",
+          "Acute diarrhoea"
         ],
         optionsAr: [
           "التندب الضخامي",
-          "الحمى",
-          "السعال",
-          "الإسهال"
+          "الحمى الجهازية",
+          "السعال المستمر",
+          "الإسهال الحاد"
         ],
         correctIndex: 0,
         explanation: "Pressure garments flatten and soften hypertrophic scar tissue.",
@@ -9215,16 +9215,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Dark urine in a burn patient suggests:",
         questionAr: "بول داكن عند مريض حروق يوحي بـ:",
         options: [
-          "Normal",
+          "Completely normal urine colour after a major burn injury",
           "Myoglobinuria and kidney injury risk",
-          "Dehydration only",
-          "Infection"
+          "Dehydration only state",
+          "Localized infection"
         ],
         optionsAr: [
-          "طبيعي",
+          "لون بول طبيعي تماماً بعد إصابة حرق كبيرة في الجسم",
           "بيلة الميوجلوبين وخطر إصابة الكلى",
-          "الجفاف فقط",
-          "العدوى"
+          "حالة جفاف فقط",
+          "عدوى موضعية"
         ],
         correctIndex: 1,
         explanation: "Dark urine suggests haemoglobinuria or myoglobinuria, so increase fluids and report.",
@@ -9235,16 +9235,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Urine output is 20 mL/hour in a 70 kg burn patient. The nurse should:",
         questionAr: "البول 20 مل/ساعة عند مريض حروق 70 كغ. على الممرضة:",
         options: [
-          "Reduce fluid",
-          "Stop fluid",
+          "Reduce fluid rate",
+          "Stop fluid infusion",
           "Report and expect fluid rate to increase",
-          "Ignore"
+          "Ignore urine output"
         ],
         optionsAr: [
-          "تقليل السوائل",
-          "إيقاف السوائل",
+          "تقليل معدل السوائل",
+          "إيقاف تسريب السوائل",
           "الإبلاغ وتوقع زيادة معدل السوائل",
-          "التجاهل"
+          "تجاهل إخراج البول"
         ],
         correctIndex: 2,
         explanation: "An output below 0.5 mL/kg/hour in burns indicates poor tissue perfusion, requiring the nurse to report and anticipate fluid resuscitation increases.",
@@ -9255,14 +9255,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A burn wound has spreading redness and foul odour. The nurse should:",
         questionAr: "جرح حرق فيه احمرار منتشر ورائحة كريهة. على الممرضة:",
         options: [
-          "Apply ice",
-          "Ignore",
+          "Apply ice to wound",
+          "Ignore wound findings",
           "Remove dressing and leave open",
           "Report suspected infection and take swab"
         ],
         optionsAr: [
-          "وضع الثلج",
-          "التجاهل",
+          "وضع الثلج على الجرح",
+          "تجاهل نتائج الجرح",
           "إزالة الضماد وترك الجرح مكشوفاً",
           "الإبلاغ عن الاشتباه بوجود عدوى وأخذ مسحة"
         ],
@@ -9276,15 +9276,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "ناجٍ منسحب ويتجنب المرايا. على الممرضة:",
         options: [
           "Offer psychological support and peer networks",
-          "Dismiss",
-          "Isolate",
-          "Force mirror use"
+          "Dismiss patient feelings",
+          "Isolate the patient",
+          "Force daily mirror use until she accepts her appearance"
         ],
         optionsAr: [
           "تقديم الدعم النفسي شبكات الدعم من الأقران",
-          "الصرف",
-          "العزل",
-          "إجبار المريض على استخدام المرآة"
+          "رفض مشاعر المريض",
+          "عزل المريض",
+          "إجبارها على استخدام المرآة يومياً حتى تتقبل مظهرها الجديد"
         ],
         correctIndex: 0,
         explanation: "Withdrawal and avoiding mirrors suggest body image distress needing psychological support.",
@@ -9307,13 +9307,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "سبب شائع لفقر الدم صغير الكريات:",
         options: [
           "B12 deficiency",
-          "Alcohol",
+          "Chronic alcohol intake",
           "Iron deficiency",
           "Hypothyroidism"
         ],
         optionsAr: [
           "نقص فيتامين B12",
-          "الكحول",
+          "تناول الكحول المزمن",
           "نقص الحديد",
           "قصور الغدة الدرقية"
         ],
@@ -9326,15 +9326,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Oral iron often causes:",
         questionAr: "الحديد الفموي يسبب غالباً:",
         options: [
-          "Diarrhoea only",
-          "Hypertension",
-          "Cough",
+          "Severe diarrhoea only",
+          "Primary hypertension",
+          "Persistent dry cough",
           "Dark stools and constipation"
         ],
         optionsAr: [
-          "الإسهال فقط",
-          "ارتفاع ضغط الدم",
-          "السعال",
+          "الإسهال الشديد فقط",
+          "ارتفاع ضغط الدم الأولي",
+          "السعال الجاف المستمر",
           "البراز الداكن والإمساك"
         ],
         correctIndex: 3,
@@ -9347,15 +9347,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُعزز امتصاص الحديد بـ:",
         options: [
           "Vitamin C",
-          "Tea",
-          "Calcium",
-          "Antacid"
+          "Black tea beverage",
+          "Calcium supplement",
+          "Antacid medication"
         ],
         optionsAr: [
           "فيتامين C",
-          "الشاي",
-          "الكالسيوم",
-          "مضاد الحموضة"
+          "مشروب الشاي الأسود",
+          "مكمل الكالسيوم الغذائي",
+          "دواء مضاد الحموضة"
         ],
         correctIndex: 0,
         explanation: "Vitamin C enhances non-haem iron absorption in the gut by creating an acidic environment. Tea and calcium actually inhibit iron absorption.",
@@ -9366,15 +9366,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Spoon-shaped nails are called:",
         questionAr: "الأظافر المقعرة تسمى:",
         options: [
-          "Clubbing",
+          "Digital clubbing",
           "Koilonychia",
-          "Pitting",
+          "Nail plate pitting",
           "Leukonychia"
         ],
         optionsAr: [
           "تعادي الأصابع",
           "الأظافر الملعقية",
-          "التنقير",
+          "تنقير صفيحة الظفر",
           "ابيضاض الأظافر"
         ],
         correctIndex: 1,
@@ -9386,14 +9386,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Macrocytic anaemia suggests:",
         questionAr: "فقر الدم كبير الكريات يوحي بـ:",
         options: [
-          "Iron deficiency",
-          "Acute bleeding",
+          "Chronic iron deficiency",
+          "Acute bleeding from the stomach or bowel in recent days",
           "B12 or folate deficiency",
           "Thalassaemia trait"
         ],
         optionsAr: [
-          "نقص الحديد",
-          "النزيف الحاد",
+          "نقص الحديد المزمن",
+          "نزيف حاد من المعدة أو الأمعاء خلال الأيام الأخيرة الماضية",
           "نقص فيتامين B12 أو الفولات",
           "سمة الثلاسيميا"
         ],
@@ -9406,15 +9406,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Pernicious anaemia is treated with:",
         questionAr: "فقر الدم الخبيث يُعالج بـ:",
         options: [
-          "Oral iron",
-          "Folic acid only",
-          "Steroids",
+          "Oral iron supplement",
+          "Folic acid tablet only",
+          "Systemic corticosteroid",
           "Lifelong IM B12"
         ],
         optionsAr: [
-          "حديد عن طريق الفم",
-          "حمض الفوليك فقط",
-          "الستيرويدات",
+          "مكمل الحديد الفموي",
+          "قرص حمض الفوليك فقط",
+          "الستيرويد القشري الجهازى",
           "الحقن العضلي لفيتامين B12 مدى الحياة"
         ],
         correctIndex: 3,
@@ -9427,14 +9427,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يُتجنب الشاي مع الحديد؟",
         options: [
           "Tannins reduce absorption",
-          "It causes bleeding",
-          "It causes fever",
-          "It raises BP"
+          "It causes GI bleeding",
+          "It causes high fever",
+          "It raises blood pressure"
         ],
         optionsAr: [
           "التانين يقلل الامتصاص",
-          "يسبب النزيف",
-          "يسبب الحمى",
+          "يسبب نزيف الجهاز الهضمي",
+          "يسبب الحمى العالية",
           "يرفع ضغط الدم"
         ],
         correctIndex: 0,
@@ -9446,16 +9446,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In a postmenopausal woman with iron deficiency the priority is:",
         questionAr: "عند امرأة بعد سن اليأس بنقص حديد الأولوية:",
         options: [
-          "Reassure",
+          "Reassure the patient",
           "Search for GI bleeding",
-          "Iron only",
-          "Diet only"
+          "Oral iron supplement only",
+          "Dietary modification only"
         ],
         optionsAr: [
-          "الطمأنة",
+          "طمأنة المريض",
           "البحث عن نزيف الجهاز الهضمي",
-          "الحديد فقط",
-          "النظام الغذائي فقط"
+          "مكمل الحديد الفموي فقط",
+          "التعديل الغذائي فقط"
         ],
         correctIndex: 1,
         explanation: "Blood loss after the menopause is abnormal, so GI cancer must be excluded.",
@@ -9467,15 +9467,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُؤخذ الحديد السائل بقشة لـ:",
         options: [
           "Increase absorption",
-          "Reduce nausea",
+          "Reduce gastric nausea",
           "Avoid staining teeth",
-          "Mask taste"
+          "Mask bad liquid taste"
         ],
         optionsAr: [
           "زيادة الامتصاص",
-          "تقليل الغثيان",
+          "تقليل الغثيان المعدي",
           "تجنب تصبغ الأسنان",
-          "إخفاء الطعم"
+          "إخفاء طعم السائل السيئ"
         ],
         correctIndex: 2,
         explanation: "Liquid iron stains enamel, so a straw keeps it off the front teeth.",
@@ -9486,13 +9486,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with anaemia has chest pain and breathlessness at rest. The nurse should:",
         questionAr: "مريض فقر دم لديه ألم صدر وضيق نفس في الراحة. على الممرضة:",
         options: [
-          "Give iron tablet",
-          "Advise rest",
-          "Discharge",
+          "Give oral iron tablet",
+          "Advise patient to rest",
+          "Discharge from hospital",
           "Give oxygen and escalate urgently"
         ],
         optionsAr: [
-          "إعطاء قرص حديد",
+          "إعطاء قرص الحديد الفموي",
           "نصح المريض بالراحة",
           "الخروج من المستشفى",
           "إعطاء الأكسجين والتصعيد بشكل عاجل"
@@ -9507,15 +9507,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "نباتي لديه تنميل قدمين ولسان مؤلم. اشتبه بـ:",
         options: [
           "B12 deficiency",
-          "Iron deficiency",
-          "Gout",
-          "Diabetes"
+          "Severe iron deficiency",
+          "Acute joint gout",
+          "Diabetes mellitus"
         ],
         optionsAr: [
           "نقص فيتامين B12",
-          "نقص الحديد",
-          "النقرس",
-          "السكري"
+          "نقص الحديد الشديد",
+          "النقرس المفصلي الحاد",
+          "مرض السكري"
         ],
         correctIndex: 0,
         explanation: "Paresthesia and a sore tongue in a vegan point to vitamin B12 deficiency, as plant diets lack natural B12 sources.",
@@ -9526,16 +9526,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on iron has black stool and abdominal pain with dizziness. The nurse should:",
         questionAr: "مريض على الحديد لديه براز أسود وألم بطن ودوار. على الممرضة:",
         options: [
-          "Ignore",
+          "Ignore the symptom and reassure",
           "Assess for bleeding rather than assume iron effect",
-          "Increase iron",
-          "Give laxative"
+          "Increase the iron dose to replace the blood being lost",
+          "Give prescribed bowel laxative drug"
         ],
         optionsAr: [
-          "التجاهل",
+          "تجاهل العرض والاطمئنان للمريض",
           "تقييم وجود نزيف بدلاً من افتراض تأثير الحديد",
-          "زيادة الحديد",
-          "إعطاء ملين"
+          "زيادة جرعة الحديد لتعويض الدم المفقود من الجسم تدريجياً",
+          "إعطاء دواء الملين المعوي الموصوف"
         ],
         correctIndex: 1,
         explanation: "Black stools from iron are painless; severe abdominal pain and dizziness suggest acute gastrointestinal bleeding requiring immediate assessment.",
@@ -9559,13 +9559,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Chronic lymphocytic",
           "Chronic myeloid",
-          "Hairy cell",
+          "Hairy cell leukaemia",
           "Acute lymphoblastic"
         ],
         optionsAr: [
           "السرطان الليمفاوي المزمن",
           "السرطان النخاعي المزمن",
-          "الخلية المشعرة",
+          "سرطان خلية الدم المشعرة",
           "السرطان الليمفاوي الحاد للأرومة الليمفاوية"
         ],
         correctIndex: 3,
@@ -9578,15 +9578,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "نقص الصفيحات يسبب:",
         options: [
           "Bruising and bleeding",
-          "Infection",
-          "Pallor",
-          "Cough"
+          "Bacterial infection",
+          "Systemic pallor",
+          "Persistent cough"
         ],
         optionsAr: [
           "الكدمات والنزيف",
-          "العدوى",
-          "شحوب الجلد",
-          "السعال"
+          "العدوى البكتيرية",
+          "شحوب الجسم العام",
+          "السعال المستمر"
         ],
         correctIndex: 0,
         explanation: "Platelets are essential for primary haemostasis; their reduction leads to petechiae, bruising, and spontaneous bleeding.",
@@ -9599,14 +9599,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Bruising",
           "Infection",
-          "Anaemia",
-          "Oedema"
+          "Low haemoglobin",
+          "Tissue oedema"
         ],
         optionsAr: [
           "الكدمات",
           "العدوى",
-          "فقر الدم",
-          "الوذمة"
+          "فقر الدم الحاد",
+          "الوذمة النسيجية"
         ],
         correctIndex: 1,
         explanation: "Neutrophils are key white blood cells that fight bacterial pathogens. Severe neutropenia leaves the patient vulnerable to overwhelming infection.",
@@ -9618,13 +9618,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "كروموسوم فيلادلفيا يرتبط بـ:",
         options: [
           "ALL only",
-          "Lymphoma",
+          "Lymphoma cancer",
           "Chronic myeloid leukaemia",
-          "Myeloma"
+          "Multiple myeloma"
         ],
         optionsAr: [
           "السرطان الليمفاوي الحاد للأرومة الليمفاوية فقط",
-          "السرطان الليمفاوي",
+          "سرطان الغدد الليمفاوية",
           "سرطان الدم النخاعي المزمن",
           "الورم النخاعي المتعدد"
         ],
@@ -9638,14 +9638,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُستخدم إيماتينيب لـ:",
         options: [
           "ALL",
-          "Sepsis",
-          "Anaemia",
+          "Blood sepsis",
+          "Iron anaemia",
           "CML"
         ],
         optionsAr: [
           "السرطان الليمفاوي الحاد للأرومة الليمفاوية",
-          "تعفن الدم",
-          "فقر الدم",
+          "تعفن الدم الخطير",
+          "فقر الدم الناجم عن الحديد",
           "سرطان الدم النخاعي المزمن"
         ],
         correctIndex: 3,
@@ -9677,16 +9677,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Tumour lysis syndrome features:",
         questionAr: "متلازمة تحلل الورم تتميز بـ:",
         options: [
-          "Low potassium",
+          "Low blood potassium level",
           "High potassium, urate and phosphate",
-          "High sodium",
-          "Low urate"
+          "Elevated blood sodium level",
+          "Decreased blood urate level"
         ],
         optionsAr: [
-          "انخفاض البوتاسيوم",
+          "انخفاض مستوى البوتاسيوم بالدم",
           "ارتفاع البوتاسيوم وحمض اليوريك والفوسفات",
-          "ارتفاع الصوديوم",
-          "انخفاض حمض اليوريك"
+          "ارتفاع مستوى الصوديوم بالدم",
+          "انخفاض مستوى حمض اليوريك بالدم"
         ],
         correctIndex: 1,
         explanation: "Tumour lysis syndrome causes hyperkalaemia, hyperuricaemia, and hyperphosphataemia due to massive intracellular ion release from lysed cancer cells.",
@@ -9698,7 +9698,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي نوع لقاح يُتجنب؟",
         options: [
           "Inactivated vaccines",
-          "Flu shot",
+          "Flu shot vaccine",
           "Live vaccines",
           "Pneumococcal"
         ],
@@ -9717,15 +9717,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which mouth care helps during chemotherapy?",
         questionAr: "أي عناية فموية تفيد أثناء الكيميائي؟",
         options: [
-          "Alcohol mouthwash",
-          "Hard brush",
-          "None",
+          "Alcohol mouthwash solution",
+          "Hard toothbrush",
+          "No oral care given",
           "Soft toothbrush and rinses"
         ],
         optionsAr: [
-          "غسول فم يحتوي على الكحول",
-          "فرشاة صلبة",
-          "لا شيء",
+          "محلول غسول الفم الكحولي",
+          "فرشاة الأسنان الصلبة",
+          "عدم تقديم عناية فموية",
           "فرشاة أسنان ناعمة ومضمضة"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض على كيميائي حرارته 38.5 والعدلات 0.3. على الممرضة:",
         options: [
           "Start sepsis pathway and antibiotics urgently",
-          "Give paracetamol and wait",
-          "Observe",
-          "Delay"
+          "Administer oral paracetamol medication and wait",
+          "Observe patient condition",
+          "Delay clinical action"
         ],
         optionsAr: [
           "بدء مسار تعفن الدم والمضادات الحيوية بشكل عاجل",
-          "إعطاء الباراسيتامول والانتظار",
-          "المراقبة",
-          "التأجيل"
+          "إعطاء دواء باراسيتامول عن طريق الفم والانتظار",
+          "مراقبة حالة المريض المريض الحالية بدقة",
+          "تأجيل التدخل السريري المطلوب للحالة"
         ],
         correctIndex: 0,
         explanation: "A febrile neutropenic patient can deteriorate rapidly. The nurse must immediately initiate sepsis protocols and administer IV antibiotics.",
@@ -9757,16 +9757,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with AML has gum bleeding and platelets 8. The nurse should:",
         questionAr: "مريض AML لديه نزف لثة وصفيحاته 8. على الممرضة:",
         options: [
-          "Brush gums harder",
+          "Brush the gums harder to remove plaque and stop bleeding",
           "Report urgently and anticipate platelet transfusion",
-          "Give aspirin",
-          "Ignore"
+          "Give oral aspirin tablet",
+          "Ignore bleeding symptoms"
         ],
         optionsAr: [
-          "تنظيف اللثة بفرشاة بشكل أقوى",
+          "تنظيف اللثة بفرشاة أقوى لإزالة البلاك وإيقاف النزيف الحاصل",
           "الإبلاغ بشكل عاجل وتوقع نقل صفائح دموية",
-          "إعطاء الأسبرين",
-          "التجاهل"
+          "إعطاء قرص أسبرين عن طريق الفم",
+          "تجاهل أعراض النزيف الظاهرة تماماً"
         ],
         correctIndex: 1,
         explanation: "Platelets under 10 carry a spontaneous bleeding risk, so report and prepare transfusion.",
@@ -9777,16 +9777,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A parent asks if fertility will be affected. The nurse should:",
         questionAr: "أحد الوالدين يسأل هل ستتأثر الخصوبة. على الممرضة:",
         options: [
-          "Say no effect",
-          "Avoid",
+          "Say treatment has no effect",
+          "Avoid fertility discussion",
           "Arrange fertility counselling before treatment",
-          "Delay"
+          "Delay fertility referral"
         ],
         optionsAr: [
-          "القول إنه لا يوجد تأثير",
-          "التجنب",
+          "القول إن العلاج ليس له أي تأثير",
+          "تجنب مناقشة موضوع الخصوبة نهائياً",
           "ترتيب استشارة الخصوبة قبل العلاج",
-          "التأجيل"
+          "تأجيل تحويل الخصوبة الطبي اللازم"
         ],
         correctIndex: 2,
         explanation: "Chemotherapy can impair future fertility. Discussing and arranging fertility preservation before treatment starts is essential for patient choices.",
@@ -9809,15 +9809,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "العرض النمطي للمفوما:",
         options: [
           "Painless lymph node swelling",
-          "Cough only",
-          "Rash only",
-          "Diarrhoea only"
+          "Persistent respiratory cough",
+          "Localized cutaneous skin rash",
+          "Watery gastrointestinal diarrhoea"
         ],
         optionsAr: [
           "تورم غير مؤلم في العقد الليمفاوية",
-          "سعال فقط",
-          "طفح جلدي فقط",
-          "إسهال فقط"
+          "سعال تنفسي مستمر",
+          "طفح جلدي موضعي",
+          "إسهال معوي مائي"
         ],
         correctIndex: 0,
         explanation: "Lymphomas typically present with painless peripheral lymphadenopathy, often in the cervical or supraclavicular regions.",
@@ -9828,16 +9828,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "B symptoms include:",
         questionAr: "أعراض B تشمل:",
         options: [
-          "Cough and sputum",
+          "Persistent cough and thick sputum",
           "Fever, night sweats and weight loss",
-          "Rash and itch",
-          "Headache"
+          "Cutaneous rash and pruritic itch",
+          "Throbbing tension headache pain"
         ],
         optionsAr: [
-          "السعال والبلغم",
+          "السعال المستمر والبلغم السميك",
           "الحمى والتعرق الليلي وفقدان الوزن",
-          "الطفح الجلدي والحكة",
-          "الصداع"
+          "الطفح الجلدي والحكة الجلدية",
+          "ألم الصداع التوتري النابض"
         ],
         correctIndex: 1,
         explanation: "Fever, drenching night sweats and weight loss point to systemic lymphoma.",
@@ -9849,15 +9849,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "خلايا ريد ستيرنبرغ تُرى في:",
         options: [
           "Non-Hodgkin lymphoma",
-          "CML",
+          "Chronic myeloid leukaemia",
           "Hodgkin lymphoma",
-          "Anaemia"
+          "Iron deficiency anaemia"
         ],
         optionsAr: [
           "السرطان الليمفاوي غير الهودجكيني",
           "سرطان الدم النخاعي المزمن",
           "سرطان هودجكين الليمفاوي",
-          "فقر الدم"
+          "فقر الدم الناجم عن نقص الحديد"
         ],
         correctIndex: 2,
         explanation: "Reed-Sternberg cells are the diagnostic hallmark of Hodgkin lymphoma.",
@@ -9868,15 +9868,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Diagnosis is by:",
         questionAr: "التشخيص يكون بـ:",
         options: [
-          "Chest X-ray",
-          "ECG",
-          "Urine test",
+          "Chest radiography",
+          "Electrocardiography",
+          "Urinalysis test",
           "Lymph node biopsy"
         ],
         optionsAr: [
           "تصوير الصدر بالأشعة السينية",
           "تخطيط كهربية القلب",
-          "اختبار البول",
+          "اختبار تحليل البول",
           "خزعة العقدة الليمفاوية"
         ],
         correctIndex: 3,
@@ -9928,16 +9928,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Facial swelling and breathlessness suggest:",
         questionAr: "تورم الوجه وضيق النفس يوحيان بـ:",
         options: [
-          "Asthma",
-          "Anaemia",
+          "Bronchial asthma",
+          "Haematological anaemia",
           "SVC obstruction",
-          "Gout"
+          "Articular gout"
         ],
         optionsAr: [
-          "الربو",
-          "فقر الدم",
+          "الربو القصبي",
+          "فقر الدم الدموي",
           "انسداد الوريد الأجوف العلوي",
-          "النقرس"
+          "النقرس المفصلي"
         ],
         correctIndex: 2,
         explanation: "Superior vena cava obstruction is caused by mediastinal mass compression, leading to facial oedema, jugular venous distension, and dyspnoea.",
@@ -9948,15 +9948,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Back pain with leg weakness in lymphoma suggests:",
         questionAr: "ألم ظهر مع ضعف ساق في اللمفوما يوحي بـ:",
         options: [
-          "Muscle strain",
-          "Gout",
-          "Infection only",
+          "Skeletal muscle strain injury",
+          "Articular joint gout arthritis",
+          "Bacterial infection condition",
           "Spinal cord compression"
         ],
         optionsAr: [
-          "إجهاد عضلي",
-          "النقرس",
-          "العدوى فقط",
+          "إصابة إجهاد العضلات الهيكل",
+          "التهاب المفاصل النقرسي",
+          "حالة العدوى البكتيرية",
           "انضغاط الحبل الشوكي"
         ],
         correctIndex: 3,
@@ -9969,15 +9969,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "اللاحقة B في آن آربر تعني:",
         options: [
           "Systemic B symptoms present",
-          "No symptoms",
-          "Bone disease",
-          "Brain disease"
+          "Absence of disease symptoms",
+          "Primary bone pathology disease",
+          "Primary brain pathology disease"
         ],
         optionsAr: [
           "وجود أعراض (بي) الجهازية",
-          "عدم وجود أعراض",
-          "مرض العظام",
-          "مرض الدماغ"
+          "غياب أعراض المرض",
+          "مرض أمراض العظام الأساسي",
+          "مرض أمراض الدماغ الأساسي"
         ],
         correctIndex: 0,
         explanation: "Suffix B records that systemic B symptoms are present.",
@@ -9988,16 +9988,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient on R-CHOP has fever 38.4 and feels unwell. The nurse should:",
         questionAr: "مريض على R-CHOP حرارته 38.4 ومتوعك. على الممرضة:",
         options: [
-          "Give paracetamol and wait",
+          "Administer oral paracetamol medication and wait",
           "Treat as neutropenic sepsis and escalate",
-          "Observe",
-          "Discharge"
+          "Perform routine clinical observation monitoring",
+          "Process hospital discharge documentation paperwork"
         ],
         optionsAr: [
-          "إعطاء الباراسيتامول والانتظار",
+          "إعطاء دواء الباراسيتامول الفموي والانتظار",
           "التعامل مع الحالة كتعفن دم ناجم عن قلة النتروفيلات والتصعيد",
-          "المراقبة",
-          "الخروج من المستشفى"
+          "إجراء مراقبة الملاحظة السريرية الروتينية",
+          "معالجة أوراق وثائق خروج المستشفى"
         ],
         correctIndex: 1,
         explanation: "Fever in a patient receiving R-CHOP indicates possible neutropenic sepsis, which requires urgent clinical escalation and broad-spectrum antibiotics.",
@@ -10008,16 +10008,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A young Hodgkin patient asks about children later. The nurse should:",
         questionAr: "مريض هودجكن شاب يسأل عن الإنجاب لاحقاً. على الممرضة:",
         options: [
-          "Say no risk",
-          "Ignore",
+          "Inform patient there is absolute zero risk",
+          "Ignore the question and focus only on starting treatment quickly",
           "Arrange fertility preservation discussion before treatment",
-          "Delay"
+          "Postpone discussion until a much later date"
         ],
         optionsAr: [
-          "القول إنه لا توجد خطورة",
-          "التجاهل",
+          "إبلاغ المريض بأنه لا يوجد خطر مطلق نهائياً",
+          "تجاهل السؤال والتركيز فقط على بدء العلاج بسرعة كبيرة",
           "ترتيب مناقشة الحفاظ على الخصوبة قبل العلاج",
-          "التأجيل"
+          "تأجيل المناقشة حتى تاريخ لاحق بكثير جداً"
         ],
         correctIndex: 2,
         explanation: "Lymphoma treatments carry a risk of permanent infertility; healthcare providers must discuss preservation options prior to initiating therapy.",
@@ -10028,15 +10028,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient asks why he wakes drenched with sweat. The nurse explains:",
         questionAr: "مريض يسأل لماذا يستيقظ غارقاً بالعرق. تشرح الممرضة:",
         options: [
-          "It is nothing",
-          "It is anxiety",
-          "It is the bed",
+          "Tell patient it is nothing of clinical concern",
+          "Tell patient it is psychological stress anxiety",
+          "Tell patient it is the bedroom mattress fabric",
           "Night sweats are a B symptom and must be reported"
         ],
         optionsAr: [
-          "إنه ليس شيئاً هاماً",
-          "إنه قلق",
-          "إنه السرير",
+          "أخبر المريض أنه ليس أمراً يثير القلق السريري",
+          "أخبر المريض أنه قلق ناتج عن الإجهاد النفسي",
+          "أخبر المريض أن السبب هو قماش مرتبة السرير",
           "التعرق الليلي هو أحد أعراض (بي) ويجب الإبلاغ عنه"
         ],
         correctIndex: 3,
@@ -10059,16 +10059,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "HIV mainly infects:",
         questionAr: "يصيب فيروس نقص المناعة أساساً:",
         options: [
-          "Red blood cells",
+          "Erythrocytes circulation",
           "CD4 T lymphocytes",
-          "Platelets",
-          "Neurons"
+          "Thrombocytes elements",
+          "Neural tissue cells"
         ],
         optionsAr: [
-          "كريات الدم الحمراء",
+          "كريات الدم الحمراء الدورية",
           "الخلايا الليمفاوية التائية CD4",
-          "الصفائح الدموية",
-          "الخلايا العصبية"
+          "عناصر الصفائح الدموية",
+          "خلايا الأنسجة العصبية"
         ],
         correctIndex: 1,
         explanation: "HIV specifically targets and destroys CD4 T lymphocytes, progressively impairing cell-mediated immunity and increasing infection risk.",
@@ -10079,16 +10079,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "HIV is not transmitted by:",
         questionAr: "لا ينتقل الفيروس بـ:",
         options: [
-          "Unprotected sex",
-          "Needle sharing",
+          "Unprotected sexual intercourse",
+          "Sharing contaminated needles",
           "Sharing food or hugging",
-          "Mother to child"
+          "Vertical transmission mother"
         ],
         optionsAr: [
-          "الجنس غير الآمن",
-          "مشاركة الإبر",
+          "الجنس غير الآمن والاتصال",
+          "مشاركة الإبر الملوثة",
           "مشاركة الطعام أو العناق",
-          "من الأم إلى الطفل"
+          "الانتقال العمودي من الأم"
         ],
         correctIndex: 2,
         explanation: "HIV needs blood, semen, vaginal fluid or breast milk, not casual contact.",
@@ -10100,7 +10100,7 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي فحص يقيس الحالة المناعية؟",
         options: [
           "Haemoglobin",
-          "INR",
+          "International Normalised Ratio",
           "CRP only",
           "CD4 count"
         ],
@@ -10120,15 +10120,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي عدوى تعرّف الإيدز؟",
         options: [
           "Pneumocystis pneumonia",
-          "Common cold",
-          "Strep throat",
-          "Athlete foot"
+          "Viral upper respiratory cold",
+          "Bacterial streptococcal throat",
+          "Fungal superficial foot skin"
         ],
         optionsAr: [
           "الالتهاب الرئوي بالمتكيسة الرئوية",
-          "الزكام الشائع",
-          "التهاب الحلق العقدي",
-          "قدم الرياضي"
+          "نزلة البرد التنفسية العليا",
+          "تهاب الحلق البكتيري العقدي",
+          "الجلد الفطري السطحي للقدم"
         ],
         correctIndex: 0,
         explanation: "Pneumocystis jirovecii pneumonia is an AIDS-defining opportunistic infection that occurs when cellular immunity is profoundly suppressed.",
@@ -10139,16 +10139,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Why is adherence to ART critical?",
         questionAr: "لماذا الالتزام بالعلاج حاسم؟",
         options: [
-          "Cures instantly",
+          "Completely cures viral infection instantly",
           "Prevents resistance and suppresses viral load",
-          "Reduces cost",
-          "Avoids tests"
+          "Reduces ongoing medication financial cost",
+          "Avoids regular laboratory health tests"
         ],
         optionsAr: [
-          "يشفي فوراً",
+          "يشفي العدوى الفيروسية تماماً وبشكل فوري",
           "يمنع المقاومة ويقمع الحمل الفيروسي",
-          "يقلل التكلفة",
-          "يتجنب الفحوصات"
+          "يقلل التكلفة المالية للأدوية المستمرة",
+          "يتجنب الفحوصات الطبية المخبرية المنتظمة"
         ],
         correctIndex: 1,
         explanation: "Consistent adherence to antiretroviral therapy suppresses viral replication to undetectable levels and prevents the emergence of drug resistance.",
@@ -10159,16 +10159,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Cotrimoxazole is given as:",
         questionAr: "يُعطى الكوتريموكسازول كـ:",
         options: [
-          "Painkiller",
-          "Antiviral",
+          "Systemic analgesic painkiller agent",
+          "Specific direct antiviral drug",
           "Prophylaxis when CD4 is low",
-          "Vaccine"
+          "Infectious prophylactic vaccine"
         ],
         optionsAr: [
-          "مسكن للألم",
-          "مضاد للفيروسات",
+          "عوامل تسسكين الألم الجهازي",
+          "دواء مضاد للفيروسات مباشر ومحدد",
           "وقاية عندما يكون عداد CD4 منخفضاً",
-          "لقاح"
+          "لقاح وقائي ضد الأمراض المعدية"
         ],
         correctIndex: 2,
         explanation: "Cotrimoxazole prophylaxis is prescribed for patients with HIV whose CD4 counts drop below specific thresholds to prevent Pneumocystis pneumonia.",
@@ -10179,15 +10179,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "What does undetectable viral load mean?",
         questionAr: "ماذا يعني حمل فيروسي غير قابل للكشف؟",
         options: [
-          "Cured",
-          "No need for treatment",
-          "No monitoring",
+          "Permanently cured from viral infection status",
+          "Absolute lack of need for medical treatment",
+          "Total absence of laboratory health monitoring",
           "Sexual transmission risk is effectively zero"
         ],
         optionsAr: [
-          "تم الشفاء",
-          "لا حاجة للعلاج",
-          "لا توجد مراقبة",
+          "الشفاء الدائم من حالة العدوى الفيروسية",
+          "الافتقار التام للحاجة إلى العلاج الطبي",
+          "الغياب التام للمراقبة الصحية المخبرية",
           "خطر الانتقال الجنسي يقارب الصفر فعلياً"
         ],
         correctIndex: 3,
@@ -10200,15 +10200,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "بعد وخزة الإبرة على الممرضة:",
         options: [
           "Wash, report and start post-exposure prophylaxis assessment",
-          "Ignore",
-          "Squeeze and wait",
-          "Continue work"
+          "Completely ignore accidental injury incident",
+          "Squeeze puncture site and wait",
+          "Continue active clinical work shift"
         ],
         optionsAr: [
           "الغسل، الإبلاغ، وبدء تقييم الوقاية بعد التعرض",
-          "التجاهل",
-          "العصر والانتظار",
-          "متابعة العمل"
+          "تجاهل حادث الإصابة العرضي تماماً",
+          "عصر موضع الوخز والانتظار",
+          "متابعة وردية العمل السريري النشطة"
         ],
         correctIndex: 0,
         explanation: "After a needlestick injury, the wound must be washed, the incident reported, and an immediate assessment for post-exposure prophylaxis initiated.",
@@ -10219,16 +10219,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which precaution is required for all HIV patients?",
         questionAr: "أي احتياط مطلوب لكل مرضى الإيدز؟",
         options: [
-          "Airborne only",
+          "Airborne isolation precautions only",
           "Standard precautions",
-          "Droplet only",
-          "None"
+          "Droplet transmission precautions only",
+          "No specific isolation precautions"
         ],
         optionsAr: [
-          "الاحتياطات المحمولة جواً فقط",
+          "الاحتياطات العازلة المحمولة جواً فقط",
           "الاحتياطات القياسية",
-          "احتياطات القطيرات فقط",
-          "لا شيء"
+          "احتياطات انتقال القطيرات فقط",
+          "لا توجد احتياطات عزل محددة"
         ],
         correctIndex: 1,
         explanation: "Standard precautions apply to all patient care regardless of HIV status, as they protect against bloodborne pathogen transmission.",
@@ -10239,16 +10239,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient with HIV has CD4 80 and breathlessness with dry cough. Suspect:",
         questionAr: "مريض HIV لديه CD4 80 وضيق نفس وسعال جاف. اشتبه بـ:",
         options: [
-          "Asthma",
-          "Gout",
+          "Bronchial asthma condition",
+          "Articular gout disorder",
           "Pneumocystis pneumonia",
-          "Anxiety"
+          "Generalised anxiety state"
         ],
         optionsAr: [
-          "الربو",
-          "النقرس",
+          "حالة الربو القصبي",
+          "اضطراب النقرس المفصلي",
           "الالتهاب الرئوي بالمتكيسة الرئوية",
-          "القلق"
+          "حالة القلق العامة"
         ],
         correctIndex: 2,
         explanation: "A low CD4 count combined with breathlessness and a dry cough strongly suggests Pneumocystis pneumonia, requiring urgent medical evaluation.",
@@ -10259,15 +10259,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient stops ART when he feels well. The nurse should teach:",
         questionAr: "مريض أوقف العلاج عندما شعر بالتحسن. تعلّم الممرضة:",
         options: [
-          "Stop when well",
-          "Take weekly",
-          "Share drugs",
+          "Completely stop taking medication when feeling well",
+          "Take prescribed antiretroviral drugs weekly",
+          "Share prescribed antiretroviral drugs with others",
           "Continue lifelong to prevent resistance and progression"
         ],
         optionsAr: [
-          "التوقف عند الشعور بالتحسن",
-          "التناول أسبوعياً",
-          "مشاركة الأدوية",
+          "التوقف تماماً عن تناول الدواء عند الشعور بالتحسن",
+          "تناول الأدوية المضادة للفيروسات أسبوعياً",
+          "مشاركة الأدوية المضادة للفيروسات مع الآخرين",
           "المتابعة مدى الحياة لمنع المقاومة وتطور المرض"
         ],
         correctIndex: 3,
@@ -10280,15 +10280,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض يخشى الإفصاح لأسرته. على الممرضة:",
         options: [
           "Respect confidentiality and offer counselling",
-          "Tell family",
-          "Ignore",
-          "Refuse care"
+          "Disclose confidential diagnosis to family",
+          "Completely ignore patient emotional concern",
+          "Refuse to provide further nursing care"
         ],
         optionsAr: [
           "احترام السرية وتقديم الاستشارة",
-          "إخبار العائلة",
-          "التجاهل",
-          "رفض الرعاية"
+          "إفشاء التشخيص السري للعائلة",
+          "تجاهل قلق المريض العاطفي تماماً",
+          "رفض تقديم المزيد من الرعاية التمريضية"
         ],
         correctIndex: 0,
         explanation: "Confidentiality is a core duty, and counselling supports safe disclosure.",
@@ -10310,16 +10310,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Sepsis is defined as:",
         questionAr: "يُعرّف الإنتان بـ:",
         options: [
-          "Simple infection",
-          "Fever only",
+          "Localized simple infection",
+          "Fever only without symptoms",
           "Life-threatening organ dysfunction from infection",
-          "Low blood pressure only"
+          "Low blood pressure only, with no other organ problems"
         ],
         optionsAr: [
-          "عدوى بسيطة",
-          "حمى فقط",
+          "عدوى موضعية بسيطة",
+          "حمى فقط بدون أعراض",
           "خلل وظيفي عضوي مهدد للحياة ناتج عن عدوى",
-          "انخفاض ضغط الدم فقط"
+          "انخفاض ضغط الدم فقط دون أي مشاكل أخرى في الأعضاء"
         ],
         correctIndex: 2,
         explanation: "Organ dysfunction distinguishes it from infection.",
@@ -10331,14 +10331,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "تُؤخذ مزارع الدم:",
         options: [
           "After antibiotics",
-          "Next day",
-          "Never",
+          "Next day scheduled",
+          "Never drawn cultures",
           "Before antibiotics"
         ],
         optionsAr: [
           "بعد المضادات الحيوية",
-          "اليوم التالي",
-          "أبداً",
+          "اليوم التالي المجدول",
+          "لا تؤخذ أبداً",
           "قبل المضادات الحيوية"
         ],
         correctIndex: 3,
@@ -10370,16 +10370,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which fluid volume is recommended initially?",
         questionAr: "أي حجم سوائل موصى به مبدئياً؟",
         options: [
-          "100 mL",
+          "100 mL intravenous fluid volume",
           "30 mL/kg crystalloid",
-          "5 L at once",
-          "No fluids"
+          "5 L intravenous fluid bolus",
+          "No intravenous fluid therapy"
         ],
         optionsAr: [
-          "100 مل",
+          "حجم سوائل وريدية 100 مل",
           "30 مل/كغم من المحاليل البلورية",
-          "5 لتر مرة واحدة",
-          "لا سوائل"
+          "جرعة سوائل وريدية 5 لتر دفعة",
+          "عدم إعطاء علاج بالسائل الوريدي"
         ],
         correctIndex: 1,
         explanation: "30 mL/kg crystalloid restores circulating volume in sepsis-induced hypoperfusion.",
@@ -10390,16 +10390,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Septic shock requires:",
         questionAr: "الصدمة الإنتانية تتطلب:",
         options: [
-          "Only oral fluids",
-          "Sedation",
+          "Only oral fluids given by mouth",
+          "Sedation medication for patient calm",
           "Vasopressors for persistent hypotension",
-          "Diuretics"
+          "Diuretics medication for urine output"
         ],
         optionsAr: [
-          "السوائل الفموية فقط",
-          "التهدئة",
+          "إعطاء السوائل الفموية عن طريق الفم فقط",
+          "أدوية التهدئة لتهدئة المريض تماماً",
           "مُقبضات الأوعية الدموية لاستمرار انخفاض ضغط الدم",
-          "مدرات البول"
+          "أدوية مدرات البول لإخراج البول"
         ],
         correctIndex: 2,
         explanation: "Vasopressors are added when hypotension persists after adequate fluid.",
@@ -10410,15 +10410,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which sign suggests poor perfusion?",
         questionAr: "أي علامة توحي بضعف التروية؟",
         options: [
-          "Warm dry skin",
-          "Good appetite",
-          "Normal urine",
+          "Warm dry skin condition",
+          "A good appetite with normal eating and drinking at meals",
+          "Normal urine output volume",
           "Mottled cool skin and low urine output"
         ],
         optionsAr: [
-          "جلد دافئ جاف",
-          "شهية جيدة",
-          "بول طبيعي",
+          "حالة الجلد الدافئ الجاف",
+          "شهية جيدة مع أكل وشرب طبيعيين في وجبات الطعام",
+          "حجم إخراج البول الطبيعي",
           "جلد بارد مُرخَّم وانخفاض إخراج البول"
         ],
         correctIndex: 3,
@@ -10431,15 +10431,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "اللاكتات فوق أي قيمة تدل على خطر عالٍ؟",
         options: [
           "2 mmol/L",
-          "0.5",
-          "1",
-          "0.1"
+          "0.5 mmol/L blood level",
+          "1 mmol/L blood value",
+          "0.1 mmol/L serum level"
         ],
         optionsAr: [
           "2 ملّيمول/لتر",
-          "0.5",
-          "1",
-          "0.1"
+          "مستوى الدم 0.5 ملّيمول/لتر",
+          "قيمة الدم 1 ملّيمول/لتر",
+          "مستوى المصل 0.1 ملّيمول/لتر"
         ],
         correctIndex: 0,
         explanation: "A blood lactate level above 2 mmol/L reflects cellular hypoperfusion and metabolic stress, indicating high risk for severe sepsis and death.",
@@ -10450,16 +10450,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which source is common in hospital patients?",
         questionAr: "أي مصدر شائع عند مرضى المستشفى؟",
         options: [
-          "Sunburn",
+          "Sunburn skin tissue damage",
           "Catheter-related bloodstream infection",
-          "Gout",
-          "Asthma"
+          "Gout joint inflammation flare",
+          "Asthma airway constriction attack"
         ],
         optionsAr: [
-          "حروق الشمس",
+          "تلف أسيجة الجلد بسبب الشمس",
           "عدوى مجرى الدم المرتبطة بالقسطرة",
-          "النقرس",
-          "الربو"
+          "نوبة التهاب المفاصل النقري",
+          "نوبة تضيق مجرى الهواء للربو"
         ],
         correctIndex: 1,
         explanation: "Central venous catheters bypass skin defences, making catheter-related bloodstream infections a frequent hospital-acquired sepsis source.",
@@ -10470,16 +10470,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which nursing action reduces line infection?",
         questionAr: "أي إجراء تمريضي يقلل عدوى الخط؟",
         options: [
-          "Changing lines daily without need",
-          "Ignoring site",
+          "Changing every line daily even when there is no clinical need",
+          "Ignoring vascular access insertion site",
           "Aseptic technique and removing unnecessary lines",
-          "Leaving lines open"
+          "Leaving central lines open to air"
         ],
         optionsAr: [
-          "تغيير القسطرة يومياً دون حاجة",
-          "تجاهل الموقع",
+          "تغيير كل قسطرة يومياً حتى دون أي حاجة سريرية لذلك",
+          "تجاهل موقع إدخال الوصول الوريدي تماماً",
           "تقنية التعقيم وإزالة القسطرة غير الضرورية",
-          "ترك القسطرة مفتوحة"
+          "ترك الخطوط المركزية مفتوحة للهواء مباشرة"
         ],
         correctIndex: 2,
         explanation: "Aseptic insertion and early removal of unnecessary lines prevent contamination.",
@@ -10490,15 +10490,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient has BP 85/50, RR 28, confusion and lactate 4.5. The nurse should:",
         questionAr: "مريض ضغطه 85/50 وتنفسه 28 ومشوش ولاكتاته 4.5. على الممرضة:",
         options: [
-          "Give oral fluids",
-          "Observe",
-          "Give sedative",
+          "Give oral fluids by mouth route",
+          "Observe patient condition without intervention",
+          "Give sedative medication for sleeping",
           "Activate sepsis pathway and start the sepsis six"
         ],
         optionsAr: [
-          "إعطاء سوائل فموية",
-          "المراقبة",
-          "إعطاء مهدئ",
+          "إعطاء السوائل الفموية عبر طريق الفم",
+          "مراقبة حالة المريض بدون أي تدخل",
+          "إعطاء أدوية مهدئة للمريض للنوم",
           "تفعيل مسار الإنتان وبدء حزم الإنتان الست"
         ],
         correctIndex: 3,
@@ -10511,15 +10511,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "بعد 30 مل/كغ بقي الضغط 80/50. تتوقع الممرضة:",
         options: [
           "Vasopressors and critical care referral",
-          "More oral fluids",
-          "Discharge",
-          "Diuretics"
+          "More oral fluids by drinking",
+          "Discharge home to family care",
+          "Diuretics medication administration"
         ],
         optionsAr: [
           "مُقبضات الأوعية الدموية والإحالة إلى العناية المركزة",
-          "المزيد من السوائل الفموية",
-          "الخروج",
-          "مدرات البول"
+          "المزيد من السوائل الفموية بالشرب",
+          "الخروج إلى المنزل لرعاية العائلة",
+          "إعطاء أدوية مدرات البول للكلية"
         ],
         correctIndex: 0,
         explanation: "Septic shock unresponsive to fluids requires vasopressors to restore vascular tone and ICU care for advanced hemodynamic monitoring.",
@@ -10530,16 +10530,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which patient has highest sepsis risk?",
         questionAr: "أي مريض أعلى خطر إنتان؟",
         options: [
-          "Healthy adult with cold",
+          "Healthy adult person with cold",
           "Neutropenic patient with new fever",
-          "Teenager with sprain",
-          "Child with rash"
+          "A healthy teenager with a simple ankle sprain from sport",
+          "Child pediatric patient with rash"
         ],
         optionsAr: [
-          "بالغ سليم مع زكام",
+          "شخص بالغ سليم يعاني من زكام",
           "مريض يعاني من نقص العدلات مع حمى جديدة",
-          "مراهق مع التواء",
-          "طفل مع طفح جلدي"
+          "مراهق سليم مصاب بالتواء بسيط في الكاحل من الرياضة",
+          "طفل مريض صغير مع طفح جلدي"
         ],
         correctIndex: 1,
         explanation: "Immunosuppression strips away primary infection defenses, making a new fever in a neutropenic patient a medical emergency.",
@@ -10561,15 +10561,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which problem is managed first?",
         questionAr: "أي مشكلة تُعالج أولاً؟",
         options: [
-          "Chronic pain",
-          "Discharge planning",
-          "Diet teaching",
+          "Persistent pain",
+          "Postdischarge planning",
+          "Nutritional teaching",
           "Airway obstruction"
         ],
         optionsAr: [
-          "الألم المزمن",
-          "تخطيط الخروج",
-          "تعليم النظام الغذائي",
+          "الألم المستمر",
+          "تخطيط ما بعد الخروج",
+          "تعليم التغذية الصحيحة",
           "انسداد مجرى الهواء"
         ],
         correctIndex: 3,
@@ -10582,15 +10582,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "يُستخدم SBAR لـ:",
         options: [
           "Structure escalation communication",
-          "Measure pain",
-          "Record intake",
-          "Calculate dose"
+          "Assess pain level via patient report",
+          "Record oral fluid intake hourly",
+          "Calculate medication dose accurately"
         ],
         optionsAr: [
           "تنظيم التواصل التصاعدي",
-          "قياس الألم",
-          "تسجيل المدخول",
-          "حساب الجرعة"
+          "تقييم مستوى الألم عبر تقرير المريض",
+          "تسجيل كمية السوائل المتناولة فموياً بالساعة",
+          "حساب جرعة الدواء بشكل دقيق جداً"
         ],
         correctIndex: 0,
         explanation: "SBAR gives a structured, complete handover that reduces missed information.",
@@ -10601,13 +10601,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which medicine needs a double check?",
         questionAr: "أي دواء يحتاج تحققاً مزدوجاً؟",
         options: [
-          "Water",
+          "Drinking water",
           "Insulin",
           "Vitamin C",
           "Saline flush"
         ],
         optionsAr: [
-          "الماء",
+          "شرب الماء النقي",
           "الأنسولين",
           "فيتامين C",
           "محلول ملحي للتنظيف"
@@ -10621,16 +10621,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Teach-back confirms:",
         questionAr: "الشرح المعاد يؤكد:",
         options: [
-          "Blood pressure",
-          "Heart rate",
+          "Arterial blood pressure",
+          "Resting ventricular heart rate",
           "Patient understanding",
-          "Temperature"
+          "Core body temperature"
         ],
         optionsAr: [
-          "ضغط الدم",
-          "معدل ضربات القلب",
+          "ضغط الدم الشرياني",
+          "معدل ضربات القلب البطيني الراسخ",
           "فهم المريض",
-          "درجة الحرارة"
+          "درجة حرارة الجسم الأساسية"
         ],
         correctIndex: 2,
         explanation: "Teach-back shows understanding because the patient explains in their own words.",
@@ -10641,15 +10641,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Cirrhosis increases the risk of bleeding because of:",
         questionAr: "التشمع يزيد خطر النزف بسبب:",
         options: [
-          "High platelets",
-          "High calcium",
-          "High insulin",
+          "Thrombocytosis and elevated platelet count",
+          "Hypercalcemia and elevated serum calcium",
+          "Hyperinsulinemia and elevated hormone level",
           "Coagulopathy and low platelets"
         ],
         optionsAr: [
-          "ارتفاع الصفائح الدموية",
-          "ارتفاع الكالسيوم",
-          "ارتفاع الأنسولين",
+          "كثرة الصيداوات وارتفاع عدد الصفائح الدموية",
+          "فرط كالسيوم الدم وارتفاع كالسيوم المصل",
+          "فرط انسولين الدم وارتفاع مستوى الهرمون",
           "اعتلال التخثر وانخفاض الصفائح الدموية"
         ],
         correctIndex: 3,
@@ -10662,15 +10662,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض كسر ورك معرض لالتهاب الرئة بسبب:",
         options: [
           "Immobility",
-          "Fever",
-          "Rash",
-          "Diet"
+          "Elevated body fever",
+          "Cutaneous skin rash",
+          "Oral dietary intake"
         ],
         optionsAr: [
           "عدم الحركة",
-          "الحمى",
-          "الطفح الجلدي",
-          "النظام الغذائي"
+          "الحمى الجسمية المرتفعة",
+          "الطفح الجلدي الجلدي",
+          "النظام الغذائي الفموي"
         ],
         correctIndex: 0,
         explanation: "Immobility reduces lung expansion and lets secretions pool.",
@@ -10681,15 +10681,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Neutropenia turns minor infection into:",
         questionAr: "قلة العدلات تحول العدوى البسيطة إلى:",
         options: [
-          "Gout",
+          "Articular joint gout",
           "Sepsis",
-          "Asthma",
+          "Bronchial asthma",
           "Eczema"
         ],
         optionsAr: [
-          "النقرس",
+          "نقرس المفاصل المفصلي",
           "إنتان الدم",
-          "الربو",
+          "الربو القصبي الهوائي",
           "الإكزيما"
         ],
         correctIndex: 1,
@@ -10701,16 +10701,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding requires early escalation?",
         questionAr: "أي موجودة تتطلب تصعيداً مبكراً؟",
         options: [
-          "Stable vitals",
-          "Good appetite",
+          "Hemodynamically stable baseline vital signs",
+          "Normal baseline appetite and food intake",
           "New confusion and falling urine output",
-          "Walking"
+          "Independent unassisted patient walking"
         ],
         optionsAr: [
-          "علامات حيوية مستقرة",
-          "شهية جيدة",
+          "العلامات الحيوية الأساسية المستقرة ديناميكياً",
+          "الشهية الطبيعية الأساسية وتناول الطعام",
           "ارتباك جديد وانخفاض إخراج البول",
-          "المشي"
+          "المشي المستقل للمريض دون مساعدة"
         ],
         correctIndex: 2,
         explanation: "New confusion with falling urine output signals deterioration.",
@@ -10742,15 +10742,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض نزف هضمي أصبح مشوشاً ومنخفض الضغط. على الممرضة:",
         options: [
           "Resuscitate and escalate for possible bleeding and encephalopathy",
-          "Give oral iron",
-          "Observe",
-          "Discharge"
+          "Administer oral iron supplement pills for anemia treatment",
+          "Observe patient condition passively without active clinical intervention",
+          "Discharge patient home directly despite ongoing clinical instability"
         ],
         optionsAr: [
           "الإنعاش والتصعيد لاحتمال حدوث نزيف اعتلال دماغي",
-          "إعطاء الحديد الفموي",
-          "الملاحظة",
-          "الخروج"
+          "إعطاء حبوب مكملات الحديد الفموية لعلاج فقر الدم",
+          "ملاحظة حالة المريض بشكل سلبي دون تدخل سريري نشط",
+          "خروج المريض إلى المنزل مباشرة رغم عدم الاستقرار السريري المستمر"
         ],
         correctIndex: 0,
         explanation: "Bleeding and encephalopathy are two emergencies needing resuscitation and escalation.",
@@ -10761,16 +10761,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "An older patient with fracture refuses mobilisation due to fear. The nurse should:",
         questionAr: "مسن بكسر يرفض الحركة خوفاً. على الممرضة:",
         options: [
-          "Force",
+          "Force patient out of bed physically without obtaining consent",
           "Explore fear, give analgesia and explain benefits",
-          "Ignore",
-          "Sedate"
+          "Ignore patient refusal behavior and avoid providing further care",
+          "Sedate patient completely with medication to eliminate resistance"
         ],
         optionsAr: [
-          "الاجبار",
+          "إجبار المريض على النهوض من السرير جسدياً دون موافقة",
           "استكشاف الخوف وإعطاء المسكنات وشرح الفوائد",
-          "التجاهل",
-          "التخدير"
+          "تجاهل سلوك رفض المريض وتجنب تقديم المزيد من الرعاية",
+          "تخدير المريض تماماً بالأدوية للقضاء على المقاومة السلوكية"
         ],
         correctIndex: 1,
         explanation: "Addressing the patient's underlying fear and pain enables safe mobilization, preventing complications like DVT.",
@@ -10781,16 +10781,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which action best reflects QSEN safety?",
         questionAr: "أي إجراء يعكس سلامة QSEN؟",
         options: [
-          "Hiding an error",
-          "Blaming a colleague",
+          "Hiding a clinical medication error from nursing management staff",
+          "Blaming a clinical colleague openly for system safety failures",
           "Reporting a near miss and reviewing practice",
-          "Ignoring protocol"
+          "Ignoring established institutional clinical safety protocols entirely"
         ],
         optionsAr: [
-          "إخفاء الخطأ",
-          "إلقاء اللوم على الزميل",
+          "إخفاء خطأ دوائي سريري عن موظفي الإدارة التمريضية",
+          "إلقاء اللوم علناً على زميل سريري بسبب اخفاقات السلامة النظامية",
           "الإبلاغ عن وشك الوقوع في خطأ ومراجعة الممارسة",
-          "تجاهل البروتوكول"
+          "تجاهل بروتوكولات السلامة السريرية المؤسسية المعمول بها تماماً"
         ],
         correctIndex: 2,
         explanation: "Reporting near misses promotes system transparency and organizational learning, which directly aligns with QSEN safety goals.",
@@ -10834,14 +10834,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "After chronic problems",
           "Before chronic problems",
-          "Equally",
-          "Never"
+          "Ranked at same level",
+          "Never ranked at all"
         ],
         optionsAr: [
           "بعد المشاكل المزمنة",
           "قبل المشاكل المزمنة",
-          "بشكل متساوٍ",
-          "أبداً"
+          "مصنفة في نفس المستوى",
+          "لا ترتب أبداً كليا"
         ],
         correctIndex: 1,
         explanation: "Acute problems threaten life sooner, so they rank before chronic ones.",
@@ -10852,16 +10852,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "In a first action question, choose:",
         questionAr: "في سؤال الإجراء الأول اختر:",
         options: [
-          "Teaching",
-          "Discharge",
+          "Dietary teaching program",
+          "Discharge planning process",
           "Assessment or immediate safety",
-          "Documentation"
+          "Clinical record documentation"
         ],
         optionsAr: [
-          "التعليم",
-          "الخروج",
+          "برنامج التعليم الغذائي",
+          "عملية تخطيط الخروج الطبي",
           "التقييم أو الأمان الفوري",
-          "التوثيق"
+          "توثيق السجل السريري"
         ],
         correctIndex: 2,
         explanation: "In urgent prioritization questions, always address immediate physiological needs or safety before teaching or documentation.",
@@ -10873,14 +10873,14 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي دواء عالي الخطورة؟",
         options: [
           "Saline flush",
-          "Water",
-          "Vitamin",
+          "Plain sterile water liquid",
+          "Single vitamin tablet pill",
           "Anticoagulant"
         ],
         optionsAr: [
           "محلول ملحي للتنظيف",
-          "الماء",
-          "فيتامين",
+          "ماء معقم نقي سائل أساسي",
+          "حبة فيتامين مفردة دواء",
           "مضاد التخثر"
         ],
         correctIndex: 3,
@@ -10893,15 +10893,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "مريض حروق لديه صرير. الأولوية:",
         options: [
           "Airway management",
-          "Diet teaching",
-          "Wound swab",
-          "Discharge"
+          "Dietary food teaching plan",
+          "Clinical wound swab culture",
+          "Discharge process planning"
         ],
         optionsAr: [
           "إدارة مجرى الهواء",
-          "تعليم النظام الغذائي",
-          "مسحة الجرح",
-          "الخروج"
+          "خطة تعليم الأغذية والرجيم",
+          "مزرعة مسحة الجرح السريري",
+          "تخطيط عملية الخروج الطبي"
         ],
         correctIndex: 0,
         explanation: "Stridor indicates upper airway edema from smoke inhalation, making immediate airway security the top priority.",
@@ -10912,16 +10912,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which finding in cirrhosis needs urgent action?",
         questionAr: "أي موجودة في التشمع تحتاج تحركاً عاجلاً؟",
         options: [
-          "Mild fatigue",
+          "Mild tiredness and fatigue",
           "Haematemesis and confusion",
-          "Dry skin",
-          "Itch"
+          "Dry skin condition without fluid",
+          "Itchy skin sensation feeling"
         ],
         optionsAr: [
-          "إرهاق خفيف",
+          "إرهاق وتعب خفيف وبسيط",
           "قيء دموي وارتباك",
-          "جفاف الجلد",
-          "الحكة"
+          "حالة جفاف الجلد بدون سوائل",
+          "شعور حكة الجلد الموضعي"
         ],
         correctIndex: 1,
         explanation: "Vomiting blood with confusion means bleeding plus encephalopathy.",
@@ -10932,16 +10932,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Neutropenic fever should be treated as:",
         questionAr: "حمى قلة العدلات تُعالج كـ:",
         options: [
-          "Routine",
-          "Minor",
+          "Routine care pathway task",
+          "Minor health problem issue",
           "Emergency",
-          "Expected"
+          "Expected normal clinical event"
         ],
         optionsAr: [
-          "روتينية",
-          "بسيطة",
+          "مسار الرعاية الروتينية العام",
+          "مشكلة صحية طفيفة وبسيطة",
           "حالة طارئة",
-          "متوقعة"
+          "حدث سريري طبيعي ومتوقع"
         ],
         correctIndex: 2,
         explanation: "Neutropenic fever needs IV antibiotics within one hour.",
@@ -10954,13 +10954,13 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         options: [
           "Assessing",
           "Teaching",
-          "Monitoring",
+          "Monitoring the patient and recording the vital signs regularly",
           "Prescribing new medicines independently"
         ],
         optionsAr: [
           "التقييم",
           "التعليم",
-          "المراقبة",
+          "مراقبة المريض وتسجيل العلامات الحيوية بانتظام على مدار اليوم",
           "وصف أدوية جديدة بشكل مستقل"
         ],
         correctIndex: 3,
@@ -10973,15 +10973,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء يحسن سلامة التسليم؟",
         options: [
           "Structured SBAR handover",
-          "Verbal only",
-          "No documentation",
-          "Rushed handover"
+          "Verbal communication only",
+          "No written documentation record",
+          "Rushed oral handover report"
         ],
         optionsAr: [
           "تسليم منظم بطريقة SBAR",
-          "شفوي فقط",
-          "بدون توثيق",
-          "تسليم متسرع"
+          "اتصال شفوي لفظي فقط",
+          "بدون سجل توثيق كتابي متاح",
+          "تقرير تسليم شفوي متسرع"
         ],
         correctIndex: 0,
         explanation: "Structured communication tools like SBAR standardize handovers, reducing omissions and critical miscommunications.",
@@ -10992,16 +10992,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Two patients deteriorate at once: one with stridor and one with mild pain. The nurse should:",
         questionAr: "مريضان يتدهوران معاً: أحدهما بصرير والآخر بألم خفيف. على الممرضة:",
         options: [
-          "Attend to pain first",
+          "Attend to mild pain first",
           "Attend to the airway first",
-          "Call both families",
-          "Document first"
+          "Call both patient families",
+          "Document nursing notes first"
         ],
         optionsAr: [
-          "الاهتمام بالألم أولاً",
+          "الاهتمام بالألم الخفيف أولاً",
           "الاهتمام بمجرى الهواء أولاً",
-          "اتصال بالعائلتين",
-          "التوثيق أولاً"
+          "الاتصال بعائلات المريضين معاً",
+          "توثيق الملاحظات التمريضية أولاً"
         ],
         correctIndex: 1,
         explanation: "Airway threat is immediately life threatening.",
@@ -11012,16 +11012,16 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "A patient asks about a medicine you are unsure of. The nurse should:",
         questionAr: "مريض يسأل عن دواء لست متأكداً منه. على الممرضة:",
         options: [
-          "Guess",
-          "Ignore",
+          "Guess the correct answer",
+          "Ignore the patient questions",
           "Check the prescription and references before answering",
-          "Change the dose"
+          "Change the medicine dose level"
         ],
         optionsAr: [
-          "التخمين",
-          "التجاهل",
+          "التخمين العشوائي للإجابة الصحيحة",
+          "تجاهل أسئلة المريض تماماً اليوم",
           "التحقق من الوصفة والمرجع قبل الإجابة",
-          "تغيير الجرعة"
+          "تغيير مستوى جرعة الدواء الموصوف"
         ],
         correctIndex: 2,
         explanation: "Verify the prescription and a reliable reference before you answer.",
@@ -11032,15 +11032,15 @@ export const LEVEL_09_QUIZZES: QuizSet[] = [
         question: "Which reflects safe practice after an error?",
         questionAr: "أي سلوك يعكس ممارسة آمنة بعد خطأ؟",
         options: [
-          "Hide it",
-          "Blame others",
-          "Delay reporting",
+          "Hide the medication error event",
+          "Blame others for the mistakes",
+          "Delay reporting the safety event",
           "Report, assess the patient and document honestly"
         ],
         optionsAr: [
-          "إخفائه",
-          "إلقاء اللوم على الآخرين",
-          "تأخير الإبلاغ",
+          "إخفاء حادثة الخطأ الدوائي الحاصل",
+          "إلقاء اللوم على الآخرين في الأخطاء",
+          "تأخير الإبلاغ عن الحدث العارضي",
           "الإبلاغ وتقييم المريض والتوثيق بصدق"
         ],
         correctIndex: 3,

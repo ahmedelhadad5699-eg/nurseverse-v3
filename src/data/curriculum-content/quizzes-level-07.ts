@@ -99,16 +99,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with low serum albumin develops swollen ankles. The main reason is that albumin:",
         questionAr: "مريض لديه ألبومين منخفض ظهر عنده تورم الكاحلين. السبب الرئيسي أن الألبومين:",
         options: [
-          "Stores glucose in tissues",
+          "Stores glucose in tissues as glycogen within the liver cells",
           "Maintains oncotic pressure that holds fluid in the vessels",
-          "Carries oxygen in the blood",
-          "Digests dietary fat"
+          "Carries carbon dioxide bound to hemoglobin in the plasma",
+          "Digests dietary fat with bile emulsification in the small intestine"
         ],
         optionsAr: [
-          "يخزن الجلوكوز في الأنسجة",
+          "يخزن الجلوكوز في الأنسجة على شكل جليكوجين داخل خلايا الكبد",
           "يحافظ على الضغط التناضحي الذي يحفظ السوائل داخل الأوعية الدموية",
-          "ينقل الأكسجين في الدم",
-          "يهضم الدهون الغذائية"
+          "ينقل ثاني أكسيد الكربون المرتبط بالهيموجلوبين في البلازما",
+          "يهضم الدهون الغذائية عن طريق الاستحلاب الصفراوي في الأمعاء الدقيقة"
         ],
         correctIndex: 1,
         explanation: "Albumin keeps fluid inside blood vessels by oncotic pressure; when low, fluid leaks into tissues and causes oedema.",
@@ -542,15 +542,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "متى يجب إجراء الفرز التغذوي؟",
         options: [
           "At admission and when the condition changes",
-          "Only at discharge",
-          "Only if the patient asks",
-          "Once a year"
+          "The screening procedure occurs exclusively at the time of patient discharge only",
+          "The screening is triggered solely by patient or family request",
+          "The screening interval is conducted precisely once per calendar year only"
         ],
         optionsAr: [
           "عند القبول وعند تغير الحالة",
-          "عند الخروج فقط",
-          "فقط إذا طلب المريض",
-          "مرة واحدة في السنة"
+          "تُجرى عملية الفحص حصريًّا عند خروج المريض من المستشفى فقط",
+          "يتم إجراء الفحص بناءً على طلب المريض أو أسرته حصراً",
+          "يُجرى الفحص مرة واحدة فقط في السنة التقويمية"
         ],
         correctIndex: 0,
         explanation: "Screening on admission, repeated when the clinical state changes, catches risk early.",
@@ -622,15 +622,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يعد الألبومين مؤشراً ضعيفاً وحده للحالة التغذوية الحادة؟",
         options: [
           "It has a long half-life and falls with inflammation",
-          "It never changes in illness",
-          "It is only measured in urine",
-          "It rises in starvation"
+          "It remains perfectly constant and shows no alteration during any acute illness episode",
+          "It is only measured in urine output samples collected from an indwelling catheter",
+          "It demonstrates a rapid increase during prolonged starvation"
         ],
         optionsAr: [
           "له عمر نصف طويل وينخفض مع الالتهاب",
-          "لا يتغير أبداً في المرض",
-          "يُقاس في البول فقط",
-          "يرتفع في المجاعة"
+          "ويظل ثابتًا تمامًا ولا يظهر أي تغير خلال أي نوبة مرضية حادة",
+          "ولا يُقاس إلا من خلال عينات البول التي يتم جمعها بواسطة قسطرة مقيمة",
+          "ويُظهر ذلك زيادة سريعة خلال فترة الجوع المطولة"
         ],
         correctIndex: 0,
         explanation: "Albumin is slow to change and is lowered by inflammation, so it does not reflect recent intake reliably.",
@@ -702,15 +702,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي تدوين هو الأفضل للتقييم التغذوي؟",
         options: [
           "Weight 52 kg, down 6 kg in 2 months, eats a quarter of meals, MUST 3, dietitian referred",
-          "Poor eater",
-          "Patient not hungry",
-          "Diet is OK"
+          "Patient described as a poor eater with minimal interest in food intake and weight loss noted over the past quarter",
+          "Patient not hungry for breakfast but prefers snacks between meals throughout the day",
+          "Diet is adequate with three meals and two snacks daily according to family reporting"
         ],
         optionsAr: [
           "الوزن 52 كغم، انخفض 6 كغم في شهرين، يأكل ربع الوجبات، نتيجة MUST هي 3، تمت الإحالة لاختصاصي التغذية",
-          "آكل ضعيف",
-          "المريض ليس جائعاً",
-          "النظام الغذائي جيد"
+          "وُصف المريض بأنه يعاني من ضعف الشهية، مع اهتمام ضئيل بتناول الطعام، ولوحظ انخفاض في وزنه خلال الربع الأخير",
+          "المريض لا يشعر بالجوع لتناول وجبة الإفطار، لكنه يفضل تناول وجبات خفيفة بين الوجبات الرئيسية على مدار اليوم",
+          "النظام الغذائي كافٍ، حيث يتضمن ثلاث وجبات ووجبتين خفيفتين يوميًا وفقًا لما أفادت به الأسرة"
         ],
         correctIndex: 0,
         explanation: "Good documentation is specific, measurable and records the action taken.",
@@ -721,16 +721,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "An older adult has oedema, low albumin and normal weight. What is the most accurate interpretation?",
         questionAr: "مسن لديه وذمة وألبومين منخفض ووزن طبيعي. ما التفسير الأدق؟",
         options: [
-          "Nutrition is definitely normal",
+          "Nutrition is definitely normal because the patient's weight has not changed at all",
           "Weight may be masked by fluid so muscle and intake still need assessment",
-          "Albumin alone confirms starvation",
-          "No further assessment is needed"
+          "Albumin laboratory value alone can confirm protein depletion without further clinical correlation",
+          "No further assessment is needed for this patient currently"
         ],
         optionsAr: [
-          "التغذية طبيعية قطعا",
+          "الحالة التغذوية طبيعية تمامًا، لأن وزن المريض لم يتغير على الإطلاق",
           "قد يتم إخفاء الوزن بسبب السوائل، لذا لا يزال العضلات والاستهلاك بحاجة إلى تقييم",
-          "الألبومين وحده يؤكد المجاعة",
-          "لا حاجة لتقييم إضافي"
+          "يمكن أن تؤكد قيمة الألبومين المختبرية وحدها نقص البروتين دون الحاجة إلى مزيد من الترابط السريري",
+          "لا توجد حاجة إلى إجراء أي تقييم إضافي لهذا المريض في الوقت الحالي"
         ],
         correctIndex: 1,
         explanation: "Oedema adds fluid weight and can hide true tissue loss, so assess intake, muscle and other data.",
@@ -773,15 +773,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "يحسب مؤشر كتلة الجسم بالصيغة:",
         options: [
           "Weight in kg divided by height in metres squared",
-          "Height divided by weight",
-          "Weight multiplied by height",
-          "Waist divided by hip"
+          "Divide the height measurement by the weight value",
+          "Calculate weight times height as a combined index using metric measurements",
+          "Determine the ratio of waist size to hip girth"
         ],
         optionsAr: [
           "الوزن بالكغم مقسوماً على الطول بالأمتار المربعة",
-          "الطول مقسوماً على الوزن",
-          "الوزن مضروباً في الطول",
-          "الخصر مقسوماً على الورك"
+          "اقسم قياس الطول على قيمة الوزن",
+          "احسب حاصل ضرب الوزن في الطول كمؤشر مركب باستخدام الوحدات المترية",
+          "احسب نسبة محيط الخصر إلى محيط الوركين"
         ],
         correctIndex: 0,
         explanation: "BMI equals kilograms divided by metres squared. The index relates weight to height so people of different heights can be compared, although it does not measure body fat directly.",
@@ -812,16 +812,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Where is waist circumference measured?",
         questionAr: "أين يُقاس محيط الخصر؟",
         options: [
-          "Around the widest part of the hips",
-          "At the nipple line",
+          "Around the widest part of the hips and thighs",
+          "At the nipple line over the breast tissue",
           "Midway between the lowest rib and the iliac crest",
-          "Just below the knee"
+          "Measure just below the knee on the shin bone with the leg straight"
         ],
         optionsAr: [
-          "حول أوسع جزء من الوركين",
-          "عند خط الحلمة",
+          "حول الجزء الأعرض من الوركين والفخذين",
+          "عند خط الحلمة فوق نسيج الثدي",
           "في منتصف المسافة بين أدنى ضلع والعُرف الحرقفي",
-          "أفقياً تحت الركبة مباشرة"
+          "قم بالقياس أسفل الركبة مباشرةً على عظم الساق مع إبقاء الساق مستقيمة"
         ],
         correctIndex: 2,
         explanation: "The standard site is the midpoint between the last rib and the iliac crest.",
@@ -892,16 +892,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with ascites has a normal BMI but marked muscle wasting. The nurse should:",
         questionAr: "مريض بالاستسقاء مؤشره طبيعي مع ضمور عضلي واضح. على الممرضة:",
         options: [
-          "Document that nutrition is normal",
-          "Start a weight-loss diet",
+          "Document that nutrition is normal despite BMI readings",
+          "Start a weight-loss diet to reduce caloric intake",
           "Look beyond BMI because fluid is masking weight loss",
-          "Stop weighing the patient"
+          "Stop weighing the patient and discharge from monitoring"
         ],
         optionsAr: [
-          "توثيق أن التغذية طبيعية",
-          "البدء بنظام غذائي لإنقاص الوزن",
+          "توثيق أن الحالة التغذوية طبيعية على الرغم من قراءات مؤشر كتلة الجسم",
+          "ابدأ نظامًا غذائيًّا لإنقاص الوزن لتقليل السعرات الحرارية التي تتناولها",
           "النظر لما بعد مؤشر كتلة الجسم لأن السوائل تخفي فقدان الوزن",
-          "التوقف عن وزن المريض"
+          "التوقف عن قياس وزن المريض وإخراجه من المراقبة"
         ],
         correctIndex: 2,
         explanation: "Fluid adds weight and hides tissue loss, so assess muscle, intake and other tools.",
@@ -972,16 +972,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A man has a BMI of 24 and a waist of 108 cm. The best conclusion is:",
         questionAr: "رجل مؤشره 24 ومحيط خصره 108 سم. أفضل استنتاج:",
         options: [
-          "He is at no risk",
-          "He is underweight",
+          "He has no associated health risk factors despite the waist measurement",
+          "He is underweight with a BMI below the normal range despite the waist measurement",
           "He still has increased central-fat related risk",
-          "The waist value is irrelevant"
+          "The waist circumference should not be used to assess his condition"
         ],
         optionsAr: [
-          "هو ليس في أي خطر",
-          "هو يعاني من نقص الوزن",
+          "لا توجد لديه أي عوامل خطر صحية مرتبطة بذلك، على الرغم من قياس محيط الخصر",
+          "إنه يعاني من نقص الوزن، حيث يقل مؤشر كتلة الجسم (BMI) لديه عن المعدل الطبيعي، على الرغم من قياس محيط الخصر",
           "لا يزال لديه خطر متزايد مرتبط بالدهون المركزية",
-          "قيمة الخصر غير مهمة"
+          "لا ينبغي استخدام محيط الخصر لتقييم حالته"
         ],
         correctIndex: 2,
         explanation: "Central obesity raises cardiometabolic risk even when BMI looks normal.",
@@ -1084,15 +1084,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "كم مرة تُعاد MUST للمرضى المنومين؟",
         options: [
           "Weekly and when the condition changes",
-          "Once at discharge",
-          "Only yearly",
-          "Never"
+          "MUST repeated once at hospital discharge and again at follow-up",
+          "Only yearly nutritional screening for stable inpatients",
+          "MUST assessment never performed on general ward patients"
         ],
         optionsAr: [
           "أسبوعياً وعند تغير الحالة",
-          "مرة واحدة عند الخروج",
-          "سنوياً فقط",
-          "أبداً"
+          "يجب تكرار الفحص مرة واحدة عند الخروج من المستشفى ومرة أخرى أثناء المتابعة",
+          "يقتصر الفحص التغذوي على مرة واحدة سنويًّا للمرضى المقيمين في حالة مستقرة",
+          "لم يتم إجراء تقييم «MUST» مطلقًا لمرضى الأجنحة العامة"
         ],
         correctIndex: 0,
         explanation: "Repeat screening weekly in hospital and with any change in condition.",
@@ -1143,15 +1143,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "For a MUST score of 1, the nurse should:",
         questionAr: "عند درجة MUST تساوي 1 على الممرضة:",
         options: [
-          "Start parenteral nutrition",
-          "Ignore the result",
-          "Discharge the patient",
+          "Initiate total parenteral nutrition immediately",
+          "Ignore the result after initial triage categorization",
+          "Arrange patient discharge without further assessment or dietitian referral",
           "Record dietary intake for 3 days and act if poor"
         ],
         optionsAr: [
-          "بدء التغذية الوريدية",
-          "تجاهل النتيجة",
-          "تصريح خروج المريض",
+          "ابدأ التغذية الوريدية الكاملة على الفور",
+          "تجاهل النتيجة بعد التصنيف الأولي في مرحلة الفرز",
+          "ترتيب خروج المريض من المستشفى دون إجراء تقييم إضافي أو إحالة إلى أخصائي تغذية",
           "تسجيل المدخول الغذائي لمدة 3 أيام والتصرف إذا كان ضعيفاً"
         ],
         correctIndex: 3,
@@ -1223,15 +1223,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "After a MUST score of 3, which nursing action is the priority?",
         questionAr: "بعد درجة MUST تساوي 3 ما الإجراء التمريضي الأولى؟",
         options: [
-          "Repeat screening next month",
-          "Reassure the family only",
-          "Give vitamin tablets only",
+          "Conduct another malnutrition screening in thirty days",
+          "Reassure the family only and document no further action",
+          "Administer supplemental vitamins alone without dietary referral",
           "Refer to the dietitian and start food and fluid charts"
         ],
         optionsAr: [
-          "إعادة الفحص في الشهر القادم",
-          "طمأنة العائلة فقط",
-          "إعطاء أقراص الفيتامينات فقط",
+          "إجراء فحص آخر للكشف عن سوء التغذية بعد ثلاثين يومًا",
+          "طمأن الأسرة فقط، ولا تسجل أي إجراء آخر",
+          "إعطاء الفيتامينات التكميلية بمفردها دون الحاجة إلى إحالة إلى أخصائي تغذية",
           "التحويل إلى أخصائي التغذية وبدء مخططات الطعام والسوائل"
         ],
         correctIndex: 3,
@@ -1334,16 +1334,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Before serving a meal tray the nurse should first verify:",
         questionAr: "قبل تقديم الصينية على الممرضة أولاً التحقق من:",
         options: [
-          "The weather",
+          "The current weather conditions",
           "The diet order and patient identity",
-          "The tray colour",
-          "The visitor list"
+          "The aesthetic colour scheme applied to the meal trays",
+          "The visitor list for the unit"
         ],
         optionsAr: [
-          "الطقس",
+          "الأحوال الجوية الحالية",
           "أمر النظام الغذائي وهُويّة المريض",
-          "لون الصينية",
-          "قائمة الزوار"
+          "نظام الألوان الجمالي المطبق على صواني الوجبات",
+          "قائمة زوار الوحدة"
         ],
         correctIndex: 1,
         explanation: "Right patient and right diet prevent errors. Verifying the diet order ensures the patient receives the prescribed nutrition.",
@@ -1354,16 +1354,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with a shellfish allergy receives a tray with prawns. The nurse should:",
         questionAr: "مريض لديه حساسية من المحار وصلته صينية بها جمبري. على الممرضة:",
         options: [
-          "Let him eat a small amount",
-          "Tell him to pick them out",
+          "Let the patient eat a small portion of the prawns after removing the shell",
+          "Tell him to pick the prawns out of the sauce and continue eating",
           "Remove the tray, replace it and report the error",
-          "Serve it later"
+          "Serve it later after cooking the prawns thoroughly"
         ],
         optionsAr: [
-          "السماح له بتناول كمية صغيرة",
-          "إخباره بانتقائها وإزالتها",
+          "دع المريض يتناول كمية صغيرة من الروبيان بعد إزالة القشرة",
+          "أخبره أن يفرز القريدس من الصلصة ويواصل تناول الطعام",
           "إزالة الصينية، واستبدالها، والإبلاغ عن الخطأ",
-          "تقديمها لاحقاً"
+          "قدّمه لاحقًا بعد طهي الروبيان جيدًا"
         ],
         correctIndex: 2,
         explanation: "Never allow exposure; replace the meal and report the near miss.",
@@ -1395,15 +1395,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "تدرج الحمية النموذجي بعد جراحة الأمعاء هو:",
         options: [
           "Clear liquids, then full liquids, then soft, then regular",
-          "Regular, then clear liquids",
-          "Pureed, then NPO",
-          "Solid food immediately"
+          "Regular solid foods served before initiating clear liquid diet",
+          "Pureed mechanical soft diet maintained with strict NPO status",
+          "Solid food consumption directly after anesthetic recovery"
         ],
         optionsAr: [
           "سوائل صافية، ثم سوائل كاملة، ثم طعام لين، ثم طعام عادي",
-          "عادي، ثم سوائل صافية",
-          "مهروس، ثم لا شيء عن طريق الفم",
-          "طعام صلب فوراً"
+          "تقديم الأطعمة الصلبة العادية قبل البدء في اتباع نظام غذائي قائم على السوائل الشفافة",
+          "نظام غذائي لين ميكانيكي مهروس مع الحفاظ على حالة عدم تناول الطعام أو الشراب بشكل صارم",
+          "تناول الطعام الصلب مباشرة بعد الاستيقاظ من التخدير"
         ],
         correctIndex: 0,
         explanation: "Diets advance gradually as bowel function returns. Clear liquids test tolerance first, and texture advances only as bowel function, pain and distension allow.",
@@ -1414,16 +1414,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient refuses a prescribed diet for religious reasons. The best action is to:",
         questionAr: "مريض يرفض حمية موصوفة لأسباب دينية. أفضل إجراء:",
         options: [
-          "Insist he eats it",
+          "Insist he eats it against his religious beliefs",
           "Refer to the dietitian to adapt the diet",
-          "Document and take no action",
-          "Remove all meals"
+          "Document and take no action regarding the refusal",
+          "Eliminate all meal trays from his room and notify housekeeping"
         ],
         optionsAr: [
-          "الإصرار على أن يتناوله",
+          "أصر على أن يأكلها رغم ما يتعارض مع معتقداته الدينية",
           "التحويل إلى أخصائي التغذية لتعديل النظام الغذائي",
-          "التوثيق وعدم اتخاذ أي إجراء",
-          "إزالة جميع الوجبات"
+          "تسجيل الرفض وعدم اتخاذ أي إجراء بشأنه",
+          "أزل جميع صواني الطعام من غرفته وأبلغ فريق خدمة الغرف بذلك"
         ],
         correctIndex: 1,
         explanation: "A culturally acceptable alternative preserves nutrition and respect.",
@@ -1454,15 +1454,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on a pureed diet coughs while drinking thin water. What is the priority?",
         questionAr: "مريض على حمية مهروسة يسعل عند شرب الماء الرقيق. ما الأولوية؟",
         options: [
-          "Offer thicker tea",
-          "Ask him to drink faster",
-          "Give more water",
+          "Provide custard-thickened tea at the next scheduled meal",
+          "Ask him to drink faster to finish the glass quickly",
+          "Administer additional bottled water via syringe",
           "Stop oral fluids and refer for swallowing assessment"
         ],
         optionsAr: [
-          "تقديم شاي أكثر سماكة",
-          "طلب الشرب بشكل أسرع",
-          "إعطاء المزيد من الماء",
+          "قدم الشاي المكثف بالكاسترد في الوجبة التالية المقررة",
+          "اطلب منه أن يشرب بسرعة حتى يفرغ الكوب بسرعة",
+          "قم بإعطاء كمية إضافية من المياه المعبأة في زجاجات باستخدام حقنة",
           "إيقاف السوائل عن طريق الفم والتحويل لتقييم البلع"
         ],
         correctIndex: 3,
@@ -1475,15 +1475,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي دليل يظهر فاعلية التثقيف حول الحمية؟",
         options: [
           "The patient explains why foods are limited and picks suitable items from a menu",
-          "The patient nods",
-          "The patient takes the leaflet",
-          "The patient asks to leave"
+          "The patient nods in agreement while sitting in the outpatient clinic waiting area",
+          "The patient takes the educational leaflet home without reading the content thoroughly",
+          "The patient asks to leave the room before the teaching session concludes"
         ],
         optionsAr: [
           "المريض يشرح سبب تقييد بعض الأطعمة ويختار عناصر مناسبة من القائمة",
-          "المريض يومئ برأسه",
-          "المريض يأخذ النشرة",
-          "المريض يطلب المغادرة"
+          "يومئ المريض برأسه موافقاً وهو جالس في صالة انتظار العيادة الخارجية",
+          "يأخذ المريض النشرة التثقيفية إلى المنزل دون أن يقرأ محتواها بدقة",
+          "يطلب المريض مغادرة الغرفة قبل انتهاء الجلسة التعليمية"
         ],
         correctIndex: 0,
         explanation: "Teach-back and correct choices show understanding. Demonstrating menu choices shows practical application of diet knowledge.",
@@ -1494,16 +1494,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The nurse notices a high-risk diet order differs from the tray label. What is the best action?",
         questionAr: "لاحظت الممرضة أن أمر الحمية عالية الخطورة يختلف عن بطاقة الصينية. أفضل إجراء:",
         options: [
-          "Serve and tell the patient to be careful",
+          "Deliver the meal tray and instruct the patient to eat cautiously despite discrepancies",
           "Hold the tray, verify with the order and a second check and correct it",
-          "Rely on the kitchen",
-          "Change the order herself"
+          "Accept the kitchen preparation and assume the label is accurate",
+          "Contact the pharmacy to confirm the dose without verifying the original order first"
         ],
         optionsAr: [
-          "تقديم الوجبة وإخبار المريض بتوخي الحذر",
+          "قم بتسليم صينية الطعام واطلب من المريض أن يتناول طعامه بحذر على الرغم من وجود بعض الاختلافات",
           "حجز الصينية، والتحقق من الأمر مع فحص ثانٍ وتصحيحه",
-          "الاعتماد على المطبخ",
-          "تغيير الطلب بنفسها"
+          "تقبل ما تم إعداده في المطبخ وافترض أن الملصق دقيق",
+          "اتصل بالصيدلية لتأكيد الجرعة دون التحقق أولاً من الوصفة الأصلية"
         ],
         correctIndex: 1,
         explanation: "Resolve discrepancies before serving using an independent second check.",
@@ -1626,15 +1626,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "العلاج الصحيح لمريض واعٍ سكره 60 ملغ/دل مع ارتجاف:",
         options: [
           "15 g fast-acting carbohydrate and recheck in 15 minutes",
-          "Insulin",
-          "A large meal only",
-          "Nothing, observe"
+          "Administer a subcutaneous insulin injection and monitor blood glucose",
+          "Provide a large balanced meal consisting of protein and complex carbohydrates",
+          "Nothing, observe the patient without any intervention or glucose monitoring"
         ],
         optionsAr: [
           "15 غ من الكربوهيدرات سريعة المفعول وإعادة الفحص بعد 15 دقيقة",
-          "إنسولين",
-          "وجبة طعام كبيرة فقط",
-          "لا شيء، مراقبة المريض فقط"
+          "إعطاء حقنة إنسولين تحت الجلد ومراقبة مستوى السكر في الدم",
+          "تقديم وجبة كبيرة ومتوازنة تتكون من البروتين والكربوهيدرات المعقدة",
+          "لا شيء، راقب المريض دون أي تدخل أو مراقبة لمستوى الجلوكوز"
         ],
         correctIndex: 0,
         explanation: "The 15-15 rule treats mild to moderate hypoglycaemia. Fast-acting carbs rapidly raise glucose to correct mild hypoglycaemia.",
@@ -1706,15 +1706,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "يقول مريض: أتجنب السكر فقط وليس باقي الكربوهيدرات. أفضل رد:",
         options: [
           "All carbohydrates raise glucose, so portions and types matter",
-          "That is correct",
-          "Starches do not matter",
-          "Fruit has no effect"
+          "That statement is fully correct and no other carbohydrate sources affect glycaemic control",
+          "Starchy foods do not influence blood glucose concentrations",
+          "Fresh juice has a minimal effect on blood sugar"
         ],
         optionsAr: [
           "جميع الكربوهيدرات ترفع سكر الدم، لذا فإن الكميات والأنواع مهمة",
-          "هذا صحيح",
-          "النشويات غير مهمة",
-          "الفاكهة ليس لها أي تأثير"
+          "هذا القول صحيح تمامًا، ولا تؤثر أي مصادر أخرى للكربوهيدرات على التحكم في مستوى السكر في الدم",
+          "الأطعمة النشوية لا تؤثر على مستويات السكر في الدم",
+          "العصير الطازج له تأثير ضئيل على مستوى السكر في الدم"
         ],
         correctIndex: 0,
         explanation: "Starches break down to glucose, so total carbohydrate must be managed.",
@@ -1725,16 +1725,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient is vomiting and cannot eat. What is the priority regarding insulin?",
         questionAr: "مريض يتقيأ ولا يستطيع الأكل. ما الأولوية بشأن الإنسولين؟",
         options: [
-          "Stop insulin completely",
+          "Stop all insulin therapy right away because of the patient's nausea and inability to eat",
           "Contact the provider for guidance; do not omit insulin without an order",
-          "Double the dose",
-          "Give only at bedtime"
+          "Double the scheduled dose no matter what the glucose readings show",
+          "Administer the regular scheduled dose exclusively at bedtime only"
         ],
         optionsAr: [
-          "إيقاف الإنسولين تماماً",
+          "يجب إيقاف العلاج بالأنسولين فوراً بسبب شعور المريض بالغثيان وعدم قدرته على تناول الطعام",
           "الاتصال بالطبيب المعالج للحصول على التوجيه؛ وعدم تخطي إنسولين بدون أمر طبى",
-          "مضاعفة الجرعة",
-          "الإعطاء عند وقت النوم فقط"
+          "ضاعف الجرعة المقررة بغض النظر عن قراءات الجلوكوز",
+          "يجب إعطاء الجرعة المعتادة المقررة حصريًّا عند وقت النوم فقط"
         ],
         correctIndex: 1,
         explanation: "Basal insulin is usually still needed, and doses are adjusted by the provider with monitoring.",
@@ -1745,16 +1745,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which patient statement shows an understanding of sick-day management?",
         questionAr: "أي عبارة تدل على فهم تدبير أيام المرض؟",
         options: [
-          "I will stop insulin if I do not eat",
-          "I will avoid water",
+          "I will stop insulin if I do not eat a full breakfast and skip my morning dose entirely",
+          "I will avoid water and other beverages throughout the day to prevent glucose dilution",
           "I will keep taking insulin, drink fluids and check glucose more often",
-          "I will check once a week"
+          "I will check glucose once per week only at bedtime"
         ],
         optionsAr: [
-          "سأتوقف عن تناول الإنسولين إذا لم أتناول الطعام",
-          "سأتجنب شرب الماء",
+          "سأتوقف عن تناول الأنسولين إذا لم أتناول وجبة إفطار كاملة وتخطيت جرعتي الصباحية تمامًا",
+          "سأتجنب شرب الماء والمشروبات الأخرى طوال اليوم لمنع تخفيف نسبة الجلوكوز",
           "سأستمر في تناول الإنسولين، وشرب السوائل وفحص سكر الدم بشكل متكرر أكثر",
-          "سأفحص السكر مرة واحدة في الأسبوع"
+          "سأقوم بقياس مستوى الجلوكوز مرة واحدة في الأسبوع فقط قبل النوم"
         ],
         correctIndex: 2,
         explanation: "Sick days need continued insulin, hydration and frequent monitoring, with medical advice.",
@@ -1857,15 +1857,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض قصور كلوي مزمن يريد استخدام بديل ملح. على الممرضة:",
         options: [
           "Advise checking with the provider because it contains potassium",
-          "Encourage it to replace all salt",
-          "Say it has no risk",
-          "Recommend large amounts"
+          "Encourage it to replace all dietary sodium without exception",
+          "Say it has no risk even with reduced kidney function completely",
+          "Recommend large amounts as a complete salt alternative completely"
         ],
         optionsAr: [
           "إرشاد المريض بمراجعة الطبيب المعالج لأنه يحتوي على البوتاسيوم",
-          "تشجيعه لاستبدال كل الملح به",
-          "القول إنه لا يمثل أي خطورة",
-          "التوصية بتناول كميات كبيرة منه"
+          "تشجيعه على استبدال كل الصوديوم الموجود في النظام الغذائي دون استثناء",
+          "لنفترض أنه لا ينطوي على أي مخاطر حتى في حالة انخفاض وظائف الكلى بشكل كامل",
+          "نوصي باستخدام كميات كبيرة كبديل كامل للملح تمامًا"
         ],
         correctIndex: 0,
         explanation: "Potassium chloride substitutes can cause hyperkalaemia in kidney disease.",
@@ -1876,16 +1876,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The daily weight change a heart failure patient should report is:",
         questionAr: "تغير الوزن اليومي الذي يجب أن يبلغ عنه مريض فشل القلب هو:",
         options: [
-          "Loss of 100 g",
+          "Loss of 100 g noted after the morning void and breakfast",
           "Gain of more than 1 kg in one day",
-          "Gain of 100 g",
-          "No change"
+          "Gain of 100 g overnight while supine",
+          "No change recorded after the morning void"
         ],
         optionsAr: [
-          "فقدان 100 غ",
+          "لوحظ فقدان 100 غرام بعد التبول الصباحي وتناول وجبة الإفطار",
           "زيادة الوزن بأكثر من 1 كغم في يوم واحد",
-          "زيادة 100 غ",
-          "عدم حدوث أي تغيير"
+          "زيادة قدرها 100 غرام خلال الليل أثناء الاستلقاء على الظهر",
+          "لم يُسجل أي تغيير بعد التبول الصباحي"
         ],
         correctIndex: 1,
         explanation: "Rapid gain signals fluid retention and possible decompensation.",
@@ -1896,16 +1896,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The meal lowest in sodium is:",
         questionAr: "الوجبة الأقل صوديوم هي:",
         options: [
-          "Ham sandwich",
-          "Instant noodles",
+          "Ham sandwich on white bread with processed deli meat and condiments",
+          "Instant noodles with the seasoning packet and added processed meat toppings",
           "Grilled fresh chicken with steamed vegetables",
-          "Cheese pizza"
+          "Frozen cheese pizza with pepperoni and extra cheese"
         ],
         optionsAr: [
-          "شطيرة اللحم المدخن (الهم)",
-          "النودلز الفورية",
+          "شطيرة لحم خنزير على خبز أبيض مع لحم معلب وتوابل",
+          "مكرونة سريعة التحضير مع كيس التوابل وإضافات من اللحوم المصنعة",
           "الدجاج الطازج المشوي مع الخضار على البخار",
-          "بيتزا بالجبن"
+          "بيتزا بالجبن المجمدة مع الببروني وكمية إضافية من الجبن"
         ],
         correctIndex: 2,
         explanation: "Fresh unprocessed foods are low in sodium. Fresh chicken and vegetables carry little added sodium, whereas processed meats and sauces are loaded with it.",
@@ -1976,16 +1976,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A cirrhotic patient with ascites is ordered 2 g sodium restriction. The best additional teaching is:",
         questionAr: "مريض تشمع مع استسقاء أُمر بتقييد 2 غ صوديوم. أفضل تثقيف إضافي:",
         options: [
-          "Eat more cheese",
-          "Drink extra water to flush sodium",
+          "Consume additional sodium-rich cheese while maintaining the prescribed restriction",
+          "Ingest dairy products to meet protein needs while adhering to the sodium restriction",
           "Avoid processed meats and report rapid weight gain or abdominal girth increase",
-          "Stop weighing"
+          "Cease weighing the patient each morning to reduce anxiety about fluid changes"
         ],
         optionsAr: [
-          "تناول المزيد من الجبن",
-          "شرب كمية إضافية من الماء لغسل الصوديوم",
+          "تناول المزيد من الجبن الغني بالصوديوم مع الالتزام بالحد الموصوف",
+          "تناول منتجات الألبان لتلبية احتياجاتك من البروتين مع الالتزام بالحد الأقصى المسموح به من الصوديوم",
           "تجنب اللحوم المعالجة والإبلاغ عن زيادة الوزن السريعة أو زيادة محيط البطن",
-          "التوقف عن وزن الجسم"
+          "توقف عن قياس وزن المريض كل صباح لتقليل القلق بشأن التغيرات في كمية السوائل"
         ],
         correctIndex: 2,
         explanation: "Sodium restriction plus monitoring of weight and girth detects fluid reaccumulation.",
@@ -1996,15 +1996,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on an ACE inhibitor wants to use a potassium-based salt substitute. The main risk is:",
         questionAr: "مريض على مثبط ACE يريد استخدام بديل ملح بوتاسيومي. الخطر الرئيسي:",
         options: [
-          "Hypokalaemia",
-          "Hypoglycaemia",
-          "Hypercalcaemia",
+          "Hypokalaemia with muscle weakness",
+          "Hypoglycaemia following missed meals and sweating episodes",
+          "Hypercalcaemia and cardiac arrest",
           "Hyperkalaemia with dysrhythmia"
         ],
         optionsAr: [
-          "نقص بوتاسيوم الدم",
-          "نقص سكر الدم",
-          "فرط كالسيوم الدم",
+          "نقص البوتاسيوم المصحوب بضعف عضلي",
+          "انخفاض سكر الدم نتيجة عدم تناول الوجبات ونوبات التعرق",
+          "فرط كالسيوم الدم والسكتة القلبية",
           "فرط بوتاسيوم الدم المصحوب باضطراب النظم القلبي"
         ],
         correctIndex: 3,
@@ -2107,16 +2107,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A haemodialysis patient has potassium 6.2 mmol/L. Which meal choice needs correction?",
         questionAr: "مريض غسيل دموي بوتاسيومه 6.2 ملي مول/ل. أي وجبة تحتاج تصحيحاً؟",
         options: [
-          "Rice with green beans",
+          "Rice with steamed broccoli and a side salad of raw vegetables",
           "Baked potato with tomato sauce and a banana",
-          "White bread with butter",
-          "Apple slices"
+          "White bread with a thick layer of margarine spread evenly on both slices",
+          "Apple slices with peanut butter dip served as a mid-afternoon snack"
         ],
         optionsAr: [
-          "أرز مع الفاصوليا الخضراء",
+          "أرز مع بروكولي مطهو على البخار وسلطة جانبية من الخضار النيئة",
           "بطاطس محمشة مع صلصة الطماطم وموزة",
-          "خبز أبيض مع الزبدة",
-          "شرائح التفاح"
+          "خبز أبيض مع طبقة سميكة من المارجرين موزعة بالتساوي على الشريحتين",
+          "شرائح التفاح مع صلصة زبدة الفول السوداني تُقدم كوجبة خفيفة في منتصف بعد الظهر"
         ],
         correctIndex: 1,
         explanation: "Potato, tomato and banana are high in potassium and unsafe with hyperkalaemia.",
@@ -2147,15 +2147,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "To reduce potassium in potatoes, the patient can:",
         questionAr: "لتقليل البوتاسيوم في البطاطس يمكن للمريض:",
         options: [
-          "Bake them whole",
-          "Eat the skins",
-          "Mash with milk",
+          "Bake the potatoes in their skins without peeling first",
+          "Consume the potato skins along with the flesh for added fiber",
+          "Mash the potatoes with butter and cream instead of milk",
           "Peel, soak and boil them in plenty of water"
         ],
         optionsAr: [
-          "شيّها كاملة",
-          "أكل القشور",
-          "هرسها مع الحليب",
+          "اخبز البطاطس بقشرتها دون تقشيرها مسبقًا",
+          "تناول قشور البطاطس مع اللب للحصول على المزيد من الألياف",
+          "اهرس البطاطس مع الزبدة والقشدة بدلاً من الحليب",
           "تقشيرها، نقعها، وغليها في كمية وفيرة من الماء"
         ],
         correctIndex: 3,
@@ -2227,15 +2227,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with a potassium of 6.8 mmol/L and ECG changes is on a renal diet. Which action is the priority?",
         questionAr: "مريض بوتاسيومه 6.8 مع تغيرات تخطيط وهو على حمية كلوية. ما الأولوية؟",
         options: [
-          "Teach about bananas first",
-          "Repeat in 24 hours",
-          "Increase fluid intake",
+          "Instruct the patient to avoid banana-containing foods initially",
+          "Repeat the serum potassium measurement and ECG monitoring in exactly 24 hours",
+          "Encourage unrestricted oral fluid intake to promote renal excretion of potassium",
           "Report urgently and prepare for emergency treatment"
         ],
         optionsAr: [
-          "التعليم حول الموز أولاً",
-          "إعادة الفحص خلال 24 ساعة",
-          "زيادة تناول السوائل",
+          "اطلب من المريض تجنب الأطعمة التي تحتوي على الموز في البداية",
+          "أعد قياس مستوى البوتاسيوم في مصل الدم ومراقبة تخطيط القلب بعد مرور 24 ساعة بالضبط",
+          "تشجيع تناول السوائل عن طريق الفم دون قيود لتعزيز إفراز البوتاسيوم عن طريق الكلى",
           "الإبلاغ بشكل عاجل والاستعداد للعلاج الطارئ"
         ],
         correctIndex: 3,
@@ -2248,15 +2248,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض غسيل يفقد وزناً ويأكل قليلاً لأن الحمية بلا طعم. أفضل استجابة تمريضية:",
         options: [
           "Refer to the renal dietitian to widen safe choices and flavour",
-          "Tell him to follow the diet strictly",
-          "Stop all restrictions",
-          "Give potassium supplements"
+          "Tell him to follow the diet strictly without question",
+          "Stop all restrictions on fluids and protein immediately without monitoring intake",
+          "Give potassium supplements with every meal and check serum levels daily"
         ],
         optionsAr: [
           "التحويل إلى أخصائي تغذية الكلى لتوسيع الخيارات الآمنة والنكهات",
-          "إخباره باتباع النظام الغذائي بدقة",
-          "إيقاف جميع القيود",
-          "إعطاء مكملات البوتاسيوم"
+          "أخبره أن يلتزم بالنظام الغذائي بدقة ودون أي تردد",
+          "أوقفوا على الفور جميع القيود المفروضة على السوائل والبروتين دون مراقبة كمية تناولها",
+          "أعطِ مكملات البوتاسيوم مع كل وجبة وتحقق من مستوياته في مصل الدم يوميًا"
         ],
         correctIndex: 0,
         explanation: "Excess restriction risks malnutrition, so individualise with a renal dietitian.",
@@ -2418,16 +2418,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The lab result targeted by dietary fat changes in heart disease is:",
         questionAr: "التحليل الذي تستهدفه تغييرات دهون الغذاء في أمراض القلب هو:",
         options: [
-          "Serum sodium",
+          "Blood sodium concentration levels in the fasting blood sample",
           "LDL cholesterol",
-          "Haemoglobin",
-          "Platelet count"
+          "Haemoglobin concentration in the blood",
+          "Thrombocyte aggregate count"
         ],
         optionsAr: [
-          "صوديوم المصل",
+          "مستويات تركيز الصوديوم في الدم في عينة الدم المأخوذة أثناء الصيام",
           "البروتين الدهني منخفض الكثافة (LDL)",
-          "الهيموجلوبين",
-          "صفيحات الدم"
+          "تركيز الهيموجلوبين في الدم",
+          "عدد تكتلات الصفائح الدموية"
         ],
         correctIndex: 1,
         explanation: "LDL cholesterol is the main lipid target for cardiovascular risk.",
@@ -2458,15 +2458,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient says, I eat no eggs or shellfish so my cholesterol is under control but I eat fried chicken daily. What is the best response?",
         questionAr: "يقول مريض: لا آكل بيضاً ولا محاراً لذا كوليسترولي مضبوط لكنني آكل دجاجاً مقلياً يومياً. أفضل رد:",
         options: [
-          "You are right, fried food is harmless",
-          "Eat more fried food",
-          "Only eggs affect cholesterol",
+          "You are right, frying with vegetable oil poses no impact on blood lipids",
+          "Fried food poses significant cardiovascular risk regardless of egg or shellfish intake",
+          "Daily fried chicken consumption contributes more to cholesterol than avoidance of eggs or shellfish",
           "Saturated and trans fat from frying matter more than dietary cholesterol"
         ],
         optionsAr: [
-          "أنت على حق، الطعام المقلي غير ضار",
-          "تناول المزيد من الطعام المقلي",
-          "البيض وحده يؤثر على الكوليسترول",
+          "أنت محق، فالقلي بالزيت النباتي لا يؤثر على مستويات الدهون في الدم",
+          "تشكل الأطعمة المقلية خطرًا كبيرًا على صحة القلب والأوعية الدموية، بغض النظر عن تناول البيض أو المحار",
+          "يساهم الاستهلاك اليومي للدجاج المقلي في ارتفاع الكوليسترول أكثر من الامتناع عن تناول البيض أو المحار",
           "الدهون المشبعة والمتحولة من القلي مهمة أكثر من الكوليسترول الغذائي"
         ],
         correctIndex: 3,
@@ -2498,16 +2498,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with fat malabsorption has been on a very low-fat diet. Which deficiency should the nurse monitor for?",
         questionAr: "مريض سوء امتصاص دهون على حمية قليلة الدهون جداً. أي نقص يراقب؟",
         options: [
-          "Vitamin C",
+          "Vitamin C supplementation to correct the suspected deficiency state",
           "Fat-soluble vitamins A, D, E and K",
-          "Sodium",
-          "Iodine"
+          "Serum sodium concentration",
+          "Iodine intake restriction to prevent thyroid function alteration"
         ],
         optionsAr: [
-          "فيتامين C",
+          "تناول مكملات فيتامين ج لتصحيح حالة النقص المشتبه بها",
           "الفيتامينات التي تذوب في الدهون A، D، E و K",
-          "الصوديوم",
-          "اليود"
+          "تركيز الصوديوم في مصل الدم",
+          "تقييد تناول اليود للوقاية من حدوث تغيرات في وظيفة الغدة الدرقية"
         ],
         correctIndex: 1,
         explanation: "Fat is needed to absorb A, D, E and K, so deficiencies develop.",
@@ -2609,15 +2609,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with a stage 3 pressure injury eats about 40% of meals. The nurse should:",
         questionAr: "مريض بقرحة ضغط درجة 3 يأكل نحو 40% من وجباته. على الممرضة:",
         options: [
-          "Wait for weight loss",
-          "Restrict protein",
-          "Withhold supplements",
+          "Wait for observable unintentional weight reduction",
+          "Restrict dietary protein intake systematically",
+          "Withhold oral nutritional supplements entirely despite the poor meal intake",
           "Document intake and refer to the dietitian"
         ],
         optionsAr: [
-          "الانتظار حتى يحدث فقدان في الوزن",
-          "تقييد البروتين",
-          "حجب المكملات الغذائية",
+          "انتظر حتى يظهر انخفاض غير مقصود في الوزن",
+          "تقييد تناول البروتين الغذائي بشكل منهجي",
+          "الامتناع تمامًا عن تناول المكملات الغذائية الفموية على الرغم من قلة تناول الوجبات",
           "توثيق كمية الطعام المتناولة وتحويل المريض إلى اختصاصي التغذية"
         ],
         correctIndex: 3,
@@ -2630,15 +2630,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي مريض لا يعطى زيادة بروتين روتينية دون استشارة الطبيب؟",
         options: [
           "A patient with advanced kidney failure not on dialysis",
-          "A patient with a burn",
-          "A patient after hip surgery",
-          "A patient with a leg ulcer"
+          "A patient with acute respiratory failure requiring mechanical ventilation",
+          "A patient after hip surgery should not receive routine high-protein increase without provider check",
+          "A patient with a leg ulcer should not receive routine high-protein increase without provider check"
         ],
         optionsAr: [
           "مريض مصاب بفشل كلوي متقدم ولا يخضع للغسيل الكلوي",
-          "مريض مصاب بحروق",
-          "مريض بعد جراحة الورك",
-          "مريض مصاب بقرحة في الساق"
+          "مريض يعاني من فشل تنفسي حاد ويحتاج إلى التهوية الميكانيكية",
+          "لا ينبغي أن يتناول المريض الذي خضع لعملية جراحية في الورك جرعة إضافية روتينية من البروتين دون مراجعة الطبيب",
+          "لا ينبغي أن يتلقى المريض المصاب بقرحة في الساق زيادة روتينية في كمية البروتين دون مراجعة الطبيب"
         ],
         correctIndex: 0,
         explanation: "Protein can raise urea in advanced kidney disease, so prescriber and dietitian must guide it.",
@@ -2651,14 +2651,14 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         options: [
           "Three very large meals",
           "Small frequent nutrient-dense meals",
-          "Water before every meal",
-          "Only clear fluids"
+          "Water before every meal to promote early satiety",
+          "Only clear fluids with no protein content"
         ],
         optionsAr: [
-          "ثلاث وجبات كبيرة جداً",
+          "ثلاث وجبات كبيرة جدًّا",
           "وجبات صغيرة متكررة وغنية بالعناصر الغذائية",
-          "ماء قبل كل وجبة",
-          "سوائل صافية فقط"
+          "شرب الماء قبل كل وجبة لتعزيز الشعور بالشبع المبكر",
+          "السوائل الصافية فقط التي لا تحتوي على بروتينات"
         ],
         correctIndex: 1,
         explanation: "Small nutrient-dense portions are more tolerable and increase total intake.",
@@ -2729,16 +2729,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Despite good protein intake, a wound is not healing and the patient sits long periods. What is the best next step?",
         questionAr: "رغم جودة البروتين لا يلتئم الجرح والمريض يجلس طويلاً. أفضل خطوة؟",
         options: [
-          "Increase protein further only",
+          "Focus exclusively on increasing the total daily protein grams regardless of other factors",
           "Reassess pressure relief, infection and glucose along with nutrition",
-          "Stop dressings",
-          "Restrict fluids"
+          "Stop the wound dressings entirely to allow air exposure",
+          "Severely limit oral fluid intake to reduce edema in this patient"
         ],
         optionsAr: [
-          "زيادة البروتين أكثر فقط",
+          "ركز بشكل حصري على زيادة إجمالي كمية البروتين اليومية بالجرام، بغض النظر عن العوامل الأخرى",
           "إعادة تقييم تخفيف الضغط، والعدوى، ومستوى السكر في الدم إلى جانب التغذية",
-          "إيقاف الضمادات",
-          "تقييد السوائل"
+          "توقف تمامًا عن وضع الضمادات على الجرح للسماح بتعرضه للهواء",
+          "يجب الحد بشدة من تناول السوائل عن طريق الفم لتقليل الوذمة لدى هذا المريض"
         ],
         correctIndex: 1,
         explanation: "Healing depends on pressure relief, infection control and glucose as well as nutrition.",
@@ -2749,16 +2749,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which food chart entry is most helpful for the dietitian?",
         questionAr: "أي تدوين في جدول الطعام أكثر فائدة للأخصائي؟",
         options: [
-          "Ate well",
-          "Refused",
+          "Ate well without specifying day, meal, items or percentage consumed",
+          "Refused without specifying day, meal, items or percentage consumed",
           "Day, meal, items and percentage eaten",
-          "Fine"
+          "Fine morning tea and lunch with no items specified"
         ],
         optionsAr: [
-          "أكل جيداً",
-          "رفض",
+          "تناول طعامًا جيدًا دون تحديد اليوم أو الوجبة أو الأطعمة أو النسبة المئوية المستهلكة",
+          "تم الرفض دون تحديد اليوم أو الوجبة أو الأصناف أو النسبة المئوية المستهلكة",
           "اليوم، الوجبة، الأصناف والنسبة المئوية المتناولة",
-          "بخير"
+          "شاي صباحي لذيذ ووجبة غداء دون تحديد الأطباق"
         ],
         correctIndex: 2,
         explanation: "Specific, measurable details allow accurate calculation of intake.",
@@ -2861,15 +2861,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "حامل تعاني غثياناً صباحياً. أي نصيحة أنسب؟",
         options: [
           "Eat small dry snacks before getting up",
-          "Skip breakfast",
-          "Drink large amounts of coffee",
-          "Eat large fatty meals"
+          "Skip the morning meal entirely",
+          "Consume several cups of brewed coffee rapidly",
+          "Eat a large portion of greasy fried foods first thing in the morning"
         ],
         optionsAr: [
           "تناول وجبات خفيفة وجافة وصغيرة قبل النهوض من الفراش",
-          "تخطي وجبة الإفطار",
-          "شرب كميات كبيرة من القهوة",
-          "تناول وجبات كبيرة ودسمة"
+          "تخطي وجبة الصباح تمامًا",
+          "تناول عدة أكواب من القهوة المُخمَّرة بسرعة",
+          "تناول كمية كبيرة من الأطعمة المقلية الدهنية أول شيء في الصباح"
         ],
         correctIndex: 0,
         explanation: "Small dry snacks and frequent small meals often reduce nausea.",
@@ -2880,16 +2880,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The fish a pregnant woman should limit because of mercury is:",
         questionAr: "السمك الذي يجب أن تحد الحامل من تناوله بسبب الزئبق هو:",
         options: [
-          "Sardines",
+          "Sardines in oil",
           "Swordfish",
-          "Trout",
-          "Cod"
+          "Rainbow trout from freshwater lakes",
+          "Atlantic cod"
         ],
         optionsAr: [
-          "السردين",
+          "السردين بالزيت",
           "سمك السوردفيش (سيف البحر)",
-          "التراوت",
-          "القد"
+          "سمك السلمون المرقط الملون من بحيرات المياه العذبة",
+          "سمك القد الأطلسي"
         ],
         correctIndex: 1,
         explanation: "Large predatory fish such as swordfish and shark accumulate mercury.",
@@ -2900,16 +2900,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A pregnant woman is vegetarian and tired with pallor. The nurse expects to assess:",
         questionAr: "حامل نباتية متعبة وشاحبة. تتوقع الممرضة تقييم:",
         options: [
-          "Urine ketones",
-          "Serum amylase",
+          "Urine ketones to screen for dehydration",
+          "Serum amylase to evaluate for pancreatitis",
           "Haemoglobin and ferritin",
-          "Blood gas"
+          "Blood gas to assess respiratory compensation"
         ],
         optionsAr: [
-          "أجسام كيتونية في البول",
-          "الأميليز في الدم",
+          "الكيتونات في البول للكشف عن الجفاف",
+          "مستوى الأميليز في مصل الدم لتقييم التهاب البنكرياس",
           "الهيموجلوبين والفيريتين",
-          "غازات الدم"
+          "تحليل غازات الدم لتقييم التعويض التنفسي"
         ],
         correctIndex: 2,
         explanation: "Iron deficiency anaemia is common in pregnancy and in vegetarian diets.",
@@ -3000,15 +3000,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A vegan breastfeeding mother plans no supplements. Which risk should the nurse address?",
         questionAr: "أم نباتية مرضعة لا تنوي مكملات. أي خطر تعالجه الممرضة؟",
         options: [
-          "Excess vitamin C",
-          "Hypernatraemia",
-          "Iodine overload",
+          "Excessive vitamin C intake leading to osmotic diarrhoea",
+          "Hypernatraemia from inadequate fluid intake and dietary restriction",
+          "Iodine overload causing thyroid dysfunction and goitre",
           "Vitamin B12 deficiency in mother and infant"
         ],
         optionsAr: [
-          "زيادة فيتامين ج",
-          "فرط صوديوم الدم",
-          "فرط اليود",
+          "الإفراط في تناول فيتامين ج يؤدي إلى الإسهال التناضحي",
+          "فرط صوديوم الدم الناتج عن عدم كفاية تناول السوائل والقيود الغذائية",
+          "تسبب زيادة اليود في الجسم خللاً في وظائف الغدة الدرقية وتضخم الغدة الدرقية",
           "نقص فيتامين ب12 لدى الأم والرضيع"
         ],
         correctIndex: 3,
@@ -3071,15 +3071,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "How often should a newborn typically breastfeed?",
         questionAr: "كم مرة يرضع المولود عادة؟",
         options: [
-          "Once daily",
-          "Twice daily",
-          "Every 12 hours",
+          "Exactly once per day",
+          "Twice daily only and no more",
+          "Only once every twelve hours",
           "8 to 12 times in 24 hours"
         ],
         optionsAr: [
-          "مرة واحدة يومياً",
-          "مرتان يومياً",
-          "كل 12 ساعة",
+          "مرة واحدة بالضبط في اليوم",
+          "مرتين يوميًا فقط ولا أكثر",
+          "مرة واحدة فقط كل اثنتي عشرة ساعة",
           "8 إلى 12 مرة خلال 24 ساعة"
         ],
         correctIndex: 3,
@@ -3111,16 +3111,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A 5-day-old baby has two wet diapers a day and dark urine. The nurse should:",
         questionAr: "رضيع عمره 5 أيام لديه حفاضان مبللان يومياً وبول داكن. على الممرضة:",
         options: [
-          "Reassure the mother",
+          "Reassure the mother that this is within normal limits for the first week",
           "Assess feeding and weight and escalate",
-          "Give water",
-          "Wait a week"
+          "Give water by bottle after each feeding",
+          "Wait a week before reassessing hydration status"
         ],
         optionsAr: [
-          "طمأنة الأم",
+          "طمأن الأم بأن هذا الأمر يقع ضمن الحدود الطبيعية خلال الأسبوع الأول",
           "تقييم الرضاعة والوزن والتصعيد",
-          "إعطاء ماء",
-          "الانتظار لمدة أسبوع"
+          "أعطِ الطفل الماء من الزجاجة بعد كل رضعة",
+          "انتظر أسبوعًا قبل إعادة تقييم حالة الترطيب"
         ],
         correctIndex: 1,
         explanation: "These are signs of inadequate intake and dehydration, needing urgent assessment.",
@@ -3151,15 +3151,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A mother with mastitis asks whether to stop breastfeeding. The best advice is:",
         questionAr: "أم بالتهاب الثدي تسأل هل توقف الرضاعة. أفضل نصيحة:",
         options: [
-          "Stop immediately",
-          "Wean at once",
-          "Apply heat only and stop feeding",
+          "Stop immediately and switch to formula feeding completely regardless of infant age",
+          "Wean at once regardless of infant age or latch status completely",
+          "Use warm compresses and cease all feeding sessions completely",
           "Continue feeding or expressing, with analgesia and medical review"
         ],
         optionsAr: [
-          "التوقف فوراً",
-          "الفطام فوراً",
-          "تطبيق الحرارة فقط والتوقف عن الرضاعة",
+          "توقف فوراً وانتقل إلى الرضاعة الصناعية بشكل كامل بغض النظر عن عمر الرضيع",
+          "افطمه على الفور تمامًا بغض النظر عن عمر الرضيع أو حالة التمسك بالثدي",
+          "استخدمي الكمادات الدافئة وتوقفي عن الرضاعة تمامًا",
           "مواصلة الرضاعة أو الشفط، مع مسكنات للألم ومراجعة طبية"
         ],
         correctIndex: 3,
@@ -3172,15 +3172,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "ما أنسب غذاء تكميلي أول؟",
         options: [
           "Iron-rich pureed meat or fortified cereal",
-          "Salted crackers",
-          "Whole peanuts",
-          "Honey on toast"
+          "Salted crackers offered as a textured bite for a six-month-old infant",
+          "Whole peanuts presented as a choking-risk snack for a toddler",
+          "Honey spread on toast given to an infant under one year old"
         ],
         optionsAr: [
           "لحم مهروس غني بالحديد أو حبوب مدعمة",
-          "بسكويت مالح",
-          "فول سوداني كامل",
-          "عسل على الخبز المحمص"
+          "بسكويت مملح يُقدم كوجبة خفيفة ذات قوام مميز لطفل يبلغ من العمر ستة أشهر",
+          "الفول السوداني الكامل يُعتبر وجبة خفيفة تنطوي على خطر الاختناق بالنسبة للأطفال الصغار",
+          "العسل المدهون على الخبز المحمص المقدم لطفل رضيع يقل عمره عن سنة واحدة"
         ],
         correctIndex: 0,
         explanation: "Iron stores fall by six months, so iron-rich foods are prioritised.",
@@ -3211,16 +3211,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A mother of a 4-month-old asks to start solids because the baby wakes at night. The best response is:",
         questionAr: "أم لرضيع عمره 4 أشهر تريد بدء الأغذية لأنه يستيقظ ليلاً. أفضل رد:",
         options: [
-          "Start rice cereal in the bottle",
-          "Give honey",
+          "Add rice cereal to the bottle at each feeding regardless of age to prevent night wakings in a healthy four month old",
+          "Give honey to soothe the baby during night wakings even though the infant is under one year old in the home setting",
           "Explain that waking is normal and exclusive milk is advised until 6 months unless the provider says otherwise",
-          "Stop all milk"
+          "Discontinue all milk feeds immediately upon starting solids and replace them with pureed table foods for a four month old"
         ],
         optionsAr: [
-          "بدء حبوب الأرز في الرضاعة",
-          "إعطاء العسل",
+          "أضف حبوب الأرز إلى الزجاجة في كل وجبة، بغض النظر عن العمر، لمنع الاستيقاظ الليلي لدى الطفل السليم البالغ من العمر أربعة أشهر",
+          "أعطِ الطفل العسل لتهدئته عند استيقاظه ليلاً، حتى لو كان عمره أقل من سنة واحدة، في المنزل",
           "توضيح أن الاستيقاظ أمر طبيعي ويُصح بالحصرية في الرضاعة حتى عمر 6 أشهر ما لم يوصِ مقدم الخدمة بغير ذلك",
-          "إيقاف جميع أنواع الحليب"
+          "توقف عن إعطاء الحليب تمامًا فور البدء في تقديم الأطعمة الصلبة، واستبدلها بأطعمة المائدة المهروسة المخصصة للأطفال في عمر أربعة أشهر"
         ],
         correctIndex: 2,
         explanation: "Early solids do not reliably improve sleep and displace milk.",
@@ -3302,15 +3302,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "How much daily physical activity do school-age children need?",
         questionAr: "كم نشاطاً بدنياً يحتاج أطفال المدرسة يومياً؟",
         options: [
-          "10 minutes",
-          "20 minutes",
-          "None",
+          "10 minutes of activity a day",
+          "20 minutes of activity a day",
+          "No regular daily activity",
           "At least 60 minutes"
         ],
         optionsAr: [
-          "10 دقائق",
-          "20 دقيقة",
-          "لا توجد",
+          "10 دقائق من النشاط يوميًا",
+          "20 دقيقة من النشاط يوميًا",
+          "لا توجد أنشطة يومية منتظمة",
           "60 دقيقة على الأقل"
         ],
         correctIndex: 3,
@@ -3362,16 +3362,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A 3-year-old eats little at lunch but well at other meals. The best advice to the parent is:",
         questionAr: "طفل عمره 3 سنوات يأكل قليلاً في الغداء وجيداً في وجبات أخرى. أفضل نصيحة للأهل:",
         options: [
-          "Force him to finish",
-          "Give sweets as rewards",
+          "Force the child to finish all food on his plate at lunch",
+          "Give sweets or sugary treats as rewards for eating vegetables",
           "Appetite varies; offer healthy options without pressure",
-          "Stop snacks entirely"
+          "Stop all between-meal snacks entirely for the toddler"
         ],
         optionsAr: [
-          "أغلقه على الإنجاز",
-          "امنح الحلويات كمكافآت",
+          "إجبار الطفل على إنهاء كل الطعام الموجود في طبقه أثناء الغداء",
+          "قدم الحلوى أو الأطعمة التي تحتوي على السكر كمكافأة على تناول الخضروات",
           "الشهية تختلف؛ قدم خيارات صحية دون ضغط",
-          "أوقف الوجبات الخفيفة تماماً"
+          "توقف تمامًا عن إعطاء الطفل الصغير أي وجبات خفيفة بين الوجبات الرئيسية"
         ],
         correctIndex: 2,
         explanation: "Variable intake is normal; pressure creates negative associations with food.",
@@ -3442,16 +3442,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which statement about juice for a toddler is correct?",
         questionAr: "أي عبارة عن العصير للطفل الصغير صحيحة؟",
         options: [
-          "It should replace milk",
-          "It is unlimited",
+          "It should replace milk entirely in the toddler's daily diet",
+          "It is unlimited because it provides essential vitamins and hydration",
           "It should be limited because of sugar and dental risk",
-          "It prevents obesity"
+          "It prevents obesity when given in generous amounts between meals"
         ],
         optionsAr: [
-          "يجب أن يحل محل الحليب",
-          "هو غير محدود",
+          "ينبغي أن يحل محل الحليب تمامًا في النظام الغذائي اليومي للطفل الصغير",
+          "إنه غير محدود لأنه يوفر الفيتامينات الأساسية والترطيب",
           "يجب الحد منه بسبب السكر وخطر تسوس الأسنان",
-          "يمنع السمنة"
+          "يمنع السمنة عند تناوله بكميات وفيرة بين الوجبات"
         ],
         correctIndex: 2,
         explanation: "Juice adds free sugar and can displace nutritious foods. Excess juice consumption can displace milk intake, reducing calcium and protein.",
@@ -3462,15 +3462,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A school nurse notices a 12-year-old with BMI at the 97th percentile who is teased. Which plan is most appropriate?",
         questionAr: "ممرضة مدرسة تلاحظ طفلاً عمره 12 سنة مؤشره عند النسبة 97 ويتعرض للسخرية. أي خطة أنسب؟",
         options: [
-          "Post a diet chart on the child's desk",
-          "Ask the child to weigh daily publicly",
-          "Ignore it",
+          "Post a diet chart on the child's desk in full view of classmates without any privacy or family consent",
+          "Ask the child to weigh themselves daily in front of classmates without therapeutic purpose or educational benefit",
+          "Ignore the teasing and BMI result entirely without assessment of psychosocial factors or health implications",
           "Meet the family, set small shared goals, address bullying and refer if complications exist"
         ],
         optionsAr: [
-          "نشر مخطط نظام غذائي على مكتب الطفل",
-          "طلب وزن الطفل علناً بشكل يومي",
-          "تجاهل الأمر",
+          "ضع جدول النظام الغذائي على مكتب الطفل في مكان يراه زملاؤه بوضوح، دون أي مراعاة للخصوصية أو الحصول على موافقة الأسرة",
+          "اطلب من الطفل أن يزن نفسه يوميًا أمام زملائه في الفصل دون أي غرض علاجي أو فائدة تعليمية",
+          "تجاهل المضايقات ونتائج مؤشر كتلة الجسم (BMI) تمامًا دون تقييم العوامل النفسية والاجتماعية أو الآثار الصحية",
           "مقابلة العائلة، وضع أهداف مشتركة صغيرة، معالجة التنمر والتحويل في حال وجود مضاعفات"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "رياضي عمره 14 سنة يأكل قليلاً جداً ويتدرب يومياً وتتكرر كسور الإجهاد. أي قلق ترفعه الممرضة؟",
         options: [
           "Low energy availability affecting bone health",
-          "Excess calcium",
-          "Too much protein",
-          "Vitamin C overdose"
+          "Excess calcium interfering with iron absorption in adolescent females",
+          "Too much protein causing metabolic acidosis in the post-exercise recovery phase",
+          "Vitamin C overdose resulting in oxalate kidney stones in adolescents"
         ],
         optionsAr: [
           "انخفاض توفر الطاقة مما يؤثر على صحة العظام",
-          "فائض الكالسيوم",
-          "الكثير من البروتين",
-          "جرعة زائدة من فيتامين C"
+          "تأثير فائض الكالسيوم على امتصاص الحديد لدى المراهقات",
+          "الإفراط في تناول البروتين يتسبب في الحماض الأيضي في مرحلة التعافي بعد التمرين",
+          "جرعة زائدة من فيتامين ج تؤدي إلى تكوّن حصوات الكلى الأوكسالاتية لدى المراهقين"
         ],
         correctIndex: 0,
         explanation: "Insufficient energy intake relative to expenditure impairs bone density.",
@@ -3502,16 +3502,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A parent says, My toddler drinks 1 litre of milk daily and refuses food. Which problem is most likely?",
         questionAr: "يقول أحد الوالدين: طفلي يشرب لتراً من الحليب يومياً ويرفض الطعام. أي مشكلة الأرجح؟",
         options: [
-          "Vitamin C overload",
+          "Vitamin C toxicity from daily multivitamin supplements",
           "Iron deficiency from displacement of iron-rich foods",
-          "Excess vitamin A",
-          "Hyperkalaemia"
+          "Excess retinol storage in the hepatic parenchyma",
+          "Hyperkalaemia from excessive potassium chloride infusion"
         ],
         optionsAr: [
-          "فرط فيتامين C",
+          "تسمم فيتامين ج الناتج عن تناول مكملات الفيتامينات المتعددة يوميًا",
           "نقص الحديد بسبب إزاحة الأطعمة الغنية بالحديد",
-          "فائض فيتامين A",
-          "فرط بوتاسيوم الدم"
+          "تراكم الريتينول الزائد في حمة الكبد",
+          "فرط بوتاسيوم الدم الناتج عن التسريب المفرط لكلوريد البوتاسيوم"
         ],
         correctIndex: 1,
         explanation: "Excess milk reduces appetite for iron-rich foods and interferes with iron absorption.",
@@ -3533,15 +3533,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which change is common in older adults and affects fluid balance?",
         questionAr: "أي تغير شائع عند المسنين ويؤثر على توازن السوائل؟",
         options: [
-          "Increased thirst",
-          "Excess saliva",
-          "Faster digestion",
+          "Increased desire to drink fluids",
+          "Excess production of saliva",
+          "Faster digestion of meals",
           "Reduced thirst sensation"
         ],
         optionsAr: [
-          "زيادة العطش",
-          "فرط اللعاب",
-          "هضم أسرع",
+          "زيادة الرغبة في شرب السوائل",
+          "زيادة إفراز اللعاب",
+          "هضم أسرع للوجبات",
           "انخفاض الإحساس بالعطش"
         ],
         correctIndex: 3,
@@ -3613,15 +3613,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "An older adult has lost 6 kg in 3 months without trying. The first nursing action is:",
         questionAr: "مسن فقد 6 كغ في 3 أشهر دون قصد. الإجراء التمريضي الأول:",
         options: [
-          "Praise the weight loss",
-          "Reduce fluids",
-          "Wait for 6 months",
+          "Praise the weight loss as intentional to motivate the older adult patient in the rehabilitation ward",
+          "Decrease prescribed intravenous or oral fluid administration volumes immediately",
+          "Delay initiating any interdisciplinary nutritional consultation for exactly six calendar months",
           "Screen nutritional risk and report to the provider and dietitian"
         ],
         optionsAr: [
-          "الثناء على فقدان الوزن",
-          "تقليل السوائل",
-          "الانتظار لمدة 6 أشهر",
+          "الإشادة بفقدان الوزن باعتباره أمرًا مقصودًا لتحفيز المريض المسن في جناح إعادة التأهيل",
+          "يجب تقليل كميات السوائل الموصوفة عن طريق الوريد أو الفم على الفور",
+          "تأجيل بدء أي استشارة تغذوية متعددة التخصصات لمدة ستة أشهر تقويمية بالضبط",
           "فحص الخطر الغذائي والإبلاغ للطبيب واختصاصي التغذية"
         ],
         correctIndex: 3,
@@ -3653,16 +3653,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A resident with poorly fitting dentures eats only soft foods and loses weight. The best action is:",
         questionAr: "مقيم بأطقم أسنان غير مناسبة يأكل أطعمة لينة فقط ويفقد وزناً. أفضل إجراء:",
         options: [
-          "Reduce meals",
+          "Cut back on the number of meals offered each day",
           "Arrange a dental review and refit while adjusting texture",
-          "Remove protein",
-          "Wait"
+          "Remove high-protein items from the menu for the patient with diabetes insipidus on fluid restriction",
+          "Wait for the dentures to be lost before ordering new ones while the patient continues on a pureed diet"
         ],
         optionsAr: [
-          "تقليل الوجبات",
+          "تقليل عدد الوجبات المقدمة يوميًا",
           "ترتيب تقييم للأسنان وإعادة تركيبها مع تعديل قوام الطعام",
-          "إزالة البروتين",
-          "الانتظار"
+          "يجب إزالة الأطعمة الغنية بالبروتين من قائمة طعام المريض المصاب بالسكري الكاذب الخاضع لنظام تقييد السوائل",
+          "انتظر حتى يفقد المريض طقم الأسنان الاصطناعي قبل طلب طقم جديد، مع استمرار المريض في اتباع نظام غذائي قائم على الأطعمة المهروسة"
         ],
         correctIndex: 1,
         explanation: "Treating the cause plus a temporary texture change improves intake.",
@@ -3673,16 +3673,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which fluid intake is generally advised for an older adult without restrictions?",
         questionAr: "أي كمية سوائل تُنصح عموماً للمسن دون قيود؟",
         options: [
-          "200 mL per day",
-          "500 mL per day",
+          "Exactly 200 millilitres of fluid throughout the entire day",
+          "Only 500 millilitres of fluid intake per day",
           "About 1.5 to 2 litres per day",
-          "5 litres per day"
+          "Consume precisely 5 litres of fluid daily"
         ],
         optionsAr: [
-          "200 مل يومياً",
-          "500 مل يومياً",
+          "200 ملليلتر بالضبط من السوائل على مدار اليوم بأكمله",
+          "تناول 500 ملليلتر فقط من السوائل يوميًا",
           "حوالي 1.5 إلى 2 لتر يومياً",
-          "5 لترات يومياً"
+          "تناول 5 لترات بالضبط من السوائل يوميًا"
         ],
         correctIndex: 2,
         explanation: "Around 1.5 to 2 litres daily helps maintain hydration. Older adults need sufficient fluids to support kidney function and prevent dehydration.",
@@ -3714,15 +3714,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مسنة ضعيفة الشهية ومزاجها منخفض توقفت عن الأكل بعد وفاة زوجها. ما الخطة الأفضل؟",
         options: [
           "Screen for depression and malnutrition, offer company at meals and refer",
-          "Prescribe a diet only",
-          "Assume it is normal ageing",
-          "Discharge without follow-up"
+          "Order a restrictive clear liquid protocol only on the surgical ward after night surgery",
+          "Assume it is normal ageing and document without further assessment",
+          "Release the patient from care with no scheduled assessment or follow-up plan"
         ],
         optionsAr: [
           "فحص الاكتئاب سوء التغذية، وتقديم رفقة أثناء الوجبات والإحالة",
-          "وصف نظام غذائي فقط",
-          "اعتبار ذلك شيخوخة طبيعية",
-          "الخروج دون متابعة"
+          "لا يُسمح بتطبيق بروتوكول السوائل الشفافة المقيدة إلا في جناح الجراحة بعد إجراء العمليات الجراحية الليلية",
+          "افترض أنه مجرد شيخوخة طبيعية وقم بتوثيق الحالة دون إجراء تقييم إضافي",
+          "إخراج المريض من الرعاية دون تحديد موعد لتقييم حالته أو وضع خطة متابعة"
         ],
         correctIndex: 0,
         explanation: "Depression and isolation commonly reduce intake and need holistic assessment.",
@@ -3733,16 +3733,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "An older patient is prescribed a high-protein plan but has advanced kidney disease. The nurse should:",
         questionAr: "مسن وُصفت له خطة عالية البروتين لكنه لديه مرض كلوي متقدم. على الممرضة:",
         options: [
-          "Increase protein anyway",
+          "Double the prescribed protein grams per kilogram without further assessment",
           "Clarify with the provider and dietitian before increasing protein",
-          "Stop all fluids",
-          "Ignore the kidney disease"
+          "Stop all fluids completely in the intensive care unit",
+          "Ignore the kidney disease completely in the outpatient clinic"
         ],
         optionsAr: [
-          "زيادة البروتين على أي حال",
+          "مضاعفة كمية البروتين الموصوفة بالجرام لكل كيلوغرام دون إجراء تقييم إضافي",
           "الاستفسار من مقدم الرعاية واختصاصي التغذية قبل زيادة البروتين",
-          "إيقاف جميع السوائل",
-          "تجاهل مرض الكلى"
+          "إيقاف جميع السوائل تمامًا في وحدة العناية المركزة",
+          "تجاهل مرض الكلى تمامًا في العيادة الخارجية"
         ],
         correctIndex: 1,
         explanation: "Protein goals must be reconciled with kidney function by the team.",
@@ -3753,16 +3753,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which sign best suggests sarcopenia in an older adult?",
         questionAr: "أي علامة تشير أكثر إلى الساركوبينيا عند المسن؟",
         options: [
-          "Increased appetite",
-          "Warm skin",
+          "Increased desire to consume food at mealtimes",
+          "Warm and flushed skin to touch",
           "Weak grip and slow walking with muscle loss",
-          "Rapid weight gain"
+          "Rapid increase in body mass over a short period"
         ],
         optionsAr: [
-          "زيادة الشهية",
-          "دفء الجلد",
+          "زيادة الرغبة في تناول الطعام في أوقات الوجبات",
+          "بشرة دافئة ومحمرة عند لمسها",
           "ضعف القبضة وبطء المشي مع فقدان العضلات",
-          "زيادة سريعة في الوزن"
+          "زيادة سريعة في كتلة الجسم خلال فترة قصيرة"
         ],
         correctIndex: 2,
         explanation: "Reduced strength and gait speed with muscle loss are hallmark features.",
@@ -3804,16 +3804,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Within what time should enteral feeding ideally begin in ICU?",
         questionAr: "خلال أي وقت يفضل بدء التغذية المعوية في العناية؟",
         options: [
-          "7 days",
+          "Delayed by 7 days",
           "24 to 48 hours",
-          "14 days",
-          "30 days"
+          "Delayed by 14 days",
+          "Delayed by 30 days"
         ],
         optionsAr: [
-          "7 أيام",
+          "تأخر لمدة 7 أيام",
           "من 24 إلى 48 ساعة",
-          "14 يوماً",
-          "30 يوماً"
+          "تأخر لمدة 14 يومًا",
+          "تأخر لمدة 30 يومًا"
         ],
         correctIndex: 1,
         explanation: "Early enteral nutrition is advised within 24 to 48 hours if stable.",
@@ -3865,15 +3865,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "تتميز متلازمة إعادة التغذية بانخفاض في:",
         options: [
           "Phosphate, potassium and magnesium",
-          "Sodium only",
-          "Calcium only",
-          "Glucose only"
+          "Serum sodium elevation alone",
+          "Serum calcium reduction alone",
+          "Blood glucose concentration increase alone"
         ],
         optionsAr: [
           "الفوسفات، البوتاسيوم والمغنيسيوم",
-          "الصوديوم فقط",
-          "الكالسيوم فقط",
-          "الجلوكوز فقط"
+          "ارتفاع مستوى الصوديوم في مصل الدم وحده",
+          "انخفاض مستوى الكالسيوم في مصل الدم وحده",
+          "ارتفاع تركيز الجلوكوز في الدم وحده"
         ],
         correctIndex: 0,
         explanation: "Intracellular shifts with insulin deplete these electrolytes.",
@@ -3904,16 +3904,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A ventilated patient is overfed and shows rising carbon dioxide. This occurs because overfeeding:",
         questionAr: "مريض على جهاز تنفس تعرض لتغذية زائدة وارتفع ثاني أكسيد الكربون. ذلك لأن الإفراط:",
         options: [
-          "Lowers metabolism",
-          "Reduces appetite",
+          "Decrease the basal metabolic rate through decreased thyroid hormone activity",
+          "Suppress the patient's appetite via enhanced satiety signaling",
           "Increases carbon dioxide production from carbohydrate",
-          "Dilates the airways"
+          "Dilates the airways to improve oxygenation in the intubated patient"
         ],
         optionsAr: [
-          "يخفض الأيض",
-          "يقلل الشهية",
+          "تقليل معدل الأيض الأساسي من خلال انخفاض نشاط هرمون الغدة الدرقية",
+          "تثبيط شهية المريض من خلال تعزيز إشارات الشعور بالشبع",
           "يزيد من إنتاج ثاني أكسيد الكربون الناتج عن الكربوهيدرات",
-          "يوسّع مجرى الهواء"
+          "يوسع المسالك الهوائية لتحسين الأوكسجين لدى المريض الذي تم إدخال أنبوب التنفس إليه"
         ],
         correctIndex: 2,
         explanation: "Excess carbohydrate raises the respiratory quotient and CO2. Overfeeding increases metabolic CO2 production, straining ventilation.",
@@ -3964,16 +3964,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on gastric feeding has vomiting and high residuals. What is the best next step?",
         questionAr: "مريض على تغذية معدية يتقيأ وبقايا عالية. أفضل خطوة؟",
         options: [
-          "Increase the rate",
+          "Increase the infusion rate of the gastric feeding solution immediately despite the vomiting episode",
           "Report; consider prokinetics or post-pyloric feeding and check position",
-          "Flush with more feed",
-          "Remove head elevation"
+          "Instill a larger volume of feeding solution directly into the stomach through the nasogastric tube",
+          "Remove the semi-recumbent head positioning during gastric feeding to facilitate drainage"
         ],
         optionsAr: [
-          "زيادة المعدل",
+          "قم بزيادة معدل ضخ محلول التغذية المعوية على الفور، على الرغم من نوبة التقيؤ",
           "الإبلاغ؛ التفكير في الأدوية المحفزة للحركة أو التغذية بعد البواب وفحص الوضع",
-          "الغسل بمزيد من التغذية",
-          "إزالة رفع الرأس"
+          "قم بضخ كمية أكبر من محلول التغذية مباشرةً إلى المعدة عبر الأنبوب الأنفي-المعدي",
+          "تجنب وضع الرأس شبه المستلقٍ أثناء التغذية المعوية لتسهيل التصريف"
         ],
         correctIndex: 1,
         explanation: "Intolerance needs medical review and strategies to reduce aspiration risk.",
@@ -3984,16 +3984,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "After refeeding starts, which finding requires urgent reporting?",
         questionAr: "بعد بدء إعادة التغذية أي موجودة تحتاج إبلاغاً عاجلاً؟",
         options: [
-          "Mild hunger",
-          "Stable weight",
+          "Report the onset of mild muscle cramps during the infusion",
+          "Report a stable body weight measured at the same time each shift",
           "Irregular heartbeat and weakness",
           "Normal temperature"
         ],
         optionsAr: [
-          "جوع خفيف",
-          "وزن مستقر",
+          "أبلغ عن ظهور تقلصات عضلية خفيفة أثناء التسريب",
+          "الإبلاغ عن وزن ثابت يتم قياسه في نفس الوقت من كل نوبة عمل",
           "عدم انتظام ضربات القلب والضعف",
-          "درجة حرارة طبيعية"
+          "درجة الحرارة العادية"
         ],
         correctIndex: 2,
         explanation: "Arrhythmia and weakness may signal severe hypophosphataemia or hypokalaemia.",
@@ -4115,16 +4115,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on insulin wants to fast. The nurse should first:",
         questionAr: "مريض على الإنسولين يريد الصيام. على الممرضة أولاً:",
         options: [
-          "Tell him not to fast",
+          "Inform the patient that fasting is strictly prohibited and must proceed with the scheduled insulin dose",
           "Discuss with the provider to plan doses, glucose checks and safety",
-          "Give insulin as usual and say nothing",
-          "Stop insulin"
+          "Give the standard insulin dose and tell the patient to check their own blood sugar levels alone",
+          "Discontinue the insulin infusion entirely and notify the charge nurse"
         ],
         optionsAr: [
-          "أخبره ألا يصوم",
+          "أبلغ المريض بأن الصيام ممنوع منعاً باتاً، ويجب عليه تناول جرعة الأنسولين المقررة",
           "ناقش مع مقدم الرعاية الصحية لتخطيط الجرعات، واختبارات الجلوكوز، والسلامة",
-          "أعطِ الإنسولين كالمعتاد ولا تقل شيئاً",
-          "أوقِف الإنسولين"
+          "أعطِ المريض جرعة الأنسولين المعتادة واطلب منه أن يقوم بنفسه بفحص مستويات السكر في الدم",
+          "أوقف ضخ الأنسولين تمامًا وأبلغ الممرضة المسؤولة"
         ],
         correctIndex: 1,
         explanation: "Team planning keeps both the person's beliefs and safety respected.",
@@ -4135,16 +4135,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A Hindu vegetarian patient is served beef stew. The best response is:",
         questionAr: "مريض هندوسي نباتي قُدم له يخني لحم بقر. أفضل استجابة:",
         options: [
-          "Ask him to eat the vegetables",
-          "Say it is fine",
+          "Assist him to consume the vegetable side dishes only",
+          "Say it is fine and allow the patient to continue eating the current tray",
           "Apologise, replace the meal and update the diet record",
-          "Ignore it"
+          "Ignore the situation and proceed with routine meal service"
         ],
         optionsAr: [
-          "اطلب منه تناول الخضروات",
-          "قل إنه أمر جيد",
+          "ساعده على تناول الأطباق الجانبية النباتية فقط",
+          "قل له إن الأمر على ما يرام واسمح للمريض بمواصلة تناول الطعام الموجود في الصينية الحالية",
           "اعتذر، استبدل الوجبة، وحدّث سجل النظام الغذائي",
-          "تجاهل الأمر"
+          "تجاهل الموقف واستمر في تقديم الوجبات كالمعتاد"
         ],
         correctIndex: 2,
         explanation: "Respecting beliefs and correcting the record prevents repeat errors.",
@@ -4155,15 +4155,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient refuses gelatin-containing capsules for religious reasons. The nurse should:",
         questionAr: "مريض يرفض كبسولات جيلاتين لأسباب دينية. على الممرضة:",
         options: [
-          "Insist on the capsule",
-          "Skip the medicine silently",
-          "Open and hide it in food",
+          "Demand the patient swallow the prescribed capsule against their stated beliefs",
+          "Fail to record the medication refusal in any clinical documentation system",
+          "Open the capsule and mix its contents secretly into a patient's meal without informing them",
           "Ask the pharmacist about an alternative formulation"
         ],
         optionsAr: [
-          "أصر على تناول الكبسولة",
-          "تخطي الدواء بصمت",
-          "افتح الكبسولة وأخفها في الطعام",
+          "اطلب من المريض أن يبتلع الكبسولة الموصوفة له رغم معتقداته المعلنة",
+          "عدم تسجيل رفض تناول الدواء في أي نظام من أنظمة التوثيق السريري",
+          "افتح الكبسولة واخلط محتواها سراً في وجبة المريض دون إخباره بذلك",
           "اسأل الصيدلي عن تركيبة بديلة"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أسرة أحضرت طعاماً منزلياً لمريض على حمية كلوية. أفضل نهج:",
         options: [
           "Review with the dietitian and adapt recipes together",
-          "Refuse the food",
-          "Allow anything",
-          "Discard it silently"
+          "Refuse to accept the home-cooked meal from the family",
+          "Allow the patient to eat any food they have brought without restriction",
+          "Discard the food items quietly without informing the team"
         ],
         optionsAr: [
           "راجعه مع أخصائي التغذية وقم بتكييف الوصفات معاً",
-          "ارفض الطعام",
-          "اسمَح بأي شيء",
-          "تخلص منه بصمت"
+          "رفض قبول الوجبة المنزلية التي أعدتها العائلة",
+          "اسمح للمريض بتناول أي طعام أحضره معه دون أي قيود",
+          "تخلص من المواد الغذائية بهدوء دون إخبار الفريق"
         ],
         correctIndex: 0,
         explanation: "Collaborative adaptation respects culture and keeps diet limits.",
@@ -4215,16 +4215,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which open question best elicits cultural food needs?",
         questionAr: "أي سؤال مفتوح يستخرج الاحتياجات الغذائية الثقافية بأفضل شكل؟",
         options: [
-          "Do you have a special diet?",
-          "You are Muslim, right?",
+          "Do you follow a specific eating plan due to health reasons?",
+          "You are Muslim, correct, and follow Halal guidelines during hospital meals?",
           "Which foods are important to you, and are there any you avoid?",
-          "Is food a problem?"
+          "Is getting enough food a daily problem for you in this long-term care setting?"
         ],
         optionsAr: [
-          "هل تتبع نظاماً غذائياً خاصاً؟",
-          "أنت مسلم، أليس كذلك؟",
+          "هل تتبع نظامًا غذائيًّا معينًا لأسباب صحية؟",
+          "أنت مسلم، صحيح، وتلتزم بقواعد الحلال في وجبات المستشفى؟",
           "ما هي الأطعمة المهمة بالنسبة لك، وهل توجد أطعمة تتجنبها؟",
-          "هل يمثل الطعام مشكلة؟"
+          "هل يمثل الحصول على ما يكفي من الطعام مشكلة يومية بالنسبة لك في هذا المرفق للرعاية طويلة الأمد؟"
         ],
         correctIndex: 2,
         explanation: "Open questions invite the patient's own words without assumptions.",
@@ -4235,15 +4235,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient who is fasting has a glucose of 50 mg/dL and symptoms. The priority action is:",
         questionAr: "مريض صائم سكره 50 ملغ/دل مع أعراض. الأولوية:",
         options: [
-          "Encourage him to continue fasting",
-          "Wait until sunset",
-          "Give nothing",
+          "Urge the patient to continue abstaining from food for spiritual reasons despite acute symptoms",
+          "Delay oral intake until the designated prayer schedule concludes and religious obligations are met",
+          "Give nothing by mouth until the fasting period is complete for liturgical reasons",
           "Treat the hypoglycaemia and advise that breaking the fast is permitted for health"
         ],
         optionsAr: [
-          "شجعه على مواصلة الصيام",
-          "انتظر حتى غروب الشمس",
-          "لا تعطِ شيئاً",
+          "حث المريض على الاستمرار في الامتناع عن الطعام لأسباب روحية على الرغم من الأعراض الحادة",
+          "تأجيل تناول الطعام عن طريق الفم حتى انتهاء أوقات الصلاة المحددة والوفاء بالواجبات الدينية",
+          "لا تُعطَ أي شيء عن طريق الفم حتى انتهاء فترة الصوم لأسباب طقسية",
           "عالج نقص السكر في الدم وانصح بأن الإفطار مسموح للحفاظ على الصحة"
         ],
         correctIndex: 3,
@@ -4256,15 +4256,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي تدوين في خطة الرعاية يعكس رعاية غذائية آمنة ثقافياً؟",
         options: [
           "Halal diet, no pork gelatin, family to bring evening meal, dietitian informed",
-          "Standard diet",
-          "Patient picky",
-          "Diet per ward routine"
+          "Standard diet ordered routinely without specific cultural considerations documented",
+          "Patient characterised as a picky eater documented casually in the nursing notes without further assessment",
+          "Diet followed ward routine only with no family input recorded on the shift"
         ],
         optionsAr: [
           "نظام غذائي حلال، بدون جيلاتين الخنزير، العائلة ستحضر وجبة المساء، وتم إبلاغ أخصائي التغذية",
-          "نظام غذائي قياسي",
-          "المريض صعب الإرضاء في طعامه",
-          "النظام الغذائي حسب روتين القسم"
+          "نظام غذائي قياسي يُوصى به بشكل روتيني دون توثيق أي اعتبارات ثقافية محددة",
+          "تم توثيق أن المريض يُعتبر من الأشخاص الانتقائيين في الطعام بشكل عابر في ملاحظات التمريض دون إجراء تقييم إضافي",
+          "التزم فريق التغذية بروتين العمل المعتاد في الجناح فقط، ولم يتم تسجيل أي تدخل من جانب الأسرة خلال تلك النوبة"
         ],
         correctIndex: 0,
         explanation: "Specific documented preferences enable consistent care. Documenting preferences ensures continuity across shifts and teams.",
@@ -4306,15 +4306,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which sign suggests dysphagia?",
         questionAr: "أي علامة توحي بعسر البلع؟",
         options: [
-          "Hunger",
-          "Cold hands",
-          "Itchy skin",
+          "Hunger before meals",
+          "Cold hands at rest",
+          "Itchy skin after meals",
           "Coughing during meals"
         ],
         optionsAr: [
-          "الجوع",
-          "برودة اليدين",
-          "حكة الجلد",
+          "الشعور بالجوع قبل الوجبات",
+          "برودة اليدين في حالة الراحة",
+          "حكة في الجلد بعد الوجبات",
           "السعال أثناء الوجبات"
         ],
         correctIndex: 3,
@@ -4327,15 +4327,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "بعد السكتة يجب إبقاء المريض صائماً حتى:",
         options: [
           "A swallowing screen is passed",
-          "The next morning",
-          "Visitors arrive",
-          "He asks"
+          "The next morning after initial stabilization",
+          "The time of visiting hours",
+          "He asks for water spontaneously"
         ],
         optionsAr: [
           "اجتياز تقييم البلع",
-          "الصباح التالي",
-          "وصول الزوار",
-          "أن يطلب هو ذلك"
+          "في صباح اليوم التالي بعد تحقيق الاستقرار الأولي",
+          "أوقات الزيارة",
+          "يطلب الماء من تلقاء نفسه"
         ],
         correctIndex: 0,
         explanation: "Oral intake before screening risks aspiration. A swallow screen identifies unsafe swallowing before food or drink can be aspirated into the lungs.",
@@ -4346,16 +4346,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Mouth care in dysphagia is important to:",
         questionAr: "العناية بالفم في عسر البلع مهمة من أجل:",
         options: [
-          "Increase appetite",
+          "Increase the patient's desire to eat three meals each day",
           "Reduce bacteria that cause aspiration pneumonia",
-          "Lower blood pressure",
-          "Warm the food"
+          "Lower the patient's blood pressure readings",
+          "Warm the food to room temperature before serving cold"
         ],
         optionsAr: [
-          "زيادة الشهية",
+          "زيادة رغبة المريض في تناول ثلاث وجبات يوميًا",
           "تقليل البكتيريا المسببة لالتهاب الرئوي الاستنشاقي",
-          "خفض ضغط الدم",
-          "تدفئة الطعام"
+          "خفض قراءات ضغط الدم لدى المريض",
+          "قم بتسخين الطعام حتى يصل إلى درجة حرارة الغرفة قبل تقديمه باردًا"
         ],
         correctIndex: 1,
         explanation: "Fewer oral bacteria means less harmful aspirate. Cleaning the mouth lowers the bacterial load, so any material aspirated is less likely to cause pneumonia.",
@@ -4386,15 +4386,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has a wet gurgly voice after sips of water. The nurse should:",
         questionAr: "مريض لديه صوت رطب غرغري بعد رشفات ماء. على الممرضة:",
         options: [
-          "Give more water",
-          "Give a thicker drink to test",
-          "Continue feeding",
+          "Provide additional water immediately after the first sip",
+          "Offer a nectar-thickened beverage to assess tolerance",
+          "Proceed with the full feeding schedule as ordered without further swallowing assessment",
           "Stop oral intake and refer for swallowing assessment"
         ],
         optionsAr: [
-          "أعطِ المزيد من الماء",
-          "أعطِ مشروباً أكثر سمكاً للاختبار",
-          "استمر في الإطعام",
+          "قدم المزيد من الماء فورًا بعد الرشفة الأولى",
+          "قدم مشروبًا مكثفًا بالرحيق لتقييم درجة التحمل",
+          "استمر في اتباع جدول التغذية الكامل وفقًا للتعليمات دون إجراء تقييم إضافي للبلع",
           "أوقف تناول الأطعمة عن طريق الفم وأحله لتقييم البلع"
         ],
         correctIndex: 3,
@@ -4426,16 +4426,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A speech therapist recommends thickened fluids. The nurse should:",
         questionAr: "أخصائي النطق أوصى بسوائل مكثفة. على الممرضة:",
         options: [
-          "Choose any thickness",
+          "Choose any thickness that looks about right when preparing drinks at the bedside",
           "Use the prescribed IDDSI level consistently for all fluids",
-          "Use thin water for medicines",
-          "Stop the recommendation"
+          "Use a thin consistency for all oral medications",
+          "Discontinue the speech therapy recommendation for nutritional intake"
         ],
         optionsAr: [
-          "اختر أي سُمك",
+          "اختر أي سماكة تبدو مناسبة عند إعداد المشروبات بجانب السرير",
           "استخدم مستوى IDDSI الموصوف باستمرار لجميع السوائل",
-          "استخدم ماءً خفيفاً للأدوية",
-          "أوقِف التوصية"
+          "استخدم قوامًا رقيقًا لجميع الأدوية التي تُؤخذ عن طريق الفم",
+          "إلغاء توصية العلاج النطقي المتعلقة بالتغذية"
         ],
         correctIndex: 1,
         explanation: "Consistent texture matching the prescription is essential for safety.",
@@ -4466,15 +4466,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A conscious adult is choking, silent and cannot cough. The correct first action is:",
         questionAr: "بالغ واعٍ يختنق وصامت ولا يستطيع السعال. الإجراء الأول الصحيح:",
         options: [
-          "Give water",
-          "Wait",
-          "Do a finger sweep",
+          "Administer a small sip of bottled water while seated upright",
+          "Wait until the patient becomes unconscious before initiating any intervention",
+          "Insert a gloved finger into the oropharynx to remove visible debris",
           "Call for help and give back blows then abdominal thrusts"
         ],
         optionsAr: [
-          "أعطِ الماء",
-          "انتظر",
-          "قم بإجراء الكسح بالإصبع",
+          "أعطِ الطفل رشفة صغيرة من الماء المعبأ في زجاجة وهو جالس في وضع مستقيم",
+          "انتظر حتى يفقد المريض وعيه قبل الشروع في أي تدخل",
+          "أدخل إصبعًا مرتديًا قفازًا في البلعوم الفموي لإزالة الأوساخ المرئية",
           "اطلب المساعدة ونفذ ضربات الظهر ثم الضغطات البطنية"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض خرف يخزن الطعام في خديه ويسعل بعد الوجبات. أي خطة أنسب؟",
         options: [
           "Refer to speech therapy, check the mouth after meals and supervise with adapted textures",
-          "Increase portion size",
-          "Rush meals",
-          "Leave food on the tray"
+          "Increase the size of food portions to encourage faster swallowing",
+          "Rush the patient through each meal to reduce oral fatigue and prevent food pocketing in cheeks",
+          "Leave food on the bedside tray between bites unmonitored and allow the patient with dementia to self-feed without supervision"
         ],
         optionsAr: [
           "أحله إلى علاج التخاطب، افحص الفم بعد الوجبات، وأشرف عليه مع أطعمة ذات قوام مكيّف",
-          "زيادة حجم الوجبة",
-          "استعجال الوجبات",
-          "اترك الطعام على الصينية"
+          "زيادة حجم حصص الطعام لتشجيع البلع بشكل أسرع",
+          "حث المريض على تناول كل وجبة بسرعة لتقليل إجهاد الفم ومنع تراكم الطعام في الخدين",
+          "اترك الطعام على صينية السرير بين كل لقمة وأخرى دون مراقبة، واسمح للمريض المصاب بالخرف بتناول الطعام بنفسه دون إشراف"
         ],
         correctIndex: 0,
         explanation: "Pocketing and post-meal cough need assessment and supervised, adapted feeding.",
@@ -4506,16 +4506,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which documentation is most complete after a suspected aspiration event?",
         questionAr: "أي توثيق أكمل بعد اشتباه حادثة استنشاق؟",
         options: [
-          "Patient choked",
+          "Patient choked on a turkey and cheese sandwich during midday lunch in the cafeteria and required suctioning at the bedside",
           "Time, food type, signs, vital signs, action taken, notification and diet level",
-          "Coughed once",
-          "Fine afterwards"
+          "Coughed once after receiving the bedside water swallow test in the ward setting",
+          "Appeared stable and comfortable without any further observation required after the meal concluded"
         ],
         optionsAr: [
-          "اختنق المريض",
+          "اختنق المريض بشطيرة ديك رومي وجبن أثناء تناول غداء الظهيرة في الكافيتريا، وتطلب الأمر إجراء عملية شفط بجانب سريره",
           "الوقت، نوع الطعام، العلامات، العلامات الحيوية، الإجراء المتخذ، الإبلاغ، ومستوى النظام الغذائي",
-          "سعل مرة واحدة",
-          "بخير بعد ذلك"
+          "سعلت مرة واحدة بعد إجراء اختبار ابتلاع الماء بجانب السرير في الجناح",
+          "بدا مستقرًا ومرتاحًا دون الحاجة إلى مزيد من المراقبة بعد انتهاء الوجبة"
         ],
         correctIndex: 1,
         explanation: "Complete, specific documentation supports follow-up and prevention.",
@@ -4537,15 +4537,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Enteral nutrition is indicated when:",
         questionAr: "تُستطب التغذية المعوية عندما:",
         options: [
-          "The bowel is obstructed",
-          "The patient has ileus",
-          "There is gut ischaemia",
+          "The bowel is completely obstructed and empty",
+          "The patient has a paralytic ileus with no gas passed",
+          "There is gut ischaemia with abdominal pain and bleeding",
           "The gut works but oral intake is inadequate"
         ],
         optionsAr: [
-          "الأمعاء مسدودة",
-          "المريض يعاني من علوص شللي (Ileus)",
-          "وجود نقص إروائي في الأمعاء (Ischaemia)",
+          "الأمعاء مسدودة تمامًا وخالية",
+          "يعاني المريض من انسداد معوي شللي دون خروج غازات",
+          "هناك نقص تروية في الأمعاء مصحوبًا بألم في البطن ونزيف",
           "الجهاز الهضمي يعمل ولكن المدخول الفموي غير كافٍ"
         ],
         correctIndex: 3,
@@ -4597,16 +4597,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Why use enteral-specific syringes?",
         questionAr: "لماذا تُستخدم محاقن خاصة بالتغذية المعوية؟",
         options: [
-          "To make feeding faster",
-          "To heat the feed",
+          "To make continuous nasogastric feeding administration faster in unconscious patients",
+          "To heat the enteral formula to body temperature before syringe feeding",
           "To prevent wrong-route connections to IV lines",
-          "To reduce costs"
+          "To reduce overall medication administration costs in ward budgets"
         ],
         optionsAr: [
-          "لجعل التغذية أسرع",
-          "لتسخين الغذاء",
+          "لتسريع عملية التغذية الأنفية-المعدية المستمرة لدى المرضى الفاقدين للوعي",
+          "لتسخين تركيبة التغذية المعوية إلى درجة حرارة الجسم قبل إعطائها بواسطة المحقنة",
           "لمنع التوصيلات الخاطئة بالأوردة (IV lines)",
-          "لتقليل التكاليف"
+          "لتخفيض التكاليف الإجمالية لتوزيع الأدوية في ميزانيات الأقسام"
         ],
         correctIndex: 2,
         explanation: "Dedicated connectors prevent fatal tubing misconnections. Enteral connectors are designed not to fit intravenous ports, so feed cannot be connected to a vein by mistake.",
@@ -4638,15 +4638,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي تركيبة أنسب لمريض سكري يحتاج تغذية أنبوبية؟",
         options: [
           "A diabetes-specific, higher-fibre formula",
-          "A high-sugar formula",
-          "Water only",
-          "Clear juice"
+          "A formula with dextrose for rapid energy and quick absorption",
+          "Water only, with no nutritional supplementation",
+          "Clear juice, filtered and diluted with water"
         ],
         optionsAr: [
           "تركيبة خاصة بمرضى السكري تحتوي على نسبة ألياف أعلى",
-          "تركيبة غنية بالسكر",
-          "ماء فقط",
-          "عصير صافٍ"
+          "تركيبة تحتوي على الدكستروز لتوفير طاقة سريعة وامتصاص سريع",
+          "الماء فقط، دون أي مكملات غذائية",
+          "عصير صافٍ، مُصفى ومخفف بالماء"
         ],
         correctIndex: 0,
         explanation: "Specialised formulas may moderate glucose responses. Higher fibre slows carbohydrate absorption, stabilising blood glucose levels.",
@@ -4737,16 +4737,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient receives only 60% of target energy because feeds are repeatedly paused. The best action is:",
         questionAr: "مريض يتلقى 60% فقط من هدف الطاقة بسبب إيقاف التغذية المتكرر. أفضل إجراء:",
         options: [
-          "Ignore it",
+          "Ignore the incomplete nutritional intake and continue the current tube feed schedule without interruption",
           "Review the reasons, report and involve the dietitian to adjust the plan",
-          "Double the rate",
-          "Stop feeding"
+          "Double the rate of the continuous enteral feed infusion to attempt to meet the full target energy requirement",
+          "Stop the enteral tube feeding completely until the patient's clinical condition stabilises completely"
         ],
         optionsAr: [
-          "تجاهل الأمر",
+          "تجاهل النقص في المدخول الغذائي واستمر في اتباع الجدول الزمني الحالي للتغذية الأنبوبية دون انقطاع",
           "مراجعة الأسباب، والإبلاغ، وإشراك اختصاصي التغذية لتعديل الخطة",
-          "مضاعفة معدل التدفق",
-          "إيقاف التغذية"
+          "مضاعفة معدل التسريب المستمر للتغذية المعوية في محاولة لتلبية الاحتياجات الطاقية المستهدفة بالكامل",
+          "أوقف التغذية عبر الأنبوب المعوي تمامًا حتى تستقر الحالة السريرية للمريض تمامًا"
         ],
         correctIndex: 1,
         explanation: "Under-delivery needs causes addressed and a revised plan. Inadequate energy intake risks malnutrition, requiring dietitian intervention.",
@@ -4757,16 +4757,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A nurse is about to connect an enteral feed to a line labelled IV. The priority is to:",
         questionAr: "ممرضة توشك على وصل تغذية معوية بخط مكتوب عليه وريدي. الأولوية:",
         options: [
-          "Connect and monitor",
-          "Ask a colleague later",
+          "Connect and monitor the gastric residual volume hourly",
+          "Ask a senior colleague about the line setup during the next shift",
           "Stop and trace the line from the patient to the source",
-          "Use a luer adaptor"
+          "Use a luer adaptor to secure the tubing connection"
         ],
         optionsAr: [
-          "التوصيل والمراقبة",
-          "سؤال الزميل لاحقًا",
+          "قم بتوصيل جهاز قياس الحجم المتبقي في المعدة ومراقبته كل ساعة",
+          "اسأل أحد الزملاء الأكبر سنًا عن ترتيب الخطوط خلال النوبة القادمة",
           "التوقف وتتبع الخط من المريض إلى المصدر",
-          "استخدام محول لور (Luer adaptor)"
+          "استخدم محول لوير لتثبيت وصلة الأنبوب"
         ],
         correctIndex: 2,
         explanation: "Tracing lines prevents fatal wrong-route administration. Tracing the line from patient to source confirms which line is enteral, because a feed into a vein can be fatal.",
@@ -4789,15 +4789,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "كيف يُقاس الأنبوب الأنفي المعدي قبل الإدخال؟",
         options: [
           "Nose to earlobe to xiphisternum",
-          "Mouth to navel",
-          "Ear to ear",
-          "Nose to umbilicus only"
+          "Measure from mouth to navel",
+          "Measure from ear to ear across the head with a tape measure",
+          "Measure from nose to the belly button only"
         ],
         optionsAr: [
           "من الأنف إلى شحمة الأذن إلى النتوء الرهابي",
-          "من الفم إلى السرة",
-          "من الأذن إلى الأذن",
-          "من الأنف إلى السرة فقط"
+          "قيس المسافة من الفم إلى السرة",
+          "قم بقياس الرأس من الأذن إلى الأذن باستخدام شريط قياس",
+          "يُقاس من الأنف إلى السرة فقط"
         ],
         correctIndex: 0,
         explanation: "NEX measurement estimates the length to reach the stomach. NEX estimates the insertion length, but position still needs confirmation by aspirate pH or imaging before feeding.",
@@ -4828,16 +4828,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A gastric aspirate pH suitable for feeding is:",
         questionAr: "pH الشفط المعدي المناسب للتغذية هو:",
         options: [
-          "7.0",
-          "8.5",
+          "7.0 or above",
+          "8.5 or above for post-pyloric",
           "5.5 or below",
-          "10"
+          "10 or above for small bowel"
         ],
         optionsAr: [
-          "7.0",
-          "8.5",
+          "7.0 أو أعلى",
+          "8.5 أو أعلى بالنسبة لحالات ما بعد البواب",
           "5.5 أو أقل",
-          "10"
+          "10 أو أكثر بالنسبة للأمعاء الدقيقة"
         ],
         correctIndex: 2,
         explanation: "Gastric fluid is acidic; a pH of 5.5 or below suggests gastric position.",
@@ -4869,15 +4869,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض سعل وضاق نفسه أثناء إدخال الأنبوب. على الممرضة:",
         options: [
           "Stop, withdraw the tube and assess the airway",
-          "Continue advancing",
-          "Push faster",
-          "Instil water"
+          "Continuing advancement of the tube while the patient coughs actively",
+          "Pushing the tube faster despite visible patient struggle and desaturation",
+          "Instilling sterile water into the tracheostomy tube during cuff inflation"
         ],
         optionsAr: [
           "التوقف، وسحب الأنبوب، وتقييم مجرى الهواء",
-          "الاستمرار في التقديم للأمام",
-          "الدفع بشكل أسرع",
-          "حقن الماء"
+          "مواصلة دفع الأنبوب إلى الأمام أثناء سعال المريض بقوة",
+          "مواصلة دفع الأنبوب بسرعة أكبر رغم ما كان يظهر من صعوبة لدى المريض وانخفاض نسبة الأكسجين في الدم",
+          "حقن الماء المعقم في أنبوب القصبة الهوائية أثناء نفخ الكفة"
         ],
         correctIndex: 0,
         explanation: "Respiratory distress suggests the tube may be in the airway. Coughing and breathlessness suggest the tube has entered the airway, so it is withdrawn and breathing assessed.",
@@ -4888,16 +4888,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "No aspirate can be obtained from the tube. The appropriate action is to:",
         questionAr: "لا يمكن سحب أي سائل من الأنبوب. الإجراء المناسب:",
         options: [
-          "Start feeding anyway",
+          "Start the enteral feeding protocol despite the lack of aspirate in the clinical setting",
           "Follow the policy, for example reposition and retest or request an X-ray",
-          "Flush with air to check",
-          "Remove the pH paper"
+          "Flush the tube with a small volume of air to check for patency before reporting",
+          "Remove the pH indicator paper and document the result in the patient's chart"
         ],
         optionsAr: [
-          "بدء التغذية على أي حال",
+          "ابدأ بروتوكول التغذية المعوية على الرغم من عدم وجود سائل تم سحبه في السياق السريري",
           "اتباع السياسة، على سبيل المثال إعادة التمركز وإعادة الاختبار أو طلب أشعة سينية",
-          "الغسل بالهواء للتحقق",
-          "إزالة ورقة قياس الحموضة"
+          "قم بشطف الأنبوب بكمية صغيرة من الهواء للتأكد من سلامة الممر قبل تقديم التقرير",
+          "أزل ورقة مؤشر درجة الحموضة (pH) وسجل النتيجة في ملف المريض"
         ],
         correctIndex: 1,
         explanation: "Feeding must not begin until position is confirmed. No aspirate means position is unconfirmed, so nothing is fed until pH testing or imaging confirms placement.",
@@ -4928,15 +4928,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The nurse finds the external length mark has moved 5 cm out. What is the first action?",
         questionAr: "وجدت الممرضة أن علامة الطول الخارجية تحركت 5 سم للخارج. ما الإجراء الأول؟",
         options: [
-          "Use the tube anyway",
-          "Push it in",
-          "Continue medicine",
+          "Do not feed and recheck tube position",
+          "Push the tube further into the gastric fundus",
+          "Irrigate tube before continuing feeds",
           "Stop feeding and recheck placement"
         ],
         optionsAr: [
-          "استخدام الأنبوب على أي حال",
-          "دفعه إلى الداخل",
-          "متابعة الدواء",
+          "لا تقم بإطعام المريض، ثم أعد التحقق من موضع الأنبوب",
+          "ادفع الأنبوب إلى عمق أكبر داخل قاع المعدة",
+          "قم بشطف الأنبوب قبل مواصلة التغذية",
           "إيقاف التغذية وإعادة التحقق من الموضع"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي نهج يُستخدم عند انسداد الأنبوب؟",
         options: [
           "Warm water flush with gentle push-pull",
-          "Guidewire insertion",
-          "High-pressure flush",
-          "Cola only"
+          "Insert a guidewire through the tubing to restore flow",
+          "Use a high-pressure syringe to force fluid through the line",
+          "Flush the tube exclusively with cola beverage"
         ],
         optionsAr: [
           "غسل بالماء الدافئ مع دفع وسحب برفق",
-          "إدخال سلك موجه (Guidewire)",
-          "غسل عالي الضغط",
-          "كوكا كولا فقط"
+          "أدخل سلكًا توجيهيًّا عبر الأنبوب لاستعادة التدفق",
+          "استخدم حقنة عالية الضغط لدفع السائل عبر الأنبوب",
+          "اشطف الأنبوب بمشروب الكولا حصريًّا"
         ],
         correctIndex: 0,
         explanation: "Guidewires can perforate; gentle warm water is first line. Warm water softens feed and medicine residue without the perforation risk of a guidewire or forceful flushing.",
@@ -4968,16 +4968,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient pulled out the NG tube partly and now has a cough. The next feed is due. What should the nurse do?",
         questionAr: "مريض سحب الأنبوب جزئياً ولديه سعال. موعد التغذية حان. ماذا تفعل الممرضة؟",
         options: [
-          "Feed as planned",
+          "Proceed with the scheduled feed despite the partial tube dislodgement and without checking tube position",
           "Hold the feed, assess respiration and re-confirm or reinsert the tube",
-          "Push the tube back",
-          "Give the feed faster"
+          "Attempt to force the tube deeper into the nostril against resistance",
+          "Administer the feed at a faster rate through the partially displaced tube"
         ],
         optionsAr: [
-          "التغذية حسب التخطيط",
+          "استمر في التغذية المقررة على الرغم من انزياح الأنبوب جزئيًا ودون التحقق من موضعه",
           "إيقاف التغذية، وتقييم التنفس، وإعادة تأكيد الموضع أو إعادة إدخال الأنبوب",
-          "دفع الأنبوب للداخل",
-          "إعطاء التغذية بشكل أسرع"
+          "محاولة دفع الأنبوب إلى عمق أكبر داخل فتحة الأنف رغم وجود مقاومة",
+          "قم بتوصيل العلف بمعدل أسرع عبر الأنبوب المُزيَّح جزئيًّا"
         ],
         correctIndex: 1,
         explanation: "Possible displacement needs reassessment before any feed. A partly pulled tube may no longer be in the stomach, so feeding waits until position is re-confirmed.",
@@ -4988,16 +4988,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding after tube insertion needs urgent action?",
         questionAr: "أي موجودة بعد الإدخال تحتاج إجراءً عاجلاً؟",
         options: [
-          "Mild nasal discomfort",
-          "Dry lips",
+          "Mild nasal discomfort persists after tube placement in the nostril",
+          "Dry lips occur without bleeding after the tube is in place and the patient is conscious",
           "Oxygen saturation falling with coughing and no confirmed gastric aspirate",
-          "Minor mucus"
+          "Minor mucus production is present in the nasal passages after placement"
         ],
         optionsAr: [
-          "انزعاج خفيف في الأنف",
-          "جفاف الشفاه",
+          "يستمر الشعور بانزعاج خفيف في الأنف بعد إدخال الأنبوب في فتحة الأنف",
+          "تحدث جفاف الشفاه دون نزيف بعد تثبيت الأنبوب وبقاء المريض واعياً",
           "انخفاض تشبع الأكسجين مع السعال وعدم وجود سائل معدي مؤكد",
-          "مخاط خفيف"
+          "يحدث إفراز طفيف للمخاط في الممرات الأنفية بعد الزرع"
         ],
         correctIndex: 2,
         explanation: "These suggest a misplaced tube in the lung. Falling oxygen saturation with coughing indicates possible respiratory compromise.",
@@ -5008,15 +5008,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Documentation after insertion should include:",
         questionAr: "يجب أن يتضمن التوثيق بعد الإدخال:",
         options: [
-          "Only the time",
-          "Patient mood",
-          "The name of the manufacturer only",
+          "Only the exact clock time at which the tube was advanced into the stomach documented after post-operative recovery",
+          "Patient mood observed and recorded on the general medical ward intake assessment form",
+          "The manufacturer name of the feeding pump recorded only as brand Euclid",
           "Tube type and size, external length, nostril, pH result and who checked"
         ],
         optionsAr: [
-          "الوقت فقط",
-          "مزاج المريض",
-          "اسم الشركة المصنعة فقط",
+          "لم يتم توثيق سوى الوقت الدقيق الذي تم فيه إدخال الأنبوب إلى المعدة بعد فترة النقاهة التالية للجراحة",
+          "تمت ملاحظة حالة المريض المزاجية وتسجيلها في استمارة التقييم عند الدخول إلى جناح الطب العام",
+          "تم تسجيل اسم الشركة المصنعة لمضخة التغذية تحت العلامة التجارية «إيوكليد» فقط",
           "نوع الأنبوب وحجمه، والطول الخارجي، والمنخر، ونتيجة الحموضة، والشخص الذي قام بالفحص"
         ],
         correctIndex: 3,
@@ -5059,16 +5059,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which sign at a gastrostomy site suggests infection?",
         questionAr: "أي علامة عند موضع الفغرة توحي بالعدوى؟",
         options: [
-          "Dry skin",
-          "Clean dressing",
+          "Skin that is dry and intact",
+          "A clean and dry dressing",
           "Spreading redness with pus",
-          "Slight tan"
+          "A slight tan line around the insertion point"
         ],
         optionsAr: [
-          "جلد جاف",
-          "ضماد نظيف",
+          "بشرة جافة وسليمة",
+          "ضمادة نظيفة وجافة",
           "احمرار متسع مع صديد",
-          "لون سمراوي خفيف"
+          "خط تسمير خفيف حول نقطة الإدخال"
         ],
         correctIndex: 2,
         explanation: "Redness, swelling, heat and pus indicate infection. Spreading redness with pus indicates bacterial invasion and tissue damage.",
@@ -5119,16 +5119,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A gastrostomy tube placed 3 months ago falls out. What should the nurse do first?",
         questionAr: "أنبوب فغرة وُضع قبل 3 أشهر سقط. ماذا تفعل الممرضة أولاً؟",
         options: [
-          "Wait until morning",
+          "Postpone reinsertion of the tube until the next rostered shift begins",
           "Cover the site and urgently seek help to reinsert it",
-          "Tape the site shut",
-          "Push in any tube"
+          "Secure the dislodged tube site with medical adhesive tape",
+          "Insert a nasogastric tube blindly without confirming gastric placement"
         ],
         optionsAr: [
-          "الانتظار حتى الصباح",
+          "تأجيل إعادة إدخال الأنبوب حتى بدء النوبة التالية المقررة",
           "تغطية الموقع والطلب العاجل للمساعدة لإعادة إدخاله",
-          "إغلاق الموقع بشريط لاصق",
-          "دفع أي أنبوب للداخل"
+          "ثبّت موضع الأنبوب المنفصل بشريط لاصق طبي",
+          "إدخال أنبوب أنفي-معوي بشكل عشوائي دون التأكد من وصوله إلى المعدة"
         ],
         correctIndex: 1,
         explanation: "A mature tract can close within hours, needing prompt replacement per protocol.",
@@ -5139,16 +5139,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A new PEG tube placed 3 days ago comes out. The priority is:",
         questionAr: "أنبوب PEG وُضع قبل 3 أيام سقط. الأولوية:",
         options: [
-          "Reinsert it at once",
-          "Feed by mouth",
+          "Immediately reinsert the tube without seeking further assistance",
+          "Proceed to attempt oral feeding right away",
           "Emergency medical or surgical review; do not reinsert",
-          "Observe for a day"
+          "Maintain observation without any intervention for twenty-four hours"
         ],
         optionsAr: [
-          "إعادة إدخاله فوراً",
-          "الإطعام عن طريق الفم",
+          "أعد إدخال الأنبوب على الفور دون طلب أي مساعدة إضافية",
+          "ابدأ في محاولة التغذية عن طريق الفم على الفور",
           "تقييم طبى أو جراحي طارئ؛ لا تقم بإعادة الإدخال",
-          "الملاحظة لمدة يوم واحد"
+          "مواصلة المراقبة دون أي تدخل لمدة أربع وعشرين ساعة"
         ],
         correctIndex: 2,
         explanation: "Immature tracts can cause peritoneal leakage if blindly reinserted.",
@@ -5159,15 +5159,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which dressing practice is correct?",
         questionAr: "أي ممارسة ضماد صحيحة؟",
         options: [
-          "Pack tightly with gauze",
-          "Apply tape tightly",
-          "Leave wet dressings on",
+          "Pack tightly with gauze to promote absorption",
+          "Apply tape tightly to secure the site",
+          "Leave wet dressings on to maintain moisture",
           "Avoid tight dressings that compress the skin"
         ],
         optionsAr: [
-          "الحشو بإحكام بالشاش",
-          "وضع الشريط اللاصق بإحكام",
-          "إبقاء الضمادات المبتلة",
+          "قم بضغط الجرح بإحكام باستخدام الشاش لتعزيز الامتصاص",
+          "ضع الشريط بإحكام لتثبيت المنطقة",
+          "اترك الضمادات الرطبة في مكانها للحفاظ على الرطوبة",
           "تجنب الضمادات الضيقة التي تضغط على الجلد"
         ],
         correctIndex: 3,
@@ -5180,15 +5180,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مقدم رعاية يريد سحق كل الأقراص ووضعها معاً في الأنبوب. على الممرضة أن تعلّم:",
         options: [
           "Check with the pharmacist; give each drug separately with flushes",
-          "It is fine",
-          "Mix with formula",
-          "Never flush"
+          "It is fine to crush all tablets and put them together in the tube",
+          "Mix all medications with thickened formula in the tube for the patient with dysphagia on liquid diet",
+          "Never flush the tube after administration of the mixture for the patient with residual gastric contents"
         ],
         optionsAr: [
           "التحقق من الصيدلي؛ إعطاء كل دواء بشكل منفصل مع عمليات الغسل",
-          "الأمر لا بأس به",
-          "الخلط مع التركيبة الغذائية",
-          "عدم الغسل أبداً"
+          "لا بأس من سحق جميع الأقراص ووضعها معًا في الأنبوب",
+          "امزج جميع الأدوية مع الحليب المكثف الموجود في الأنبوب المخصص للمريض الذي يعاني من عسر البلع ويتبع نظامًا غذائيًّا سائلاً",
+          "لا تقم أبدًا بشطف الأنبوب بعد إعطاء الخليط للمريض الذي لا يزال لديه محتويات معدية متبقية"
         ],
         correctIndex: 0,
         explanation: "Some drugs must not be crushed and mixing risks blockage and interactions.",
@@ -5219,16 +5219,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has leakage around the PEG with red, excoriated skin. Which action is best?",
         questionAr: "مريض لديه تسرب حول PEG مع جلد أحمر متآكل. أي إجراء أفضل؟",
         options: [
-          "Increase feed volume",
-          "Tighten the bumper",
+          "Flush the tube with additional saline before each feeding session",
+          "Tighten the bumper securing the tube to prevent external migration",
           "Clean, protect the skin, check tube position and report",
-          "Cover with plastic"
+          "Seal the area with a waterproof plastic occlusive covering"
         ],
         optionsAr: [
-          "زيادة حجم الوجبة الغذائية",
-          "شد الصدادة",
+          "اشطف الأنبوب بمحلول ملحي إضافي قبل كل جلسة تغذية",
+          "أحكم ربط المصد الذي يثبت الأنبوب لمنع انتقاله إلى الخارج",
           "التنظيف، حماية الجلد، التحقق من وضع الأنبوب والإبلاغ",
-          "التغطية بالبلاستيك"
+          "قم بإغلاق المنطقة بغطاء بلاستيكي مانع للتسرب ومقاوم للماء"
         ],
         correctIndex: 2,
         explanation: "Address the cause and protect the skin, with medical review. Cleaning and protecting the skin prevents further irritation and infection.",
@@ -5239,15 +5239,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A carer says they gave the feed with the patient lying flat because they were tired. Which teaching is appropriate?",
         questionAr: "يقول مقدم رعاية إنه أعطى التغذية والمريض مستلقٍ لأنه متعب. أي تثقيف مناسب؟",
         options: [
-          "Blame the carer",
-          "Say it makes no difference",
-          "Stop home feeding",
+          "Blame the carer for failing to follow aspiration safety protocols during the home visit",
+          "Say it makes no difference to the patient's respiratory status during the overnight shift",
+          "Stop home feeding entirely and switch to nasogastric tube insertion in the acute ward setting",
           "Explain the aspiration risk and offer support and a practical routine"
         ],
         optionsAr: [
-          "لوم مقدم الرعاية",
-          "القول بأنه لا يحدث أي فرق",
-          "إيقاف التغذية المنزلية",
+          "إلقاء اللوم على مقدم الرعاية لعدم اتباعه بروتوكولات السلامة المتعلقة بالشفط أثناء الزيارة المنزلية",
+          "لنفترض أن ذلك لا يؤثر على الحالة التنفسية للمريض خلال نوبة العمل الليلية",
+          "التوقف تمامًا عن التغذية المنزلية والانتقال إلى إدخال أنبوب أنفي معدي في جناح الحالات الحادة",
           "شرح خطر الشفط وتقديم الدعم وروتين عملي"
         ],
         correctIndex: 3,
@@ -5261,14 +5261,14 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         options: [
           "Fever with rigid abdomen and tenderness",
           "Mild crust at the edge",
-          "Clean dry skin",
-          "Slight pink margin"
+          "Observation of clean and dry skin surrounding the stoma area",
+          "Marginal tissue exhibiting a pale salmon hue without edema"
         ],
         optionsAr: [
           "حمى مع بطن صلب ومضض",
           "قشرة خفيفة عند الحافة",
-          "جلد جاف ونظيف",
-          "هامش وردي خفيف"
+          "ملاحظة أن الجلد المحيط بمنطقة الفغرة نظيف وجاف",
+          "نسيج هامشي يظهر بلون سلمون باهت دون وذمة"
         ],
         correctIndex: 0,
         explanation: "These suggest peritonitis, a serious complication. Fever with rigidity suggests peritoneal inflammation requiring immediate intervention.",
@@ -5331,15 +5331,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي قد يسبب الإسهال عند المريض المغذى أنبوبياً؟",
         options: [
           "Sorbitol-containing liquid medicines",
-          "Adequate fluids",
-          "Fibre",
-          "Upright position"
+          "Adequate fluids administered via the enteral route at room temperature",
+          "Fibre supplementation added to the formula mixture slowly",
+          "Upright positioning maintained for thirty minutes post-feeding"
         ],
         optionsAr: [
           "الأدوية السائلة التي تحتوي على السوربيتول",
-          "السوائل الكافية",
-          "الألياف",
-          "الوضع المستقيم"
+          "تناول كمية كافية من السوائل عن طريق الجهاز الهضمي في درجة حرارة الغرفة",
+          "تمت إضافة مكملات الألياف إلى خليط التركيبة ببطء",
+          "الحفاظ على وضعية الوقوف لمدة ثلاثين دقيقة بعد الرضاعة"
         ],
         correctIndex: 0,
         explanation: "Sorbitol is an osmotic laxative in many liquid medicines. Sorbitol draws water into the intestine by osmotic pressure, increasing stool liquidity.",
@@ -5370,16 +5370,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on antibiotics has new watery diarrhoea on tube feeding. The first nursing action is to:",
         questionAr: "مريض على مضادات حيوية لديه إسهال مائي جديد مع التغذية الأنبوبية. أول إجراء تمريضي:",
         options: [
-          "Stop all fluids",
-          "Double the feed",
+          "Stop all enteral fluids immediately without exception",
+          "Double the rate of continuous tube feeding infusion continuously to replace the fluid losses from the diarrhoea",
           "Report, review causes and send a stool sample if indicated, with infection control",
-          "Give antidiarrhoeals without advice"
+          "Give antidiarrhoeal medication without any consultation with the prescribing provider"
         ],
         optionsAr: [
-          "إيقاف جميع السوائل",
-          "مضاعفة كمية الوجبة",
+          "أوقفوا جميع السوائل المعوية فورًا دون استثناء",
+          "قم بمضاعفة معدل التسريب المستمر للتغذية الأنبوبية بشكل متواصل لتعويض السوائل المفقودة جراء الإسهال",
           "الإبلاغ، مراجعة الأسباب وإرسال عينة براز إذا لزم الأمر، مع تطبيق مكافحة العدوى",
-          "إعطاء مضادات الإسهال دون استشارة"
+          "إعطاء أدوية مضادة للإسهال دون استشارة الطبيب الذي وصفها"
         ],
         correctIndex: 2,
         explanation: "Antibiotic-related diarrhoea may be C. difficile, needing testing and isolation.",
@@ -5390,15 +5390,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Suspected aspiration during feeding. The nurse should first:",
         questionAr: "اشتباه استنشاق أثناء التغذية. على الممرضة أولاً:",
         options: [
-          "Increase oxygen only",
-          "Continue and observe",
-          "Give a flush",
+          "Elevate the patient's oxygen delivery rate without adjusting the feeding position or stopping the infusion",
+          "Proceed with the continuous enteral feeding and observe the patient for signs of respiratory distress",
+          "Give a flush of sterile saline to maintain tube patency",
           "Stop the feed and sit the patient upright, suction if needed"
         ],
         optionsAr: [
-          "زيادة الأكسجين فقط",
-          "الاستمرار والملاحظة",
-          "إعطاء غسول",
+          "زيادة معدل إمداد المريض بالأكسجين دون تعديل وضعية التغذية أو إيقاف التسريب",
+          "استمر في التغذية المعوية المستمرة وراقب المريض بحثًا عن أي علامات تدل على ضائقة تنفسية",
+          "قم بضخ كمية من المحلول الملحي المعقم للحفاظ على انفتاح الأنبوب",
           "إيقاف التغذية وإجلاس المريض في وضع مستقيم، والشفط إذا لزم الأمر"
         ],
         correctIndex: 3,
@@ -5411,15 +5411,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة تدل على عدم تحمل التغذية؟",
         options: [
           "Vomiting with abdominal distension",
-          "Normal stool",
-          "Stable weight",
+          "Normal stool consistency and frequency during tube feeding",
+          "Stable weight maintained without changes over the monitoring period",
           "Comfortable abdomen"
         ],
         optionsAr: [
           "القيء مع انتفاخ البطن",
-          "براز طبيعي",
-          "وزن مستقر",
-          "بطن مريح"
+          "قوام البراز الطبيعي وتواتره أثناء التغذية بالأنبوب",
+          "تم الحفاظ على وزن ثابت دون أي تغييرات خلال فترة المراقبة",
+          "راحة في البطن"
         ],
         correctIndex: 0,
         explanation: "Vomiting and distension need review and possible adjustment. Abdominal distension with vomiting suggests excessive gastric volume or delayed emptying.",
@@ -5430,16 +5430,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Hyperglycaemia during continuous feeding may require:",
         questionAr: "فرط السكر أثناء التغذية المستمرة قد يتطلب:",
         options: [
-          "Stopping all fluids",
+          "Cease all parenteral and enteral fluid administration",
           "Glucose monitoring and provider-directed treatment",
-          "Raising the rate",
-          "Ignoring"
+          "Increasing the rate of glucose infusion solution",
+          "Ignoring persistent hyperglycaemia as clinically insignificant"
         ],
         optionsAr: [
-          "إيقاف جميع السوائل",
+          "وقف إعطاء جميع السوائل عن طريق الحقن أو عن طريق الأمعاء",
           "مراقبة الجلوكوز والعلاج الموجه من قبل الممارس الصحي",
-          "رفع السرعة",
-          "التجاهل"
+          "زيادة معدل ضخ محلول الجلوكوز",
+          "تجاهل ارتفاع السكر المستمر في الدم باعتباره غير ذي أهمية سريرية"
         ],
         correctIndex: 1,
         explanation: "Monitoring and treatment prevent complications. Continuous carbohydrate feeding raises glucose steadily, so monitoring guides prescriber-directed treatment.",
@@ -5470,15 +5470,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has a blocked NG tube, and the nurse is told to use a guidewire. The best response is:",
         questionAr: "مريض لديه أنبوب مسدود وقيل للممرضة استخدام سلك توجيه. أفضل استجابة:",
         options: [
-          "Use the wire immediately",
-          "Remove the patient from feeding forever",
-          "Pump air",
+          "Use the guidewire immediately without verifying tube placement or checking for kinks",
+          "Discontinue all enteral feeding permanently for this patient",
+          "Pump air rapidly through the tube to clear the blockage and restore flow",
           "Use warm water first and follow policy; never force a guidewire"
         ],
         optionsAr: [
-          "استخدام السلك فوراً",
-          "إبعاد المريض عن التغذية نهائياً",
-          "ضخ الهواء",
+          "استخدم السلك التوجيهي على الفور دون التحقق من وضع الأنبوب أو التأكد من عدم وجود انثناءات فيه",
+          "إيقاف جميع أشكال التغذية المعوية بشكل دائم لهذا المريض",
+          "قم بضخ الهواء بسرعة عبر الأنبوب لإزالة الانسداد واستعادة التدفق",
           "استخدام الماء الدافئ أولاً واتباع السياسة؛ لا تجبر سلك التوجيه أبداً"
         ],
         correctIndex: 3,
@@ -5510,16 +5510,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which documentation best supports monitoring of enteral nutrition?",
         questionAr: "أي توثيق يدعم مراقبة التغذية المعوية أفضل؟",
         options: [
-          "Fed",
+          "The tube was positioned at the correct depth",
           "Volume delivered, tolerance, stool, weight and flushes",
-          "OK",
-          "No problems"
+          "Tolerance of intermittent feeds was assessed",
+          "No problems were noted during the shift with the current protocol in place"
         ],
         optionsAr: [
-          "تمت التغذية",
+          "تم وضع الأنبوب على العمق الصحيح",
           "الحجم المقدم، القدرة على التحمل، البراز، الوزن والغسول",
-          "حسن",
-          "لا توجد مشكلات"
+          "تم تقييم تحمل التغذية المتقطعة",
+          "لم تُلاحظ أي مشكلات خلال فترة العمل مع تطبيق البروتوكول الحالي"
         ],
         correctIndex: 1,
         explanation: "Specific measurable records allow adjustment and dietitian review.",
@@ -5581,16 +5581,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Why does PN usually require central access?",
         questionAr: "لماذا تتطلب التغذية الوريدية عادة وصولاً مركزياً؟",
         options: [
-          "It is faster",
+          "It is faster to administer through a peripheral line in an emergency setting",
           "Solutions are hypertonic and irritate peripheral veins",
-          "It is cheaper",
-          "It is painless"
+          "It is cheaper than using a midline catheter for short-term nutritional support",
+          "It is painless when inserted using a local anesthetic cream in the clinic environment"
         ],
         optionsAr: [
-          "أسرع",
+          "يُعد إعطاء الدواء عبر قسطرة طرفية أسرع في حالات الطوارئ",
           "المحاليل عالية التوتر وتهيّج الأوردة المحيطية",
-          "أرخص",
-          "غير مؤلم"
+          "وهي أرخص من استخدام قسطرة خط الوسط لتوفير الدعم الغذائي على المدى القصير",
+          "لا يسبب الإجراء أي ألم عند إدخاله باستخدام كريم التخدير الموضعي في العيادة"
         ],
         correctIndex: 1,
         explanation: "High osmolarity damages small veins. A dedicated central lumen reduces infection and damage.",
@@ -5621,15 +5621,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which lipid role in PN is correct?",
         questionAr: "أي دور للدهون في التغذية الوريدية صحيح؟",
         options: [
-          "Replaces electrolytes",
-          "Lowers glucose directly",
-          "Provides vitamin C",
+          "Replaces sodium and potassium requirements",
+          "Lowers blood glucose levels directly",
+          "Provides ascorbic acid for wound healing",
           "Supplies essential fatty acids and energy"
         ],
         optionsAr: [
-          "يستبدل الكهارل (الإلكتروليتات)",
-          "يخفض الجلوكوز مباشرة",
-          "يوفر فيتامين C",
+          "يغطي الاحتياجات من الصوديوم والبوتاسيوم",
+          "يخفض مستويات السكر في الدم بشكل مباشر",
+          "يوفر حمض الأسكوربيك لتضميد الجروح",
           "يزود بالأحماض الدهنية الأساسية والطاقة"
         ],
         correctIndex: 3,
@@ -5681,16 +5681,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which monitoring is required with PN?",
         questionAr: "أي مراقبة مطلوبة مع التغذية الوريدية؟",
         options: [
-          "Peak flow only",
-          "Hearing tests",
+          "Monitoring peak flow rates exclusively during each shift assessment",
+          "Undergoing audiometric hearing testing as part of metabolic panel review",
           "Glucose, electrolytes and fluid balance",
-          "Skin tone only"
+          "Assessing skin tone alone throughout the duration of therapy"
         ],
         optionsAr: [
-          "معدل التدفق الذروي فقط",
-          "اختبارات السمع",
+          "مراقبة معدلات التدفق القصوى حصريًّا خلال تقييم كل نوبة عمل",
+          "إجراء فحص السمع القياسي كجزء من فحص مجموعة المؤشرات الأيضية",
           "الجلوكوز، والكهارل، وتوازن السوائل",
-          "لون الجلد فقط"
+          "تقييم لون البشرة وحده طوال فترة العلاج"
         ],
         correctIndex: 2,
         explanation: "PN causes shifts in glucose and electrolytes. PN delivers concentrated glucose and electrolytes, requiring monitoring to prevent imbalances.",
@@ -5722,15 +5722,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض على تغذية وريدية ارتفعت حرارته 38.9 م وارتعاش. تشتبه الممرضة في:",
         options: [
           "Catheter-related bloodstream infection",
-          "Hyperglycaemia only",
-          "Refeeding only",
-          "Dehydration only"
+          "Hyperglycaemia as the sole physiological abnormality present",
+          "Refeeding syndrome as the only anticipated complication",
+          "Dehydration as the exclusive underlying cause"
         ],
         optionsAr: [
           "عدوى مجرى الدم المرتبطة بالقسطرة",
-          "فرط سكر الدم فقط",
-          "متلازمة إعادة التغذية فقط",
-          "الجفاف فقط"
+          "ارتفاع سكر الدم باعتباره الشذوذ الفسيولوجي الوحيد الموجود",
+          "متلازمة إعادة التغذية باعتبارها المضاعفة الوحيدة المتوقعة",
+          "الجفاف باعتباره السبب الأساسي الوحيد"
         ],
         correctIndex: 0,
         explanation: "PN lines are a major source of bloodstream infection. Rigors with fever suggest bacterial entry via the catheter, triggering systemic inflammatory response.",
@@ -5741,16 +5741,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which statement shows correct reasoning about choosing PN?",
         questionAr: "أي عبارة تظهر تفكيراً صحيحاً في اختيار التغذية الوريدية؟",
         options: [
-          "PN is always better",
+          "Total parenteral nutrition provides better outcomes than enteral routes in all clinical scenarios",
           "PN is used only if enteral feeding is not possible or insufficient",
-          "PN is for mild nausea",
-          "PN should replace oral diet for all"
+          "Parenteral nutrition is indicated for patients experiencing mild gastrointestinal upset as the primary intervention",
+          "Every individual receiving nutritional support must have their oral intake completely discontinued without exception"
         ],
         optionsAr: [
-          "التغذية الوريدية أفضل دائماً",
+          "توفر التغذية الوريدية الكاملة نتائج أفضل من الطرق المعوية في جميع الحالات السريرية",
           "تُستخدم التغذية الوريدية فقط إذا كانت التغذية المعوية مستحيلة أو غير كافية",
-          "التغذية الوريدية مخصصة الغثيان الخفيف",
-          "يجب أن تحل التغذية الوريدية محل النظام الغذائي الفموي للجميع"
+          "يُوصى بالتغذية بالحقن للمرضى الذين يعانون من اضطرابات معوية خفيفة، باعتبارها التدخل الأولي",
+          "يجب إيقاف المدخول الغذائي عن طريق الفم تمامًا لكل فرد يتلقى الدعم الغذائي، دون استثناء"
         ],
         correctIndex: 1,
         explanation: "PN has higher risks and costs, so it is a last-line option. Enteral feeding maintains gut barrier function, reducing infection risk compared to PN.",
@@ -5761,16 +5761,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Before starting PN in a severely malnourished patient, which action reduces refeeding risk?",
         questionAr: "قبل بدء التغذية الوريدية لمريض سوء تغذية شديد أي إجراء يقلل خطر إعادة التغذية؟",
         options: [
-          "Start at full rate",
-          "Give only dextrose",
+          "Start parenteral nutrition at the maximum prescribed rate",
+          "Provide only dextrose solutions without additives",
           "Correct electrolytes and give thiamine, then start slowly",
-          "Skip bloods"
+          "Skip all baseline laboratory monitoring before starting the feeding regimen"
         ],
         optionsAr: [
-          "البدء بالمعدل الكامل",
-          "إعطاء سكر الدكستروز فقط",
+          "ابدأ التغذية بالحقن بالجرعة القصوى الموصوفة",
+          "يُرجى توفير محاليل الدكستروز فقط دون أي إضافات",
           "تصحيح الكهارل وإعطاء الثيامين، ثم البدء ببطء",
-          "تخطي التحاليل الدموية"
+          "تجاهل جميع الفحوصات المخبرية الأساسية قبل بدء نظام التغذية"
         ],
         correctIndex: 2,
         explanation: "Replacement and gradual introduction prevent life-threatening shifts.",
@@ -5812,16 +5812,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which solution is used to scrub the hub before access?",
         questionAr: "أي محلول يُستخدم لفرك المدخل قبل الوصول؟",
         options: [
-          "Plain water",
+          "Sterile water for irrigation only",
           "Chlorhexidine in alcohol",
-          "Saline",
-          "Tap water"
+          "Saline solution for wound cleansing exclusively",
+          "Cold tap water from the faucet"
         ],
         optionsAr: [
-          "ماء عادٍ",
+          "ماء معقم مخصص للري فقط",
           "كلورهيكسيدين في كحول",
-          "محلول ملحي",
-          "ماء الصنبور"
+          "محلول ملحي مخصص حصريًّا لتنظيف الجروح",
+          "ماء الصنبور البارد"
         ],
         correctIndex: 1,
         explanation: "Chlorhexidine in alcohol is recommended for hub disinfection.",
@@ -5912,16 +5912,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The first action for suspected air embolism is to:",
         questionAr: "أول إجراء عند اشتباه الصمة الهوائية:",
         options: [
-          "Remove the line",
-          "Give oral fluids",
+          "Remove the peripheral intravenous catheter at the insertion site immediately",
+          "Provide a prescribed oral rehydration solution to restore electrolyte balance",
           "Clamp the line, position the patient left side head down and call for help",
-          "Continue the infusion"
+          "Continue the blood transfusion as prescribed despite the suspected air embolism"
         ],
         optionsAr: [
-          "قم بإزالة الخط",
-          "أعطِ سوائل عن طريق الفم",
+          "قم بإزالة القسطرة الوريدية الطرفية من موقع الإدخال على الفور",
+          "تقديم محلول إماهة فموي محدد لاستعادة توازن الإلكتروليتات",
           "قم بغلق الخط، وضع المريض على الجانب الأيسر مع خفض الرأس واطلب المساعدة",
-          "استمر في التسريب"
+          "استمر في عملية نقل الدم وفقًا للتعليمات الطبية على الرغم من الاشتباه في حدوث انسداد هوائي"
         ],
         correctIndex: 2,
         explanation: "Left lateral head-down positioning keeps air in the right atrium; call emergency help.",
@@ -5932,15 +5932,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which sign suggests fluid overload in a patient on PN?",
         questionAr: "أي علامة توحي بالحمل السائلي عند مريض على التغذية الوريدية؟",
         options: [
-          "Weight loss",
-          "Dry mucosa",
-          "Low blood pressure",
+          "Weight reduction observed in the general ward setting",
+          "Persistent dryness of the lips and oral mucosa",
+          "Low blood pressure measured supine and standing in the general ward patient",
           "Rapid weight gain with oedema and crackles"
         ],
         optionsAr: [
-          "فقدان الوزن",
-          "جفاف الأغشية المخاطية",
-          "انخفاض ضغط الدم",
+          "انخفاض الوزن الذي لوحظ في أقسام المستشفيات العامة",
+          "الجفاف المستمر للشفاه والغشاء المخاطي للفم",
+          "انخفاض ضغط الدم عند قياسه في وضعية الاستلقاء والوقوف لدى مريض في الجناح العام",
           "زيادة سريعة في الوزن مع وذمة وخرخرة في الصدر"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "تغيير الضمادات الشفافة على الخط المركزي عادة:",
         options: [
           "About every 7 days or when soiled",
-          "Every hour",
-          "Never",
-          "Once a month"
+          "Every single hour without exception",
+          "Never changed unless clinically indicated by signs of infection",
+          "Once a month as part of a routine schedule"
         ],
         optionsAr: [
           "حوالي كل 7 أيام أو عندما تتسخ",
-          "كل ساعة",
-          "أبداً",
-          "مرة شهرياً"
+          "كل ساعة دون استثناء",
+          "لا يتم تغييره أبدًا ما لم تقتضِ الحالة السريرية ذلك بسبب ظهور علامات العدوى",
+          "مرة واحدة في الشهر كجزء من جدول روتيني"
         ],
         correctIndex: 0,
         explanation: "Routine changes with clean technique prevent infection. Changing dressings every 7 days minimises catheter-related bloodstream infections.",
@@ -5972,16 +5972,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A nurse is about to draw bloods from the PN lumen to save a venepuncture. The best action is:",
         questionAr: "ممرضة توشك على سحب دم من قناة التغذية لتوفير وخز وريدي. أفضل إجراء:",
         options: [
-          "Do it quickly",
+          "Do it quickly without stopping the infusion despite the risk of air embolism and without checking the line",
           "Do not use the PN lumen; use another lumen or venepuncture",
-          "Flush with air",
-          "Use a different syringe"
+          "Flush with air to clear the catheter before sampling",
+          "Use a different syringe to draw the sample without disconnecting the line"
         ],
         optionsAr: [
-          "افعل ذلك بسرعة",
+          "قم بذلك بسرعة دون إيقاف التسريب، على الرغم من خطر حدوث انسداد هوائي ودون فحص الأنبوب",
           "لا تستخدم منفذ التغذية الوريدية؛ استخدم منفذاً آخر أو قم بسحب دم وريدي",
-          "قم بغسله بالهواء",
-          "استخدم حقنة مختلفة"
+          "قم بشطف القسطرة بالهواء لتنظيفها قبل أخذ العينة",
+          "استخدم حقنة أخرى لسحب العينة دون فصل الأنبوب"
         ],
         correctIndex: 1,
         explanation: "Accessing the PN line raises infection and occlusion risk. Using the PN lumen for blood draws risks introducing pathogens into the central line.",
@@ -5992,16 +5992,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on long-term PN has right upper quadrant pain, jaundice and raised liver enzymes. This is most likely:",
         questionAr: "مريض على تغذية وريدية طويلة الأمد لديه ألم بالربع العلوي الأيمن ويرقان وإنزيمات كبد مرتفعة. الأرجح:",
         options: [
-          "Dehydration",
-          "Hypoglycaemia",
+          "Dehydration resulting from insufficient fluid intake during the parenteral nutrition regimen",
+          "Hypoglycaemia occurring due to inadequate glucose delivery in the parenteral nutrition formulation",
           "Parenteral nutrition-associated liver disease or gallstones",
-          "Peptic ulcer"
+          "Peptic ulcer disease developing as a stress-related mucosal lesion from critical illness"
         ],
         optionsAr: [
-          "الجفاف",
-          "نقص سكر الدم",
+          "الجفاف الناتج عن عدم كفاية تناول السوائل أثناء اتباع نظام التغذية بالحقن",
+          "نقص سكر الدم الناتج عن عدم كفاية إمداد الجلوكوز في تركيبة التغذية بالحقن",
           "مرض الكبد المرتبط بالتغذية الوريدية أو حصوات المرارة",
-          "قرحة هضمية"
+          "مرض القرحة الهضمية الذي يتطور كآفة في الغشاء المخاطي مرتبطة بالتوتر الناجم عن مرض خطير"
         ],
         correctIndex: 2,
         explanation: "Long-term PN is associated with cholestasis and gallstones. Long-term PN causes cholestasis, leading to gallstone formation and liver enzyme elevation.",
@@ -6012,15 +6012,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which teaching point is most important for a home PN patient?",
         questionAr: "أي نقطة تثقيف أهم لمريض التغذية الوريدية المنزلية؟",
         options: [
-          "Wash hands after finishing only",
-          "Use any tap water",
-          "Skip pump alarms",
+          "Perform hand hygiene only after completing the dressing change",
+          "Use any tap water for dilution of the parenteral nutrition",
+          "Program the infusion pump and ignore audible alarm signals in the ward environment at home during the night",
           "Strict aseptic technique and when to call for fever or line problems"
         ],
         optionsAr: [
-          "غسل اليدين بعد الانتهاء فقط",
-          "استخدام أي ماء من الصنبور",
-          "تخطي إنذارات المضخة",
+          "لا تقم بتنظيف اليدين إلا بعد الانتهاء من تغيير الضمادات",
+          "استخدم أي ماء صنبور لتخفيف التغذية بالحقن",
+          "برمجة مضخة التسريب وتجاهل إشارات الإنذار الصوتية في بيئة الجناح بالمنزل أثناء الليل",
           "تقنية تعقيم صارمة ومتى يجب طلب المساعدة عند الحمى أو مشاكل الخط"
         ],
         correctIndex: 3,
@@ -6043,16 +6043,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "What percentage of adult body weight is water?",
         questionAr: "كم نسبة الماء من وزن البالغ؟",
         options: [
-          "10%",
+          "One tenth of total mass",
           "About 60%",
-          "90%",
-          "30%"
+          "Nine tenths of total mass",
+          "One third of total mass"
         ],
         optionsAr: [
-          "10%",
+          "عُشر الكتلة الإجمالية",
           "حوالي 60%",
-          "90%",
-          "30%"
+          "تسعة أعشار الكتلة الإجمالية",
+          "ثلث الكتلة الإجمالية"
         ],
         correctIndex: 1,
         explanation: "Total body water is about 60% in adults. Water comprises 60% of body weight, acting as a solvent for metabolic reactions.",
@@ -6143,16 +6143,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which practice improves the accuracy of daily weights?",
         questionAr: "أي ممارسة تحسن دقة الأوزان اليومية؟",
         options: [
-          "Different scales",
-          "After meals",
+          "Use a handheld bathroom scale",
+          "Weigh the patient after consuming a full breakfast meal",
           "Same time, scale and clothing",
-          "With shoes"
+          "Wear heavy walking shoes during the weighing process"
         ],
         optionsAr: [
-          "موازين مختلفة",
-          "بعد الوجبات",
+          "استخدم ميزان حمام محمول",
+          "قم بوزن المريض بعد تناول وجبة إفطار كاملة",
           "نفس الوقت والميزان والملابس",
-          "مع الأحذية"
+          "ارتدِ حذاءً ثقيلًا للمشي أثناء عملية الوزن"
         ],
         correctIndex: 2,
         explanation: "Consistency isolates true fluid change. Consistent weighing conditions isolate true fluid shifts from external variables.",
@@ -6223,16 +6223,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with heart failure has +1.5 L balance and weight up 1.2 kg. The best nursing action is to:",
         questionAr: "مريض قصور قلب رصيده +1.5 لتر ووزنه زاد 1.2 كغ. أفضل إجراء:",
         options: [
-          "Encourage more fluids",
-          "Stop weighing",
+          "Encourage additional oral fluids to maintain hydration status",
+          "Discontinue regular weight monitoring to reduce patient anxiety",
           "Report to the provider, assess respiratory status and check fluid restriction orders",
-          "Reduce oxygen"
+          "Reduce supplemental oxygen therapy as ordered despite the positive fluid balance and weight gain in a patient with heart failure"
         ],
         optionsAr: [
-          "تشجيع تناول المزيد من السوائل",
-          "التوقف عن الوزن",
+          "تشجيع تناول المزيد من السوائل عن طريق الفم للحفاظ على حالة الترطيب",
+          "التوقف عن مراقبة الوزن بانتظام لتخفيف قلق المريض",
           "الإبلاغ للطبيب، وتقييم الحالة التنفسية، ومراجعة تعليمات تقييد السوائل",
-          "تقليل الأكسجين"
+          "يجب تقليل العلاج بالأكسجين الإضافي وفقًا للتعليمات الطبية، على الرغم من التوازن الإيجابي في السوائل وزيادة الوزن لدى مريض يعاني من قصور القلب"
         ],
         correctIndex: 2,
         explanation: "These indicate fluid overload that needs medical review. Positive fluid balance and weight gain indicate volume overload, requiring prescriber review to adjust diuretics.",
@@ -6243,15 +6243,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Why should insensible losses be considered in a febrile patient?",
         questionAr: "لماذا يجب اعتبار الفقد غير المحسوس عند مريض محموم؟",
         options: [
-          "They stop",
-          "They are included exactly",
-          "They reduce urine",
+          "Insensible losses stop completely during periods of bed rest in a febrile patient",
+          "Fluid intake included exactly in the balance chart every hour on the hour",
+          "Urine output reduced significantly overnight only in the recovery phase",
           "They increase and are not measured, so balance may underestimate loss"
         ],
         optionsAr: [
-          "إنها تتوقف",
-          "إنها مُتضمنة بدقة",
-          "إنها تقلل البول",
+          "تتوقف الخسائر غير المحسوسة تمامًا خلال فترات الراحة في الفراش لدى المريض المصاب بالحمى",
+          "تم إدراج كمية السوائل المتناولة بدقة في جدول التوازن كل ساعة عند بداية الساعة",
+          "انخفض معدل إخراج البول بشكل ملحوظ خلال الليل فقط في مرحلة التعافي",
           "إنها تزداد ولا يتم قياسها، لذا قد تقلل الموازنة من تقدير الفاقد"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض مشوش لا يستطيع الإبلاغ عن مدخوله. أي نهج يحسن دقة المدخول والمخرج؟",
         options: [
           "Nurse-directed measurement with a chart at the bedside and family help",
-          "Patient estimates",
-          "Skip charting",
-          "Guess at shift end"
+          "Patient verbal estimates of intake without nurse oversight at the medication station",
+          "Skip charting of intake and output during the evening shift transition",
+          "Guess at shift end without verification against the primary intake record"
         ],
         optionsAr: [
           "القياس الموجه من قِبل الممرضة مع جدول بجانب السرير ومساعدة الأسرة",
-          "تقديرات المريض",
-          "تخطي التوثيق",
-          "التخمين نهاية المناوبة"
+          "التقديرات الشفوية للمرضى بشأن الجرعة المتناولة دون إشراف الممرضة في محطة توزيع الأدوية",
+          "تخطي تسجيل المدخلات والمخرجات أثناء فترة الانتقال بين نوبات العمل المسائية",
+          "التخمين عند انتهاء الوردية دون التحقق من سجل الاستلام الأساسي"
         ],
         correctIndex: 0,
         explanation: "Direct measurement and a visible chart prevent omissions. A bedside chart completed by the nurse at the time captures drinks and urine that memory would miss.",
@@ -6335,15 +6335,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "ماذا يُستخدم للجفاف الخفيف إلى المتوسط؟",
         options: [
           "Oral rehydration solution",
-          "Insulin",
-          "Antibiotics",
-          "Vitamin K"
+          "Administer a subcutaneous insulin injection",
+          "Prescribe a short-course antibiotic regimen",
+          "Give a vitamin K injection intramuscularly"
         ],
         optionsAr: [
           "محلول الإماهة الفموية",
-          "الأنسولين",
-          "المضادات الحيوية",
-          "فيتامين ك"
+          "إعطاء حقنة إنسولين تحت الجلد",
+          "وصف نظام علاجي قصير الأمد بالمضادات الحيوية",
+          "أعطِ حقنة فيتامين ك عن طريق الحقن العضلي"
         ],
         correctIndex: 0,
         explanation: "ORS replaces water and electrolytes safely. Oral rehydration solution contains glucose and electrolytes to enhance intestinal absorption.",
@@ -6374,16 +6374,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has BP 88/50, HR 120 and dark scanty urine after 3 days of diarrhoea. The priority is:",
         questionAr: "مريض ضغطه 88/50 ونبضه 120 وبوله داكن قليل بعد 3 أيام إسهال. الأولوية:",
         options: [
-          "Encourage tea",
-          "Give antidiarrhoeals",
+          "Encourage warm tea sips every four hours as a comfort measure",
+          "Give oral antidiarrhoeal medication as prescribed",
           "Report urgently and anticipate IV fluid replacement",
-          "Record only"
+          "Record urine output on the input and output chart only"
         ],
         optionsAr: [
-          "تشجيع تناول الشاي",
-          "إعطاء مضادات الإسهال",
+          "شجّع المريض على تناول رشفات من الشاي الدافئ كل أربع ساعات كإجراء لتخفيف الألم",
+          "أعطِ الدواء الفموي المضاد للإسهال وفقًا للوصفة الطبية",
           "الإبلاغ بشكل عاجل وتوقع إعطاء سوائل تعويضية وريدية",
-          "التسجيل فقط"
+          "سجل كمية البول في جدول المدخول والمخرجات فقط"
         ],
         correctIndex: 2,
         explanation: "Signs of hypovolaemia need prompt IV resuscitation. Hypovolaemic shock from dehydration requires immediate IV fluids to restore circulation.",
@@ -6415,15 +6415,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مسن يتلقى سوائل وريدية أصابه ضيق نفس وخراخر. على الممرضة:",
         options: [
           "Slow the infusion and report immediately",
-          "Increase the rate",
-          "Lay flat",
-          "Give more fluid"
+          "Rapidly increase the intravenous fluid infusion rate to achieve target volume",
+          "Position the patient flat in supine position to improve comfort",
+          "Administer additional intravenous fluid boluses as ordered"
         ],
         optionsAr: [
           "إبطاء التسريب والإبلاغ فوراً",
-          "زيادة السرعة",
-          "الاستلقاء بشكل مسطح",
-          "إعطاء المزيد من السوائل"
+          "زيادة معدل ضخ السوائل عن طريق الوريد بسرعة للوصول إلى الحجم المستهدف",
+          "ضع المريض في وضع الاستلقاء على الظهر لتحسين راحته",
+          "قم بإعطاء جرعات إضافية من السوائل عن طريق الوريد وفقًا للتعليمات الطبية"
         ],
         correctIndex: 0,
         explanation: "These are signs of fluid overload. Sit the patient up, give oxygen to target and escalate.",
@@ -6434,16 +6434,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which instruction should be given to parents for a child with diarrhoea?",
         questionAr: "أي تعليمات تُعطى لأهل طفل مصاب بالإسهال؟",
         options: [
-          "Stop all fluids",
+          "Withhold all oral fluids and intravenous maintenance fluids until the diarrhoea resolves completely",
           "Give oral rehydration solution and seek help if there is no urine for 8 hours",
-          "Give juice only",
-          "Wait without monitoring"
+          "Administer only concentrated fruit juice as the sole source of rehydration therapy",
+          "Observation without measurement of urinary output for an unspecified duration"
         ],
         optionsAr: [
-          "إيقاف جميع السوائل",
+          "يجب وقف جميع السوائل الفموية وسوائل الصيانة الوريدية حتى يزول الإسهال تمامًا",
           "إعطاء محلول الإماهة الفموية وطلب المساعدة في حال عدم التبول لمدة 8 ساعات",
-          "إعطاء العصير فقط",
-          "الانتظار دون مراقبة"
+          "يجب إعطاء عصير الفاكهة المركز فقط باعتباره المصدر الوحيد لعلاج إعادة الترطيب",
+          "المراقبة دون قياس كمية البول لفترة غير محددة"
         ],
         correctIndex: 1,
         explanation: "ORS and recognising red flags prevent severe dehydration. Oral rehydration solution replaces water and salts, while urine output shows whether the kidneys are coping.",
@@ -6454,16 +6454,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which assessment finding best indicates a postural drop in blood pressure?",
         questionAr: "أي موجودة تدل أفضل على هبوط الضغط الانتصابي؟",
         options: [
-          "Rise of 10 mmHg",
-          "No change",
+          "An increase of 10 mmHg systolic when changing from sitting to standing",
+          "No change in systolic blood pressure when shifting position",
           "A fall of 20 mmHg systolic on standing",
-          "Fall of 5 mmHg"
+          "A drop of 5 mmHg systolic when changing from sitting to standing"
         ],
         optionsAr: [
-          "ارتفاع بمقدار 10 ملم زئبق",
-          "لا توجد تغيرات",
+          "ارتفاع في الضغط الانقباضي بمقدار 10 ملم زئبق عند الانتقال من وضعية الجلوس إلى الوقوف",
+          "لا يحدث أي تغير في ضغط الدم الانقباضي عند تغيير الوضعية",
           "انخفاض بمقدار 20 ملم زئبق في الضغط الانقباضي عند الوقوف",
-          "انخفاض بمقدار 5 ملم زئبق"
+          "انخفاض في الضغط الانقباضي بمقدار 5 ملم زئبق عند الانتقال من وضعية الجلوس إلى الوقوف"
         ],
         correctIndex: 2,
         explanation: "A systolic fall of 20 mmHg or more on standing suggests hypovolaemia.",
@@ -6474,15 +6474,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with dementia is brought in confused, with dry tongue and high sodium. Which action is most appropriate?",
         questionAr: "مريض خرف أُحضر مشوشاً ولسانه جاف وصوديومه مرتفع. أي إجراء أنسب؟",
         options: [
-          "Rapid free water bolus",
-          "Restrict fluids",
-          "Antipsychotics first",
+          "Bolus rapid free water infusion immediately with sodium monitoring in the emergency department",
+          "Restrict all fluid intake completely in the emergency department",
+          "Administer antipsychotic medication before addressing volume status",
           "Gradual rehydration as ordered with frequent sodium checks"
         ],
         optionsAr: [
-          "جرعة وريدية سريعة من الماء الخالي",
-          "تقييد السوائل",
-          "مضادات الذهان أولاً",
+          "إعطاء جرعة سريعة من الماء الحر فورًا مع مراقبة مستويات الصوديوم في قسم الطوارئ",
+          "يجب تقييد تناول السوائل تمامًا في قسم الطوارئ",
+          "يجب إعطاء الأدوية المضادة للذهان قبل معالجة حالة حجم السوائل",
           "الإماهة التدريجية حسب الوصفة الطبية مع فحص مستويات الصوديوم بشكل متكرر"
         ],
         correctIndex: 3,
@@ -6545,15 +6545,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding suggests fluid overload?",
         questionAr: "أي نتيجة توحي بفرط السوائل؟",
         options: [
-          "Dry mouth",
-          "Sunken eyes",
-          "Weight loss",
+          "Dry mouth with decreased skin turgor and poor skin elasticity",
+          "Sunken eyes indicating advanced dehydration",
+          "Weight loss from fluid catabolism",
           "Crackles and rapid weight gain"
         ],
         optionsAr: [
-          "جفاف الفم",
-          "عيون غائرة",
-          "فقدان الوزن",
+          "جفاف الفم مصحوبًا بانخفاض توتر الجلد وضعف مرونته",
+          "عيون غائرة تدل على جفاف متقدم",
+          "فقدان الوزن الناتج عن تقويض السوائل",
           "خراطيش هوائية (خرخرة) وزيادة سريعة في الوزن"
         ],
         correctIndex: 3,
@@ -6605,16 +6605,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Daily weighing detects overload because:",
         questionAr: "يكشف الوزن اليومي الحمل الزائد لأن:",
         options: [
-          "Muscle swells",
-          "Bone grows",
+          "Muscle mass increases across the upper extremities",
+          "Bone mineral density rises throughout the skeleton",
           "Fluid gain appears as weight gain",
-          "Skin thickens"
+          "Epidermal layer thickness expands progressively"
         ],
         optionsAr: [
-          "تورم العضلات",
-          "نمو العظام",
+          "تزداد الكتلة العضلية في الأطراف العلوية",
+          "ترتفع كثافة المعادن في العظام في جميع أنحاء الهيكل العظمي",
           "يظهر اكتساب السوائل على شكل زيادة في الوزن",
-          "تخن الجلد"
+          "يزداد سمك طبقة البشرة تدريجيًّا"
         ],
         correctIndex: 2,
         explanation: "1 litre of fluid equals about 1 kg. Report gains over one kilogram in a day.",
@@ -6625,15 +6625,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient receiving IV fluids develops dyspnoea, crackles and frothy sputum. First action?",
         questionAr: "مريض يتلقى سوائل وريدية أصابه ضيق نفس وخراخر وبلغم رغوي. الإجراء الأول؟",
         options: [
-          "Increase the rate",
-          "Offer water",
-          "Reassure only",
+          "Increase the rate of intravenous fluid administration to enhance volume status",
+          "Provide a small oral mouth rinse of water",
+          "Provide verbal reassurance without further assessment",
           "Stop the infusion, sit upright and call for help"
         ],
         optionsAr: [
-          "زيادة معدل التسريب",
-          "تقديم الماء",
-          "طمأنة المريض فقط",
+          "زيادة معدل إعطاء السوائل عن طريق الوريد لتحسين حالة حجم الدم",
+          "قم بشطف الفم بكمية صغيرة من الماء",
+          "تقديم الطمأنينة الشفوية دون إجراء تقييم إضافي",
           "إيقاف التسريب، الجلوس بوضع مستقيم، وطلب المساعدة"
         ],
         correctIndex: 3,
@@ -6665,16 +6665,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with oedematous legs needs which skin care?",
         questionAr: "أي عناية بالجلد يحتاجها مريض بوذمة الساقين؟",
         options: [
-          "Rub vigorously",
+          "Rub vigorously with rough towel on the dermatology ward",
           "Elevate legs and protect fragile skin",
-          "Apply tight bandage",
-          "Leave wet"
+          "Apply circumferential compression bandage tightly from ankle to knee",
+          "Leave legs immersed in cool tap water continuously"
         ],
         optionsAr: [
-          "الفرك بقوة",
+          "افرك بقوة باستخدام منشفة خشنة في قسم الأمراض الجلدية",
           "رفع الساقين وحماية الجلد الرقيق",
-          "وضع ضماد ضيق",
-          "تركها رطبة"
+          "ضع ضمادة ضاغطة محيطية بإحكام من الكاحل إلى الركبة",
+          "اترك الساقين مغمورتين في ماء الصنبور البارد بشكل مستمر"
         ],
         correctIndex: 1,
         explanation: "Oedematous skin is fragile and prone to breakdown. Elevating legs reduces venous pressure and protects fragile skin from shear injury.",
@@ -6705,15 +6705,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which intervention best prevents iatrogenic overload?",
         questionAr: "أي تدخل يمنع الحمل السائلي الناتج عن العلاج؟",
         options: [
-          "Running fluids by gravity quickly",
-          "Giving fluids without records",
-          "Ignoring weights",
+          "Running fluids by gravity quickly without pumps",
+          "Giving fluids without records of input and output",
+          "Ignoring weights and intake/output balance",
           "Using a pump and checking IV rates and orders"
         ],
         optionsAr: [
-          "تشغيل السوائل بالجاذبية بسرعة",
-          "إعطاء السوائل دون سجلات",
-          "تجاهل الأوزان",
+          "تدفق السوائل بسرعة بالاعتماد على الجاذبية دون استخدام مضخات",
+          "إعطاء السوائل دون تسجيل كميات الدخول والخروج",
+          "تجاهل الأوزان وتوازن المد والخرج",
           "استخدام المضخة والتحقق من معدلات وأوامر السوائل الوريدية"
         ],
         correctIndex: 3,
@@ -6726,15 +6726,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض غسيل لديه حمل سائلي مقاوم مع ضيق نفس شديد. أفضل خطوة تالية:",
         options: [
           "Escalate for urgent dialysis or ultrafiltration",
-          "Increase oral fluids",
-          "Give saline",
-          "Wait"
+          "Increase oral fluids as tolerated by the patient over the next hour",
+          "Administer an intravenous saline bolus over fifteen minutes",
+          "Wait for the next scheduled dialysis session in the nephrology ward"
         ],
         optionsAr: [
           "التصعيد للحصول على غسيل كلوي طارئ أو ترشيح فائق",
-          "زيادة السوائل الفموية",
-          "إعطاء محلول ملحي",
-          "الانتظار"
+          "زيادة كمية السوائل التي يتناولها المريض عن طريق الفم بقدر ما يتحملها خلال الساعة القادمة",
+          "إعطاء جرعة مركزة من محلول الملح الفسيولي عن طريق الوريد على مدار خمسة عشر دقيقة",
+          "انتظر موعد جلسة غسيل الكلى التالية المقررة في قسم أمراض الكلى"
         ],
         correctIndex: 0,
         explanation: "Dialysis removes fluid when diuretics fail. Ultrafiltration directly removes excess fluid, providing rapid relief for severe breathlessness in refractory cases.",
@@ -6745,16 +6745,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which statement by a heart failure patient indicates good teaching?",
         questionAr: "أي عبارة من مريض قصور القلب تدل على تثقيف جيد؟",
         options: [
-          "I do not need to weigh",
+          "Omitting morning weight monitoring during the treatment period",
           "I will weigh myself every morning and call if I gain over 1 kg overnight",
-          "I will drink as much as I like",
-          "I will add salt"
+          "Drinking as much fluid as desired without restriction during the treatment period",
+          "Adding extra salt to every meal throughout the treatment period for heart failure management at home as well"
         ],
         optionsAr: [
-          "لست بحاجة للوزن",
+          "عدم قياس الوزن صباحًا خلال فترة العلاج",
           "سأقوم بوزن نفسي كل صباح وأتصل إذا زاد وزني أكثر من 1 كغم بين عشية وضحاها",
-          "سأشرب قدر ما أشاء",
-          "سأضيف الملح"
+          "شرب أي كمية من السوائل ترغب فيها دون أي قيود خلال فترة العلاج",
+          "إضافة الملح الإضافي إلى كل وجبة طوال فترة العلاج، وذلك في إطار إدارة قصور القلب في المنزل أيضًا"
         ],
         correctIndex: 1,
         explanation: "Daily weights with clear thresholds enable early action. Daily weights with a clear 1 kg threshold allow early detection of fluid retention, enabling timely intervention.",
@@ -6836,16 +6836,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which drug class commonly causes hyponatraemia?",
         questionAr: "أي فئة دوائية تسبب غالباً نقص الصوديوم؟",
         options: [
-          "Vitamin D",
-          "Antacids",
+          "Vitamin D supplements",
+          "Antacid preparations",
           "Thiazide diuretics",
-          "Statins"
+          "Statins for cholesterol"
         ],
         optionsAr: [
-          "فيتامين د",
-          "مضادات الحموضة",
+          "مكملات فيتامين د",
+          "مستحضرات مضادة للحموضة",
           "مدرات البول الثيازيدية",
-          "ستاتين"
+          "أدوية الستاتينات لعلاج الكوليسترول"
         ],
         correctIndex: 2,
         explanation: "Thiazides increase sodium loss and water retention. Thiazide diuretics promote sodium loss and water retention, directly contributing to hyponatraemia development.",
@@ -6916,16 +6916,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A marathon runner collapses confused and has sodium 124 mmol/L after drinking large volumes of water. This is most likely:",
         questionAr: "عداء ماراثون انهار مشوشاً وصوديومه 124 ملي مول/ل بعد شرب كميات كبيرة من الماء. هذا الأرجح:",
         options: [
-          "Dehydration",
-          "Hyperkalaemia",
+          "Dehydration secondary to inadequate fluid intake",
+          "Hyperkalaemia from renal impairment",
           "Exercise-associated hyponatraemia",
-          "Hypoglycaemia"
+          "Hypoglycaemia due to insulin overdose"
         ],
         optionsAr: [
-          "الجفاف",
-          "فرط بوتاسيوم الدم",
+          "الجفاف الناجم عن عدم تناول كمية كافية من السوائل",
+          "فرط بوتاسيوم الدم الناجم عن القصور الكلوي",
           "نقص الصوديوم المرتبط بالرياضة",
-          "نقص سكر الدم"
+          "نقص سكر الدم الناجم عن جرعة زائدة من الأنسولين"
         ],
         correctIndex: 2,
         explanation: "Excess hypotonic fluid intake dilutes sodium. Because exercise-associated hyponatraemia results from excessive fluid intake during a marathon, sodium levels drop rapidly instead of rising.",
@@ -6957,15 +6957,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض يتلقى ملحاً مفرط التوتر يحتاج فحص صوديوم:",
         options: [
           "Frequently, such as every 2 to 4 hours",
-          "Once weekly",
-          "Once a month",
-          "Never"
+          "Check sodium levels once weekly",
+          "Check sodium levels once a month",
+          "Never check serum sodium laboratory values under any circumstances"
         ],
         optionsAr: [
           "بشكل متكرر، مثل كل 2 إلى 4 ساعات",
-          "مرة واحدة أسبوعياً",
-          "مرة واحدة شهرياً",
-          "أبداً"
+          "افحص مستويات الصوديوم مرة واحدة أسبوعيًا",
+          "افحص مستويات الصوديوم مرة واحدة شهريًّا",
+          "لا تقم أبدًا بفحص قيم الصوديوم في مصل الدم في المختبر تحت أي ظرف من الظروف"
         ],
         correctIndex: 0,
         explanation: "Frequent monitoring prevents overcorrection. Checking sodium every 2 to 4 hours while infusing hypertonic saline helps detect rapid shifts so central pontine myelinolysis is avoided.",
@@ -6976,16 +6976,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "After 24 hours of treatment sodium rose from 118 to 134 mmol/L. The nurse should:",
         questionAr: "بعد 24 ساعة ارتفع الصوديوم من 118 إلى 134 ملي مول/ل. على الممرضة:",
         options: [
-          "Document good progress",
+          "Record the sodium correction as excellent progress in the shift notes",
           "Report urgently because the correction was too rapid",
-          "Increase saline",
-          "Stop monitoring"
+          "Increase the intravenous saline infusion rate to maintain correction",
+          "Discontinue vital sign monitoring once sodium stabilizes"
         ],
         optionsAr: [
-          "توثيق التقدم الجيد",
+          "سجّل تصحيح مستوى الصوديوم باعتباره تقدمًا ممتازًا في ملاحظات النوبة",
           "الإبلاغ بشكل عاجل لأن التصحيح كان سريعاً جداً",
-          "زيادة المحلول الملحي",
-          "إيقاف المراقبة"
+          "زيادة معدل ضخ محلول الملح الوريدي للحفاظ على تصحيح الحالة",
+          "يجب إيقاف مراقبة العلامات الحيوية بمجرد استقرار مستوى الصوديوم"
         ],
         correctIndex: 1,
         explanation: "A 16 mmol/L rise in 24 hours exceeds safe limits and risks demyelination.",
@@ -6996,16 +6996,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A heart failure patient on furosemide has sodium 130 mmol/L and oedema. Which management is most appropriate?",
         questionAr: "مريض قصور قلب على فوروسيميد صوديومه 130 ملي مول/ل مع وذمة. أي تدبير أنسب؟",
         options: [
-          "IV saline bolus",
-          "Unlimited water",
+          "IV saline bolus for volume expansion in a euvolemic patient",
+          "Unlimited water intake without restriction or monitoring",
           "Fluid restriction with medical review of diuretics",
-          "Salt tablets only"
+          "Salt tablets only to replace electrolytes"
         ],
         optionsAr: [
-          "جرعة محملة من المحلول الملحي الوريدي",
-          "ماء غير محدود",
+          "حقنة مركزة من محلول الملح الفيزيولوجي الوريدي لتوسيع الحجم لدى مريض ذي حجم دم طبيعي",
+          "شرب الماء دون حدود ودون أي قيود أو مراقبة",
           "تقييد السوائل مع مراجعة طبية لمدرات البول",
-          "أقراص الملح فقط"
+          "أقراص الملح تُستخدم فقط لتعويض الشوارد"
         ],
         correctIndex: 2,
         explanation: "Hypervolaemic hyponatraemia improves with fluid restriction. Fluid restriction effectively addresses hypervolaemic hyponatraemia caused by heart failure whereas IV saline would worsen the oedema.",
@@ -7016,15 +7016,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which patient statement indicates need for further teaching?",
         questionAr: "أي عبارة من مريض تدل على حاجته لمزيد من التثقيف؟",
         options: [
-          "I will follow my fluid limit",
-          "I will weigh daily",
-          "I will report confusion",
+          "Follow the exact fluid restriction ordered by the physician",
+          "Monitor body weight on a weekly basis without fasting requirements",
+          "I will report onset of visual disturbances",
           "I will drink as much water as possible to flush my kidneys"
         ],
         optionsAr: [
-          "سألتزم بحد السوائل الخاص بي",
-          "سأزن نفسي يومياً",
-          "سأبلغ عن أي ارتباك",
+          "التزم بدقة بالكمية المحددة من السوائل التي وصفها الطبيب",
+          "مراقبة وزن الجسم أسبوعيًا دون الحاجة إلى الصيام",
+          "سأبلغ عن ظهور اضطرابات بصرية",
           "سأشرب أكبر قدر ممكن من الماء لتنظيف كليتاي"
         ],
         correctIndex: 3,
@@ -7087,15 +7087,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which patient is at highest risk?",
         questionAr: "أي مريض الأعلى خطراً؟",
         options: [
-          "Healthy young adult",
-          "Child drinking freely",
-          "Athlete after rest",
+          "Healthy young adult with full mobility and unrestricted oral intake",
+          "Child drinking freely from a cup",
+          "Athlete after a period of rest",
           "Sedated older adult unable to drink"
         ],
         optionsAr: [
-          "بالغ شاب سليم",
-          "طفل يشرب بحرية",
-          "رياضي بعد الراحة",
+          "شاب سليم يتمتع بقدرة كاملة على الحركة ولا يواجه أي قيود في تناول الطعام عن طريق الفم",
+          "طفل يشرب بحرية من كوب",
+          "الرياضي بعد فترة من الراحة",
           "مريض مسن مهدئ غير قادر على الشرب"
         ],
         correctIndex: 3,
@@ -7127,15 +7127,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which IV fluid is typically used to replace free water deficit?",
         questionAr: "أي سائل وريدي يُستخدم عادة لتعويض نقص الماء الحر؟",
         options: [
-          "3% saline",
+          "3% hypertonic saline bolus in the emergency department",
           "5% dextrose or 0.45% saline",
-          "Blood",
+          "Packed red blood cells for volume replacement",
           "Potassium chloride"
         ],
         optionsAr: [
-          "محلول ملحي 3%",
+          "جرعة مفردة من محلول ملحي مفرط التوتر بنسبة 3% في قسم الطوارئ",
           "محلول دكستروز 5% أو محلول ملحي 0.45%",
-          "دم",
+          "خلايا الدم الحمراء المعبأة لاستبدال الحجم",
           "كلوريد البوتاسيوم"
         ],
         correctIndex: 1,
@@ -7167,15 +7167,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A tube-fed patient has sodium 152 mmol/L. The nurse should first:",
         questionAr: "مريض مغذى أنبوبياً صوديومه 152 ملي مول/ل. على الممرضة أولاً:",
         options: [
-          "Increase the feed concentration",
-          "Stop fluids",
-          "Give salt",
+          "Increase the tube feeding formula to a higher osmolar concentration",
+          "Discontinue all intravenous and tube feeding fluids immediately",
+          "Give salt tablets with water via the nasogastric tube",
           "Report and review free water flushes with the provider"
         ],
         optionsAr: [
-          "زيادة تركيز التغذية",
-          "إيقاف السوائل",
-          "إعطاء ملح",
+          "زيادة تركيز الأسمولية في تركيبة التغذية الأنبوبية",
+          "أوقفوا على الفور جميع سوائل التغذية الوريدية والتغذية عبر الأنبوب",
+          "أعطِ أقراص الملح مع الماء عبر الأنبوب الأنفي المعدي",
           "إبلاغ الطبيب ومراجعة تدفقات الماء الحر معه"
         ],
         correctIndex: 3,
@@ -7188,15 +7188,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي موجودة تدعم فرط الصوديوم الناتج عن نقص الماء؟",
         options: [
           "Concentrated urine and dry mucosa",
-          "Pitting oedema",
-          "Bounding pulse",
-          "Weight gain"
+          "Pitting oedema of the bilateral lower extremities",
+          "Bounding pulse volume noted during a routine vital sign assessment",
+          "Weight gain observed during hospitalization"
         ],
         optionsAr: [
           "بول مركز وغشاء مخاطي جاف",
-          "وذمة تنقرية",
-          "نبض قوي وممتلئ",
-          "زيادة الوزن"
+          "وذمة حُفرية في الأطراف السفلية على الجانبين",
+          "لوحظ وجود حجم نبض متذبذب أثناء الفحص الروتيني للعلامات الحيوية",
+          "زيادة الوزن التي لوحظت أثناء الإقامة في المستشفى"
         ],
         correctIndex: 0,
         explanation: "Water-deficit signs include dry mucosa and concentrated urine.",
@@ -7207,16 +7207,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which nursing intervention is appropriate?",
         questionAr: "أي تدخل تمريضي مناسب؟",
         options: [
-          "Restrict all fluids",
+          "Restrict all intravenous and oral fluids strictly in the acute ward setting",
           "Offer fluids regularly and record intake and output",
-          "Give salty snacks",
-          "Reduce monitoring"
+          "Give salty crackers and pretzels as a between-meal snack option",
+          "Reduce monitoring of vital signs and urinary output to once per shift"
         ],
         optionsAr: [
-          "تقييد جميع السوائل",
+          "يجب تقييد جميع السوائل التي تُعطى عن طريق الوريد أو عن طريق الفم تقييدًا صارمًا في جناح الحالات الحادة",
           "تقديم السوائل بانتظام وتسجيل الوارد والصادر",
-          "إعطاء وجبات خفيفة مالحة",
-          "تقليل المراقبة"
+          "قدم البسكويت المالح والبريتزل كخيار للوجبات الخفيفة بين الوجبات الرئيسية",
+          "تقليل مراقبة العلامات الحيوية وكمية البول إلى مرة واحدة في كل نوبة عمل"
         ],
         correctIndex: 1,
         explanation: "Regular fluids and monitoring correct and prevent deficit. Offering regular oral fluids and tracking intake and output ensures the nurse replaces free water deficits safely in hypernatraemia.",
@@ -7227,16 +7227,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A confused older adult has sodium 160 mmol/L developed over days. The target sodium drop in 24 hours is about:",
         questionAr: "مسن مشوش صوديومه 160 ملي مول/ل تطور خلال أيام. هدف خفض الصوديوم في 24 ساعة نحو:",
         options: [
-          "40 mmol/L",
-          "25 mmol/L",
+          "At least 40 mmol/L reduction",
+          "A drop of 25 mmol/L",
           "10 mmol/L or less",
-          "No limit"
+          "No established upper limit applies"
         ],
         optionsAr: [
-          "40 mmol/L",
-          "25 mmol/L",
+          "انخفاض بمقدار 40 مليمول/لتر على الأقل",
+          "انخفاض بمقدار 25 مليمول/لتر",
           "10 mmol/L أو أقل",
-          "بدون حد"
+          "لا يوجد حد أقصى محدد"
         ],
         correctIndex: 2,
         explanation: "Chronic hypernatraemia should be corrected slowly. Limiting the sodium drop to 10 mmol/L or less per 24 hours prevents rapid osmotic fluid shifts into brain tissue during correction.",
@@ -7247,15 +7247,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with diabetes insipidus is on desmopressin. Which finding suggests too much drug effect?",
         questionAr: "مريض سكري كاذب على ديسموبريسين. أي موجودة توحي بزيادة تأثير الدواء؟",
         options: [
-          "Thirst and polyuria",
-          "Rising sodium",
-          "Dry mouth",
+          "Excessive thirst and increased urine output while on desmopressin therapy",
+          "Serum sodium concentration that continues to rise above normal limits",
+          "Dry mouth sensation and reduced skin turgor observed in the patient",
           "Headache, confusion and falling sodium"
         ],
         optionsAr: [
-          "عطش وكثرة التبول",
-          "ارتفاع الصوديوم",
-          "جفاف الفم",
+          "العطش المفرط وزيادة كمية البول أثناء العلاج بالديسموبريسين",
+          "تركيز الصوديوم في مصل الدم الذي يستمر في الارتفاع فوق الحدود الطبيعية",
+          "لوحظ لدى المريض شعور بجفاف الفم وانخفاض توتر الجلد",
           "صداع، ارتباك وانخفاض الصوديوم"
         ],
         correctIndex: 3,
@@ -7398,15 +7398,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Before giving potassium supplements the nurse should check:",
         questionAr: "قبل إعطاء مكملات البوتاسيوم على الممرضة التحقق من:",
         options: [
-          "Hair colour",
-          "Shoe size",
-          "Skin tone",
+          "The colour of the patient's hair on admission",
+          "The size of the patient's footwear when admitted",
+          "The natural skin tone of the patient's forearm",
           "Urine output and renal function"
         ],
         optionsAr: [
-          "لون الشعر",
-          "مقاس الحذاء",
-          "لون الجلد",
+          "لون شعر المريض عند دخوله المستشفى",
+          "مقاس حذاء المريض عند دخوله المستشفى",
+          "اللون الطبيعي لبشرة ساعد المريض",
           "إخراج البول وظائف الكلى"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض بوتاسيومه 2.4 مع انقباضات بطينية شاذة. الأولوية:",
         options: [
           "Report urgently, cardiac monitoring and IV replacement per order",
-          "Oral banana only",
-          "Wait for repeat test",
-          "Restrict fluids"
+          "Oral potassium supplements alone for the entire nursing shift",
+          "Wait for the results of a repeat serum potassium test before initiating any interventions",
+          "Restrict all intravenous fluid administration to maintain strictly low volume status"
         ],
         optionsAr: [
           "إبلاغ عاجل، مراقبة قلبية وإعطاء وريدي حسب الوصفة",
-          "موز عن طريق الفم فقط",
-          "انتظار إعادة الاختبار",
-          "تقييد السوائل"
+          "مكملات البوتاسيوم الفموية وحدها طوال فترة نوبة التمريض بأكملها",
+          "انتظر نتائج إعادة فحص البوتاسيوم في مصل الدم قبل البدء في أي تدخلات",
+          "يجب قصر إعطاء السوائل عن طريق الوريد على ما يضمن الحفاظ على حالة انخفاض حجم السوائل بشكل صارم"
         ],
         correctIndex: 0,
         explanation: "Severe hypokalaemia with arrhythmia is life-threatening. Severe hypokalaemia with ventricular ectopics requires immediate cardiac monitoring and rapid IV replacement per doctor order.",
@@ -7518,16 +7518,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has pain and redness at the IV site during potassium infusion. The nurse should:",
         questionAr: "مريض لديه ألم واحمرار في موضع الوريدي أثناء تسريب البوتاسيوم. على الممرضة:",
         options: [
-          "Increase the rate",
+          "Increase the infusion rate to complete the therapy more quickly",
           "Slow or stop the infusion and assess the site",
-          "Ignore it",
-          "Flush rapidly"
+          "Ignore the site symptoms and continue the potassium administration",
+          "Administer a rapid intravenous push of the solution"
         ],
         optionsAr: [
-          "زيادة السرعة",
+          "زيادة معدل التسريب لإتمام العلاج بشكل أسرع",
           "إبطاء أو إيقاف التسريب وتقييم الموقع",
-          "تجاهل ذلك",
-          "غسل بسرعة"
+          "تجاهل أعراض الموقع واستمر في إعطاء البوتاسيوم",
+          "إعطاء جرعة سريعة من المحلول عن طريق الحقن الوريدي"
         ],
         correctIndex: 1,
         explanation: "Potassium irritates veins, and pain may signal phlebitis or extravasation.",
@@ -7689,16 +7689,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which food advice is correct for a patient with hyperkalaemia?",
         questionAr: "أي نصيحة غذائية صحيحة لمريض فرط البوتاسيوم؟",
         options: [
-          "Eat more bananas",
-          "Use potassium salt",
+          "Increase the daily intake of banana, potato, and tomato servings for the hyperkalaemia patient",
+          "Substitute regular table salt with a potassium-based salt alternative for seasoning",
           "Limit bananas, potatoes and tomatoes and avoid salt substitutes",
-          "Drink coconut water"
+          "Consume fresh coconut water as a hydrating beverage throughout the day"
         ],
         optionsAr: [
-          "تناول المزيد من الموز",
-          "استخدام ملح البوتاسيوم",
+          "زيادة الكمية اليومية من الموز والبطاطس والطماطم التي يتناولها مريض فرط بوتاسيوم الدم",
+          "استبدل ملح المائدة العادي ببديل ملح يعتمد على البوتاسيوم في التتبيل",
           "التقليل من الموز، البطاطس، والطماطم وتجنب بدائل الملح",
-          "شرب ماء جوز الهند"
+          "تناول ماء جوز الهند الطازج كمشروب مرطب على مدار اليوم"
         ],
         correctIndex: 2,
         explanation: "High-potassium foods and potassium-based substitutes worsen the condition.",
@@ -7730,15 +7730,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض بوتاسيومه 7.1 مع QRS واسع. أي أولوية تمريضية صحيحة؟",
         options: [
           "Emergency call, cardiac monitoring and prepare IV calcium",
-          "Repeat test in the morning",
-          "Offer oral fluids",
-          "Give a banana"
+          "Repeat the serum potassium measurement at the start of the next shift",
+          "Provide warm oral hydration drinks for the patient to consume",
+          "Offer a peeled banana and monitor for hyperkalemia"
         ],
         optionsAr: [
           "اتصال طارئ، مراقبة القلب، وتحضير الكالسيوم الوريدي",
-          "إعادة الفحص في الصباح",
-          "تقديم السوائل الفموية",
-          "إعطاء موزة"
+          "أعد قياس مستوى البوتاسيوم في مصل الدم في بداية النوبة التالية",
+          "تقديم مشروبات دافئة لترطيب الجسم عن طريق الفم للمريض لتناولها",
+          "قدم موزة مقشرة وراقب حالة فرط بوتاسيوم الدم"
         ],
         correctIndex: 0,
         explanation: "This is life-threatening and needs immediate cardiac protection.",
@@ -7749,16 +7749,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on an ACE inhibitor and spironolactone has potassium 5.9 and mild kidney impairment. The nurse should:",
         questionAr: "مريض على مثبط ACE وسبيرونولاكتون بوتاسيومه 5.9 مع قصور كلوي خفيف. على الممرضة:",
         options: [
-          "Increase doses",
+          "Increase the amounts of both ACE inhibitor and spironolactone",
           "Report promptly for medicine review and ECG",
-          "Add potassium",
-          "Ignore"
+          "Administer oral potassium supplements to lower the level",
+          "Ignore the elevated potassium and mild kidney impairment as insignificant"
         ],
         optionsAr: [
-          "زيادة الجرعات",
+          "زيادة جرعات كل من مثبطات الإنزيم المحول للأنجيوتنسين والسبيرونولاكتون",
           "الإبلاغ الفوري لمراجعة الأدوية وتخطيط القلب",
-          "إضافة البوتاسيوم",
-          "التجاهل"
+          "تناول مكملات البوتاسيوم عن طريق الفم لخفض المستوى",
+          "تجاهل ارتفاع مستوى البوتاسيوم والضعف الكلوي الخفيف باعتبارهما غير ذي أهمية"
         ],
         correctIndex: 1,
         explanation: "Combination therapy with renal impairment raises risk, requiring review.",
@@ -7881,15 +7881,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "تظهر علامة تروسو بـ:",
         options: [
           "Carpal spasm when a blood pressure cuff is inflated above systolic",
-          "Facial twitch on tapping",
-          "Knee jerk",
-          "Pupil dilation"
+          "Facial twitch when the facial nerve is tapped lightly in a seated patient",
+          "Knee jerk reflex assessed with the patient lying supine and relaxed",
+          "Pupil dilation checked with a penlight in a dimmed room"
         ],
         optionsAr: [
           "تشنج الرسغ عند نفخ كفة ضغط الدم أعلى من الضغط الانقباضي",
-          "رعشة الوجه عند النقر",
-          "منعكس الركبة",
-          "اتساع حدقة العين"
+          "ارتعاش في الوجه عند النقر برفق على العصب الوجهي لدى مريض جالس",
+          "يتم تقييم رد الفعل الانعكاسي للركبة بينما يكون المريض مستلقياً على ظهره وفي حالة استرخاء",
+          "فحص توسع حدقة العين باستخدام مصباح قلمي في غرفة خافتة الإضاءة"
         ],
         correctIndex: 0,
         explanation: "Ischaemia unmasks tetany in hypocalcaemia. Carpal spasm in Trousseau sign occurs due to hypocalcaemia-induced neuromuscular irritability under ischaemic conditions.",
@@ -7900,16 +7900,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Why is IV calcium given slowly with cardiac monitoring?",
         questionAr: "لماذا يُعطى الكالسيوم الوريدي ببطء مع مراقبة قلبية؟",
         options: [
-          "It causes hypoglycaemia",
+          "It can cause hypoglycaemia in diabetic patients",
           "Rapid infusion can cause arrhythmia",
-          "It causes vomiting only",
-          "It makes the line block"
+          "It causes vomiting only in cases of overdose",
+          "It makes the line block with precipitate"
         ],
         optionsAr: [
-          "يسبب نقص السكر في الدم",
+          "قد يتسبب ذلك في حدوث نقص سكر الدم لدى مرضى السكري",
           "التسريب السريع يمكن أن يسبب عدم انتظام ضربات القلب",
-          "يسبب القيء فقط",
-          "يؤدي إلى انسداد الخط الوريدي"
+          "ولا يتسبب في حدوث القيء إلا في حالات الجرعة الزائدة",
+          "يؤدي ذلك إلى انسداد الخط بسبب الترسبات"
         ],
         correctIndex: 1,
         explanation: "Fast delivery affects cardiac conduction. Rapid IV calcium infusion can cause arrhythmias by altering myocardial cell membrane potential and conduction.",
@@ -7962,14 +7962,14 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         options: [
           "Low albumin lowering total calcium",
           "Hyperparathyroidism",
-          "Vitamin D toxicity",
-          "Dehydration"
+          "Excessive vitamin D intake leading to hypercalcemia",
+          "Fluid shift from third-space dehydration"
         ],
         optionsAr: [
           "انخفاض الألبومين يقلل الكالسيوم الكلي",
-          "فرط نشاط جارات الدرقية",
-          "سمية فيتامين د",
-          "الجفاف"
+          "فرط نشاط الغدة الجار درقية",
+          "الإفراط في تناول فيتامين د يؤدي إلى فرط كالسيوم الدم",
+          "انتقال السوائل نتيجة الجفاف في الفضاء الثالث"
         ],
         correctIndex: 0,
         explanation: "Total calcium falls when albumin binding falls. Albumin binds 40% of total calcium, so low albumin reduces bound calcium.",
@@ -7980,16 +7980,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient on thiazides has persistent hypercalcaemia and kidney stones. Which review is most important?",
         questionAr: "مريض على ثيازيدات لديه فرط كالسيوم مستمر وحصى كلوية. أي مراجعة الأهم؟",
         options: [
-          "Increase thiazide",
+          "Increase the thiazide diuretic dose immediately despite persistent hypercalcaemia",
           "Review medicines and evaluate for hyperparathyroidism",
-          "Give calcium",
-          "Restrict fluids"
+          "Administer oral calcium supplements immediately despite existing kidney stones",
+          "Restrict the patient's fluid intake strictly to minimise urine output"
         ],
         optionsAr: [
-          "زيادة الثيازيد",
+          "زيادة جرعة مدرات البول الثيازيدية على الفور رغم استمرار فرط كالسيوم الدم",
           "مراجعة الأدوية والتقييم بحثاً عن فرط نشاط جارات الدرقية",
-          "إعطاء الكالسيوم",
-          "تقييد السوائل"
+          "يجب تناول مكملات الكالسيوم عن طريق الفم فورًا، حتى في حالة وجود حصوات في الكلى",
+          "يجب تقييد كمية السوائل التي يتناولها المريض بشكل صارم لتقليل كمية البول إلى أدنى حد ممكن"
         ],
         correctIndex: 1,
         explanation: "Thiazides raise calcium and may unmask hyperparathyroidism. Hyperparathyroidism review is key as thiazides may unmask latent disease.",
@@ -8000,16 +8000,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A nurse notes carpopedal spasm and tingling after thyroidectomy. The priority is to:",
         questionAr: "ممرضة لاحظت تشنج اليدين وتنميلاً بعد استئصال الدرقية. الأولوية:",
         options: [
-          "Give oral fluids",
-          "Observe for 24 hours",
+          "Administer oral hydration and monitor intake",
+          "Observe the patient's level of consciousness for 24 hours",
           "Report urgently and prepare IV calcium gluconate",
-          "Restrict calcium"
+          "Limit the administration of calcium supplements"
         ],
         optionsAr: [
-          "إعطاء السوائل الفموية",
-          "المراقبة لمدة 24 ساعة",
+          "توفير السوائل عن طريق الفم ومراقبة كمية السوائل المتناولة",
+          "راقب مستوى وعي المريض لمدة 24 ساعة",
           "الإبلاغ بشكل عاجل وتحضير غلوكونات الكالسيوم الوريدي",
-          "تقييد الكالسيوم"
+          "الحد من تناول مكملات الكالسيوم"
         ],
         correctIndex: 2,
         explanation: "This indicates acute hypocalcaemia needing prompt treatment. IV calcium gluconate is urgent to reverse neuromuscular irritability.",
@@ -8020,15 +8020,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which instruction should be given for IV calcium chloride administration?",
         questionAr: "أي تعليمات تُعطى لإعطاء كلوريد الكالسيوم الوريدي؟",
         options: [
-          "Push in a small hand vein",
-          "Mix with bicarbonate",
-          "Give quickly",
+          "Push via a superficial hand vein and ensure no infiltration occurs",
+          "Mix with bicarbonate solution in the IV tubing before starting the infusion",
+          "Give quickly over a short time period without monitoring the infusion site",
           "Use a large or central vein and avoid extravasation"
         ],
         optionsAr: [
-          "الدفع في وريد يدوي صغير",
-          "الخلط مع البيكربونات",
-          "الإعطاء بسرعة",
+          "ادفع المحقن عبر وريد سطحي في اليد وتأكد من عدم حدوث أي تسرب",
+          "يُخلط مع محلول البيكربونات في أنبوب الحقن الوريدي قبل بدء التسريب",
+          "إعطاء الدواء بسرعة خلال فترة زمنية قصيرة دون مراقبة موقع الحقن",
           "استخدام وريد كبير أو مركزي وتجنب التسرب خارج الوريد"
         ],
         correctIndex: 3,
@@ -8051,16 +8051,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding suggests magnesium toxicity?",
         questionAr: "أي نتيجة توحي بسمية المغنيزيوم؟",
         options: [
-          "Hyperreflexia",
+          "Hyperactive deep tendon reflexes with clonus",
           "Loss of deep tendon reflexes",
-          "Tremor",
-          "Muscle cramps"
+          "Limb tremor at rest with pill-rolling movements",
+          "Severe muscle cramping and spasms of the hands and feet"
         ],
         optionsAr: [
-          "فرط منعكسات الأوتار",
+          "فرط نشاط ردود الفعل الوترية العميقة مصحوبة برعاش",
           "فقدان منعكسات الأوتار العميقة",
-          "رعاش",
-          "تشنجات عضلية"
+          "رعاش الأطراف أثناء الراحة مصحوبًا بحركات تشبه دحرجة حبة دواء",
+          "تشنجات عضلية شديدة وتقلصات في اليدين والقدمين"
         ],
         correctIndex: 1,
         explanation: "Loss of reflexes is an early sign of excess magnesium. Magnesium excess causes neuronal membrane hyperpolarization, reducing reflexes.",
@@ -8071,16 +8071,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "What is the antidote for magnesium toxicity?",
         questionAr: "ما ترياق سمية المغنيزيوم؟",
         options: [
-          "Naloxone",
-          "Vitamin K",
+          "Naloxone injection",
+          "Vitamin K injection",
           "Calcium gluconate",
-          "Protamine"
+          "Protamine sulfate injection"
         ],
         optionsAr: [
-          "نالوكسون",
-          "فيتامين ك",
+          "حقنة النالوكسون",
+          "حقنة فيتامين ك",
           "غلوكونات الكالسيوم",
-          "بروتامين"
+          "حقن كبريتات البروتامين"
         ],
         correctIndex: 2,
         explanation: "Calcium antagonises the effects of magnesium. Calcium gluconate reverses magnesium’s blockade of neuromuscular transmission.",
@@ -8091,15 +8091,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which condition commonly causes hyperphosphataemia?",
         questionAr: "أي حالة تسبب غالباً فرط الفوسفات؟",
         options: [
-          "Refeeding",
-          "Alcoholism",
-          "Diarrhoea",
+          "Refeeding syndrome in a malnourished patient",
+          "Alcoholism with metabolic acidosis",
+          "Diarrhoea with potassium loss",
           "Chronic kidney disease"
         ],
         optionsAr: [
-          "متلازمة إعادة التغذية",
-          "إدمان الكحولات",
-          "إسهال",
+          "متلازمة إعادة التغذية لدى مريض يعاني من سوء التغذية",
+          "إدمان الكحول المصحوب بحموضة استقلابية",
+          "الإسهال المصحوب بفقدان البوتاسيوم",
           "مرض الكلى المزمن"
         ],
         correctIndex: 3,
@@ -8131,16 +8131,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A woman with pre-eclampsia receiving magnesium sulfate has respiratory rate 8 and absent reflexes. The nurse should:",
         questionAr: "امرأة بتسمم حمل تتلقى كبريتات المغنيزيوم معدل تنفسها 8 ومنعكساتها غائبة. على الممرضة:",
         options: [
-          "Increase the rate",
+          "Increase the magnesium sulfate infusion rate rapidly",
           "Stop the infusion, call for help and prepare calcium gluconate",
-          "Continue",
-          "Give oral fluids"
+          "Continue the current magnesium sulfate infusion as planned",
+          "Provide the patient with oral water to drink to maintain hydration"
         ],
         optionsAr: [
-          "زيادة معدل التسريب",
+          "زيادة معدل ضخ محلول كبريتات المغنيسيوم بسرعة",
           "إيقاف التسريب، وطلب المساعدة، وتحضير غلوكونات الكالسيوم",
-          "الاستمرار",
-          "إعطاء سوائل فموية"
+          "استمر في إعطاء التسريب الحالي من كبريتات المغنيسيوم وفقًا للخطة الموضوعة",
+          "قدم للمريض ماءً ليشربه عن طريق الفم للحفاظ على ترطيبه"
         ],
         correctIndex: 1,
         explanation: "These are signs of magnesium toxicity. Calcium gluconate is the antidote; monitor breathing closely.",
@@ -8192,15 +8192,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي نتيجة تخطيط ترتبط بنقص المغنيزيوم؟",
         options: [
           "Prolonged QT and torsades de pointes",
-          "Peaked T waves",
-          "Delta wave",
-          "Shortened PR"
+          "Peaked T waves and prominent U waves",
+          "Delta wave indicating early repolarisation",
+          "Shortened PR interval with a wide QRS complex"
         ],
         optionsAr: [
           "اطالة فترة QT وحدوث تورساد دي بوانت",
-          "موجات T المرتفعة والمستدقة",
-          "موجة دلتا",
-          "قصر فترة PR"
+          "موجات T ذات القمم وموجات U البارزة",
+          "موجة دلتا تشير إلى إعادة الاستقطاب المبكر",
+          "تقصير الفاصل الزمني بين النبضين PR مع اتساع مركب QRS"
         ],
         correctIndex: 0,
         explanation: "Low magnesium predisposes to torsades. Correct magnesium and potassium and monitor the ECG.",
@@ -8211,16 +8211,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Hyperphosphataemia typically causes:",
         questionAr: "فرط الفوسفات يسبب عادة:",
         options: [
-          "Hypercalcaemia",
+          "Hypercalcaemia and muscle weakness",
           "Hypocalcaemia and itching",
-          "Hypernatraemia",
-          "Hypoglycaemia"
+          "Hypernatraemia and increased thirst",
+          "Hypoglycaemia and sweating"
         ],
         optionsAr: [
-          "فرط كالسيوم الدم",
+          "فرط كالسيوم الدم وضعف العضلات",
           "انخفاض كالسيوم الدم وحكة",
-          "فرط صوديوم الدم",
-          "انخفاض سكر الدم"
+          "فرط صوديوم الدم وزيادة العطش",
+          "نقص السكر في الدم والتعرق"
         ],
         correctIndex: 1,
         explanation: "Phosphate binds calcium and lowers it. Binders with meals and dietitian review control phosphate.",
@@ -8251,15 +8251,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Before giving IV magnesium, which assessment is essential?",
         questionAr: "قبل إعطاء المغنيزيوم الوريدي أي تقييم أساسي؟",
         options: [
-          "Hair colour",
-          "Weight only",
-          "Temperature only",
+          "Hair colour documented routinely on the observation chart",
+          "Weight measured only on admission at baseline in the emergency department",
+          "Temperature assessed and recorded precisely once per calendar day during the shift",
           "Reflexes, respiratory rate, blood pressure and urine output"
         ],
         optionsAr: [
-          "لون الشعر",
-          "الوزن فقط",
-          "درجة الحرارة فقط",
+          "يتم تسجيل لون الشعر بشكل روتيني في سجل الملاحظة",
+          "تم قياس الوزن عند الدخول فقط كقيمة أساسية في قسم الطوارئ",
+          "يتم قياس درجة الحرارة وتسجيلها بدقة مرة واحدة في اليوم التقويمي خلال فترة العمل",
           "المنعكسات، ومعدل التنفس، وضغط الدم، وكمية البول الناتجة"
         ],
         correctIndex: 3,
@@ -8272,15 +8272,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض حماض كيتوني عولج بالإنسولين وأصابه ضعف وضيق نفس وفوسفاته 0.3 ملي مول/ل. على الممرضة:",
         options: [
           "Report urgently for phosphate replacement",
-          "Give more insulin",
-          "Restrict fluids",
-          "Reassure"
+          "Administer a supplementary dose of rapid-acting insulin",
+          "Limit the patient's intravenous fluid intake",
+          "Reassure the patient that these symptoms are a normal part of recovery"
         ],
         optionsAr: [
           "الإبلاغ بشكل عاجل لتعويض الفوسفات",
-          "إعطاء المزيد من الإنسولين",
-          "تقييد السوائل",
-          "طمأنة المريض"
+          "إعطاء جرعة تكميلية من الأنسولين سريع المفعول",
+          "الحد من كمية السوائل التي يتناولها المريض عن طريق الوريد",
+          "طمأن المريض بأن هذه الأعراض هي جزء طبيعي من عملية التعافي"
         ],
         correctIndex: 0,
         explanation: "Severe hypophosphataemia can cause respiratory muscle failure.",
@@ -8302,16 +8302,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Normal adult urine output over 24 hours is about:",
         questionAr: "إخراج البول الطبيعي للبالغ خلال 24 ساعة نحو:",
         options: [
-          "100 mL",
-          "3,500 mL",
+          "As little as 100 milliliters per day",
+          "Approximately 3,500 milliliters daily",
           "1,000 to 2,000 mL",
-          "5,000 mL"
+          "Up to 5,000 milliliters total output"
         ],
         optionsAr: [
-          "100 مل",
-          "3,500 مل",
+          "ما لا يزيد عن 100 ملليلتر يوميًا",
+          "حوالي 3,500 ملليلتر يوميًا",
           "1,000 إلى 2,000 مل",
-          "5,000 مل"
+          "إجمالي الإنتاج يصل إلى 5,000 ملليلتر"
         ],
         correctIndex: 2,
         explanation: "This corresponds to about 0.5 to 1 mL/kg/hour. Normal output reflects adequate hydration and kidney function.",
@@ -8362,16 +8362,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which dipstick result suggests UTI?",
         questionAr: "أي نتيجة شريط توحي بعدوى المسالك؟",
         options: [
-          "Negative for all",
+          "Leukocyte esterase absent and nitrite negative",
           "Positive nitrites and leukocytes",
-          "Trace glucose",
-          "Negative ketones"
+          "Bilirubin trace on reagent strip only",
+          "Ketone bodies undetected by dipstick analysis"
         ],
         optionsAr: [
-          "سلبي لجميع العناصر",
+          "غياب إنزيم إستيراز الكريات البيضاء وسلبية النتريت",
           "إيجابية النتريت وكرات الدم البيضاء",
-          "أثر طفيف للجلوكوز",
-          "كيتونات سلبية"
+          "توجد آثار ضئيلة من البيليروبين على شريط الكاشف فقط",
+          "أجسام الكيتون التي لا يمكن الكشف عنها بواسطة تحليل شريط القياس"
         ],
         correctIndex: 1,
         explanation: "Bacteria convert nitrate to nitrite, and white cells indicate inflammation.",
@@ -8382,16 +8382,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A midstream urine sample is collected by:",
         questionAr: "تُجمع عينة منتصف التدفق عن طريق:",
         options: [
-          "Taking the first drops",
-          "Taking the last drops",
+          "Collect the first drops of urine directly into the specimen container before voiding begins before the stream is established",
+          "Obtain the last drops of urine after voiding into the specimen container",
           "Cleaning the genital area, passing a little urine, then collecting the midstream",
-          "Collecting from the bedpan"
+          "Drain urine from the collection bag immediately following the patient's voiding event"
         ],
         optionsAr: [
-          "أخذ القطرات الأولى",
-          "أخذ القطرات الأخيرة",
+          "اجمع القطرات الأولى من البول مباشرةً في وعاء العينة قبل بدء التبول وقبل أن يستقر تدفق البول",
+          "قم بجمع آخر قطرات من البول بعد التبول في وعاء العينة",
           "تنظيف المنطقة التناسلية، ومرور كمية قليل من البول، ثم جمع عينة منتصف البول",
-          "الجمع من قصرية السرير"
+          "قم بتصريف البول من كيس التجميع فور انتهاء المريض من التبول"
         ],
         correctIndex: 2,
         explanation: "Discarding the first flow washes away skin bacteria and reduces sample contamination.",
@@ -8423,15 +8423,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض بال 150 مل في 8 ساعات. على الممرضة:",
         options: [
           "Report oliguria and assess fluid status",
-          "Document and continue",
-          "Encourage caffeine",
-          "Restrict fluids"
+          "Document the output and continue current orders",
+          "Encourage oral caffeine intake to stimulate diuresis",
+          "Restrict all oral fluid intake immediately"
         ],
         optionsAr: [
           "الإبلاغ عن قلة البول وتقييم حالة السوائل",
-          "توثيق الحالة والاستمرار",
-          "تشجيع تناول الكافيين",
-          "تقييد السوائل"
+          "توثيق النتائج ومواصلة تنفيذ الطلبات الحالية",
+          "تشجيع تناول الكافيين عن طريق الفم لتحفيز إدرار البول",
+          "توقف فورًا عن تناول أي سوائل عن طريق الفم"
         ],
         correctIndex: 0,
         explanation: "This is far below expected output and needs urgent review. Output this low signals poor kidney perfusion, so fluid status and causes need urgent assessment.",
@@ -8503,15 +8503,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "امرأة لديها عسر بول وحمى وألم خاصرة يجب أن:",
         options: [
           "Assessed promptly for pyelonephritis and have urine cultured",
-          "Told to drink cranberry juice only",
-          "Sent home without testing",
-          "Advised to restrict fluids"
+          "Told to drink cranberry juice only and nothing else by mouth",
+          "Sent home without urine testing or labs despite symptoms",
+          "Advised to restrict fluids severely to reduce output and prevent further irritation of the urethra"
         ],
         optionsAr: [
           "تقييمها فوراً للتحقق من التهاب الحويضة والكلية وإجراء مزرعة للبول",
-          "يُنصح بشرب عصير التوت البري فقط",
-          "إرسالها للمنزل دون إجراء اختبارات",
-          "يُنصح بتقييد السوائل"
+          "طُلب منه أن يشرب عصير التوت البري فقط دون أي شيء آخر عن طريق الفم",
+          "أُعيد إلى المنزل دون إجراء فحص البول أو الفحوصات المخبرية رغم ظهور الأعراض",
+          "يُنصح بتقليل تناول السوائل بشكل كبير لتقليل كمية البول ومنع حدوث مزيد من تهيج مجرى البول"
         ],
         correctIndex: 0,
         explanation: "Flank pain and fever suggest upper tract infection needing prompt treatment.",
@@ -8522,16 +8522,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which documentation is best for urinary assessment?",
         questionAr: "أي توثيق أفضل لتقييم التبول؟",
         options: [
-          "Voided",
+          "Voided without recording output measurements",
           "Time, volume, colour, clarity, odour and any symptoms",
-          "Normal",
-          "OK"
+          "Normal appearing urine with no further assessment required",
+          "OK to discontinue fluid intake immediately without physician order or nursing assessment"
         ],
         optionsAr: [
-          "تم التبول",
+          "تم إلغاء العملية دون تسجيل قياسات المخرجات",
           "الوقت، الحجم، اللون، درجة الصفاء، الرائحة، وأي أعراض مصاحبة",
-          "طبيعي",
-          "جيد"
+          "بول ذو مظهر طبيعي ولا يحتاج إلى مزيد من الفحوصات",
+          "لا بأس بوقف تناول السوائل فورًا دون أمر من الطبيب أو تقييم من طاقم التمريض"
         ],
         correctIndex: 1,
         explanation: "Specific, measurable details support trend monitoring. Documenting odour helps detect infections early via specific signs.",
@@ -8553,15 +8553,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding suggests acute urinary retention?",
         questionAr: "أي نتيجة توحي باحتباس البول الحاد؟",
         options: [
-          "Pale polyuria",
-          "Dry mouth",
+          "Pale polyuria indicating diabetes insipidus",
+          "Dry mouth with excessive thirst",
           "Dysuria without distension",
           "Suprapubic pain with inability to void"
         ],
         optionsAr: [
-          "بولياريا باهتة",
-          "جفاف الفم",
-          "عسر التبول بدون امتلاء",
+          "بوال شاحب يشير إلى الإصابة بمرض السكري الكاذب",
+          "جفاف الفم مصحوبًا بعطش شديد",
+          "صعوبة في التبول دون انتفاخ",
           "ألم فوق العانة مع عدم القدرة على التبول"
         ],
         correctIndex: 3,
@@ -8574,15 +8574,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي فئة دوائية قد تسبب الاحتباس؟",
         options: [
           "Anticholinergics",
-          "Diuretics",
-          "Insulin",
-          "Vitamin C"
+          "Loop diuretics",
+          "Insulin injections",
+          "Vitamin C supplements"
         ],
         optionsAr: [
           "مضادات الكولين",
-          "مدرات البول",
-          "الأنسولين",
-          "فيتامين سي"
+          "مدرات البول من فئة الحلقة",
+          "حقن الأنسولين",
+          "مكملات فيتامين ج"
         ],
         correctIndex: 0,
         explanation: "Anticholinergics reduce bladder contraction. Anticholinergics block acetylcholine, impairing detrusor muscle contraction.",
@@ -8593,16 +8593,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A bladder scanner measures:",
         questionAr: "يقيس ماسح المثانة:",
         options: [
-          "Blood pressure",
+          "Systemic blood pressure",
           "Post-void residual volume",
-          "Heart rate",
-          "Temperature"
+          "Heart rate variability during surgery",
+          "Temperature regulation in neonates"
         ],
         optionsAr: [
-          "ضغط الدم",
+          "ضغط الدم الجهازي",
           "حجم المتبقي بعد التبول",
-          "معدل ضربات القلب",
-          "درجة الحرارة"
+          "تقلب معدل ضربات القلب أثناء الجراحة",
+          "تنظيم درجة الحرارة لدى الأطفال حديثي الولادة"
         ],
         correctIndex: 1,
         explanation: "It estimates urine left in the bladder. Post-void residual volume identifies incomplete bladder emptying.",
@@ -8633,15 +8633,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A postoperative patient has not voided in 8 hours and has suprapubic discomfort. First action?",
         questionAr: "مريض بعد جراحة لم يتبول منذ 8 ساعات ولديه انزعاج فوق العانة. الإجراء الأول؟",
         options: [
-          "Give more opioids",
-          "Restrict fluids",
-          "Wait overnight",
+          "Administer additional opioid medication as prescribed for comfort",
+          "Limit all oral and intravenous fluids",
+          "Wait overnight before initiating any further clinical assessment",
           "Palpate or scan the bladder and report"
         ],
         optionsAr: [
-          "إعطاء المزيد من المواد الأفيونية",
-          "تقييد السوائل",
-          "الانتظار طوال الليل",
+          "يُعطى دواء أفيوني إضافي وفقًا للوصفة الطبية من أجل الراحة",
+          "تقييد جميع السوائل التي تُتناول عن طريق الفم أو الوريد",
+          "انتظر حتى صباح اليوم التالي قبل الشروع في أي تقييم سريري إضافي",
           "جس أو فحص المثانة والإبلاغ"
         ],
         correctIndex: 3,
@@ -8693,16 +8693,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which intervention helps prevent retention in elderly patients?",
         questionAr: "أي تدخل يساعد في منع الاحتباس عند المسنين؟",
         options: [
-          "Withhold fluids",
-          "Give anticholinergics",
+          "Discontinue all IV and PO fluid orders for the patient",
+          "Prescribe an anticholinergic medication to the patient",
           "Treat constipation and mobilise early",
-          "Bed rest"
+          "Maintain strict bed rest with catheter immobilization"
         ],
         optionsAr: [
-          "حجب السوائل",
-          "إعطاء مضادات الكولين",
+          "أوقفوا جميع أوامر إعطاء السوائل عن طريق الوريد وعن طريق الفم للمريض",
+          "وصف دواءً مضادًا للكولين للمريض",
           "علاج الإمساك والتحرك المبكر",
-          "الراحة في السرير"
+          "الالتزام بالراحة التامة في الفراش مع تثبيت القسطرة"
         ],
         correctIndex: 2,
         explanation: "Constipation and immobility compress the urethra and bladder neck.",
@@ -8753,16 +8753,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient receiving opioids and anticholinergics has a distended bladder and agitation. The best approach is:",
         questionAr: "مريض يتلقى أفيونات ومضادات كولين لديه مثانة متسعة وهياج. أفضل نهج:",
         options: [
-          "Increase sedation",
+          "Enhance the level of sedation to patient comfort endpoints",
           "Assess the bladder, report and review the medicines",
-          "Restrict fluids",
-          "Reassure only"
+          "Limit oral and intravenous fluid intake strictly",
+          "Provide verbal reassurance without physical intervention"
         ],
         optionsAr: [
-          "زيادة التهدئة",
+          "زيادة مستوى التخدير حتى بلوغ معايير راحة المريض",
           "تقييم المثانة والإبلاغ ومراجعة الأدوية",
-          "تقييد السوائل",
-          "الطمأنة فقط"
+          "الالتزام الصارم بالحد من تناول السوائل عن طريق الفم وعن طريق الوريد",
+          "تقديم الطمأنينة اللفظية دون تدخل جسدي"
         ],
         correctIndex: 1,
         explanation: "Medicines are reversible contributors; agitation can be due to retention.",
@@ -8773,16 +8773,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The nurse is unable to pass a catheter in a man with retention. The next step is to:",
         questionAr: "ممرضة لا تستطيع إدخال قسطرة عند رجل بالاحتباس. الخطوة التالية:",
         options: [
-          "Force the catheter",
-          "Use a larger catheter",
+          "Force the catheter into the urethra against resistance",
+          "Use a larger catheter to bypass the obstruction",
           "Stop and escalate to a senior or urology clinician",
-          "Try repeatedly"
+          "Try repeatedly despite initial inability to pass"
         ],
         optionsAr: [
-          "إدخال القسطرة بالقوة",
-          "استخدام قسطرة أكبر",
+          "أدخل القسطرة في الإحليل رغم وجود مقاومة",
+          "استخدم قسطرة أكبر حجمًا لتجاوز الانسداد",
           "التوقف والتصعيد إلى اختصاصي أقدم أو أخصائي مسالك بولية",
-          "المحاولة بشكل متكرر"
+          "حاول مرارًا وتكرارًا رغم عدم قدرتك في البداية على اجتياز الاختبار"
         ],
         correctIndex: 2,
         explanation: "Forcing can cause urethral trauma; escalation is safest. Forcing a catheter risks urethral trauma and false passage formation.",
@@ -8824,16 +8824,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The drainage bag should be positioned:",
         questionAr: "يجب وضع كيس التصريف:",
         options: [
-          "On the bed",
+          "Position the drainage bag on the bed surface",
           "Below bladder level and off the floor",
-          "Above the bladder",
-          "On the floor"
+          "Position the drainage bag above bladder level on the bedside locker",
+          "Position the drainage bag directly on the floor"
         ],
         optionsAr: [
-          "على السرير",
+          "ضع كيس التصريف على سطح السرير",
           "تحت مستوى المثانة وبعيداً عن الأرض",
-          "فوق المثانة",
-          "على الأرض"
+          "ضع كيس التصريف فوق مستوى المثانة على الخزانة الموجودة بجانب السرير",
+          "ضع كيس التصريف مباشرةً على الأرض"
         ],
         correctIndex: 1,
         explanation: "This prevents backflow and contamination. Below bladder level, gravity drains urine away and prevents backflow; off the floor, the bag avoids contamination.",
@@ -8885,15 +8885,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مسن مقسطر أصابه تشوش جديد وحرارته 38.4 م. تشتبه الممرضة في:",
         options: [
           "CAUTI or urosepsis",
-          "Dehydration only",
-          "Pain only",
-          "Dementia"
+          "Dehydration only, with no infection present",
+          "Pain only as the primary explanation for the new confusion and fever",
+          "Dementia as the underlying cause"
         ],
         optionsAr: [
           "التهاب المسالك البولية المرتبط بالقسطرة أو تعفن الدم البولي",
-          "جفاف فقط",
-          "ألم فقط",
-          "خرف"
+          "جفاف فقط، دون وجود أي عدوى",
+          "الألم هو التفسير الرئيسي الوحيد لحالة الارتباك والحمى الجديدة",
+          "الخرف باعتباره السبب الأساسي"
         ],
         correctIndex: 0,
         explanation: "Delirium and fever are common presentations of urinary infection in older adults.",
@@ -8904,16 +8904,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Urine leaks around a catheter. Which cause should be checked first?",
         questionAr: "تسرب البول حول القسطرة. أي سبب يُفحص أولاً؟",
         options: [
-          "Overhydration only",
+          "Overhydration in a postoperative patient only",
           "Blockage, constipation or bladder spasm",
-          "Oversized bag",
-          "Weight gain"
+          "Oversized drainage bag with a closed system",
+          "Weight gain from fluid retention after surgery"
         ],
         optionsAr: [
-          "فرط الترطيب فقط",
+          "الإفراط في الترطيب لدى المريض في مرحلة ما بعد الجراحة فقط",
           "الانسداد أو الإمساك أو تقلصات المثانة",
-          "كيس كبير الحجم",
-          "زيادة الوزن"
+          "كيس تصريف كبير الحجم بنظام مغلق",
+          "زيادة الوزن الناتجة عن احتباس السوائل بعد الجراحة"
         ],
         correctIndex: 1,
         explanation: "Bypassing indicates drainage problems, often from constipation or blockage.",
@@ -8924,16 +8924,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which is the correct way to obtain a catheter specimen?",
         questionAr: "ما الطريقة الصحيحة للحصول على عينة قسطرة؟",
         options: [
-          "Disconnect the bag",
-          "Take from the bag",
+          "Disconnect the bag from the drainage system and discard the sample",
+          "Take specimen from the urinary bag outlet without aseptic technique",
           "Clean the sampling port and aspirate with a sterile syringe",
-          "Pour from the tubing"
+          "Pour from the tubing into a specimen container without cleaning the port"
         ],
         optionsAr: [
-          "فصل الكيس",
-          "الأخذ من الكيس",
+          "افصل الكيس عن نظام التصريف وتخلص من العينة",
+          "أخذ عينة من مخرج كيس البول دون اتباع تقنية التعقيم",
           "تنظيف منفذ العينات والسحب بسرنجة معقمة",
-          "الصب من الأنبوب"
+          "اسكب المحتوى من الأنبوب إلى وعاء العينة دون تنظيف المنفذ"
         ],
         correctIndex: 2,
         explanation: "The port preserves the closed system and sterility. Sampling from the cleaned port keeps the closed drainage system intact, unlike taking urine from the bag.",
@@ -8965,15 +8965,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض بقسطرة طويلة الأمد بلا أعراض وبول عكر. ما الصحيح؟",
         options: [
           "Do not culture or treat unless symptomatic",
-          "Start antibiotics",
-          "Change the catheter daily",
-          "Irrigate the bladder"
+          "Start empirical antibiotic therapy after obtaining a urine specimen",
+          "Change the catheter daily in the morning before breakfast",
+          "Irrigate the bladder with sterile saline using a closed system"
         ],
         optionsAr: [
           "عدم إجراء مزرعة أو علاج ما لم تظهر أعراض",
-          "بدء المضادات الحيوية",
-          "تغيير القسطرة يومياً",
-          "ري المثانة"
+          "ابدأ العلاج بالمضادات الحيوية بناءً على الفحوصات بعد الحصول على عينة بول",
+          "يجب تغيير القسطرة يوميًا في الصباح قبل الإفطار",
+          "شطف المثانة بمحلول ملحي معقم باستخدام نظام مغلق"
         ],
         correctIndex: 0,
         explanation: "Asymptomatic bacteriuria is common and treatment promotes resistance.",
@@ -9004,16 +9004,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A catheterised patient has haematuria, hypotension and pulse 120 after a fall. First action?",
         questionAr: "مريض مقسطر لديه بيلة دم وهبوط ضغط ونبض 120 بعد سقوط. الإجراء الأول؟",
         options: [
-          "Increase the catheter size",
-          "Flush the catheter",
+          "Increase the catheter size to a larger gauge",
+          "Flush the indwelling catheter with sterile saline forcibly without assessing the patient first",
           "Assess ABCs and escalate urgently",
-          "Remove the bag"
+          "Remove the urinary drainage bag from the system"
         ],
         optionsAr: [
-          "زيادة حجم القسطرة",
-          "غسل القسطرة",
+          "زيادة حجم القسطرة إلى قياس أكبر",
+          "شطف القسطرة المزروعة بمحلول ملحي معقم بقوة دون تقييم حالة المريض أولاً",
           "تقييم مجرى التنفس والتهوية والدورة الدموية والتصعيد بشكل عاجل",
-          "إزالة الكيس"
+          "أزل كيس تصريف البول من النظام"
         ],
         correctIndex: 2,
         explanation: "Haemodynamic compromise needs urgent assessment and escalation.",
@@ -9024,15 +9024,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The nurse is asked to give routine bladder irrigation daily to prevent infection. The best response is:",
         questionAr: "طُلب من الممرضة إجراء غسيل مثانة يومي روتيني لمنع العدوى. أفضل استجابة:",
         options: [
-          "Do it quickly",
-          "Irrigate twice",
-          "Use antibiotics in irrigation",
+          "Do it quickly without assessing the catheter or drainage system",
+          "Irrigate twice the standard volume of sterile solution",
+          "Use antibiotics in irrigation fluid as a routine measure",
           "Question it because routine irrigation is not recommended"
         ],
         optionsAr: [
-          "القيام بذلك بسرعة",
-          "الري مرتين",
-          "استخدام المضادات الحيوية في الري",
+          "افعل ذلك بسرعة دون فحص القسطرة أو نظام التصريف",
+          "قم بغسل المنطقة بكمية من المحلول المعقم تبلغ ضعف الكمية القياسية",
+          "استخدام المضادات الحيوية في سائل الري كإجراء روتيني",
           "الاستفسار لأن الري الروتيني غير موصى به"
         ],
         correctIndex: 3,
@@ -9055,16 +9055,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Bristol stool type 4 represents:",
         questionAr: "النوع 4 في مقياس بريستول يمثل:",
         options: [
-          "Hard lumps",
+          "Hard lumps requiring straining during defecation",
           "Normal soft formed stool",
-          "Watery stool",
-          "Pellets"
+          "Watery stool with frequent loose bowel movements",
+          "Small pellet-like stools that are difficult to pass"
         ],
         optionsAr: [
-          "كتل صلبة",
+          "كتل صلبة تتطلب بذل جهد أثناء التبرز",
           "براز لِين ومتشكل طبيعي",
-          "براز مائي",
-          "كريات صلبة"
+          "براز مائي مصحوب بتكرار التبرز الرخو",
+          "براز صغير يشبه الحبيبات ويصعب إخراجه"
         ],
         correctIndex: 1,
         explanation: "Types 3 and 4 are considered normal. Types one and two suggest constipation; five to seven diarrhoea.",
@@ -9075,16 +9075,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which colour of stool suggests upper GI bleeding?",
         questionAr: "أي لون براز يوحي بنزف الجهاز الهضمي العلوي؟",
         options: [
-          "Brown",
-          "Yellow",
+          "Solid brown and well-formed",
+          "Bright yellow and liquid",
           "Black and tarry",
-          "Green"
+          "Green and frothy"
         ],
         optionsAr: [
-          "بني",
-          "أصفر",
+          "بني صلب ومتناسق الشكل",
+          "أصفر فاتح وسائل",
           "أسود وقطراني",
-          "أخضر"
+          "خضراء ورغوية"
         ],
         correctIndex: 2,
         explanation: "Melaena indicates digested blood. Black tarry stool is digested blood until proven otherwise.",
@@ -9116,15 +9116,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "الألياف اليومية الموصى بها للبالغين نحو:",
         options: [
           "25 to 30 g",
-          "5 g",
-          "60 g",
-          "100 g"
+          "About 5 g daily",
+          "About 60 g daily",
+          "About 100 g daily"
         ],
         optionsAr: [
           "25 إلى 30 غرام",
-          "5 غرام",
-          "60 غرام",
-          "100 غرام"
+          "حوالي 5 غرامات يوميًا",
+          "حوالي 60 غرامًا يوميًا",
+          "حوالي 100 غرام يوميًا"
         ],
         correctIndex: 0,
         explanation: "Fibre supports stool bulk and transit. Increase fibre gradually with fluid to avoid bloating.",
@@ -9135,16 +9135,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient says he has not opened his bowels daily for years but is comfortable and passes soft stool every 2 days. The nurse should:",
         questionAr: "مريض يقول إنه لا يتغوط يومياً منذ سنوات لكنه مرتاح ويُخرج برازاً طرياً كل يومين. على الممرضة:",
         options: [
-          "Give laxatives",
+          "Prescribe a stimulant laxative at breakfast",
           "Reassure that this can be normal",
-          "Start an enema",
-          "Refer urgently"
+          "Administer a cleansing enema now",
+          "Refer to gastroenterology for urgent review"
         ],
         optionsAr: [
-          "إعطاء ملينات",
+          "وصف ملينًا منبهًا مع وجبة الإفطار",
           "الطمأنة بأن هذا قد يكون طبيعياً",
-          "بدء حقنة شرجية",
-          "التحويل بشكل عاجل"
+          "قم بإعطاء حقنة شرجية منظفة الآن",
+          "يرجى إحالة المريض إلى قسم أمراض الجهاز الهضمي لإجراء فحص عاجل"
         ],
         correctIndex: 1,
         explanation: "Normal frequency varies; comfort and stool form matter. Normal frequency ranges widely, so comfort, stool form and absence of change matter more than a daily habit.",
@@ -9155,16 +9155,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding requires urgent assessment?",
         questionAr: "أي موجودة تحتاج تقييماً عاجلاً؟",
         options: [
-          "Soft stool daily",
-          "Mild bloating",
+          "A soft bowel movement occurring every day",
+          "Mild abdominal bloating without pain",
           "Fresh rectal bleeding with dizziness",
-          "Normal Bristol 4"
+          "A Bristol Stool Scale type 4 result"
         ],
         optionsAr: [
-          "براز لِين يومياً",
-          "انتفاخ خفيف",
+          "تبرز ناعم يحدث يوميًا",
+          "انتفاخ خفيف في البطن دون ألم",
           "نزيف مستقيمي حديث مع دوخة",
-          "برستول 4 الطبيعي"
+          "نتيجة من النوع 4 وفقًا لمقياس بريستول للبراز"
         ],
         correctIndex: 2,
         explanation: "Bleeding with hypovolaemic symptoms may signal haemorrhage. Dizziness with bleeding suggests volume loss needing immediate action.",
@@ -9175,15 +9175,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which position best helps defecation?",
         questionAr: "أي وضعية تساعد على التغوط أكثر؟",
         options: [
-          "Lying flat",
-          "Standing",
-          "Prone",
+          "Recumbent with the head of the bed flat",
+          "Standing erect without any upper or lower extremity support or bracing",
+          "Prone with the torso flat against the mattress and head turned to one side",
           "Sitting with knees above hips and feet supported"
         ],
         optionsAr: [
-          "الاستلقاء بشكل مسطح",
-          "الوقوف",
-          "الاستلقاء على البطن",
+          "سرير مستلقٍ مع مسند رأس مسطح",
+          "الوقوف منتصبًا دون أي دعم أو تثبيت للأطراف العلوية أو السفلية",
+          "في وضعية الانبطاح، مع الجذع مستويًا على المرتبة والرأس مائلًا إلى أحد الجانبين",
           "الجلوس مع رفع الركبتين فوق الوركين ودعم القدمين"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال الأكثر فائدة في تاريخ الأمعاء؟",
         options: [
           "Has there been any recent change in your usual pattern?",
-          "Do you like vegetables?",
-          "How old are you?",
-          "What is your job?"
+          "Do you prefer fresh seasonal vegetables over frozen ones?",
+          "How old were you when you started your formal education?",
+          "What industry does your current employment involve?"
         ],
         optionsAr: [
           "هل حدث أي تغير مؤخرًا في نمطك المعتاد؟",
-          "هل تحب الخضروات؟",
-          "كم عمرك؟",
-          "ما هي مهنتك؟"
+          "هل تفضل الخضروات الموسمية الطازجة على المجمدة؟",
+          "كم كان عمرك عندما بدأت تعليمك النظامي؟",
+          "ما هو المجال الذي تعمل فيه حاليًا؟"
         ],
         correctIndex: 0,
         explanation: "A change in habit is a key sign requiring follow-up. A recent change from the usual pattern can signal bowel disease, whereas a lifelong pattern is usually benign.",
@@ -9215,16 +9215,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Bowel sounds are assessed by:",
         questionAr: "تُقيَّم أصوات الأمعاء بـ:",
         options: [
-          "Palpation first",
+          "Palpation first to evaluate abdominal masses",
           "Auscultation before palpation",
-          "X-ray only",
-          "Percussion only"
+          "X-ray only to confirm gastrointestinal status",
+          "Percussion only to assess fluid presence"
         ],
         optionsAr: [
-          "الجس أولاً",
+          "يُبدأ بالجس لتقييم الأورام البطنية",
           "التصيُّت قبل جس البطن",
-          "تصوير بالأشعة السينية فقط",
-          "القرع فقط"
+          "يُستخدم التصوير بالأشعة السينية فقط لتأكيد حالة الجهاز الهضمي",
+          "يقتصر الفحص على الإصوات النقرية فقط لتقييم وجود السوائل"
         ],
         correctIndex: 1,
         explanation: "Palpation can alter bowel sounds. Inspect first, then auscultate, percuss and palpate last.",
@@ -9235,16 +9235,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "An older adult on opioids has not passed stool for 5 days and has abdominal distension and vomiting. This most suggests:",
         questionAr: "مسن على أفيونات لم يتغوط 5 أيام ولديه انتفاخ وقيء. هذا يوحي بـ:",
         options: [
-          "Normal slowing",
-          "Gastritis only",
+          "Normal colonic transit delay in elderly patients",
+          "Gastritis accompanied by abdominal discomfort",
           "Faecal impaction or obstruction",
-          "Dehydration only"
+          "Dehydration specifically in bedridden older adults"
         ],
         optionsAr: [
-          "تباطؤ طبيعي",
-          "التهاب المعدة فقط",
+          "تأخر العبور الطبيعي في القولون لدى المرضى المسنين",
+          "التهاب المعدة المصحوب بألم في البطن",
           "انحشار برازي أو انسداد",
-          "جفاف فقط"
+          "الجفاف، ولا سيما لدى كبار السن طريحي الفراش"
         ],
         correctIndex: 2,
         explanation: "Distension and vomiting with no stool need urgent review. Opioids cause slowed motility; vomiting suggests bowel obstruction.",
@@ -9255,15 +9255,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which entry is best for documenting bowel function?",
         questionAr: "أي تدوين الأفضل لتوثيق وظيفة الأمعاء؟",
         options: [
-          "Bowels open",
-          "Normal",
-          "Regular",
+          "Record that the bowels have opened without further specification",
+          "Document bowel movements as within normal limits without detail",
+          "Note that the patient has regular bowel movements without consistency",
           "Bristol type 5, large amount, brown, no blood, 08:30"
         ],
         optionsAr: [
-          "الأمعاء مفتوحة",
-          "طبيعي",
-          "منتظم",
+          "يُذكر أن الأمعاء قد تفرغت دون أي تفاصيل إضافية",
+          "تسجيل حالات التبرز على أنها ضمن الحدود الطبيعية دون تفاصيل",
+          "يرجى ملاحظة أن المريض يتبرز بانتظام دون أن يكون البراز متماسكًا",
           "برستول نوع 5، كمية كبيرة، بني، بدون دم، 08:30"
         ],
         correctIndex: 3,
@@ -9276,15 +9276,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض محرج من الصندوق يتجنب التغوط. أي نهج تمريضي الأفضل؟",
         options: [
           "Provide privacy and a commode if possible and reassure",
-          "Ignore it",
-          "Give laxatives",
-          "Insist on bedpan use"
+          "Ignore the patient's discomfort and leave them in the room",
+          "Administer stimulant laxatives immediately to promote evacuation",
+          "Insist on bedpan use to maintain routine hygiene schedules"
         ],
         optionsAr: [
           "توفير الخصوصية وكرسي مرحاض متنقل إن أمكن مع الطمأنة",
-          "تجاهل الأمر",
-          "إعطاء ملينات",
-          "الإصرار على استخدام سلطانية الفراش"
+          "تجاهل انزعاج المريض واتركه في الغرفة",
+          "قم بإعطاء ملينات منشطة على الفور لتسهيل التبرز",
+          "الإصرار على استخدام وعاء التبول للحفاظ على جداول النظافة الروتينية"
         ],
         correctIndex: 0,
         explanation: "Privacy and dignity prevent withholding and constipation. Privacy and a commode restore a normal posture and dignity, so embarrassment no longer causes withholding.",
@@ -9326,15 +9326,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which habit helps prevent constipation?",
         questionAr: "أي عادة تساعد في منع الإمساك؟",
         options: [
-          "Ignoring the urge",
-          "Low-fibre diet",
-          "Bed rest",
+          "Ignore the urge to defecate until a convenient time after meals",
+          "Consume a low-fibre diet consisting primarily of refined grains",
+          "Remain on bed rest for prolonged periods to reduce bowel stimulation",
           "Regular fluids, fibre and exercise"
         ],
         optionsAr: [
-          "تجاهل الرغبة",
-          "نظام غذائي منخفض الألياف",
-          "الراحة في السرير",
+          "تجاهل الرغبة في التبرز حتى يحين الوقت المناسب بعد الوجبات",
+          "اتبع نظامًا غذائيًّا منخفض الألياف يتكون أساسًا من الحبوب المكررة",
+          "الالتزام بالراحة في الفراش لفترات طويلة لتقليل تحفيز الأمعاء",
           "السوائل المنتظمة، الألياف والتمارين"
         ],
         correctIndex: 3,
@@ -9386,16 +9386,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient is starting regular opioids. The best nursing approach is to:",
         questionAr: "مريض يبدأ أفيونات منتظمة. أفضل نهج تمريضي:",
         options: [
-          "Wait for constipation",
-          "Restrict fluids",
+          "Prescribe a laxative only after the patient develops constipation",
+          "Limit the patient's fluid intake to reduce bowel movements",
           "Ensure a laxative is prescribed from the start",
-          "Avoid fibre"
+          "Instruct the patient to avoid dietary fibre completely"
         ],
         optionsAr: [
-          "انتظار حدوث الإمساك",
-          "تقييد السوائل",
+          "لا توصف المسهلات إلا بعد إصابة المريض بالإمساك",
+          "قلل من كمية السوائل التي يتناولها المريض لتقليل عدد مرات التبرز",
           "التأكد من وصف ملين منذ البداية",
-          "تجنب الألياف"
+          "اطلب من المريض تجنب الألياف الغذائية تمامًا"
         ],
         correctIndex: 2,
         explanation: "Opioid constipation is predictable and preventable. Opioid constipation does not wear off with tolerance, so a laxative starts with the opioid rather than after impaction.",
@@ -9446,16 +9446,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Cardiac patients should avoid straining because it may cause:",
         questionAr: "يجب أن يتجنب مرضى القلب الإجهاد لأنه قد يسبب:",
         options: [
-          "Hypoglycaemia",
+          "Hypoglycaemia with sweating and tremor",
           "Syncope or arrhythmia",
-          "Weight gain",
-          "Dehydration"
+          "Weight gain secondary to fluid retention",
+          "Dehydration from excessive insensible losses"
         ],
         optionsAr: [
-          "نقص سكر الدم",
+          "نقص سكر الدم مصحوبًا بالتعرق والرعشة",
           "الإغماء أو اضطراب النظم القلبي",
-          "زيادة الوزن",
-          "الجفاف"
+          "زيادة الوزن الناتجة عن احتباس السوائل",
+          "الجفاف الناتج عن الفقدان غير المحسوس المفرط"
         ],
         correctIndex: 1,
         explanation: "Valsalva changes blood pressure and heart rhythm. Straining raises intrathoracic pressure, affecting cardiac stability.",
@@ -9486,15 +9486,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with constipation reports black tarry stool and weight loss. The nurse should:",
         questionAr: "مريض إمساك يذكر براز أسود قطراني وفقد وزن. على الممرضة:",
         options: [
-          "Give a laxative",
-          "Reassure",
-          "Give enema",
+          "Give a stimulant laxative scheduled every morning",
+          "Reassure the patient that the finding is benign",
+          "Give a large-volume cleansing enema in the bedside setting",
           "Report for urgent medical assessment"
         ],
         optionsAr: [
-          "إعطاء ملين",
-          "الطمأنة",
-          "إعطاء حقنة شرجية",
+          "أعطِ المريض ملينًا منبهًا في موعد محدد كل صباح",
+          "طمأن المريض بأن النتيجة حميدة",
+          "إعطاء حقنة شرجية منظفة بكمية كبيرة في بيئة الرعاية بجانب السرير",
           "الإبلاغ لطلب تقييم طبي عاجل"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة عن الملينات من مريض تدل على الفهم؟",
         options: [
           "I will drink plenty of fluids with bulk laxatives and not use stimulants long term without advice",
-          "I will take stimulants daily indefinitely",
-          "I will not drink with bulk laxatives",
-          "I will use enemas weekly"
+          "I habitually take stimulant laxatives every single day indefinitely without any professional oversight",
+          "I strictly restrict all oral fluid consumption whenever I am using bulk laxative preparations at home every day",
+          "I perform a phosphate enema procedure precisely twice during every seven-day cycle without exception"
         ],
         optionsAr: [
           "سأشرب الكثير من السوائل مع الملينات الحجمية ولن أستعمل المنبهات على المدى الطويل بدون استشارة",
-          "سأتناول المنبهات يومياً إلى أجل غير مسمى",
-          "لن أشرب السوائل مع الملينات الحجمية",
-          "سأستخدم الحقن الشرجية أسبوعياً"
+          "أنا أتناول عادةً ملينات منشطة كل يوم دون توقف ودون أي إشراف طبي",
+          "أقوم بتقييد استهلاك السوائل الفموية بشكل صارم كلما كنت أستخدم مستحضرات ملينة بكميات كبيرة في المنزل يوميًا",
+          "أقوم بإجراء حقنة شرجية بالفوسفات مرتين بالضبط خلال كل دورة مدتها سبعة أيام دون استثناء"
         ],
         correctIndex: 0,
         explanation: "Correct use avoids dependence and obstruction. Bulk-forming laxatives absorb water and swell, so without enough fluid they can worsen constipation or obstruct.",
@@ -9526,16 +9526,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient has pain and bleeding on defecation due to an anal fissure. Which advice helps healing?",
         questionAr: "مريض لديه ألم ونزف عند التغوط بسبب شق شرجي. أي نصيحة تساعد الالتئام؟",
         options: [
-          "Strain harder",
+          "Increase straining effort during defecation to promote bowel emptying",
           "Soften stool with fibre, fluids and prescribed topical treatment",
-          "Restrict fluids",
-          "Avoid toilet"
+          "Limit fluid intake to reduce stool frequency and volume",
+          "Avoid using the toilet to minimise pain and bleeding episodes"
         ],
         optionsAr: [
-          "الضغط بقوة أكبر",
+          "زيادة الجهد المبذول أثناء التبرز لتسهيل إفراغ الأمعاء",
           "تليين البراز بالألياف والسوائل والعلاج الموضعي الموصوف",
-          "تقييد السوائل",
-          "تجنب المرحاض"
+          "قلل من تناول السوائل لتقليل عدد مرات التبرز وحجم البراز",
+          "تجنب استخدام المرحاض لتقليل الألم ونوبات النزيف إلى أدنى حد ممكن"
         ],
         correctIndex: 1,
         explanation: "Soft stool reduces trauma to the fissure. Soft stools reduce anal sphincter pressure, aiding fissure healing.",
@@ -9597,16 +9597,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "The main risk of severe diarrhoea is:",
         questionAr: "الخطر الرئيسي للإسهال الشديد:",
         options: [
-          "Weight gain",
+          "Weight gain due to fluid retention in the pulmonary system",
           "Dehydration and electrolyte loss",
-          "Hypertension",
-          "Fever only"
+          "Hypertension secondary to renal compensation mechanisms",
+          "Fever only without any accompanying fluid imbalance"
         ],
         optionsAr: [
-          "زيادة الوزن",
+          "زيادة الوزن الناتجة عن احتباس السوائل في الجهاز الرئوي",
           "الجفاف وفقدان الكهارل",
-          "ارتفاع ضغط الدم",
-          "حمى فقط"
+          "ارتفاع ضغط الدم الثانوي الناتج عن آليات التعويض الكلوية",
+          "حمى فقط دون أي خلل مصاحب في توازن السوائل"
         ],
         correctIndex: 1,
         explanation: "Fluid and potassium losses are dangerous. Severe diarrhoea rapidly depletes circulating volume and potassium, risking shock and cardiac rhythm disturbance.",
@@ -9738,15 +9738,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "مريض بإسهال دموي وحمى يطلب لوبراميد. على الممرضة:",
         options: [
           "Advise against it and report because it can worsen infection or colitis",
-          "Give it",
-          "Double dose",
-          "Give with antibiotics"
+          "Give it to the patient experiencing bloody diarrhoea and fever as ordered",
+          "Administer a double-strength dose of loperamide to manage the patient's symptoms",
+          "Administer loperamide concurrently with the prescribed antibiotic regimen"
         ],
         optionsAr: [
           "النصح بعدم استخدامه والإبلاغ لأنه قد يفاقم العدوى أو التهاب القولون",
-          "إعطاؤه",
-          "مضاعفة الجرعة",
-          "الإعطاء مع المضادات الحيوية"
+          "أعطه للمريض الذي يعاني من إسهال دموي وحمى وفقًا للتعليمات",
+          "إعطاء جرعة مضاعفة من اللوبيراميد للتخفيف من أعراض المريض",
+          "يجب إعطاء اللوبيراميد بالتزامن مع نظام العلاج بالمضادات الحيوية الموصوف"
         ],
         correctIndex: 0,
         explanation: "Antimotility drugs can be dangerous in invasive infection. Loperamide slows gut motility, trapping pathogens and worsening colitis.",
@@ -9757,16 +9757,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which staff action is correct after a colleague has had norovirus diarrhoea?",
         questionAr: "أي إجراء صحيح للعاملين بعد إصابة زميل بإسهال نوروفيروس؟",
         options: [
-          "Return next day",
+          "Return to work the next day after symptoms",
           "Stay off work until 48 hours symptom-free",
-          "Work with gloves only",
-          "Work if feeling better"
+          "Wear sterile gloves when handling food trays",
+          "Resume duties if feeling slightly better"
         ],
         optionsAr: [
-          "العودة في اليوم التالي",
+          "العودة إلى العمل في اليوم التالي لظهور الأعراض",
           "البقاء خارج العمل حتى مرور 48 ساعة دون أعراض",
-          "العمل بالقفازات فقط",
-          "العمل في حال الشعور بتحسن"
+          "يرجى ارتداء قفازات معقمة عند التعامل مع صواني الطعام",
+          "استأنف مهامك إذا شعرت بتحسن طفيف"
         ],
         correctIndex: 1,
         explanation: "This limits outbreak spread. Clean the environment; norovirus survives well on surfaces.",
@@ -9777,16 +9777,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A tube-fed patient develops diarrhoea. Which first action best identifies a reversible cause?",
         questionAr: "مريض مغذى أنبوبياً أصابه إسهال. أي إجراء أول يحدد سبباً قابلاً للعكس؟",
         options: [
-          "Stop all fluids",
-          "Double the feed",
+          "Stop all fluids immediately and disconnect the feeding tube",
+          "Double the feed volume and continue at the same rate",
           "Review medicines, feed hang time and rate",
-          "Add laxatives"
+          "Add laxatives to the current feed regimen without assessment"
         ],
         optionsAr: [
-          "إيقاف جميع السوائل",
-          "مضاعفة التغذية",
+          "أوقف جميع السوائل على الفور وافصل أنبوب التغذية",
+          "ضاعف حجم التغذية واستمر بنفس المعدل",
           "مراجعة الأدوية، وقت تعليق التغذية ومعدلها",
-          "إضافة ملينات"
+          "إضافة الملينات إلى النظام الغذائي الحالي دون إجراء تقييم"
         ],
         correctIndex: 2,
         explanation: "Medicines such as sorbitol and contaminated feeds are common causes.",
@@ -9809,15 +9809,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "الفغرة السليمة عادة تكون:",
         options: [
           "Pink to red and moist",
-          "Black",
-          "Pale and dry",
-          "Purple"
+          "Black and necrotic with a shiny appearance",
+          "Pale and dry to the touch",
+          "Purple and dark with a bluish tint"
         ],
         optionsAr: [
           "وردي إلى أحمر ورطب",
-          "أسود",
-          "شاحب وجاف",
-          "بنفسجي"
+          "أسود ونخرى ذو مظهر لامع",
+          "شاحب وجاف الملمس",
+          "أرجواني داكن مع مسحة زرقاء"
         ],
         correctIndex: 0,
         explanation: "Good blood supply gives a pink to red moist appearance. Healthy mucosa capillaries deliver oxygenated blood, maintaining stoma color and moisture.",
@@ -9848,16 +9848,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "When should a stoma pouch be emptied?",
         questionAr: "متى يجب تفريغ كيس الفغرة؟",
         options: [
-          "Only when full",
-          "Once daily",
+          "Empty the pouch only when it appears completely full",
+          "Once daily at a fixed time regardless of output volume",
           "When one third to one half full",
-          "Weekly"
+          "Change the pouch collection system once per week"
         ],
         optionsAr: [
-          "فقط عندما تمتلئ",
-          "مرة يومياً",
+          "لا تفرغ الكيس إلا عندما يبدو ممتلئًا تمامًا",
+          "مرة واحدة يوميًا في وقت محدد بغض النظر عن حجم الإنتاج",
           "عندما تمتلئ من ثلثها إلى نصفها",
-          "أسبوعياً"
+          "قم بتغيير نظام جمع الأكياس مرة واحدة في الأسبوع"
         ],
         correctIndex: 2,
         explanation: "A heavy bag may leak or detach. Weight pulls the flange away and breaks the seal.",
@@ -9928,16 +9928,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Peristomal skin is sore and red. Which action is best?",
         questionAr: "الجلد حول الفغرة أحمر ومؤلم. أي إجراء الأفضل؟",
         options: [
-          "Use a smaller flange",
-          "Apply oil",
+          "Use a smaller flange on the convex barrier for better skin contour adaptation",
+          "Apply mineral oil around the stoma barrier",
           "Check appliance fit and refer to the stoma nurse",
           "Change daily without checking"
         ],
         optionsAr: [
-          "استخدام قاعدة أصغر",
-          "وضع زيت",
+          "استخدم حافة أصغر حجمًا على الحاجز المحدب لتحقيق تكيف أفضل مع منحنيات الجلد",
+          "ضع الزيت المعدني حول حاجز الفغرة",
           "التحقق من ملائمة الجهاز والإحالة إلى ممرض الفغرة",
-          "التغيير يومياً دون تحقق"
+          "التغيير يوميًا دون الحاجة إلى التحقق"
         ],
         correctIndex: 2,
         explanation: "Ill-fitting appliances and leakage commonly cause skin damage.",
@@ -9969,15 +9969,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         questionAr: "أي نهج يدعم صورة الجسم بعد جراحة الفغرة؟",
         options: [
           "Involve the patient early and offer privacy and peer support",
-          "Avoid discussion",
-          "Do all care without involvement",
-          "Delay teaching until discharge"
+          "Ban any discussion about the stoma entirely to maintain patient dignity and prevent unease",
+          "Perform all stoma care and appliance changes exclusively without patient participation or input",
+          "Delay stoma education and rehabilitation until discharge planning is finalized"
         ],
         optionsAr: [
           "إشراك المريض باكراً وتوفير الخصوصية ودعم الأقران",
-          "تجنب النقاش",
-          "القيام بكل الرعاية دون إشراك",
-          "تأجيل التعليم حتى الخروج"
+          "حظر أي حديث عن الفتحة الجراحية تمامًا حفاظًا على كرامة المريض وتجنب إحساسه بالانزعاج",
+          "القيام بجميع إجراءات العناية بالفغرة وتغيير الأجهزة بشكل حصري دون مشاركة المريض أو تدخله",
+          "تأجيل التثقيف بشأن الفغرة وإعادة التأهيل حتى الانتهاء من التخطيط للخروج من المستشفى"
         ],
         correctIndex: 0,
         explanation: "Early involvement builds confidence. Peer support and stoma nurse follow-up sustain confidence.",
@@ -9988,16 +9988,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A new colostomy is bright red, moist and swollen on day 1. The best response is:",
         questionAr: "فغرة قولون جديدة حمراء زاهية رطبة ومتورمة في اليوم الأول. أفضل استجابة:",
         options: [
-          "Call emergency surgery",
+          "Call emergency surgery immediately upon observing the stoma",
           "Document as expected and continue monitoring",
-          "Remove the appliance",
-          "Apply pressure"
+          "Remove the appliance carefully from the skin site",
+          "Apply firm pressure to the abdominal area"
         ],
         optionsAr: [
-          "استدعاء جراحة الطوارئ",
+          "اتصل بفريق الجراحة الطارئة فور ملاحظة ظهور الفتحة الجراحية",
           "توثيق ذلك كأمر متوقع ومتابعة المراقبة",
-          "إزالة الجهاز",
-          "تطبيق ضغط"
+          "أزل الجهاز بحذر من موضع الجلد",
+          "اضغط بقوة على منطقة البطن"
         ],
         correctIndex: 1,
         explanation: "Postoperative oedema is normal and reduces over weeks. Postoperative swelling from fluid accumulation resolves gradually as tissue healing progresses.",
@@ -10008,16 +10008,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A stoma is retracted below skin level and the pouch repeatedly leaks. The best plan is:",
         questionAr: "فغرة منكمشة تحت مستوى الجلد والكيس يسرب مراراً. أفضل خطة:",
         options: [
-          "Use tape around the edge",
-          "Cut a very large opening",
+          "Apply a single layer of hypoallergenic adhesive tape around the peristomal skin border",
+          "Creation of a stoma opening significantly larger than the diameter of the stoma itself",
           "Refer to the stoma nurse for convex appliance review",
-          "Stop pouching"
+          "Discontinue the use of the ostomy pouch system entirely"
         ],
         optionsAr: [
-          "استخدام لاصق حول الحافة",
-          "قص فتحة كبيرة جداً",
+          "ضع طبقة واحدة من الشريط اللاصق المضاد للحساسية حول الحافة الجلدية المحيطة بالفغرة",
+          "إنشاء فتحة فغرة أكبر بكثير من قطر الفغرة نفسها",
           "الإحالة إلى ممرض الفغرة لتقييم الجهاز المحدب",
-          "إيقاف التكييس"
+          "التوقف تمامًا عن استخدام نظام كيس الفغرة"
         ],
         correctIndex: 2,
         explanation: "Specialist assessment can select suitable convex products. Convex appliances press the skin around a retracted stoma to improve the seal, chosen with specialist guidance.",
@@ -10028,15 +10028,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with an ileostomy has 2 litres of output per day, dizziness and thirst. First action?",
         questionAr: "مريض بفغرة لفائفي ناتجه 2 لتر يومياً مع دوخة وعطش. الإجراء الأول؟",
         options: [
-          "Restrict fluids",
-          "Give laxatives",
-          "Reassure only",
+          "Restrict oral fluid intake to reduce urine output volume",
+          "Give oral laxatives to promote bowel emptying",
+          "Reassure the patient that output is within normal limits",
           "Assess hydration and report high output"
         ],
         optionsAr: [
-          "تقييد السوائل",
-          "إعطاء ملينات",
-          "الطمأنة فقط",
+          "تقييد تناول السوائل عن طريق الفم لتقليل كمية البول المُفرزة",
+          "أعطِ المريض ملينات عن طريق الفم لتسهيل إفراغ الأمعاء",
+          "طمأن المريض بأن كمية البول تقع ضمن الحدود الطبيعية",
           "تقييم حالة الإماهة والإبلاغ عن الإفراز المرتفع"
         ],
         correctIndex: 3,
@@ -10059,16 +10059,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which pattern most suggests dehydration?",
         questionAr: "أي نمط يوحي أكثر بالجفاف؟",
         options: [
-          "High urine output",
+          "High urine output indicating polyuria and fluid overload",
           "Low urine output, thirst and dry mucosa",
-          "Weight gain",
-          "Moist mouth"
+          "Increase in body weight of more than two kilograms",
+          "Perceptual report of a moist and hydrated oral mucosa"
         ],
         optionsAr: [
-          "ارتفاع كمية البول",
+          "زيادة كمية البول، مما يشير إلى كثرة التبول وزيادة السوائل في الجسم",
           "انخفاض كمية البول، العطش، وجفاف الأغشية المخاطية",
-          "زيادة الوزن",
-          "فم رطب"
+          "زيادة في وزن الجسم تزيد عن كيلوغرامين",
+          "تقرير حسي عن الغشاء المخاطي للفم الرطب والمترطب"
         ],
         correctIndex: 1,
         explanation: "These are classic signs of fluid deficit. Scanty concentrated urine, thirst and dry mucosa together reflect a reduced circulating volume from fluid loss.",
@@ -10079,16 +10079,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "SBAR is used to:",
         questionAr: "يُستخدم SBAR من أجل:",
         options: [
-          "Measure BMI",
-          "Calculate fluids",
+          "Measure the patient's body mass index",
+          "Calculate total daily fluid requirements",
           "Structure handover communication",
-          "Assess pain"
+          "Assess the patient's pain score using a standardized scale at each assessment"
         ],
         optionsAr: [
-          "قياس مؤشر كتلة الجسم",
-          "حساب السوائل",
+          "قياس مؤشر كتلة الجسم للمريض",
+          "حساب إجمالي الاحتياجات اليومية من السوائل",
           "تنظيم التواصل عند تسليم وتسلم الحالة (Handover)",
-          "تقييم الألم"
+          "تقييم درجة الألم لدى المريض باستخدام مقياس موحد في كل عملية تقييم"
         ],
         correctIndex: 2,
         explanation: "It makes communication clear and concise. SBAR standardizes communication flow, reducing errors during patient handoffs between shifts.",
@@ -10139,16 +10139,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with diarrhoea has BP 85/50, pulse 118 and urine 15 mL per hour. The priority is:",
         questionAr: "مريض بإسهال ضغطه 85/50 ونبضه 118 وبوله 15 مل في الساعة. الأولوية:",
         options: [
-          "Offer a snack",
+          "Provide a light between-meal snack",
           "Escalate and start fluid resuscitation",
-          "Give loperamide",
-          "Weigh daily"
+          "Administer loperamide as the first-line antidiarrhoeal agent",
+          "Record patient weight once every twenty-four hours"
         ],
         optionsAr: [
-          "تقديم وجبة خفيفة",
+          "تقديم وجبة خفيفة بين الوجبات الرئيسية",
           "تصعيد الحالة والبدء بالإنعاش بالسوائل",
-          "إعطاء اللوبراميد",
-          "الوزن يومياً"
+          "يُعطى اللوبيراميد كعلاج أولي مضاد للإسهال",
+          "تسجيل وزن المريض مرة واحدة كل أربع وعشرين ساعة"
         ],
         correctIndex: 1,
         explanation: "Hypovolaemia threatens perfusion and takes priority. Fluid resuscitation restores circulating volume, improving tissue perfusion and organ function.",
@@ -10179,15 +10179,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which chart combination best detects deterioration early?",
         questionAr: "أي مجموعة جداول تكشف التدهور مبكراً؟",
         options: [
-          "Diet sheet only",
-          "Visitor log",
-          "Bed plan",
+          "Diet sheet only for patient monitoring",
+          "Visitor log for clinical observations",
+          "Bed plan without nursing documentation or recording",
           "Early warning score with fluid balance chart"
         ],
         optionsAr: [
-          "نموذج النظام الغذائي فقط",
-          "سجل الزوار",
-          "مخطط الأسرة",
+          "ورقة النظام الغذائي مخصصة لمراقبة حالة المريض فقط",
+          "سجل الزوار الخاص بالملاحظات السريرية",
+          "خطة السرير دون توثيق أو تسجيل رعاية المرضى",
           "مؤشر الإنذار المبكر مع مخطط توازن السوائل"
         ],
         correctIndex: 3,
@@ -10219,16 +10219,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which is the best discharge teaching for a patient after gastroenteritis?",
         questionAr: "أي تثقيف خروج الأفضل بعد التهاب المعدة والأمعاء؟",
         options: [
-          "Fast for a week",
+          "Fast without fluids for seven days",
           "Hand hygiene, fluids and warning signs",
-          "Avoid all fluids",
-          "Share towels"
+          "Avoid all oral hydration completely",
+          "Share hand towels with household contacts"
         ],
         optionsAr: [
-          "الصيام لمدة أسبوع",
+          "الصيام عن السوائل لمدة سبعة أيام",
           "النظافة الشخصية لليدين، السوائل، وعلامات التحذير",
-          "تجنب جميع السوائل",
-          "مشاركة المناشف"
+          "تجنب تمامًا تناول أي سوائل عن طريق الفم",
+          "تشارك المناشف اليدوية مع أفراد الأسرة المقيمين معك"
         ],
         correctIndex: 1,
         explanation: "This prevents spread and recurrence of dehydration. Hand hygiene breaks pathogen transmission, fluids prevent dehydration, and signs prompt early care.",
@@ -10259,15 +10259,15 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "A patient with a pressure ulcer, poor intake and diarrhoea has declining albumin. Which plan addresses the whole picture?",
         questionAr: "مريض بقرحة ضغط وقلة مدخول وإسهال وألبومين متناقص. أي خطة تعالج الصورة الكاملة؟",
         options: [
-          "Bed rest only",
-          "Fasting",
-          "Dressing only",
+          "Bed rest only with strict activity restriction and no early mobilization initiated",
+          "Fasting completely with nothing by mouth until wound closure is achieved",
+          "Application of a sterile dressing to the wound with silver sulfadiazine cream",
           "Dietitian review, skin protection and treating diarrhoea cause"
         ],
         optionsAr: [
-          "الراحة في السرير فقط",
-          "الصيام",
-          "الضماد فقط",
+          "الراحة في الفراش فقط مع تقييد صارم للنشاط وعدم البدء في الحركة المبكرة",
+          "الصيام التام مع الامتناع التام عن تناول أي شيء عن طريق الفم حتى يتم إغلاق الجرح",
+          "وضع ضمادة معقمة على الجرح مع كريم سلفاديازين الفضة",
           "مراجعة أخصائي التغذية، حماية الجلد، ومعالجة سبب الإسهال"
         ],
         correctIndex: 3,
@@ -10370,16 +10370,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which is the best first step in a priority question?",
         questionAr: "ما أفضل خطوة أولى في سؤال أولوية؟",
         options: [
-          "Choose the longest option",
+          "Choose the longest option listed",
           "Identify unstable findings using ABCs",
-          "Pick the first option",
+          "Pick the first option listed on the examination paper without reading the stem",
           "Choose the most familiar drug"
         ],
         optionsAr: [
-          "اختر الخيار الأطول",
+          "اختر الخيار الأطول من بين الخيارات المذكورة",
           "تحديد النتائج غير المستقرة باستخدام تقييم (ABCs)",
-          "اختر الخيار الأول",
-          "اختر الدواء الأكثر مألوفية"
+          "اختر الخيار الأول المذكور في ورقة الامتحان دون قراءة السؤال",
+          "اختر الدواء الذي تعرفه جيدًا"
         ],
         correctIndex: 1,
         explanation: "Life-threatening instability always takes priority over routine needs.",
@@ -10390,16 +10390,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which finding after enteral feeding requires immediate action?",
         questionAr: "أي موجودة بعد التغذية المعوية تتطلب إجراءً فورياً؟",
         options: [
-          "Mild hunger",
-          "Normal bowel sounds",
+          "A subjective sensation of mild appetite",
+          "Bowel sounds are audible in all four quadrants",
           "Coughing, breathlessness and fever",
-          "Mild thirst"
+          "A feeling of mild dryness in the mouth"
         ],
         optionsAr: [
-          "جوع خفيف",
-          "أصوات الأمعاء الطبيعية",
+          "إحساس شخصي بوجود شهية خفيفة",
+          "تُسمع أصوات الأمعاء في جميع الأرباع الأربعة",
           "السعال، ضيق التنفس، والحمى",
-          "عطش خفيف"
+          "شعور بجفاف خفيف في الفم"
         ],
         correctIndex: 2,
         explanation: "These suggest aspiration. Stop the feed, sit the patient up, assess breathing and escalate immediately.",
@@ -10450,16 +10450,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which is a red flag in a bowel history?",
         questionAr: "أي مما يلي علامة خطرة في تاريخ الأمعاء؟",
         options: [
-          "Brown formed stool",
+          "The patient reports formed brown stool daily",
           "Rectal bleeding with weight loss",
-          "Daily soft stool",
+          "The patient describes soft unformed stool each morning",
           "Occasional bloating"
         ],
         optionsAr: [
-          "براز بني متماسك",
+          "أفاد المريض بأنه يخرج برازًا بني اللون يوميًا",
           "نزيف مستقيمي مع فقدان الوزن",
-          "براز لين يومياً",
-          "انتفاخ عرضي"
+          "يصف المريض برازًا لينًا وغير متماسك كل صباح",
+          "انتفاخ البطن من حين لآخر"
         ],
         correctIndex: 1,
         explanation: "These need investigation for serious disease. Rectal bleeding with weight loss needs investigation for serious bowel disease, including colorectal cancer.",
@@ -10530,16 +10530,16 @@ export const LEVEL_07_QUIZZES: QuizSet[] = [
         question: "Which answer-choice strategy is best on exams?",
         questionAr: "أي استراتيجية اختيار أفضل في الاختبارات؟",
         options: [
-          "Always select the first",
+          "Always select whichever option appears first on the examination page",
           "Eliminate unsafe options and rank by priority",
-          "Avoid thinking",
-          "Choose absolute words"
+          "Avoid engaging in any cognitive processes or analytical thinking during the test",
+          "Choose answer choices containing absolute words like always and never"
         ],
         optionsAr: [
-          "حدد دائماً الأول",
+          "اختر دائمًا الخيار الذي يظهر أولاً في صفحة الامتحان",
           "استبعاد الخيارات غير الآمنة وترتيبها حسب الأولوية",
-          "تجنب التفكير",
-          "اختر الكلمات المطلقة"
+          "تجنب الانخراط في أي عمليات معرفية أو تفكير تحليلي أثناء الاختبار",
+          "اختر الخيارات التي تحتوي على كلمات مطلقة مثل «دائمًا» و«أبدًا»"
         ],
         correctIndex: 1,
         explanation: "Systematic elimination improves accuracy. Eliminating unsafe options first ensures patient safety and allows for a logical prioritization of remaining choices.",

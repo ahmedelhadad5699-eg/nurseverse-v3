@@ -59,15 +59,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A drug usually produces its effect by:",
         questionAr: "ينتج الدواء أثره عادة بـ:",
         options: [
-          "changing the patient’s diet",
-          "altering body temperature only",
-          "replacing blood",
+          "changing the patient's diet to low-sodium meals only during mealtimes in the clinical setting",
+          "altering body temperature only with scheduled antipyretics and not other interventions",
+          "replacing blood products in the operating room for surgical prophylaxis before the incision time",
           "binding to a receptor, enzyme, transporter or channel"
         ],
         optionsAr: [
-          "تغيير النظام الغذائي للمريض",
-          "تغيير درجة حرارة الجسم فقط",
-          "استبدال الدم",
+          "تغيير النظام الغذائي للمريض إلى وجبات منخفضة الصوديوم فقط خلال أوقات الوجبات في البيئة السريرية",
+          "تعديل درجة حرارة الجسم باستخدام خافضات الحرارة المحددة في الجدول الزمني فقط، دون اللجوء إلى تدخلات أخرى",
+          "استبدال مستحضرات الدم في غرفة العمليات لأغراض الوقاية الجراحية قبل إجراء الشق الجراحي",
           "الارتباط بمستقبل أو إنزيم أو ناقل أو قناة"
         ],
         correctIndex: 3,
@@ -99,16 +99,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A prescribed dose is ten times the usual amount. The nurse should:",
         questionAr: "الجرعة الموصوفة عشرة أضعاف المعتاد. على الممرض أن:",
         options: [
-          "give it as prescribed",
+          "administer the full prescribed quantity immediately",
           "stop and clarify with the prescriber before giving",
-          "give half the dose",
-          "ask a colleague to give it"
+          "give exactly half the prescribed amount",
+          "ask a colleague to give it on the surgical floor"
         ],
         optionsAr: [
-          "إعطاؤه كما وُصف",
+          "قم بإعطاء الكمية الكاملة الموصوفة على الفور",
           "التوقف والتوضيح مع الطبيب الوامف قبل الإعطاء",
-          "إعطاء نصف الجرعة",
-          "الطلب من زميل إعطاءه"
+          "إعطاء نصف الكمية الموصوفة بالضبط",
+          "اطلب من أحد الزملاء أن يقدمها في جناح الجراحة"
         ],
         correctIndex: 1,
         explanation: "An unusual dose is a reason to stop and check, not to comply blindly.",
@@ -139,15 +139,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which question best prepares the nurse to give a new drug?",
         questionAr: "أي سؤال يعدّ الممرض أفضل إعداد لإعطاء دواء جديد؟",
         options: [
-          "What colour is the tablet?",
-          "Who else is on this drug?",
-          "How much does it cost?",
+          "ask the tablet's manufacturer name for the packaging details",
+          "check which other patients are receiving this drug",
+          "How much does it cost per prescription?",
           "Why is this prescribed, and what must I monitor?"
         ],
         optionsAr: [
-          "ما لون القرص؟",
-          "من غيره يتناول هذا الدواء؟",
-          "كم يبلغ سعره؟",
+          "اسأل الشركة المصنعة للجهاز اللوحي عن تفاصيل العبوة",
+          "تحقق من المرضى الآخرين الذين يتلقون هذا الدواء",
+          "كم تبلغ تكلفة كل وصفة طبية؟",
           "لماذا وُصف هذا، وما الذي يجب أن أراقب؟"
         ],
         correctIndex: 3,
@@ -160,15 +160,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "التفاعل الدوائي الضار يختلف عن العارض الجانبي لأنه:",
         options: [
           "can occur at any dose and is often unpredictable",
-          "only happens with overdoses",
-          "is always mild",
-          "only occurs with injections"
+          "only happens with intentional overdoses and is therefore dose-dependent",
+          "is always mild and easily reversible",
+          "only occurs with injections and never with oral medications"
         ],
         optionsAr: [
           "يمكن أن يحدث بأي جرعة وغالباً ما يكون غير متوقع",
-          "يحدث فقط مع الجرعات الزائدة",
-          "يكون خفيفاً دائماً",
-          "يحدث فقط مع الحقن"
+          "ولا يحدث ذلك إلا في حالات الجرعات الزائدة المتعمدة، ولذلك فهو يعتمد على الجرعة",
+          "تكون دائمًا خفيفة ويمكن عكسها بسهولة",
+          "يحدث ذلك فقط عند الحقن، ولا يحدث أبدًا عند تناول الأدوية عن طريق الفم"
         ],
         correctIndex: 0,
         explanation: "Adverse reactions are not simply dose-related. Because the reaction is not a predictable extension of the drug action, a previous reaction must be recorded and reported before any re-exposure.",
@@ -199,16 +199,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient reports a reaction to \"the white tablet\" and cannot name it. The nurse should:",
         questionAr: "يذكر المريض تفاعلاً مع \"الحبة البيضاء\" ولا يستطيع تسميتها. على الممرض أن:",
         options: [
-          "ignore it as unconfirmed",
-          "give the drug and observe",
+          "ignore it as unconfirmed and skip assessment during the busiest part of the morning medication pass",
+          "give the drug and carefully observe for any mild rash or itching on the skin while continuing the scheduled dose",
           "record it as an unverified allergy, investigate the drug history and avoid giving a similar agent",
-          "record a specific drug allergy without evidence"
+          "record a specific drug allergy in the chart without any documented prior reaction evidence from the patient chart"
         ],
         optionsAr: [
-          "تجاهله لكونه غير مؤكد",
-          "إعطاء الدواء والمراقبة",
+          "تجاهل الأمر باعتباره غير مؤكد وتخطي عملية التقييم خلال أكثر أوقات توزيع الأدوية ازدحامًا في الصباح",
+          "أعطِ الدواء وراقب بعناية ظهور أي طفح جلدي خفيف أو حكة في الجلد مع الاستمرار في إعطاء الجرعة المقررة",
           "تسجيله كحساسية غير مؤكدة، والتحقق من التاريخ الدوائي وتجنب إعطاء عامل مشابه",
-          "تسجيل حساسية دوائية محددة بدون دليل"
+          "تسجيل حساسية دوائية محددة في الملف الطبي دون وجود أي دليل موثق على حدوث رد فعل سابق في ملف المريض"
         ],
         correctIndex: 2,
         explanation: "An unverified reaction is documented as such and investigated, not dismissed or invented.",
@@ -219,15 +219,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient asks why they are on two drugs for the same condition. The best response is:",
         questionAr: "يسأل المريض لماذا يتناول دواءين للحالة نفسها. أفضل رد هو:",
         options: [
-          "say it is the doctor’s decision",
-          "tell them to take only one",
-          "change the subject",
+          "say it is solely the doctor’s decision and not the nurse’s responsibility",
+          "tell them to take only one of the prescribed medications and discard the other immediately",
+          "the nurse changes the subject to avoid discussing medication details with the patient",
           "explain the different mechanisms if known, and check with the team if unsure"
         ],
         optionsAr: [
-          "القول إنه قرار الطبيب",
-          "إخبارهم بتناول واحد فقط",
-          "تغيير الموضوع",
+          "يقولون إن الأمر يعود إلى قرار الطبيب وحده، ولا يقع على عاتق الممرضة",
+          "أخبرهم بأن يتناولوا دواءً واحدًا فقط من الأدوية الموصوفة وأن يتخلصوا من الآخر على الفور",
+          "تغير الممرضة موضوع الحديث لتجنب مناقشة تفاصيل الأدوية مع المريض",
           "شرح الميكانيزمات المختلفة إن وُجدت، والتحقق مع الفريق إن لم تكن متأكداً"
         ],
         correctIndex: 3,
@@ -240,15 +240,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي ممارسة تحمي من التباس الأسماء أفضل حماية؟",
         options: [
           "Using generic names, tall-man lettering and reading the indication, not just the name",
-          "Relying on the label colour",
-          "Using brand names consistently",
-          "Asking the patient to confirm the name"
+          "Relying solely on the outer label colour to identify the drug on the medication chart",
+          "Using brand names consistently throughout the medication chart to match the prescription",
+          "Asking the patient to repeat the exact drug name aloud at the bedside before administration"
         ],
         optionsAr: [
           "استخدام الأسماء العامة، والحروف المميزة، وقراءة الاستطباب وليس الاسم فقط",
-          "الاعتماد على لون الملصق",
-          "استخدام أسماء العلامات التجارية باستمرار",
-          "طلب تأكيد الاسم من المريض"
+          "الاعتماد حصريًّا على لون الملصق الخارجي لتحديد الدواء في جدول الأدوية",
+          "استخدام الأسماء التجارية بشكل متسق في جميع أجزاء جدول الأدوية لتتوافق مع الوصفة الطبية",
+          "مطالبة المريض بتكرار اسم الدواء بالضبط بصوت عالٍ بجانب السرير قبل إعطائه"
         ],
         correctIndex: 0,
         explanation: "Generic names plus lettering plus indication checks catch look-alike errors.",
@@ -270,16 +270,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Absorption means movement of a drug from:",
         questionAr: "الامتصاص يعني انتقال الدواء من:",
         options: [
-          "the blood into the tissues",
-          "the liver into the bile",
+          "the blood into the interstitial tissues throughout the body",
+          "the liver into the bile ducts for excretion",
           "the site of administration into the bloodstream",
-          "the kidney into the urine"
+          "the renal cortex into the collecting system of the urine"
         ],
         optionsAr: [
-          "الدم إلى الأنسجة",
-          "الكبد إلى الصفراء",
+          "الدم إلى الأنسجة الخلالية في جميع أنحاء الجسم",
+          "من الكبد إلى القنوات الصفراوية لإفرازها",
           "موقع الإعطاء إلى مجرى الدم",
-          "الكلى إلى البول"
+          "من قشرة الكلى إلى الجهاز المجمع للبول"
         ],
         correctIndex: 2,
         explanation: "It is the entry step into the circulation. Absorption is the movement from the administration site into the bloodstream, which precedes tissue distribution.",
@@ -311,15 +311,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "تُمتص معظم الأدوية الفموية في:",
         options: [
           "small intestine",
-          "stomach",
-          "colon",
-          "mouth"
+          "the stomach wall",
+          "the colon lining",
+          "the mouth mucosa"
         ],
         optionsAr: [
           "الأمعاء الدقيقة",
-          "المعدة",
-          "القولون",
-          "الفم"
+          "جدار المعدة",
+          "بطانة القولون",
+          "الغشاء المخاطي للفم"
         ],
         correctIndex: 0,
         explanation: "Surface area and blood supply are greatest there. The small intestine has villi that create a vast surface area, which makes it the primary site for oral drug absorption.",
@@ -330,16 +330,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Sublingual drugs are given that way to:",
         questionAr: "تُعطى الأدوية تحت اللسان بهذه الطريقة لكي:",
         options: [
-          "improve the taste",
+          "improve the tablet's bitter flavor while orally swallowing in a hospital nursing unit setting",
           "avoid the gut and first-pass liver metabolism and act quickly",
-          "reduce the dose only",
-          "prevent addiction"
+          "reduce the prescribed dose only without ever checking serum blood levels in the outpatient clinic",
+          "prevent substance dependence in chronic pain management across long-term therapy rehabilitation"
         ],
         optionsAr: [
-          "تحسين الطعم",
+          "تحسين المذاق المر للقرص عند تناوله عن طريق الفم في وحدة التمريض بالمستشفى",
           "تجنب القناة الهضمية والتمثيل الغذائي الأولي في الكبد والعمل بسرعة",
-          "تقليل الجرعة فقط",
-          "منع الإدمان"
+          "تخفيض الجرعة الموصوفة فقط دون إجراء أي فحص لمستويات الدواء في مصل الدم في العيادة الخارجية",
+          "الوقاية من الإدمان على المواد المخدرة في إدارة الألم المزمن خلال مراحل العلاج وإعادة التأهيل على المدى الطويل"
         ],
         correctIndex: 1,
         explanation: "Direct venous drainage gives rapid onset. Sublingual tablets enter mucosal capillaries directly, which means they bypass the liver and prevent first-pass metabolism.",
@@ -350,16 +350,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient is vomiting and cannot take oral medicines. The nurse should:",
         questionAr: "مريض يتقيأ ولا يستطيع أخذ أدويته الفموية. على الممرض أن:",
         options: [
-          "crush the tablets in water",
-          "give them anyway",
+          "administer the oral dosage forms crushed into fluid after confirming the prescription",
+          "give the scheduled medication doses through the gastrointestinal tract despite the emesis",
           "ask for an alternative route rather than deciding alone",
-          "stop all medicines"
+          "stop all medicines indefinitely without consulting the prescriber or documenting the reason"
         ],
         optionsAr: [
-          "طحن الأقراص في الماء",
-          "إعطاؤها على أي حال",
+          "يُعطى الدواء في صيغ الجرعات الفموية بعد سحقها وخلطها مع سائل، وذلك بعد التأكد من صحة الوصفة الطبية",
+          "إعطاء الجرعات المقررة من الدواء عبر الجهاز الهضمي رغم حدوث القيء",
           "طلب طريق بديل بدلاً من اتخاذ القرار بمفردك",
-          "إيقاف جميع الأدوية"
+          "التوقف عن تناول جميع الأدوية إلى أجل غير مسمى دون استشارة الطبيب الذي وصفها أو توثيق السبب"
         ],
         correctIndex: 2,
         explanation: "The route change needs an order because doses differ. When a patient vomits, the nurse must request an alternative route rather than crushing oral tablets without a prescription.",
@@ -410,16 +410,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with a nasogastric tube needs an oral medicine. The nurse should:",
         questionAr: "مريض بأنبوب أنفي معدي يحتاج دواءً فموياً. على الممرض أن:",
         options: [
-          "mix it into the feed",
+          "Blend the tablets directly into the continuous enteral feeding solution without verification",
           "check the correct formulation, give it separately and flush the tube",
-          "give the intravenous form by tube",
-          "skip the dose"
+          "Administer the parenteral formulation via the nasogastric tube as a substitute",
+          "Omit the scheduled dose from the medication administration record"
         ],
         optionsAr: [
-          "خلطه في التغذية",
+          "قم بخلط الأقراص مباشرةً في محلول التغذية المعوية المستمرة دون التحقق من ذلك",
           "التحقق من الصياغة الصحيحة، وإعطاؤه بشكل منفصل وغسل الأنبوب",
-          "إعطاء الشكل الوريدي عبر الأنبوب",
-          "تخطي الجرعة"
+          "يُعطى المستحضر الحقني عبر الأنبوب الأنفي-المعدي كبديل",
+          "احذف الجرعة المقررة من سجل إعطاء الأدوية"
         ],
         correctIndex: 1,
         explanation: "Formulation, separation and flushing prevent blockage and interaction.",
@@ -430,16 +430,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why can the same drug have different doses by different routes?",
         questionAr: "لماذا قد يكون للدواء نفسه جرعات مختلفة بالطرق المختلفة؟",
         options: [
-          "The drug changes colour",
-          "The packaging differs",
+          "The drug tablet changes colour if stored at room temperature",
+          "The packaging differs depending on the storage method",
           "The amount reaching the circulation differs",
-          "Patients prefer it"
+          "Patients prefer it due to faster absorption rates"
         ],
         optionsAr: [
-          "الدواء يتغير لونه",
-          "التغليف مختلف",
+          "يتغير لون قرص الدواء إذا تم تخزينه في درجة حرارة الغرفة",
+          "تختلف العبوة باختلاف طريقة التخزين",
           "الكمية التي تصل إلى الدوران مختلفة",
-          "المرضى يفضلونه"
+          "يفضلها المرضى بسبب معدلات امتصاصها الأسرع"
         ],
         correctIndex: 2,
         explanation: "Bioavailability differs, so the dose must compensate. Different routes have varying bioavailability, so the dose must be adjusted to ensure enough drug reaches the blood.",
@@ -450,15 +450,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on enteral feed needs a drug that binds to the feed. The nurse should:",
         questionAr: "مريض على تغذية أنبوبية يحتاج دواءً يرتبط بالتغذية. على الممرض أن:",
         options: [
-          "mix it in the feed",
-          "give a double dose",
-          "stop the feed permanently",
+          "mix the tablet or capsule directly into the enteral feed",
+          "give a double dose to overcome the binding effect and absorption issues",
+          "stop the feed permanently and administer the drug through a separate line",
           "separate the drug from the feed by pausing and flushing, as advised"
         ],
         optionsAr: [
-          "خلطه في التغذية",
-          "إعطاء جرعة مزدوجة",
-          "إيقاف التغذية بشكل دائم",
+          "قم بخلط القرص أو الكبسولة مباشرةً في التغذية المعوية",
+          "إعطاء جرعة مضاعفة للتغلب على تأثير الارتباط ومشاكل الامتصاص",
+          "إيقاف التغذية بشكل دائم وإعطاء الدواء عبر خط منفصل",
           "فصل الدواء عن التغذية بالإيقاف والغسل، حسب التوجيهات"
         ],
         correctIndex: 3,
@@ -490,16 +490,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which principle governs route decisions?",
         questionAr: "أي مبدأ يحكم قرارات الطريق؟",
         options: [
-          "Choose the easiest route",
+          "Choose the easiest route for nursing convenience regardless of the prescribed order",
           "Use the route the patient can tolerate and the order specifies, and never substitute alone",
-          "Prefer oral whenever possible regardless",
-          "Ask the family to choose"
+          "Prefer the oral route whenever possible regardless of the patient's condition or the order",
+          "Ask the family to choose whichever route they prefer for the patient"
         ],
         optionsAr: [
-          "اختيار الطريق الأسهل",
+          "اختر الطريقة الأسهل لتسهيل الرضاعة بغض النظر عن الترتيب المحدد",
           "استخدام الطريق الذي يطاق المريض ويحدده الأمر، وعدم الاستبدال بمفردك أبداً",
-          "تفضيل الفموي كلما أمكن بغض النظر",
-          "طلب اختيار العائلة"
+          "يُفضل استخدام الطريق الفموي كلما أمكن ذلك، بغض النظر عن حالة المريض أو الوصفة الطبية",
+          "اطلب من الأسرة اختيار المسار الذي تفضله لنقل المريض"
         ],
         correctIndex: 1,
         explanation: "Tolerance plus the written order govern the choice. The nurse must follow the prescriber order and patient tolerance rather than choosing an unprescribed route independently.",
@@ -521,15 +521,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Distribution depends on:",
         questionAr: "يعتمد التوزيع على:",
         options: [
-          "the tablet colour",
-          "the patient’s height only",
-          "the time of day only",
+          "the specific printed label code on the tablet packaging",
+          "the patient’s seated stature measurement alone",
+          "the exact clock time when the medication was originally dispensed",
           "blood flow, tissue access and protein binding"
         ],
         optionsAr: [
-          "لون القرص",
-          "طول المريض فقط",
-          "وقت اليوم فقط",
+          "رمز الملصق المطبوع المحدد على عبوة الأقراص",
+          "قياس طول المريض وهو جالس فقط",
+          "الوقت المحدد بالساعة الذي تم فيه صرف الدواء لأول مرة",
           "تدفق الدم، والوصول إلى الأنسجة، والارتباط بالبروتين"
         ],
         correctIndex: 3,
@@ -561,16 +561,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The blood-brain barrier means that:",
         questionAr: "حاجز الدم والدماغ يعني أن:",
         options: [
-          "all drugs enter the brain",
+          "all medications freely cross into the brain parenchyma regardless of formulation",
           "some drugs cannot reach the central nervous system",
-          "no drug enters the brain",
+          "no drug enters the brain under any circumstances",
           "drugs enter only by injection"
         ],
         optionsAr: [
-          "جميع الأدوية تدخل الدماغ",
+          "تنتقل جميع الأدوية بحرية إلى حمة الدماغ بغض النظر عن تركيبتها",
           "بعض الأدوية لا تستطيع الوصول إلى الجهاز العصبي المركزي",
-          "لا يوجد دواء يدخل الدماغ",
-          "الأدوية تدخل عن طريق الحقن فقط"
+          "لا يدخل أي عقار إلى الدماغ تحت أي ظرف من الظروف",
+          "لا يتم تعاطي المخدرات إلا عن طريق الحقن"
         ],
         correctIndex: 1,
         explanation: "It limits entry, and some drugs are chosen for their ability to cross.",
@@ -601,15 +601,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with liver disease and low albumin receives a highly protein-bound drug. The nurse should:",
         questionAr: "مريض بمرض كبد وألبومين منخفض يتلقى دواءً عالي الارتباط بالبروتين. على الممرض أن:",
         options: [
-          "increase the dose",
-          "give it faster",
-          "assume it will be less effective",
+          "increase the prescribed dose without reassessment or pharmacy approval",
+          "give it faster through the intravenous line regardless of rate limits",
+          "assume the drug will have no therapeutic effect despite the prescribed indication",
           "monitor closely for toxicity at a standard dose and report unusual effects"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "إعطاؤه بشكل أسرع",
-          "افتراض أنه سيكون أقل فعالية",
+          "زيادة الجرعة الموصوفة دون إعادة تقييم أو موافقة الصيدلية",
+          "أعطه بسرعة أكبر عبر القسطرة الوريدية بغض النظر عن حدود السرعة المحددة",
+          "نفترض أن الدواء لن يكون له أي تأثير علاجي على الرغم من الاستطباب الموصوف",
           "المراقبة بحذر لحدوث سمية بجرعة عادية والإبلاغ عن الآثار غير العادية"
         ],
         correctIndex: 3,
@@ -622,15 +622,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تُوصف جرعة التحميل أحياناً؟",
         options: [
           "To reach a therapeutic level quickly in a large volume of distribution",
-          "To reduce the cost",
-          "To avoid monitoring",
-          "To replace the maintenance dose"
+          "To reduce the pharmacy dispensing budget expenses for outpatient prescriptions",
+          "To avoid necessary therapeutic drug monitoring checks in the intensive care unit",
+          "To replace the scheduled maintenance infusion entirely on the post-operative ward"
         ],
         optionsAr: [
           "للوصول إلى مستوى علاجي بسرعة في حجم توزيع كبير",
-          "لتقليل التكلفة",
-          "لتجنب المراقبة",
-          "لاستبدال جرعة الصيانة"
+          "لتقليل نفقات ميزانية صرف الأدوية الخاصة بالوصفات الطبية للمرضى الخارجيين",
+          "لتجنب إجراء الفحوصات اللازمة لمراقبة الأدوية العلاجية في وحدة العناية المركزة",
+          "استبدال التسريب الخاص بالصيانة الدورية بالكامل في جناح ما بعد الجراحة"
         ],
         correctIndex: 0,
         explanation: "It fills the volume before maintenance keeps it steady. A loading dose saturates the large volume of distribution quickly so therapeutic effects appear without waiting days.",
@@ -681,15 +681,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A frail older patient has a stronger than expected effect from a standard dose. This is explained by:",
         questionAr: "مريض مسن ضعيف لديه أثر أقوى من المتوقع بجرعة عادية. يفسر ذلك بـ:",
         options: [
-          "faster metabolism",
-          "greater protein binding",
-          "larger blood volume",
+          "faster metabolism due to increased hepatic enzyme activity",
+          "increased plasma protein binding extends half-life",
+          "decreased total body fluid volume",
           "less muscle and water, so a higher concentration"
         ],
         optionsAr: [
-          "أيض أسرع",
-          "ارتباط أكبر بالبروتين",
-          "حجم دم أكبر",
+          "تسارع عملية التمثيل الغذائي نتيجة لزيادة نشاط الإنزيمات الكبدية",
+          "يزيد ارتباط البروتينات في البلازما من عمر النصف",
+          "انخفاض إجمالي حجم السوائل في الجسم",
           "كمية أقل من العضلات والماء، لذا تركيز أعلى"
         ],
         correctIndex: 3,
@@ -702,15 +702,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يُعطى دواءان عاليا الارتباط بالبروتين معاً فيصبح المريض ساماً. الميكانيزم هو:",
         options: [
           "displacement increasing the free fraction",
-          "reduced absorption",
-          "faster excretion",
-          "an allergic reaction"
+          "reduced absorption, affecting drug bioavailability in the gut",
+          "faster excretion, increasing renal clearance of active metabolites",
+          "an allergic reaction, presenting as urticaria post-administration"
         ],
         optionsAr: [
           "الإزاحة تزيد من الكسر الحر",
-          "انخفاض الامتصاص",
-          "إطراح أسرع",
-          "تفاعل تحسسي"
+          "انخفاض الامتصاص، مما يؤثر على التوافر البيولوجي للدواء في الأمعاء",
+          "إفراز أسرع، وزيادة التصفية الكلوية للمستقلبات النشطة",
+          "رد فعل تحسسي، يتجلى في شكل شرى بعد تناول الدواء"
         ],
         correctIndex: 0,
         explanation: "Displacement raises free drug and effect. Because protein binding sites are limited, the second drug displaces the first and raises the free fraction.",
@@ -741,16 +741,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which statement best summarises clinical relevance of distribution?",
         questionAr: "أي عبارة تلخص الأهمية السريرية للتوزيع أفضل تلخيص؟",
         options: [
-          "Distribution does not affect dosing",
-          "Only the liver matters",
+          "Distribution does not affect dosing decisions in clinical practice",
+          "Only the liver matters for drug distribution, rendering other factors irrelevant",
           "The same dose can produce different concentrations in different patients",
-          "Binding has no clinical effect"
+          "Plasma protein interaction displacement has no measurable impact on drug availability or effect"
         ],
         optionsAr: [
-          "التوزيع لا يؤثر على الجرعات",
-          "الكبد مهم فقط",
+          "لا يؤثر التوزيع على قرارات تحديد الجرعة في الممارسة السريرية",
+          "لا يهم سوى الكبد في توزيع الدواء، مما يجعل العوامل الأخرى غير ذات صلة",
           "الجرعة نفسها يمكن أن تنتج تراكيز مختلفة في مرضى مختلفين",
-          "الارتباط ليس له تأثير سريري"
+          "لا يؤثر إزاحة تفاعل البروتينات البلازمية بشكل ملموس على توافر الدواء أو تأثيره"
         ],
         correctIndex: 2,
         explanation: "Body composition and binding make dosing individual. Because body composition and binding vary by individual, identical doses produce different plasma concentrations.",
@@ -773,15 +773,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "الأيض عادة يجعل الدواء:",
         options: [
           "less active and more water-soluble for excretion",
-          "more active and fat-soluble",
-          "larger in molecular size",
-          "unable to leave the liver"
+          "more active and fat-soluble so it accumulates in tissues",
+          "larger in molecular size so it stays in the bloodstream",
+          "unable to leave the liver due to enzyme saturation"
         ],
         optionsAr: [
           "أقل نشاطاً وأكثر ذوباناً في الماء للإطراح",
-          "أنشط وأكثر ذوباناً في الدهون",
-          "أكبر في الحجم الجزيئي",
-          "غير قادر على مغادرة الكبد"
+          "أكثر نشاطًا وقابلية للذوبان في الدهون، لذا يتراكم في الأنسجة",
+          "أكبر من حيث الحجم الجزيئي، لذا فإنه يبقى في مجرى الدم",
+          "غير قادر على مغادرة الكبد بسبب تشبع الإنزيمات"
         ],
         correctIndex: 0,
         explanation: "The change prepares it for renal excretion. Because lipophilic compounds cannot be easily excreted by the kidneys, metabolism converts them to polar metabolites.",
@@ -792,16 +792,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "First-pass metabolism explains why:",
         questionAr: "الأيض الأول يفسر لماذا:",
         options: [
-          "oral drugs act faster",
+          "oral administration results in quicker peak plasma levels",
           "an oral dose may be much larger than an intravenous dose",
-          "liver disease has no effect",
-          "all drugs are prodrugs"
+          "liver disease has no effect on drug metabolism processes",
+          "all drugs are prodrugs and require activation in the gut"
         ],
         optionsAr: [
-          "الأدوية الفموية تعمل بشكل أسرع",
+          "يؤدي تناول الدواء عن طريق الفم إلى بلوغ مستويات الذروة في البلازما بشكل أسرع",
           "الجرعة الفموية قد تكون أكبر بكثير من الجرعة الوريدية",
-          "مرض الكبد ليس له تأثير",
-          "جميع الأدوية طلائع أدويّة"
+          "لا تؤثر أمراض الكبد على عمليات استقلاب الأدوية",
+          "جميع الأدوية هي أدوية أولية وتحتاج إلى تنشيط في الأمعاء"
         ],
         correctIndex: 1,
         explanation: "The liver removes part of the dose before it reaches the body.",
@@ -892,16 +892,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient takes a combination cold remedy and paracetamol tablets. The nurse should:",
         questionAr: "مريض يتناول علاج برد مركباً وأقراص باراسيتامول. على الممرض أن:",
         options: [
-          "ignore the combination product",
-          "give an extra dose for pain",
+          "overlook the combination product's paracetamol content entirely",
+          "administer an additional dose for breakthrough pain",
           "add up the total daily paracetamol and prevent overdose",
-          "stop all analgesia"
+          "cease all analgesia immediately and contact the pharmacy for alternative options"
         ],
         optionsAr: [
-          "تجاهل المنتج المركب",
-          "إعطاء جرعة إضافية للألم",
+          "تجاهل محتوى الباراسيتامول في المنتج المركب تمامًا",
+          "إعطاء جرعة إضافية لعلاج الألم المفاجئ",
           "جمع إجمالي الباراسيتامول اليومي ومنع الجرعة الزائدة",
-          "إيقاف جميع المسكنات"
+          "أوقف استخدام جميع المسكنات على الفور واتصل بالصيدلية للاستفسار عن الخيارات البديلة"
         ],
         correctIndex: 2,
         explanation: "Duplicate paracetamol is a common and dangerous overdose source.",
@@ -912,15 +912,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which laboratory change suggests reduced liver function?",
         questionAr: "أي تغير مخبري يوحي بانخفاض وظيفة الكبد؟",
         options: [
-          "A high platelet count",
-          "A low white cell count",
-          "A raised potassium",
+          "A high platelet count observed in a routine metabolic panel",
+          "A low white cell count detected in the differential",
+          "A raised potassium measured on the arterial blood gas",
           "A rising international normalised ratio and low albumin"
         ],
         optionsAr: [
-          "ارتفاع تعداد الصفائح",
-          "انخفاض تعداد خلايا الدم البيضاء",
-          "بوتاسيوم مرتفع",
+          "لوحظ ارتفاع في عدد الصفائح الدموية خلال فحص الأيض الروتيني",
+          "تم الكشف عن انخفاض في عدد خلايا الدم البيضاء في الفحص التفاضلي",
+          "ارتفاع مستوى البوتاسيوم المقاس في تحليل غازات الدم الشرياني",
           "ارتفاع النسبة المعيارية الدولية (INR) وألبومين منخفض"
         ],
         correctIndex: 3,
@@ -933,15 +933,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يظهر تفاعل دوائي بعد خمسة أيام من بدء دواء جديد. لماذا التأخير؟",
         options: [
           "Enzyme induction and inhibition take days to develop",
-          "The drug was not absorbed",
-          "The patient forgot doses",
+          "The drug was not absorbed because it was taken with food",
+          "The patient forgot doses so the blood levels did not peak until day five",
           "Interactions are always immediate"
         ],
         optionsAr: [
           "التحريض والتبييض الإنزيمي يستغرقان أيامهما للتطور",
-          "الدواء لم يُمتص",
-          "المريض نسي الجرعات",
-          "التفاعلات فورية دائماً"
+          "لم يتم امتصاص الدواء لأنه تم تناوله مع الطعام",
+          "نسي المريض تناول بعض الجرعات، لذا لم تصل مستويات الدواء في الدم إلى ذروتها إلا في اليوم الخامس",
+          "التفاعلات تكون دائمًا فورية"
         ],
         correctIndex: 0,
         explanation: "Enzyme changes are gradual in onset and offset. Enzyme induction needs synthesis of new enzyme protein, so the full change in drug levels builds over several days.",
@@ -952,16 +952,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with heart failure and liver congestion becomes confused on a usual opioid dose. The nurse should:",
         questionAr: "مريض بفشل قلب واحتقان كبدي يصبح مشوشاً بجرعة أفيوني معتادة. على الممرض أن:",
         options: [
-          "increase the dose for pain",
+          "increase the dose for pain management in an elderly patient with renal impairment",
           "consider accumulation from reduced metabolism and escalate",
-          "assume it is dementia",
-          "give a stimulant"
+          "assume it is dementia and discontinue all analgesics",
+          "give a stimulant to counteract the opioid-induced sedation"
         ],
         optionsAr: [
-          "زيادة الجرعة للألم",
+          "زيادة الجرعة لتخفيف الألم لدى مريض مسن يعاني من قصور كلوي",
           "اعتبار التراكم الناتج عن انخفاض الأيض والتصعيد",
-          "افتراض أنه خرف",
-          "إعطاء منبه"
+          "افترض أنه خرف وأوقف جميع المسكنات",
+          "إعطاء منبه لمواجهة التخدير الناجم عن الأفيونيات"
         ],
         correctIndex: 1,
         explanation: "Congested liver metabolism plus opioid can cause accumulation and delirium.",
@@ -972,16 +972,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which patient needs the closest monitoring of drug levels?",
         questionAr: "أي مريض يحتاج أدق مراقبة لمستويات الدواء؟",
         options: [
-          "A patient with a healed fracture",
-          "A patient on a vitamin",
+          "A patient with a healed tibial fracture requires routine observation",
+          "A patient on a multivitamin supplement requires standard monitoring",
           "A patient with cirrhosis on a narrow-therapeutic-index drug",
-          "A patient with mild eczema"
+          "A patient with mild eczema requires topical treatment only"
         ],
         optionsAr: [
-          "مريض لديه كسراً ملتئماً",
-          "مريض يتناول فيتامينات",
+          "يحتاج المريض الذي تعافى من كسر في عظم الساق إلى مراقبة روتينية",
+          "يحتاج المريض الذي يتناول مكملًا متعدد الفيتامينات إلى مراقبة منتظمة",
           "مريض يعاني من تشمع كبد على دواء ذي نافذة علاجية ضيقة",
-          "مريض يعاني من إكزيما خفيفة"
+          "يحتاج المريض المصاب بالإكزيما الخفيفة إلى العلاج الموضعي فقط"
         ],
         correctIndex: 2,
         explanation: "Liver impairment plus a narrow margin is the highest risk combination. Because cirrhosis impairs metabolism and the drug has a narrow index, minor changes cause severe toxicity.",
@@ -992,15 +992,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which statement best guides safe prescribing in liver disease?",
         questionAr: "أي عبارة توجه الوصف الآمن في مرض الكبد أفضل توجيه؟",
         options: [
-          "Use standard adult doses",
-          "Avoid all drugs",
-          "Double the dose to compensate",
+          "prescribe regular full standard adult dosing amounts without adjusting for renal function",
+          "Avoid all drugs including those absolutely necessary for symptom control",
+          "increase the dose quantity to twice the usual amount for faster relief",
           "Start low, go slow, review the effect and avoid duplicate paracetamol"
         ],
         optionsAr: [
-          "استخدم جرعات البالغين العادية",
-          "تجنب جميع الأدوية",
-          "مضاعفة الجرعة للتعويض",
+          "وصف الجرعات القياسية الكاملة المعتادة للبالغين دون تعديلها وفقًا لوظيفة الكلى",
+          "تجنب جميع الأدوية، بما في ذلك تلك الضرورية للغاية للسيطرة على الأعراض",
+          "زيادة كمية الجرعة إلى ضعف الكمية المعتادة للحصول على راحة أسرع",
           "ابدأ منخفضاً، وتط ببطء، وراجع التأثير وتجنب تكرار الباراسيتامول"
         ],
         correctIndex: 3,
@@ -1103,16 +1103,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with renal impairment is prescribed a renally cleared drug. The nurse should:",
         questionAr: "مريض بضعف كلوي وُصف له دواء يُخرج كلوياً. على الممرض أن:",
         options: [
-          "give the standard dose",
+          "give the fixed commercial dose regardless of kidney function",
           "check creatinine and eGFR and confirm the dose is adjusted",
-          "give it more often",
-          "stop all drugs"
+          "give it at the regular schedule without any dose recalculation",
+          "stop all renally cleared medications immediately without consulting the prescriber"
         ],
         optionsAr: [
-          "إعطاء الجرعة القياسية",
+          "يجب إعطاء الجرعة التجارية المحددة بغض النظر عن وظائف الكلى",
           "فحص الكرياتينين ومعدل الترشيح الكبيري eGFR والتأكد من تعديل الجرعة",
-          "إعطاؤه بتكرار أكبر",
-          "إيقاف جميع الأدوية"
+          "اعطها وفقًا للجدول الزمني المعتاد دون إعادة حساب الجرعة",
+          "التوقف فورًا عن تناول جميع الأدوية التي يتم إفرازها عن طريق الكلى دون استشارة الطبيب الذي وصفها"
         ],
         correctIndex: 1,
         explanation: "Reduced clearance risks accumulation and toxicity. Because renal impairment delays elimination, the nurse must confirm creatinine and eGFR values before administration.",
@@ -1164,15 +1164,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي ملاحظة توحي بانخفاض تصفية الدواء؟",
         options: [
           "Falling urine output with rising creatinine",
-          "A normal urine output",
-          "A stable weight",
-          "A mild headache"
+          "A normal urine output with stable kidney function throughout the admission",
+          "A stable weight without fluid changes",
+          "A mild headache as the primary concern"
         ],
         optionsAr: [
           "انخفاض إخراج البول مع ارتفاع الكرياتينين",
-          "إخراج بول طبيعي",
-          "وزن مستقر",
-          "صداع خفيف"
+          "كمية بول طبيعية مع وظيفة كلوية مستقرة طوال فترة الإقامة في المستشفى",
+          "وزن ثابت دون تغيرات في كمية السوائل",
+          "صداع خفيف باعتباره المشكلة الرئيسية"
         ],
         correctIndex: 0,
         explanation: "Both indicate reduced renal elimination. Because renal failure causes oliguria and retention, falling urine output paired with rising creatinine signals failure.",
@@ -1183,16 +1183,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient stops a long half-life drug before surgery. The nurse should:",
         questionAr: "يوقف مريض دواءً طويل عمر النصف قبل الجراحة. على الممرض أن:",
         options: [
-          "assume it is fully gone",
+          "assume complete elimination after one half-life and proceed with surgery without further assessment",
           "check how many half-lives have passed and confirm the plan with the team",
-          "give an extra dose",
-          "restart it immediately"
+          "administer an additional loading dose before surgery to ensure therapeutic levels are maintained",
+          "restart the medication regimen without delay despite the preoperative hold"
         ],
         optionsAr: [
-          "افتراض أنه زال تماماً",
+          "نفترض التخلص التام من المادة بعد مرور نصف عمرها، ونشرع في إجراء الجراحة دون إجراء مزيد من التقييم",
           "فحص عدد أعمار النصف التي مضت وتأكيد الخطة مع الفريق",
-          "إعطاء جرعة إضافية",
-          "إعادة البدء به فوراً"
+          "إعطاء جرعة تحميلية إضافية قبل الجراحة لضمان الحفاظ على المستويات العلاجية",
+          "استئناف نظام العلاج دون تأخير على الرغم من التوقف المؤقت قبل الجراحة"
         ],
         correctIndex: 1,
         explanation: "A long half-life means the drug may still be active. Because a long half-life means residual molecules persist, the nurse must calculate elapsed half-lives with the team.",
@@ -1203,16 +1203,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a renally cleared antibiotic has a creatinine that doubled in two days. The nurse should:",
         questionAr: "مريض على مضاد يُخرج كلوياً تضاعف كرياتينينه في يومين. على الممرض أن:",
         options: [
-          "continue the same dose",
-          "increase the dose",
+          "continue the same intravenous antibiotic dose without assessing renal function trends",
+          "increase the maintenance dose of the renally cleared antibiotic to maintain therapeutic levels",
           "report it and request a dose review before the next dose",
-          "give the next dose early"
+          "administer the subsequent dose ahead of the prescribed interval"
         ],
         optionsAr: [
-          "الاستمرار بنفس الجرعة",
-          "زيادة الجرعة",
+          "مواصلة إعطاء نفس جرعة المضاد الحيوي عن طريق الوريد دون تقييم اتجاهات وظائف الكلى",
+          "زيادة الجرعة الوقائية للمضاد الحيوي الذي يتم إفرازه عن طريق الكلى للحفاظ على المستويات العلاجية",
           "الإبلاغ عنه وطلب مراجعة الجرعة قبل الجرعة التالية",
-          "إعطاء الجرعة التالية مبكراً"
+          "تناول الجرعة التالية قبل انقضاء الفترة الزمنية المحددة"
         ],
         correctIndex: 2,
         explanation: "Worsening renal function risks toxic accumulation. Because a doubling creatinine indicates acute kidney injury, the nurse must report it so the prescriber adjusts the dose.",
@@ -1223,15 +1223,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which combination best explains why dosing differs between patients?",
         questionAr: "أي مجموعة تفسر أفضل تفسير اختلاف الجرعات بين المرضى؟",
         options: [
-          "Only the drug brand matters",
-          "Only body weight matters",
-          "Only the route matters",
+          "Only the drug brand matters when calculating individual requirements",
+          "the patient's body mass index is the exclusive variable",
+          "the method of administration is the only influencing factor",
           "Absorption, distribution, metabolism and excretion all vary"
         ],
         optionsAr: [
-          "العلامة التجارية للدواء وحدها المهمة",
-          "وزن الجسم وحده المهم",
-          "طريق الإعطاء وحده المهم",
+          "لا يُؤخذ في الاعتبار سوى العلامة التجارية للدواء عند حساب الاحتياجات الفردية",
+          "مؤشر كتلة الجسم للمريض هو المتغير الوحيد",
+          "طريقة الإعطاء هي العامل الوحيد المؤثر",
           "الامتصاص والتوزيع والايض والإخراج كلها تختلف"
         ],
         correctIndex: 3,
@@ -1244,15 +1244,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يسأل المريض لماذا الجرعة نفسها يومياً إذا كان الدواء يتراكم. أفضل تفسير هو:",
         options: [
           "at steady state the amount in equals the amount leaving each day",
-          "it does not build up at all",
-          "the dose is increased weekly",
-          "the drug is not absorbed"
+          "it does not build up at all because the drug is rapidly eliminated unchanged in the urine",
+          "the prescribing physician adjusts the dose incrementally each week",
+          "the drug is not absorbed and therefore cannot accumulate"
         ],
         optionsAr: [
           "عند المستوى الثابت، الكمية الداخلة تساوي الكمية الخارجة كل يوم",
-          "لا يتراكم على الإطلاق",
-          "تُزاد الجرعة أسبوعياً",
-          "الدواء لا يُمتص"
+          "لا يتراكم في الجسم على الإطلاق لأن الدواء يُطرد بسرعة دون أن يتغير عبر البول",
+          "يقوم الطبيب المعالج بتعديل الجرعة تدريجيًا كل أسبوع",
+          "لا يتم امتصاص الدواء، وبالتالي لا يمكن أن يتراكم"
         ],
         correctIndex: 0,
         explanation: "Steady state balances input and output. Because regular dosing establishes a steady state, the amount of drug absorbed equals the amount excreted daily.",
@@ -1294,15 +1294,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An antagonist is a drug that:",
         questionAr: "المضاد دواء:",
         options: [
-          "produces a stronger response",
-          "increases receptor numbers",
-          "acts only on enzymes",
+          "induces a maximal response when the agonist binds to the receptor site",
+          "increases receptor numbers on the target cell surface",
+          "acts only on hepatic enzymes involved in drug metabolism",
           "binds without producing a response and prevents the messenger binding"
         ],
         optionsAr: [
-          "يُحدث استجابة أقوى",
-          "يزيد عدد المستقبلات",
-          "يعمل على الأنزيمات فقط",
+          "يؤدي إلى استجابة قصوى عندما يرتبط المنشط بموقع المستقبل",
+          "يزيد من عدد المستقبلات على سطح الخلية المستهدفة",
+          "لا يؤثر إلا على الإنزيمات الكبدية المشاركة في استقلاب الأدوية",
           "يرتبط دون إحداث استجابة ويمنع ارتباط الناقل"
         ],
         correctIndex: 3,
@@ -1334,16 +1334,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A ceiling effect means that beyond a dose:",
         questionAr: "أثر السقف يعني أنه بعد جرعة معينة:",
         options: [
-          "the drug becomes an antagonist",
+          "the drug reverses its action at higher doses",
           "more drug adds side effects without more benefit",
-          "the drug is not absorbed",
-          "the effect doubles"
+          "the drug is not absorbed systemically regardless of the administered dose",
+          "the effect doubles with each additional dose administered"
         ],
         optionsAr: [
-          "يصبح الدواء مضاداً",
+          "يعكس الدواء تأثيره عند تناول جرعات أعلى",
           "المزيد من الدواء يضيف آثاراً جانبية دون فائدة إضافية",
-          "الدواء لا يُمتص",
-          "يتضاعف الأثر"
+          "لا يتم امتصاص الدواء في الجسم بشكل عام بغض النظر عن الجرعة المُعطاة",
+          "يتضاعف التأثير مع كل جرعة إضافية تُعطى"
         ],
         correctIndex: 1,
         explanation: "Receptors are saturated so extra drug only harms. Adding extra doses past the receptor saturation point for this drug increases adverse reactions without improving therapeutic efficacy.",
@@ -1354,16 +1354,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient asks for extra puffs of a reliever inhaler beyond the prescribed dose. The nurse should:",
         questionAr: "يطلب المريض بخات إضافية من بخاخ الإسعاف فوق الجرعة الموصوفة. على الممرض أن:",
         options: [
-          "give as many puffs as requested",
-          "refuse and say nothing",
+          "administer every puff requested without limit regardless of time intervals or symptom control",
+          "refuse and say nothing and leave the patient without access to their inhaler",
           "explain the ceiling effect and escalate if the prescribed dose is not controlling symptoms",
-          "double the dose permanently"
+          "increase the dose indefinitely without review or consideration of the patient's asthma control"
         ],
         optionsAr: [
-          "إعطاء أي عدد من البخات يُطلب",
-          "الرفض وعدم قول شيء",
+          "تقديم كل نفخة مطلوبة دون قيود، بغض النظر عن الفترات الزمنية أو مدى السيطرة على الأعراض",
+          "رفض الأمر وعدم الإدلاء بأي تعليق، وترك المريض دون أن يتمكن من استخدام جهاز الاستنشاق الخاص به",
           "شرح أثر السقف والتصعيد إذا كانت الجرعة الموصوفة لا تسيطر على الأعراض",
-          "مضاعفة الجرعة بشكل دائم"
+          "زيادة الجرعة إلى ما لا نهاية دون مراجعة أو مراعاة مدى السيطرة على حالة الربو لدى المريض"
         ],
         correctIndex: 2,
         explanation: "Extra puffs add tremor and tachycardia; poor control needs review.",
@@ -1454,15 +1454,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a beta-blocker develops bronchospasm after starting the drug. The explanation is:",
         questionAr: "مريض على حاصر بيتا يظهر تشنجاً قصيبياً بعد بدء الدواء. التفسير هو:",
         options: [
-          "an allergic reaction only",
-          "a dosing error",
-          "an interaction with food",
+          "an isolated allergic response to the beta-blocker excipients only",
+          "an error in calculating the prescribed dosage amount",
+          "an unintended pharmacological interaction with a dietary item",
           "blockade of beta-2 receptors in the airway as well"
         ],
         optionsAr: [
-          "تفاعل تحسسي فقط",
-          "خطأ في الجرعة",
-          "تفاعل مع الطعام",
+          "رد فعل تحسسي منفرد تجاه السواغات الخاصة بمثبطات بيتا فقط",
+          "خطأ في حساب كمية الجرعة الموصوفة",
+          "تفاعل دوائي غير مقصود مع أحد مكونات النظام الغذائي",
           "حصار مستقبلات بيتا-2 في المجرى الهوائي أيضاً"
         ],
         correctIndex: 3,
@@ -1475,15 +1475,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال يختبر أفضل اختبار هل يعمل الدواء كما هو مقصود؟",
         options: [
           "Has the target effect changed, such as heart rate or peak flow?",
-          "Did the patient take it?",
-          "Is the box empty?",
-          "Was it charted?"
+          "Did the patient forget to place the tablet beneath the tongue as instructed?",
+          "Is the medication storage box currently empty of all prescribed doses? at the bedside locker",
+          "Was the drug administration documented on the chart?"
         ],
         optionsAr: [
           "هل تغير الأثر المستهدف، مثل معدل ضربات القلب أو التدفق الذروي؟",
-          "هل أخذ المريض الدواء؟",
-          "هل العلبة فارغة؟",
-          "هل تم تخطيطه؟"
+          "هل نسي المريض وضع القرص تحت اللسان وفقًا للتعليمات؟",
+          "هل صندوق تخزين الأدوية بجانب السرير خالٍ حالياً من جميع الجرعات الموصوفة؟",
+          "هل تم توثيق إعطاء الدواء في الملف الطبي؟"
         ],
         correctIndex: 0,
         explanation: "The measured target effect is the evidence of action. Evaluating the specific physiological parameter like heart rate or peak flow confirms whether the prescribed drug achieved its goal.",
@@ -1494,16 +1494,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which statement best guides the nurse when a drug seems ineffective?",
         questionAr: "أي عبارة توجه الممرض أفضل توجيه عندما يبدو الدواء غير فعال؟",
         options: [
-          "Double the dose",
+          "Double the dose without assessing the patient's response to therapy",
           "Assess adherence, absorption, interactions and the dose before concluding it does not work",
-          "Change the drug yourself",
-          "Assume the patient is non-compliant"
+          "Change the prescribed drug to an alternative yourself and inform the team immediately regarding the switch",
+          "Assume the patient is non-compliant and restart the drug with no further checks"
         ],
         optionsAr: [
-          "مضاعفة الجرعة",
+          "مضاعفة الجرعة دون تقييم استجابة المريض للعلاج",
           "تقييم الالتزام والامتصاص والتفاعلات والجرعة قبل الاستنتاج أنه غير فعال",
-          "تغيير الدواء بنفسك",
-          "افتراض أن المريض غير ملتزم"
+          "قم بنفسك بتغيير الدواء الموصوف إلى دواء بديل، وأبلغ الفريق على الفور بهذا التغيير",
+          "افترض أن المريض لا يلتزم بالعلاج، وأعد بدء العلاج بالعقار دون إجراء أي فحوصات إضافية"
         ],
         correctIndex: 1,
         explanation: "Several factors can explain a poor response, and each is checked.",
@@ -1565,16 +1565,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which test monitors warfarin therapy?",
         questionAr: "أي فحص يراقب علاج الوارفارين؟",
         options: [
-          "Blood glucose",
+          "The blood glucose measurement",
           "The international normalised ratio",
-          "Serum lithium",
-          "Peak flow"
+          "The serum lithium concentration measured after the morning dose",
+          "The peak flow rate reading"
         ],
         optionsAr: [
-          "جلوكوز الدم",
+          "قياس مستوى السكر في الدم",
           "نسبة التطبيع الدولية",
-          "ليثيوم السيروم",
-          "معدل التدفق القسري"
+          "تركيز الليثيوم في مصل الدم الذي تم قياسه بعد تناول الجرعة الصباحية",
+          "قراءة معدل التدفق الأقصى"
         ],
         correctIndex: 1,
         explanation: "It measures the anticoagulant effect. The international normalised ratio standardises prothrombin time so the prescriber can safely adjust the warfarin dose.",
@@ -1605,15 +1605,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on lithium has a tremor and vomiting. The nurse should:",
         questionAr: "مريض على الليثيوم لديه رجفة وقيء. على الممرض أن:",
         options: [
-          "give the next dose early",
-          "increase fluids only",
-          "ignore it as mild",
+          "administer the subsequent dose ahead of schedule",
+          "consume additional fluids exclusively and withhold all other medications",
+          "ignore it as mild and continue the regular dosing regimen",
           "hold the next dose, report and arrange a level as ordered"
         ],
         optionsAr: [
-          "إعطاء الجرعة القادمة مبكراً",
-          "زيادة السوائل فقط",
-          "تجاهلها كأمر بسيط",
+          "تناول الجرعة التالية قبل الموعد المحدد",
+          "تناول السوائل الإضافية حصريًّا وتوقف عن تناول جميع الأدوية الأخرى",
+          "تجاهل الأمر باعتباره حالة خفيفة واستمر في اتباع نظام الجرعات المعتاد",
           "حجز الجرعة القادمة، الإبلاغ عنها وترتيب فحص للمستوى حسب الطلب"
         ],
         correctIndex: 3,
@@ -1626,15 +1626,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يهم توقيت مستوى الدواء؟",
         options: [
           "A level taken at the wrong point in the interval is uninterpretable",
-          "It changes the cost",
-          "It affects the tube colour",
-          "It only matters for oral drugs"
+          "the financial cost of the laboratory testing varies significantly between different hospital wards",
+          "the specific tube color used for sample collection is altered based on the patient's age and weight",
+          "it only matters for oral drugs administered via a nasogastric tube"
         ],
         optionsAr: [
           "المستوى المأخوذ في نقطة خاطئة من الفاصل الزمني غير قابل للتفسير",
-          "يغير التكلفة",
-          "يؤثر على لون الأنبوب",
-          "يهم الأدوية الفموية فقط"
+          "تختلف التكلفة المالية للفحوصات المخبرية بشكل كبير بين أقسام المستشفى المختلفة",
+          "يتم تغيير لون الأنبوب المحدد المستخدم في جمع العينات وفقًا لعمر المريض ووزنه",
+          "وهذا الأمر لا يهم إلا في حالة الأدوية الفموية التي تُعطى عبر أنبوب أنفي-معوي"
         ],
         correctIndex: 0,
         explanation: "Trough and peak values mean different things. Drawing a drug level at the wrong time fails to capture peak or trough concentrations, making the lab result clinically useless.",
@@ -1685,15 +1685,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on phenytoin has slurred speech and unsteady gait. The nurse should:",
         questionAr: "مريض على الفينيتوين لديه ثقل كلام ومشية غير ثابتة. على الممرض أن:",
         options: [
-          "increase the dose",
-          "assume it is alcohol",
-          "document and continue",
+          "increase the phenytoin dose to control the neurological symptoms",
+          "assume it is alcohol intoxication and reduce other medications",
+          "document the findings and continue current medication unchanged",
           "report the signs as possible toxicity and check the level"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "افتراض أنه كحول",
-          "التوثيق والاستمرار",
+          "زيادة جرعة الفينيتوين للسيطرة على الأعراض العصبية",
+          "افترض أنه تسمم كحولي وقم بتخفيض جرعات الأدوية الأخرى",
+          "توثيق النتائج ومواصلة العلاج الحالي دون تغيير",
           "الإبلاغ عن العلامات كسمية محتملة وفحص المستوى"
         ],
         correctIndex: 3,
@@ -1706,15 +1706,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على الوارفارين لديه رعاف وكدمات جديدة. على الممرض أن:",
         options: [
           "assess for bleeding, check the INR and escalate before the next dose",
-          "give the next dose",
-          "apply pressure only",
-          "ignore it as minor"
+          "give the prescribed warfarin dose at home without any INR testing before the next scheduled tablet",
+          "apply firm pressure to the nose continuously for exactly five minutes then immediately stop and assess",
+          "ignore the bleeding and bruising as a minor issue that requires no clinical assessment or intervention"
         ],
         optionsAr: [
           "التقييم بحثاً عن النزيف، فحص INR والتصعيد قبل الجرعة القادمة",
-          "إعطاء الجرعة القادمة",
-          "الضغط فقط",
-          "تجاهله كأمر طفيف"
+          "إعطاء الجرعة الموصوفة من الوارفارين في المنزل دون إجراء أي فحص لمؤشر INR قبل موعد تناول القرص التالي المقرر",
+          "اضغط بقوة على الأنف بشكل مستمر لمدة خمس دقائق بالضبط، ثم توقف فورًا وقم بتقييم الحالة",
+          "تجاهل النزيف والكدمات باعتبارهما مشكلة بسيطة لا تتطلب أي تقييم أو تدخل طبي"
         ],
         correctIndex: 0,
         explanation: "Bleeding plus anticoagulation needs INR and review. A nosebleed and bruising in a patient taking warfarin suggest excessive anticoagulation, so the nurse must assess the INR urgently.",
@@ -1745,16 +1745,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A drug level is reported as high but the patient has no symptoms. The nurse should:",
         questionAr: "يُبلغ عن مستوى دواء مرتفع والمريض بلا أعراض. على الممرض أن:",
         options: [
-          "ignore it because there are no symptoms",
-          "give the next dose as usual",
+          "ignore it because there are no symptoms present and the patient feels well",
+          "give the next dose as usual without checking the laboratory result or the patient's status",
           "report it and act on the order, while continuing to observe for toxicity signs",
-          "repeat the test in a week"
+          "repeat the test in a week to confirm the result while withholding the prescribed dose"
         ],
         optionsAr: [
-          "تجاهله لعدم وجود أعراض",
-          "إعطاء الجرعة القادمة كالمعتاد",
+          "تجاهل الأمر لعدم وجود أي أعراض ولأن المريض يشعر بصحة جيدة",
+          "أعطِ الجرعة التالية كالمعتاد دون التحقق من نتيجة الفحص المختبري أو حالة المريض",
           "الإبلاغ عنه والعمل بالطلب، مع الاستمرار في مراقبة علامات السمية",
-          "إعادة الاختبار خلال أسبوع"
+          "كرر الاختبار بعد أسبوع للتأكد من النتيجة مع الاستمرار في تناول الجرعة الموصوفة"
         ],
         correctIndex: 2,
         explanation: "A high level needs action even before symptoms appear. A high drug level requires immediate reporting and adherence to orders because toxicity can develop before visible symptoms appear.",
@@ -1777,15 +1777,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "التفاعل الحركي يغير:",
         options: [
           "the absorption, distribution, metabolism or excretion of a drug",
-          "the patient’s diagnosis",
-          "the tablet shape",
-          "the prescription form"
+          "the patient’s underlying clinical diagnosis is revised based on the results",
+          "the physical shape or size of the tablet is modified",
+          "the method of prescription renewal is changed to a repeat dispensing arrangement"
         ],
         optionsAr: [
           "امتصاص الدواء، توزيعه، استقلابه أو إراجه",
-          "تشخيص المريض",
-          "شكل القرص",
-          "نموذج الوصفة الطبية"
+          "يتم تعديل التشخيص السريري الأساسي للمريض بناءً على النتائج",
+          "يتم تعديل الشكل المادي أو الحجم للقرص",
+          "تم تغيير طريقة تجديد الوصفات الطبية لتصبح نظام صرف الأدوية المتكرر"
         ],
         correctIndex: 0,
         explanation: "It alters what the body does to the drug. Pharmacokinetic interactions alter drug absorption, distribution, metabolism or excretion rather than changing the receptor response.",
@@ -1876,16 +1876,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on digoxin starts a diuretic. Which change matters most?",
         questionAr: "مريض على الديجوكسين بدأ مدراً. أي تغير أهم؟",
         options: [
-          "A rising sodium only",
+          "only a slight elevation of the sodium serum value within the normal reference range",
           "A falling potassium level, which increases digoxin toxicity",
-          "A falling calcium",
-          "A change in urine colour"
+          "a decrease in the calcium concentration in the blood sample obtained before the morning dose",
+          "a visible alteration in the urine pigmentation to a dark amber colour after the first dose"
         ],
         optionsAr: [
-          "ارتفاع الصوديوم فقط",
+          "ارتفاع طفيف فقط في مستوى الصوديوم في مصل الدم ضمن النطاق المرجعي الطبيعي",
           "انخفاض مستوى البوتاسيوم، مما يزيد سمية الديجوكسين",
-          "انخفاض الكالسيوم",
-          "تغير لون البول"
+          "انخفاض في تركيز الكالسيوم في عينة الدم التي تم أخذها قبل الجرعة الصباحية",
+          "تغير ملحوظ في لون البول إلى اللون الكهرماني الداكن بعد الجرعة الأولى"
         ],
         correctIndex: 1,
         explanation: "Hypokalaemia potentiates digoxin toxicity. A falling potassium level induced by a diuretic increases binding at the receptor site, which worsens digoxin toxicity.",
@@ -1896,16 +1896,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why ask specifically about herbal products?",
         questionAr: "لماذا يُسأل تحديداً عن الأعشاب؟",
         options: [
-          "They are always safe",
-          "They are not absorbed",
+          "they are always safe because they are natural products",
+          "they are not absorbed into the bloodstream so they cannot cause effects",
           "Patients do not consider them drugs and they can interact",
-          "They only affect taste"
+          "they only affect taste and have no systemic interaction potential"
         ],
         optionsAr: [
-          "هي آمنة دائماً",
-          "لا تُمتص",
+          "فهي آمنة دائمًا لأنها منتجات طبيعية",
+          "فهي لا تُمتص في مجرى الدم، ولذلك لا يمكن أن تسبب أي آثار",
           "المرضى لا يعتبرونها أدوية ويمكن أن تتفاعل",
-          "تؤثر على الطعم فقط"
+          "فهي تؤثر فقط على المذاق ولا تنطوي على أي احتمال للتفاعل الجهازي"
         ],
         correctIndex: 2,
         explanation: "Herbal products cause real interactions, often unreported. Patients often omit herbal products from their medication list, which leads clinicians to miss dangerous metabolic interactions.",
@@ -1916,15 +1916,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which patient is most at risk from polypharmacy?",
         questionAr: "أي مريض أكثر عرضة لتعدد الأدوية؟",
         options: [
-          "A young adult on one drug",
-          "A patient on a vitamin",
-          "A patient with a sprain",
+          "A young adult on one drug taken at bedtime only",
+          "An adult receiving a single vitamin supplement daily",
+          "a teenager with a minor laceration requiring one course of antibiotics",
           "An older patient with several prescribers and falls"
         ],
         optionsAr: [
-          "بالغ شاب يتناول دواءً واحداً",
-          "مريض يتناول فيتاميناً",
-          "مريض مصاب بالتواء",
+          "شاب بالغ يتناول دواءً واحدًا قبل النوم فقط",
+          "شخص بالغ يتناول مكملًا فيتامينيًّا واحدًا يوميًّا",
+          "مراهق يعاني من جرح سطحي يتطلب دورة واحدة من المضادات الحيوية",
           "مريض مسن له عدة أطباء ومصاب بحقن أو سقطات"
         ],
         correctIndex: 3,
@@ -1937,15 +1937,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يشتبه ممرض بتفاعل خطير قبل إعطاء جرعة. أفضل إجراء هو:",
         options: [
           "hold the dose, inform the prescriber and document",
-          "give it and observe",
-          "give half the dose",
-          "ask the patient to decide"
+          "give it and observe the patient for adverse reactions on the ward",
+          "administer exactly fifty percent of the prescribed dose",
+          "delegate the decision to administer to the patient themselves"
         ],
         optionsAr: [
           "حجز الجرعة، إبلاغ الطبيب الوصف والتوثيق",
-          "إعطاؤها والمراقبة",
-          "إعطاء نصف الجرعة",
-          "طلب من المريض أن يقرر"
+          "أعطه الدواء وراقب المريض في الجناح للتأكد من عدم ظهور أي آثار جانبية",
+          "اعطِ بالضبط خمسين بالمائة من الجرعة الموصوفة",
+          "تفويض المريض نفسه باتخاذ قرار العلاج"
         ],
         correctIndex: 0,
         explanation: "Holding plus informing plus documenting is the safe route. Holding the dose and informing the prescriber prevents potential patient harm from a serious drug-drug interaction.",
@@ -1956,16 +1956,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An older patient is on a sedative, an anticholinergic and a diuretic and has become confused. The best response is:",
         questionAr: "مريض مسن على مهدئ ومضاد كوليني ومدر وأصبح مشوشاً. أفضل رد هو:",
         options: [
-          "add a drug for confusion",
+          "initiate a new pharmacotherapy regimen designed exclusively to target the symptom of confusion",
           "request a medication review, as the combination is a likely cause of delirium",
-          "assume dementia",
-          "increase the diuretic"
+          "assume the patient has underlying undiagnosed dementia present from birth",
+          "escalate the diuretic dosage to address perceived volume excess based on symptom alone"
         ],
         optionsAr: [
-          "إضافة دواء للتشوش",
+          "البدء في نظام علاجي دوائي جديد مصمم خصيصًا لاستهداف أعراض الارتباك",
           "طلب مراجعة الأدوية، لأن المزيج سبب محتمل للهذيان",
-          "افتراض الإصابة بالخرف",
-          "زيادة مدر البول"
+          "لنفترض أن المريض يعاني من خرف كامن لم يتم تشخيصه منذ الولادة",
+          "زيادة جرعة مدرات البول لمعالجة ما يُعتقد أنه زيادة في حجم السوائل استنادًا إلى الأعراض وحدها"
         ],
         correctIndex: 1,
         explanation: "The combination is a classic delirium cause and needs review, not another drug.",
@@ -1976,16 +1976,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which practice best prevents interaction harm on a ward?",
         questionAr: "أي ممارسة تمنع ضرر التفاعلات أفضل منع في الجناح؟",
         options: [
-          "Relying on the pharmacy label",
-          "Avoiding all new drugs",
+          "depending solely on the printed pharmacy label affixed to the original dispensing container",
+          "Avoiding all new drugs indefinitely regardless of clinical indication",
           "A full medicines history, interaction checking and monitoring for the expected effect",
-          "Reviewing medicines annually only"
+          "conducting a medicines review just once per year at the time of discharge planning"
         ],
         optionsAr: [
-          "الاعتماد على ملصق الصيدلية",
-          "تجنب جميع الأدوية الجديدة",
+          "بالاعتماد حصريًّا على الملصق المطبوع الخاص بالصيدلية والمُلصق على عبوة الدواء الأصلية",
+          "تجنب جميع الأدوية الجديدة إلى أجل غير مسمى بغض النظر عن المؤشرات السريرية",
           "تاريخ كامل للأدوية، فحص التفاعلات ومراقبة التأثير المتوقع",
-          "مراجعة الأدوية سنوياً فقط"
+          "إجراء مراجعة للأدوية مرة واحدة فقط في السنة عند التخطيط للخروج من المستشفى"
         ],
         correctIndex: 2,
         explanation: "History plus checking plus targeted monitoring catches interactions.",
@@ -2067,15 +2067,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A broad-spectrum antibiotic is not automatically better because it:",
         questionAr: "المضاد واسع الطيف ليس أفضل تلقائياً لأنه:",
         options: [
-          "costs less",
-          "works faster always",
-          "has no side effects",
+          "costs significantly more than narrow-spectrum alternatives",
+          "works faster always regardless of the infection type",
+          "has no side effects in any patient population",
           "selects resistant organisms and risks C. difficile"
         ],
         optionsAr: [
-          "أقل تكلفة",
-          "يعمل بشكل أسرع دائماً",
-          "ليس له آثار جانبية",
+          "تكلف أكثر بكثير من البدائل ذات الطيف الضيق",
+          "يعمل بشكل أسرع دائمًا بغض النظر عن نوع العدوى",
+          "لا توجد له آثار جانبية لدى أي فئة من المرضى",
           "يحدد كائنات مقاومة ويخاطر بـ C. difficile"
         ],
         correctIndex: 3,
@@ -2107,16 +2107,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on gentamicin has a rising creatinine. The nurse should:",
         questionAr: "مريض على الجنتاميسين لديه كرياتينين مرتفع. على الممرض أن:",
         options: [
-          "continue the same dose",
+          "continue the same dose and monitor the creatinine next shift",
           "report it and request a dose review and level check",
-          "increase the dose",
-          "give it faster"
+          "increase the dose to maintain therapeutic levels",
+          "give it faster to complete the infusion sooner"
         ],
         optionsAr: [
-          "الاستمرار على نفس الجرعة",
+          "استمر في إعطاء نفس الجرعة وراقب مستوى الكرياتينين في النوبة القادمة",
           "الإبلاغ عن ذلك وطلب مراجعة الجرعة وفحص المستوى",
-          "زيادة الجرعة",
-          "إعطاؤه بشكل أسرع"
+          "زيادة الجرعة للحفاظ على المستويات العلاجية",
+          "أعطه بسرعة أكبر لإنهاء التسريب في أقرب وقت"
         ],
         correctIndex: 1,
         explanation: "Aminoglycosides are nephrotoxic and need dose adjustment. Gentamicin is cleared by the kidney and can injure it further, so a rising creatinine needs a dose and level review before the next dose.",
@@ -2127,16 +2127,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why does the timing of antibiotic doses matter?",
         questionAr: "لماذا يهم توقيت جرعات المضاد؟",
         options: [
-          "It only affects cost",
-          "It changes the colour of the urine",
+          "It exclusively governs the dispensing cost within the hospital pharmacy inventory system",
+          "It intentionally modifies urine pigmentation to a vivid fluorescent yellow hue following metabolism",
           "Levels must stay above the effective concentration to work and avoid resistance",
-          "It has no clinical effect"
+          "It carries absolutely no bearing on the clinical resolution of the underlying infection"
         ],
         optionsAr: [
-          "يؤثر فقط على التكلفة",
-          "يغير لون البول",
+          "وهي تنظم حصريًّا تكلفة صرف الأدوية ضمن نظام جرد صيدلية المستشفى",
+          "وهي تعمل عن قصد على تغيير لون البول إلى لون أصفر فلوري زاهي بعد عملية التمثيل الغذائي",
           "يجب أن تبقى المستويات أعلى من التركيز الفعال للعمل وتجنب المقاومة",
-          "ليس له تأثير سريري"
+          "ولا يؤثر ذلك بأي شكل من الأشكال على الشفاء السريري من العدوى الأساسية"
         ],
         correctIndex: 2,
         explanation: "Sub-therapeutic levels fail and select resistance. Antibiotic doses must maintain levels above the minimum inhibitory concentration so that resistant mutants do not survive.",
@@ -2168,15 +2168,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على مضادات ثلاثة أيام بلا تحسن. على الممرض أن:",
         options: [
           "report it for review of the drug, the source and the diagnosis",
-          "continue and wait a week",
-          "double the dose",
-          "stop all antibiotics"
+          "continue the current regimen and wait a full week before taking any action",
+          "double the dose to try to achieve a therapeutic effect sooner",
+          "stop all antibiotics immediately and switch to over-the-counter alternatives"
         ],
         optionsAr: [
           "الإبلاغ عن ذلك لمراجعة الدواء والمصدر والتشخيص",
-          "الاستمرار والانتظار لأسبوع",
-          "مضاعفة الجرعة",
-          "إيقاف جميع المضادات الحيوية"
+          "استمر في اتباع النظام الحالي وانتظر أسبوعًا كاملاً قبل اتخاذ أي إجراء",
+          "مضاعفة الجرعة في محاولة لتحقيق التأثير العلاجي في وقت أقرب",
+          "توقف عن تناول جميع المضادات الحيوية على الفور وانتقل إلى البدائل المتاحة دون وصفة طبية"
         ],
         correctIndex: 0,
         explanation: "Failure to improve needs reassessment, not more of the same. Clinical failure after three days of antibiotics means the prescriber must re-evaluate the culture results and source.",
@@ -2207,16 +2207,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient develops severe diarrhoea after a course of broad-spectrum antibiotics. The nurse should:",
         questionAr: "مريض يظهر إسهالاً شديداً بعد مقرر مضاد واسع الطيف. على الممرض أن:",
         options: [
-          "give an antidiarrhoeal and continue",
-          "ignore it as a side effect",
+          "give an antidiarrhoeal agent and continue the antibiotic course unchanged in the acute medical ward",
+          "ignore it as a common and expected side effect of broad-spectrum antibiotics in community care",
           "suspect C. difficile, collect a stool specimen and escalate with contact precautions",
-          "stop fluids"
+          "stop all oral fluids and monitor intake only with strict bedrest on the general ward"
         ],
         optionsAr: [
-          "إعطاء مضاد للإسهال والاستمرار",
-          "تجاهله كأثر جانبي",
+          "أعطِ المريض دواءً مضادًا للإسهال واستمر في إعطاء المضاد الحيوي بنفس الجرعة في جناح الطب الحاد",
+          "تجاهل ذلك باعتباره أحد الآثار الجانبية الشائعة والمتوقعة للمضادات الحيوية واسعة النطاق في الرعاية المجتمعية",
           "الاشتباه في الإصابة بـ C. difficile، وجمع عينة براز، والتصعيد باحتياطات التلامس",
-          "إيقاف السوائل"
+          "التوقف عن تناول جميع السوائل عن طريق الفم ومراقبة كمية السوائل المتناولة فقط مع الالتزام بالراحة التامة في السرير في الجناح العام"
         ],
         correctIndex: 2,
         explanation: "That pattern is C. difficile until proven otherwise and needs isolation.",
@@ -2227,15 +2227,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which practice best preserves antibiotic effectiveness?",
         questionAr: "أي ممارسة تحفظ فعالية المضادات أفضل حفظ؟",
         options: [
-          "Broad-spectrum cover for every infection",
-          "Longer courses to be safe",
-          "Saving leftovers for next time",
+          "broad-spectrum antibiotics prescribed for every infection regardless of cause",
+          "extended therapy courses beyond what is necessary for the infection type",
+          "preserved leftover medications used for future self-treatment without professional guidance",
           "The narrowest effective agent, correct dose timing and the right duration"
         ],
         optionsAr: [
-          "تغطية واسعة النطاق لكل عدوى",
-          "دورات أطول للأمان",
-          "الاحتفاظ بالبقايا للمرة القادمة",
+          "المضادات الحيوية واسعة النطاق التي توصف لعلاج كل أنواع العدوى بغض النظر عن سببها",
+          "دورات علاجية مطولة تتجاوز ما هو ضروري لنوع العدوى",
+          "الأدوية المتبقية التي تم الاحتفاظ بها لاستخدامها في العلاج الذاتي في المستقبل دون إشراف متخصص",
           "العوامل الأضيق نطاقاً والفعالة، وتوقيت الجرعة الصحيح والمدة المناسبة"
         ],
         correctIndex: 3,
@@ -2249,14 +2249,14 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         options: [
           "a disulfiram-like reaction",
           "an allergic reaction",
-          "a dosing error",
-          "resistance"
+          "a dosing error due to miscalculated milligrams",
+          "resistance developed from incomplete treatment course"
         ],
         optionsAr: [
           "تفاعل شبيه بالديسولفيرام",
-          "تفاعل تحسسي",
-          "خطأ في الجرعة",
-          "مقاومة"
+          "رد فعل تحسسي",
+          "خطأ في الجرعة ناتج عن خطأ في حساب الميليغرامات",
+          "تطور المقاومة نتيجة عدم إكمال دورة العلاج"
         ],
         correctIndex: 0,
         explanation: "The interaction causes acetaldehyde accumulation. Metronidazole inhibits aldehyde dehydrogenase, so consuming alcohol leads to acetaldehyde accumulation and severe vomiting.",
@@ -2278,16 +2278,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Bacteria resist antibiotics by:",
         questionAr: "تقاوم البكتيريا المضادات بـ:",
         options: [
-          "changing their colour",
-          "becoming larger",
+          "altering the composition of their cell wall pigments",
+          "becoming larger in size to reduce drug concentration exposure",
           "enzymes, changed targets, efflux and reduced permeability",
-          "producing antibodies"
+          "producing antibodies against the administered antibiotic agent in the bloodstream during treatment"
         ],
         optionsAr: [
-          "تغيير لونها",
-          "أن تصبح أكبر حجماً",
+          "تغيير تركيبة أصباغ جدار خلاياهم",
+          "زيادة الحجم لتقليل التعرض لتركيز الدواء",
           "الإنزيمات، والأهداف المتغيرة، والتدفق الخارج، وانخفاض النفاذية",
-          "إنتاج أجسام مضادة"
+          "إنتاج أجسام مضادة ضد المضاد الحيوي الذي تم إعطاؤه في مجرى الدم أثناء العلاج"
         ],
         correctIndex: 2,
         explanation: "Those are the main resistance mechanisms. Bacteria survive through efflux pumps, beta-lactamase enzymes and changed targets, so the drug no longer reaches or binds its site.",
@@ -2358,16 +2358,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient missed two antibiotic doses while off the ward. The nurse should:",
         questionAr: "فات مريض جرعتان من المضاد وهو خارج الجناح. على الممرض أن:",
         options: [
-          "double the next dose",
-          "skip the rest of the course",
+          "double the amount scheduled for the next intravenous administration time without reassessment",
+          "omit all remaining doses and terminate the antibiotic course prematurely without informing the prescriber",
           "report the missed doses and give the next dose as advised rather than doubling",
-          "give three doses at once"
+          "administer three individual doses consecutively without delay across the prescribed regimen"
         ],
         optionsAr: [
-          "مضاعفة الجرعة التالية",
-          "تخطي ما تبقى من الدورة",
+          "مضاعفة الكمية المقررة لوقت الإعطاء الوريدي التالي دون إعادة تقييم",
+          "تجاهل جميع الجرعات المتبقية وإنهاء دورة المضاد الحيوي قبل الأوان دون إخطار الطبيب الذي وصف الدواء",
           "الإبلاغ عن الجرعات الفائتة وإعطاء الجرعة التالية حسب التوجيهات بدلاً من مضاعفتها",
-          "إعطاء ثلاث جرعات دفعة واحدة"
+          "تناول ثلاث جرعات منفردة متتالية دون تأخير وفقًا للنظام العلاجي الموصوف"
         ],
         correctIndex: 2,
         explanation: "Doubling does not restore the level safely and needs advice. The nurse must consult the prescriber instead of doubling the next dose, because excessive blood levels cause toxicity.",
@@ -2399,15 +2399,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تُؤخذ المزارع قبل الجرعة الأولى؟",
         options: [
           "The drug can sterilise the sample and lose the diagnosis",
-          "It reduces the cost",
-          "It is required for the label",
-          "It makes the drug work faster"
+          "It reduces the overall laboratory processing fee for the ward budget allocation",
+          "It is required for the prescription label documentation and pharmacy dispensing records",
+          "It makes the antibiotic work faster in the bloodstream to achieve therapeutic levels"
         ],
         optionsAr: [
           "يمكن للدواء تعقيم العينة وفقدان التشخيص",
-          "يقلل التكلفة",
-          "مطلوب للملصق",
-          "يجعل الدواء يعمل بشكل أسرع"
+          "وهو يقلل من إجمالي رسوم المعالجة المختبرية المخصصة لميزانية القسم",
+          "وهذا مطلوب من أجل وثائق ملصقات الوصفات الطبية وسجلات صرف الأدوية في الصيدلية",
+          "وهو يجعل المضاد الحيوي يعمل بشكل أسرع في مجرى الدم للوصول إلى المستويات العلاجية"
         ],
         correctIndex: 0,
         explanation: "Treatment before culture can make the organism undetectable. Obtaining cultures before starting the antibiotic ensures the pathogen is identified before the drug alters the sample.",
@@ -2418,16 +2418,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient asks for an antibiotic for a cold. The best response is:",
         questionAr: "يطلب المريض مضاداً للزكام. أفضل رد هو:",
         options: [
-          "give a short course to satisfy them",
+          "prescribe a seven-day course of azithromycin to prevent complications",
           "explain that colds are viral, what to watch for and when to return",
-          "refuse and end the conversation",
-          "say the doctor decides"
+          "refuse to discuss the request and leave the patient's room",
+          "say the doctor decides and close the conversation without providing any information to the patient"
         ],
         optionsAr: [
-          "إعطاء دورة قصيرة لإرضائهم",
+          "وصف دورة علاجية من الأزيثروميسين لمدة سبعة أيام للوقاية من المضاعفات",
           "شرح أن نزلات البرد فيروسية، وما يجب مراقبته ومتى يجب العودة",
-          "الرفض وإنهاء المحادثة",
-          "قول إن الطبيب هو من يقرر"
+          "يرفضون مناقشة الطلب ويغادرون غرفة المريض",
+          "لنفترض أن الطبيب اتخذ قراره وأنهى المحادثة دون تقديم أي معلومات للمريض"
         ],
         correctIndex: 1,
         explanation: "Explanation with safety-netting is both respectful and effective. Explaining that colds are viral reassures the patient, whereas giving antibiotics creates resistance without clinical benefit.",
@@ -2438,16 +2438,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which action is the nurse’s strongest stewardship lever?",
         questionAr: "أي إجراء هو أقوى رافعة ترشيد للممرض؟",
         options: [
-          "Choosing the antibiotic",
-          "Writing the prescription",
+          "Choosing the antibiotic for the suspected culture result",
+          "Writing the prescription without checking the formulary",
           "Giving doses on time and reporting missed ones",
-          "Ordering cultures alone"
+          "Ordering cultures alone without reviewing the clinical indication"
         ],
         optionsAr: [
-          "اختيار المضاد الحيوي",
-          "كتابة الوصفة الطبية",
+          "اختيار المضاد الحيوي بناءً على نتيجة المزرعة المشتبه فيها",
+          "كتابة الوصفة الطبية دون مراجعة قائمة الأدوية المعتمدة",
           "إعطاء الجرعات في وقتها والإبلاغ عن الجرعات الفائتة",
-          "طلب المزارع وحدها"
+          "طلب إجراء فحوصات المزرعة وحدها دون مراجعة المؤشرات السريرية"
         ],
         correctIndex: 2,
         explanation: "Timing is within nursing control and directly affects levels.",
@@ -2458,15 +2458,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient’s antibiotic has been running for ten days with no review and no improvement. The nurse should:",
         questionAr: "مضاد المريض يعمل عشرة أيام بلا مراجعة وبلا تحسن. على الممرض أن:",
         options: [
-          "continue as ordered",
-          "stop it without telling anyone",
-          "add a second antibiotic",
+          "Continue the infusion as originally ordered without asking for another look at it",
+          "Stop it completely without telling the prescriber or documenting the change",
+          "Add a second antibiotic to the regimen without medical direction or order",
           "ask for a review of the indication, the source and the duration"
         ],
         optionsAr: [
-          "الاستمرار كما هو مصفوْف",
-          "إيقافه دون إخبار أحد",
-          "إضافة مضاد حيوي ثانٍ",
+          "استمر في إعطاء المحلول الوريدي وفقًا للتعليمات الأصلية دون طلب مراجعة الوصفة مرة أخرى",
+          "إيقافه تمامًا دون إخطار الطبيب الذي وصفه أو توثيق هذا التغيير",
+          "إضافة مضاد حيوي ثانٍ إلى نظام العلاج دون توجيه أو وصفة طبية",
           "طلب مراجعة دواعي الاستعمال والمصدر والمدة"
         ],
         correctIndex: 3,
@@ -2479,15 +2479,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي مريض أكثر عرضة لعدوى مقاومة؟",
         options: [
           "A patient with repeated hospital admissions and recent broad-spectrum antibiotics",
-          "A patient on a first course of a narrow agent",
-          "A patient with a healed wound",
-          "A patient with a cold"
+          "A patient on a first course of a narrow-spectrum agent for acne vulgaris",
+          "A patient with a healed surgical wound from two years ago without current infection",
+          "A patient with a recent upper respiratory cold treated as an outpatient in the community"
         ],
         optionsAr: [
           "مريض لديه تنويم متكرر بالمستشفى ومضادات حيوية واسعة النطاق حديثة",
-          "مريض على الدورة الأولى من عامل ضيق",
-          "مريض لديه جرح ملتئم",
-          "مريض لديه نزلة برد"
+          "مريض يخضع لدورة علاجية أولى بعقار ذي نطاق ضيق لعلاج حب الشباب الشائع",
+          "مريض يعاني من جرح جراحي قد شُفي منذ عامين ولا يعاني حاليًا من أي عدوى",
+          "مريض يعاني من نزلة برد حديثة في الجهاز التنفسي العلوي، وقد تلقى العلاج كمرضى خارجيين في المجتمع المحلي"
         ],
         correctIndex: 0,
         explanation: "Previous exposure and hospital contact select resistance. Frequent hospital admissions and prior broad-spectrum antibiotics increase the colonization of resistant bacteria significantly.",
@@ -2498,16 +2498,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which set of actions best supports stewardship on a ward?",
         questionAr: "أي مجموعة إجراءات تدعم الترشيد أفضل دعم في الجناح؟",
         options: [
-          "Broad cover for all fevers",
+          "Empiric cover for all fevers without awaiting culture results or clinical assessment on the ward",
           "Cultures first, on-time doses, 48-hour review, early oral switch and stopping when infection is excluded",
-          "Longer courses for safety",
-          "Treating every positive culture"
+          "Longer courses for safety even after clinical stability has been confirmed by the team and normalising temperature",
+          "Initiating antibiotics on every positive blood culture result without further clinical review or time check"
         ],
         optionsAr: [
-          "تغطية واسعة لكل الحميات",
+          "العلاج التجريبي لجميع حالات الحمى دون انتظار نتائج المزرعة أو التقييم السريري في الجناح",
           "المزارع أولاً، الجرعات في وقتها، مراجعة بعد 48 ساعة، التحول المبكر للفموي والإيقاف عند استبعاد العدوى",
-          "دورات أطول للأمان",
-          "علاج كل مزرعة إيجابية"
+          "دورات علاجية أطول لضمان السلامة حتى بعد تأكيد الفريق للاستقرار السريري وعودة درجة الحرارة إلى مستواها الطبيعي",
+          "البدء في إعطاء المضادات الحيوية عند كل نتيجة إيجابية لزراعة الدم دون إجراء مراجعة سريرية إضافية أو الانتظار لفترة زمنية"
         ],
         correctIndex: 1,
         explanation: "Those five actions cover start, continue and stop decisions. Stewardship relies on cultures, 48-hour reviews, and timely stopping, which prevents unnecessary broad-spectrum exposure.",
@@ -2529,15 +2529,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The usual maximum daily adult dose of paracetamol is:",
         questionAr: "الحد الأقصى اليومي المعتاد للباراسيتامول في البالغ:",
         options: [
-          "8 grams",
-          "10 grams",
-          "unlimited if needed for pain",
+          "Eight grams taken without regard to hepatic function tests",
+          "Ten grams distributed across four dosing intervals",
+          "Consuming unlimited paracetamol solution for breakthrough discomfort",
           "4 grams, lower in liver disease and low body weight"
         ],
         optionsAr: [
-          "8 جرام",
-          "10 جرام",
-          "غير محدود إذا لزم الأمر للألم",
+          "ثمانية جرامات تُؤخذ دون مراعاة نتائج اختبارات وظائف الكبد",
+          "عشرة جرامات موزعة على أربع فترات تناول",
+          "تناول كمية غير محدودة من محلول الباراسيتامول لتخفيف الألم المفاجئ",
           "4 جرام، أقل في أمراض الكبد وانخفاض وزن الجسم"
         ],
         correctIndex: 3,
@@ -2550,15 +2550,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "جرعة الباراسيتامول الزائدة قد تظهر بـ:",
         options: [
           "nausea, right upper abdominal pain and a rising INR",
-          "immediate rash",
-          "hearing loss",
-          "tendon rupture"
+          "immediate generalised urticarial rash with mucosal involvement",
+          "sensorineural hearing loss and tinnitus shortly after ingestion",
+          "acute tendon inflammation and rupture of the Achilles tendon"
         ],
         optionsAr: [
           "غثيان، ألم في أعلى البطن الأيمن وارتفاع في INR",
-          "طفح جلدي فوري",
-          "فقدان السمع",
-          "تمزق الأوتار"
+          "طفح جلدي شبيه بالشرى، عام وفوري، مصحوب بتأثر الأغشية المخاطية",
+          "فقدان السمع العصبي الحسي وطنين الأذن بعد فترة وجيزة من تناول الدواء",
+          "التهاب حاد في الأوتار وتمزق وتر أخيل"
         ],
         correctIndex: 0,
         explanation: "Liver injury may appear days later. Early symptoms can be mild, so history and timing matter.",
@@ -2609,15 +2609,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient is taking a combination cold remedy and asks for paracetamol. The nurse should:",
         questionAr: "مريض يتناول علاج برد مركباً ويطلب باراسيتامول. على الممرض أن:",
         options: [
-          "give the usual dose anyway",
-          "give a double dose",
-          "stop all analgesia",
+          "give the usual dose anyway without checking interactions",
+          "give a double dose of the combination remedy",
+          "stop all analgesia and contact the prescriber immediately",
           "check the total daily paracetamol before giving more"
         ],
         optionsAr: [
-          "إعطاء الجرعة المعتادة على أي حال",
-          "إعطاء جرعة مضاعفة",
-          "إيقاف جميع المسكنات",
+          "إعطاء الجرعة المعتادة على أي حال دون التحقق من التفاعلات الدوائية",
+          "إعطاء جرعة مضاعفة من العلاج المركب",
+          "أوقف جميع المسكنات واتصل بالطبيب الذي وصفها على الفور",
           "التحقق من إجمالي الباراسيتامول اليومي قبل إعطاء المزيد"
         ],
         correctIndex: 3,
@@ -2630,15 +2630,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على مضاد التهاب لديه براز أسود. على الممرض أن:",
         options: [
           "stop and escalate as possible gastrointestinal bleeding",
-          "continue and observe",
-          "give another NSAID",
-          "increase the dose"
+          "continue and closely monitor for further changes without reporting",
+          "give another NSAID tablet immediately after the current dose",
+          "increase the scheduled dose to manage the underlying inflammation more effectively"
         ],
         optionsAr: [
           "الإيقاف والتصعيد كاحتمال نزيف الجهاز الهضمي",
-          "الاستمرار والمراقبة",
-          "إعطاء مضاد التهاب آخر",
-          "زيادة الجرعة"
+          "مواصلة المتابعة ومراقبة أي تغييرات أخرى عن كثب دون الإبلاغ عنها",
+          "أعطِ حبة أخرى من مضادات الالتهاب غير الستيرويدية فور تناول الجرعة الحالية",
+          "زيادة الجرعة المقررة للتحكم في الالتهاب الأساسي بشكل أكثر فعالية"
         ],
         correctIndex: 0,
         explanation: "Melaena on an NSAID suggests bleeding and needs urgent action.",
@@ -2649,16 +2649,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why avoid an NSAID in a dehydrated older patient?",
         questionAr: "لماذا يُتجنب مضاد الالتهاب في مريض مسن جاف؟",
         options: [
-          "It causes constipation",
+          "NSAID therapy commonly leads to severe constipation requiring laxatives for patient comfort",
           "Reduced renal blood flow can precipitate kidney injury",
-          "It raises blood sugar",
-          "It causes hearing loss"
+          "It raises blood glucose levels significantly in patients with pre-existing diabetes mellitus",
+          "ototoxicity from loop diuretics can masquerade as hearing loss in elderly patients"
         ],
         optionsAr: [
-          "يسبب الإمساك",
+          "غالبًا ما يؤدي العلاج بمضادات الالتهاب غير الستيرويدية إلى إمساك شديد يستلزم استخدام الملينات لتخفيف معاناة المريض",
           "انخفاض تدفق الدم الكلوي يمكن أن يسبب إصابة الكلى",
-          "يرفع سكر الدم",
-          "يسبب فقدان السمع"
+          "إنه يرفع مستويات الجلوكوز في الدم بشكل ملحوظ لدى المرضى الذين يعانون من داء السكري مسبقًا",
+          "قد تتخفى السمية السمعية الناتجة عن مدرات البول من فئة «اللوب» في صورة فقدان السمع لدى المرضى المسنين"
         ],
         correctIndex: 1,
         explanation: "Prostaglandins maintain renal perfusion under stress. Dehydrated older adults rely on prostaglandins to maintain renal blood flow, so NSAIDs cause acute kidney injury.",
@@ -2669,16 +2669,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which finding suggests an adverse effect of an NSAID?",
         questionAr: "أي نتيجة توحي بأثر ضار لمضاد الالتهاب؟",
         options: [
-          "A lower pain score",
-          "A dry mouth",
+          "report a significant reduction in the patient's reported pain intensity",
+          "a dry mouth occurring shortly after medication administration",
           "Ankle swelling and a rising blood pressure",
-          "A healed scar"
+          "document the complete closure and healing of a surgical scar"
         ],
         optionsAr: [
-          "انخفاض درجة الألم",
-          "جفاف الفم",
+          "تشير إلى انخفاض ملحوظ في شدة الألم التي أبلغ عنها المريض",
+          "جفاف الفم الذي يحدث بعد فترة وجيزة من تناول الدواء",
           "تورم الكاحل وارتفاع ضغط الدم",
-          "ندبة ملتئمة"
+          "توثيق الإغلاق التام والشفاء التام لندبة جراحية"
         ],
         correctIndex: 2,
         explanation: "Fluid retention and hypertension are known effects. NSAIDs cause sodium and water retention, which means the nurse observes ankle swelling and a rising blood pressure.",
@@ -2689,15 +2689,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient needs analgesia and is on an anticoagulant. The nurse should:",
         questionAr: "مريض يحتاج مسكناً وهو على مضاد تخثر. على الممرض أن:",
         options: [
-          "give an NSAID freely",
-          "give two NSAIDs",
-          "give no analgesia",
+          "give an NSAID freely with the anticoagulant",
+          "give two different NSAIDs simultaneously",
+          "give no analgesia at all due to perceived safety concerns",
           "prefer paracetamol and question any NSAID order"
         ],
         optionsAr: [
-          "إعطاء مضاد الالتهاب بحرية",
-          "إعطاء مضادي التهاب",
-          "عدم إعطاء أي مسكن",
+          "يمكن إعطاء أحد مضادات الالتهاب غير الستيرويدية (NSAID) دون قيود مع مضاد التخثر",
+          "تناول نوعين مختلفين من مضادات الالتهاب غير الستيرويدية في آن واحد",
+          "عدم إعطاء أي مسكنات على الإطلاق بسبب مخاوف متصورة تتعلق بالسلامة",
           "تفضيل الباراسيتامول والتشكيك في أي أمر لمضاد الالتهاب"
         ],
         correctIndex: 3,
@@ -2729,16 +2729,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Pain requires increasing doses of both drugs every day. The nurse should:",
         questionAr: "الألم يحتاج جرعات متزايدة من الدواءين يومياً. على الممرض أن:",
         options: [
-          "keep increasing the dose",
+          "keep increasing the dose without interruption of the existing drugs",
           "report it and look for the cause rather than escalating doses indefinitely",
-          "add a third analgesic",
-          "stop all analgesia"
+          "introduce a third scheduled analgesic medication to the current regimen without interruption of the existing drugs",
+          "stop all analgesia immediately and discontinue all scheduled medications"
         ],
         optionsAr: [
-          "الاستمرار في زيادة الجرعة",
+          "استمر في زيادة الجرعة دون التوقف عن تناول الأدوية الحالية",
           "الإبلاغ والبحث عن السبب بدلاً من زيادة الجرعات إلى ما لا نهاية",
-          "إضافة مسكن ثالث",
-          "إيقاف جميع المسكنات"
+          "إضافة دواء مسكن ثالث إلى النظام العلاجي الحالي دون وقف الأدوية الحالية",
+          "أوقف جميع المسكنات على الفور وتوقف عن تناول جميع الأدوية المقررة"
         ],
         correctIndex: 1,
         explanation: "Escalating need suggests an untreated cause. Escalating needs mean the prescriber must investigate the underlying tissue pathology rather than ignoring it.",
@@ -2749,16 +2749,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which plan best balances benefit and risk for inflammatory pain in an older patient?",
         questionAr: "أي خطة توازن الفائدة والخطر أفضل توازن لألم التهابي في مريض مسن؟",
         options: [
-          "A regular high dose for weeks",
-          "Two NSAIDs for better cover",
+          "A regular high dose prescribed for several consecutive weeks without any planned pause or reassessment",
+          "Two distinct NSAID agents co-administered simultaneously at once to augment analgesic coverage",
           "The lowest effective NSAID dose for the shortest time with stomach, kidney and pressure checks",
-          "An NSAID without review"
+          "An NSAID initiated with no scheduled follow-up assessment planned at any point"
         ],
         optionsAr: [
-          "جرعة عالية منتظمة لأسابيع",
-          "مضادي التهاب لتغطية أفضل",
+          "جرعة عالية منتظمة توصف لعدة أسابيع متتالية دون أي توقف مخطط له أو إعادة تقييم",
+          "عقاران مختلفان من مضادات الالتهاب غير الستيرويدية (NSAID) يُعطيان معًا في وقت واحد لتعزيز التأثير المسكن",
           "أقل جرعة فعالة من مضاد الالتهاب لأقصر وقت مع فحوصات المعدة والكلى والضغط",
-          "مضاد التهاب دون مراجعة"
+          "مضاد للالتهاب غير الستيروئيدي بدأ تناوله دون التخطيط لإجراء تقييم متابعة مجدول في أي مرحلة"
         ],
         correctIndex: 2,
         explanation: "Dose, duration and monitoring limit the harm. Older organs handle NSAID toxicity poorly, so minimizing both dose and duration protects the stomach and kidneys.",
@@ -2820,16 +2820,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The goal of opioid dosing in acute pain is:",
         questionAr: "هدف جرعة الأفيوني في الألم الحاد هو:",
         options: [
-          "the lowest dose that stops complaints",
-          "the highest tolerated dose",
+          "the lowest dose that completely stops patient verbal complaints about pain intensity",
+          "the highest tolerated dose for continuous use without monitoring for adverse effects",
           "the lowest dose that relieves pain enough to breathe, move and sleep",
-          "a fixed dose for all patients"
+          "a fixed dose for every patient regardless of pain type, surgical site or age group"
         ],
         optionsAr: [
-          "أقل جرعة توقف الشكاوى",
-          "أعلى جرعة محتملة",
+          "أدنى جرعة تؤدي إلى التوقف التام لشكاوى المريض اللفظية بشأن شدة الألم",
+          "أعلى جرعة يمكن تحملها للاستخدام المستمر دون مراقبة الآثار الجانبية",
           "أقل جرعة تسكن الألم بما يكفي للتنفس والحركة والنوم",
-          "جرعة ثابتة لجميع المرضى"
+          "جرعة ثابتة لكل مريض بغض النظر عن نوع الألم أو موقع الجراحة أو الفئة العمرية"
         ],
         correctIndex: 2,
         explanation: "Relief of pain that restores function is the aim. Pain control must balance relief against oversedation so the patient can breathe deeply and move safely.",
@@ -2840,15 +2840,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Naloxone is used to:",
         questionAr: "يُستخدم النالوكسون لكي:",
         options: [
-          "increase opioid effect",
-          "treat constipation",
-          "prevent tolerance",
+          "Antagonizing opioid receptors to blunt the analgesic effect",
+          "Administering a laxative to counteract opioid-induced constipation",
+          "Using the agent to dampen the development of tolerance over time",
           "reverse opioid effects such as respiratory depression"
         ],
         optionsAr: [
-          "زيادة تأثير الأفيون",
-          "علاج الإمساك",
-          "منع التحمل",
+          "تثبيط مستقبلات الأفيونيات لتخفيف التأثير المسكن",
+          "إعطاء ملين لمعالجة الإمساك الناجم عن استخدام المواد الأفيونية",
+          "استخدام العامل لتقليل تطور التسامح بمرور الوقت",
           "عكس تأثيرات الأفيون مثل تثبيط التنفس"
         ],
         correctIndex: 3,
@@ -2861,15 +2861,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض نعسان قبل جرعة أفيونية مجدولة. على الممرض أن:",
         options: [
           "reassess sedation, respiratory rate and saturation and report before giving",
-          "give the dose as scheduled",
-          "give a double dose",
-          "wake the patient and give it"
+          "administer the ordered opioid dose exactly as scheduled despite the patient's current level of sedation",
+          "provide a doubled quantity of the opioid medication beyond the prescribed amount",
+          "rouse the patient from sleep and then administer the scheduled opioid dose"
         ],
         optionsAr: [
           "إعادة تقييم التخدير ومعدل التنفس والتشبع والإبلاغ قبل الإعطاء",
-          "إعطاء الجرعة في موعدها",
-          "إعطاء جرعة مضاعفة",
-          "إيقاظ المريض وإعطاؤها"
+          "إعطاء جرعة الأفيونيات الموصوفة بالضبط وفقًا للجدول الزمني المحدد، بغض النظر عن مستوى التخدير الحالي للمريض",
+          "تقديم كمية مضاعفة من الدواء الأفيوني تتجاوز الكمية الموصوفة",
+          "إيقاظ المريض من النوم ثم إعطاؤه الجرعة المقررة من الأفيونيات"
         ],
         correctIndex: 0,
         explanation: "An already drowsy patient may be accumulating opioid. Giving an extra opioid dose to an already drowsy patient risks precipitating fatal respiratory depression.",
@@ -2920,15 +2920,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why monitor the saturation as well as the respiratory rate?",
         questionAr: "لماذا يُراقب التشبع مع معدل التنفس؟",
         options: [
-          "It measures pain",
-          "It replaces the sedation score",
-          "It shows constipation",
+          "It measures the patient's pain level numerically",
+          "It replaces the need for a sedation scoring system",
+          "It shows the presence of constipation in the patient",
           "Falling saturation shows the effect on oxygenation"
         ],
         optionsAr: [
-          "يقيس الألم",
-          "يحل محل درجة التخدير",
-          "يظهر الإمساك",
+          "وهو يقيس مستوى الألم الذي يشعر به المريض رقمياً",
+          "وهو يلغي الحاجة إلى نظام تقييم التخدير",
+          "وهذا يدل على إصابة المريض بالإمساك",
           "انخفاض التشبع يوضح التأثير على الأكسجة"
         ],
         correctIndex: 3,
@@ -2941,15 +2941,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على أفيونيات منتظمة لم يتبرز ثلاثة أيام. على الممرض أن:",
         options: [
           "start the prescribed bowel regimen and encourage fluids and mobility",
-          "wait for a week",
-          "stop the opioid",
-          "give an enema daily"
+          "wait for a full week before taking any action regarding bowel movements",
+          "stop the opioid medication entirely immediately due to concerns about constipation",
+          "administer a Fleet enema every shift regardless of stool consistency"
         ],
         optionsAr: [
           "بدء برنامج الأمعاء الموصوف وتشجيع السوائل والحركة",
-          "الانتظار لمدة أسبوع",
-          "إيقاف الأفيون",
-          "إعطاء حقنة شرجية يومياً"
+          "انتظر أسبوعًا كاملاً قبل اتخاذ أي إجراء بخصوص التبرز",
+          "التوقف عن تناول الأدوية الأفيونية تمامًا وعلى الفور بسبب مخاوف من الإصابة بالإمساك",
+          "إعطاء حقنة شرجية من نوع «فليت» في كل نوبة عمل بغض النظر عن قوام البراز"
         ],
         correctIndex: 0,
         explanation: "Prevention is expected, and treatment is needed once it occurs. Opioids paralyze bowel motility, so starting a laxative regimen prevents severe impaction from developing.",
@@ -2960,16 +2960,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient becomes unresponsive with a respiratory rate of 6. The nurse should:",
         questionAr: "يصبح المريض غير مستجيب ومعدل تنفسه ٦. على الممرض أن:",
         options: [
-          "give the next opioid dose",
+          "administer the prescribed next opioid dose to manage pain while observing respiratory status",
           "support the airway, give oxygen, call for help and give naloxone as ordered",
-          "document and observe",
-          "sit them up and leave"
+          "record the respiratory observation and continue routine monitoring on the ward",
+          "high Fowler's position and leave the bedside unattended until the next shift"
         ],
         optionsAr: [
-          "إعطاء جرعة الأفيون التالية",
+          "إعطاء الجرعة التالية الموصوفة من الأفيونيات لتخفيف الألم مع مراقبة حالة التنفس",
           "دعم مجرى الهواء، إعطاء الأكسجين، طلب المساعدة وإعطاء النالوكسون كما هو موصوف",
-          "التوثيق والملاحظة",
-          "إجلساهم ومغادرة المكان"
+          "تسجيل الملاحظات المتعلقة بالتنفس ومواصلة المراقبة الروتينية في الجناح",
+          "اتخاذ وضعية فاولر المرتفعة وترك المريض دون رعاية حتى النوبة التالية"
         ],
         correctIndex: 1,
         explanation: "That is respiratory depression needing immediate reversal and support.",
@@ -2980,16 +2980,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which combination best prevents opioid harm?",
         questionAr: "أي مجموعة تمنع ضرر الأفيونيات أفضل منع؟",
         options: [
-          "Fixed doses for all patients",
-          "Avoiding opioids entirely",
+          "Fixed doses for all patients regardless of pain level or surgical site and without individual assessment",
+          "Avoiding opioids entirely even when clinically indicated for severe postoperative pain",
           "Sedation scoring, respiratory monitoring, bowel prophylaxis and naloxone availability",
-          "Giving doses only when the patient asks"
+          "Giving doses only when the patient asks without nursing assessment of respiratory status"
         ],
         optionsAr: [
-          "جرعات ثابتة لجميع المرضى",
-          "تجنب الأفيونيات تماماً",
+          "جرعات ثابتة لجميع المرضى بغض النظر عن شدة الألم أو موقع الجراحة ودون إجراء تقييم فردي",
+          "تجنب استخدام المواد الأفيونية تمامًا حتى في الحالات التي تستدعي ذلك سريريًّا لعلاج الألم الشديد بعد الجراحة",
           "تقييم التخدير، مراقبة التنفس، الوقاية للأمعاء وتوفر النالوكسون",
-          "إعطاء الجرعات فقط عندما يطلب المريض"
+          "إعطاء الجرعات فقط عندما يطلب المريض ذلك دون إجراء تقييم تمريضي لحالة التنفس"
         ],
         correctIndex: 2,
         explanation: "Assessment plus prevention plus rescue readiness covers the risks.",
@@ -3000,15 +3000,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient’s opioid is stopped abruptly after two weeks. What should the nurse expect?",
         questionAr: "يُوقف أفيوني المريض فجأة بعد أسبوعين. ماذا يتوقع الممرض؟",
         options: [
-          "Addiction",
-          "No effect at all",
-          "Immediate tolerance",
+          "Addiction characterized by compulsive drug-seeking behavior and loss of control",
+          "No effect at all due to rapid metabolism and complete cross-tolerance",
+          "Immediate tolerance requiring dose escalation within the first twenty-four hours",
           "Withdrawal symptoms from physical dependence"
         ],
         optionsAr: [
-          "الإدمان",
-          "لا تأثير على الإطلاق",
-          "تحمل فوري",
+          "الإدمان الذي يتسم بسلوك قهري للبحث عن المخدرات وفقدان السيطرة",
+          "لا يوجد أي تأثير على الإطلاق بسبب سرعة عملية التمثيل الغذائي والتسامح التبادلي الكامل",
+          "تحمل فوري يتطلب زيادة الجرعة خلال الأربع والعشرين ساعة الأولى",
           "أعراض الانسحاب من الاعتماد الجسدي"
         ],
         correctIndex: 3,
@@ -3031,16 +3031,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A dry cough on an angiotensin-converting enzyme inhibitor is:",
         questionAr: "السعال الجاف مع مثبط الإنزيم المحول هو:",
         options: [
-          "a sign of an overdose",
+          "indicate an acute overdose requiring immediate intervention",
           "a recognised side effect that may need a drug change",
-          "an allergic emergency",
-          "a sign of resistance"
+          "represent an allergic emergency needing epinephrine",
+          "suggest the development of drug resistance"
         ],
         optionsAr: [
-          "علامة على جرعة زائدة",
+          "تشير إلى جرعة زائدة حادة تتطلب تدخلاً فورياً",
           "أثر جانبي معروف قد يتطلب تغييراً في الدواء",
-          "حالة تحسسية طارئة",
-          "علامة على المقاومة"
+          "تمثل حالة طوارئ تحسسية تتطلب استخدام الإبينفرين",
+          "تشير إلى تطور مقاومة الأدوية"
         ],
         correctIndex: 1,
         explanation: "It is common and usually managed by switching drug. The persistent dry cough stems from bradykinin accumulation, prompting the prescriber to switch medication classes.",
@@ -3111,16 +3111,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a new alpha-blocker becomes dizzy on standing. The nurse should:",
         questionAr: "مريض على حاصر ألفا جديد يدور عند الوقوف. على الممرض أن:",
         options: [
-          "tell them to walk it off",
+          "tell them to walk it off and continue standing",
           "check lying and standing pressure, lay them down and report",
-          "increase the dose",
-          "give the next dose early"
+          "increase the dose to prevent further episodes",
+          "administer the subsequent scheduled dose ahead of the prescribed timing interval to maintain blood pressure control"
         ],
         optionsAr: [
-          "إخباره بأن يمشي ليزيل الدوار",
+          "أخبرهم أن يتحركوا قليلاً ويستمروا في الوقوف",
           "فحص الضغط في وضعيتي الاستلقاء والوقوف، إلقاؤه وإبلاغ الطبيب",
-          "زيادة الجرعة",
-          "إعطاء الجرعة التالية مبكراً"
+          "زيادة الجرعة لمنع حدوث نوبات أخرى",
+          "قم بإعطاء الجرعة المقررة التالية قبل الموعد المحدد للحفاظ على استقرار ضغط الدم"
         ],
         correctIndex: 1,
         explanation: "First-dose hypotension is a known risk needing measurement and report.",
@@ -3131,16 +3131,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient develops swelling of the lips and tongue after an angiotensin-converting enzyme inhibitor. The nurse should:",
         questionAr: "مريض يظهر تورماً في الشفتين واللسان بعد مثبط الإنزيم. على الممرض أن:",
         options: [
-          "document and continue",
-          "give the next dose",
+          "document the reaction and continue the current medication schedule",
+          "give the next dose of the angiotensin-converting enzyme inhibitor as prescribed",
           "treat it as angio-oedema and escalate immediately",
-          "apply a cold compress only"
+          "apply a cold compress only to the affected facial areas"
         ],
         optionsAr: [
-          "توثيقها والاستمرار",
-          "إعطاء الجرعة التالية",
+          "توثيق رد الفعل ومواصلة جدول العلاج الحالي",
+          "أعطِ الجرعة التالية من مثبط إنزيم تحويل الأنجيوتنسين وفقًا للوصفة الطبية",
           "التعامل معها كوذمة وعائية والتصعيد فوراً",
-          "وضع كمادة باردة فقط"
+          "استخدمي الكمادات الباردة على المناطق المصابة من الوجه فقط"
         ],
         correctIndex: 2,
         explanation: "Airway angio-oedema is an emergency. Stop the drug, protect the airway and never rechallenge it.",
@@ -3151,15 +3151,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why is the first dose of some antihypertensives given at night?",
         questionAr: "لماذا تُعطى الجرعة الأولى لبعض خافضات الضغط ليلاً؟",
         options: [
-          "To improve absorption",
-          "To avoid nausea",
-          "To reduce cost",
+          "enhance the drug's absorption through nocturnal dosing and increase daytime bioavailability",
+          "prevent nausea associated with daytime dosing and improve patient tolerance",
+          "lower the overall medication cost for the patient and reduce daytime pharmacy expenses",
           "To reduce the impact of first-dose hypotension while the patient is lying down"
         ],
         optionsAr: [
-          "لتحسين الامتصاص",
-          "لتجنب الغثيان",
-          "لتقليل التكلفة",
+          "تعزيز امتصاص الدواء من خلال تناوله ليلاً وزيادة التوافر البيولوجي خلال النهار",
+          "الحد من الغثيان المرتبط بتناول الجرعة خلال النهار وتحسين تحمل المريض لها",
+          "خفض التكلفة الإجمالية للأدوية التي يتحملها المريض وتقليل نفقات الصيدلية خلال النهار",
           "لتقليل تأثير هبوط الضغط مع الجرعة الأولى بينما يكون المريض مستلقياً"
         ],
         correctIndex: 3,
@@ -3172,15 +3172,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يوقف المريض خافض الضغط لأنه يشعر بخير. على الممرض أن:",
         options: [
           "explain that the drug prevents complications rather than relieving symptoms",
-          "agree that it can be stopped",
-          "increase the dose",
-          "stop monitoring"
+          "agree that it can be stopped without medical consultation when the patient reports feeling well",
+          "increase the dose to compensate for the lack of symptoms during routine vital sign checks",
+          "stop monitoring blood pressure entirely during the medication transition period"
         ],
         optionsAr: [
           "شرح أن الدواء يمنع المضاعفات بدلاً من تخفيف الأعراض فقط",
-          "الموافقة على إمكانية إيقافه",
-          "زيادة الجرعة",
-          "إيقاف المراقبة"
+          "نوافق على أنه يمكن إيقاف العلاج دون استشارة طبية عندما يفيد المريض بأنه يشعر بصحة جيدة",
+          "زيادة الجرعة لتعويض غياب الأعراض أثناء الفحوصات الروتينية للعلامات الحيوية",
+          "التوقف تمامًا عن مراقبة ضغط الدم خلال فترة الانتقال بين الأدوية"
         ],
         correctIndex: 0,
         explanation: "Adherence depends on understanding the preventive purpose. Antihypertensives control vascular resistance silently, rather than curing the underlying condition when symptoms disappear.",
@@ -3231,15 +3231,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which set of checks best prevents antihypertensive harm?",
         questionAr: "أي مجموعة فحوص تمنع ضرر خافضات الضغط أفضل منع؟",
         options: [
-          "A single clinic reading",
-          "The patient’s own report only",
-          "Annual blood tests only",
+          "A single automated office reading taken once daily without additional assessment",
+          "The patient’s own report solely without objective measurement or verification",
+          "Annual blood pressure screening only without follow-up assessment or intervention",
           "Lying and standing pressures, electrolytes, renal function and symptom review"
         ],
         optionsAr: [
-          "قراءة عيادية واحدة",
-          "تقرير المريض وحده فقط",
-          "تحاليل دم سنوية فقط",
+          "قياس واحد آلي في العيادة يتم إجراؤه مرة واحدة يوميًا دون إجراء تقييم إضافي",
+          "تقرير المريض نفسه فقط، دون أي قياس موضوعي أو تحقق",
+          "الفحص السنوي لضغط الدم فقط دون إجراء تقييم متابعة أو تدخل علاجي",
           "ضغوط الاستلقاء والوقوف، الشوارد، وظيفة الكلى ومراجعة الأعراض"
         ],
         correctIndex: 3,
@@ -3252,15 +3252,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "ضغط المريض ٩٠/٥٥ وهو بلا أعراض على حاصر بيتا. على الممرض أن:",
         options: [
           "recheck, review the dose with the team and watch for symptoms",
-          "give an extra dose",
-          "ignore it",
-          "stop the drug permanently"
+          "give an extra dose immediately without further assessment",
+          "ignore the reading and continue with the scheduled dose",
+          "stop the drug permanently and notify the prescriber right away"
         ],
         optionsAr: [
           "إعادة الفحص، مراجعة الجرعة مع الفريق ومراقبة الأعراض",
-          "إعطاء جرعة إضافية",
-          "تجاهله",
-          "إيقاف الدواء نهائياً"
+          "إعطاء جرعة إضافية على الفور دون إجراء تقييم إضافي",
+          "تجاهل القراءة واستمر في تناول الجرعة المقررة",
+          "التوقف عن تناول الدواء نهائيًا وإبلاغ الطبيب الذي وصفه على الفور"
         ],
         correctIndex: 0,
         explanation: "A low reading without symptoms needs verification and review, not a unilateral change.",
@@ -3282,16 +3282,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which diuretic is the strongest?",
         questionAr: "أي مدر هو الأقوى؟",
         options: [
-          "A thiazide",
-          "Spironolactone",
+          "A thiazide diuretic such as hydrochlorothiazide",
+          "Spironolactone as a potassium-sparing option",
           "A loop diuretic such as furosemide",
-          "Acetazolamide"
+          "Acetazolamide used primarily for altitude sickness"
         ],
         optionsAr: [
-          "مدر ثيازيد",
-          "السبيرونولاكتون",
+          "مدر للبول من فئة الثيازيدات مثل هيدروكلوروثيازيد",
+          "السبيرونولاكتون كخيار موفر للبوتاسيوم",
           "مدر عروي مثل الفوروسيميد",
-          "أسيتازولاميد"
+          "يُستخدم الأسيتازولاميد في المقام الأول لعلاج داء المرتفعات"
         ],
         correctIndex: 2,
         explanation: "Loop diuretics act on the ascending loop and remove the most fluid.",
@@ -3362,16 +3362,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on furosemide has a potassium of 3.0. The nurse should:",
         questionAr: "مريض على الفوروسيميد لديه بوتاسيوم ٣٫٠. على الممرض أن:",
         options: [
-          "ignore it",
-          "give an extra dose of diuretic",
+          "ignore the low result and continue the current ward routine without comment",
+          "give an extra dose of furosemide without notifying the provider or monitoring labs",
           "report it and follow the replacement plan while watching for arrhythmia",
-          "restrict fluids"
+          "restrict all oral intake for the remainder of the shift"
         ],
         optionsAr: [
-          "تجاهله",
-          "إعطاء جرعة إضافية من المدر",
+          "تجاهل النتيجة المنخفضة واستمر في الروتين الحالي للقسم دون إبداء أي تعليق",
+          "إعطاء جرعة إضافية من الفوروسيميد دون إخطار الطبيب أو إجراء فحوصات مخبرية",
           "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
-          "تقييد السوائل"
+          "تقييد تناول أي شيء عن طريق الفم طوال الفترة المتبقية من نوبة العمل"
         ],
         correctIndex: 2,
         explanation: "Hypokalaemia is dangerous and needs correction as ordered. Furosemide wastes potassium rapidly, so levels must be corrected to prevent life-threatening cardiac arrhythmias.",
@@ -3382,15 +3382,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which finding suggests excessive diuresis?",
         questionAr: "أي نتيجة توحي بإدرار مفرط؟",
         options: [
-          "A stable weight",
-          "Improved breathlessness",
-          "A normal blood pressure",
+          "A stable weight without fluctuation over the measurement period",
+          "reported decrease in breathlessness on exertion during activity",
+          "blood pressure reading within normal limits while sitting",
           "A two kilogram weight loss in two days with dizziness"
         ],
         optionsAr: [
-          "وزن مستقر",
-          "تحسن ضيق النفس",
-          "ضغط دم طبيعي",
+          "وزن ثابت دون تقلبات خلال فترة القياس",
+          "أفاد المريض بانخفاض في الشعور بضيق التنفس عند بذل مجهود أثناء ممارسة النشاط",
+          "قراءة ضغط الدم ضمن الحدود الطبيعية أثناء الجلوس",
           "فقدان كيلوغرامين من الوزن في يومين مع دوار"
         ],
         correctIndex: 3,
@@ -3422,16 +3422,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why keep an accurate fluid balance record?",
         questionAr: "لماذا يُحفظ سجل توازن سوائل دقيق؟",
         options: [
-          "It replaces weighing",
+          "The patient is weighed and recorded on the observation chart",
           "The response is the evidence the diuretic is working",
-          "It is only for the doctor",
-          "It reduces documentation"
+          "It is only for the doctor to view in the medical notes",
+          "Weight measurements are documented prior to medication administration"
         ],
         optionsAr: [
-          "يغني عن الوزن",
+          "يتم وزن المريض وتسجيل الوزن في سجل المراقبة",
           "الاستجابة هي الدليل على أن المدر يعمل",
-          "هو للطبيب فقط",
-          "يقلل التوثيق"
+          "هذه المعلومات مخصصة للطبيب فقط للاطلاع عليها في السجلات الطبية",
+          "يتم تسجيل قياسات الوزن قبل إعطاء الدواء"
         ],
         correctIndex: 1,
         explanation: "Balance and weight show the drug effect. Daily fluid balance records show a net negative balance, which confirms the diuretic is effectively removing excess fluid.",
@@ -3442,16 +3442,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a diuretic needs the toilet urgently after the dose. The nurse should:",
         questionAr: "يحتاج مريض المدر الحمام بشكل عاجل بعد الجرعة. على الممرض أن:",
         options: [
-          "ask them to wait",
-          "restrict fluids",
+          "ask them to remain in bed until the next scheduled void regardless of urgency or mobility status",
+          "restrict oral intake to minimal sips only regardless of the patient's usual dietary intake or thirst levels",
           "help promptly and keep the route safe, offering a commode if mobility is limited",
-          "apply a pad and leave them"
+          "Applying an incontinence pad and leaving the bedside immediately without re-assessing safety"
         ],
         optionsAr: [
-          "الطلب منه الانتظار",
-          "تقييد السوائل",
+          "اطلب منهم البقاء في السرير حتى موعد التبول التالي المحدد، بغض النظر عن مدى إلحاح الحاجة أو قدرتهم على الحركة",
+          "يجب قصر تناول السوائل عن طريق الفم على رشفات قليلة جدًّا فقط، بغض النظر عن النظام الغذائي المعتاد للمريض أو درجة عطشه",
           "المساعدة فوراً والحفاظ على مسار آمن مع توفير كرسي مرحاض إذا كان التنقل محدوداً",
-          "وضع حفاض وتركه"
+          "وضع فوطة للسلس البولي ومغادرة جانب السرير على الفور دون إعادة تقييم مستوى الأمان"
         ],
         correctIndex: 2,
         explanation: "Prompt help prevents falls and preserves dignity. Diuretics cause a rapid increase in urine output; delaying toileting can lead to bladder overdistension and loss of dignity.",
@@ -3483,15 +3483,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي مجموعة ملاحظات تراقب العلاج بالمدرات أفضل مراقبة؟",
         options: [
           "Daily weight, fluid balance, electrolytes, blood pressure and renal function",
-          "Weight weekly",
-          "Urine colour only",
-          "The patient’s thirst only"
+          "Recording weight once per seven-day period only and skipping daily fluid balance checks",
+          "Observing urine colour as the sole assessment parameter and ignoring other monitoring parameters",
+          "Monitoring only the patient's self-reported thirst levels and excluding all other parameters"
         ],
         optionsAr: [
           "الوزن اليومي، توازن السوائل، الشوارد، ضغط الدم ووظائف الكلى",
-          "الوزن أسبوعياً",
-          "لون البول فقط",
-          "عطش المريض فقط"
+          "تسجيل الوزن مرة واحدة فقط كل سبعة أيام، وتجاهل الفحوصات اليومية لميزان السوائل",
+          "الاعتماد على لون البول كمعيار تقييم وحيد وتجاهل معايير المراقبة الأخرى",
+          "الاقتصار على مراقبة مستويات العطش التي يبلغ عنها المريض بنفسه، مع استبعاد جميع المعايير الأخرى"
         ],
         correctIndex: 0,
         explanation: "The combination shows effect and harm together. Daily weight detects fluid shifts, while serum electrolytes reveal diuretic-induced imbalances that can affect cardiac rhythm.",
@@ -3502,16 +3502,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with heart failure on a diuretic has no weight change and worsening breathlessness. The nurse should:",
         questionAr: "مريض فشل قلب على مدر بلا تغير في الوزن وضيق نفس متفاقم. على الممرض أن:",
         options: [
-          "double the dose without telling anyone",
+          "double the dose without notifying the healthcare team and proceed with aggressive fluid removal",
           "report it as possible inadequate diuresis rather than increasing the dose alone",
-          "restrict fluids only",
-          "stop the diuretic"
+          "restrict oral fluid intake exclusively and monitor for signs of dehydration",
+          "discontinue the prescribed diuretic entirely and notify the prescriber of adverse effects"
         ],
         optionsAr: [
-          "مضاعفة الجرعة دون إخبار أحد",
+          "مضاعفة الجرعة دون إخطار فريق الرعاية الصحية والمضي قدمًا في إزالة السوائل بشكل مكثف",
           "إبلاغه كاحتمال عدم كفاية الإدرار بدلاً من زيادة الجرعة وحدها",
-          "تقييد السوائل فقط",
-          "إيقاف المدر"
+          "الاقتصار حصريًّا على تناول السوائل عن طريق الفم ومراقبة ظهور أي علامات للجفاف",
+          "التوقف تمامًا عن تناول مدرات البول الموصوفة وإبلاغ الطبيب الذي وصفها بأي آثار جانبية"
         ],
         correctIndex: 1,
         explanation: "Failure to respond needs review of the cause and the plan. The lack of weight loss suggests fluid retention persists, so the nurse must notify the prescriber to reassess diuretic regimen.",
@@ -3533,15 +3533,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Warfarin is monitored by:",
         questionAr: "يُراقب الوارفارين بـ:",
         options: [
-          "blood glucose",
-          "peak flow",
-          "serum lithium",
+          "The random blood glucose measurement recorded on the admission notes",
+          "The peak flow rate reading documented on the respiratory chart",
+          "The serum lithium concentration measured at the trough level",
           "the international normalised ratio"
         ],
         optionsAr: [
-          "سكر الدم",
-          "معدل التدفق الذروي",
-          "ليثيوم المصل",
+          "قياس مستوى السكر في الدم العشوائي المسجل في ملاحظات الدخول",
+          "قراءة معدل التدفق الأقصى المسجلة في مخطط التنفس",
+          "تركيز الليثيوم في مصل الدم المقاس عند أدنى مستوى له",
           "النسبة المعيارية الدولية"
         ],
         correctIndex: 3,
@@ -3573,16 +3573,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which test monitors unfractionated heparin?",
         questionAr: "أي فحص يراقب الهيبارين غير المجزأ؟",
         options: [
-          "The INR",
+          "the INR test measures oral anticoagulant effect",
           "The activated partial thromboplastin time",
-          "Blood glucose",
-          "Serum creatinine only"
+          "blood glucose readings monitor insulin therapy",
+          "serum creatinine only assesses kidney function"
         ],
         optionsAr: [
-          "النسبة المعيارية الدولية",
+          "يقيس اختبار INR فعالية مضادات التخثر الفموية",
           "زمن البروسترومين الجزئي المنشط",
-          "سكر الدم",
-          "كرياتينين المصل فقط"
+          "تساعد قراءات نسبة السكر في الدم على مراقبة العلاج بالأنسولين",
+          "يقيس الكرياتينين في مصل الدم وظيفة الكلى فقط"
         ],
         correctIndex: 1,
         explanation: "It reflects the heparin effect and is adjusted to protocol. The activated partial thromboplastin time test measures the intrinsic pathway, which is most affected by heparin.",
@@ -3613,15 +3613,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on warfarin has black stool. The nurse should:",
         questionAr: "مريض على الوارفارين لديه براز أسود. على الممرض أن:",
         options: [
-          "give the next dose",
-          "ignore it",
-          "give an antacid only",
+          "administer the subsequent prescribed oral medication dose at the scheduled interval",
+          "ignore the finding entirely and continue with routine vital sign observations only",
+          "provide an antacid agent solely without any additional clinical intervention",
           "escalate as possible gastrointestinal bleeding and check the INR"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية",
-          "تجاهله",
-          "إعطاء مضاد حموضة فقط",
+          "قم بإعطاء الجرعة التالية الموصوفة من الدواء الفموي في الموعد المحدد",
+          "تجاهل النتيجة تمامًا والاستمرار في مراقبة العلامات الحيوية الروتينية فقط",
+          "تقديم عامل مضاد للحموضة فقط دون أي تدخل طبي إضافي",
           "التصعيد كاحتمال نزف معوي معدي وفحص النسبة المعيارية الدولية"
         ],
         correctIndex: 3,
@@ -3634,15 +3634,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يسأل مريض على الوارفارين عن الخضروات الورقية. على الممرض أن:",
         options: [
           "advise keeping intake steady rather than avoiding them",
-          "tell them to avoid all greens",
-          "tell them to eat more greens",
-          "say diet does not matter"
+          "tell them to exclude all leafy greens permanently",
+          "tell them to increase green vegetable intake significantly",
+          "say that dietary changes have no effect on INR monitoring results"
         ],
         optionsAr: [
           "النصيحة بالحفاظ على تناول كمية ثابتة بدلاً من تجنبها",
-          "إخباره بتجنب كل الخضروات الورقية",
-          "إخباره بتناول المزيد من الخضروات الورقية",
-          "القول بأن النظام الغذائي لا يهم"
+          "اطلب منهم استبعاد جميع الخضروات الورقية بشكل دائم",
+          "اطلب منهم زيادة تناول الخضروات الخضراء بشكل كبير",
+          "يقولون إن التغييرات في النظام الغذائي لا تؤثر على نتائج مراقبة مؤشر INR"
         ],
         correctIndex: 0,
         explanation: "Consistency keeps the INR stable; avoidance causes swings. Vitamin K in greens affects warfarin’s action, so consistent intake maintains a stable INR level.",
@@ -3653,16 +3653,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A heparin dose is due and the platelet count has fallen sharply. The nurse should:",
         questionAr: "جرعة هيبارين مستحقة وعدد الصفيحات انخفض بشدة. على الممرض أن:",
         options: [
-          "give the dose as ordered",
+          "administer the ordered heparin injection promptly as the count fluctuation is likely benign",
           "hold the dose, report and request review for heparin-induced thrombocytopenia",
-          "give a double dose",
-          "change to an antiplatelet alone"
+          "administer a double heparin injection to rapidly correct the platelet drop",
+          "discontinue heparin and switch to an oral antiplatelet agent immediately"
         ],
         optionsAr: [
-          "إعطاء الجرعة كما وُصفت",
+          "قم بإعطاء حقنة الهيبارين الموصوفة على الفور، حيث إن تقلب عدد الخلايا يُرجح أن يكون حميدًا",
           "إيقاف الجرعة، الإبلاغ وطلب مراجعة لاحتمال نقص الصفيحات الناجم عن الهيبارين",
-          "إعطاء جرعة مضاعفة",
-          "التحول إلى مضاد صفيحات وحده"
+          "إعطاء حقنة مزدوجة من الهيبارين لتصحيح انخفاض عدد الصفائح الدموية بسرعة",
+          "إيقاف استخدام الهيبارين والتحول فوراً إلى أحد الأدوية المضادة للصفيحات التي تُؤخذ عن طريق الفم"
         ],
         correctIndex: 1,
         explanation: "A sharp fall suggests heparin-induced thrombocytopenia, a dangerous condition.",
@@ -3673,16 +3673,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why avoid intramuscular injections in a fully anticoagulated patient?",
         questionAr: "لماذا تُتجنب الحقن العضلية في مريض مضاد تخثر كاملاً؟",
         options: [
-          "The drug is not absorbed",
-          "It causes infection",
+          "absorbed systemically without issue",
+          "triggered a bacterial infection at the injection site",
           "The risk of a large haematoma is high",
-          "It is painful only"
+          "It is painful only and poses no other safety concerns"
         ],
         optionsAr: [
-          "الدواء لا يُمتص",
-          "يتسبب في عدوى",
+          "يتم امتصاصه عبر الجسم دون أي مشكلة",
+          "تسبب في حدوث عدوى بكتيرية في موقع الحقن",
           "خطر حدوث ورم دموي كبير مرتفع",
-          "مؤلم فقط"
+          "إنه أمر مؤلم فحسب ولا ينطوي على أي مخاوف أخرى تتعلق بالسلامة"
         ],
         correctIndex: 2,
         explanation: "Deep bleeding into muscle is a real risk. Anticoagulation increases bleeding risk, making intramuscular injections prone to large haematomas.",
@@ -3693,15 +3693,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A dose of anticoagulant was missed. The nurse should:",
         questionAr: "فُقدت جرعة مضاد تخثر. على الممرض أن:",
         options: [
-          "double the next dose",
-          "skip the next two doses",
-          "stop the drug",
+          "double the next dose to restore the original dosing interval",
+          "skip the next two doses and resume the drug without consulting the chart",
+          "stop the drug completely and notify the prescriber without delay",
           "report it and follow advice rather than doubling the next dose"
         ],
         optionsAr: [
-          "مضاعفة الجرعة التالية",
-          "تخطي الجرعتين التاليتين",
-          "إيقاف الدواء",
+          "ضاعف الجرعة التالية لاستعادة الفاصل الزمني الأصلي بين الجرعات",
+          "تخطي الجرعتين التاليتين واستأنف تناول الدواء دون الرجوع إلى الجدول",
+          "التوقف عن تناول الدواء تمامًا وإبلاغ الطبيب الذي وصفه دون تأخير",
           "الإبلاغ واتباع المشورة بدلاً من مضاعفة الجرعة التالية"
         ],
         correctIndex: 3,
@@ -3714,15 +3714,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على مضاد تخثر فموي مباشر يحتاج جراحة عاجلة. على الممرض أن:",
         options: [
           "report it so the team can plan the timing and any reversal",
-          "give the next dose",
-          "assume it does not matter",
-          "double the dose"
+          "administer the subsequent scheduled dose without consulting the prescriber or checking protocols",
+          "assume it does not matter and document the omission after surgery completion",
+          "increase the prescribed amount of medication twofold beyond the ordered dose"
         ],
         optionsAr: [
           "إبلاغه لكي يتمكن الفريق من التخطيط للتوقيت وأي علاج مضاد",
-          "إعطاء الجرعة التالية",
-          "افتراض أنه لا يهم",
-          "مضاعفة الجرعة"
+          "إعطاء الجرعة المقررة التالية دون استشارة الطبيب الذي وصف الدواء أو مراجعة البروتوكولات",
+          "افترض أن الأمر لا يهم وقم بتوثيق هذا الإغفال بعد الانتهاء من الجراحة",
+          "زيادة الكمية الموصوفة من الدواء إلى ضعف الجرعة الموصوفة"
         ],
         correctIndex: 0,
         explanation: "Procedure timing and reversal need a documented plan. The timing of the last dose and kidney function decide when surgery is safe, and some of these drugs have a specific reversal agent.",
@@ -3753,16 +3753,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which set of practices best prevents anticoagulant harm?",
         questionAr: "أي مجموعة ممارسات تمنع ضرر مضادات التخثر أفضل منع؟",
         options: [
-          "Giving all doses at the same time of day",
-          "Avoiding monitoring to reduce cost",
+          "Giving all doses at the same time of day, correct monitoring, bleeding education and a plan for procedures",
+          "Skip monitoring to reduce cost, correct monitoring, bleeding education and a plan for procedures",
           "Independent double checks, correct monitoring, bleeding education and a plan for procedures",
-          "Using antiplatelets instead"
+          "Substitute antiplatelets instead, correct monitoring, bleeding education and a plan for procedures"
         ],
         optionsAr: [
-          "إعطاء كل الجرعات في نفس الوقت من اليوم",
-          "تجنب المراقبة لتقليل التكلفة",
+          "إعطاء جميع الجرعات في نفس الوقت من اليوم، والمراقبة الصحيحة، والتثقيف بشأن النزيف، ووضع خطة للإجراءات",
+          "تجاهل المراقبة لتقليل التكلفة، والمراقبة الصحيحة، والتثقيف بشأن إخراج الدم، ووضع خطة للإجراءات",
           "المراجعات المزدوجة المستقلة، المراقبة الصحيحة، التثقيف حول النزف وخطة للإجراءات",
-          "استخدام مضادات الصفيحات بدلاً من ذلك"
+          "استخدام مضادات الصفيحات البديلة بدلاً من ذلك، والمراقبة الدقيقة، والتثقيف بشأن النزيف، ووضع خطة للإجراءات"
         ],
         correctIndex: 2,
         explanation: "Checks, monitoring, education and planning cover the risks. Independent double checks and correct monitoring directly reduce medication errors and bleeding risks.",
@@ -3844,15 +3844,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An unconscious hypoglycaemic patient should receive:",
         questionAr: "المريض غير الواعي بنقص السكر يجب أن يتلقى:",
         options: [
-          "a sweet drink",
-          "oral glucose gel",
-          "a meal",
+          "a fruit juice drink containing simple sugars",
+          "a glucose gel squeezed orally with the aid of a tongue depressor",
+          "a full carbohydrate meal served on a tray",
           "intravenous glucose or intramuscular glucagon as ordered"
         ],
         optionsAr: [
-          "مشروب حلو",
-          "جل جلوكوز فموي",
-          "وجبة",
+          "مشروب عصير فواكه يحتوي على سكريات بسيطة",
+          "جل الجلوكوز الذي يتم ضغطه في الفم بمساعدة مضغطة اللسان",
+          "وجبة غنية بالكربوهيدرات تُقدَّم على صينية",
           "الجلوكوز الوريدي أو الجلوكاجون العضلي كما وُصف"
         ],
         correctIndex: 3,
@@ -3865,15 +3865,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على الأنسولين سكره ٣٫١ وهو واعٍ. على الممرض أن:",
         options: [
           "give fast carbohydrate, recheck in fifteen minutes and follow with longer-acting carbohydrate",
-          "give the next insulin dose",
-          "give water only",
-          "wait an hour"
+          "adminit the scheduled sliding-scale insulin now despite low glucose",
+          "provide only sips of water without offering any oral carbohydrate source",
+          "wait exactly one full hour before taking any further action regarding the low glucose while monitoring the patient's level of consciousness"
         ],
         optionsAr: [
           "إعطاء كربوهيدرات سريعة، إعادة الفحص خلال خمس عشرة دقيقة ومتابعتها بكربوهيدرات أطول مفعولاً",
-          "إعطاء جرعة الأنسولين التالية",
-          "إعطاء الماء فقط",
-          "الانتظار لساعة"
+          "قم بإعطاء جرعة الأنسولين المجدولة وفقًا لنظام التدرج الآن على الرغم من انخفاض مستوى الجلوكوز",
+          "تقديم رشفات قليلة من الماء فقط دون تقديم أي مصدر للكربوهيدرات عن طريق الفم",
+          "انتظر ساعة كاملة بالضبط قبل اتخاذ أي إجراء آخر بشأن انخفاض مستوى الجلوكوز، مع مراقبة مستوى وعي المريض"
         ],
         correctIndex: 0,
         explanation: "Treat then retest then sustain is the standard sequence. Fast carbs raise glucose quickly, rechecking confirms efficacy, and long-acting carbs prevent recurrence.",
@@ -3884,16 +3884,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient is unwell with vomiting and is not eating. The nurse should:",
         questionAr: "مريض مريض بالقيء ولا يأكل. على الممرض أن:",
         options: [
-          "stop all insulin",
+          "discontinue all basal and rapid insulin and withhold all scheduled injections indefinitely",
           "continue basal insulin as prescribed and monitor glucose and ketones",
           "give extra rapid insulin without advice",
-          "stop monitoring"
+          "cease all bedside glucose testing and ketone strip monitoring for the next shift"
         ],
         optionsAr: [
-          "إيقاف كل الأنسولين",
+          "إيقاف جميع جرعات الأنسولين الأساسي والسريع، ووقف جميع الحقن المقررة إلى أجل غير مسمى",
           "الاستمرار في الأنسولين القاعدي كما وصف ومراقبة الجلوكوز والأجسام الكيتونية",
-          "إعطاء أنسولين سريع إضافي بدون استشارة",
-          "إيقاف المراقبة"
+          "إعطاء جرعة إضافية من الأنسولين سريع المفعول دون استشارة الطبيب",
+          "التوقف عن إجراء جميع اختبارات الجلوكوز بجانب السرير ومراقبة الكيتونات باستخدام الشرائط خلال النوبة القادمة"
         ],
         correctIndex: 1,
         explanation: "Basal insulin is needed even during illness to prevent ketosis.",
@@ -3904,16 +3904,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why rotate injection sites?",
         questionAr: "لماذا تُبدل مواضع الحقن؟",
         options: [
-          "It reduces cost",
-          "It prevents infection only",
+          "Repeated use of one spot increases the total monthly cost of diabetes supplies",
+          "It prevents skin breakdown at the unchanged rotation site only",
           "Repeated use of one spot causes lipohypertrophy and erratic absorption",
-          "It makes injections painless"
+          "It makes subcutaneous injections completely painless for the patient"
         ],
         optionsAr: [
-          "يقلل التكلفة",
-          "يمنع العدوى فقط",
+          "يؤدي الاستخدام المتكرر لنفس المكان إلى زيادة التكلفة الشهرية الإجمالية لمستلزمات مرض السكري",
+          "وهو يمنع تلف الجلد في موقع الدوران الذي لم يتغير فقط",
           "الاستخدام المتكرر لموضع واحد يسبب تضخم شحمي وانحراف الامتصاص",
-          "يجعل الحقن غير مؤلمة"
+          "وهذا يجعل الحقن تحت الجلد خالية تمامًا من الألم بالنسبة للمريض"
         ],
         correctIndex: 2,
         explanation: "Scarred fat absorbs insulin unpredictably. Lipohypertrophy from repeated injections alters subcutaneous blood flow, delaying insulin onset.",
@@ -3964,16 +3964,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on insulin becomes sweaty and confused after a missed meal. The nurse should:",
         questionAr: "مريض على الأنسولين يتعرق ويشوش بعد وجبة فائتة. على الممرض أن:",
         options: [
-          "give the next insulin dose",
+          "administer the scheduled subcutaneous insulin injection",
           "treat as hypoglycaemia immediately, then recheck and document",
-          "assume it is dementia",
-          "give a sedative"
+          "assume the patient's confusion is a baseline chronic cognitive impairment",
+          "administer an as-needed sedative to calm the patient prior to repositioning"
         ],
         optionsAr: [
-          "إعطاء جرعة الأنسولين التالية",
+          "إعطاء حقنة الأنسولين المجدولة تحت الجلد",
           "التعامل معها كنقص سكر فوراً، ثم إعادة الفحص والتوثيق",
-          "افتراض أنه خرف",
-          "إعطاء مهدئ"
+          "نفترض أن الارتباك الذي يعاني منه المريض هو اضطراب إدراكي مزمن أساسي",
+          "إعطاء مهدئ حسب الحاجة لتهدئة المريض قبل تغيير وضعيته"
         ],
         correctIndex: 1,
         explanation: "Hypoglycaemia is the likely cause and treatment comes first. Confusion is the brain starved of glucose and sweating is the adrenaline response, so treatment comes before further assessment.",
@@ -3984,16 +3984,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which plan best prevents insulin errors?",
         questionAr: "أي خطة تمنع أخطاء الأنسولين أفضل منع؟",
         options: [
-          "Single checking by the same nurse",
-          "Giving all insulin at one time of day",
+          "Independent single verification by the assigned nurse on each shift with no second clinician available",
+          "Giving all rapid-acting insulin immediately before the resident's morning meal service",
           "Independent double checks, correct device and concentration, and meal timing coordination",
-          "Using one pen for the bay"
+          "Using one dedicated insulin pen per resident bay with separate labels for each patient"
         ],
         optionsAr: [
-          "الفحص الفردي بواسطة نفس الممرض/الممرضة",
-          "إعطاء كل الأنسولين في وقت واحد من اليوم",
+          "تدقيق مستقل يُجريه الممرض المكلف في كل نوبة عمل في حالة عدم توفر أخصائي طبي آخر",
+          "إعطاء كامل جرعة الأنسولين سريع المفعول مباشرة قبل تقديم وجبة الإفطار للمقيم",
           "المراجعات المزدوجة المستقلة، الجهاز والتركيز الصحيحان، وتنسيق توقيت الوجبات",
-          "استخدام قلم واحد للقسم"
+          "استخدام قلم إنسولين مخصص لكل حجرة إقامة مع ملصقات منفصلة لكل مريض"
         ],
         correctIndex: 2,
         explanation: "Checks plus device plus timing cover the main failure modes. Double checks reduce errors in dose, concentration, and timing, critical for insulin safety.",
@@ -4004,15 +4004,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with ketoacidosis has deep rapid breathing and abdominal pain. The nurse should:",
         questionAr: "مريض بحُماض كيتوني لديه تنفس عميق سريع وألم بطن. على الممرض أن:",
         options: [
-          "give oral fluids only",
-          "give a laxative",
-          "wait for the next glucose reading",
+          "administer sips of water by mouth only and withhold all intravenous or tube feeding orders",
+          "give a stimulant laxative preparation to promote bowel motility and cleansing",
+          "delay clinical escalation and await the next routine point-of-care glucose measurement",
           "escalate immediately and prepare for fluids and insulin as ordered"
         ],
         optionsAr: [
-          "إعطاء سوائل فموية فقط",
-          "إعطاء ملين",
-          "انتظار قراءة الجلوكوز التالية",
+          "إعطاء رشفات من الماء عن طريق الفم فقط، ووقف تنفيذ جميع أوامر التغذية عن طريق الوريد أو الأنبوب",
+          "إعطاء مستحضر ملين منبه لتعزيز حركة الأمعاء وتطهيرها",
+          "تأجيل اللجوء إلى المستوى العلاجي الأعلى وانتظار قياس الجلوكوز الروتيني التالي في موقع الرعاية",
           "التصعيد فوراً والاستعداد للسوائل والأنسولين كما وُصف"
         ],
         correctIndex: 3,
@@ -4096,15 +4096,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي حالة ترفع خطر الحُماض اللبني مع الميتفورمين؟",
         options: [
           "Severe kidney impairment or sepsis",
-          "A healed fracture",
-          "Mild eczema",
-          "A common cold"
+          "a healed fracture requiring no further intervention or monitoring",
+          "topical management of mild inflammatory skin eczema",
+          "a common cold managed with supportive care and symptomatic relief"
         ],
         optionsAr: [
           "قصور الكلى الشديد أو الإنتان",
-          "كسر ملتئم",
-          "إكزيما خفيفة",
-          "زكام شایع"
+          "كسر قد شُفي ولا يتطلب أي تدخل أو مراقبة إضافية",
+          "العلاج الموضعي للإكزيما الجلدية الالتهابية الخفيفة",
+          "نزلات البرد التي تُعالج بالرعاية الداعمة وتخفيف الأعراض"
         ],
         correctIndex: 0,
         explanation: "Reduced clearance and tissue hypoxia are the key risks. Severe kidney impairment prevents metformin excretion, which causes the dangerous build-up of lactic acid in tissues.",
@@ -4115,16 +4115,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a sulfonylurea misses breakfast. The nurse should:",
         questionAr: "مريض على سلفونيل يوريا يفوت الفطور. على الممرض أن:",
         options: [
-          "give the tablet anyway",
+          "Administer the sulfonylurea tablet immediately regardless of missed meal timing",
           "check the glucose and ensure food is provided or the dose reviewed",
-          "give a double dose",
-          "ignore it"
+          "Provide a double dose of the antidiabetic medication to compensate",
+          "ignore it and document the missed meal in the shift notes without further action"
         ],
         optionsAr: [
-          "إعطاء القرص على أي حال",
+          "تناول قرص السلفونيل يوريا على الفور بغض النظر عن توقيت الوجبة التي فاتتك",
           "فحص السكر والتأكد من توفير الطعام أو مراجعة الجرعة",
-          "إعطاء جرعة مضاعفة",
-          "تجاهله"
+          "اعطِ جرعة مضاعفة من دواء السكري للتعويض",
+          "تجاهل الأمر وقم بتدوين الوجبة التي فاتت في ملاحظات النوبة دون اتخاذ أي إجراء آخر"
         ],
         correctIndex: 1,
         explanation: "A taken tablet without food is a common cause of hypoglycaemia. Checking the blood glucose helps the nurse decide if the sulfonylurea dose must be held until food is eaten.",
@@ -4135,16 +4135,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on metformin is having a contrast scan. The nurse should:",
         questionAr: "مريض على الميتفورمين سيجري تصويراً بالصبغة. على الممرض أن:",
         options: [
-          "give the next dose early",
-          "double the dose",
+          "give the next dose at the scheduled time without checking instructions first",
+          "double the dose at the next routine administration time without medical orders",
           "check the instruction about pausing metformin and follow it",
-          "stop all diabetes treatment"
+          "stop all diabetes treatment immediately without consulting the prescriber"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية مبكراً",
-          "مضاعفة الجرعة",
+          "تناول الجرعة التالية في الموعد المحدد دون مراجعة التعليمات أولاً",
+          "مضاعفة الجرعة في موعد الجرعة الروتينية التالية دون أوامر طبية",
           "التحقق من التعليمات بشأن إيقاف الميتفورمين مؤقتاً واتباعها",
-          "إيقاف جميع أدوية السكري"
+          "التوقف فورًا عن جميع علاجات مرض السكري دون استشارة الطبيب الذي وصفها"
         ],
         correctIndex: 2,
         explanation: "Contrast can impair renal function, so the plan usually pauses metformin.",
@@ -4155,15 +4155,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on metformin develops nausea, abdominal pain and deep breathing. The nurse should:",
         questionAr: "مريض على الميتفورمين يظهر غثياناً وألم بطن وتنفساً عميقاً. على الممرض أن:",
         options: [
-          "give another dose",
-          "treat as indigestion",
-          "wait for the next round",
+          "administer another metformin tablet now",
+          "treat the symptoms as simple indigestion and reassure the patient and send them back to bed",
+          "wait until the next scheduled dose round",
           "escalate as possible lactic acidosis"
         ],
         optionsAr: [
-          "إعطاء جرعة أخرى",
-          "التعامل معه كعسر هضم",
-          "انتظار الجولة التالية",
+          "تناول حبة أخرى من الميتفورمين الآن",
+          "تعامل مع الأعراض على أنها مجرد عسر هضم، وطمأن المريض وأعده إلى الفراش",
+          "انتظر حتى موعد الجرعة التالية المقررة",
           "التصعيد لاحتمال الإصابة بالحُماض اللبني"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يُعلَّم مريض السلفونيل حمل كربوهيدرات سريعة؟",
         options: [
           "Hypoglycaemia can occur away from home",
-          "It improves absorption",
-          "It replaces the tablet",
-          "It prevents weight gain"
+          "It improves absorption of the sulfonylurea tablet with food",
+          "It replaces the prescribed sulfonylurea tablet with an herbal supplement",
+          "It prevents weight gain associated with sulfonylurea therapy"
         ],
         optionsAr: [
           "قد يحدث نقص سكر بعيداً عن المنزل",
-          "يحسن الامتصاص",
-          "يحل محل القرص",
-          "يمنع زيادة الوزن"
+          "وهو يحسّن امتصاص أقراص السلفونيل يوريا عند تناولها مع الطعام",
+          "وهو يستبدل أقراص السلفونيل يوريا الموصوفة بمكمل عشبي",
+          "يمنع زيادة الوزن المرتبطة بالعلاج بالسولفونيل يوريا"
         ],
         correctIndex: 0,
         explanation: "Prompt self-treatment prevents a severe episode. A sulfonylurea user carries fast carbohydrate so that unexpected low glucose can be treated before severe symptoms start.",
@@ -4195,16 +4195,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which instruction about missed doses is safest?",
         questionAr: "أي تعليم عن الجرعات الفائتة أسلم؟",
         options: [
-          "Double the next dose",
+          "Double the next dose regardless of the drug type and administration route",
           "Follow the specific advice given for that drug rather than doubling",
-          "Stop the drug for a week",
-          "Take two at the next meal"
+          "Stop the drug for a week and then restart at the usual dose without guidance",
+          "Take two at the next scheduled meal time as a routine practice"
         ],
         optionsAr: [
-          "مضاعفة الجرعة التالية",
+          "ضاعف الجرعة التالية بغض النظر عن نوع الدواء وطريقة تناوله",
           "اتباع النصيحة المحددة المعطاة لذلك الدواء بدلاً من المضاعفة",
-          "إيقاف الدواء لمدة أسبوع",
-          "تناول قرصين في الوجبة التالية"
+          "أوقف تناول الدواء لمدة أسبوع، ثم استأنف تناوله بالجرعة المعتادة دون الحاجة إلى استشارة الطبيب",
+          "تناول جرعتين في موعد الوجبة التالية كإجراء روتيني"
         ],
         correctIndex: 1,
         explanation: "Doubling risks hypoglycaemia depending on the drug. The nurse checks the specific protocol for the prescribed drug rather than doubling doses, which prevents accidental toxicity.",
@@ -4215,16 +4215,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with type 2 diabetes and kidney impairment is on a sulfonylurea and has recurrent hypoglycaemia. The nurse should:",
         questionAr: "مريض سكري نوع ثانٍ بضعف كلوي على سلفونيل ويصاب بنقص سكر متكرر. على الممرض أن:",
         options: [
-          "increase the dose",
-          "ignore it",
+          "increase the sulfonylurea dosage to achieve better glycaemic control",
+          "ignore it and continue the current medication regimen without reporting the pattern to the healthcare team",
           "report the pattern for a review of the drug choice and dose",
-          "add a second sulfonylurea"
+          "prescribe an additional sulfonylurea agent to the existing regimen"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "تجاهله",
+          "زيادة جرعة السلفونيل يوريا لتحقيق تحكم أفضل في مستوى السكر في الدم",
+          "تجاهل الأمر ومواصلة نظام العلاج الحالي دون إبلاغ فريق الرعاية الصحية بهذا النمط",
           "الإبلاغ عن النمط لمراجعة اختيار الدواء والجرعة",
-          "إضافة سلفونيل يوريا ثانٍ"
+          "وصف دواءً إضافياً من فئة السلفونيل يوريا إلى النظام العلاجي الحالي"
         ],
         correctIndex: 2,
         explanation: "Reduced clearance plus a sulfonylurea causes recurrent hypoglycaemia.",
@@ -4306,15 +4306,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An inhaled corticosteroid works by:",
         questionAr: "الستيرويد المستنشق يعمل بـ:",
         options: [
-          "relaxing muscle in minutes",
-          "killing bacteria",
-          "thinning secretions",
+          "Providing immediate bronchodilation by relaxing smooth muscle",
+          "Eradicating bacterial pathogens within the respiratory tract",
+          "Thinning secretions in the cystic fibrosis management ward to aid airway clearance",
           "reducing airway inflammation over days to weeks"
         ],
         optionsAr: [
-          "إرخاء العضلات في دقائق",
-          "قتل البكتيريا",
-          "تخفيف الإفرازات",
+          "تحقيق توسع فوري في القصبات الهوائية عن طريق إرخاء العضلات الملساء",
+          "القضاء على مسببات الأمراض البكتيرية داخل الجهاز التنفسي",
+          "تخفيف الإفرازات في جناح علاج التليف الكيسي للمساعدة في تنظيف المسالك الهوائية",
           "تقليل التهاب المجاري الهوائية على مدى أيام إلى أسابيع"
         ],
         correctIndex: 3,
@@ -4346,16 +4346,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A spacer device:",
         questionAr: "جهاز الفاصل:",
         options: [
-          "increases the dose",
+          "increases the total prescribed dose of the medication",
           "improves drug delivery and reduces mouth deposition",
-          "replaces the inhaler",
-          "is only for adults"
+          "replaces the need for a pressurized metered-dose inhaler entirely",
+          "is only appropriate for pediatric patients under five years old"
         ],
         optionsAr: [
-          "يزيد الجرعة",
+          "يزيد من إجمالي الجرعة الموصوفة من الدواء",
           "يتحسن توصيل الدواء ويقل ترسبه في الفم",
-          "يحل محل البخاخ",
-          "للبالغين فقط"
+          "يستبدل تمامًا الحاجة إلى جهاز الاستنشاق المضغوط ذي الجرعات المحددة",
+          "وهو مناسب فقط للمرضى الأطفال الذين تقل أعمارهم عن خمس سنوات"
         ],
         correctIndex: 1,
         explanation: "It helps coordination and reduces local side effects. A spacer traps large drug particles so that more medicine reaches the lungs instead of sticking in the mouth.",
@@ -4366,16 +4366,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient uses a reliever four times a day most days. The nurse should:",
         questionAr: "مريض يستخدم الموسع أربع مرات يومياً معظم الأيام. على الممرض أن:",
         options: [
-          "give more reliever",
-          "stop the preventer",
+          "give more reliever inhaler to manage each episode",
+          "stop the preventer medication immediately",
           "report poor control for a review of the preventer",
-          "do nothing"
+          "do nothing and document the symptom without further action"
         ],
         optionsAr: [
-          "إعطاء المزيد من الموسع",
-          "إيقاف الواقي",
+          "إعطاء جرعة أكبر من البخاخات المُخفِّفة للتحكم في كل نوبة",
+          "توقف عن تناول الدواء الوقائي على الفور",
           "الإبلاغ عن ضعف السيطرة لمراجعة الواقي",
-          "عدم فعل شيء"
+          "عدم اتخاذ أي إجراء وتوثيق الأعراض دون اتخاذ أي خطوات أخرى"
         ],
         correctIndex: 2,
         explanation: "Frequent reliever use means the disease is not controlled. Frequent reliever use indicates uncontrolled asthma, which requires the doctor to evaluate the need for a stronger preventer.",
@@ -4426,16 +4426,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which side effect is expected with a beta-2 agonist?",
         questionAr: "أي أثر جانبي متوقع مع ناهض بيتا٢؟",
         options: [
-          "Bradycardia",
+          "Bradycardia requiring cardiac monitoring",
           "Tremor and a fast heart rate",
-          "Constipation",
-          "Hearing loss"
+          "Constipation occurring after meals",
+          "Hearing loss in one ear only"
         ],
         optionsAr: [
-          "بطء القلب",
+          "بطء القلب الذي يتطلب مراقبة القلب",
           "الرعاش وسرعة ضربات القلب",
-          "الإمساك",
-          "فقدان السمع"
+          "الإمساك الذي يحدث بعد الوجبات",
+          "فقدان السمع في أذن واحدة فقط"
         ],
         correctIndex: 1,
         explanation: "Beta-2 stimulation causes tremor and tachycardia. A beta-2 agonist stimulates sympathetic receptors, which causes temporary hand tremor and a fast heart rate.",
@@ -4446,16 +4446,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on inhaled steroids develops a sore mouth with white patches. The nurse should:",
         questionAr: "مريض على ستيرويد مستنشق يظهر ألماً فموياً وبقعاً بيضاء. على الممرض أن:",
         options: [
-          "increase the dose",
-          "stop all inhalers",
+          "increase the frequency of inhaled corticosteroid administration",
+          "discontinue all prescribed inhaled bronchodilator therapy immediately",
           "report it as possible oral thrush and reinforce mouth rinsing",
-          "ignore it"
+          "ignore the symptoms and continue the current inhalation technique"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "إيقاف جميع البخاخات",
+          "زيادة وتيرة إعطاء الكورتيكوستيرويدات المستنشقة",
+          "التوقف فورًا عن جميع علاجات موسعات القصبات المستنشقة الموصوفة",
           "الإبلاغ عنه كاحتمال الإصابة بالقلاع الفموي وتعزيز غسل الفم",
-          "تجاهله"
+          "تجاهل الأعراض واستمر في اتباع أسلوب الاستنشاق الحالي"
         ],
         correctIndex: 2,
         explanation: "Thrush follows poor rinsing and needs treatment and teaching.",
@@ -4487,15 +4487,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي تعليم يحسن نتائج البخاخ أفضل تحسين؟",
         options: [
           "Demonstrating technique, checking the patient’s own technique and explaining reliever versus preventer",
-          "Giving a leaflet only",
-          "Increasing the dose",
-          "Using two inhalers at once"
+          "Giving a leaflet only without any verbal instruction at the patient's bedside",
+          "Increasing the dose without assessing symptom control or peak flow readings in the home setting",
+          "operate two inhalation devices simultaneously during the same treatment session in the outpatient clinic"
         ],
         optionsAr: [
           "إظهار التقنية، وفحص تقنية المريض الخاصة وشرح الفرق بين الموسع والواقي",
-          "إعطاء نشرة فقط",
-          "زيادة الجرعة",
-          "استخدام بخاخين في نفس الوقت"
+          "توزيع نشرة إرشادية فقط دون تقديم أي توجيهات شفوية بجانب سرير المريض",
+          "زيادة الجرعة دون تقييم مدى السيطرة على الأعراض أو قراءات ذروة التدفق في المنزل",
+          "تشغيل جهازي استنشاق في آن واحد خلال نفس جلسة العلاج في العيادة الخارجية"
         ],
         correctIndex: 0,
         explanation: "Technique plus understanding is what makes the drug work. Checking technique ensures the patient inhales the drug properly, so that the medicine reaches the small airways.",
@@ -4506,16 +4506,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with COPD has a target saturation of 88 to 92 per cent. The nurse should:",
         questionAr: "مريض انسداد رئوي مزمن هدف تشبعه ٨٨ إلى ٩٢٪. على الممرض أن:",
         options: [
-          "give high-flow oxygen",
+          "give high-flow oxygen via non-rebreather mask immediately",
           "titrate oxygen to that range and monitor for drowsiness",
-          "withhold oxygen entirely",
-          "aim for 100 per cent"
+          "withhold oxygen entirely from the patient with respiratory distress",
+          "aim for 100 per cent saturation on the pulse oximeter"
         ],
         optionsAr: [
-          "إعطاء أكسجين عالي التدفق",
+          "قم على الفور بإعطاء الأكسجين بكميات كبيرة عبر قناع غير قابل لإعادة التنفس",
           "معايرة الأكسجين لتلك النطاق ومراقبة النعاس",
-          "حجب الأكسجين تماماً",
-          "استهداف 100 بالمائة"
+          "منع وصول الأكسجين تمامًا إلى المريض الذي يعاني من ضائقة تنفسية",
+          "استهدف الوصول إلى نسبة تشبع تبلغ 100 في المائة على جهاز قياس التأكسج النبضي"
         ],
         correctIndex: 1,
         explanation: "Over-oxygenation risks carbon dioxide retention in these patients.",
@@ -4537,15 +4537,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A proton pump inhibitor should be taken:",
         questionAr: "مثبط مضخة البروتون يُؤخذ:",
         options: [
-          "at bedtime only",
-          "with antacids only",
-          "every other day",
+          "at bedtime only, prescribed for nighttime acid suppression",
+          "with antacids only, to neutralize gastric pH after administration",
+          "every other day, alternating with a histamine antagonist",
           "before a meal, usually in the morning"
         ],
         optionsAr: [
-          "عند النوم فقط",
-          "مع مضادات الحموضة فقط",
-          "يوماً بعد يوم",
+          "عند النوم فقط، يوصف لتثبيط إفراز الحمض أثناء الليل",
+          "مع مضادات الحموضة فقط، لتحييد درجة الحموضة في المعدة بعد تناول الدواء",
+          "كل يومين، بالتناوب مع أحد مضادات الهيستامين",
           "قبل الوجبة، عادة في الصباح"
         ],
         correctIndex: 3,
@@ -4617,15 +4617,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on long-term acid suppression should be monitored for:",
         questionAr: "مريض على كبح حمض طويل يجب مراقبته لـ:",
         options: [
-          "iron overload",
-          "hypercalcaemia only",
-          "deafness",
+          "iron overload causing chronic liver damage",
+          "hypercalcaemia only seen in metastatic bone disease",
+          "deafness due to aminoglycoside toxicity",
           "vitamin B12 and magnesium deficiency"
         ],
         optionsAr: [
-          "زيادة الحديد",
-          "فرط كالسيوم الدم فقط",
-          "صمم",
+          "فرط الحديد الذي يتسبب في تلف الكبد المزمن",
+          "فرط كالسيوم الدم الذي يظهر فقط في حالات مرض العظام النقيلي",
+          "الصمم الناتج عن سمية الأمينوغليكوزيدات",
           "نقص فيتامين B12 والمغنيسيوم"
         ],
         correctIndex: 3,
@@ -4638,15 +4638,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه إسهال دموي. على الممرض أن:",
         options: [
           "avoid antidiarrhoeals and report for assessment",
-          "give loperamide",
-          "give a stimulant laxative",
-          "restrict all fluids"
+          "give loperamide to slow gastrointestinal transit and cramping",
+          "give a stimulant laxative to promote colonic evacuation and bowel movements",
+          "impose strict fluid restriction and monitor for signs of dehydration and oliguria"
         ],
         optionsAr: [
           "تجنب مضادات الإسهال والإبلاغ للتقييم",
-          "إعطاء لوبيراميد",
-          "إعطاء ملين محفز",
-          "تقييد السوائل كافة"
+          "إعطاء اللوبيراميد لإبطاء حركة الأمعاء وتخفيف التشنجات",
+          "إعطاء ملين منبه لتسهيل إفراغ القولون والتبرز",
+          "فرض قيود صارمة على تناول السوائل ومراقبة ظهور أي علامات للجفاف وقلة التبول"
         ],
         correctIndex: 0,
         explanation: "Slowing the bowel can trap toxin in invasive infection. Giving antidiarrhoeals in bloody diarrhoea can trap infectious pathogens, so the nurse must report for stool assessment.",
@@ -4657,16 +4657,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Before giving a laxative, the nurse should check:",
         questionAr: "قبل إعطاء ملين على الممرض أن يفحص:",
         options: [
-          "the patient’s hair colour",
+          "the patient’s hair colour and any known allergies to hair products",
           "bowel sounds and whether obstruction is possible",
-          "the room temperature",
-          "the visiting hours"
+          "the ambient temperature of the environment",
+          "the visiting hours scheduled for today's shift"
         ],
         optionsAr: [
-          "لون شعر المريض",
+          "لون شعر المريض وأي حساسية معروفة تجاه منتجات العناية بالشعر",
           "أصوات الأمعاء وما إذا كان الانسداد محتملاً",
-          "درجة حرارة الغرفة",
-          "ساعات الزيارة"
+          "درجة الحرارة المحيطة للبيئة",
+          "ساعات الزيارة المقررة لنوبة اليوم"
         ],
         correctIndex: 1,
         explanation: "Laxatives in obstruction or ileus cause harm. Checking for obstruction matters because a stimulant laxative against a blocked bowel raises pain and perforation risk instead of relieving constipation.",
@@ -4677,16 +4677,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient with hepatic encephalopathy may be prescribed:",
         questionAr: "مريض بالاعتلال الدماغي الكبدي قد يُوصف له:",
         options: [
-          "a bulk former only",
-          "an antidiarrhoeal",
+          "a bulk former only, used for constipation management in palliative care",
+          "an antidiarrhoeal, prescribed to reduce stool frequency in IBS",
           "an osmotic laxative such as lactulose",
-          "an antacid alone"
+          "an antacid alone, given to buffer gastric acidity in renal failure"
         ],
         optionsAr: [
-          "مكون للكتلة فقط",
-          "مضاد للإسهال",
+          "مُثخن للبراز فقط، يُستخدم لعلاج الإمساك في إطار الرعاية التلطيفية",
+          "دواء مضاد للإسهال، يُوصف لتقليل تواتر التبرز في حالات متلازمة القولون المتهيج",
           "ملين تناضحي مثل اللاكتولوز",
-          "مضاد حموضة وحده"
+          "مضاد للحموضة بمفرده، يُعطى لتخفيف حموضة المعدة في حالات الفشل الكلوي"
         ],
         correctIndex: 2,
         explanation: "Lactulose reduces ammonia absorption. Lactulose acidifies the colon and traps ammonia in the stool, so stool frequency and mental state are monitored rather than giving an antidiarrhoeal.",
@@ -4718,15 +4718,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض بإمساك مزمن على أفيونيات. أفضل خطة هي:",
         options: [
           "a bowel regimen with fluids, fibre and an appropriate laxative, plus review of the opioid",
-          "laxatives only as needed",
-          "an antidiarrhoeal",
-          "no intervention"
+          "use laxatives strictly on an as-needed basis without any scheduled dosing regimen without regular review",
+          "prescribe an antidiarrhoeal medication to suppress symptoms in the palliative care setting",
+          "no intervention for the constipation in a hospice environment"
         ],
         optionsAr: [
           "نظام معوي مع السوائل والألياف وملين مناسب، بالإضافة إلى مراجعة الأفيون",
-          "الملينات عند الحاجة فقط",
-          "مضاد للإسهال",
-          "لا يوجد تدخل"
+          "لا تستخدم الملينات إلا عند الضرورة فقط، دون اتباع أي نظام جرعات محدد، ودون مراجعة دورية",
+          "وصف دواء مضاد للإسهال لتخفيف الأعراض في سياق الرعاية التلطيفية",
+          "عدم التدخل لعلاج الإمساك في بيئة رعاية المرضى في مرحلة الاحتضار"
         ],
         correctIndex: 0,
         explanation: "Prevention plus addressing the cause is the standard. Because opioids consistently slow gut motility, a preventive regimen is required rather than waiting for constipation to appear.",
@@ -4737,16 +4737,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient vomits repeatedly and is drowsy. The nurse should:",
         questionAr: "مريض يتقيأ مراراً وهو نعسان. على الممرض أن:",
         options: [
-          "give another antiemetic only",
+          "administer an intravenous antiemetic and monitor vital signs only",
           "assess electrolytes and fluid balance and escalate",
-          "give oral fluids",
-          "ignore it"
+          "give oral fluids to a drowsy patient at risk of aspiration in the ward setting",
+          "ignore it and continue routine observations in the clinical area"
         ],
         optionsAr: [
-          "إعطاء مضاد قيء آخر فقط",
+          "إعطاء دواء مضاد للقيء عن طريق الوريد ومراقبة العلامات الحيوية فقط",
           "تقييم الكهارل وتوازن السوائل والتصعيد",
-          "إعطاء سوائل فموية",
-          "تجاهل الأمر"
+          "إعطاء السوائل عن طريق الفم لمريض يعاني من النعاس ويكون معرضًا لخطر الاستنشاق في بيئة الجناح",
+          "تجاهل الأمر واستمر في إجراء الملاحظات الروتينية في القسم السريري"
         ],
         correctIndex: 1,
         explanation: "Electrolyte loss and dehydration can be dangerous. Because repeated vomiting causes rapid electrolyte loss, the nurse must assess fluid balance rather than relying on oral fluids alone.",
@@ -4757,16 +4757,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which instruction best protects a patient taking several medicines including antacids?",
         questionAr: "أي تعليم يحمي مريضاً يأخذ عدة أدوية منها مضادات حموضة؟",
         options: [
-          "Take everything together for convenience",
-          "Stop the other drugs",
+          "Take everything together for convenience without timing",
+          "Stop the other drugs to avoid interactions",
           "Separate the antacid from other drugs by the interval advised",
-          "Double the antacid"
+          "increase the antacid dosage frequency beyond the manufacturer's recommended limits"
         ],
         optionsAr: [
-          "تناول كل شيء معاً للراحة",
-          "إيقاف الأدوية الأخرى",
+          "اجمع كل شيء معًا لتسهيل الأمر دون الحاجة إلى تحديد توقيت",
+          "توقف عن تناول الأدوية الأخرى لتجنب التفاعلات الدوائية",
           "فصل مضاد الحموضة عن الأدوية الأخرى بالفاصل الزمني الموصى به",
-          "مضاعفة جرعة مضاد الحموضة"
+          "زيادة تواتر تناول مضادات الحموضة بما يتجاوز الحدود الموصى بها من قبل الشركة المصنعة"
         ],
         correctIndex: 2,
         explanation: "Spacing prevents binding and lost effect. Because antacids can chelate other medicines, spacing doses prevents impaired absorption rather than causing therapeutic failure.",
@@ -4789,15 +4789,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "الدواء عالي الخطورة هو الذي:",
         options: [
           "carries a heightened risk of significant harm when used in error",
-          "is always toxic",
-          "is never used in hospital",
-          "is only for children"
+          "is always toxic and causes immediate organ failure",
+          "is never used in hospital because it is too dangerous to stock",
+          "is only for children and requires pediatric dosing"
         ],
         optionsAr: [
           "يحمل خطراً متزايداً لحدوث ضرر جسيم عند استخدامه بشكل خاطئ",
-          "ساحم دائماً",
-          "لا يُستخدم أبداً في المستشفى",
-          "مخصص للأطفال فقط"
+          "وهو دائمًا سام ويؤدي إلى فشل فوري في الأعضاء",
+          "لا يُستخدم أبدًا في المستشفى لأن تخزينه ينطوي على مخاطر كبيرة",
+          "وهو مخصص للأطفال فقط ويتطلب جرعات مخصصة للأطفال"
         ],
         correctIndex: 0,
         explanation: "The risk relates to errors, not correct use. Because high-alert medications carry devastating risks during errors, they require special safeguards rather than standard handling.",
@@ -4869,15 +4869,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "ممرض يخالف الجرعة المحسوبة في تحقق مزدوج. على الممرض أن:",
         options: [
           "stop and resolve the discrepancy before giving",
-          "give it as calculated",
-          "give half the dose",
-          "ask the patient"
+          "give it as calculated without questioning the initial computation",
+          "administer precisely one-half of the prescribed amount",
+          "directly query the patient regarding the dosage error"
         ],
         optionsAr: [
           "يتوقف ويحل الخلاف قبل الإعطاء",
-          "يعطيها كما حُسبت",
-          "يعطي نصف الجرعة",
-          "يسأل المريض"
+          "اعطِ النتيجة كما تم حسابها دون التشكيك في الحساب الأولي",
+          "تناول نصف الكمية الموصوفة بالضبط",
+          "الاستفسار مباشرةً من المريض بشأن الخطأ في الجرعة"
         ],
         correctIndex: 0,
         explanation: "A discrepancy is a stop signal. Resolve it with a third check or pharmacy, never by seniority.",
@@ -4909,15 +4909,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "المضخات الذكية بمكتبات أدوية تفيد لأنها:",
         options: [
           "replace the need for checks",
-          "calculate the diagnosis",
+          "calculate the diagnosis from the prescription",
           "warn about doses and rates outside limits",
-          "reduce staffing needs"
+          "Reduce the overall staffing needs for the nursing unit by automating all checks"
         ],
         optionsAr: [
-          "تستبدل الحاجة للتحقق",
-          "تحسب التشخيص",
+          "يستغني عن الحاجة إلى الشيكات",
+          "استخلاص التشخيص من الوصفة الطبية",
           "تحذر من الجرعات والمعدلات التي تتجاوز الحدود",
-          "تقلل احتياجات التوظيف"
+          "تقليل الاحتياجات الإجمالية من الموظفين في وحدة التمريض من خلال أتمتة جميع عمليات الفحص"
         ],
         correctIndex: 2,
         explanation: "They are a barrier, not a substitute for checks. Because smart pumps enforce dose limits, they catch programming mistakes rather than replacing the need for nurse verification.",
@@ -4928,15 +4928,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on an opioid infusion becomes drowsy with slow breathing. The nurse should:",
         questionAr: "مريض على تسريب أفيوني يصبح نعساناً بتنفس بطيء. على الممرض أن:",
         options: [
-          "increase the rate",
-          "give a stimulant",
-          "document and wait",
+          "increase the infusion rate immediately and continue monitoring for respiratory status",
+          "administer an oral stimulant to counteract drowsiness and prevent further sedation",
+          "document the drowsiness and apnea in the nursing notes and wait for the next scheduled assessment",
           "stop or reduce the infusion, support breathing and escalate for reversal as ordered"
         ],
         optionsAr: [
-          "يزيد المعدل",
-          "يعطي منشطاً",
-          "يسجل وينتظر",
+          "زيادة معدل التسريب على الفور ومواصلة مراقبة الحالة التنفسية",
+          "إعطاء منبه عن طريق الفم لمقاومة النعاس ومنع حدوث مزيد من التخدير",
+          "توثيق حالات النعاس وانقطاع التنفس في ملاحظات التمريض والانتظار حتى موعد التقييم المقرر التالي",
           "يوقف أو يخفض التسريب، ويدعم التنفس ويصعد الأمر للعكس حسب الوصفة"
         ],
         correctIndex: 3,
@@ -4988,16 +4988,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which culture best reduces high-alert errors?",
         questionAr: "أي ثقافة تقلل أخطاء الأدوية عالية الخطورة أفضل تقليل؟",
         options: [
-          "Punishing the nurse who reports",
-          "Relying on memory",
+          "Punishing the nurse who reports the error openly during shift handover",
+          "Relying on memory alone to prevent mistakes without using any systematic checklists",
           "Non-punitive reporting, standard concentrations and consistent double checks",
-          "Removing double checks to save time"
+          "Removing double checks to save time during busy shifts and high patient volume periods"
         ],
         optionsAr: [
-          "معاقبة الممرض الذي يُبلغ",
-          "الاعتماد على الذاكرة",
+          "معاقبة الممرضة التي تبلغ عن الخطأ صراحةً أثناء تسليم المناوبة",
+          "الاعتماد على الذاكرة وحدها لتجنب الأخطاء دون استخدام أي قوائم مراجعة منهجية",
           "الإبلاغ غير العقابي، والتراكيز القياسية، والتحقق المزدوج المتسق",
-          "إزالة التحقق المزدوج لتوفير الوقت"
+          "إلغاء عمليات الفحص المزدوجة لتوفير الوقت خلال نوبات العمل المزدحمة وفترات ارتفاع أعداد المرضى"
         ],
         correctIndex: 2,
         explanation: "Systems and honesty reduce harm most. Because punitive cultures drive errors underground, non-punitive reporting and double checks reduce harm most effectively.",
@@ -5008,15 +5008,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient asks why two nurses check the insulin. The best answer is:",
         questionAr: "يسأل المريض لماذا يتحقق ممرضان من الأنسولين. أفضل إجابة هي:",
         options: [
-          "Because we do not trust each other",
-          "Because the law requires paperwork",
-          "Because it is faster",
+          "Because we do not trust each other's clinical judgment and need to assign blame",
+          "Because the law requires paperwork for every medication administration",
+          "Because it is faster to complete two signatures than one and reduce administrative burden",
           "Because a small insulin error can cause serious harm, so we check together"
         ],
         optionsAr: [
-          "لأننا لا نثق ببعضنا البعض",
-          "لان القانون يتطلب أعمالاً ورقية",
-          "لأنه أسرع",
+          "لأننا لا نثق في التقدير السريري لبعضنا البعض ونحتاج إلى إلقاء اللوم",
+          "لأن القانون ينص على إتمام الإجراءات الورقية لكل عملية إعطاء دواء",
+          "لأن إنجاز توقيعين أسرع من إنجاز توقيع واحد، كما أنه يقلل من العبء الإداري",
           "لأن خطأً صغيراً في الأنسولين قد يسبب ضرراً خطيرًا، لذا نتحقق معاً"
         ],
         correctIndex: 3,
@@ -5059,16 +5059,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The rights of administration are checked at:",
         questionAr: "حقوق الإعطاء تُتحقق عند:",
         options: [
-          "the bedside only",
-          "the pharmacy only",
+          "the bedside only and the removal site in the treatment room",
+          "the pharmacy only and the medication storage",
           "removal, preparation and the bedside",
-          "the end of the shift"
+          "the end of the shift and the documentation review"
         ],
         optionsAr: [
-          "عند السرير فقط",
-          "في الصيدلية فقط",
+          "بجانب السرير فقط وموقع الاستئصال في غرفة العلاج",
+          "الصيدلية فقط ومخزن الأدوية",
           "عند الإزالة، التحضير وعند السرير",
-          "في نهاية المناوبة"
+          "نهاية الوردية ومراجعة الوثائق"
         ],
         correctIndex: 2,
         explanation: "Three points catch different errors. Because errors occur at multiple stages, checking the rights at removal, preparation, and bedside catches mistakes early.",
@@ -5079,15 +5079,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A modified-release tablet should be:",
         questionAr: "القرص ممتد المفعول يجب أن:",
         options: [
-          "crushed with food",
-          "dissolved in water",
-          "chewed",
+          "crushed into a fine powder and mixed with orange juice for administration",
+          "dissolved completely within gastric juice before oral ingestion",
+          "chewed thoroughly into a paste before swallowing the particles",
           "swallowed whole as instructed, not crushed"
         ],
         optionsAr: [
-          "يُطحن مع الطعام",
-          "يُذاب في الماء",
-          "يُضغَغ",
+          "يُطحن إلى مسحوق ناعم ويُخلط مع عصير البرتقال لتناوله",
+          "يذوب تمامًا في عصارة المعدة قبل تناوله عن طريق الفم",
+          "يُطحن جيدًا حتى يتحول إلى عجينة قبل ابتلاع الجزيئات",
           "يُبلع كاملاً كما وُجه، ولا يُطحن"
         ],
         correctIndex: 3,
@@ -5100,15 +5100,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض كفء يرفض دواءً. على الممرض أن:",
         options: [
           "explain, document and inform the prescriber",
-          "give it anyway",
-          "hide it in food",
-          "threaten the patient"
+          "give it anyway regardless of the patient's choice",
+          "hide it in food without telling the patient",
+          "threaten the patient with consequences if they refuse"
         ],
         optionsAr: [
           "اشرح، وثّق، وأبلغ الطبيب المعالج",
-          "أعطه على أي حال",
-          "أخفه في الطعام",
-          "هدد المريض"
+          "اعطه على أي حال بغض النظر عن اختيار المريض",
+          "إخفاءه في الطعام دون إخبار المريض",
+          "تهديد المريض بالعواقب في حال رفضه"
         ],
         correctIndex: 0,
         explanation: "Refusal is a right, not a discipline problem. Because competent patients retain the right to refuse, the nurse must inform the prescriber rather than force treatment.",
@@ -5119,16 +5119,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An order is illegible. The nurse should:",
         questionAr: "الأمر غير مقروء. على الممرض أن:",
         options: [
-          "guess the likely drug",
+          "guess the likely drug name and strength from the handwriting",
           "clarify it with the prescriber before giving",
-          "give the usual dose",
-          "ask another patient"
+          "clarify the dose with the pharmacist after the shift",
+          "ask another patient about their home medication list"
         ],
         optionsAr: [
-          "خمّن الدواء المحتمل",
+          "تخمين اسم الدواء المحتمل وتركيزه من خط اليد",
           "وضّحه مع الطبيب المعالج قبل الإعطاء",
-          "أعطِ الجرعة المعتادة",
-          "اسأل مريضاً آخر"
+          "تأكد من الجرعة مع الصيدلي بعد انتهاء نوبة العمل",
+          "اسأل مريضًا آخر عن قائمة الأدوية التي يتناولها في المنزل"
         ],
         correctIndex: 1,
         explanation: "Guessing an order is unsafe. Clarify drug, dose, route and frequency with the prescriber and document the correction.",
@@ -5139,16 +5139,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Two patients have the same surname. The nurse should:",
         questionAr: "مريضان لهما اللقب نفسه. على الممرض أن:",
         options: [
-          "use the bed number",
-          "rely on age",
+          "identify both patients using only the bed identification number assigned to their room assignment",
+          "rely on age alone as the primary identifier for both patients",
           "use two identifiers including the identification number",
-          "ask the visitor"
+          "ask the visitor to confirm which patient is which before medication administration"
         ],
         optionsAr: [
-          "استخدم رقم السرير",
-          "اعتمد على العمر",
+          "تحديد هوية كلا المريضين باستخدام رقم تعريف السرير المخصص لغرفتهما فقط",
+          "الاعتماد على العمر وحده باعتباره المعيار الرئيسي لتحديد هوية كلا المريضين",
           "استخدم معرّفين يتضمنان رقم التعريف",
-          "اسأل الزائر"
+          "اطلب من الزائر التأكد من هوية كل مريض قبل إعطاء الدواء"
         ],
         correctIndex: 2,
         explanation: "Two identifiers protect against mix-ups. Because patients with identical surnames risk medication mix-ups, using two distinct identifiers prevents administration errors.",
@@ -5199,16 +5199,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A nurse is unsure whether a dose is safe. The best action is:",
         questionAr: "ممرض غير متأكد من سلامة جرعة. أفضل إجراء هو:",
         options: [
-          "give it and watch",
+          "give it and watch for any side effects later",
           "verify against the reference and clarify before giving",
-          "give half",
-          "skip it silently"
+          "give half the amount without checking reference",
+          "discontinue the medication silently without recording the omission in documentation"
         ],
         optionsAr: [
-          "أعطه وراقب",
+          "تناوله وانتبه لأي آثار جانبية قد تظهر لاحقًا",
           "تحقق مقابل المرجع ووضّح قبل الإعطاء",
-          "أعطِ النصف",
-          "تخطّه صامتاً"
+          "تقديم نصف المبلغ دون التحقق من المرجع",
+          "التوقف عن تناول الدواء بصمت دون تسجيل هذا الإغفال في السجلات"
         ],
         correctIndex: 1,
         explanation: "Verification before administration is the standard. Because uncertainty threatens patient safety, the nurse must clarify the dose with a reference or prescriber before giving it.",
@@ -5219,16 +5219,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient says the tablet looks different from usual. The nurse should:",
         questionAr: "يقول المريض إن القرص يبدو مختلفاً عن المعتاد. على الممرض أن:",
         options: [
-          "reassure and give it",
-          "give two",
+          "reassure the patient and administer the tablet as planned without rechecking the label",
+          "give two tablets of the new appearance to maintain the prescribed dosage",
           "stop, recheck the drug and label against the prescription, and clarify if needed",
-          "discard it silently"
+          "discard it silently and proceed with the next item on the medication round"
         ],
         optionsAr: [
-          "اطمئن وأعطه",
-          "أعطِ اثنين",
+          "طمأن المريض وأعطه القرص وفقًا للخطة الموضوعة دون إعادة التحقق من الملصق",
+          "أعطِ طفلك قرصين من النوع الجديد مع الحفاظ على الجرعة الموصوفة",
           "توقف، أعد التحقق من الدواء والملصق مقابل الوصفة، ووضّح إذا لزم الأمر",
-          "تخلص منه صامتاً"
+          "تجاهله بصمت والمضي قدمًا إلى البند التالي في جولة توزيع الأدوية"
         ],
         correctIndex: 2,
         explanation: "A patient’s observation is valuable safety information. The nurse must stop rather than assume the stock is correct, because a mismatch often indicates a dispensing or transcription error.",
@@ -5239,15 +5239,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which practice most reduces wrong-patient errors?",
         questionAr: "أي ممارسة تقلل أخطاء المريض الخاطئ أكثر؟",
         options: [
-          "Checking once at the start of the shift",
-          "Using the bed number",
-          "Asking the relative",
+          "Checking once at the start of the shift only and not again for any subsequent administrations or patient interactions",
+          "Using the bed number alone without asking the patient to verify their name or other required identifiers",
+          "Asking the relative instead of verifying the patient's own identifiers at the bedside before each dose",
           "Checking two identifiers at the bedside against the band every time"
         ],
         optionsAr: [
-          "التحقق مرة واحدة في بداية المناوبة",
-          "استخدام رقم السرير",
-          "سؤال القريب",
+          "يتم إجراء الفحص مرة واحدة فقط في بداية الوردية، ولا يُعاد إجراؤه عند أي عمليات إعطاء لاحقة أو تفاعلات مع المرضى",
+          "الاعتماد على رقم السرير وحده دون مطالبة المريض بالتحقق من اسمه أو أي معرّفات أخرى مطلوبة",
+          "الاستفسار من أحد الأقارب بدلاً من التحقق من بيانات هوية المريض نفسه بجانب سريره قبل كل جرعة",
           "التحقق من معرّفين اثنين عند السرير مقابل سوار المعصم في كل مرة"
         ],
         correctIndex: 3,
@@ -5290,16 +5290,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A complete order must include:",
         questionAr: "الأمر الكامل يجب أن يشمل:",
         options: [
-          "the drug name only",
-          "the patient’s diagnosis only",
+          "the drug name only without units of measurement or frequency or route of administration",
+          "the patient’s diagnosis only without treatment details",
           "drug, dose with units, route, frequency and signature",
-          "the pharmacy name"
+          "the pharmacy name only without medication details"
         ],
         optionsAr: [
-          "اسم الدواء فقط",
-          "تشخيص المريض فقط",
+          "اسم الدواء فقط دون وحدات القياس أو التكرار أو طريقة التناول",
+          "تشخيص المريض فقط دون تفاصيل العلاج",
           "الدواء، الجرعة مع الوحدات، الطريق، التكرار والتوقيع",
-          "اسم الصيدلية"
+          "اسم الصيدلية فقط دون تفاصيل الأدوية"
         ],
         correctIndex: 2,
         explanation: "All elements are needed before administration. Omitting the route or frequency creates ambiguity, which means the prescription cannot be safely executed by the nurse.",
@@ -5350,16 +5350,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An illegible order should be:",
         questionAr: "الأمر غير المقروء يجب أن:",
         options: [
-          "guessed from context",
+          "assumed from the handwriting alone",
           "clarified with the prescriber before giving",
-          "given at the usual dose",
-          "ignored"
+          "given at the standard prescribed dose without question",
+          "completely ignored to prevent any delay in care"
         ],
         optionsAr: [
-          "تخمينه من السياق",
+          "استنتج من خط اليد وحده",
           "توضيحه مع الطبيب المعالج قبل الإعطاء",
-          "إعطاؤه بالجرعة المعتادة",
-          "تجاهله"
+          "تُعطى بالجرعة القياسية المحددة دون أي شك",
+          "تم تجاهلها تمامًا لتجنب أي تأخير في تقديم الرعاية"
         ],
         correctIndex: 1,
         explanation: "Guessing is unsafe and outside practice. The nurse must clarify an illegible order with the prescriber rather than guessing, which prevents catastrophic medication mistakes.",
@@ -5370,16 +5370,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A verbal order is given. The nurse should:",
         questionAr: "أُعطي أمر شفهي. على الممرض أن:",
         options: [
-          "give the drug without writing it",
-          "ask another nurse to remember it",
+          "administer the medication immediately from memory without documentation",
+          "ask another nurse to rely on oral recall during the next shift handover without written confirmation",
           "write it down and read it back in full, then have it signed",
-          "wait for the round"
+          "delay transcription until the next scheduled medication round"
         ],
         optionsAr: [
-          "أعطِ الدواء دون كتابته",
-          "اطلب من ممرض آخر تذكره",
+          "إعطاء الدواء فورًا من الذاكرة دون الاستعانة بأي مستندات",
+          "اطلب من ممرضة أخرى أن تعتمد على ما تتذكره شفوياً أثناء تسليم المناوبة التالية دون تأكيد كتابي",
           "اكتبه واقرأه كاملاً، ثم اجعل شخصاً يوقعه",
-          "انتظر الجولة"
+          "تأجيل التسجيل حتى الجولة التالية المقررة لتناول الدواء"
         ],
         correctIndex: 2,
         explanation: "Read back and prompt signature close the loop. Reading the order back to the prescriber confirms shared understanding before any medication is drawn up or administered.",
@@ -5390,15 +5390,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An order says to give a drug as needed with no maximum. The nurse should:",
         questionAr: "أمر يقول أعطِ الدواء عند الحاجة دون حد أقصى. على الممرض أن:",
         options: [
-          "give as often as asked",
-          "give once only",
-          "give every hour",
+          "give as often as requested without checking the prescribed limits",
+          "provide the medication once and then discontinue the order",
+          "administer the medication at fixed intervals every sixty minutes",
           "clarify the maximum dose and frequency before giving"
         ],
         optionsAr: [
-          "أعطه بالقدر الذي يُطلب",
-          "أعطه مرة واحدة فقط",
-          "أعطه كل ساعة",
+          "تقديم المساعدة كلما طُلب ذلك دون الالتزام بالحدود المحددة",
+          "تقديم الدواء مرة واحدة ثم إلغاء الطلب",
+          "تناول الدواء على فترات زمنية محددة كل ستين دقيقة",
           "وضّح الجرعة القصوى والتكرار قبل الإعطاء"
         ],
         correctIndex: 3,
@@ -5430,16 +5430,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A protocol allows a nurse to act within written criteria. The nurse must first:",
         questionAr: "بروتوكول يسمح للممرض بالعمل داخل معايير مكتوبة. على الممرض أولاً:",
         options: [
-          "act then read",
+          "act then read the criteria and exclusions",
           "read the criteria and exclusions",
-          "ask the patient",
-          "ignore exclusions"
+          "ask the patient about allergies and exclusions",
+          "ignore the exclusions and proceed with the protocol"
         ],
         optionsAr: [
-          "اعمل ثم اقرأ",
+          "اتخذ الإجراء ثم اطلع على المعايير والاستثناءات",
           "اقرأ المعايير والاستثناءات",
-          "اسأل المريض",
-          "تجاهل الاستثناءات"
+          "اسأل المريض عن الحساسيات والأطعمة التي يجب تجنبها",
+          "تجاهل الاستثناءات وتابع تنفيذ البروتوكول"
         ],
         correctIndex: 1,
         explanation: "Exclusions define who is not covered. Protocol exclusions dictate who cannot receive the treatment, so checking them prevents giving a therapy to an unsafe patient.",
@@ -5450,16 +5450,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A drug is ordered that the patient is documented as allergic to. The nurse should:",
         questionAr: "وُصف دواء يتحسس منه المريض حسب السجل. على الممرض أن:",
         options: [
-          "give it and observe",
-          "give half",
+          "give it and monitor the patient in the ward setting",
+          "give half and stop if any sign appears",
           "withhold it and escalate to the prescriber",
-          "ask the family"
+          "ask the family to confirm the allergy status"
         ],
         optionsAr: [
-          "أعطه وراقب",
-          "أعطِ النصف",
+          "إعطاؤه ومراقبة حالة المريض في الجناح",
+          "أعطِ النصف وتوقف إذا ظهرت أي علامة",
           "احجبه وصعّد إلى الطبيب المعالج",
-          "اسأل العائلة"
+          "اطلب من الأسرة تأكيد حالة الحساسية"
         ],
         correctIndex: 2,
         explanation: "A documented allergy is a hard stop. Withholding the allergic drug prevents anaphylaxis, whereas giving it despite the record leads to severe immune reactions.",
@@ -5491,15 +5491,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أمر نقله زميل على وشك الإعطاء. أسلم إجراء هو:",
         options: [
           "independently check the transcribed order against the original",
-          "trust the transcription",
-          "give a smaller dose",
-          "give it and check later"
+          "Accept the transcribed medication order without verification of the original prescription",
+          "give a smaller dose and proceed with administration using the estimated quantity",
+          "Provide the medication dose and perform reconciliation at a later shift time"
         ],
         optionsAr: [
           "تحقق بشكل مستقل من الأمر المنقول مقابل الأمر الأصلي",
-          "ثق بالنقل",
-          "أعطِ جرعة أصغر",
-          "أعطه وتحقق لاحقاً"
+          "قبول أمر الدواء المكتوب دون التحقق من الوصفة الطبية الأصلية",
+          "أعطِ جرعة أصغر واستمر في الإعطاء باستخدام الكمية المقدرة",
+          "تقديم جرعة الدواء وإجراء مطابقة الجرعات في نوبة عمل لاحقة"
         ],
         correctIndex: 0,
         explanation: "Transcription is an error-prone step. Checking the transcribed order against the original stops copy errors from reaching the patient.",
@@ -5510,16 +5510,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A tenfold dose error is spotted before administration. The nurse should:",
         questionAr: "خطأ جرعة عشرة أضعاف اكتُشف قبل الإعطاء. على الممرض أن:",
         options: [
-          "give it and monitor",
+          "give it and monitor the patient for any delayed adverse effects before the next scheduled dose",
           "hold the dose, clarify, and report it through the incident system",
-          "keep it quiet",
-          "give a quarter dose"
+          "keep it quiet and proceed with administration without reporting through the hospital system",
+          "administer one quarter of the prescribed amount as a reduced dose at the discretion of the ward nurse"
         ],
         optionsAr: [
-          "أعطه وراقب",
+          "اعطِها للمريض وراقب حالته بحثًا عن أي آثار جانبية متأخرة قبل موعد الجرعة التالية المقررة",
           "احجز الجرعة، وضّح، وأبلغ عنها عبر نظام الحوادث",
-          "أبقِ الأمر هادئاً",
-          "أعطِ ربع جرعة"
+          "التكتم على الأمر ومواصلة الإجراءات الإدارية دون الإبلاغ عن ذلك عبر نظام المستشفى",
+          "تُعطى ربع الكمية الموصوفة كجرعة مخففة وفقًا لتقدير ممرضة القسم"
         ],
         correctIndex: 1,
         explanation: "Holding and reporting protects the patient and the system. Reporting a tenfold error through the incident system rather than staying quiet allows the facility to fix systemic risks.",
@@ -5642,15 +5642,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أمر على الوزن يحتاج وزن المريض. على الممرض أن:",
         options: [
           "weigh the patient and use the weight the protocol specifies",
-          "estimate the weight",
-          "use the last patient’s weight",
-          "use a rounded guess"
+          "estimate the weight of the patient using visual assessment alone",
+          "record the weight already listed in the triage notes",
+          "use a rounded guess based on the last known body mass index value"
         ],
         optionsAr: [
           "وزن المريض واستخدام الوزن المحدَّد في البروتوكول",
-          "تقدير الوزن",
-          "استخدام وزن المريض السابق",
-          "استخدام تخمين مقرب"
+          "تقدير وزن المريض بالاعتماد على التقييم البصري وحده",
+          "تدوين الوزن المذكور بالفعل في ملاحظات الفرز",
+          "استخدم تقديرًا تقريبيًّا يستند إلى آخر قيمة معروفة لمؤشر كتلة الجسم"
         ],
         correctIndex: 0,
         explanation: "Actual and adjusted weights can change the dose greatly. Weighing the patient and using the weight type the protocol specifies keeps the milligrams per kilogram calculation accurate.",
@@ -5661,16 +5661,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A calculated volume is larger than the vial available. The nurse should:",
         questionAr: "الحجم المحسوب أكبر من القنينة المتاحة. على الممرض أن:",
         options: [
-          "give what fits",
+          "give what fits into the syringe regardless of volume",
           "stop and recheck the calculation and the order",
-          "give half",
-          "use a different drug"
+          "give half the calculated volume regardless of accuracy",
+          "use a different drug with similar spelling to the order"
         ],
         optionsAr: [
-          "إعطاء ما يتسع",
+          "ضع ما يتسع في المحقنة بغض النظر عن الحجم",
           "التوقف وإعادة التحقق من الحساب والأمر",
-          "إعطاء النصف",
-          "استخدام دواء مختلف"
+          "أعطِ نصف الحجم المحسوب بغض النظر عن الدقة",
+          "استخدام دواء آخر له تهجئة مشابهة لتلك الواردة في الوصفة الطبية"
         ],
         correctIndex: 1,
         explanation: "An impossible volume signals an error somewhere. An impossible volume means the calculation or order is flawed, which requires stopping rather than guessing.",
@@ -5722,15 +5722,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "ممرضان يحسبان حجمين مختلفين للأمر نفسه. على الممرض أن:",
         options: [
           "recalculate together, check the stock and clarify before giving",
-          "use the larger value",
-          "use the smaller value",
-          "average them"
+          "use the larger value and disregard the other nurse's calculation entirely",
+          "use the smaller value and document the discrepancy in the administration record and give the smaller volume",
+          "Calculate a mean value and proceed with the averaged total volume"
         ],
         optionsAr: [
           "إعادة الحساب معاً، والتحقق من المتوفر والتوضيح قبل الإعطاء",
-          "استخدام القيمة الأكبر",
-          "استخدام القيمة الأصغر",
-          "أخذ المتوسط بينهما"
+          "استخدم القيمة الأكبر وتجاهل حساب الممرضة الأخرى تمامًا",
+          "استخدم القيمة الأصغر، وقم بتوثيق التباين في السجل الإداري، واذكر الحجم الأصغر",
+          "احسب القيمة المتوسطة ثم احسب الحجم الإجمالي المتوسط"
         ],
         correctIndex: 0,
         explanation: "A discrepancy must be resolved, never averaged. A discrepancy between nurses must be recalculated together and clarified rather than averaged to prevent harm.",
@@ -5761,16 +5761,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which habit best prevents decimal errors?",
         questionAr: "أي عادة تمنع أخطاء الفاصلة أفضل منع؟",
         options: [
-          "Rounding before calculating",
-          "Working without units",
+          "round numerical values before performing any calculation steps",
+          "calculate dosages and measurements without including unit labels",
           "Always writing a leading zero and never a trailing zero",
-          "Using a calculator only"
+          "operate calculation software exclusively without manual verification"
         ],
         optionsAr: [
-          "التقريب قبل الحساب",
-          "العمل بدون وحدات",
+          "تقريب القيم العددية قبل إجراء أي خطوات حسابية",
+          "حساب الجرعات والقياسات دون تضمين تسميات الوحدات",
           "كتابة صفر البداية دائماً وعدم كتابة صفر النهاية أبداً",
-          "استخدام الآلة الحاسبة فقط"
+          "تشغيل برامج الحساب حصريًّا دون الحاجة إلى التحقق اليدوي"
         ],
         correctIndex: 2,
         explanation: "Zero discipline removes a common fatal error. Writing a leading zero such as 0.5 mg prevents it from being read as 5 mg, which stops a tenfold overdose.",
@@ -5852,15 +5852,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Signs of infiltration include:",
         questionAr: "علامات التسلل تشمل:",
         options: [
-          "a fever only",
-          "a rash on the chest",
-          "bradycardia",
+          "a fever only, indicating phlebitis at the insertion point",
+          "a rash on the chest, suggestive of an allergic infusion reaction",
+          "bradycardia, associated with vasovagal response to catheter manipulation",
           "pain, swelling and coolness at the site"
         ],
         optionsAr: [
-          "حمى فقط",
-          "طفح جلدي على الصدر",
-          "بطء القلب",
+          "حمى فقط، مما يشير إلى التهاب الوريد في موضع الإدخال",
+          "طفح جلدي على الصدر، يشير إلى حدوث تفاعل تحسسي تجاه المحلول الوريدي",
+          "بطء القلب، المرتبط باستجابة وعائية-مبهمية للتلاعب بالقسطرة",
           "ألم، وتورم، وبرودة في الموقع"
         ],
         correctIndex: 3,
@@ -5892,16 +5892,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An infusion is running two hours late. The nurse should:",
         questionAr: "تسريب متأخر ساعتين. على الممرض أن:",
         options: [
-          "double the rate to catch up",
+          "double the rate to catch up with the scheduled finish time",
           "continue at the prescribed rate and report the delay",
-          "stop the infusion",
-          "give a bolus"
+          "stop the infusion immediately regardless of the medication type",
+          "give a bolus to replace the missed volume over a short period"
         ],
         optionsAr: [
-          "مضاعفة المعدل للتعويض",
+          "مضاعفة السرعة للحاق بالموعد المقرر للانتهاء",
           "الاستمرار بالمعدل الموصوف والإبلاغ عن التأخير",
-          "إيقاف التسريب",
-          "إعطاء جرعة تحميلية"
+          "أوقف التسريب فورًا بغض النظر عن نوع الدواء",
+          "إعطاء جرعة مركزة لتعويض الحجم المفقود خلال فترة قصيرة"
         ],
         correctIndex: 1,
         explanation: "Catching up without an order can overload the patient. The nurse should continue at the prescribed rate and report the delay, because doubling the infusion rate can cause circulatory overload.",
@@ -5932,15 +5932,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A high-alert drug is being infused. The nurse should:",
         questionAr: "يُسرب دواء عالي الخطورة. على الممرض أن:",
         options: [
-          "check alone to save time",
-          "use a gravity set",
-          "skip the pump library",
+          "check the infusion rate alone to save time and verify later",
+          "use a gravity set instead of the infusion pump for better control",
+          "skip the pump library settings and set the rate manually without verification",
           "have an independent double check of the rate and concentration"
         ],
         optionsAr: [
-          "التحقق بمفردك لتوفير الوقت",
-          "استخدام مجموعة الجاذبية",
-          "تخطي مكتبة المضخة",
+          "تحقق من معدل التسريب فقط لتوفير الوقت، ثم تحقق من ذلك لاحقًا",
+          "استخدم مجموعة الجاذبية بدلاً من مضخة التسريب لتحقيق تحكم أفضل",
+          "تخطي إعدادات مكتبة المضخة واضبط المعدل يدويًّا دون التحقق",
           "إجراء تحقق مزدوج مستقل للمعدل والتركيز"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "تسرب دواء حويصلي يستدعي:",
         options: [
           "stopping the infusion and escalating for antidote and review",
-          "continuing at a slower rate",
-          "massaging the site",
-          "applying heat only"
+          "continuing the infusion at a slower rate despite signs of tissue damage",
+          "massaging the affected area to promote drug dispersion",
+          "applying heat only to the site to reduce swelling"
         ],
         optionsAr: [
           "إيقاف التسريب والتصعيد للحصول على الترياق والمراجعة",
-          "الاستمرار بمعدل أبطأ",
-          "تدليك الموقع",
-          "وضع حرارة فقط"
+          "مواصلة التسريب بمعدل أبطأ على الرغم من ظهور علامات تلف الأنسجة",
+          "تدليك المنطقة المصابة لتسهيل انتشار الدواء",
+          "توجيه الحرارة إلى المنطقة المصابة فقط لتخفيف التورم"
         ],
         correctIndex: 0,
         explanation: "Tissue damage can be severe and rapid. Stopping the infusion and escalating for antidote and review is vital because a vesicant drug causes rapid and severe tissue necrosis.",
@@ -5972,16 +5972,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A pump shows a delivered volume lower than expected for the time elapsed. The nurse should:",
         questionAr: "المضخة تُظهر حجماً مُسلَّماً أقل من المتوقع للوقت المنقضي. على الممرض أن:",
         options: [
-          "increase the rate",
+          "set the infusion rate to maximum flow regardless of the discrepancy",
           "check the line, the site and the pump, then report the discrepancy",
-          "ignore it",
-          "restart the pump only"
+          "ignore it and continue monitoring the patient",
+          "restart the infusion pump after a brief pause"
         ],
         optionsAr: [
-          "زيادة المعدل",
+          "اضبط معدل التسريب على أقصى تدفق بغض النظر عن التباين",
           "فحص الخط، والموقع، والمضخة، ثم الإبلاغ عن التباين",
-          "تجاهل الأمر",
-          "إعادة تشغيل المضخة فقط"
+          "تجاهل الأمر واستمر في مراقبة المريض",
+          "إعادة تشغيل مضخة التسريب بعد توقف قصير"
         ],
         correctIndex: 1,
         explanation: "A silent drift is a real error needing investigation. The nurse must check the line, the site and the pump, then report the discrepancy because a lower volume indicates a delivery error.",
@@ -6012,15 +6012,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which action best prevents a wrong-rate error at the start?",
         questionAr: "أي إجراء يمنع خطأ المعدل عند البداية أفضل منع؟",
         options: [
-          "Setting the pump from memory",
-          "Starting at a fast rate then adjusting",
-          "Relying on the previous patient’s setting",
+          "program the infusion rate based solely on verbal report from the night shift",
+          "initiate the pump at twice the prescribed rate and decrease after the first assessment",
+          "Relying on the previous patient’s setting for this specific medication infusion",
           "Comparing the programmed pump rate with the written order before starting"
         ],
         optionsAr: [
-          "ضبط المضخة من الذاكرة",
-          "الابتدام بمعدل سريع ثم التعديل",
-          "الاعتماد على إعداد المريض السابق",
+          "ضبط معدل التسريب بالاعتماد حصريًّا على التقرير الشفهي الوارد من نوبة العمل الليلية",
+          "ابدأ تشغيل المضخة بمعدل يبلغ ضعف المعدل المحدد، ثم قم بتخفيضه بعد التقييم الأول",
+          "الاعتماد على الإعدادات التي تم تحديدها للمريض السابق فيما يتعلق بهذا التسريب الدوائي المحدد",
           "مقارنة معدل المضخة المُبرمج مع الأمر المكتوب قبل البدء"
         ],
         correctIndex: 3,
@@ -6123,16 +6123,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A child resists an oral dose. The nurse should:",
         questionAr: "طفل يقاوم جرعة فموية. على الممرض أن:",
         options: [
-          "pinch the nose and force it",
+          "pinch the nose and force the oral dose into the patient against the natural swallow reflex",
           "give small amounts slowly to the side of the mouth with gentle holding by two adults",
-          "pour it into a full bottle",
-          "skip the dose"
+          "mix the medication into a full feeding bottle and administer the entire volume all at once",
+          "omit the scheduled oral dose entirely from the medication administration record"
         ],
         optionsAr: [
-          "قرص الأنف وإجبار الطفل",
+          "اضغط على الأنف وأدخل الجرعة الفموية إلى المريض رغماً عن رد الفعل الطبيعي للبلع",
           "إعطاء كميات صغيرة ببطء إلى جانب الفم مع التثبيت اللطيف من قبل بالغين اثنين",
-          "صبّه في قنينة حليب كاملة",
-          "تخطي الجرعة"
+          "امزج الدواء في زجاجة رضاعة ممتلئة، ثم أعطِ الطفل الكمية بأكملها دفعة واحدة",
+          "حذف الجرعة الفموية المقررة بالكامل من سجل إعطاء الأدوية"
         ],
         correctIndex: 1,
         explanation: "Forcing risks aspiration and harms trust. Giving small amounts slowly to the side of the mouth with gentle holding prevents aspiration rather than forcing a large volume.",
@@ -6143,16 +6143,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The calculated volume is 0.05 mL. The nurse should:",
         questionAr: "الحجم المحسوب ٠٫٠٥ مل. على الممرض أن:",
         options: [
-          "give 0.1 mL instead",
-          "use a teaspoon",
+          "give 0.1 mL instead of the prescribed volume regardless of measurement accuracy",
+          "measure the dose using a household teaspoon",
           "ask for a more dilute preparation to measure accurately",
-          "give it undiluted"
+          "give it undiluted without attempting to adjust the volume for safe administration"
         ],
         optionsAr: [
-          "إعطاء 0.1 مل بدلاً من ذلك",
-          "استخدام ملعقة صغيرة",
+          "أعطِ 0.1 مل بدلاً من الحجم الموصوف، بغض النظر عن دقة القياس",
+          "قم بقياس الجرعة باستخدام ملعقة شاي منزلية",
           "طلب مستحضرة أكثر تخفيفاً للقياس بدقة",
-          "إعطاؤه بدون تخفيف"
+          "أعطه دون تخفيفه دون محاولة تعديل الكمية لضمان سلامة الإعطاء"
         ],
         correctIndex: 2,
         explanation: "A volume that small cannot be measured safely. A calculated volume of point zero five millilitres cannot be measured safely, so the nurse must ask for a more dilute preparation.",
@@ -6184,15 +6184,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "تعليم الوالد عن الجرعة الفائتة يجب أن يكون:",
         options: [
           "specific for that medicine and written down",
-          "to double the next dose",
-          "to skip two doses",
-          "verbal only"
+          "to administer double the scheduled dose if one was missed",
+          "to intentionally skip the next two scheduled doses",
+          "provided only by voice without any written instructions"
         ],
         optionsAr: [
           "محدداً لذلك الدواء ومكتوباً",
-          "مضاعفة الجرعة التالية",
-          "تخطي جرعتين",
-          "شفهي فقط"
+          "إعطاء ضعف الجرعة المقررة في حالة نسيان جرعة واحدة",
+          "لتخطي الجرعتين التاليتين المقررتين عن عمد",
+          "يتم تقديمها صوتياً فقط دون أي تعليمات مكتوبة"
         ],
         correctIndex: 0,
         explanation: "Written specific advice prevents errors at home. Parent teaching about a missed dose should be specific for that medicine and written down so families avoid accidental double dosing.",
@@ -6243,15 +6243,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The calculated paediatric dose exceeds the adult maximum. The nurse should:",
         questionAr: "الجرعة الطفلية المحسوبة تتجاوز حد البالغ الأقصى. على الممرض أن:",
         options: [
-          "give the calculated dose",
-          "give half",
-          "give the adult maximum without asking",
+          "infuse the entire calculated quantity without regard to established limits",
+          "give exactly fifty percent of the calculated dose to stay within perceived safety margins",
+          "proceed with the full calculated dose after informal peer consultation",
           "use the adult maximum as the ceiling and clarify with the prescriber"
         ],
         optionsAr: [
-          "إعطاء الجرعة المحسوبة",
-          "إعطاء النصف",
-          "إعطاء حد البالغ الأقصى دون السؤال",
+          "ضخ الكمية المحسوبة بالكامل دون مراعاة الحدود المحددة",
+          "إعطاء خمسين بالمائة بالضبط من الجرعة المحسوبة للبقاء ضمن حدود الأمان المتوقعة",
+          "المضي قدمًا في إعطاء الجرعة الكاملة المحسوبة بعد التشاور غير الرسمي مع الزملاء",
           "استخدام حد البالغ الأقصى كحد أعلى والتوضيح مع الطبيب المعالج"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي ممارسة تمنع أخطاء جرعات الأطفال أفضل منع؟",
         options: [
           "Weight in kilograms, actual concentration, independent double check and a reference range check",
-          "Using age-based rules of thumb",
-          "Estimating the weight",
-          "Single checking to save time"
+          "Using chronological age-based formulas without measuring actual weight in kilograms",
+          "Approximating patient weight without obtaining the actual measured weight",
+          "Performing a single verification to save time without any independent double check or reference range validation"
         ],
         optionsAr: [
           "الوزن بالكيلوغرامات، التركيز الفعلي، المراجعة المزدوجة المستقلة والتحقق من نطاق المرجع",
-          "استخدام القواعد العامة القائمة على العمر",
-          "تقدير الوزن",
-          "المراجعة الفردية لتوفير الوقت"
+          "استخدام الصيغ القائمة على العمر الزمني دون قياس الوزن الفعلي بالكيلوغرامات",
+          "تقدير وزن المريض دون الحصول على الوزن الفعلي المقاس",
+          "إجراء عملية تحقق واحدة لتوفير الوقت دون إجراء أي مراجعة مستقلة أو التحقق من صحة النطاق المرجعي"
         ],
         correctIndex: 0,
         explanation: "Layers of verification catch the errors that matter. Combining weight in kilograms, actual concentration, independent double check and a reference range check prevents paediatric errors.",
@@ -6294,16 +6294,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The oral route is unsuitable when:",
         questionAr: "المسار الفموي غير مناسب عند:",
         options: [
-          "the patient is hungry",
-          "the drug is a tablet",
+          "the patient is experiencing gastroenteritis symptoms",
+          "the drug is a tablet formulation to be taken with food",
           "the patient is vomiting or unconscious",
-          "the patient is older"
+          "the patient demographic is an adult over eighty years of age"
         ],
         optionsAr: [
-          "المريض جائع",
-          "الدواء قرص",
+          "يعاني المريض من أعراض التهاب المعدة والأمعاء",
+          "هذا الدواء عبارة عن تركيبة على شكل أقراص تُؤخذ مع الطعام",
           "المريض يتقيأ أو فاقد الوعي",
-          "المريض كبير السن"
+          "الخصائص الديموغرافية للمريض هي أنه شخص بالغ يزيد عمره عن ثمانين عامًا"
         ],
         correctIndex: 2,
         explanation: "Swallowing and absorption must work for oral drugs. The oral route is unsuitable when the patient is vomiting or unconscious because swallowing failure leads straight to airway aspiration.",
@@ -6335,15 +6335,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "قرص عالق في المريء قد يسبب:",
         options: [
           "chest pain and ulceration",
-          "a rash",
-          "deafness",
-          "joint pain"
+          "a skin rash appearing after administration",
+          "deafness following exposure to the agent",
+          "aching in the small joints of the hands"
         ],
         optionsAr: [
           "ألم في الصدر وتقرح",
-          "طفح جلدي",
-          "صمم",
-          "ألم في المفاصل"
+          "طفح جلدي يظهر بعد تناول الدواء",
+          "فقدان السمع نتيجة التعرض للعامل",
+          "ألم في المفاصل الصغيرة لليدين"
         ],
         correctIndex: 0,
         explanation: "Local irritation can be severe. Give tablets upright with water and remain upright afterwards.",
@@ -6354,16 +6354,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Dairy products bind:",
         questionAr: "تترابط منتجات الألبان مع:",
         options: [
-          "insulin",
+          "injected insulin",
           "some antibiotics",
-          "oxygen",
-          "saline"
+          "oxygen by mask",
+          "intravenous saline"
         ],
         optionsAr: [
-          "الأنسولين",
+          "الأنسولين المحقون",
           "بعض المضادات الحيوية",
-          "الأكسجين",
-          "المرهم المالح"
+          "الأكسجين عن طريق القناع",
+          "محلول ملحي عن طريق الوريد"
         ],
         correctIndex: 1,
         explanation: "Calcium reduces absorption of some antibiotics. Calcium in dairy forms insoluble complexes with tetracyclines and quinolones, reducing gut absorption.",
@@ -6374,16 +6374,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient cannot swallow tablets. The nurse should:",
         questionAr: "مريض لا يستطيع بلع الأقراص. على الممرض أن:",
         options: [
-          "crush any tablet",
-          "open any capsule",
+          "Grinding any tablet preparation for enteral administration without checking formulation or consistency first",
+          "Dismantling any capsule and dispersing the contents into food without guidance or formulation verification",
           "check for a liquid or dispersible form or ask the pharmacist",
-          "skip the drug"
+          "skip the drug entirely without notifying the prescriber or documenting the omission in the medication record"
         ],
         optionsAr: [
-          "سحق أي قرص",
-          "فتح أي كبسولة",
+          "طحن أي مستحضر على شكل أقراص مخصص للإعطاء المعوي دون التحقق أولاً من تركيبته أو قوامه",
+          "تفكيك أي كبسولة وتوزيع محتوياتها على الطعام دون إرشادات أو التحقق من التركيبة",
           "التحقق من وجود شكل سائل أو قابل للتشتت أو سؤال الصيدلي",
-          "تخطي الدواء"
+          "تجاهل الدواء تمامًا دون إخطار الطبيب الذي وصفه أو توثيق هذا الإغفال في سجل الأدوية"
         ],
         correctIndex: 2,
         explanation: "Not all tablets may be altered. Crushing can destroy modified-release or enteric coatings and change the dose.",
@@ -6394,15 +6394,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient vomits ten minutes after a dose. The nurse should:",
         questionAr: "مريض يتقيأ بعد عشر دقائق من الجرعة. على الممرض أن:",
         options: [
-          "repeat the full dose",
-          "give a double dose",
-          "ignore it",
+          "repeat the full prescribed dose as scheduled via the oral route",
+          "administer a double dose immediately via the intravenous route",
+          "ignore it and document the episode in the nursing notes",
           "report it and clarify rather than repeating the dose"
         ],
         optionsAr: [
-          "تكرار الجرعة كاملة",
-          "إعطاء جرعة مضاعفة",
-          "تجاهله",
+          "كرر تناول الجرعة الكاملة الموصوفة وفقًا للجدول الزمني المحدد عن طريق الفم",
+          "إعطاء جرعة مضاعفة فورًا عن طريق الوريد",
+          "تجاهل الأمر وقم بتوثيق الحادثة في سجلات التمريض",
           "البلإبلاغ عن ذلك والتوضيح بدلاً من تكرار الجرعة"
         ],
         correctIndex: 3,
@@ -6415,15 +6415,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا لا تُترك الأدوية عند السرير؟",
         options: [
           "It removes the administration check and the record",
-          "It wastes space",
-          "It is only a fire risk",
-          "It changes the drug"
+          "It wastes space needed for other bedside equipment and supplies",
+          "It is only a fire risk when stored near oxygen",
+          "It changes the drug into a different medicine"
         ],
         optionsAr: [
           "يزيل التحقق من الإدارة والسجل",
-          "يهدر المساحة",
-          "هو خطر حريق فقط",
-          "يغير الدواء"
+          "إنه يهدر المساحة اللازمة لمعدات ومستلزمات أخرى بجانب السرير",
+          "ولا يشكل خطرًا من حيث احتمال نشوب حريق إلا عند تخزينه بالقرب من الأكسجين",
+          "إنه يحول العقار إلى دواء آخر"
         ],
         correctIndex: 0,
         explanation: "Bedside leaving bypasses verification. Bedside storage bypasses the verification step, increasing risk of wrong patient or dose errors.",
@@ -6474,15 +6474,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient is suspected of hoarding tablets. The nurse should:",
         questionAr: "يُشتبه في مريض يجمع الأقراص. على الممرض أن:",
         options: [
-          "leave the tablets with the patient",
-          "give extra doses",
-          "ignore it",
+          "collect all remaining tablets from the bedside drawer and store them securely",
+          "administer a supplementary dose if the patient reports missed previous intakes",
+          "ignore it if the patient has a valid prescription for the medication",
           "check the mouth after administration and report the concern"
         ],
         optionsAr: [
-          "ترك الأقراص مع المريض",
-          "إعطاء جرعات إضافية",
-          "تجاهله",
+          "اجمع جميع الأقراص المتبقية من درج السرير واحفظها في مكان آمن",
+          "إعطاء جرعة تكميلية إذا أبلغ المريض عن نسيانه تناول جرعات سابقة",
+          "تجاهل ذلك إذا كان لدى المريض وصفة طبية سارية المفعول لهذا الدواء",
           "فحص الفم بعد الإدارة والابلاغ عن القلق"
         ],
         correctIndex: 3,
@@ -6585,16 +6585,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Phlebitis presents as:",
         questionAr: "التهاب الوريد يظهر كـ:",
         options: [
-          "a dry cough",
+          "A persistent nonproductive cough without fever",
           "pain, redness, warmth and a cord along the vein",
-          "deafness",
-          "a rash on the trunk"
+          "partial or total hearing loss or deafness in one ear",
+          "a maculopapular rash that spreads from the trunk to the extremities"
         ],
         optionsAr: [
-          "سعال جاف",
+          "سعال مستمر غير منتج دون حمى",
           "ألم، احمرار، دفء وخط على طول الوريد",
-          "صمم",
-          "طفح جلدي على الجذع"
+          "فقدان السمع الجزئي أو الكلي أو الصمم في إحدى الأذنين",
+          "طفح جلدي بقعي حطاطي يمتد من الجذع إلى الأطراف"
         ],
         correctIndex: 1,
         explanation: "Inflammation follows the vein course. Phlebitis symptoms reflect localized vein inflammation from irritation.",
@@ -6605,16 +6605,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Air embolism causes:",
         questionAr: "الانصمام الهوائي يسبب:",
         options: [
-          "a slow rash",
-          "constipation",
+          "a sudden blanching rash appearing on the trunk",
+          "constipation requiring laxative use in bedridden patients",
           "sudden breathlessness and chest pain",
-          "joint stiffness"
+          "reduced range of motion in the knee joint"
         ],
         optionsAr: [
-          "طفح جلدي بطيء",
-          "إمساك",
+          "طفح جلدي مفاجئ يتسبب في شحوب الجلد ويظهر على الجذع",
+          "الإمساك الذي يتطلب استخدام الملينات لدى المرضى طريحي الفراش",
           "ضيق تنفس مفاجئ وألم في الصدر",
-          "تيبس المفاصل"
+          "انخفاض نطاق الحركة في مفصل الركبة"
         ],
         correctIndex: 2,
         explanation: "It is rare but immediately serious. Stop, give oxygen, sit the patient up and escalate immediately.",
@@ -6625,15 +6625,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A drug must be diluted before intravenous use. The nurse should:",
         questionAr: "دواء يجب تخفيفه قبل الاستخدام الوريدي. على الممرض أن:",
         options: [
-          "give it undiluted slowly",
-          "give it as a bolus",
-          "give half the dose",
+          "administer the medication without diluent at a slow infusion rate",
+          "give it as a rapid bolus injection directly into the central venous catheter",
+          "deliver exactly one half of the prescribed quantity",
           "dilute as the product requires and give at the prescribed rate"
         ],
         optionsAr: [
-          "إعطاؤه غير مخفف ببطء",
-          "إعطاؤه كجرعة تحميلية",
-          "إعطاء نصف الجرعة",
+          "إعطاء الدواء دون مادة مخففة بمعدل تسريب بطيء",
+          "أعطه على شكل حقنة سريعة (بولوس) مباشرةً في القسطرة الوريدية المركزية",
+          "تسليم نصف الكمية المحددة بالضبط",
           "التخفيف حسب متطلبات المنتج وإعطاؤه بالمعدل الموصوف"
         ],
         correctIndex: 3,
@@ -6646,15 +6646,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "دواءان سيُعطيان عبر خط واحد. على الممرض أن:",
         options: [
           "check compatibility before combining or giving them",
-          "mix them and watch",
-          "give both fast",
-          "give them together always"
+          "mix them and watch for adverse reactions",
+          "administer both medications rapidly back-to-back",
+          "give them together always as a standard practice without checking labels"
         ],
         optionsAr: [
           "التحقق من التوافق قبل الدمج أو الإعطاء",
-          "خلطهما والمراقبة",
-          "إعطاء كلاهما بسرعة",
-          "إعطاؤهما معاً دائماً"
+          "امزجها وانتبه لأي ردود فعل سلبية",
+          "تناول كلا الدواءين بسرعة، أحدهما تلو الآخر مباشرةً",
+          "تقديمها معًا دائمًا كإجراء معتاد دون التحقق من الملصقات"
         ],
         correctIndex: 0,
         explanation: "Incompatibility can form harmful precipitates. Incompatible drugs can precipitate inside the line, blocking it or sending particles into the patient, so compatibility is checked first.",
@@ -6665,16 +6665,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient develops swelling and coolness at the cannula site. The nurse should:",
         questionAr: "مريض يظهر تورماً وبرودة عند موضع القنية. على الممرض أن:",
         options: [
-          "increase the rate",
+          "increase the intravenous drip flow rate to the maximum limit for the prescribed medication",
           "stop the infusion, remove the cannula and escalate",
-          "massage the area",
-          "ignore it"
+          "apply pressure and rub the affected area",
+          "ignore the finding and continue with the scheduled shift handover"
         ],
         optionsAr: [
-          "زيادة المعدل",
+          "زيادة معدل تدفق المحلول الوريدي إلى الحد الأقصى للدواء الموصوف",
           "إيقاف التسريب، إزالة القسطرة والتصعيد",
-          "تدليك المنطقة",
-          "تجاهله"
+          "اضغط على المنطقة المصابة وافركها",
+          "تجاهل النتيجة ومواصلة عملية تسليم المناوبة المقررة"
         ],
         correctIndex: 1,
         explanation: "These are infiltration signs needing prompt action. Cool swelling means fluid is leaking into tissue instead of the vein, so the infusion stops before more volume collects there.",
@@ -6726,15 +6726,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "يُشتبه بتسرب دواء حويصلي. على الممرض أن:",
         options: [
           "stop at once, follow the extravasation protocol and escalate",
-          "flush the line vigorously",
-          "apply heat in all cases",
-          "continue at a slow rate"
+          "forcefully push bolus saline through the IV line to restore patency",
+          "apply a warm compress routinely for all vesicant injuries",
+          "continue the infusion at a reduced flow rate if the site is viable"
         ],
         optionsAr: [
           "التوقف فوراً، اتباع بروتوكول التسرب الخارجي والتصعيد",
-          "غسل الخط بقوة",
-          "تطبيق الحرارة في جميع الحالات",
-          "الاستمرار بمعدل بطيء"
+          "دفع محلول ملحي بجرعة كبيرة بقوة عبر خط الحقن الوريدي لاستعادة سالكية القناة",
+          "استخدم كمادة دافئة بشكل منتظم لعلاج جميع الإصابات الناتجة عن المواد المسببة للتقرح",
+          "استمر في التسريب بمعدل تدفق مخفض إذا كان موقع الحقن سليمًا"
         ],
         correctIndex: 0,
         explanation: "Protocol driven management limits tissue loss. A vesicant outside the vein destroys surrounding tissue, so stopping early and following the protocol limits the area injured.",
@@ -6745,16 +6745,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A cannula was inserted three days ago and the site is tender with a red streak. The nurse should:",
         questionAr: "قنية رُكبت قبل ثلاثة أيام والموضع مؤلم مع خط أحمر. على الممرض أن:",
         options: [
-          "keep using it",
+          "continue using the existing peripheral venous cannula",
           "remove it, document and re-site elsewhere",
-          "cover it and continue",
-          "flush it harder"
+          "cover the site and continue routine care",
+          "flush the line with increased pressure"
         ],
         optionsAr: [
-          "الاستمرار في استخدامها",
+          "استمر في استخدام القنية الوريدية الطرفية الموجودة",
           "إزالتها، توثيقها وإعادة موقعها في مكان آخر",
-          "تغطيتها والاستمرار",
-          "غسلها بقوة أكبر"
+          "تغطية الموقع ومواصلة الرعاية الروتينية",
+          "تنظيف الخط بضغط أعلى"
         ],
         correctIndex: 1,
         explanation: "A red streak suggests phlebitis needing removal. Bacterial migration along the cannula track causes systemic risk.",
@@ -6765,16 +6765,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which practice best prevents intravenous drug errors?",
         questionAr: "أي ممارسة تمنع أخطاء الأدوية الوريدية أفضل منع؟",
         options: [
-          "Gravity infusion for all drugs",
-          "Verbal rate instructions",
+          "Gravity infusion method used for every medication regardless of type or osmolarity and patient acuity",
+          "Verbal rate instructions provided without written documentation or pump verification",
           "Order based rate and concentration, pump delivery and independent checks for high-alert drugs",
-          "Single checking under time pressure"
+          "Single independent check performed rapidly without double verification under time pressure"
         ],
         optionsAr: [
-          "تسريب الجاذبية لجميع الأدوية",
-          "تعليمات المعدل الشفهي",
+          "تُستخدم طريقة التسريب بالجاذبية مع جميع الأدوية بغض النظر عن نوعها أو الأسمولية أو حدة حالة المريض",
+          "تقديم تعليمات شفوية بشأن معدل التدفق دون توثيق مكتوب أو التحقق من المضخة",
           "معدل وتركيز مستند إلى الأمر، التسليم بمضخة وفحوصات مستقلة للأدوية عالية الخطورة",
-          "الفحص الفردي تحت ضغط الوقت"
+          "فحص واحد مستقل يتم إجراؤه بسرعة دون إعادة التحقق، في ظل ضغوط الوقت"
         ],
         correctIndex: 2,
         explanation: "Programmed and checked delivery is the strongest barrier. Independent double-checks reduce high-alert drug administration errors.",
@@ -6856,15 +6856,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A used needle should be:",
         questionAr: "الإبرة المستخدمة يجب أن:",
         options: [
-          "recapped by hand",
-          "bent and discarded",
-          "kept for the next dose",
+          "recapped by hand immediately after use before disposal using a one-handed technique",
+          "bent at the hub and thrown into the general waste bin without segregation",
+          "kept on the bedside locker for administration of the next dose",
           "placed in a sharps container at the point of use without recapping"
         ],
         optionsAr: [
-          "إعادة الغطاء باليد",
-          "ثنيها والتخلص منها",
-          "الاحتفاظ بها للجرعة التالية",
+          "يُغلق الغطاء يدويًّا فور الانتهاء من الاستخدام وقبل التخلص منه، باستخدام تقنية بيد واحدة",
+          "تم ثنيها عند المحور وإلقائها في سلة النفايات العامة دون فرزها",
+          "يُحفظ في خزانة بجانب السرير لتناول الجرعة التالية",
           "وضعها في حاوية الأدوات الحادة عند نقطة الاستخدام دون إعادة الغطاء"
         ],
         correctIndex: 3,
@@ -6877,15 +6877,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على الهيبارين يحتاج حقنة تحت الجلد. على الممرض أن:",
         options: [
           "inject into fatty tissue, avoid aspiration and massage, and apply pressure",
-          "massage the site firmly",
-          "aspirate vigorously",
-          "inject into muscle"
+          "rub the injection site deeply after needle removal to ensure proper absorption of the heparin dose",
+          "aspirate vigorously before injecting the heparin subcutaneous dose and confirm needle placement in the muscle layer",
+          "deposit the dose into the deltoid muscle for rapid effect"
         ],
         optionsAr: [
           "الحقن في الأنسجة الدهنية، وتجنب الشفط والتدليك، وتطبيق الضغط",
-          "تدليك الموقع بقوة",
-          "الشفط بقوة",
-          "الحقن في العضل"
+          "افرك مكان الحقن بعمق بعد إزالة الإبرة لضمان الامتصاص السليم لجرعة الهيبارين",
+          "قم بالشفط بقوة قبل حقن جرعة الهيبارين تحت الجلد وتأكد من وضع الإبرة في طبقة العضلات",
+          "حقن الجرعة في العضلة الدالية لتحقيق تأثير سريع"
         ],
         correctIndex: 0,
         explanation: "Massage and aspiration increase bruising. Heparin increases bleeding risk, so pressure limits hematoma formation.",
@@ -6916,16 +6916,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why does needle length matter?",
         questionAr: "لماذا يهم طول الإبرة؟",
         options: [
-          "It changes the drug colour",
-          "It affects the expiry date",
+          "It changes the viscosity and colour consistency of the drug in the syringe before the injection is given",
+          "It extends beyond the expiry date interval for the medication vial",
           "A short needle may deliver the drug into fat instead of muscle",
-          "It reduces cost"
+          "It calculates the overall price cost of the hospital stay"
         ],
         optionsAr: [
-          "يغير لون الدواء",
-          "يؤثر على تاريخ انتهاء الصلاحية",
+          "وهو يغير لزوجة الدواء وتجانس لونه داخل المحقنة قبل إعطاء الحقنة",
+          "وهي تتجاوز فترة صلاحية قارورة الدواء",
           "قد تسلم الإبرة الدواء في الدهون بدلاً من العضل",
-          "يقلل التكلفة"
+          "ويحسب التكلفة الإجمالية للإقامة في المستشفى"
         ],
         correctIndex: 2,
         explanation: "Depth determines which tissue absorbs the drug. Short needles in obese patients risk subcutaneous instead of intramuscular delivery.",
@@ -6936,15 +6936,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Repeated subcutaneous injections require:",
         questionAr: "الحقن تحت الجلد المتكرر يحتاج:",
         options: [
-          "the same site each time",
-          "a larger dose",
-          "no documentation",
+          "injected into the exact same anatomical site for every administration",
+          "administered as a larger volume than originally prescribed",
+          "no documentation of the injection procedure or site used",
           "site rotation and documentation of the site"
         ],
         optionsAr: [
-          "نفس الموقع في كل مرة",
-          "جرعة أكبر",
-          "بدون توثيق",
+          "يُحقن في الموقع التشريحي نفسه تمامًا في كل جرعة",
+          "يُعطى بجرعة أكبر من الجرعة الموصوفة أصلاً",
+          "لا توجد وثائق تتعلق بإجراء الحقن أو الموقع المستخدم",
           "تناوب المواقع وتوثيق الموقع"
         ],
         correctIndex: 3,
@@ -7127,16 +7127,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient uses two different eye drops. The nurse should:",
         questionAr: "مريض يستخدم قطرتين مختلفتين. على الممرض أن:",
         options: [
-          "mix them together",
+          "mix them together in the same dropper bottle",
           "space them by a few minutes and give ointment last",
-          "give them at the same moment",
-          "give the ointment first"
+          "give them at the same moment into the conjunctival sac without waiting between them",
+          "give the ointment first before the solution drops"
         ],
         optionsAr: [
-          "خلطهما معًا",
+          "امزجها معًا في نفس زجاجة القطارة",
           "الفصل بينهما ببضع دقائق ووضع المرهم أخيرًا",
-          "إعطاؤهما في اللحظة نفسها",
-          "وضع المرهم أولاً"
+          "ضعها في نفس اللحظة داخل الجيب الملتحمي دون الانتظار بين كل جرعة وأخرى",
+          "ضع المرهم أولاً قبل قطرات المحلول"
         ],
         correctIndex: 1,
         explanation: "Spacing and order affect absorption. Ointments are thicker and can block drop absorption if applied first.",
@@ -7167,15 +7167,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient uses a decongestant nasal spray for two weeks. The nurse should:",
         questionAr: "مريض يستخدم بخاخ أنف مزيلاً للاحتقان أسبوعين. على الممرض أن:",
         options: [
-          "continue it indefinitely",
-          "double the dose",
-          "use it more often",
+          "continue it indefinitely without monitoring",
+          "double the dose if symptoms persist or worsen without seeking medical review",
+          "use it more often than prescribed",
           "explain rebound congestion and advise review"
         ],
         optionsAr: [
-          "الاستمرار بها إلى أجل غير مسمى",
-          "مضاعفة الجرعة",
-          "استخدامها بشكل متكرر",
+          "مواصلة ذلك إلى أجل غير مسمى دون مراقبة",
+          "ضاعف الجرعة إذا استمرت الأعراض أو تفاقمت دون استشارة الطبيب",
+          "استخدامه بمعدل أكبر مما هو موصوف",
           "شرح الاحتقان الارتدادي والنصح بإعادة التقييم"
         ],
         correctIndex: 3,
@@ -7188,15 +7188,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا تُلبس القفازات عند تطبيق ستيرويد موضعي؟",
         options: [
           "To protect the nurse from absorption and to apply a measured amount",
-          "To warm the cream",
-          "To make it spread further",
-          "It is not necessary"
+          "To warm the cream before applying to the skin surface",
+          "To make it spread further across the affected area using long gentle strokes",
+          "It is not necessary for the nurse to wear gloves when using the prescribed moisturizer"
         ],
         optionsAr: [
           "لحماية الممرض من الامتصاص ولتطبيق كمية مقاسة",
-          "لتدفئة الكريم",
-          "لجعل انتشاره أوسع",
-          "غير ضروري"
+          "لتسخين الكريم قبل وضعه على سطح البشرة",
+          "لتوزيعه بشكل أوسع عبر المنطقة المصابة باستخدام حركات طويلة وناعمة",
+          "ليس من الضروري أن ترتدي الممرضة قفازات عند استخدام المرطب الموصوف"
         ],
         correctIndex: 0,
         explanation: "Nurses can absorb potent steroids too. Gloves prevent skin absorption of potent steroids, reducing nurse exposure risk.",
@@ -7227,16 +7227,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A child is prescribed a potent topical steroid for a large area. The nurse should:",
         questionAr: "طفل وُصف له ستيرويد موضعي قوي لمساحة كبيرة. على الممرض أن:",
         options: [
-          "apply liberally and occlude",
-          "use it indefinitely",
+          "apply a thick layer and cover with an airtight dressing for enhanced absorption over the whole affected area",
+          "use it indefinitely without reassessment of skin condition",
           "use the minimum effective amount and monitor for systemic effects",
-          "apply to broken skin"
+          "apply to broken skin to promote rapid healing of the excoriated lesion"
         ],
         optionsAr: [
-          "التطبيق بوفرة مع التغطية",
-          "استخدامها بلا توقف",
+          "ضع طبقة سميكة وقم بتغطيتها بضمادة محكمة الإغلاق لتعزيز الامتصاص في جميع أنحاء المنطقة المصابة",
+          "استخدامه إلى أجل غير مسمى دون إعادة تقييم حالة البشرة",
           "استخدام الحد الأدنى من الكمية الفعالة والمراقبة بحثاً عن تأثيرات جهازية",
-          "التطبيق على جلد متجرح"
+          "يُوضع على الجلد المتشقق لتسريع التئام الآفة المتقرحة"
         ],
         correctIndex: 2,
         explanation: "Children absorb more through thinner skin. Thinner skin in children allows higher systemic absorption, increasing side effect risks.",
@@ -7268,15 +7268,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي ممارسة تمنع العدوى المتناقلة في مستحضرات العين أفضل منع؟",
         options: [
           "One bottle per patient, no contact with the eye, discard at the end of treatment",
-          "Sharing a bottle between patients",
-          "Touching the dropper to the eye",
-          "Keeping opened bottles for months"
+          "Using one bottle for multiple patients in the clinic setting without wiping the tip between each administration and without hand hygiene",
+          "Allowing the dropper tip to touch the eyelid or surrounding skin during instillation in the home setting and without aseptic technique procedure",
+          "Storing the opened bottle in the refrigerator for several months after the treatment course has finished and beyond the expiry date"
         ],
         optionsAr: [
           "زجاجة واحدة لكل مريض، بدون ملامسة العين، والتخلص منها نهاية العلاج",
-          "مشاركة الزجاجة بين المرضى",
-          "ملامسة القطارة للعين",
-          "الاحتفاظ بالزجاجات المفتوحة لأشهر"
+          "استخدام زجاجة واحدة لعدة مرضى في العيادة دون مسح طرف الزجاجة بين كل جرعة وأخرى ودون مراعاة نظافة اليدين",
+          "السماح لرأس القطارة بلمس الجفن أو الجلد المحيط به أثناء تقطير القطرات في المنزل ودون اتباع إجراءات التعقيم",
+          "تخزين الزجاجة المفتوحة في الثلاجة لعدة أشهر بعد انتهاء دورة العلاج وحتى بعد تاريخ انتهاء الصلاحية"
         ],
         correctIndex: 0,
         explanation: "Single patient use prevents transmission. Discarding bottles after treatment prevents bacterial growth and patient-to-patient transfer.",
@@ -7378,16 +7378,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient develops hives and wheeze during an infusion. The nurse should:",
         questionAr: "مريض يظهر أرتكاريا وأزيزاً أثناء التسريب. على الممرض أن:",
         options: [
-          "slow the infusion and observe",
-          "give an oral antihistamine and continue",
+          "pause the infusion rate and observe the skin site for any change in colour or severity",
+          "administer an oral antihistamine and maintain the current intravenous flow rate",
           "stop the infusion, call for help, assess ABC and give adrenaline as prescribed",
-          "document and wait"
+          "document the event in the progress notes and wait for the on-call medical officer to review the patient"
         ],
         optionsAr: [
-          "إبطاء التسريب والملاحظة",
-          "إعطاء مضاد هيستامين فموي والاستمرار",
+          "أوقف معدل التسريب مؤقتًا وراقب منطقة الحقن على الجلد لملاحظة أي تغير في اللون أو شدة الأعراض",
+          "إعطاء مضاد للهستامين عن طريق الفم والحفاظ على معدل التدفق الوريدي الحالي",
           "إيقاف التسريب، طلب المساعدة، تقييم ABC وإعطاء الأدرينالين كما هو موصوف",
-          "التوثيق والانتظار"
+          "توثيق الواقعة في ملاحظات سير الحالة وانتظار قيام الطبيب المناوب بفحص المريض"
         ],
         correctIndex: 2,
         explanation: "This is anaphylaxis until proven otherwise. Adrenaline treats anaphylaxis by constricting vessels and relaxing airways.",
@@ -7419,15 +7419,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض حدث له تفاعل خفيف مع دواء. قبل أي تعرض جديد يحتاج الممرض:",
         options: [
           "a documented plan and clear allergy records",
-          "nothing further",
-          "a larger dose",
-          "to give it faster"
+          "nothing further prior to re-exposure",
+          "a larger dose to overcome the previous mild reaction",
+          "to give it faster to complete the course before discharge"
         ],
         optionsAr: [
           "خطة موثقة وسجلات حساسية واضحة",
-          "لا شيء إضافي",
-          "جرعة أكبر",
-          "إعطاؤه بشكل أسرع"
+          "لا شيء آخر قبل إعادة التعرض",
+          "جرعة أكبر للتغلب على رد الفعل الخفيف الذي حدث سابقًا",
+          "لتمكينه من إكمال الدورة بشكل أسرع قبل الخروج من المستشفى"
         ],
         correctIndex: 0,
         explanation: "Documentation prevents an accidental repeat. Clear allergy records guide prescribers to avoid re-exposure risks.",
@@ -7458,16 +7458,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Emergency equipment should be:",
         questionAr: "أدوات الطوارئ يجب أن تكون:",
         options: [
-          "locked away",
-          "in the pharmacy only",
+          "locked away in the medication room",
+          "in the pharmacy only on the day shift",
           "checked regularly and immediately accessible",
-          "checked once a year"
+          "checked once a year on the rehabilitation ward"
         ],
         optionsAr: [
-          "إغلاقها بالمفتاح",
-          "في الصيدلية فقط",
+          "محبوس في غرفة الأدوية",
+          "في الصيدلية خلال نوبة العمل النهارية فقط",
           "فحصها بانتظام والوصول إليها فوراً",
-          "فحصها مرة سنوياً"
+          "يتم فحصه مرة واحدة سنويًّا في جناح إعادة التأهيل"
         ],
         correctIndex: 2,
         explanation: "Access and readiness decide outcomes. Regular checks ensure equipment functions when urgently needed.",
@@ -7478,15 +7478,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient becomes hypotensive with facial swelling minutes into an infusion. Which order of actions is correct?",
         questionAr: "مريض يصبح منخفض الضغط مع تورم وجه بعد دقائق من التسريب. أي ترتيب للإجراءات صحيح؟",
         options: [
-          "Give steroid, then stop infusion",
-          "Document, then assess",
-          "Slow the rate, then reassess in an hour",
+          "administer corticosteroid medication immediately, then discontinue the infusion",
+          "chart the vital sign changes and allergic reaction documentation first before stopping the infusion",
+          "reduce the infusion speed gradually, then observe the patient independently in one hour",
           "Stop infusion, call help, assess airway, give adrenaline as prescribed"
         ],
         optionsAr: [
-          "إعطاء الستيرويد ثم إيقاف التسريب",
-          "التوثيق ثم التقييم",
-          "إبطاء المعدل ثم إعادة التقييم بعد ساعة",
+          "قم بإعطاء دواء الكورتيكوستيرويد على الفور، ثم أوقف التسريب",
+          "قم بتسجيل التغيرات في العلامات الحيوية وتوثيق رد الفعل التحسسي أولاً قبل إيقاف التسريب",
+          "قم بتخفيض سرعة التسريب تدريجيًّا، ثم راقب المريض بمفردك لمدة ساعة واحدة",
           "إيقاف التسريب، طلب المساعدة، تقييم المجرى الهوائي، إعطاء الأدرينالين كما هو موصوف"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يُبقى الخط مفتوحاً بمحلول ملحي أثناء التفاعل؟",
         options: [
           "So emergency drugs can be given without new access",
-          "To dilute the drug further",
-          "To keep the cannula warm",
-          "It is not necessary"
+          "To further dilute the drug concentration in the administration set",
+          "To maintain the cannula at body temperature during the procedure",
+          "It is not necessary if the patient is not experiencing symptoms"
         ],
         optionsAr: [
           "لكي تُعطى أدوية الطوارئ بدون مدخل جديد",
-          "لتخفيف الدواء أكثر",
-          "لإبقاء القنية دافئة",
-          "غير ضروري"
+          "لزيادة تخفيف تركيز الدواء في مجموعة الإعطاء",
+          "للحفاظ على درجة حرارة القنية عند درجة حرارة الجسم أثناء الإجراء",
+          "ليس ذلك ضروريًا إذا لم تكن لدى المريض أي أعراض"
         ],
         correctIndex: 0,
         explanation: "Access is critical when the patient deteriorates. Saline keeps the IV line patent for rapid emergency drug administration.",
@@ -7518,16 +7518,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which record entry best protects the patient after a reaction?",
         questionAr: "أي إدخال في السجل يحمي المريض بعد التفاعل أفضل حماية؟",
         options: [
-          "A brief note that a reaction occurred",
+          "A brief note that a reaction occurred during the shift",
           "The drug, the reaction, the time, the treatment and an allergy alert",
-          "Only a verbal handover",
-          "No entry to avoid blame"
+          "Only a verbal handover to the oncoming nurse during change-of-shift report",
+          "No entry to avoid triggering any liability concerns or documentation requirements"
         ],
         optionsAr: [
-          "ملاحظة موجزة بحدوث تفاعل",
+          "ملاحظة موجزة تفيد بحدوث رد فعل خلال فترة العمل",
           "الدواء، التفاعل، الوقت، العلاج وتنبيه الحساسية",
-          "تسليم شفهي فقط",
-          "عدم الإدخال لتجنب اللوم"
+          "اكتفاء بتسليم شفهي للممرضة التي ستحل محلها خلال تقرير تغيير النوبة",
+          "لا يُسمح بالدخول لتجنب إثارة أي مخاوف تتعلق بالمسؤولية أو متطلبات التوثيق"
         ],
         correctIndex: 1,
         explanation: "A complete entry prevents re-exposure. Detailed records include drug, reaction, time, and treatment for future safety.",
@@ -7629,15 +7629,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient develops diarrhoea after starting an antibiotic. The nurse should:",
         questionAr: "مريض يظهر إسهالاً بعد بدء مضاد حيوي. على الممرض أن:",
         options: [
-          "ignore it",
-          "give an antidiarrhoeal and continue",
-          "double the dose",
+          "ignore it and stop the medication without assessment",
+          "give an antidiarrhoeal and continue the antibiotic as prescribed",
+          "double the dose and monitor for symptom improvement",
           "assess severity, consider the drug and report the reaction"
         ],
         optionsAr: [
-          "تجاهله",
-          "إعطاء مضاد إسهال والاستمرار",
-          "مضاعفة الجرعة",
+          "تجاهل الأمر وتوقف عن تناول الدواء دون إجراء تقييم",
+          "أعطِ دواءً مضادًا للإسهال واستمر في إعطاء المضاد الحيوي وفقًا للوصفة الطبية",
+          "مضاعفة الجرعة ومراقبة تحسن الأعراض",
           "تقييم الشدة، النظر في الدواء والإبلاغ عن التفاعل"
         ],
         correctIndex: 3,
@@ -7650,15 +7650,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على حاجب بيتا نبضه ٤٨. على الممرض أن:",
         options: [
           "assess symptoms, withhold the dose and escalate",
-          "give the dose as ordered",
-          "give a double dose",
-          "ignore it"
+          "administer the ordered medication despite the low pulse reading",
+          "double the prescribed dosage of the beta blocker regardless of the vital sign",
+          "ignore it during the morning medication round on the surgical unit"
         ],
         optionsAr: [
           "تقييم الأعراض، حجب الجرعة والتصعيد",
-          "إعطاء الجرعة كالمعتاد",
-          "إعطاء جرعة مضاعفة",
-          "تجاهله"
+          "تناول الدواء الموصوف رغم انخفاض معدل النبض",
+          "مضاعفة الجرعة الموصوفة من مثبطات بيتا بغض النظر عن المؤشرات الحيوية",
+          "تجاهل الأمر أثناء جولة توزيع الأدوية الصباحية في قسم الجراحة"
         ],
         correctIndex: 0,
         explanation: "Bradycardia is a dose-related adverse effect. Beta blockers directly suppress sinoatrial node pacemaker activity.",
@@ -7689,16 +7689,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A new confusion appears in an older patient after a sedative. The nurse should:",
         questionAr: "تشوش جديد في مسن بعد مهدئ. على الممرض أن:",
         options: [
-          "assume dementia",
-          "give another sedative",
+          "assume dementia is the underlying cause of the new confusion",
+          "give another sedative to manage the patient's agitation",
           "consider the drug as the cause and report it",
-          "ignore it"
+          "ignore the symptom if the patient is otherwise stable"
         ],
         optionsAr: [
-          "افتراض الخرف",
-          "إعطاء مهدئ آخر",
+          "نفترض أن الخرف هو السبب الكامن وراء حالة الارتباك الجديدة",
+          "إعطاء مهدئ آخر للسيطرة على حالة الهياج التي يعاني منها المريض",
           "اعتبار الدواء سبباً والإبلاغ عنه",
-          "تجاهله"
+          "تجاهل الأعراض إذا كان المريض مستقرًا من الناحية الأخرى"
         ],
         correctIndex: 2,
         explanation: "New confusion after a new drug is a red flag. Sedatives potentiate GABAergic inhibition in the central nervous system.",
@@ -7709,15 +7709,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why review the whole medicine list after a reaction?",
         questionAr: "لماذا تُراجع قائمة الأدوية كلها بعد تفاعل؟",
         options: [
-          "To reduce paperwork",
-          "To find cheaper drugs",
-          "To change the route",
+          "To reduce documentation burden in the nursing home",
+          "To find cheaper drugs than the current ones",
+          "To change the administration route from oral to subcutaneous",
           "The cause may be an interaction rather than one drug"
         ],
         optionsAr: [
-          "لتقليل الأعمال الورقية",
-          "لإيجاد أدوية أرخص",
-          "لتغيير طريق الإعطاء",
+          "لتخفيف عبء الأعمال الورقية في دار رعاية المسنين",
+          "للعثور على أدوية أرخص من الأدوية المتوفرة حالياً",
+          "لتغيير طريقة الإعطاء من الفم إلى تحت الجلد",
           "قد يكون السبب تداخلًا دوائيًا وليس دواءً واحدًا"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه طفح وحمى وتورم وجه بعد دواء جديد. على الممرض أن:",
         options: [
           "stop the drug, assess urgently and escalate as a possible severe reaction",
-          "continue and observe",
-          "give the next dose",
-          "apply a cream only"
+          "continue and observe the patient in the general ward bay area with minimal disturbance",
+          "give the next scheduled dose immediately after the routine vitals check is documented",
+          "apply a topical emollient cream only to the affected skin areas and monitor for healing"
         ],
         optionsAr: [
           "إيقاف الدواء، التقييم العاجل والتصعيد كتفاعل خطير محتمل",
-          "الاستمرار والملاحظة",
-          "إعطاء الجرعة التالية",
-          "تطبيق كريم فقط"
+          "مواصلة مراقبة المريض في منطقة الأجنحة العامة دون إزعاجه قدر الإمكان",
+          "قم بإعطاء الجرعة المقررة التالية فور توثيق فحص العلامات الحيوية الروتيني",
+          "استخدم كريمًا مرطبًا موضعيًّا على المناطق المصابة من الجلد فقط، وراقب عملية الشفاء"
         ],
         correctIndex: 0,
         explanation: "This pattern can signal a severe systemic reaction. Drug-induced rash with eosinophilia and systemic symptoms (DRESS) is suspected.",
@@ -7749,16 +7749,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which reporting practice best protects future patients?",
         questionAr: "أي ممارسة إبلاغ تحمي المرضى المستقبليين أفضل حماية؟",
         options: [
-          "Reporting only when certain",
+          "Reporting only when the nurse feels certain the reaction is drug-related",
           "Reporting serious and unexpected reactions with full detail",
-          "Reporting only deaths",
-          "Not reporting to avoid blame"
+          "Reporting only when the outcome is a confirmed fatality",
+          "Not reporting to avoid being blamed by colleagues or supervisors"
         ],
         optionsAr: [
-          "الإبلاغ عند التأكد فقط",
+          "لا يتم الإبلاغ إلا عندما تكون الممرضة متأكدة من أن رد الفعل مرتبط بالدواء",
           "الإبلاغ عن التفاعلات الخطيرة وغير المتوقع بتفاصيل كاملة",
-          "الإبلاغ عن حالات الوفاة فقط",
-          "عدم الإبلاغ لتجنب اللوم"
+          "لا يتم الإبلاغ إلا عندما تكون النتيجة وفاة مؤكدة",
+          "عدم الإبلاغ لتجنب التعرض للوم من الزملاء أو المشرفين"
         ],
         correctIndex: 1,
         explanation: "Detail and volume build the safety signal. Under-reporting delays identification of rare but serious adverse events.",
@@ -7769,16 +7769,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A reaction is documented but not placed in the alert field. What is the risk?",
         questionAr: "التفاعل موثق لكنه لم يوضع في حقل التنبيه. ما الخطر؟",
         options: [
-          "The record becomes longer",
-          "The drug becomes cheaper",
+          "The record becomes longer in the medical chart documentation",
+          "The drug becomes cheaper to administer repeatedly",
           "The next clinician may re-expose the patient",
-          "There is no risk"
+          "There is no risk because it was already documented elsewhere"
         ],
         optionsAr: [
-          "يصبح السجل أطول",
-          "يصبح الدواء أرخص",
+          "يتم إضافة المزيد من المعلومات إلى الوثائق الواردة في الملف الطبي",
+          "يصبح تكلفة إعطاء الدواء بشكل متكرر أقل",
           "قد يعرض الطبيب التالي المريض للدواء مجدداً",
-          "لا يوجد خطر"
+          "لا يوجد أي خطر لأن الأمر قد تم توثيقه بالفعل في مكان آخر"
         ],
         correctIndex: 2,
         explanation: "Alerts are what the next prescriber actually sees. Alert fields trigger automated contraindication checks in prescribing systems.",
@@ -7820,16 +7820,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Recording nausea as a penicillin allergy:",
         questionAr: "تسجيل الغثيان كحساسية للبنسلين:",
         options: [
-          "has no consequence",
+          "has no clinical consequence for prescribing",
           "removes useful drugs from the patient’s options",
-          "improves safety",
-          "is required by law"
+          "improves the patient’s therapeutic safety profile",
+          "is a mandatory legal requirement for all allergies"
         ],
         optionsAr: [
-          "بلا عواقب",
+          "لا تترتب عليه أي آثار سريرية فيما يتعلق بوصف الأدوية",
           "يزيل أدوية مفيدة من خيارات المريض",
-          "يحسن الأمان",
-          "مطلوب قانوناً"
+          "يحسّن مستوى السلامة العلاجية للمريض",
+          "وهو شرط قانوني إلزامي بالنسبة لجميع حالات الحساسية"
         ],
         correctIndex: 1,
         explanation: "Wrong labels narrow future treatment. Nausea mislabelled as allergy excludes penicillin derivatives unnecessarily.",
@@ -7881,15 +7881,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض يقول إنه يتحسس من مضاد حيوي لكنه يصف قيئاً. على الممرض أن:",
         options: [
           "record it as intolerance and clarify with the prescriber",
-          "record it as a severe allergy",
-          "ignore it",
-          "give the drug without noting it"
+          "record it as a severe IgE-mediated allergy in the medical record",
+          "ignore the symptoms and proceed with the prescribed antibiotic",
+          "administer the drug without documenting the reaction"
         ],
         optionsAr: [
           "تسجيله كعدم تحمل والتوضيح مع الطبيب الوامص",
-          "تسجيله كحساسية خطيرة",
-          "تجاهله",
-          "إعطاء الدواء بدون ملاحظة"
+          "تسجيلها في السجل الطبي على أنها حساسية شديدة بوساطة IgE",
+          "تجاهل الأعراض واستمر في تناول المضاد الحيوي الموصوف",
+          "إعطاء الدواء دون توثيق رد الفعل"
         ],
         correctIndex: 0,
         explanation: "Accurate labelling keeps options open. Vomiting alone is usually intolerance rather than immune allergy, and labelling it allergy removes a useful antibiotic class.",
@@ -7900,16 +7900,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why ask what happened rather than only the drug name?",
         questionAr: "لماذا يُسأل عما حدث لا عن اسم الدواء فقط؟",
         options: [
-          "It is faster",
+          "It is faster to document when only a drug name is provided",
           "Severity and timing change the risk assessment",
-          "It avoids paperwork",
-          "It changes the dose"
+          "It avoids paperwork by omitting the events surrounding the medication error",
+          "Evaluating the patient's response to change the prescribed dose"
         ],
         optionsAr: [
-          "أسرع",
+          "يكون التوثيق أسرع عندما يتم تقديم اسم الدواء فقط",
           "الشدة والتوقيت يغيران تقييم الخطر",
-          "يتجنب الأعمال الورقية",
-          "يغير الجرعة"
+          "وهو يتجنب الإجراءات الورقية من خلال إغفال الأحداث المحيطة بخطأ الدواء",
+          "تقييم استجابة المريض لتغيير الجرعة الموصوفة"
         ],
         correctIndex: 1,
         explanation: "The reaction history guides safe choices. Swelling within an hour suggests immune allergy, whereas nausea alone suggests intolerance, and the two carry very different risks.",
@@ -7961,15 +7961,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "إدخال حساسية غامض يقول فقط إن طفحاً حدث. على الممرض أن:",
         options: [
           "clarify the details and document them accurately",
-          "delete the entry",
-          "ignore it",
-          "assume it was mild"
+          "delete the entry from the medical record immediately",
+          "ignore the vague description and continue care",
+          "assume it was mild and require no follow-up"
         ],
         optionsAr: [
           "توضيح التفاصيل وتوثيقها بدقة",
-          "حذف الإدخال",
-          "تجاهله",
-          "افتراض أنه كان خفيفاً"
+          "حذف هذا البند من السجل الطبي على الفور",
+          "تجاهل الوصف الغامض واستمر في الرعاية",
+          "نفترض أن الحالة كانت خفيفة ولا تتطلب أي متابعة"
         ],
         correctIndex: 0,
         explanation: "Precise detail makes the record useful. Vague entries may omit critical details like severity or timing.",
@@ -7980,16 +7980,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An unconscious patient needs a drug but the allergy status is unknown. The nurse should:",
         questionAr: "مريض فاقد الوعي يحتاج دواءً وحالة الحساسية مجهولة. على الممرض أن:",
         options: [
-          "withhold all drugs",
+          "withhold all scheduled medications immediately and notify the charge nurse",
           "give the needed drug as prescribed and document the unknown status",
-          "wait for the family",
-          "give a homeopathic dose"
+          "wait for family arrival before any intervention or assessment on the unit",
+          "give a homeopathic micro-dose instead of the prescribed medication"
         ],
         optionsAr: [
-          "حجب كل الأدوية",
+          "أوقف فوراً إعطاء جميع الأدوية المقررة وأبلغ الممرضة المسؤولة",
           "إعطاء الدواء اللازم كما وُصف وتوثيق الحالة المجهولة",
-          "انتظار العائلة",
-          "إعطاء جرعة معالجة مثلية"
+          "الانتظار حتى وصول الأسرة قبل القيام بأي تدخل أو تقييم في الوحدة",
+          "إعطاء جرعة ميكروية من العلاج المثلي بدلاً من الدواء الموصوف"
         ],
         correctIndex: 1,
         explanation: "Delay can be more dangerous than the unknown risk. Withholding risks untreated conditions worsening without benefit.",
@@ -8000,16 +8000,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which teaching best protects a patient with a true allergy?",
         questionAr: "أي تعليم يحمي مريضاً بحساسية حقيقية أفضل حماية؟",
         options: [
-          "Only tell the hospital once",
-          "Keep it private",
+          "Only tell the hospital team on admission and not at any other appointments",
+          "Keep it private between the patient and their primary care doctor only",
           "Declare it at every prescription, pharmacy and dental visit",
-          "Rely on the record alone"
+          "Rely on the record alone and not inform any new prescribing clinicians"
         ],
         optionsAr: [
-          "إخبار المستشفى مرة واحدة فقط",
-          "إبقاؤها سرية",
+          "لا تُخبر فريق المستشفى إلا عند دخولك المستشفى، وليس في أي مواعيد أخرى",
+          "يجب أن يظل الأمر سريًّا بين المريض وطبيبه المعالج فقط",
           "الإعلان عنها في كل وصفة، صيدلية وزيارة أسنان",
-          "الاعتماد على السجل وحده"
+          "اعتمد على السجل فقط ولا تقم بإبلاغ أي أطباء جدد يصفون الأدوية"
         ],
         correctIndex: 2,
         explanation: "The patient is the one constant across settings. Records do not always follow the patient between services, so declaring the allergy at each contact catches gaps in the record.",
@@ -8020,15 +8020,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient developed swelling within an hour of a first dose. How should this be recorded?",
         questionAr: "مريض أصيب بتورم خلال ساعة من الجرعة الأولى. كيف يُسجل ذلك؟",
         options: [
-          "As an intolerance",
-          "As a side effect",
-          "It need not be recorded",
+          "As an intolerance to the medication class with gradual onset",
+          "As a treatment-related side effect with graded severity and clinical observation",
+          "It need not be recorded in the chart or incident report for this occurrence",
           "As an allergy with the drug, the timing and the reaction described"
         ],
         optionsAr: [
-          "كعدم تحمل",
-          "كعرض جانبي",
-          "لا داعي لتسجيله",
+          "كحالة من عدم تحمل فئة الأدوية التي تظهر أعراضها تدريجيًّا",
+          "كأثر جانبي مرتبط بالعلاج يتفاوت في شدته ويخضع للمراقبة السريرية",
+          "ليس من الضروري تسجيل هذا الحدث في المخطط أو في تقرير الحادث",
           "كحساسية مع الدواء، التوقيت والتفاعل الموصوف"
         ],
         correctIndex: 3,
@@ -8051,16 +8051,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Controlled drugs are those with a potential for:",
         questionAr: "الأدوية الخاضعة للرقابة هي التي لها احتمال:",
         options: [
-          "allergy",
+          "allergy to a previously prescribed medication",
           "dependence, misuse or diversion",
-          "kidney injury only",
-          "photosensitivity"
+          "kidney injury only after a single dose",
+          "photosensitivity reaction to topical antifungal cream"
         ],
         optionsAr: [
-          "حساسية",
+          "حساسية تجاه دواء تم وصفه سابقًا",
           "الاعتمادية أو سوء الاستخدام أو التحويل",
-          "إصابة الكلى فقط",
-          "حساسية للضوء"
+          "إصابة في الكلى بعد تناول جرعة واحدة فقط",
+          "تفاعل حساسية ضوئية تجاه كريم مضاد للفطريات يُستخدم موضعياً"
         ],
         correctIndex: 1,
         explanation: "Legal control follows misuse potential. Misuse potential triggers legal restrictions on access and storage.",
@@ -8151,16 +8151,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient in severe pain is prescribed an opioid. The nurse should:",
         questionAr: "مريض بألم شديد وُصف له أفيوني. على الممرض أن:",
         options: [
-          "give the smallest possible dose",
-          "withhold it to avoid addiction",
+          "give the smallest possible dose and stop immediately",
+          "withhold it to avoid addiction in all patients regardless of pain severity",
           "give adequate analgesia and monitor for effect and side effects",
-          "give a placebo"
+          "give a placebo instead of the ordered dose to assess pain tolerance first"
         ],
         optionsAr: [
-          "إعطاء أصغر جرعة ممكنة",
-          "حجبه لتجنب الإدمان",
+          "اعطِ أقل جرعة ممكنة وأوقف العلاج فورًا",
+          "الامتناع عن وصفه لتجنب الإدمان لدى جميع المرضى بغض النظر عن شدة الألم",
           "إعطاء مسكن ملائم ومراقبة التأثير والآثار الجانبية",
-          "إعطاء دواء وهمي"
+          "إعطاء دواء وهمي بدلاً من الجرعة الموصوفة لتقييم تحمل الألم أولاً"
         ],
         correctIndex: 2,
         explanation: "Undertreated pain is harm, and monitoring manages risk. Adequate dosing balances analgesia with respiratory monitoring needs.",
@@ -8171,15 +8171,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why must administration be recorded immediately?",
         questionAr: "لماذا يُسجل الإعطاء فوراً؟",
         options: [
-          "To save time later",
-          "Because the patient asks",
-          "It is optional",
+          "To save time later in the shift by recording it all at once",
+          "Because the patient asks politely for it to be done",
+          "It is optional if busy and can be delayed until the end of the shift",
           "So the register and the record stay accurate"
         ],
         optionsAr: [
-          "لتوفير الوقت لاحقاً",
-          "لأن المريض يطلب ذلك",
-          "إنه اختيار",
+          "لتوفير الوقت لاحقًا خلال نوبة العمل عن طريق تسجيل كل شيء دفعة واحدة",
+          "لأن المريض يطلب ذلك بأدب",
+          "وهذا الأمر اختياري في حالة الانشغال، ويمكن تأجيله حتى نهاية الوردية",
           "لكي يبقى السجل والتوثيق دقيقين"
         ],
         correctIndex: 3,
@@ -8231,16 +8231,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A count does not match and the outgoing nurse is in a hurry. The nurse should:",
         questionAr: "الجرد لا يطابق والممرضة المنصرفة مستعجلة. على الممرض أن:",
         options: [
-          "sign to avoid delay",
-          "sign later",
+          "sign the register to avoid delaying the outgoing nurse",
+          "sign to avoid delay without completing the count",
           "complete the count and report the discrepancy before signing",
-          "adjust the register"
+          "sign later after adjusting the register manually"
         ],
         optionsAr: [
-          "التوقيع لتجنب التأخير",
-          "التوقيع لاحقاً",
+          "يرجى التوقيع في السجل لتجنب تأخير مغادرة الممرضة",
+          "قم بالتوقيع لتجنب التأخير دون إتمام عملية الفرز",
           "إكمال الجرَد والإبلاغ عن التباين قبل التوقيع",
-          "تعديل السجل"
+          "التوقيع لاحقًا بعد تعديل السجل يدويًّا"
         ],
         correctIndex: 2,
         explanation: "Signing an inaccurate count hides a real problem. Completing the count accurately prevents medication errors and ensures patient safety.",
@@ -8323,14 +8323,14 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي مما يلي حادثة كادحة؟",
         options: [
           "An error that harmed the patient",
-          "A missed dose",
-          "A wrong route given",
+          "A missed scheduled dose that was not documented in the medication record",
+          "A wrong route administration that was given to the patient",
           "An error caught before it reached the patient"
         ],
         optionsAr: [
-          "خطأ أضر بالمريض",
-          "جرعة فائتة",
-          "مسار إعطاء خاطئ",
+          "خطأ تسبب في إلحاق الضرر بالمريض",
+          "جرعة مجدولة فاتت ولم يتم توثيقها في سجل الأدوية",
+          "إعطاء الدواء للمريض بطريقة خاطئة",
           "خطأ تم اكتشافه قبل أن يصل إلى المريض"
         ],
         correctIndex: 3,
@@ -8362,16 +8362,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Interruptions during drug preparation mainly cause:",
         questionAr: "المقاطعات أثناء تحضير الدواء تسبب أساساً:",
         options: [
-          "allergic reactions",
+          "allergic responses to the medication",
           "slip errors such as wrong selection",
-          "expired stock",
-          "drug interactions"
+          "expired medication stock in the pharmacy",
+          "drug interaction alert triggers"
         ],
         optionsAr: [
-          "ردود فعل تحسسية",
+          "ردود الفعل التحسسية تجاه الدواء",
           "أخطاء الزلة مثل الاختيار الخاطئ",
-          "مخزون منتهي الصلاحية",
-          "تفاعلات دوائية"
+          "مخزون الأدوية منتهية الصلاحية في الصيدلية",
+          "عوامل تنبيه التفاعلات الدوائية"
         ],
         correctIndex: 1,
         explanation: "Distraction breaks the check sequence. Interruptions during preparation increase the risk of selecting the wrong medication or dose.",
@@ -8402,15 +8402,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Where does an incident report belong?",
         questionAr: "أين ينتمي تقرير الحادث؟",
         options: [
-          "In the clinical notes only",
-          "In the patient’s discharge letter",
-          "In the drug chart",
+          "Document solely in clinical notes only, and never substitute alone",
+          "In the patient’s discharge letter only, and never substitute alone",
+          "Report exclusively in the drug chart only, and never substitute alone",
           "In the incident reporting system, not in place of clinical notes"
         ],
         optionsAr: [
-          "في الملاحظات السريرية فقط",
-          "في رسالة خروج المريض",
-          "في مخطط الدواء",
+          "يُوثَّق في الملاحظات السريرية حصريًّا، ولا يُستخدم أبدًا كبديل وحده",
+          "في خطاب خروج المريض فقط، ولا تستخدم كلمة «وحده» كبديل أبدًا",
+          "يُذكر ذلك حصريًّا في جدول الأدوية فقط، ولا يُستبدل أبدًا بمفرده",
           "في نظام الإبلاغ عن الحوادث، وليس كبديل للملاحظات السريرية"
         ],
         correctIndex: 3,
@@ -8423,15 +8423,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أُغفلت جرعة مضاد حيوي. على الممرض أن:",
         options: [
           "assess, inform the prescriber, document and report",
-          "give two doses next time",
-          "ignore it",
-          "change the record"
+          "administer a double dose at the next scheduled interval",
+          "ignore it since the drug will not be needed anymore for this patient",
+          "alter the medication record without notification"
         ],
         optionsAr: [
           "التقييم، وإبلاغ الطبيب الوصف، والتوثيق، والإبلاغ",
-          "إعطاء جرعتين في المرة القادمة",
-          "تجاهله",
-          "تغيير السجل"
+          "إعطاء جرعة مضاعفة في الموعد المقرر التالي",
+          "تجاهل الأمر، لأن هذا المريض لن يحتاج إلى هذا الدواء بعد الآن",
+          "تعديل سجل الأدوية دون إخطار"
         ],
         correctIndex: 0,
         explanation: "Omissions have real clinical consequences. Informing the prescriber allows for timely adjustment of the treatment plan.",
@@ -8482,15 +8482,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient received an overdose and is stable. Regarding disclosure, the nurse should:",
         questionAr: "مريض تلقى جرعة زائدة وهو مستقر. بشأن الإفصاح على الممرض أن:",
         options: [
-          "avoid mentioning it",
-          "say it was a different drug",
-          "wait until discharge",
+          "avoid mentioning the incident to prevent unnecessary distress to the patient",
+          "state that it was a different medication than the one actually administered",
+          "delay disclosure until the patient leaves hospital",
           "support honest disclosure to the patient with the team"
         ],
         optionsAr: [
-          "تجنب ذكره",
-          "القول إنه كان دواءً مختلفاً",
-          "الانتظار حتى الخروج",
+          "تجنب ذكر الحادثة لتجنب إثارة قلق لا داعي له لدى المريض",
+          "يذكرون أنه كان دواءً مختلفًا عن الدواء الذي تم إعطاؤه فعليًّا",
+          "تأجيل الإفصاح حتى مغادرة المريض المستشفى",
           "دعم الإفصاح الصادق للمريض مع الفريق"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي ثقافة تقلل أخطاء الأدوية أكثر؟",
         options: [
           "Non-punitive reporting with system fixes and near miss review",
-          "Punishing every error",
-          "Removing double checks",
-          "Relying on individual vigilance"
+          "Punishing every error individually without system review during day shift rounds",
+          "Removing double checks to save time on the evening medication round in a busy ward",
+          "Relying on individual vigilance without team communication during handover"
         ],
         optionsAr: [
           "الإبلاغ غير العقابي مع إصلاحات النظام ومراجعة الحوادث الكادحة",
-          "معاقبة كل خطأ",
-          "إزالة عمليات التحقق المزدوج",
-          "الاعتماد على اليقظة الفردية"
+          "معاقبة كل خطأ على حدة دون إجراء مراجعة نظامية خلال جولات المراقبة في نوبة النهار",
+          "إلغاء عمليات الفحص المزدوجة لتوفير الوقت خلال جولة توزيع الأدوية المسائية في جناح مزدحم",
+          "الاعتماد على اليقظة الفردية دون التواصل الجماعي أثناء تسليم المهام"
         ],
         correctIndex: 0,
         explanation: "Systems plus honesty outperform blame. Near miss review identifies system flaws before they cause harm.",
@@ -8522,16 +8522,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A wrong-route error occurred. Which change best prevents recurrence?",
         questionAr: "حدث خطأ مسار خاطئ. أي تغيير يمنع التكرار أفضل منع؟",
         options: [
-          "A memo to staff",
+          "A printed staff bulletin displayed on the unit notice board outlining the new policy",
           "Separate storage and distinct labelling for routes that are easily confused",
-          "A verbal reminder",
-          "Removing the drug from stock entirely"
+          "A verbal reminder given by the charge nurse during the morning shift handover",
+          "Discontinuing the high-alert medication from the automated dispensing cabinet permanently"
         ],
         optionsAr: [
-          "مذكرة للموظفين",
+          "نشرة مطبوعة للطاقم الطبي معروضة على لوحة الإعلانات بالوحدة توضح السياسة الجديدة",
           "التخزين المنفصل والتسميات المميزة للمسارات التي يسهل الخلط بينها",
-          "تذكير شفوي",
-          "إزالة الدواء من المخزون بالكامل"
+          "تذكير شفهي قدمته رئيسة الممرضات أثناء تسليم نوبة العمل الصباحية",
+          "إيقاف صرف الدواء المخصص لحالات الطوارئ بشكل دائم من خزانة التوزيع الآلية"
         ],
         correctIndex: 1,
         explanation: "Physical separation targets the actual failure. Distinct labelling prevents confusion between similar-looking routes.",
@@ -8553,15 +8553,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Teach back means asking the patient to:",
         questionAr: "إعادة الشرح تعني مطالبة المريض بـ:",
         options: [
-          "repeat the drug name",
-          "sign a form",
-          "read the leaflet",
+          "repeat the exact medication name aloud",
+          "sign the informed consent document before surgery",
+          "read the medication guide leaflet aloud",
           "explain in their own words what they will do"
         ],
         optionsAr: [
-          "أن يكرر اسم الدواء",
-          "أن يوقع على استمارة",
-          "أن يقرأ النشرة",
+          "كرر اسم الدواء بالضبط بصوت عالٍ",
+          "التوقيع على وثيقة الموافقة المستنيرة قبل الجراحة",
+          "اقرأ نشرة دليل الدواء بصوت عالٍ",
           "أن يشرح بكلماتهم الخاصة ما سيقومون به"
         ],
         correctIndex: 3,
@@ -8593,16 +8593,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient should finish an antibiotic because:",
         questionAr: "يجب أن يُكمل المريض المضاد الحيوي لأن:",
         options: [
-          "it expires quickly",
+          "the pharmacy script date passes quickly",
           "stopping early risks relapse and resistance",
-          "it tastes better later",
-          "the course is a legal requirement"
+          "the patient prefers oral suspension later",
+          "institutional protocol requires the full course"
         ],
         optionsAr: [
-          "ينتهي صلاحيته بسرعة",
+          "يمر تاريخ الوصفة الصيدلانية بسرعة",
           "التوقف مبكراً يعرض للخطر الانتكاس والمقاومة",
-          "يكون مذاقه أفضل لاحقاً",
-          "الدورة هي متطلب قانوني"
+          "يفضل المريض تناول المعلق الفموي لاحقًا",
+          "يتطلب البروتوكول المؤسسي الالتزام بالدورة التدريبية بالكامل"
         ],
         correctIndex: 1,
         explanation: "Incomplete courses fail and breed resistance. Stopping early allows surviving bacteria to develop resistance mechanisms.",
@@ -8613,16 +8613,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which tool helps a patient taking many medicines?",
         questionAr: "أي أداة تفيد مريضاً يأخذ أدوية كثيرة؟",
         options: [
-          "A bigger bag",
-          "A second pharmacy",
+          "A bigger bag of liquid nutritional supplement to carry home",
+          "using two separate dispensing pharmacies",
           "A pharmacist prepared blister pack",
-          "No schedule"
+          "leaving the medication schedule completely unplanned"
         ],
         optionsAr: [
-          "حقيبة أكبر",
-          "صيدلية ثانية",
+          "كيس أكبر من المكملات الغذائية السائلة لأخذه إلى المنزل",
+          "من خلال صيدليتين منفصلتين لتوزيع الأدوية",
           "علبة دواء مقسمة معدة من الصيدلي",
-          "بدون جدول"
+          "ترك جدول تناول الأدوية دون أي تخطيط على الإطلاق"
         ],
         correctIndex: 2,
         explanation: "It organises doses by time. It reduces missed and duplicated doses, though the patient still needs teaching about each medicine.",
@@ -8633,15 +8633,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient admits skipping doses because of side effects. The nurse should:",
         questionAr: "مريض يعترف بتخطي الجرعات بسبب أعراض جانبية. على الممرض أن:",
         options: [
-          "warn them about consequences only",
-          "increase the dose",
-          "record non-compliance as a criticism",
+          "warn them about severe health consequences and complications exclusively",
+          "increase the medication amount without clinical assessment or prescriber involvement",
+          "record the patient's missed doses as a personal failure in their chart",
           "explore the problem without judgement and discuss options with the prescriber"
         ],
         optionsAr: [
-          "تحذيرهم من العواقب فقط",
-          "زيادة الجرعة",
-          "تسجيل عدم الالتزام كنوع من الانتقاد",
+          "تحذيرهم حصريًّا من العواقب الصحية الخطيرة والمضاعفات",
+          "زيادة جرعة الدواء دون إجراء تقييم سريري أو استشارة الطبيب الموصوف",
+          "تسجيل الجرعات التي فاتت المريض في ملفه الطبي باعتبارها إخفاقًا شخصيًا",
           "استكشاف المشكلة بدون إحكام ومناقشة الخيارات مع الوصف الطبي"
         ],
         correctIndex: 3,
@@ -8654,15 +8654,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض لا يستطيع قراءة الملصق. على الممرض أن:",
         options: [
           "use pictures, verbal teaching and a carer if agreed",
-          "give the leaflet anyway",
+          "give the leaflet anyway regardless of the patient's ability to read or understand the text",
           "assume no teaching is possible",
-          "increase the dose"
+          "increase the dose to compensate for the patient's inability to read the label"
         ],
         optionsAr: [
           "استخدام الصور، والتعليم اللفظي، ومقدم رعاية إذا تم الاتفاق",
-          "إعطاء النشرة على أي حال",
-          "افتراض أنه لا يمكن التعليم",
-          "زيادة الجرعة"
+          "قم بتسليم النشرة على أي حال، بغض النظر عن قدرة المريض على قراءة النص أو فهمه",
+          "نفترض أنه لا يمكن إجراء أي تدريس",
+          "زيادة الجرعة لتعويض عدم قدرة المريض على قراءة الملصق"
         ],
         correctIndex: 0,
         explanation: "Teaching adapts to the patient’s ability. Verbal teaching ensures critical information is conveyed despite reading barriers.",
@@ -8673,16 +8673,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why ask a patient to bring all medicines to a review?",
         questionAr: "لماذا يُطلب من المريض إحضار كل الأدوية للمراجعة؟",
         options: [
-          "To check the bag",
+          "To check the bag and expired product labels in the clinical setting",
           "To find duplicates, interactions and expired items",
-          "To reduce pharmacy stock",
-          "To save time"
+          "To minimize the total number of items stocked in the pharmacy dispensary",
+          "To save time and reduce workload on the nursing unit"
         ],
         optionsAr: [
-          "لفحص الحقيبة",
+          "للتحقق من ملصقات الأكياس والمنتجات منتهية الصلاحية في البيئة السريرية",
           "لإيجاد الأدوية المكررة، التداخلات، والعناصر منتهية الصلاحية",
-          "لتقليل مخزون الصيدلية",
-          "لتوفير الوقت"
+          "لتقليل العدد الإجمالي للمنتجات المخزنة في مخزن الصيدلية إلى أدنى حد ممكن",
+          "لتوفير الوقت وتخفيف عبء العمل في وحدة التمريض"
         ],
         correctIndex: 1,
         explanation: "A full list reveals hidden risks. Include over-the-counter, herbal and borrowed medicines in the review.",
@@ -8734,15 +8734,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض يقول إن الأقراص مكلفة جداً. على الممرض أن:",
         options: [
           "discuss affordable alternatives with the prescriber and pharmacist",
-          "tell them to take half a dose",
-          "say cost is not a clinical issue",
-          "stop the drug"
+          "Tell the patient to take half a dose of the prescribed medication to reduce costs",
+          "Inform the patient that medication cost is outside the scope of nursing assessment and management",
+          "Stop the drug entirely and notify the prescriber of the patient's financial concerns"
         ],
         optionsAr: [
           "مناقشة البدائل ميسورة التكلفة مع الواصف والصيدلي",
-          "إخبارهم بأخذ نصف جرعة",
-          "القول إن التكلفة ليست مشكلة سريرية",
-          "إيقاف الدواء"
+          "اطلب من المريض أن يتناول نصف جرعة الدواء الموصوف لتقليل التكاليف",
+          "أبلغ المريض بأن تكلفة الأدوية تقع خارج نطاق التقييم والإدارة التمريضية",
+          "أوقف تناول الدواء تمامًا وأبلغ الطبيب الذي وصفه بالمشاكل المالية التي يواجهها المريض"
         ],
         correctIndex: 0,
         explanation: "Cost is a real adherence barrier with solutions. Affordable alternatives address cost barriers to medication adherence.",
@@ -8753,16 +8753,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which teaching plan is most likely to succeed?",
         questionAr: "أي خطة تعليم أنجح احتمالاً؟",
         options: [
-          "One long session with a leaflet",
+          "conduct a single prolonged teaching session using only a printed handout",
           "Short sessions, plain words, written backup and teach back",
-          "Verbal instructions only",
+          "provide instructions solely through spoken communication without any supplementary materials",
           "Teaching the family without the patient"
         ],
         optionsAr: [
-          "جلسة واحدة طويلة مع نشرة",
+          "إجراء حصة تعليمية واحدة مطولة باستخدام نشرة مطبوعة فقط",
           "جلسات قصيرة، كلمات بسيطة، دعم مكتوب، وإعادة الشرح",
-          "تعليم لفظي فقط",
-          "تعليم العائلة بدون المريض"
+          "تقديم التعليمات عن طريق التواصل الشفهي فقط دون أي مواد تكميلية",
+          "تثقيف الأسرة في غياب المريض"
         ],
         correctIndex: 1,
         explanation: "Repetition and verification improve retention. Written backup provides a reference for forgotten details after sessions.",
@@ -8773,16 +8773,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on warfarin asks about diet. The best teaching is:",
         questionAr: "مريض على الوارفارين يسأل عن الغذاء. أفضل تعليم هو:",
         options: [
-          "avoid all green vegetables",
-          "drink grapefruit daily",
+          "avoid all green vegetables and leafy greens throughout the day",
+          "drink grapefruit juice daily with meals and snacks and between meals as well",
           "keep vitamin K intake consistent and report bleeding signs",
-          "double the dose if a meal is missed"
+          "double the dose if a meal is missed and skip the next one"
         ],
         optionsAr: [
-          "تجنب جميع الخضروات الخضراء",
-          "شرب الجريب فروت يومياً",
+          "تجنب جميع الخضروات الخضراء والخضروات الورقية طوال اليوم",
+          "اشرب عصير الجريب فروت يوميًا مع الوجبات والوجبات الخفيفة، وكذلك بين الوجبات",
           "الحفاظ على تناول فيتامين K بثبات والإبلاغ عن علامات النزيف",
-          "مضاعفة الجرعة إذا تم تفويت وجبة"
+          "ضاعف الجرعة في حالة تخطي وجبة، وتخطَّ الجرعة التالية"
         ],
         correctIndex: 2,
         explanation: "Consistency matters more than avoidance. Consistent vitamin K intake stabilizes warfarin’s anticoagulant effect.",
@@ -8844,16 +8844,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Cytotoxic waste must go into:",
         questionAr: "النفايات السامة للخلايا تُوضع في:",
         options: [
-          "general waste",
-          "a paper bag",
+          "general waste after the shift ends",
+          "a paper bag labeled 'infectious'",
           "the designated cytotoxic container",
-          "the patient’s bin"
+          "the patient’s bedside bin for non-hazardous items"
         ],
         optionsAr: [
-          "النفايات العامة",
-          "كيس ورقي",
+          "النفايات العامة بعد انتهاء الوردية",
+          "كيس ورقي مكتوب عليه «مُعدٍ»",
           "حاوية المواد السامة للخلايا المخصصة",
-          "سلة المريض"
+          "سلة بجانب سرير المريض المخصصة للمواد غير الخطرة"
         ],
         correctIndex: 2,
         explanation: "It is handled as hazardous waste. Never place cytotoxic waste in ordinary clinical waste bags.",
@@ -8864,15 +8864,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Extravasation of a vesicant chemotherapy drug is:",
         questionAr: "تسرب دواء كيميائي حويصلي هو:",
         options: [
-          "a routine finding",
-          "a reason to flush vigorously",
-          "harmless",
+          "a routine finding on routine post-dose checks",
+          "a reason to flush vigorously with normal saline",
+          "harmless and expected after rapid infusion",
           "an emergency needing immediate action"
         ],
         optionsAr: [
-          "نتيجة روتينية",
-          "سبب لتدفق قوي",
-          "غير ضار",
+          "نتيجة روتينية في الفحوصات الروتينية التي تُجرى بعد تناول الجرعة",
+          "سبب يدعو إلى الشطف بقوة بمحلول ملحي عادي",
+          "أمر غير ضار ومتوقع بعد التسريب السريع",
           "حالة طوارئ تتطلب إجراءً فورياً"
         ],
         correctIndex: 3,
@@ -8885,15 +8885,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "ممرض يحضر دواءً خطراً. على الممرض أن:",
         options: [
           "use a closed system device and protective equipment in a designated area",
-          "prepare it at the bedside",
-          "prime the line into the air",
-          "wear only gloves"
+          "prepare it at the nursing station general medication preparation area without specialized hazardous containment",
+          "prime the line directly into the ambient room air in an open environment without containment precautions",
+          "wear only sterile examination gloves without a protective gown or dedicated hazardous drug handling apparel"
         ],
         optionsAr: [
           "استخدام جهاز نظام مغلق ومعدات وقاية في منطقة مخصصة",
-          "تحضيره بجانب السرير",
-          "تفريغ الخط في الهواء",
-          "ارتداء القفازات فقط"
+          "تحضيره في منطقة تحضير الأدوية العامة بمركز التمريض دون وجود وسائل احتواء متخصصة للمواد الخطرة",
+          "توجيه الخط مباشرةً إلى الهواء المحيط بالغرفة في بيئة مفتوحة دون اتخاذ احتياطات الاحتواء",
+          "ارتداء قفازات الفحص المعقمة فقط دون ارتداء رداء واقٍ أو ملابس مخصصة للتعامل مع الأدوية الخطرة"
         ],
         correctIndex: 0,
         explanation: "Containment prevents aerosol and surface contamination. Closed systems prevent drug vapor inhalation during preparation.",
@@ -8904,16 +8904,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A spill of a hazardous drug occurs. The nurse should:",
         questionAr: "حدث انسكاب لدواء خطر. على الممرض أن:",
         options: [
-          "wipe it with paper towels",
+          "wipe it with paper towels from the emergency cupboard",
           "use the spill kit and follow the protocol",
-          "leave it to dry",
-          "use a mop only"
+          "leave it to dry without notifying anyone in the ward",
+          "use a mop only without consulting the facility's hazardous drug spill procedure"
         ],
         optionsAr: [
-          "مسحه بمناشف ورقية",
+          "امسحه بمناديل ورقية من خزانة الطوارئ",
           "استخدام عدة الانسكاب واتباع البروتوكول",
-          "تركه ليجف",
-          "استخدام ممسحة فقط"
+          "اتركه ليجف دون إخطار أي شخص في الجناح",
+          "استخدام الممسحة دون الرجوع إلى إجراءات المنشأة المتعلقة بالتعامل مع انسكاب الأدوية الخطرة"
         ],
         correctIndex: 1,
         explanation: "Paper towels spread contamination. Contain the area, protect skin and eyes, and record the incident.",
@@ -8924,16 +8924,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on chemotherapy has a low white cell count. Teaching should include:",
         questionAr: "مريض على العلاج الكيميائي لديه كريات بيضاء منخفضة. التعليم يجب أن يشمل:",
         options: [
-          "stopping all fluids",
-          "avoiding all visitors forever",
+          "stop all IV infusions immediately and disconnect the tubing",
+          "avoid all visitors indefinitely regardless of symptoms",
           "infection precautions and when to seek urgent help",
-          "doubling the dose"
+          "double the prescribed fluid rate for enhanced hydration"
         ],
         optionsAr: [
-          "إيقاف جميع السوائل",
-          "تجنب جميع الزوار للأبد",
+          "أوقف جميع عمليات التسريب الوريدي فورًا وافصل الأنابيب",
+          "تجنب استقبال جميع الزوار إلى أجل غير مسمى بغض النظر عن وجود أعراض أم لا",
           "احتياطات العدوى ومتى طلب المساعدة العاجلة",
-          "مضاعفة الجرعة"
+          "مضاعفة معدل السوائل الموصوف لتحسين الترطيب"
         ],
         correctIndex: 2,
         explanation: "Neutropenic sepsis can escalate fast. Hand hygiene and mask use reduce infection risk in neutropenia.",
@@ -8984,16 +8984,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient worries that their chemotherapy makes them dangerous to their child. The best response is:",
         questionAr: "مريض قلق أن علاجه الكيميائي يجعله خطراً على طفله. أفضل رد هو:",
         options: [
-          "tell them to avoid the child entirely",
+          "restrict all physical interaction with the child completely and isolate the patient from all family contact",
           "explain simple hygiene measures and reassure that contact is safe with care",
-          "say nothing",
-          "tell them the drug is harmless"
+          "say nothing and advise the parent to avoid the child entirely",
+          "tell them the drug is harmless and has no side effects"
         ],
         optionsAr: [
-          "إخبارهم بتجنب الطفل تماماً",
+          "تقييد جميع أشكال التفاعل الجسدي مع الطفل تقييدًا تامًا وعزل المريض عن أي اتصال مع أفراد الأسرة",
           "شرح تدابير النظافة البسيطة والاطمئنان بأن الاتصال آمن مع الحذر",
-          "عدم قول شيء",
-          "إخبارهم أن الدواء غير ضار"
+          "لا تقل شيئًا، ونصح الوالد بتجنب الطفل تمامًا",
+          "أخبرهم أن الدواء غير ضار ولا توجد له آثار جانبية"
         ],
         correctIndex: 1,
         explanation: "Accurate reassurance with practical steps is best. Normal contact and cuddling are safe; the precautions are hand hygiene and careful handling of body fluids for a few days.",
@@ -9004,16 +9004,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which action best reduces occupational exposure overall?",
         questionAr: "أي إجراء يقلل التعرض المهني عموماً أفضل تقليل؟",
         options: [
-          "Working faster",
-          "Using single gloves",
+          "working rapidly through the procedure without checking for spills",
+          "wearing a single pair of latex examination gloves during handling",
           "Closed system transfer devices plus training and spill readiness",
-          "Preparing at the bedside"
+          "Preparing at the bedside away from the sterile compounding area and away from the pharmacy verification workflow"
         ],
         optionsAr: [
-          "العمل بشكل أسرع",
-          "استخدام قفازات مفردة",
+          "القيام بالإجراءات بسرعة دون التحقق من وجود أي انسكابات",
+          "ارتداء زوج واحد من قفازات الفحص المصنوعة من اللاتكس أثناء التعامل مع العينات",
           "أجهزة نقل النظام المغلق بالإضافة إلى التدريب الجاهزية للانسكاب",
-          "التحضير بجانب السرير"
+          "التحضير بجانب سرير المريض بعيدًا عن منطقة التحضير المعقمة وبعيدًا عن سير عمل التحقق في الصيدلية"
         ],
         correctIndex: 2,
         explanation: "Engineering controls reduce exposure most. Closed transfer devices contain vapour and droplets at source, which protects staff more than gloves and masks alone.",
@@ -9024,15 +9024,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A nurse sustains a needlestick while disposing of a chemotherapy line. The first step is:",
         questionAr: "ممرض تعرض لإصابة إبرة أثناء التخلص من خط كيميائي. الخطوة الأولى هي:",
         options: [
-          "finish the task first",
-          "report at the end of the shift",
-          "ignore it",
+          "finish the task first and then dispose of the sharps in the designated container",
+          "report at the end of the shift after completing all other assigned duties",
+          "ignore it and continue with the medication round without informing anyone",
           "wash the area and follow the exposure protocol immediately"
         ],
         optionsAr: [
-          "إنهاء المهمة أولاً",
-          "الإبلاغ في نهاية المناوبة",
-          "تجاهله",
+          "أنهِ المهمة أولاً، ثم تخلص من الأدوات الحادة في الحاوية المخصصة لذلك",
+          "تقديم تقرير في نهاية الوردية بعد إنجاز جميع المهام الأخرى الموكلة إليك",
+          "تجاهل الأمر واستمر في جولة الأدوية دون إخبار أحد",
           "غسل المنطقة واتباع بروتوكول التعرض فوراً"
         ],
         correctIndex: 3,
@@ -9055,16 +9055,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Medication reconciliation happens at:",
         questionAr: "المطابقة الدوائية تحدث عند:",
         options: [
-          "discharge only",
+          "discharge only from hospital today",
           "admission, transfer and discharge",
-          "admission only",
-          "once a year"
+          "admission only on initial presentation today",
+          "once each calendar year for routine review"
         ],
         optionsAr: [
-          "الخروج فقط",
+          "الخروج من المستشفى اليوم فقط",
           "القبول، النقل والخروج",
-          "القبول فقط",
-          "مرة واحدة في السنة"
+          "يُسمح بالدخول فقط عند الحضور لأول مرة اليوم",
+          "مرة واحدة كل سنة تقويمية لإجراء مراجعة روتينية"
         ],
         correctIndex: 1,
         explanation: "Every transition of care is a risk point. Omissions and duplications happen when care moves between teams, so the list is reconciled at admission, transfer and discharge.",
@@ -9075,16 +9075,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "The best source for the medication list is:",
         questionAr: "أفضل مصدر لقائمة الأدوية هو:",
         options: [
-          "a relative’s memory",
-          "an old printed list",
+          "a relative’s recall of medication names from five years ago",
+          "an old printed list from the last hospitalization ten years prior",
           "the patient and the actual medicines",
-          "the admission clerk"
+          "the admission clerk's documentation of prescribed medications at intake"
         ],
         optionsAr: [
-          "ذاكرة أحد الأقارب",
-          "قائمة مطبوعة قديمة",
+          "تذكر أحد الأقارب لأسماء الأدوية التي كان يتناولها منذ خمس سنوات",
+          "قائمة مطبوعة قديمة تعود إلى آخر دخول للمستشفى قبل عشر سنوات",
           "المريض والأدوية الفعلية",
-          "موظف القبول"
+          "تسجيل موظف الاستقبال للأدوية الموصوفة عند دخول المريض"
         ],
         correctIndex: 2,
         explanation: "Actual medicines reveal what is really taken. The actual boxes show dose, timing and what is really taken, including medicines bought without prescription or stopped.",
@@ -9116,15 +9116,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "من أسباب إعادة الدخول الشائعة:",
         options: [
           "double dosing after discharge with old and new lists",
-          "early discharge",
-          "a single missed appointment",
-          "using one pharmacy"
+          "early discharge from the acute facility without follow-up and with no discharge plan",
+          "missing one single outpatient clinic visit",
+          "handing all prescriptions to one pharmacy counter"
         ],
         optionsAr: [
           "مضاعفة الجرعة بعد الخروج بالقوائم القديمة والجديدة",
-          "الخروج المبكر",
-          "تفويت موعد واحد",
-          "استخدام صيدلية واحدة"
+          "الخروج المبكر من وحدة العناية الحادة دون متابعة ودون خطة للخروج",
+          "تغيب عن زيارة واحدة فقط في العيادة الخارجية",
+          "تسليم جميع الوصفات الطبية إلى مكتب صيدلية واحدة"
         ],
         correctIndex: 0,
         explanation: "Two lists create confusion at home. One reconciled list, explained clearly, prevents double dosing at home.",
@@ -9135,16 +9135,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient cannot give a medication history. The nurse should:",
         questionAr: "مريض لا يستطيع إعطاء تاريخ دوائي. على الممرض أن:",
         options: [
-          "guess the usual drugs",
+          "guess the usual medications from memory without asking the patient",
           "contact the pharmacy, care home or family doctor and document the source",
-          "wait for the family",
-          "use the previous patient’s list"
+          "wait until the family can arrive with the list and delay administration until then",
+          "use the previous patient’s medication list and substitute any missing items"
         ],
         optionsAr: [
-          "تخمين الأدوية المعتادة",
+          "تخمين الأدوية المعتادة من الذاكرة دون سؤال المريض",
           "التواصل مع الصيدلية، دار الرعاية أو طبيب العائلة وتوثيق المصدر",
-          "انتظار العائلة",
-          "استخدام قائمة المريض السابق"
+          "انتظر حتى تصل العائلة حاملةً القائمة، وأرجئ الإجراءات الإدارية حتى ذلك الحين",
+          "استخدم قائمة أدوية المريض السابق واستبدل أي بنود ناقصة"
         ],
         correctIndex: 1,
         explanation: "Multiple sources build an accurate list. Pharmacy, care home and family doctor records each hold part of the list, and together they prevent omissions.",
@@ -9175,15 +9175,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which patient needs the most careful reconciliation?",
         questionAr: "أي مريض يحتاج أدق مطابقة؟",
         options: [
-          "A patient on no medicines",
-          "A patient with a single inhaler",
-          "A patient attending for a dressing",
+          "A patient taking a single vitamin supplement",
+          "A patient using only an over-the-counter probiotic preparation",
+          "A patient present solely for a wound check",
           "A patient on twelve medicines transferred between units"
         ],
         optionsAr: [
-          "مريض لا يتناول أي أدوية",
-          "مريض يستخدم بخاخة واحدة",
-          "مريض يحضر لتغيير ضماد",
+          "مريض يتناول مكملًا فيتامينيًّا واحدًا",
+          "مريض يستخدم مستحضرًا بروبيوتيكيًا متاحًا دون وصفة طبية فقط",
+          "مريض حضر فقط لفحص جرح",
           "مريض يتناول اثني عشر دواءً تم نقله بين الأقسام"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض يحضر أقراصاً بلا ملصق من المنزل. على الممرض أن:",
         options: [
           "identify them through the pharmacy or prescriber rather than guessing",
-          "give them as before",
-          "discard them silently",
-          "assume they are vitamins"
+          "give them as previously scheduled on the medication cart during the morning shift pass",
+          "discard them silently without documentation in the nursing notes",
+          "assume they are over-the-counter vitamins and supplements taken by the patient at home"
         ],
         optionsAr: [
           "تحديدها من خلال الصيدلية أو الوصف بدلاً من التخمين",
-          "إعطاؤها كما في السابق",
-          "التخلص منها بصمت",
-          "افتراض أنها فيتامينات"
+          "تسليمها كما هو مقرر مسبقًا على عربة الأدوية أثناء تسليم المناوبة الصباحية",
+          "تجاهلها بصمت دون توثيقها في سجلات التمريض",
+          "نفترض أنها فيتامينات ومكملات غذائية متاحة دون وصفة طبية ويتناولها المريض في المنزل"
         ],
         correctIndex: 0,
         explanation: "Unidentified tablets are a serious hazard. Unlabelled tablets cannot be identified safely by appearance, so pharmacy identification prevents a wrong drug or dose.",
@@ -9215,16 +9215,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why send the discharge list to the community pharmacy?",
         questionAr: "لماذا تُرسل قائمة الخروج إلى صيدلية المجتمع؟",
         options: [
-          "To increase sales",
+          "To increase sales volume through additional dispensing fees and generate revenue",
           "So the next supply matches the current plan",
-          "To replace the patient’s copy",
-          "It is not useful"
+          "substitute the patient's personal medication list",
+          "It is not useful and creates redundant administrative burden for the pharmacy team"
         ],
         optionsAr: [
-          "زيادة المبيعات",
+          "لزيادة حجم المبيعات من خلال رسوم الصرف الإضافية وتحقيق إيرادات",
           "لكي يتطابق التوريد التالي مع الخطة الحالية",
-          "استبدال نسخة المريض",
-          "ليست مفيدة"
+          "استبدال قائمة الأدوية الشخصية للمريض",
+          "إنه أمر غير مفيد ويشكل عبئًا إداريًا زائدًا على فريق الصيدلية"
         ],
         correctIndex: 1,
         explanation: "Continuity prevents duplication and gaps. The community pharmacy then dispenses the current list rather than the old one, preventing duplication and omitted drugs.",
@@ -9235,16 +9235,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on long-term steroids is admitted and the drug is not on the new chart. The nurse should:",
         questionAr: "مريض على ستيرويد طويل يُدخل والدواء غير موجود في المخطط الجديد. على الممرض أن:",
         options: [
-          "assume it was stopped on purpose",
-          "wait a week",
+          "assume it was intentionally discontinued during discharge planning",
+          "wait exactly seven days before addressing it during handover",
           "raise it immediately as a possible omission with withdrawal risk",
-          "give a double dose later"
+          "give a double dose later if the patient reports recurring symptoms of the original condition"
         ],
         optionsAr: [
-          "افتراض أنه أُوقف عمداً",
-          "انتظار أسبوع",
+          "نفترض أنه تم إيقافه عمدًا أثناء التخطيط للتسريح من المستشفى",
+          "انتظر سبعة أيام بالضبط قبل التطرق إلى هذا الأمر أثناء عملية التسليم",
           "طرح الأمر فوراً كاحتمال إغفال مع خطر الانسحاب",
-          "إعطاء جرعة مضاعفة لاحقاً"
+          "أعطِ جرعة مضاعفة لاحقًا إذا أبلغ المريض عن عودة أعراض الحالة الأصلية"
         ],
         correctIndex: 2,
         explanation: "Abrupt steroid withdrawal is dangerous. Immediate reporting prevents adrenal insufficiency from sudden steroid cessation.",
@@ -9255,15 +9255,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which process best prevents omissions at discharge?",
         questionAr: "أي عملية تمنع الإغفال عند الخروج أفضل منع؟",
         options: [
-          "A verbal summary only",
-          "The old home list",
-          "A photocopy of the drug chart",
+          "A verbal summary only without written documentation at the bedside",
+          "The old home list transcribed without verification against the MAR",
+          "A photocopy of the drug chart with no dose confirmation for high-risk agents",
           "A reconciled final list checked against what was actually given"
         ],
         optionsAr: [
-          "ملخص شفهي فقط",
-          "قائمة المنزل القديمة",
-          "نسخة ضوئية من مخطط الأدوية",
+          "ملخص شفهي فقط دون توثيق مكتوب بجانب سرير المريض",
+          "قائمة المنازل القديمة التي تم نسخها دون التحقق من صحتها مقارنةً بقائمة MAR",
+          "نسخة مصورة من سجل الأدوية لا تتضمن تأكيدًا للجرعة بالنسبة للعقاقير عالية الخطورة",
           "قائمة نهائية مطابقة تم التحقق منها مقابل ما تم إعطاؤه فعلياً"
         ],
         correctIndex: 3,
@@ -9276,15 +9276,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض يقول إنه يأخذ قرصاً أبيض للقلب ولا يعرف اسمه. أفضل إجراء هو:",
         options: [
           "use pharmacy records and the patient’s own supply to identify it",
-          "choose a common heart drug",
-          "give none",
-          "ask the patient to guess"
+          "choose a common heart drug from the formulary without further checks",
+          "give none of the patient's home medications on ward rounds",
+          "ask the patient to guess the tablet name and strength"
         ],
         optionsAr: [
           "استخدام سجلات الصيدلية وإمدادات المريض الخاصة لتحديدها",
-          "اختيار دواء قلب شائع",
-          "عدم إعطاء أي شيء",
-          "طلب تخمين المريض"
+          "اختر دواءً شائعًا لعلاج أمراض القلب من قائمة الأدوية دون إجراء مزيد من الفحوصات",
+          "لا تُعطِ أيًا من الأدوية التي يتناولها المريض في المنزل أثناء جولات الزيارة في الجناح",
+          "اطلب من المريض أن يخمن اسم الدواء وتركيزه"
         ],
         correctIndex: 0,
         explanation: "Identification from records avoids a wrong substitution. Using records and patient supply prevents accidental substitution with a different drug.",
@@ -9347,15 +9347,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "المضادات الكولينية تسبب عادة:",
         options: [
           "confusion, dry mouth and urinary retention",
-          "diarrhoea and sweating",
-          "bradycardia only",
-          "hair growth"
+          "diarrhoea and excessive perspiration",
+          "bradycardia only resulting from excessive vagal tone",
+          "hair growth stimulated by prolonged anticholinergic blockade"
         ],
         optionsAr: [
           "الارتباك، جفاف الفم واحتباس البول",
-          "الإسهال والتعرق",
-          "بطء القلب فقط",
-          "نمو الشعر"
+          "الإسهال والتعرق المفرط",
+          "بطء القلب الناتج حصريًّا عن فرط نشاط العصب المبهم",
+          "تحفيز نمو الشعر نتيجة الحصار المضاد للكولين لفترات طويلة"
         ],
         correctIndex: 0,
         explanation: "These effects are classic and additive. Anticholinergics block acetylcholine, causing cognitive and peripheral effects.",
@@ -9366,16 +9366,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Antipsychotics in dementia are used:",
         questionAr: "مضادات الذهان في الخرف تُستخدم:",
         options: [
-          "routinely for all patients",
+          "routinely for all patients admitted with behavioral changes regardless of diagnosis",
           "only for clear indications at the lowest dose for the shortest time",
-          "as first-line for mild anxiety",
-          "at high dose long term"
+          "as first-line for mild anxiety in elderly patients without assessing other causes",
+          "at high dose long term for patients with mild cognitive impairment"
         ],
         optionsAr: [
-          "روتينياً لجميع المرضى",
+          "بشكل روتيني لجميع المرضى الذين يتم إدخالهم إلى المستشفى بسبب تغيرات سلوكية، بغض النظر عن التشخيص",
           "فقط لدواعٍ واضحة وبأقل جرعة ولأقصر وقت",
-          "كخط أول للقلق البسيط",
-          "بجرعة عالية على المدى الطويل"
+          "كعلاج أولي لحالات القلق الخفيف لدى المرضى المسنين دون تقييم الأسباب الأخرى",
+          "بجرعات عالية وعلى المدى الطويل للمرضى الذين يعانون من ضعف إدراكي خفيف"
         ],
         correctIndex: 1,
         explanation: "They raise stroke and mortality risk. Limited use minimizes cerebrovascular and mortality risks in dementia patients.",
@@ -9386,16 +9386,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An older patient becomes confused after a new sedative. The nurse should:",
         questionAr: "مسن يشوش بعد مهدئ جديد. على الممرض أن:",
         options: [
-          "assume it is dementia",
-          "give a second sedative",
+          "assume it is advanced dementia and document the observed symptom in the progress notes",
+          "administer an additional dose of the sedative to manage agitation",
           "consider the drug as the cause and report for review",
-          "restrain the patient"
+          "secure the patient using physical immobilization devices"
         ],
         optionsAr: [
-          "افتراض أنه خرف",
-          "إعطاء مهدئ ثانٍ",
+          "افترض أنها حالة خرف متقدمة وقم بتوثيق الأعراض الملاحظة في ملاحظات التطور",
+          "إعطاء جرعة إضافية من المهدئ للتحكم في حالة الهياج",
           "اعتبار الدواء هو السبب والإبلاغ عنه للمراجعة",
-          "تقييد المريض"
+          "تثبيت المريض باستخدام أجهزة التثبيت الجسدي"
         ],
         correctIndex: 2,
         explanation: "New confusion after a new drug is a warning sign. Drug-induced confusion requires immediate review to prevent worsening symptoms.",
@@ -9406,15 +9406,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on a long-acting sulfonylurea has recurrent low glucose. The nurse should:",
         questionAr: "مريض على سلفونيل طويل المفعول لديه نقص سكر متكرر. على الممرض أن:",
         options: [
-          "increase the dose",
-          "ignore it",
-          "add another agent",
+          "increase the prescribed dose without clinical review",
+          "ignore the recurring low glucose reading",
+          "add another agent without medical review",
           "report for a review of the drug and dose"
         ],
         optionsAr: [
-          "زيادة الجرعة",
-          "تجاهله",
-          "إضافة عامل آخر",
+          "زيادة الجرعة الموصوفة دون إجراء تقييم سريري",
+          "تجاهل القراءة المنخفضة المتكررة لمستوى الجلوكوز",
+          "إضافة وكيل آخر دون مراجعة طبية",
           "الإبلاغ لمراجعة الدواء والجرعة"
         ],
         correctIndex: 3,
@@ -9427,14 +9427,14 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال مراجعة أنفع؟",
         options: [
           "Does this drug still have an indication at this dose?",
-          "Is the drug expensive?",
-          "Is the box full?",
+          "Is the drug expensive compared to alternatives on the hospital formulary?",
+          "Is the medication box physically full despite being partially empty?",
           "Did the patient read the leaflet?"
         ],
         optionsAr: [
           "هل ما زال لهذا الدواء استطباب بهذه الجرعة؟",
-          "هل الدواء باهظ الثمن؟",
-          "هل العلبة ممتلئة؟",
+          "هل هذا الدواء باهظ الثمن مقارنةً بالبدائل المدرجة في قائمة الأدوية المعتمدة بالمستشفى؟",
+          "هل صندوق الأدوية يبدو ممتلئًا من الناحية المادية رغم أنه فارغ جزئيًا؟",
           "هل قرأ المريض النشرة؟"
         ],
         correctIndex: 0,
@@ -9446,16 +9446,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why deprescribe one drug at a time?",
         questionAr: "لماذا يُوقف دواء واحد في المرة؟",
         options: [
-          "To save money",
+          "To save money on pharmacy costs and reduce institutional spending",
           "So the effect of each change can be assessed",
-          "To reduce paperwork",
-          "To avoid discussion"
+          "To reduce paperwork associated with medication reconciliation processes",
+          "To avoid discussion regarding the patient's quality of life preferences"
         ],
         optionsAr: [
-          "توفير المال",
+          "لتوفير المال على تكاليف الصيدلية وخفض الإنفاق المؤسسي",
           "لكي يُقيّم تأثير كل تغيير",
-          "تقليل الأعمال الورقية",
-          "تجنب النقاش"
+          "لتقليل الأعمال الورقية المرتبطة بعمليات مطابقة الأدوية",
+          "لتجنب الخوض في نقاش حول تفضيلات المريض فيما يتعلق بنوعية الحياة"
         ],
         correctIndex: 1,
         explanation: "Simultaneous changes hide cause and effect. Sequential deprescribing allows clear monitoring of each drug’s impact.",
@@ -9466,16 +9466,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient cannot open the child-resistant container. The nurse should:",
         questionAr: "مريض لا يستطيع فتح العبوة المقاومة للأطفال. على الممرض أن:",
         options: [
-          "tell them to force it",
-          "leave the lid off",
+          "instruct the patient to apply maximum force to open the container",
+          "remove the lid entirely and leave it off",
           "arrange an easier container where safe and teach the carer",
-          "stop the drug"
+          "stop the drug entirely due to the patient's inability to open the container"
         ],
         optionsAr: [
-          "إخبارهم بفتحها بقوة",
-          "ترك الغطاء مفتوحاً",
+          "اطلب من المريض بذل أقصى قوة لفتح الحاوية",
+          "أزل الغطاء تمامًا واتركه مفتوحًا",
           "ترتيب حاوية أسهل حيث يكون ذلك آمناً وتعليم مقدم الرعاية",
-          "إيقاف الدواء"
+          "التوقف عن تناول الدواء تمامًا بسبب عدم قدرة المريض على فتح العبوة"
         ],
         correctIndex: 2,
         explanation: "Access is part of adherence. If she cannot open it, doses are missed however willing she is to take them.",
@@ -9486,15 +9486,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An older patient on an anticoagulant falls and hits their head. The nurse should:",
         questionAr: "مسن على مضاد تخثر يسقط ويصطدم رأسه. على الممرض أن:",
         options: [
-          "give a double dose",
-          "send home",
-          "apply ice and nothing else",
+          "give a double dose of the anticoagulant and document the fall",
+          "send home the patient with verbal discharge instructions only",
+          "apply ice to the forehead and nothing else",
           "assess for bleeding, escalate and monitor closely"
         ],
         optionsAr: [
-          "إعطاء جرعة مضاعفة",
-          "الإرسال للمنزل",
-          "وضع ثلج وعدم فعل أي شيء آخر",
+          "أعطِ جرعة مضاعفة من مضاد التخثر وقم بتوثيق حادثة السقوط",
+          "إرسال المريض إلى منزله مع تزويده بتعليمات شفوية فقط بشأن ما يجب عليه فعله بعد الخروج من المستشفى",
+          "ضع الثلج على الجبين ولا شيء غير ذلك",
           "التقييم بحثاً عن نزيف، التصعيد والمراقبة عن كثب"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "أي تركيب يرفع خطر النزف أكثر؟",
         options: [
           "An anticoagulant plus a non-steroidal anti-inflammatory drug",
-          "A vitamin plus a statin",
-          "An inhaler plus a nasal spray",
-          "A laxative plus a stool softener"
+          "a vitamin supplement plus a cholesterol-lowering medication taken at bedtime",
+          "an inhaler plus an over-the-counter nasal decongestant used for seasonal allergies",
+          "a laxative plus an over-the-counter stool softener taken for constipation management"
         ],
         optionsAr: [
           "مضاد تخثر بالإضافة إلى مضاد التهاب غير ستيرويدي",
-          "فيتامين بالإضافة إلى ستاتين",
-          "بخاخ بالإضافة إلى بخاخ أنفي",
-          "ملين بالإضافة إلى ملين براز"
+          "مكمل فيتاميني بالإضافة إلى دواء لخفض الكوليسترول يُتناول قبل النوم",
+          "جهاز استنشاق بالإضافة إلى مزيل احتقان الأنف المتاح دون وصفة طبية والمستخدم لعلاج الحساسية الموسمية",
+          "ملين بالإضافة إلى مُليّن للبراز متاح دون وصفة طبية يُتناول لعلاج الإمساك"
         ],
         correctIndex: 0,
         explanation: "Both irritate and impair clotting. The NSAID injures gastric mucosa while anticoagulation prevents clotting.",
@@ -9526,16 +9526,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A family asks to simplify a four-times-daily regimen. The nurse should:",
         questionAr: "الأسرة تطلب تبسيط نظام أربع مرات يومياً. على الممرض أن:",
         options: [
-          "change the timing alone",
+          "change the dosing timing alone without prescriber input",
           "discuss a simpler licensed regimen with the prescriber",
-          "halve the doses",
-          "refuse the discussion"
+          "halve all current doses independently without professional guidance",
+          "refuse to discuss the family's request"
         ],
         optionsAr: [
-          "تغيير التوقيت وحدَه",
+          "تغيير توقيت الجرعات بمفردك دون الرجوع إلى الطبيب الموصوف",
           "مناقشة نظام أبسط مرخص مع الطبيب المعالج",
-          "تنصيف الجرعات",
-          "رفض النقاش"
+          "تقليل جميع الجرعات الحالية إلى النصف بشكل مستقل دون استشارة متخصصة",
+          "رفض مناقشة طلب الأسرة"
         ],
         correctIndex: 1,
         explanation: "Simplification must keep the drug’s pharmacology. Discussing with the prescriber ensures the new regimen maintains therapeutic levels without compromising safety.",
@@ -9557,15 +9557,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Most medicines should be stored:",
         questionAr: "معظم الأدوية تُخزن:",
         options: [
-          "in the bathroom",
-          "in the freezer",
-          "in direct sunlight",
+          "in the lavatory beside the running bath tap",
+          "at sub-zero temperatures in the kitchen freezer compartment",
+          "direct beam exposure under unfiltered outdoor sunshine",
           "cool, dry and away from direct light"
         ],
         optionsAr: [
-          "في الحمام",
-          "في الفريزر",
-          "في ضوء الشمس المباشر",
+          "في الحمام بجانب صنبور الحوض المفتوح",
+          "في درجات حرارة دون الصفر داخل حجرة التجميد بالمطبخ",
+          "التعرض المباشر للأشعة تحت أشعة الشمس في الهواء الطلق دون استخدام مرشح",
           "بارد، جاف وبعيد عن الضوء المباشر"
         ],
         correctIndex: 3,
@@ -9578,15 +9578,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "ثلاجة الأدوية يجب أن تحتوي:",
         options: [
           "a thermometer and no food",
-          "food for space",
-          "an open door",
-          "no monitoring"
+          "food for extra storage space",
+          "an open door to the hallway",
+          "no monitoring of temperature"
         ],
         optionsAr: [
           "ميزان حرارة وبدون طعام",
-          "طعام للمساحة",
-          "باب مفتوح",
-          "بدون مراقبة"
+          "أطعمة لتوفير مساحة تخزين إضافية",
+          "باب مفتوح على الرواق",
+          "لا توجد مراقبة لدرجة الحرارة"
         ],
         correctIndex: 0,
         explanation: "Temperature must be verified and stable. Food in the fridge risks temperature fluctuations, compromising medication stability.",
@@ -9658,15 +9658,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "دواءان متشابهان في الاسم. أفضل ضابط هو:",
         options: [
           "physical separation with shelf alerts",
-          "a memo to staff",
-          "a verbal reminder",
-          "storing them together"
+          "a memo to staff distributed at the next shift handover",
+          "a verbal reminder given during the busy morning round",
+          "storing them together on the same shelf for convenience"
         ],
         optionsAr: [
           "الفصل الجسدي مع تنبيهات الرفوف",
-          "مذكرة للموظفين",
-          "تذكير شفهي",
-          "تخزينها معاً"
+          "مذكرة موجهة إلى الموظفين يتم توزيعها عند تسليم المناوبة التالية",
+          "تذكير شفهي يتم تقديمه خلال جولة الصباح المزدحمة",
+          "تخزينها معًا على نفس الرف لتسهيل الأمر"
         ],
         correctIndex: 0,
         explanation: "Separation at the shelf prevents selection errors. Shelf alerts provide a visual cue, reducing the risk of selecting the wrong medication.",
@@ -9717,15 +9717,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Why check emergency trolley drugs on a schedule?",
         questionAr: "لماذا تُفحص أدوية عربة الطوارئ بجدول؟",
         options: [
-          "To count for accounting",
-          "To reduce storage space",
-          "It is unnecessary",
+          "To count for accounting purposes and reconcile inventory discrepancies monthly",
+          "minimize medication storage footprint in the unit",
+          "It is unnecessary and wastes nursing time during shift handover",
           "Expired or missing stock delays emergency treatment"
         ],
         optionsAr: [
-          "العد لأغراض المحاسبة",
-          "تقليل مساحة التخزين",
-          "غير ضروري",
+          "إجراء الجرد لأغراض محاسبية ومطابقة الفروق في المخزون شهريًّا",
+          "تقليل المساحة المخصصة لتخزين الأدوية داخل الوحدة",
+          "إنه أمر غير ضروري ويؤدي إلى إهدار وقت طاقم التمريض أثناء تسليم المناوبة",
           "المخزون المنتهي أو المفقود يؤخر علاج الطوارئ"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض يحتفظ بمضادات حيوية قديمة للاستخدام مستقبلاً. أفضل تعليم هو:",
         options: [
           "return them to a pharmacy and never self-treat with leftovers",
-          "use them when symptoms return",
-          "share them with family",
-          "keep them in the fridge"
+          "Use them when symptoms return and self-treating with the leftover medication",
+          "Share them with family members who have similar symptoms and self-medicate",
+          "Keep them in the fridge at home to maintain potency for later use"
         ],
         optionsAr: [
           "إعادتها إلى الصيدلية وعدم العلاج الذاتي بالبقايا أبداً",
-          "استخدامها عندما تعود الأعراض",
-          "مشاركتها مع العائلة",
-          "الاحتفاظ بها في الثلاجة"
+          "استخدمها عند عودة الأعراض وعند العلاج الذاتي باستخدام ما تبقى من الدواء",
+          "شاركها مع أفراد العائلة الذين يعانون من أعراض مشابهة ويقومون بالعلاج الذاتي",
+          "احتفظ بها في الثلاجة بالمنزل للحفاظ على فعاليتها لاستخدامها لاحقًا"
         ],
         correctIndex: 0,
         explanation: "Leftover antibiotics are unsafe and drive resistance. Returning antibiotics to the pharmacy prevents misuse and supports proper disposal practices.",
@@ -9757,16 +9757,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A vial was left out of the fridge overnight. The nurse should:",
         questionAr: "قنينة تُركت خارج الثلاجة ليلاً. على الممرض أن:",
         options: [
-          "use it quickly",
+          "use it quickly before the end of the shift and check the expiry date on the label",
           "check the product stability information and discard if outside the range",
-          "refrigerate it again and use it",
-          "give a larger dose"
+          "refrigerate it again and use it within the next hour regardless of the label instructions",
+          "give a larger dose to compensate for the temperature exposure"
         ],
         optionsAr: [
-          "استخدامه بسرعة",
+          "استخدمه بسرعة قبل انتهاء نوبة العمل وتحقق من تاريخ انتهاء الصلاحية المذكور على الملصق",
           "فحص معلومات ثبات المنتج والتخلص منه إذا كان خارج النطاق",
-          "تبريده مرة أخرى واستخدامه",
-          "إعطاء جرعة أكبر"
+          "أعده إلى الثلاجة واستخدمه خلال الساعة التالية بغض النظر عن التعليمات الموضحة على الملصق",
+          "إعطاء جرعة أكبر للتعويض عن التعرض لدرجة الحرارة"
         ],
         correctIndex: 1,
         explanation: "Stability limits are defined by the product. Product stability data ensures safety after temperature exposure.",
@@ -9777,16 +9777,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which practice best protects against theft and misuse?",
         questionAr: "أي ممارسة تحمي من السرقة وسوء الاستخدام أفضل حماية؟",
         options: [
-          "Open shelves for speed",
-          "Shared keys for all staff",
+          "Open shelving units in the medication room for immediate access",
+          "Shared keys for all ward staff without individual accountability",
           "Locked storage with named key holders and regular checks",
-          "Storing at the bedside"
+          "Storing high-risk insulin at the bedside without locks"
         ],
         optionsAr: [
-          "الرفوف المفتوحة للسرعة",
-          "المفاتيح المشتركة لجميع الموظفين",
+          "وحدات رفوف مفتوحة في غرفة الأدوية لتسهيل الوصول الفوري إليها",
+          "مفاتيح مشتركة لجميع موظفي القسم دون مساءلة فردية",
           "التخزين المقفل مع حاملي مفاتيح مسمين وفحوصات منتظمة",
-          "التخزين بجانب السرير"
+          "تخزين الأنسولين عالي الخطورة بجانب السرير دون أقفال"
         ],
         correctIndex: 2,
         explanation: "Accountability plus security limits access. Locked storage with named key holders makes access accountable, and regular checks reveal missing stock early.",
@@ -9848,16 +9848,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A paper record error is corrected by:",
         questionAr: "خطأ السجل الورقي يُصحح بـ:",
         options: [
-          "correction fluid",
-          "overwriting",
+          "correction fluid used to cover the error on the nursing notes",
+          "overwriting the ink with a new entry and signing beside it",
           "a single line, the correction, initials and date",
-          "removing the page"
+          "removing the page from the chart and filing it separately"
         ],
         optionsAr: [
-          "سائل التصحيح",
-          "الكتابة فوق الخطأ",
+          "سائل التصحيح المستخدم لتغطية الخطأ في ملاحظات التمريض",
+          "الكتابة فوق الحبر بمدخل جديد والتوقيع بجانبه",
           "خط واحد مفرد، التصحيح، الاحرف الأولى والتاريخ",
-          "إزالة الصفحة"
+          "إزالة الصفحة من الجدول وحفظها بشكل منفصل"
         ],
         correctIndex: 2,
         explanation: "The original must stay legible. Obliterating entries destroys the audit trail and looks like concealment.",
@@ -9868,15 +9868,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A good handover includes:",
         questionAr: "التسليم الجيد يشمل:",
         options: [
-          "only that the patient is stable",
-          "the visiting times",
-          "the meal menu",
+          "The patient's vital signs are within normal parameters at the time of handover",
+          "the visiting times scheduled for the unit",
+          "the meal menu available for the dietary department",
           "given, due, withheld, running and new medicines"
         ],
         optionsAr: [
-          "فقط أن المريض مستقر",
-          "أوقات الزيارة",
-          "قائمة الطعام",
+          "تقع المؤشرات الحيوية للمريض ضمن المعدلات الطبيعية وقت تسليم الحالة",
+          "أوقات الزيارة المقررة في الوحدة",
+          "قائمة الوجبات المتاحة لقسم التغذية",
           "الأدوية المُعطاة، المستحقة، الموقوفة، الجارية والجديدة"
         ],
         correctIndex: 3,
@@ -9908,16 +9908,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A drug is consistently out of stock. The nurse should:",
         questionAr: "دواء غير متوفر باستمرار. على الممرض أن:",
         options: [
-          "skip it quietly",
+          "skip it quietly while completing the medication pass for other patients",
           "escalate the supply problem rather than skipping silently",
-          "substitute another drug",
-          "halve the dose"
+          "substitute another drug without notifying the prescriber or pharmacy",
+          "reduce the prescribed dose by half silently without clinical reassessment"
         ],
         optionsAr: [
-          "تخطيه بهدوء",
+          "تجاهل الأمر بهدوء أثناء إتمام توزيع الأدوية على المرضى الآخرين",
           "تصعيد مشكلة التوريد بدلاً من تخطيه بصمت",
-          "استبدال دواء آخر",
-          "تنصيف الجرعة"
+          "استبدال دواء آخر دون إخطار الطبيب الذي وصفه أو الصيدلية",
+          "تخفيض الجرعة الموصوفة إلى النصف دون إبداء أي تعليق ودون إعادة تقييم الحالة السريرية"
         ],
         correctIndex: 1,
         explanation: "A pattern needs a system fix. Repeated omissions harm patients and hide a supply failure the system must fix.",
@@ -9928,16 +9928,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "An electronic entry needs correction. The nurse should:",
         questionAr: "إدخال إلكتروني يحتاج تصحيحاً. على الممرض أن:",
         options: [
-          "delete the entry",
-          "ask someone else to change it",
+          "delete the entire database record",
+          "ask someone else to change it on the medication administration record",
           "add an addendum that keeps the original visible",
-          "leave it wrong"
+          "leave it wrong in the chart"
         ],
         optionsAr: [
-          "حذف الإدخال",
-          "طلب شخص آخر لتغييره",
+          "حذف السجل بأكمله من قاعدة البيانات",
+          "اطلب من شخص آخر تعديل ذلك في سجل إعطاء الأدوية",
           "إضافة ملاحظة إضافية تحافظ على الأصل مرئياً",
-          "تركه خاطئاً"
+          "اتركه كما هو في الجدول"
         ],
         correctIndex: 2,
         explanation: "Audit trails require the original to remain. An addendum keeps the original entry visible for audit, whereas deleting it hides what was first recorded.",
@@ -9948,15 +9948,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which information is critical to read back at handover?",
         questionAr: "أي معلومة حرجة تُقرأ مرة أخرى عند التسليم؟",
         options: [
-          "The patient’s room number",
-          "The linen stock",
-          "The menu choice",
+          "The patient’s room number located on the third floor unit",
+          "The linen stock levels currently available in storage",
+          "The menu choice selected for the patient's dinner tray",
           "An infusion rate and a new high-alert drug"
         ],
         optionsAr: [
-          "رقم غرفة المريض",
-          "مخزون البياضات",
-          "خيار القائمة",
+          "رقم غرفة المريض الموجودة في الجناح بالطابق الثالث",
+          "مستويات مخزون الكتان المتوفرة حاليًا في المستودع",
+          "خيار الوجبة الذي تم اختياره لصينية عشاء المريض",
           "معدل التسريحة ودواء جديد عالي الإنذار"
         ],
         correctIndex: 3,
@@ -9988,16 +9988,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A colleague asks the nurse to sign for a dose they gave. The nurse should:",
         questionAr: "زميل يطلب من الممرض التوقيع على جرعة أعطاها. على الممرض أن:",
         options: [
-          "sign to help",
+          "The nurse refuses to co-sign for medication administration",
           "decline, because only the giver signs",
-          "sign later",
-          "sign for both"
+          "sign later after checking the drug chart",
+          "The nurse explains that signatures must reflect personal administration"
         ],
         optionsAr: [
-          "التوقيع للمساعدة",
+          "ترفض الممرضة التوقيع المشترك على إعطاء الدواء",
           "الرفض، لأن المعطي هو من يوقع فقط",
-          "التوقيع لاحقاً",
-          "التوقيع لكليهما"
+          "قم بالتوقيع لاحقًا بعد مراجعة سجل الأدوية",
+          "تشرح الممرضة أن التوقيعات يجب أن تعكس الإدارة الشخصية"
         ],
         correctIndex: 1,
         explanation: "Signing for another person breaks accountability. Personal signatures ensure individual responsibility for administration.",
@@ -10008,16 +10008,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which habit best protects patients across shifts?",
         questionAr: "أي عادة تحمي المرضى بين الورديات أفضل حماية؟",
         options: [
-          "Verbal memory based handover",
-          "Recording at the end of the shift",
+          "Verbal report without any written confirmation at shift change",
+          "Recording at the end of the shift shift without read back verification of the key details",
           "Concurrent recording plus structured handover with read back",
-          "Skipping the review when busy"
+          "Skipping the review when busy with other clinical duties"
         ],
         optionsAr: [
-          "التسليم القائم على الذاكرة الشفهية",
-          "التسجيل في نهاية المناوبة",
+          "تقرير شفهي دون أي تأكيد كتابي عند تغيير المناوبة",
+          "تسجيل البيانات في نهاية الوردية دون التحقق من قراءة التفاصيل الأساسية",
           "التسجيل المتزامن بالإضافة إلى تسليم منظم مع إعادة القراءة",
-          "تخطي المراجعة عند الانشغال"
+          "تخطي المراجعة عند الانشغال بمهام سريرية أخرى"
         ],
         correctIndex: 2,
         explanation: "Accurate records and clear handover close the gap. Structured handovers with read-back minimize shift-related errors.",
@@ -10028,15 +10028,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient vomits after every dose of one drug. The record should prompt the nurse to:",
         questionAr: "مريض يتقيأ بعد كل جرعة من دواء معين. السجل يجب أن يدفع الممرض إلى:",
         options: [
-          "record it and continue",
-          "give a bigger dose",
-          "stop all drugs",
+          "record the episode and administer the next scheduled dose",
+          "give a bigger dose to overcome the vomiting",
+          "stop all drugs immediately and notify the physician",
           "raise the pattern for review of the drug and the timing"
         ],
         optionsAr: [
-          "تسجيله والمتابعة",
-          "إعطاء جرعة أكبر",
-          "إيقاف جميع الأدوية",
+          "تسجيل الحلقة وإعطاء الجرعة التالية المقررة",
+          "أعطِ جرعة أكبر للتغلب على القيء",
+          "توقف عن تناول جميع الأدوية فورًا وأبلغ الطبيب بذلك",
           "طرح النمط لمراجعة الدواء والتوقيت"
         ],
         correctIndex: 3,
@@ -10059,16 +10059,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A rising creatinine mainly affects:",
         questionAr: "ارتفاع الكرياتينين يؤثر أساساً على:",
         options: [
-          "the colour of the tablets",
+          "the colour of the tablets in the blister pack",
           "the dose of renally cleared drugs",
-          "the visiting policy",
-          "the meal times"
+          "the visiting policy for patients on dialysis units",
+          "the meal times for patients with restricted fluid intake"
         ],
         optionsAr: [
-          "لون الأقراص",
+          "لون الأقراص الموجودة في العبوة البلاستيكية",
           "جرعة الأدوية التي تُطرح عبر الكلى",
-          "سياسة الزيارة",
-          "أوقات الوجبات"
+          "سياسة الزيارة للمرضى في وحدات غسيل الكلى",
+          "أوقات الوجبات للمرضى الذين يخضعون لقيود في تناول السوائل"
         ],
         correctIndex: 1,
         explanation: "Reduced clearance means accumulation. When creatinine rises, renally cleared drugs accumulate at the usual dose, so dose or interval must be reviewed.",
@@ -10120,15 +10120,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "المراقبة بعد الإعطاء تهدف إلى:",
         options: [
           "judge the intended and unintended effects",
-          "fill the chart",
-          "satisfy the pharmacy",
-          "replace handover"
+          "fill in every column on the nursing flowsheet",
+          "satisfy the pharmacy by documenting every dose",
+          "substitute the initial nursing shift handover report"
         ],
         optionsAr: [
           "تقييم التأثيرات المقصودة وغير المقصودة",
-          "ملء السجل",
-          "إرضاء الصيدلية",
-          "استبدال تسليم المهام"
+          "املأ كل عمود في ورقة سير الرعاية التمريضية",
+          "تلبية متطلبات الصيدلية من خلال توثيق كل جرعة",
+          "استبدال تقرير تسليم المناوبة الأولي للتمريض"
         ],
         correctIndex: 0,
         explanation: "Effect and harm are both findings. Without evaluation, administration is a task, not a treatment.",
@@ -10139,16 +10139,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on furosemide has a potassium of 3.1. The nurse should:",
         questionAr: "مريض على فوروسيميد بوتاسيومه ٣٫١. على الممرض أن:",
         options: [
-          "ignore it",
+          "ignore it and continue the current medication schedule on the general ward",
           "report it and follow the replacement plan, watching for arrhythmia",
-          "give more diuretic",
-          "restrict fluids"
+          "administer an additional diuretic dose immediately in the outpatient clinic",
+          "restrict fluids to correct the electrolyte imbalance in the elderly patient"
         ],
         optionsAr: [
-          "تجاهله",
+          "تجاهل الأمر واستمر في اتباع جدول الأدوية الحالي في الجناح العام",
           "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
-          "إعطاء المزيد من المدرر",
-          "تقييد السوائل"
+          "إعطاء جرعة إضافية من مدرات البول على الفور في العيادة الخارجية",
+          "الحد من تناول السوائل لتصحيح اختلال توازن الإلكتروليت لدى المريض المسن"
         ],
         correctIndex: 1,
         explanation: "Low potassium risks arrhythmia, especially with digoxin. Hypokalemia from furosemide increases arrhythmia risk, especially with concurrent digoxin.",
@@ -10179,15 +10179,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on metformin develops vomiting and dehydration. The nurse should:",
         questionAr: "مريض على الميتفورمين يظهر قيئاً وجفافاً. على الممرض أن:",
         options: [
-          "give the next dose",
-          "double the dose",
-          "give extra fluid only",
+          "give the next dose immediately after each main meal",
+          "double the dose at the scheduled time regardless of appetite",
+          "give extra fluid only without holding the medication",
           "hold the dose as instructed and report for review"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية",
-          "مضاعفة الجرعة",
-          "إعطاء سوائل إضافية فقط",
+          "أعطِ الجرعة التالية فورًا بعد كل وجبة رئيسية",
+          "ضاعف الجرعة في الموعد المحدد بغض النظر عن الشهية",
+          "أعطِ المريض سوائل إضافية فقط دون إعطاء الدواء",
           "إيقاف الجرعة حسب التعليمات والإبلاغ للتقييم"
         ],
         correctIndex: 3,
@@ -10239,16 +10239,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A patient on digoxin develops nausea, visual disturbance and a pulse of 44. The nurse should:",
         questionAr: "مريض على الديجوكسين يظهر غثياناً واضطراب رؤية ونبضاً ٤٤. على الممرض أن:",
         options: [
-          "give the dose",
-          "give a double dose",
+          "give the prescribed dose and monitor the patient for worsening visual disturbances",
+          "administer a supplemental dose calculated by weight",
           "hold the dose, escalate and check the digoxin level as ordered",
-          "ignore it"
+          "ignore the symptoms as they are expected side effects of digoxin therapy"
         ],
         optionsAr: [
-          "إعطاء الجرعة",
-          "إعطاء جرعة مضاعفة",
+          "أعطِ الجرعة الموصوفة وراقب المريض تحسبًا لتفاقم الاضطرابات البصرية",
+          "إعطاء جرعة تكميلية تُحسب على أساس الوزن",
           "إيقاف الجرعة، التصعيد وفحص مستوى الديجوكسين حسب الأمر",
-          "تجاهله"
+          "تجاهل هذه الأعراض، فهي آثار جانبية متوقعة للعلاج بالديجوكسين"
         ],
         correctIndex: 2,
         explanation: "These are classic toxicity signs. Check potassium and renal function, which commonly precipitate toxicity.",
@@ -10259,15 +10259,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which combination needs the closest monitoring?",
         questionAr: "أي تركيب يحتاج أدق مراقبة؟",
         options: [
-          "A vitamin and a probiotic",
-          "A nasal spray and an inhaler",
-          "A laxative and a stool softener",
+          "a multivitamin tablet and a daily probiotic capsule taken with breakfast",
+          "a saline nasal spray and a corticosteroid inhaler used for seasonal allergies",
+          "a bisacodyl laxative and a docusate stool softener administered with dinner",
           "A diuretic, an ACE inhibitor and an NSAID in an older patient"
         ],
         optionsAr: [
-          "فيتامين ومبروكز",
-          "بخاخ أنف ومستنشق",
-          "ملين ومطري براز",
+          "قرص متعدد الفيتامينات وكبسولة بروبيوتيك يومية تُتناولان مع وجبة الإفطار",
+          "رذاذ أنفي ملحي وجهاز استنشاق يحتوي على كورتيكوستيرويد يُستخدمان لعلاج الحساسية الموسمية",
+          "ملين من نوع بيساكوديل ومُليّن للبراز من نوع دوكوسات يُتناولان مع العشاء",
           "مدرر، ومثبط الإنزيم المحول للأنجيوتنسين، ومضاد التهاب لا ستيرويدي لدى مريض مسن"
         ],
         correctIndex: 3,
@@ -10310,16 +10310,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "When a medication question seems unfamiliar, the best approach is to:",
         questionAr: "عندما يبدو سؤال دواء غريباً فأفضل نهج هو:",
         options: [
-          "guess from the drug name",
-          "choose the longest option",
+          "infer the safe practice principle from the pharmacological class designation",
+          "choose the longest option on the paper",
           "ask which principle of safe practice it tests",
-          "skip it"
+          "skip it and guess based on the stem keywords and your clinical intuition"
         ],
         optionsAr: [
-          "التخمين من اسم الدواء",
-          "اختر الخيار الأطول",
+          "استنتاج مبدأ الممارسة الآمنة من تصنيف الفئة الدوائية",
+          "اختر الخيار الأطول الموجود على الورقة",
           "السؤال عن مبدأ الممارسة الآمنة الذي يختبره",
-          "تخطيه"
+          "تجاهل السؤال وخمن الإجابة استنادًا إلى الكلمات المفتاحية في السؤال وإلى حدسك السريري"
         ],
         correctIndex: 2,
         explanation: "Principles answer more questions than facts. Safe practice principles apply across unfamiliar medication scenarios.",
@@ -10410,15 +10410,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A question gives an impossible calculated volume. The best answer is to:",
         questionAr: "سؤال يعطي حجماً محسوباً مستحيلاً. أفضل جواب هو:",
         options: [
-          "give the nearest volume",
-          "round up",
-          "use another drug",
+          "administer the calculated nearest volume without question",
+          "round the calculated volume upward to the next whole number",
+          "use another drug that has no calculated volume discrepancy in the clinical notes",
           "stop and clarify the order and the calculation"
         ],
         optionsAr: [
-          "إعطاء أقرب حجم",
-          "التقريب لأعلى",
-          "استخدام دواء آخر",
+          "تطبيق الحجم الأقرب المحسوب دون أي تردد",
+          "قم بتقريب الحجم المحسوب إلى الأعلى إلى أقرب عدد صحيح",
+          "استخدام دواء آخر لا يوجد بشأنه تباين محسوب في الحجم في الملاحظات السريرية",
           "التوقف توضيح الأمر والحساب"
         ],
         correctIndex: 3,
@@ -10490,15 +10490,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "A question describes anaphylaxis during an infusion. The priority action is:",
         questionAr: "سؤال يصف تفاعلاً صدمياً أثناء تسريب. الإجراء ذو الأولوية هو:",
         options: [
-          "give an oral antihistamine",
-          "slow the infusion",
-          "document first",
+          "stop the infusion and administer an oral antihistamine by mouth via a glass of water",
+          "slow the infusion rate to a maintenance flow as ordered for this patient",
+          "document the event in the patient chart first before any clinical action",
           "stop the infusion and give intramuscular adrenaline as prescribed"
         ],
         optionsAr: [
-          "إعطاء مضاد هيستامين فموي",
-          "إبطاء التسريب",
-          "التوثيق أولاً",
+          "أوقف التسريب وأعطِ المريض مضادًا للهستامين عن طريق الفم مع كوب من الماء",
+          "قم بتخفيض معدل التسريب إلى معدل التدفق الصياني وفقًا للتعليمات الطبية الخاصة بهذا المريض",
+          "توثيق الحادثة في ملف المريض أولاً قبل اتخاذ أي إجراء سريري",
           "إيقاف التسريب وإعطاء الأدرينالين بالعضل حسب الوصفة"
         ],
         correctIndex: 3,
@@ -10511,15 +10511,15 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         questionAr: "مريض على الوارفارين لديه نسبة عالية وكدمات. الإجراء المتوقع هو:",
         options: [
           "hold the dose, escalate and prepare reversal as ordered",
-          "give the next dose",
-          "increase the dose",
-          "ignore it"
+          "administer the next scheduled warfarin dose immediately",
+          "increase the anticoagulant dose to maintain therapeutic range",
+          "ignore the elevated INR result if no bleeding symptoms are visible"
         ],
         optionsAr: [
           "إيقاف الجرعة، التصعيد وتحضير العكس حسب الأمر",
-          "إعطاء الجرعة التالية",
-          "زيادة الجرعة",
-          "تجاهله"
+          "قم بإعطاء الجرعة التالية المقررة من الوارفارين على الفور",
+          "زيادة جرعة مضاد التخثر للحفاظ على النطاق العلاجي",
+          "تجاهل نتيجة ارتفاع مؤشر INR إذا لم تظهر أي أعراض نزيف"
         ],
         correctIndex: 0,
         explanation: "Bleeding risk needs prompt action. Check for bleeding, observations and haemoglobin while reversal is arranged.",
@@ -10530,16 +10530,16 @@ export const LEVEL_06_QUIZZES: QuizSet[] = [
         question: "Which habit most improves medication safety over a career?",
         questionAr: "أي عادة تحسن سلامة الأدوية مدى المهنة أكثر؟",
         options: [
-          "Relying on memory",
+          "Relying entirely on recall without double-checking entries",
           "Consistent checks, honest reporting and deliberate practice",
-          "Skipping checks when experienced",
-          "Avoiding difficult cases"
+          "Skipping verification steps after years of clinical rotation",
+          "Avoiding complex patient scenarios during final placements"
         ],
         optionsAr: [
-          "الاعتماد على الذاكرة",
+          "الاعتماد كليًّا على الذاكرة دون إعادة التحقق من البيانات المدخلة",
           "الفحوصات المتسقة، الإبلاغ الصادق والممارسة المتعمدة",
-          "تخطي الفحوصات عند اكتساب الخبرة",
-          "تجنب الحالات الصعبة"
+          "تخطي خطوات التحقق بعد سنوات من التدريب السريري المتناوب",
+          "تجنب السيناريوهات المعقدة المتعلقة بالمرضى خلال فترة التدريب النهائي"
         ],
         correctIndex: 1,
         explanation: "Consistency beats confidence. Habits protect patients on tired days when memory and confidence fail.",
