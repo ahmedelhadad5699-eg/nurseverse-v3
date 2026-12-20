@@ -9,43 +9,43 @@ export default {
     {
       en: [
         "Tell me what brought you to hospital today.",
-        "Is the pain sharp or dull?",
-        "Have you ever had surgery?",
-        "Do you take any medicines at home?"
+        "Is the pain you feel sharp or dull in nature?",
+        "Have you ever had surgery in your life before?",
+        "Do you take any specific medicines at home?"
       ],
       ar: [
         "أخبرني بما أتى بك إلى المستشفى اليوم.",
-        "هل الألم حاد أم خفيف؟",
-        "هل أجريت أي جراحة من قبل؟",
-        "هل تتناول أي أدوية في البيت؟"
+        "هل الألم الذي تشعر به حاد أم خفيف في طبيعته؟",
+        "هل أجريت أي عملية جراحية في حياتك من قبل؟",
+        "هل تتناول أي أدوية محددة في المنزل؟"
       ]
     },
     {
       en: [
         "preserve the meaning and emphasis the patient intended",
-        "keep the record shorter",
-        "avoid writing objective data",
-        "satisfy the pharmacy request"
+        "keep the medical record entry shorter by omitting descriptive details",
+        "avoid writing objective data in the chart to save documentation time",
+        "satisfy the pharmacy request for medication history with a brief list"
       ],
       ar: [
         "الحفاظ على المعنى والتركيز اللذين قصدهما المريض",
-        "إبقاء السجل أقصر",
-        "تجنب كتابة البيانات الموضوعية",
-        "تلبية طلب الصيدلية"
+        "إبقاء إدخال السجل الطبي أقصر بإغفال التفاصيل الوصفية",
+        "تجنب كتابة البيانات الموضوعية في الرسم البياني لتوفير وقت التوثيق",
+        "تلبية طلب الصيدلية لتاريخ الأدوية بقائمة موجزة"
       ]
     },
     {
       en: [
         "Tell me more about how it feels awful.",
-        "You should not use that word.",
-        "When did you last eat?",
-        "I will call the doctor now."
+        "You should not use that kind of language while you are here",
+        "When did you last eat a solid meal before feeling this way",
+        "I will call the doctor right now to come and see you"
       ],
       ar: [
         "أخبرني المزيد عن شعورك بهذا السوء.",
-        "يجب ألا تستخدم هذه الكلمة.",
-        "متى أكلت آخر مرة؟",
-        "سأتصل بالطبيب الآن."
+        "يجب ألا تستخدم هذا النوع من اللغة بينما أنت هنا",
+        "متى أكلت آخر وجبة صلبة قبل أن تشعر بهذا الشكل",
+        "سأستدعي الطبيب الآن ليأتي ويراك"
       ]
     },
     {
@@ -65,113 +65,113 @@ export default {
     {
       en: [
         "speak to the patient directly and let the interpreter translate",
-        "ask the interpreter to judge whether the patient is reliable",
-        "use the patient’s young child to save time",
-        "address all remarks to the interpreter in the third person"
+        "ask the interpreter to judge if the patient is reliable historian",
+        "use the patient's young child to save time during the visit today",
+        "address all remarks to the interpreter in the third person form"
       ],
       ar: [
         "التحدث إلى المريض مباشرة والسماح للمترجم بالترجمة",
-        "طلب تقييم المترجم عما إذا كان المريض موثوقاً",
-        "استخدام طفل المريض الصغير لتوفير الوقت",
-        "توجيه جميع الملاحظات إلى المترجم بصيغة الغائب"
+        "اطلب من المترجم الحكم على ما إذا كان المريض مؤرخاً موثوقاً",
+        "استخدم طفل المريض الصغير لتوفير الوقت خلال الزيارة اليوم",
+        "وجّه جميع الملاحظات للمترجم بصيغة الغائب الرسمية"
       ]
     },
     {
       en: [
         "take the essential history now and complete the rest after analgesia",
-        "postpone the whole history until discharge",
-        "document that the patient was uncooperative",
-        "ask a relative to answer for the patient"
+        "postpone the whole history until the patient is discharged home later",
+        "document that the patient was uncooperative during the assessment now",
+        "ask a relative to answer for the patient about the symptoms present"
       ],
       ar: [
         "أخذ التاريخ الأساسي الآن وإكمال الباقي بعد مسكنات الألم",
-        "تأجيل التاريخ بأكمله حتى خروج المريض",
-        "توثيق أن المريض لم يكن متعاوناً",
-        "طلب الإجابة من قريب للمريض نيابة عنه"
+        "أجل التاريخ الكامل حتى يتم خروج المريض للمنزل لاحقاً",
+        "وثق أن المريض كان غير متعاون أثناء التقييم الآن",
+        "اطلب من أحد الأقارب الإجابة عن المريض حول الأعراض الموجودة"
       ]
     },
     {
       en: [
         "You don’t have any chest pain, do you?",
-        "Where exactly is the discomfort?",
-        "What makes the pain worse?",
-        "How long has the pain lasted?"
+        "Where exactly is the discomfort located?",
+        "What makes the pain worse for you?",
+        "How long has the pain lasted so far?"
       ],
       ar: [
         "أنت لا تعاني من أي ألم في الصدر، أليس كذلك؟",
-        "أين مكان عدم الراحة بالضبط؟",
-        "ما الذي يزيد الألم سوءاً؟",
-        "كم استمر الألم؟"
+        "أين مكان عدم الراحة بالضبط في الجسم؟",
+        "ما الذي يزيد الألم سوءاً بالنسبة لك؟",
+        "كم استمر الألم حتى الآن بالضبط؟"
       ]
     },
     {
       en: [
         "face the patient, speak clearly at normal volume and confirm understanding",
-        "shout each question louder than the last",
-        "stop asking and rely on the family only",
-        "write the answers yourself from assumption"
+        "raise your voice progressively with each repeated question you ask them",
+        "cease direct questioning and depend solely on the family for answers now",
+        "document the answers based on your own assumptions about the patient's condition"
       ],
       ar: [
         "مواجهة المريض، والتحدث بوضوح بصوت طبيعي وتأكيد الفهم",
-        "الصراخ بكل سؤال بصوت أعلى من السابق",
-        "التوقف عن طرح الأسئلة والاعتماد على العائلة فقط",
-        "كتابة الإجابات بنفسك بناءً على افتراض"
+        "ارفع صوتك تدريجياً مع كل سؤال مكرر تطرحه عليهم",
+        "توقف عن الاستجواب المباشر واعتمد فقط على العائلة للإجابات الآن",
+        "وثق الإجابات بناءً على افتراضاتك الخاصة حول حالة المريض"
       ]
     },
     {
       en: [
         "falls, current medicines and when the dizziness occurs",
-        "the patient’s preferred room temperature",
-        "which pharmacy supplies the medicines",
-        "how many pillows the patient owns"
+        "the patient's preferred ambient temperature in the hospital room setting",
+        "which specific pharmacy currently supplies the patient's medicines regularly",
+        "how many pillows the patient currently owns at home for sleeping"
       ],
       ar: [
         "السقوط، والأدوية الحالية، ومتى يحدث الدوار",
-        "درجة حرارة الغرفة المفضلة لدى المريض",
-        "الصيدلية التي توفر الأدوية",
-        "عدد الوسائد التي يمتلكها المريض"
+        "درجة الحرارة المحيطة المفضلة للمريض في غرفة المستشفى",
+        "أي صيدلية محددة تزود أدوية المريض بانتظام حالياً",
+        "كم عدد الوسائد التي يمتلكها المريض حالياً في المنزل للنوم"
       ]
     },
     {
       en: [
         "acknowledge the disclosure, ask what happened and follow the safeguarding pathway privately",
-        "promise absolute secrecy from every member of staff",
-        "telephone the partner to check the story",
-        "record it in the corridor notes so the team sees it"
+        "promise absolute secrecy from every member of the clinical team involved in care",
+        "telephone the partner immediately to verify the account given by the patient",
+        "document the disclosure in the shared ward notes so the whole team can read it"
       ],
       ar: [
         "الاعتراف بالإفصاح، والسؤال عما حدث، ومتابعة مسار الحماية بشكل سرّي",
-        "الوعد بسرية تامة عن كل فرد من طاقم العمل",
-        "الالاتصال بالشريك للتحقق من القصة",
-        "تسجيله في ملاحظات الممر عبر الممر ليرى الفريق"
+        "الوعد بالسرية التامة من كل فرد في الفريق السريري المشارك في الرعاية",
+        "الاتصال بالشريك فوراً للتحقق من الرواية التي قدمها المريض",
+        "توثيق الإفصاح في ملاحظات الجناح المشتركة ليطلع عليها الفريق بالكامل"
       ]
     },
     {
       en: [
         "pause, acknowledge the feeling and offer to continue when the patient is ready",
-        "move quickly to the next question to save time",
-        "tell the patient that crying is unnecessary",
-        "leave the room without explanation"
+        "proceed immediately to the next item to maintain the flow of the history",
+        "inform the patient that showing emotion is inappropriate in this setting",
+        "exit the room silently to allow the patient to compose themselves alone"
       ],
       ar: [
         "التوقف، والاعتراف بالش شعور، وعرض متابعة الحديث عندما يكون المريض مستعداً",
-        "الانتقال بسرعة إلى السؤال التالي لتوفير الوقت",
-        "إخبار المريض بأن البكاء غير ضروري",
-        "مغادرة الغرفة دون توضيح"
+        "الانتقال فوراً إلى البند التالي للحفاظ على سير أخذ القصة المرضية",
+        "إخبار المريض أن إظهار الانفعال غير مناسب في هذا السياق",
+        "مغادرة الغرفة بصمت للسماح للمريض بالهدوء والتعافي بمفرده"
       ]
     },
     {
       en: [
         "verify against the patient’s own list, the pill bottles or the pharmacy record",
-        "record \"no regular medicines\" and continue",
-        "ask the patient to estimate each dose",
-        "accept the family’s memory without checking"
+        "document that the patient takes no regular medications and proceed with care",
+        "ask the patient to guess the specific dosage and frequency of each drug",
+        "accept the family’s recollection of the list without any further verification"
       ],
       ar: [
         "التحقق مقابل قائمة المريض الخاصة، أو زجاجات الأدوية، أو سجل الصيدلية",
-        "تسجيل \"لا توجد أدوية منتظمة\" والاستمرار",
-        "طلب تقدير كل جرعة من المريض",
-        "قبول ذاكرة الأسرة دون تحقق"
+        "توثيق أن المريض لا يتناول أدوية منتظمة والمضي قدماً في تقديم الرعاية",
+        "طلب تخمين الجرعة المحددة وتكرار كل دواء من المريض",
+        "قبول تذكّر الأسرة للقائمة دون أي تحقق إضافي"
       ]
     }
   ],
@@ -179,15 +179,15 @@ export default {
     {
       en: [
         "a structured symptom screen across body systems",
-        "a physical examination of every organ",
-        "a laboratory panel ordered by the doctor",
-        "a summary written at discharge"
+        "a comprehensive physical examination of each organ system",
+        "a laboratory panel selected by the attending physician",
+        "a discharge summary written by the nursing staff"
       ],
       ar: [
         "فحص أعراض منظم عبر أجهزة الجسم",
-        "فحص سريري لكل عضو",
-        "لوحة مخبرية طلبها الطبيب",
-        "ملخص مكتوب عند الخروج"
+        "فحص بدّي شامل لكل نظام عضوي",
+        "لوحة مختبرية مختارة من قبل الطبيب المعالج",
+        "ملخص الخروج مكتوب من قبل الطاقم التمريضي"
       ]
     },
     {
@@ -207,127 +207,127 @@ export default {
     {
       en: [
         "pertinent negatives for the respiratory system",
-        "an omission in the history",
-        "a normal chest radiograph",
-        "a reason to end the interview"
+        "an omission noted in the patient’s medical history",
+        "a normal chest radiograph obtained during assessment",
+        "a reason for concluding the interview early"
       ],
       ar: [
         "سلبيات ذات صلة بالجهاز التنفسي",
-        "إغفال في التاريخ المرضي",
-        "تصوير شعاعي طبيعي للصدر",
-        "سبب لإنهاء المقابلة"
+        "إغفال ملاحظ في التاريخ الطبي للمريض",
+        "تصوير شعاعي للصدر طبيعي خلال التقييم",
+        "سبب لإنهاء المقابلة مبكرًا"
       ]
     },
     {
       en: [
         "Do you have burning or pain when you pass urine?",
-        "Have you noticed a change in your hearing?",
-        "Do your joints feel stiff in the morning?",
-        "How many hours do you sleep each night?"
+        "Have you noticed any recent changes in your hearing ability?",
+        "Do your joints feel stiff when you wake up in the morning?",
+        "How many hours of sleep do you typically get each night?"
       ],
       ar: [
         "هل تعاني من حرقة أو ألم عند التبول؟",
-        "هل لاحظت تغيراً في سمعك؟",
-        "هل تشعر بتيبس مفاصلك في الصباح؟",
-        "كم ساعة تنام كل ليلة؟"
+        "هل لاحظت أي تغييرات حديثة في قدرات سمعك؟",
+        "هل تشعر بتيبس مفاصلك عند الاستيقاظ في الصباح؟",
+        "كم عدد ساعات النوم التي تحصل عليها عادةً كل ليلة؟"
       ]
     },
     {
       en: [
         "explore appetite, bowel habit, fever and night sweats in detail",
-        "record the weight and continue the schedule",
-        "assume it is the effect of a new diet",
-        "order an X-ray before asking anything else"
+        "record the patient’s weight and continue with the scheduled follow‑ups",
+        "assume the weight loss is a consequence of a newly adopted diet plan",
+        "order a chest X‑ray before asking any additional questions"
       ],
       ar: [
         "استكشاف الشهية، وعادات الأمعاء، والحرارة، والتعرق الليلي بالتفصيل",
-        "تسجيل الوزن ومتابعة الجدول",
-        "افترض أنه تأثير نظام غذائي جديد",
-        "طلب صورة أشعة قبل السؤال عن أي شيء آخر"
+        "سجل وزن المريض واستمر مع المتابعات المجدولة",
+        "افترض أن فقدان الوزن نتيجة لبرنامج غذائي جديد",
+        "اطلب أشعة صدرية قبل طرح أي أسئلة إضافية"
       ]
     },
     {
       en: [
         "Breathlessness on exertion, orthopnoea and ankle swelling",
-        "Sore throat, knee stiffness and mild headache",
-        "Hair thinning, dental pain and blurred near vision",
-        "Itchy scalp, ear wax and constipation"
+        "sore throat, knee stiffness, and a mild headache that occurs intermittently",
+        "hair thinning, dental pain, and blurred vision when focusing on near objects",
+        "itchy scalp, ear wax buildup, and chronic constipation despite dietary changes"
       ],
       ar: [
         "ضيق التنفس عند الجهد، ضيق التنفس الاستلقائي، وتورم الكاحلين",
-        "التهاب الحلق، تيبس الركبة، والصداع الخفيف",
-        "تساقط الشعر، ألم الأسنان، وتشوش الرؤية القريبة",
-        "حكة فروة الرأس، شمع الأذن، والإمساك"
+        "حساسية الحلق، تيبس الركبة، وصداع خفيف يحدث بين الحين والآخر",
+        "تساقط الشعر، ألم الأسنان، وتشوش الرؤية عند التركيز على الأجسام القريبة",
+        "حكة فروة الرأس، تراكم شمع الأذن، والإمساك المزمن رغم التغييرات الغذائية"
       ]
     },
     {
       en: [
         "Whether it comes on standing and whether there is palpitation or focal weakness",
-        "Whether the patient finds the room too warm",
-        "Which pharmacy dispensed the tablets",
-        "How many pillows the patient prefers"
+        "whether the patient feels the room temperature is excessively warm",
+        "which pharmacy dispensed the prescribed tablets to the patient",
+        "how many pillows the patient prefers to use while sleeping"
       ],
       ar: [
         "ما إذا كان يحدث عند الوقوف وما إذا كان هناك خفقان أو ضعف موضعي",
-        "ما إذا كان المريض يجد الغرفة حارة جداً",
-        "الصيدلية التي صرفت الأقراص",
-        "عدد الوسائد التي يفضلها المريض"
+        "ما إذا كان المريض يشعر بأن درجة حرارة الغرفة مرتفعة للغاية",
+        "أي صيدلية صرفت أقراص المريض الموصوفة",
+        "عدد الوسائد التي يفضلها المريض أثناء النوم"
       ]
     },
     {
       en: [
         "obtain a collateral history, record the source, and still address the patient directly",
-        "accept the daughter’s answers without comment",
-        "ask the daughter to leave before any question is asked",
-        "record the answers as the mother’s own words"
+        "accept the daughter’s responses as accurate and final without question",
+        "ask the daughter to leave the room before any questions are asked to the mother",
+        "record the daughter’s explanations in the chart as if they were the mother’s own words"
       ],
       ar: [
         "الحصول على تاريخ تكميلي، وتسجيل المصدر، مع الاستمرار في مخاطبة المريض مباشرة",
-        "قبول إجابات الابنة دون تعليق",
-        "طلب مغادرة الابنة قبل طرح أي سؤال",
-        "تسجيل الإجابات بكلمات الأم نفسها"
+        "قبول إجابات الابنة باعتبارها دقيقة ونهائية دون طرح أي أسئلة إضافية",
+        "طلب مغادرة الابنة الغرفة قبل طرح أي أسئلة على الأم",
+        "تسجيل شرح الابنة في السجل الطبي وكأنه كلمات الأم نفسها حرفياً"
       ]
     },
     {
       en: [
         "New numbness in the saddle area with difficulty passing urine",
-        "Pain that is worse after gardening",
-        "Pain that eases with rest",
-        "Occasional stiffness on waking"
+        "Pain that becomes worse after gardening or lifting heavy objects",
+        "Pain that eases significantly with rest and lying down in a supine position",
+        "Occasional stiffness on waking that resolves after mild movement"
       ],
       ar: [
         "خدر جديد في منطقة السرج مع صعوبة في التبول",
-        "ألم يزداد سوءاً بعد العمل في الحديقة",
-        "ألم يخف بالراحة",
-        "تيبس عرضي عند الاستيقاظ"
+        "ألم يزداد سوءاً بعد العمل في الحديقة أو رفع الأشياء الثقيلة",
+        "ألم يخف بشكل كبير مع الراحة والاستلقاء في وضع الاستلقاء",
+        "تيبس عرضي عند الاستيقاظ يزول بعد الحركة الخفيفة"
       ]
     },
     {
       en: [
         "probe syncope, chest discomfort and exercise tolerance, then trigger a focused cardiac assessment",
-        "close the cardiac section because chest pain is absent",
-        "record only the palpitations and continue",
-        "wait for the next routine review before acting"
+        "close the cardiac section of the review because chest pain is currently absent now",
+        "record only the reported palpitations and continue to the next system review",
+        "wait for the next routine review before acting on these new symptoms reported"
       ],
       ar: [
         "استقصاء الإغماء، وعدم الراحة في الصدر، وقدرة التحمل للجهد، ثم بدء تقييم قلبي مركز",
-        "إغلاق قسم القلب لغياب ألم الصدر",
-        "تسجيل الخفقان فقط والمتابعة",
-        "انتظار المراجعة الروتينية التالية قبل التصرف"
+        "إغلاق قسم القلب في المراجعة لأن ألم الصدر غائب حالياً الآن",
+        "تسجيل الخفقان المبلغ عنه فقط والمتابعة إلى مراجعة الجهاز التالي",
+        "الانتظار للمراجعة الروتينية القادمة قبل التصرف على هذه الأعراض الجديدة المبلغ عنها"
       ]
     },
     {
       en: [
         "characterise the amount, frequency and any fever or weight loss, then escalate the finding",
-        "record no haemoptysis because it happened once",
-        "advise the patient to drink more fluids and continue",
-        "repeat the question at the next clinic visit"
+        "document the single episode as insignificant and close the record",
+        "recommend increased fluid intake and monitor symptoms at home",
+        "defer further assessment until the next scheduled outpatient visit"
       ],
       ar: [
         "تحديد الكمية، والتكرار، وأي حمى أو فقدان وزن، ثم تصعيد النتيجة",
-        "تسجيل عدم وجود نفث دموي لأنه حدث مرة واحدة",
-        "نصح المريض بشرب المزيد من السوائل والمتابعة",
-        "تكرار السؤال في زيارة العيادة القادمة"
+        "توثيق الحادثة الواحدة كغير مهمة وإغلاق السجل",
+        "توصية بزيادة شرب السوائل ومراقبة الأعراض في المنزل",
+        "تأجيل التقييم الإضافي حتى موعد العيادة الخارجية القادم"
       ]
     },
     {
@@ -363,15 +363,15 @@ export default {
     {
       en: [
         "high-pitched sounds such as breath and bowel sounds",
-        "low-pitched murmurs only",
-        "measuring blood pressure by ear",
-        "hearing fetal heart tones in early pregnancy"
+        "focus solely on detecting low‑frequency murmurs and bruits",
+        "use a stethoscope to gauge blood pressure via the ear",
+        "listen to fetal heart tones during the first trimester"
       ],
       ar: [
         "الأصوات عالية النبرة مثل أصوات التنفس والأمعاء",
-        "اللغط منخفض النبرة فقط",
-        "قياس ضغط الدم بالأذن",
-        "سماع أصوات قلب الجنين في الحمل المبكر"
+        "التركيز فقط على كشف النفخات والأزيز منخفضي التردد",
+        "استخدام السماعة لقياس ضغط الدم عبر الأذن",
+        "الاستماع لنبض قلب الجنين خلال الثلث الأول من الحمل"
       ]
     },
     {
@@ -419,15 +419,15 @@ export default {
     {
       en: [
         "listen for a full five minutes before concluding they are absent",
-        "palpate deeply to stimulate the bowel",
-        "percuss firmly to restart peristalsis",
-        "document absent sounds after ten seconds"
+        "deeply palpate the abdomen to provoke bowel activity",
+        "percuss firmly to attempt to restart peristaltic waves",
+        "record the absence of sounds after ten seconds of listening"
       ],
       ar: [
         "الاستماع لمدة خمس دقائق كاملة قبل الاستنتاج بأنها غائبة",
-        "الجس بعمق لتحفيز الأمعاء",
-        "القرع بقوة لإعادة بدء الحركة الدودية",
-        "توثيق غياب الأصوات بعد عشر ثوانٍ"
+        "يدلك بعمق البطن لإثارة نشاط الأمعاء",
+        "يطرق بقوة لمحاولة إعادة تشغيل موجات الحركة المعوية",
+        "تسجل غياب الأصوات بعد عشر ثوانٍ من الاستماع"
       ]
     },
     {
@@ -461,57 +461,57 @@ export default {
     {
       en: [
         "stop, return to light palpation and ask about the pain",
-        "continue quickly to finish the examination",
-        "press harder to test for rebound",
-        "record the abdomen as normal"
+        "continue quickly to finish the abdominal examination",
+        "apply more pressure to assess for rebound tenderness",
+        "document the abdomen as normal despite the patient's discomfort"
       ],
       ar: [
         "التوقف، والعودة إلى الجس الخفيف والسؤال عن الألم",
-        "المتابعة بسرعة لإنهاء الفحص",
-        "الضغط بقوة أكبر لاختبار الارتداد",
-        "توثيق البطن على أنه طبيعي"
+        "تستمر بسرعة لإكمال الفحص البطني",
+        "تضغط أكثر لتقييم ألم الانعكاس",
+        "تسجل البطن على أنه طبيعي على الرغم من عدم راحة المريض"
       ]
     },
     {
       en: [
         "stop deep palpation, document the finding and report it urgently",
-        "measure its size with deep pressure",
-        "percuss it firmly to confirm the pulsation",
-        "ignore it if the patient feels no pain"
+        "measure the pulsating mass using deep pressure during palpation",
+        "percuss the area firmly to confirm the presence of pulsation",
+        "ignore the finding if the patient reports no pain or discomfort"
       ],
       ar: [
         "التوقف عن الجس العميق، وتوثيق النتيجة والإبلاغ عنها بشكل عاجل",
-        "قياس حجمها بضغط عميق",
-        "قرعها بقوة لتأكيد النبض",
-        "تجاهلها إذا لم يشعر المريض بأي ألم"
+        "تقيس الكتلة النابضة بالضغط العميق أثناء اللمس",
+        "تطرق المنطقة بقوة لتأكيد وجود النبض",
+        "تتجاهل النتيجة إذا لم يذكر المريض ألمًا أو انزعاجًا"
       ]
     },
     {
       en: [
         "hyperinflation from chronic airflow obstruction",
-        "a small pleural effusion",
-        "consolidation from pneumonia",
-        "normal findings that need no interpretation"
+        "suggest a small pleural effusion as the cause of hyperresonance",
+        "attribute the findings to consolidation from pneumonia",
+        "interpret the findings as normal and require no further action"
       ],
       ar: [
         "فرط الانتفاخ الناتج عن انسداد مجرى الهواء المزمن",
-        "انصباب جنبي صغير",
-        "انصمام رئوي بسبب الالتهاب الرئوي",
-        "نتائج طبيعية لا تحتاج إلى تفسير"
+        "يشير إلى انصباب صفاقي صغير كسبب للترنح",
+        "يُعزى النتائج إلى التكتل الناتج عن التهاب الرئة",
+        "يفسر النتائج على أنها طبيعية ولا تحتاج إلى مزيد من الإجراءات"
       ]
     },
     {
       en: [
         "atelectatic crackles from shallow breathing",
-        "pulmonary oedema",
-        "consolidation needing antibiotics",
-        "a pleural rub"
+        "interpret the sounds as pulmonary oedema requiring diuretics",
+        "consider the crackles as consolidation necessitating antibiotics",
+        "label the finding as a pleural rub without further evaluation"
       ],
       ar: [
         "خر اخر انخماصية ناتجة عن التنفس السطحي",
-        "وذمة رئوية",
-        "انصمام يحتاج إلى مضادات حيوية",
-        "احتكاك جنبي"
+        "يفسر الأصوات كاحتشاء رئوي يتطلب مدرات البول",
+        "يعتبر الرشات كالتكتل الذي يتطلب مضادات حيوية",
+        "يُصنف النتيجة كحزام صفاقي دون تقييم إضافي"
       ]
     }
   ],
@@ -589,57 +589,57 @@ export default {
     {
       en: [
         "awareness changes the rate and depth of breathing",
-        "patients cannot count their own breaths",
-        "it saves time on a busy shift",
-        "the count must be done before the pulse"
+        "patients are unable to count their own breaths",
+        "it saves time for the nurse during a busy shift",
+        "the count must be done before the pulse is taken"
       ],
       ar: [
         "الوعي يغير معدل وعمق التنفس",
-        "لا يستطيع المرضى عد أنفاسهم",
-        "يوفر الوقت في مناوبة مزدحمة",
-        "يجب إجراء العد قبل النبض"
+        "المرضى غير قادرين على عدّ أنفاسهم بأنفسهم",
+        "يوفر الوقت للممرض أثناء المناوبة المزدحمة",
+        "يجب إجراء العدّ قبل أخذ النبض"
       ]
     },
     {
       en: [
         "document a pulse deficit of 18 and report it",
         "record the radial rate as the true pulse",
-        "add the two figures together",
-        "recheck in four hours"
+        "add the two figures together for the chart",
+        "recheck the rates in four hours time"
       ],
       ar: [
         "توثيق عجز في النبض بـ 18 والإبلاغ عنه",
-        "تسجيل المعدل الكعبري كنبض حقيقي",
-        "جمع الرقمين معاً",
-        "إعادة الفحص خلال أربع ساعات"
+        "تسجيل المعدل الشراعي كنبض حقيقي",
+        "جمع العددين معًا للتسجيل في الملف",
+        "إعادة فحص المعدلات بعد أربع ساعات"
       ]
     },
     {
       en: [
         "orthostatic hypotension that needs action",
         "normal variation needing no action",
-        "evidence of hypertension",
+        "evidence of hypertension requiring treatment",
         "a measurement error to repeat tomorrow"
       ],
       ar: [
         "هبوط ضغط دم وضعي يحتاج إلى تدخل",
-        "تغير طبيعي لا يحتاج إلى تدخل",
-        "دليل على ارتفاع ضغط الدم",
-        "خطأ في القياس يجب إعادته غداً"
+        "تغير طبيعي لا يتطلب أي إجراء",
+        "دليل على ارتفاع ضغط الدم يتطلب علاجًا",
+        "خطأ في القياس يجب تكراره غدًا"
       ]
     },
     {
       en: [
         "Checking the plethysmographic waveform and probe position",
-        "Reading through dark nail polish without change",
-        "Taking the reading from a cold, pale finger",
-        "Relying on the number when the patient is moving"
+        "Reading through dark nail polish without any modification",
+        "Taking the reading from a cold, pale finger with poor perfusion",
+        "Relying on the number when the patient is moving constantly"
       ],
       ar: [
         "التحقق من شكل موجة النبض وموضع المسبار",
-        "القراءة عبر طلاء الأظافر الداكن دون تغيير",
-        "أخذ القراءة من إصبع بارد وشاحب",
-        "الاعتماد على الرقم عندما يتحرك المريض"
+        "قراءة القياس عبر طلاء أظافر داكن دون أي تعديل",
+        "أخذ القراءة من إصبع بارد وشاحب يعاني من ضعف في التروية",
+        "الاعتماد على الرقم عندما يكون المريض يتحرك بشكل مستمر"
       ]
     },
     {
@@ -659,29 +659,29 @@ export default {
     {
       en: [
         "Shock can be present without tachycardia in this patient",
-        "The normal pulse excludes hypovolaemia",
-        "The blood pressure reading must be wrong",
-        "No action is needed until the pulse rises"
+        "The normal pulse rate completely excludes hypovolaemia",
+        "The blood pressure reading must be erroneous or incorrect",
+        "No action is needed until the pulse rises significantly"
       ],
       ar: [
         "يمكن أن تكون الصدمة موجودة دون تسرع في نبضات القلب لدى هذا المريض",
-        "النبض الطبيعي ينفي نقص حجم الدم",
-        "قراءة ضغط الدم يجب أن تكون خاطئة",
-        "لا داعي لأي إجراء حتى يرتفع النبض"
+        "معدل النبض الطبيعي يستبعد تمامًا وجود نقص حجم الدم",
+        "يجب أن تكون قراءة ضغط الدم خاطئة أو غير صحيحة",
+        "لا يلزم اتخاذ أي إجراء حتى يرتفع النبض بشكل ملحوظ"
       ]
     },
     {
       en: [
         "compare with the prescribed target range and their baseline before changing oxygen",
-        "increase oxygen to maximum immediately",
-        "stop oxygen to avoid carbon dioxide retention",
-        "record the value and wait for the next round"
+        "increase the oxygen flow to the maximum setting immediately",
+        "stop the oxygen supply to avoid carbon dioxide retention",
+        "record the value and wait for the next scheduled round"
       ],
       ar: [
         "المقارنة مع النطاق المستهدف الموصوف وقيمته الأساسية قبل تغيير الأكسجين",
-        "زيادة الأكسجين إلى الحد الأقصى فوراً",
-        "إيقاف الأكسجين لتجنب احتباس ثاني أكسيد الكربون",
-        "تسجيل القيمة والانتظار للجولة التالية"
+        "زيادة تدفق الأكسجين إلى الحد الأقصى فورًا دون تردد",
+        "إيقاف إمداد الأكسجين لتجنب احتباس ثاني أكسيد الكربون",
+        "تسجيل القيمة والانتظار حتى الجولة المجدولة التالية"
       ]
     }
   ],
@@ -717,15 +717,15 @@ export default {
     {
       en: [
         "a late sign of compensation failing",
-        "the earliest sign of sepsis",
-        "always a measurement error",
-        "unrelated to perfusion"
+        "the earliest indicator of sepsis onset",
+        "a measurement error that must be verified",
+        "not related to tissue perfusion status"
       ],
       ar: [
         "علامة متأخرة لفشل التعويض",
-        "أبكر علامة للإنتان",
-        "خطأ في القياس دائماً",
-        "غير مرتبط بالتروية"
+        "أبكر مؤشر لبدء الإنتان",
+        "خطأ قياس يجب التحقق منه",
+        "غير متعلق بحالة التروية الأنسجية"
       ]
     },
     {
@@ -745,57 +745,57 @@ export default {
     {
       en: [
         "escalate now, quoting the series and the saturation trend",
-        "wait for the next scheduled observations",
-        "record the latest values and continue the round",
-        "reassure the patient that all values remain near normal"
+        "wait for the next scheduled observation set",
+        "record the latest values and resume the nursing round",
+        "reassure the patient that all values remain within normal limits"
       ],
       ar: [
         "التصعيد الآن، مع ذكر السلسلة واتجاه التشبع",
-        "انتظار الملاحظات المجدولة التالية",
-        "تسجيل أحدث القيم ومتابعة الجولة",
-        "طمأنة المريض بأن جميع القيم تظل قريبة من الطبيعي"
+        "انتظار المجموعة التالية من الملاحظات المجدولة",
+        "سجل القيم الأخيرة واستأنف الجولة التمريضية",
+        "طمأنة المريض بأن جميع القيم لا تزال ضمن الحدود الطبيعية"
       ]
     },
     {
       en: [
         "check for pain, anxiety, recent activity and a full bladder",
-        "give a beta blocker",
-        "repeat the count in four hours",
-        "document tachycardia and take no other step"
+        "give a beta‑blocker to lower the heart rate before finding the cause",
+        "wait four hours and then count the radial pulse a second time",
+        "chart the tachycardia in the notes and do nothing else for now"
       ],
       ar: [
         "التحقق من الألم والقلق والنشاط الحديث وامتلاء المثانة",
-        "إعطاء حاصظ بيتا",
-        "إعادة العد خلال أربع ساعات",
-        "توثيق تسرع القلب وعدم اتخاذ أي خطوة أخرى"
+        "أعطِ حاصِرَ بيتا لخفض مُعَدَّل النَبض قبلَ تَحَرِّي السَبب",
+        "انتظِر أربَعَ ساعاتٍ ثُمَّ عُدَّ النَبضَ الرُّسغِيَّ مَرَّةً أُخرى",
+        "سَجِّلِ التَّسرُّعَ القَلبِيَّ في المَلَفِّ وَلا تَفعَل شَيئاً آخَرَ حَالِيًّا"
       ]
     },
     {
       en: [
         "Falling pulse with rising urine output",
-        "Rising pulse with falling urine output",
-        "Falling blood pressure with warm skin",
-        "Rising respiratory rate with stable saturation"
+        "pulse rising while urine output keeps dropping steadily",
+        "blood pressure falling even though the skin feels warm to touch",
+        "respiratory rate climbing higher with oxygen saturation unchanged"
       ],
       ar: [
         "انخفاض النبض مع ارتفاع إدرار البول",
-        "ارتفاع النبض مع انخفاض إدرار البول",
-        "انخفاض ضغط الدم مع جلد دافئ",
-        "ارتفاع معدل التنفس مع تشبع مستقر"
+        "نَبضٌ يَرتَفِعُ وَإِخرَاجُ البَولِ يَنخَفِضُ بِاستِمرَار",
+        "ضَغطُ الدَّمِ يَهبِطُ مَعَ شُعورِ الجِildِ بِالدَّفءِ لَمساً",
+        "مُعَدَّلُ التَّنَفُّسِ يَرتَفِعُ وَالتَّشَبُّعُ بِالأَكسِجِينِ ثَابِت"
       ]
     },
     {
       en: [
         "possible sepsis despite the absence of fever",
-        "a normal postoperative picture",
-        "anxiety as the only explanation",
-        "hypothermia needing warming only"
+        "a typical postoperative recovery pattern",
+        "anxiety alone explains the vital sign changes",
+        "hypothermia requiring only passive warming measures"
       ],
       ar: [
         "احتمال وجود إنتان رغم غياب الحمى",
-        "صورة ما بعد الجراحة الطبيعية",
-        "القلق التفسير الوحيد",
-        "انخفاض حرارة الجسم الذي يحتاج إلى تدفئة فقط"
+        "نمط عافيّة ما بعد الجراحة النموذجي",
+        "القلق وحده يفسّر تغيّر العلامات الحيوية",
+        "انخفاض حرارة الجسم يتطلب فقط إجراءات تدفئة سلبية"
       ]
     },
     {
@@ -815,15 +815,15 @@ export default {
     {
       en: [
         "escalate immediately to the team responsible and stay with the patient",
-        "repeat the observations in one hour and reassess",
-        "record the score and continue routine care",
-        "wait for the next medical round"
+        "repeat the observations in one hour and reassess the patient",
+        "record the score and continue with routine care",
+        "wait for the next scheduled medical round"
       ],
       ar: [
         "التصعيد الفوري للفريق المسؤول والبقاء مع المريض",
-        "إعادة الملاحظات في غضون ساعة وإعادة التقييم",
-        "تسجيل الدرجة ومتابعة الرعاية الروتينية",
-        "انتظار الجولة الطبية القادمة"
+        "إعادة الملاحظات في غضون ساعة وإعادة تقييم المريض",
+        "سجل الدرجة واستمر في الرعاية الروتينية",
+        "انتظار الجولة الطبية المجدولة التالية"
       ]
     },
     {
@@ -843,15 +843,15 @@ export default {
     {
       en: [
         "a meaningful rise above baseline that warrants assessment now",
-        "a normal value needing no comment",
-        "proof of anxiety that needs no review",
-        "an error because saturation is normal"
+        "a normal respiratory rate that requires no further comment or action",
+        "evidence of mild anxiety that does not warrant immediate review",
+        "an error, as the normal saturation suggests no issue"
       ],
       ar: [
         "ارتفاع معنوي عن خط الأساس يستوجب التقييم الآن",
-        "قيمة طبيعية لا تحتاج تعليقاً",
-        "دليل على القلق الذي لا يحتاج مراجعة",
-        "خطأ لأن التشبع طبيعي"
+        "معدل تنفس طبيعي لا يتطلب أي تعليق أو إجراء إضافي",
+        "دليل على قلق خفيف لا يستدعي مراجعة فورية",
+        "خطأ، إذ يشير التشبع الطبيعي إلى عدم وجود مشكلة"
       ]
     }
   ],
@@ -887,15 +887,15 @@ export default {
     {
       en: [
         "where the pain is and where it spreads",
-        "how severe the pain is",
-        "what relieves the pain",
-        "when the pain started"
+        "rate how severe the pain feels on a numeric scale",
+        "find out what makes the pain feel better or go away",
+        "pinpoint the exact time the pain first started"
       ],
       ar: [
         "أين مكان الألم وأين ينتشر",
-        "ما مدى شدة الألم",
-        "ما يخفف الألم",
-        "متى بدأ الألم"
+        "قَيِّم شِدَّةَ الأَلمِ عَلى مِقياسٍ عَدَدِي",
+        "اِكتَشِف ما يُخَفِّفُ الأَلمَ أَو يُزِيلُهُ",
+        "حَدِّد الوَقتَ الدَّقِيقَ لِبِدَايَةِ الأَلم"
       ]
     },
     {
@@ -915,85 +915,85 @@ export default {
     {
       en: [
         "The pattern of provocation, quality and radiation",
-        "The severity score",
-        "The patient’s age",
-        "The time of the next round"
+        "record the pain severity score",
+        "note the patient’s chronological age",
+        "document the timing of the next medication round"
       ],
       ar: [
         "نمط التحفيز والجودة والانتشار",
-        "درجة الشدة",
-        "عمر المريض",
-        "وقت الجولة القادمة"
+        "سجّل درجة شدة الألم",
+        "سجّل عمر المريض",
+        "سجّل توقيت الجولة التالية للدواء"
       ]
     },
     {
       en: [
         "treat the pain as reported and monitor closely for sedation and respiratory rate",
-        "withhold analgesia until the surgeon reviews the history",
-        "offer only non-drug measures",
-        "document drug-seeking behaviour without assessment"
+        "hold all analgesic medication until the surgeon reviews the opioid misuse history",
+        "offer only non‑pharmacologic comfort measures such as repositioning and ice packs",
+        "label the patient as drug‑seeking without performing a structured pain assessment"
       ],
       ar: [
         "علاج الألم كما يُبلغ عنه والمراقبة الحثيثة للتخدير ومعدل التنفس",
-        "حجب المسكنات حتى يراجع الجراح التاريخ المرضي",
-        "تقديم التدابير غير الدوائية فقط",
-        "توثيق سلوك البحث عن الأدوية دون تقييم"
+        "أَمسِك جَمِيعَ الأَدوِيَةِ المُسَكِّنَةِ حَتَّى يُرَاجِعَ الجَرَّاحُ تَارِيخَ إِسَاءَةِ الأَفْيُون",
+        "قَدِّم وَسَائِلَ رَاحَةٍ غَيرَ دَوَائِيَّةٍ فَحَسب مِثلَ تَغْيِيرِ الوَضعِيَّةِ وَكِيْسَاتِ الثَّلج",
+        "صِنِّف المَريضَ كَطَالِبِ مُخَدِّرٍ دُونَ إِجرَاءِ تَقييمٍ مُنَظَّمٍ لِلأَلم"
       ]
     },
     {
       en: [
         "record the response and reassess the need for further analgesia",
-        "wait two hours before the next assessment",
-        "record the pain as unchanged",
-        "give a second full dose immediately"
+        "delay the next formal pain reassessment for a full two hours after the dose",
+        "chart that the pain score remained unchanged despite giving intravenous morphine",
+        "give a second full intravenous morphine dose right away without reassessing first"
       ],
       ar: [
         "تسجيل الاستجابة وإعادة تقييم الحاجة لمزيد من المسكنات",
-        "انتظار ساعتين قبل التقييم التالي",
-        "تسجيل الألم على أنه لم يتغير",
-        "إعطاء جرعة كاملة ثانية فوراً"
+        "أَخِّر إِعادَةَ تَقييمِ الأَلمِ الرَّسمِيَّةِ لِسَاعَتَينِ كَامِلَتَينِ بَعدَ الجَرعَة",
+        "سَجِّل أَنَّ دَرَجَةَ الأَلمِ لَم تَتَغَيَّرْ رَغمَ إِعْطَاءِ المَورفِينِ الوَريدِيّ",
+        "أَعطِ جَرعَةً كَامِلَةً ثَانِيَةً مِنَ المَورفِينِ الوَريدِيّ فَوْراً دُونَ تَقييمٍ سَابِق"
       ]
     },
     {
       en: [
         "It feels like a weight on my chest and spreads to my jaw",
-        "It burns when I swallow hot drinks",
-        "It is worse when I bend my knee",
-        "It comes with a runny nose and sneezing"
+        "the pain burns when swallowing hot beverages",
+        "the pain worsens when the patient bends the knee",
+        "the pain accompanies a runny nose and sneezing"
       ],
       ar: [
         "يبدو وكأن ثقلاً على صدري وينتشر إلى فكي",
-        "يحرقة عندما أبلع المشروبات الساخنة",
-        "يكون أسوأ عندما أثني ركبتي",
-        "يأتي مع سيلان الأنف والعطس"
+        "الألم يحرق عند ابتلاع المشروبات الساخنة",
+        "الألم يزداد سوءاً عند ثني الركبة",
+        "الألم يصاحبه سيلان الأنف والعطس"
       ]
     },
     {
       en: [
         "use a translated scale and interpreter plus behavioural observation, documenting both",
-        "rely on the pulse rate alone",
-        "assume pain is absent until the patient complains",
-        "use the family’s guess as the official score"
+        "rely exclusively on the pulse rate to gauge pain intensity without using any validated tool or interpreter support",
+        "assume pain is absent until the patient explicitly complains despite grimacing and guarding behaviours observed",
+        "use the family's estimate as the official pain score instead of a translated scale and behavioural observation"
       ],
       ar: [
         "استخدام مقياس مترجم ومترجم فوري بالإضافة إلى الملاحظة السلوكية، وتوثيق كليهما",
-        "الاعتماد على معدل النبض وحده",
-        "افتراض غياب الألم حتى يشتكي المريض",
-        "استخدام تخمين العائلة كالدرجة الرسمية"
+        "الاعتماد الحصري على معدل النبض لتقييم شدة الألم دون استخدام أي أداة معتمدة أو دعم مترجم",
+        "افتراض غياب الألم حتى يشتكي المريض صراحة رغم ملاحظة سلوكيات التقطيب والحراسة",
+        "استخدام تقدير العائلة كنتيجة رسمية للألم بدلا من مقياس مترجم وملاحظة سلوكية"
       ]
     },
     {
       en: [
         "report the change for review of the analgesic plan, including a possible dose or route change",
-        "reassure the patient that tolerance is impossible",
-        "double the dose without an order",
-        "explain that pain is expected and cannot be improved"
+        "reassure the patient that opioid tolerance is physiologically impossible in this clinical context",
+        "administer a double dose of the current analgesic immediately without a new physician order",
+        "explain to the patient that constant pain is an expected symptom that cannot be further improved"
       ],
       ar: [
         "الإبلاغ عن التغير لمراجعة خطة المسكنات، بما في ذلك احتمال تغير الجرعة أو الطريق",
-        "طمأنة المريض بأن التحمل مستحيل",
-        "مضاعفة الجرعة بدون أمر طبي",
-        "شرح أن الألم متوقع ولا يمكن تحسينه"
+        "طمئن المريض إلى أن التسامح مع الأفيونيات مستحيل فسيولوجياً في هذا السياق السريري المحدد",
+        "إعطاء جرعة مضاعفة من مسكن الألم الحالي فوراً دون وجود وصفة طبية جديدة من الطبيب المعالج",
+        "شرح للمريض أن الألم المستمر عرض متوقع من المرض ولا يمكن تحسينه أو تخفيفه بشكل إضافي"
       ]
     },
     {
@@ -1013,15 +1013,15 @@ export default {
     {
       en: [
         "accept the reported score and assess further rather than judging by appearance",
-        "record a lower score based on behaviour",
-        "challenge the patient about the inconsistency",
-        "delay analgesia until the behaviour changes"
+        "document a lower pain score based on the patient's smiling and talking behavior",
+        "confront the patient directly to challenge the inconsistency between report and behavior",
+        "withhold analgesic medication until the patient's observable behavior matches the report"
       ],
       ar: [
         "قبول الدرجة المبلغ عنها والتقييم بشكل أكبر بدلاً من الحكم من خلال المظهر",
-        "تسجيل درجة أقل بناءً على السلوك",
-        "تحدي المريض بشأن التناقض",
-        "تأخير المسكنات حتى يتغير السلوك"
+        "توثيق درجة ألم أقل بناءً على سلوك المريض المتمثل في الابتسام والتحدث بهدوء",
+        "مواجهة المريض مباشرة للتحدي بشأن عدم الاتساق بين تقريره وسلوكه الظاهر",
+        "امتناع عن إعطاء دواء مسكن للألم حتى يتطابق سلوك المريض المرئي مع تقريره"
       ]
     }
   ],
@@ -1049,7 +1049,7 @@ export default {
       ],
       ar: [
         "مقياس وجوه وونغ-بيكر",
-        "مقياس التقييم الرقمي",
+        "مقياس التقييم الرقمي المعتمد",
         "مقياس التناظر البصري",
         "مقياس الوصف اللفظي"
       ]
@@ -1099,57 +1099,57 @@ export default {
     {
       en: [
         "use one tool consistently and compare only scores from that tool",
-        "average the two scores",
-        "treat the PAINAD score as the more accurate one",
-        "record the higher of the two as the official score"
+        "calculate the arithmetic mean of the two distinct scores",
+        "prioritize the PAINAD score because it is more objective",
+        "document the higher value as the definitive pain level"
       ],
       ar: [
         "استخدام أداة واحدة باستمرار ومقارنة الدرجات من تلك الأداة فقط",
-        "حساب متوسط الدرجتين",
-        "معاملة درجة PAINAD على أنها الأكثر دقة",
-        "تسجيل الدرجة الأعلى بين الاثنين كدرجة رسمية"
+        "احسب المتوسط الحسابي للدرجتين المختلفتين اللتين سُجلتا",
+        "أعطِ الأولوية لدرجة PAINAD لأنها أكثر موضوعية من المقياس الرقمي",
+        "وثّق القيمة الأعلى كقيمة نهائية لمستوى الألم لدى المريض"
       ]
     },
     {
       en: [
         "explain and rehearse the scale so the child understands it",
-        "use it silently to avoid influencing the answer",
-        "ask the parent to score instead",
-        "skip the scale and rely on crying"
+        "administer the scale silently to prevent bias",
+        "request the parent to select the face for the child",
+        "bypass the scale and observe the child's crying"
       ],
       ar: [
         "شرح المقياس والتدرب عليه ليفهمه الطفل",
-        "استخدامه بصمت لتجنب التأثير على الإجابة",
-        "طلب من الوالد التقييم بدلاً من ذلك",
-        "تخطي المقياس والاعتماد على البكاء"
+        "قدّم المقياس بصمت لتجنب التحيز في الإجابة",
+        "اطلب من الوالد اختيار الوجه نيابة عن الطفل",
+        "تجاوز المقياس وراقب بكاء الطفل فقط"
       ]
     },
     {
       en: [
         "wake the patient, check sedation and breathing, and follow the opioid safety protocol",
-        "leave the patient to sleep and recheck in two hours",
-        "give the next dose on schedule",
-        "record comfort and continue routine care"
+        "allow the patient to rest undisturbed and reassess in two hours",
+        "administer the next scheduled opioid dose without delay or adjustment",
+        "document the patient's comfort level and proceed with standard routine care"
       ],
       ar: [
         "إيقاظ المريض وفحص التخدير والتنفس واتباع بروتوكول سلامة الأفيونيات",
-        "ترك المريض ينام وإعادة الفحص خلال ساعتين",
-        "إعطاء الجرعة التالية في موعدها المحدد",
-        "تسجيل الراحة ومتابعة الرعاية الروتينية"
+        "اترك المريض ينام دون إزعاج وأعد التقييم خلال ساعتين من الآن",
+        "أعطِ الجرعة التالية من الأفيون في موعدها المحدد دون أي تأخير أو تعديل",
+        "سجل مستوى راحة المريض واستمر في تقديم الرعاية الروتينية القياسية"
       ]
     },
     {
       en: [
         "A level that allows sleep and desired activity",
-        "A score of zero at all times",
-        "No request for analgesia during the shift",
-        "A score below 8 at rest"
+        "A pain score of zero on every assessment",
+        "No request for analgesia during the entire shift",
+        "A pain score below 8 while at rest"
       ],
       ar: [
         "مستوى يسمح بالنوم والنشاط المرغوب",
-        "درجة صفر في كل الأوقات",
-        "عدم طلب المسكنات خلال المناوبة",
-        "درجة أقل من 8 في حالة الراحة"
+        "درجة ألم صفر في كل تقييم",
+        "عدم طلب المسكنات خلال المناوبة بأكملها",
+        "درجة ألم أقل من 8 أثناء الراحة"
       ]
     },
     {
@@ -1169,29 +1169,29 @@ export default {
     {
       en: [
         "assess the pain and contact the prescriber about the inadequate interval",
-        "give the next dose early without an order",
-        "tell the patient to wait two more hours without further assessment",
-        "record that the analgesia was effective"
+        "administer the next dose early without a new order violating the prescribed four hour interval",
+        "instruct the patient to wait two more hours without assessment despite reported pain score of five",
+        "document that the analgesia was fully effective contradicting the patient's current pain report"
       ],
       ar: [
         "تقييم الألم والاتصال بالطبيب المعالج بشأن الفاصل الزمني غير الكافي",
-        "إعطاء الجرعة التالية مبكراً بدون أمر",
-        "إخبار المريض بالانتظار ساعتين أخريين دون تقييم إضافي",
-        "تسجيل أن المسكنات كانت فعالة"
+        "إعطاء الجرعة القادمة مبكرا دون أمر جديد مخالفا الفاصل الزمني المحدد بأربع ساعات",
+        "تعليم المريض الانتظار ساعتين إضافيتين دون تقييم رغم الإبلاغ عن درجة ألم خمس",
+        "توثيق أن المسكن كان فعالا تماما متناقضا مع تقرير المريض الحالي عن الألم"
       ]
     },
     {
       en: [
         "respect the choice, provide the heat pack and reassess the pain afterwards",
-        "insist on the prescribed opioid",
-        "record that the patient has no pain",
-        "withdraw the offer of analgesia for the shift"
+        "insist the patient accept the prescribed opioid analgesic despite the clear refusal",
+        "document that the patient reports no pain currently after declining the offered medication",
+        "withdraw the offer of any further analgesia for the remainder of the current shift"
       ],
       ar: [
         "احترام الخيار، وتوفير الكمادة الدافئة وإعادة تقييم الألم بعد ذلك",
-        "الإصرار على الأفيون الموصوف",
-        "تسجيل أن المريض ليس لديه ألم",
-        "سحب عرض المسكنات للمناوبة"
+        "الإصرار على أن يقبل المريض المسكن الأفيوني الموصوف رغم الرفض الواضح",
+        "توثيق أن المريض يبلغ بعدم وجود ألم حالياً بعد رفض الدواء المعروض",
+        "سحب عرض أي مسكن إضافي لبقية مناوبة العمل الحالية"
       ]
     }
   ],
@@ -1199,15 +1199,15 @@ export default {
     {
       en: [
         "General survey",
-        "Abdomen",
-        "Extremities",
-        "Back"
+        "Abdominal inspection",
+        "Extremity circulation",
+        "Posterior back palpation"
       ],
       ar: [
         "المسح العام",
-        "البطن",
-        "الأطراف",
-        "الظهر"
+        "فحص البطن السريري",
+        "دورة الأطراف الدموية",
+        "فحص الظهر باللمس"
       ]
     },
     {
@@ -1241,127 +1241,127 @@ export default {
     {
       en: [
         "peripheral perfusion",
-        "hydration status only",
-        "nerve sensation",
-        "muscle strength"
+        "fluid volume status only",
+        "peripheral nerve sensation",
+        "skeletal muscle strength"
       ],
       ar: [
         "التروية المحيطية",
-        "حالة الإماهة فقط",
-        "الإحساس العصبي",
-        "قوة العضلات"
+        "حالة حجم السوائل فقط",
+        "الإحساس العصبي المحيطي",
+        "قوة العضلات الهيكلية"
       ]
     },
     {
       en: [
         "New hoarseness with drooling after thyroid surgery",
-        "A healed appendectomy scar",
-        "Mild dry skin on both shins",
-        "A missing lower molar"
+        "A fully healed appendectomy scar on the right lower quadrant",
+        "Mild dry skin observed on both shins during the physical exam",
+        "A missing lower molar tooth noted during the oral cavity inspection"
       ],
       ar: [
         "بحّة جديدة مع سيلان اللعاب بعد جراحة الغدة الدرقية",
-        "ندبة استئصال الزائدة الدودية الملتئمة",
-        "جفاف خفيف في الجلد على كلا الظنبوبين",
-        "ضرس سفلي مفقود"
+        "ندبة استئصال الزائدة الدودية الملتئمة تماماً في الربع السفلي الأيمن",
+        "جفاف خفيف في الجلد ملحوظ على كلا الظنبوبين أثناء الفحص البدني",
+        "ضرس سفلي مفقود ملحوظ أثناء فحص تجويف الفم والأسنان"
       ]
     },
     {
       en: [
         "compare with the right base, check for fever, cough and breathlessness, and report",
-        "record normal breath sounds",
-        "percuss the whole chest before listening again",
-        "ask the patient to cough and then finish the round"
+        "document the finding as normal vesicular breath sounds and proceed",
+        "percuss the entire thoracic cavity to assess for hyperresonance",
+        "instruct the patient to cough deeply to clear secretions"
       ],
       ar: [
         "المقارنة مع القاعدة اليمنى، والتحقق من الحمى والسعال وضيق التنفس، والإبلاغ",
-        "تسجيل أصوات التنفس الطبيعية",
-        "قرع كامل الصدر قبل الاستماع مرة أخرى",
-        "طلب من المريض السعال ثم إنهاء الجولة"
+        "توثيق النتيجة على أنها أصوات تنفس حويصلية طبيعية والمتابعة",
+        "قرع التجويف الصدري بالكامل لتقييم وجود فرط الرنين",
+        "توجيه المريض للسعال العميق لإزالة الإفرازات المخاطية"
       ]
     },
     {
       en: [
         "Inspect colour, palpate temperature, check capillary refill and pulses, then compare sides",
-        "Palpate pulses first, then inspect colour",
-        "Check pulses only on the affected limb",
-        "Measure oedema before checking colour"
+        "Palpate peripheral pulses first, then inspect the skin colour",
+        "Check radial pulses only on the affected limb for accuracy",
+        "Measure pitting oedema before checking the skin colour"
       ],
       ar: [
         "فحص اللون، جس الحرارة، التحقق من إعادة الامتلاء الشعري والنبضات، ثم مقارنة الجانبين",
-        "جس النبضات أولاً، ثم تفقد اللون",
-        "التحقق من النبضات على الطرف المصاب فقط",
-        "قياس الوذمة قبل التحقق من اللون"
+        "جس النبضات المحيطية أولاً، ثم تفقد لون الجلد",
+        "فحص النبضات الكعبرية على الطرف المصاب فقط للدقة",
+        "قياس الوذمة الحفرية قبل التحقق من لون الجلد"
       ]
     },
     {
       en: [
         "start a pressure-injury prevention plan and inspect the skin over pressure areas",
-        "reassess the score next week",
-        "record the score and continue routine turning",
-        "apply a dressing to intact skin without inspection"
+        "reassess the Braden scale score next week to confirm the observed decline trend",
+        "record the new Braden score in the chart and continue routine repositioning schedule",
+        "apply a prophylactic dressing to intact skin without performing a skin inspection first"
       ],
       ar: [
         "بدء خطة الوقاية من قرحة الضغط وفحص الجلد فوق مناطق الضغط",
-        "إعادة تقييم الدرجة الأسبوع القادم",
-        "تسجيل الدرجة ومتابعة التقلب الروتيني",
-        "وضع ضمادة على الجلد السليم دون فحص"
+        "إعادة تقييم مقياس برادن الأسبوع القادم لتأكيد اتجاه الانخفاض الملاحظ",
+        "تسجيل درجة برادن الجديدة في الملف ومتابعة جدول تغيير الوضعية الروتيني",
+        "وضع ضمادة وقائية على الجلد السليم دون إجراء فحص للجلد أولاً"
       ]
     },
     {
       en: [
         "Diaphragm on bare skin with the patient breathing through the mouth",
-        "Diaphragm over a thin gown",
-        "Bell over the sternum only",
-        "Listening for two breaths per region"
+        "Diaphragm placed over a thin cotton gown on the chest",
+        "Bell positioned directly over the sternum for low-frequency sounds",
+        "Listening for two complete breaths in each lung region"
       ],
       ar: [
         "الحجاب الحاجز على الجلد المكشوف مع تنفس المريض من الفم",
-        "الحجاب الحاجز فوق ثوب رقيق",
-        "الجرس فوق عظمة القص فقط",
-        "الاستماع لنَفَسَيْن لكل منطقة"
+        "وضع الحجاب الحاجز فوق قميص قطني رقيق على منطقة الصدر",
+        "وضع الجرس مباشرة فوق عظمة القص لالتقاط الأصوات منخفضة التردد",
+        "الاستماع لنفستين كاملتين في كل منطقة من مناطق الرئتين"
       ]
     },
     {
       en: [
         "escalate as a neurological emergency while staying with the patient",
-        "record the finding and continue the examination",
-        "assume the patient is tired and recheck in an hour",
-        "dim the lights and repeat the pupil check tomorrow"
+        "document the pupillary findings and proceed with the rest of the exam",
+        "attribute the confusion to fatigue and recheck the pupils in an hour",
+        "dim the room lights and repeat the pupil check during the next shift"
       ],
       ar: [
         "التصعيد كحالة طوارئ عصبية مع البقاء مع المريض",
-        "تسجيل النتيجة ومتابعة الفحص",
-        "افتراض أن المريض متعب وإعادة الفحص في غضون ساعة",
-        "خفت الأضواء وتكرار فحص الحدقة غداً"
+        "توثيق ملاحظات الحدقتين والمتابعة مع بقية الفحص السريري",
+        "عزوا الارتباك إلى التعب وإعادة فحص الحدقتين بعد ساعة واحدة",
+        "خفّف إضاءة الغرفة وكرر فحص الحدقة خلال المناوبة التالية"
       ]
     },
     {
       en: [
         "report suspected compartment syndrome immediately",
-        "elevate the limb and reassess in two hours",
-        "give analgesia and continue observation",
-        "loosen the bandage and wait for the next round"
+        "elevate the leg and reassess the foot in two hours",
+        "administer analgesia and continue close observation",
+        "loosen the cast edges and wait for the next nursing round"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بمتلازمة الحيز الفوري",
-        "رفع الطرف وإعادة التقييم في غضون ساعتين",
-        "إعطاء مسكن ومتابعة الملاحظة",
-        "إرخاء الضمادة والانتظار للجولة التالية"
+        "ارفع الساق وأعد تقييم القدم بعد ساعتين",
+        "أعطِ مسكناً وأكمل المراقبة عن كثب",
+        "ارخِ حواف الجبس وانتظر جولة التمريض التالية"
       ]
     },
     {
       en: [
         "treat this as possible serious infection and escalate for urgent review",
-        "attribute the confusion to age and continue",
-        "wait for a fever before acting",
-        "record a normal assessment because the temperature is normal"
+        "attribute the new confusion to normal aging and continue routine care",
+        "defer any clinical intervention until the patient develops a high fever",
+        "document a normal assessment because the temperature is within range"
       ],
       ar: [
         "التعامل مع هذا على أنه عدوى خطيرة محتملة والتصعيد للمراجعة العاجلة",
-        "عزو الارتباك إلى العمر والمتابعة",
-        "انتظار الحمى قبل التصرف",
-        "تسجيل تقييم طبيعي لأن درجة الحرارة طبيعية"
+        "عزو الارتباك الجديد إلى الشيخوخة الطبيعية والمواصلة في الرعاية الروتينية",
+        "تأجيل أي تدخّل سريري حتى يصاب المريض بحمى مرتفعة قبل اتخاذ أي إجراء",
+        "توثيق تقييم طبيعي لأن درجة حرارة المريض تقع ضمن النطاق المرجعي المقبول"
       ]
     }
   ],
@@ -1369,15 +1369,15 @@ export default {
     {
       en: [
         "breathlessness that appears when lying flat",
-        "breathlessness only on exercise",
-        "pain on deep breathing",
-        "cough productive of sputum at night"
+        "dyspnoea that occurs exclusively during physical exertion",
+        "pleuritic pain that sharpens with deep inhalation",
+        "productive cough with sputum expulsion during sleep"
       ],
       ar: [
         "ضيق النفس عند الاستلقاء على الظهر",
-        "ضيق النفس أثناء التمارين فقط",
-        "ألم عند التنفس العميق",
-        "سعال مصحوب ببلغم ليلاً"
+        "ضيق تنفس يحدث حصرياً أثناء المجهود البدني",
+        "ألم جداري حاد يزداد سوءاً مع الشهيق العميق",
+        "سعال منتج مع طرد البلغم أثناء النوم"
       ]
     },
     {
@@ -1397,15 +1397,15 @@ export default {
     {
       en: [
         "Capillary refill of four seconds",
-        "Warm pink extremities",
-        "Bounding pulses",
-        "Capillary refill of one second"
+        "warm and pink extremities noted on bilateral assessment",
+        "bounding peripheral pulses palpated at radial and pedal sites",
+        "capillary refill time of one second measured at the fingertip"
       ],
       ar: [
         "امتلاء الشعيرات خلال أربع ثوانٍ",
-        "أطراف دافئة ووردية",
-        "نبض قوي",
-        "امتلاء الشعيرات خلال ثانية واحدة"
+        "أطراف دافئة ووردية ملاحظة في التقييم الثنائي",
+        "نبضات طرفية قوية ملموسة في المواقع الكعبية والشظوية",
+        "زمن إعادة التملؤ الشعري ثانية واحدة مقاس عند أطراف الأصابع"
       ]
     },
     {
@@ -1431,37 +1431,37 @@ export default {
       ],
       ar: [
         "قصور البطين الأيسر",
-        "التهاب القصبات المزمن وحده",
-        "انسداد رئوي",
-        "اضطراب القلق"
+        "الربو القصبي المزمن بمفرده فقط",
+        "الجلطة الرئوية المفاجئة",
+        "اضطراب القلق النفسي العام"
       ]
     },
     {
       en: [
         "Cool mottled skin, thready pulse and urine output of 15 mL per hour",
-        "Warm dry skin with a full pulse",
-        "Bounding pulses with flushed skin",
-        "Bilateral ankle swelling with a strong pulse"
+        "Warm dry skin with a full pulse and normal urine output",
+        "Bounding pulses with flushed skin and a rapid heart rate",
+        "Bilateral ankle swelling with a strong pulse and clear lungs"
       ],
       ar: [
         "جلد بارد ومرقط، ونبض خيطي، وإدرار بول 15 مل في الساعة",
-        "جلد دافئ وجاف مع نبض كامل",
-        "نبض قوي مع احمرار الجلد",
-        "تورم الكاحلين مع نبض قوي"
+        "جلد دافئ وجاف مع نبض كامل وإخراج بول طبيعي",
+        "نبضات قوية وجلد محمر مع معدل قلب سريع",
+        "تورم الكاحلين مع نبض قوي ورئتين واضحتين"
       ]
     },
     {
       en: [
         "assess for breathlessness, oedema and crackles, and report for review",
-        "record the weight and continue the plan",
-        "restrict fluids without an order",
-        "repeat the weight next week"
+        "record the weight in the chart and continue the current plan",
+        "restrict fluid intake immediately without a physician's order",
+        "repeat the weight measurement next week to confirm the trend"
       ],
       ar: [
         "تقييم ضيق النفس، والاستسقاء، والخراخر، والإبلاغ لإعادة التقييم",
-        "تسجيل الوزن ومتابعة الخطة",
-        "تقييد السوائل دون أمر",
-        "إعادة قياس الوزن الأسبوع المقبل"
+        "تسجيل الوزن في الملف والمضي قدماً في الخطة الحالية",
+        "تقييد تناول السوائل فوراً دون أمر من الطبيب",
+        "تكرار قياس الوزن في الأسبوع القادم لتأكيد الاتجاه"
       ]
     },
     {
@@ -1481,57 +1481,57 @@ export default {
     {
       en: [
         "Tightness in the chest brought on by walking and relieved by rest within minutes",
-        "Pain that is worse when lifting the arm",
-        "Pain that increases with deep breathing",
-        "Pain that moves between joints"
+        "Pain that is worse when lifting the arm and reproducible by palpation of the chest wall",
+        "Pain that increases with deep breathing and changes with position of the torso",
+        "Pain that moves between joints and is relieved by movement of the limbs"
       ],
       ar: [
         "ضيق في الصدر يظهر عند المشي ويخف بالراحة خلال دقائق",
-        "ألم يزداد سوءاً عند رفع الذراع",
-        "ألم يزداد مع التنفس العميق",
-        "ألم يتنقل بين المفاصل"
+        "ألم يزداد سوءاً عند رفع الذراع وقابل للتكرار بجس جدار الصدر",
+        "ألم يزداد مع التنفس العميق ويتغير مع وضع الجذع",
+        "ألم ينتقل بين المفاصل ويخف مع حركة الأطراف"
       ]
     },
     {
       en: [
         "sit the patient upright, give oxygen as prescribed and escalate urgently",
-        "lay the patient flat to improve venous return",
-        "encourage oral fluids",
-        "wait for the next medical round"
+        "lay the patient flat to enhance venous return and reduce pulmonary congestion and prevent further hypoxia",
+        "encourage the patient to consume oral fluids to support intravascular volume and monitor intake",
+        "wait for the next medical round before reassessing the patient's respiratory status and oxygenation"
       ],
       ar: [
         "جلوس المريض بشكل مستقيم، وإعطاء الأكسجين حسب الوصفة الطبية، والتصعيد العاجل",
-        "استلقاء المريض بشكل مسطح لتحسين العودة الوريدية",
-        "تشجيع السوائل عن طريق الفم",
-        "انتظار الجولة الطبية التالية"
+        "استلقاء المريض بشكل مسطح لتحسين العودة الوريدية وتخفيف احتقان الرئة ومنع نقص الأكسجة",
+        "تشجيع المريض على تناول السوائل الفموية لدعم حجم الدم داخل الأوعية الدموية ومراقبة الاستهلاك",
+        "انتظار الجولة الطبية التالية قبل إعادة تقييم حالة التنفس والتهوية للمريض"
       ]
     },
     {
       en: [
         "treat the narrow pulse pressure as a warning of low stroke volume and assess perfusion",
-        "accept the reading as normal for this patient",
-        "repeat the blood pressure in four hours",
-        "focus on the fatigue alone"
+        "accept the reading as normal for this patient and continue routine monitoring!",
+        "repeat the blood pressure measurement in four hours to confirm the narrow pulse pressure",
+        "focus on the fatigue alone without evaluating other vital signs or causes and symptoms!!"
       ],
       ar: [
         "معالجة ضيق ضغط النبض كتحذير من انخفاض حجم الضربة وتقييم التروية",
-        "قبول القراءة كطبيعية لهذا المريض",
-        "إعادة قياس ضغط الدم بعد أربع ساعات",
-        "التركيز على التعب وحده"
+        "قبول القراءة كطبيعية لهذا المريض واستمرار المراقبة الروتينية!",
+        "إعادة قياس ضغط الدم بعد أربع ساعات لتأكيد انخفاض ضغط الدم النبضي",
+        "التركيز على التعب وحده دون تقييم العلامات الحيوية الأخرى أو الأسباب والأعراض!!"
       ]
     },
     {
       en: [
         "check an apical rate and blood pressure lying and standing, and report the symptoms",
-        "reassure the patient that a rate of 88 is normal",
-        "record the radial pulse only",
-        "assume the dizziness is unrelated"
+        "reassure the patient that a pulse rate of 88 beats per minute is normal and confirm stability!!!",
+        "record the radial pulse only, ignoring the carotid pulse, and record the finding in the assessment chart and nursing log!!",
+        "assume the dizziness is unrelated to atrial fibrillation monitoring without cardiac reassessment"
       ],
       ar: [
         "فحص معدل النبض القمي وضغط الدم في وضع الاستلقاء والوقوف، والإبلاغ عن الأعراض",
-        "طمأنة المريض بأن معدل 88 طبيعي",
-        "تسجيل النبض الكعبري فقط",
-        "افتراض عدم ارتباط الدوار بالرجفان الأذيني"
+        "طمأنة المريض بأن معدل النبض 88 نبضة في الدقيقة طبيعي وتأكيد الاستقرار!!!",
+        "تسجيل النبض الكعبري فقط، مع تجاهل النبض العنقوي، وتسجيل النتيجة في جدول التقييم والسجل الطبي!!",
+        "افتراض أن الدوار غير مرتبط بالرجفان الأذيني ومراقبة دون إعادة تقييم قلبي"
       ]
     }
   ],
@@ -1609,57 +1609,57 @@ export default {
     {
       en: [
         "volume overload or ventricular failure",
-        "a normal variant needing no comment",
-        "pericardial inflammation",
-        "aortic valve infection"
+        "a benign variant requiring no further comment",
+        "acute pericardial inflammation and friction",
+        "infective endocarditis of the aortic valve"
       ],
       ar: [
         "حمل حجمي زائد أو فشل بطيني",
-        "تنوع طبيعي لا يحتاج تعليق",
-        "التهاب التامور",
-        "عدوى الصمام الأورطي"
+        "تنوع حميد لا يتطلب أي تعليق إضافي",
+        "التهاب التامور الحاد واحتكاك طبقاته",
+        "التهاب الشغاف العدوي في الصمام الأورطي"
       ]
     },
     {
       en: [
         "in the left lateral position",
-        "sitting fully upright",
-        "lying prone",
-        "standing and leaning forward"
+        "sitting fully upright at the bedside",
+        "lying prone on the examination table",
+        "standing and leaning forward slightly"
       ],
       ar: [
         "الوضع الجانبي الأيسر",
-        "الجلوس بشكل مستقيم تمامًا",
-        "الاستلقاء على البطن",
-        "الوقوف والانحناء للأمام"
+        "الجلوس بشكل مستقيم تمامًا عند السرير",
+        "الاستلقاء على البطن على طاولة الفحص",
+        "الوقوف والانحناء للأمام قليلاً"
       ]
     },
     {
       en: [
         "report the change for urgent review, considering valve infection",
-        "record the murmur as unchanged",
-        "reassure the patient that murmurs do not change",
-        "wait for the routine echocardiogram"
+        "document the murmur as stable in character and intensity",
+        "tell the patient that heart murmurs rarely change over time",
+        "schedule the patient for the next routine echocardiogram appointment"
       ],
       ar: [
         "الإبلاغ عن التغيير لمراجعته بشكل عاجل، مع مراعاة عدوى الصمام",
-        "تسجيل اللغط على أنه لم يتغير",
-        "طمأنة المريض بأن اللغط لا يتغير",
-        "الانتظار حتى موعد الإيكو الروتيني"
+        "توثيق أن اللغط ثابت في طبيعته وشدة الصوت المسموع",
+        "إخبار المريض أن لغط القلب نادراً ما يتغير مع مرور الوقت",
+        "جدولة موعد المريض مع الإيكو الروتيني القادم في أقرب وقت"
       ]
     },
     {
       en: [
         "A scratchy sound in both systole and diastole that persists with breath holding",
-        "A blowing sound only in systole at the apex",
-        "A rumbling sound in diastole at the apex",
-        "A continuous machinery sound at the base"
+        "A high-pitched blowing sound heard only during systole at the apex",
+        "A low-pitched rumbling sound heard during diastole at the apex",
+        "A continuous machinery-like sound heard best at the left base"
       ],
       ar: [
         "صوت خشن في الانقباض والانبساط يستمر مع حبس النفس",
-        "صوت نفخ في الانقباض فقط عند القمة",
-        "صوت غليان في الانبساط عند القمة",
-        "صوت آلي مستمر عند القاعدة"
+        "صوت نفخ عالي النبرة يُسمع فقط أثناء الانقباض عند القمة",
+        "صوت غليان منخفض النبرة يُسمع أثناء الانبساط عند القمة",
+        "صوت آلي مستمر يُسمع بشكل أفضل عند القاعدة اليسرى للقلب"
       ]
     },
     {
@@ -1679,29 +1679,29 @@ export default {
     {
       en: [
         "reposition, use the bell at the apex and compare with the previous record before concluding",
-        "document an absent apical impulse and continue",
-        "assume the patient has a prosthetic valve",
-        "listen again at the next shift"
+        "record the absence of an apical impulse and proceed with care",
+        "conclude that the patient has a prosthetic valve replacement",
+        "wait until the next nursing shift to re-auscultate the apex"
       ],
       ar: [
         "إعادة الوضع، استخدام الجرس عند القمة ومقارنته بالسجل السابق قبل الاستنتاج",
-        "توثيق غياب النبض القمي والاستمرار",
-        "افتراض أن المريض لديه صمام صناعي",
-        "الاستماع مرة أخرى في النوبة التالية"
+        "توثيق غياب النبض القمي للمريض والمتابعة في تقديم الرعاية",
+        "الاستنتاج بأن المريض خضع لعملية استبدال صمام صناعي",
+        "الانتظار حتى نوبة التمريض التالية لإعادة الاستماع للقمة"
       ]
     },
     {
       en: [
         "escalate immediately for assessment of valve thrombosis",
-        "record the missed doses and continue observation",
-        "advise doubling the next dose",
-        "reassure the patient that two doses cannot matter"
+        "document the missed doses and continue routine monitoring",
+        "instruct the patient to double the upcoming anticoagulant dose",
+        "assure the patient that missing two doses is clinically insignificant"
       ],
       ar: [
         "التصعيد الفوري لتقييم تخثر الصمام",
-        "تسجيل الجرعات الفائتة ومواصلة الملاحظة",
-        "نصح بمضاعفة الجرعة التالية",
-        "طمأنة المريض بأن جرعتين لا تهم"
+        "توثيق الجرعات الفائتة ومواصلة المراقبة الروتينية",
+        "توجيه المريض لمضاعفة جرعة مضاد التخثر القادمة",
+        "طمأنة المريض بأن تفويت جرعتين لا يحمل أهمية سريرية"
       ]
     }
   ],
@@ -1723,15 +1723,15 @@ export default {
     {
       en: [
         "Use of accessory muscles in the neck",
-        "A regular rhythm at 16 per minute",
-        "Equal chest expansion",
-        "Pink warm extremities"
+        "A regular respiratory rhythm at 16 per minute",
+        "Symmetrical and equal chest expansion on both sides",
+        "Warm and pink extremities with good peripheral perfusion"
       ],
       ar: [
         "استخدام العضلات الإضافية في الرقبة",
-        "إيقاع منتظم 16 في الدقيقة",
-        "توسع الصدر المتساوي",
-        "الأطراف الدافئة الوردية"
+        "إيقاع تنفسي منتظم بمعدل 16 في الدقيقة",
+        "تمدد متماثل ومتساوٍ في الصدر على كلا الجانبين",
+        "طرفان دافئان وورديان مع تصريف محيطي جيد"
       ]
     },
     {
@@ -1758,22 +1758,22 @@ export default {
       ar: [
         "الشفاه واللسان",
         "أطراف الأصابع فقط",
-        "شحمتي الأذن",
+        "أطراف الأذنين",
         "أصابع القدم"
       ]
     },
     {
       en: [
         "treat this as life-threatening airflow obstruction and call for urgent help",
-        "record improvement because the wheeze has gone",
-        "give a nebuliser and recheck in an hour",
-        "ask the patient to cough and reassess tomorrow"
+        "document the improvement in status because the audible wheeze has completely resolved",
+        "administer a nebuliser treatment and recheck the patient's status in an hour",
+        "ask the patient to cough to clear secretions and reassess the chest tomorrow"
       ],
       ar: [
         "اعتبار ذلك انسداداً تنفسياً مهدداً للحياة وطلب المساعدة العاجلة",
-        "تسجيل التحسن لأن الأزيز اختفى",
-        "إعطاء البخاخ وإعادة الفحص بعد ساعة",
-        "طلب السعال من المريض وإعادة التقييم غداً"
+        "توثيق التحسن في الحالة لأن الصفير المسموع قد تلاشى بالكامل",
+        "إعطاء علاج الضباب واستعادة حالة المريض بعد ساعة واحدة",
+        "طلب من المريض السعال لتصفية الإفرازات وإعادة تقييم الصدر غداً"
       ]
     },
     {
@@ -1785,9 +1785,9 @@ export default {
       ],
       ar: [
         "من أبيض إلى أصفر أخضر غزير مع حمى",
-        "من أبيض إلى صافي بعد شرب الماء",
+        "من أبيض إلى شفاف بعد شرب الماء",
         "كمية صغيرة بعد السعال في الصباح",
-        "بلغم أقل كثافة بعد استنشاق البخار"
+        "بلغم يصبح أخف بعد استنشاق البخار"
       ]
     },
     {
@@ -1800,8 +1800,8 @@ export default {
       ar: [
         "بعيداً عن الجانب المصاب",
         "نحو الجانب المصاب",
-        "لا انحراف على الإطلاق",
-        "انحراف عند الزفير فقط"
+        "بدون انحراف على الإطلاق",
+        "انحراف فقط أثناء الزفير"
       ]
     },
     {
@@ -1821,57 +1821,57 @@ export default {
     {
       en: [
         "sit the patient upright and give oxygen to the prescribed target",
-        "obtain a sputum sample before anything else",
-        "lay the patient flat to rest",
-        "wait for the next set of observations"
+        "obtain a sputum sample before anything else for microbiology culture and sensitivity testing",
+        "lay the patient flat to rest and reduce oxygen consumption immediately",
+        "wait for the next set of observations to confirm clinical deterioration trends"
       ],
       ar: [
         "جلوس المريض بشكل مستقيم وإعطاء الأكسجين حسب الموصوف",
-        "أخذ عينة من البلغم قبل أي شيء آخر",
-        "تنويم المريض مستلقياً للراحة",
-        "انتظار مجموعة الملاحظات التالية"
+        "الحصول على عينة بلغم قبل أي شيء آخر لزرع الميكروبات واختبار الحساسية",
+        "إراحة المريض بوضعه مستلقياً لتقليل استهلاك الأكسجين فوراً",
+        "انتظار مجموعة الملاحظات التالية لتأكيد اتجاهات التدهور السريري"
       ]
     },
     {
       en: [
         "reduce oxygen to the prescribed target and escalate for urgent review",
-        "increase oxygen further to keep the saturation at 100 percent",
-        "assume the drowsiness is normal for age",
-        "record the observations and continue"
+        "increase oxygen further to keep the saturation at 100 percent while ignoring the low respiratory rate",
+        "assume the drowsiness is normal for age and postpone any intervention until the next shift",
+        "record the observations and continue to monitor without adjusting the oxygen flow"
       ],
       ar: [
         "خفض الأكسجين إلى الهدف الموصوف والتصعيد للمراجعة العاجلة",
-        "زيادة الأكسجين أكثر للحفاظ على التشبع عند 100 بالمئة",
-        "افتراض أن النعاس طبيعي للعمر",
-        "تسجيل الملاحظات والاستمرار"
+        "زيادة الأكسجين أكثر للحفاظ على التشبع عند 100 بالمئة مع تجاهل معدل التنفس المنخفض",
+        "افتراض أن النعاس طبيعي للعمر وتأجيل أي تدخل حتى الدور التالي",
+        "تسجيل الملاحظات والاستمرار في المراقبة دون تعديل تدفق الأكسجين"
       ]
     },
     {
       en: [
         "encourage analgesia, deep breathing and early mobilisation, and report the finding",
-        "restrict fluids to prevent oedema",
-        "wait for the chest radiograph before any action",
-        "advise bed rest until the pain settles"
+        "restrict fluids to prevent oedema, assuming fluid overload will worsen the pain",
+        "wait for the chest radiograph before any action, believing imaging will confirm the diagnosis",
+        "advise bed rest until the pain settles, ignoring the risk of respiratory complications"
       ],
       ar: [
         "تشجيع المسكنات والتنفس العميق والحركة المبكرة، والإبلاغ عن النتيجة",
-        "تقييد السوائل لمنع الوذمة",
-        "انتظار صورة الصدر الشعاعية قبل أي إجراء",
-        "نصح بالراحة في السرير حتى زوال الألم"
+        "تقييد السوائل لمنع الوذمة، مع افتراض أن زيادة السوائل ستزيد الألم",
+        "انتظار صورة الصدر الشعاعية قبل أي إجراء، معتقداً أن التصوير سيؤكد التشخيص",
+        "نصح بالراحة في السرير حتى زوال الألم، مع تجاهل خطر المضاعفات التنفسية"
       ]
     },
     {
       en: [
         "call for urgent medical help while giving oxygen and monitoring",
-        "order a sputum sample and wait",
-        "encourage walking to improve circulation",
-        "give a bronchodilator and reassess in an hour"
+        "order a sputum sample and wait, assuming infection is the primary issue",
+        "encourage walking to improve circulation, overlooking the acute breathlessness",
+        "give a bronchodilator and reassess in an hour, treating it as a typical asthma attack"
       ],
       ar: [
         "طلب المساعدة الطبية العاجلة مع إعطاء الأكسجين والمراقبة",
-        "طلب عينة من البلغم والانتظار",
-        "تشجيع المشي لتحسين الدورة الدموية",
-        "إعطاء موسع قصبي وإعادة التقييم بعد ساعة"
+        "طلب عينة من البلغم والانتظار، مع افتراض أن العدوى هي المشكلة الرئيسية",
+        "تشجيع المشي لتحسين الدورة الدموية، مع تجاهل ضيق التنفس الحاد",
+        "إعطاء موسع قصبي وإعادة التقييم بعد ساعة، مع التعامل معه كحالة الربو المعتادة"
       ]
     }
   ],
@@ -1879,29 +1879,29 @@ export default {
     {
       en: [
         "Apices to bases, comparing sides at each level",
-        "Bases to apices on the left only",
-        "Randomly, wherever the patient points",
-        "Anterior chest only"
+        "Bases to apices, auscultating the left hemithorax only",
+        "Randomly, moving to where the patient points with a finger",
+        "Anterior chest only, skipping the posterior lung fields entirely"
       ],
       ar: [
         "من القمم إلى القواعد، مع مقارنة الجانبين في كل مستوى",
-        "من القواعد إلى القمم على الجانب الأيسر فقط",
-        "عشوائياً، أينما يشير المريض",
-        "الجزء الأمامي من الصدر فقط"
+        "من القواعد إلى القمم، مع الاستماع لصدر الجهة اليسرى فقط",
+        "بشكل عشوائي، بالانتقال إلى مكان يشير إليه المريض بإصبعه",
+        "الصدر الأمامي فقط، مع تخطي حقول الرئة الخلفية بالكامل"
       ]
     },
     {
       en: [
         "inspiration longer than expiration",
         "expiration longer than inspiration",
-        "equal phases",
-        "no audible sound"
+        "equal duration for both phases",
+        "no audible sound on auscultation"
       ],
       ar: [
         "شهيق أطول من الزفير",
         "زفير أطول من الشهيق",
-        "مراحل متساوية",
-        "لا صوت مسموع"
+        "مدة متساوية لكلا المرحلتين",
+        "لا يوجد صوت مسموع عند الاستماع"
       ]
     },
     {
@@ -1913,9 +1913,9 @@ export default {
       ],
       ar: [
         "انسداد مجرى هوائي علوي",
-        "سائل في الحويصلات الهوائية",
-        "التهاب الجنبة",
-        "رئة موحدة"
+        "سوائل داخل الحويصلات الهوائية",
+        "التهاب في الغشاء البلوري",
+        "رئة مصابة بالتصلب"
       ]
     },
     {
@@ -1935,113 +1935,113 @@ export default {
     {
       en: [
         "pulmonary oedema from heart failure",
-        "bacterial pneumonia",
-        "a pneumothorax",
-        "chronic bronchitis"
+        "bacterial pneumonia with fever",
+        "a spontaneous pneumothorax",
+        "chronic bronchitis with wheeze"
       ],
       ar: [
         "الوذمة الرئوية الناتجة عن فشل القلب",
-        "الالتهاب الرئوي البكتيري",
-        "استرواح الصدر",
-        "التهاب القصبات المزمن"
+        "الالتهاب الرئوي البكتيري مع الحمى",
+        "انفجار رئة ذاتي الحدوث",
+        "التهاب القصبات المزمن مع الصفير"
       ]
     },
     {
       en: [
         "a large right pleural effusion or pneumothorax",
-        "right lung consolidation",
-        "asthma",
-        "a small atelectasis"
+        "right lung consolidation with fever",
+        "severe asthma with widespread wheezing",
+        "a small atelectasis with equal trachea"
       ],
       ar: [
         "انصباب جنبي كبير أو استرواح صدر أيمن",
-        "توحد الرئة اليمنى",
-        "الربو",
-        "انخماص صغير"
+        "اتحاد الرئة الأيمن مع الحمى",
+        "ربو حاد مع صفير منتشر على نطاق واسع",
+        "انكماش رئوي صغير مع انحراف القصبة المتساوي"
       ]
     },
     {
       en: [
         "retained secretions",
-        "pulmonary fibrosis",
-        "a pleural effusion",
-        "consolidation"
+        "Pulmonary fibrosis causing persistent dry crackles",
+        "Pleural fluid collection producing dullness to percussion",
+        "Lobar consolidation with bronchial breathing audible"
       ],
       ar: [
         "إفرازات محتجزة",
-        "تليف رئوي",
-        "انصباب جنبي",
-        "توحد"
+        "تليف رئوي يسبب طقطقة جافة مستمرة",
+        "تجمع سائل جنبي يسبب خمودًا عند الطرق",
+        "تصلب فصي مع سماع نفس قصبي"
       ]
     },
     {
       en: [
         "give the prescribed bronchodilator and reassess in the same zones",
-        "withhold treatment until the doctor rounds",
-        "document wheeze and wait four hours",
-        "listen only at the apices"
+        "withhold the prescribed bronchodilator until the doctor rounds",
+        "document the widespread wheeze and wait four hours for relief",
+        "listen only at the apices to confirm the presence of wheeze"
       ],
       ar: [
         "إعطاء موسع الشعب الموصوف وإعادة التقييم في نفس المناطق",
-        "حجب العلاج حتى مرور الطبيب",
-        "توثيق الأزيز والانتظار أربع ساعات",
-        "الاستماع عند القمم فقط"
+        "امتنع عن إعطاء موسع القصبات الموصوف حتى يقوم الطبيب بجولته",
+        "وثق الصفير المنتشر وانتظر أربع ساعات حتى يحدث تحسن",
+        "استمع فقط إلى القمم الرئوية لتأكيد وجود الصفير"
       ]
     },
     {
       en: [
         "Fine inspiratory crackles at both bases, unchanged from 08:00",
-        "Chest sounds bad",
-        "Chest clear, some noise at the bottom",
-        "Lungs: see notes"
+        "Chest sounds are bad and require immediate attention from the team",
+        "Chest is clear, but there is some noise heard at the bottom",
+        "Lungs: see notes for details on the current respiratory status"
       ],
       ar: [
         "خراخر شهيقية ناعمة في القاعدتين، دون تغيير عن الساعة 08:00",
-        "أصوات الصدر سيئة",
-        "الصدر صافي، بعض الضوضاء في الأسفل",
-        "الرئتان: انظر الملاحظات"
+        "أصوات الصدر سيئة وتتطلب انتباهاً فورياً من الفريق الطبي",
+        "الصدر واضح، لكن هناك بعض الضوضاء المسموعة في الأسفل",
+        "الرئتان: راجع الملاحظات للحصول على تفاصيل الحالة التنفسية"
       ]
     },
     {
       en: [
         "consolidation such as pneumonia or a tumour",
-        "a pneumothorax",
-        "asthma",
-        "a normal variant"
+        "a pneumothorax causing air to leak into the pleural space",
+        "asthma leading to widespread obstruction of the airways",
+        "a normal variant found in patients with heavy smoking"
       ],
       ar: [
         "توحد مثل الالتهاب الرئوي أو ورم",
-        "استرواح الصدر",
-        "الربو",
-        "تنوع طبيعي"
+        "انفجار رئوي يسبب تسرب الهواء إلى التجويف الجنبي",
+        "ربو يؤدي إلى انسداد منتشر في الممرات الهوائية",
+        "متغير طبيعي يُكتشف عند المرضى المدخنين بشراهة"
       ]
     },
     {
       en: [
         "escalate for review rather than repeat the same treatment",
-        "repeat physiotherapy twice more before reporting",
-        "record the findings and continue routine care",
-        "increase oral fluids and reassess tomorrow"
+        "repeat chest physiotherapy twice more before reporting",
+        "record the unchanged crackles and continue routine care",
+        "increase oral fluid intake and reassess the patient tomorrow"
       ],
       ar: [
         "التصعيد لإعادة التقييم بدلاً من تكرار نفس العلاج",
-        "تكرار العلاج الطبيعي مرتين قبل الإبلاغ",
-        "تسجيل النتائج ومواصلة الرعاية الروتينية",
-        "زيادة السوائل الفموية وإعادة التقييم غداً"
+        "كرر العلاج الطبيعي للصدر مرتين إضافيتين قبل الإبلاغ",
+        "سجل الرطبات غير المتغيرة وواصل تقديم الرعاية الروتينية",
+        "زد كمية السوائل عن طريق الفم وأعد تقييم المريض غداً"
       ]
     },
     {
       en: [
         "escalate urgently, considering effusion or embolism",
-        "give analgesia and reassess in two hours",
-        "document the rub as unchanged",
-        "encourage deep breathing only"
+        "administer analgesia and reassess the patient in two hours",
+        "document the pleural rub as unchanged in the patient's notes",
+        "encourage the patient to perform deep breathing exercises only"
       ],
       ar: [
         "التصعيد العاجل، مع مراعاة الانصباب أو الانصمام",
-        "إعطاء مسكنات وإعادة التقييم خلال ساعتين",
-        "توثيق الاحتكاك دون تغيير",
-        "تشجيع التنفس العميق فقط"
+        "أعطِ مسكّنات الألم وأعد تقييم المريض بعد ساعتين",
+        "وثّق احتكاك الجنب كغير متغير في ملاحظات المريض",
+        "شجع المريض على أداء تمارين التنفس العميق فقط دون تدخلات أخرى"
       ]
     }
   ],
@@ -2091,15 +2091,15 @@ export default {
     {
       en: [
         "Do you know where you are?",
-        "What is your name?",
-        "What year is it?",
-        "Can you squeeze my hand?"
+        "Can you tell me your full name?",
+        "What is the current year right now?",
+        "Are you able to squeeze my hand?"
       ],
       ar: [
         "هل تعرف أين أنت؟",
-        "ما هو اسمك؟",
-        "ما هي السنة الحالية؟",
-        "هل يمكنك الضغط على يدي؟"
+        "هل يمكنك إخباري باسمك الكامل؟",
+        "ما السنة الحالية الآن؟",
+        "هل تستطيع الضغط على يدي؟"
       ]
     },
     {
@@ -2133,15 +2133,15 @@ export default {
     {
       en: [
         "record a full GCS, check pupils and glucose, and escalate immediately",
-        "assume the confusion is due to sleep deprivation",
-        "reassess in four hours",
-        "document the change without reporting"
+        "Attribute the confusion to sleep deprivation rather than neurological deterioration",
+        "Wait until the next routine round before performing another neurological reassessment",
+        "Document the mental status change without notifying the medical team"
       ],
       ar: [
         "تسجيل مقياس غلاسكو الكامل، فحص الحدقتين والجلوكوز، والتصعيد فوراً",
-        "افتراض أن التشوش ناجم عن نقص النوم",
-        "إعادة التقييم خلال أربع ساعات",
-        "توثيق التغير دون إبلاغ"
+        "عزو الارتباك إلى الحرمان من النوم لا التدهور العصبي",
+        "الانتظار حتى الجولة الروتينية التالية قبل إجراء تقييم عصبي آخر",
+        "توثيق تغير الحالة العقلية دون إبلاغ الفريق الطبي"
       ]
     },
     {
@@ -2161,57 +2161,57 @@ export default {
     {
       en: [
         "Asking the patient to hold both arms up with eyes closed",
-        "Testing grip strength only",
-        "Asking the patient to walk",
-        "Checking deep tendon reflexes"
+        "Assessing bilateral grip strength alone without pronator drift testing",
+        "Requesting the patient to ambulate despite altered consciousness",
+        "Evaluating deep tendon reflexes instead of motor power symmetry"
       ],
       ar: [
         "الطلب من المريض رفع كلا الذراعين لأعلى مع إغلاق العينين",
-        "فحص قوة القبضة فقط",
-        "الطلب من المريض المشي",
-        "فحص منعكسات الأوتار العميقة"
+        "تقييم قوة القبضة الثنائية فقط دون اختبار انحراف المقلبين",
+        "طلب المشي من المريض رغم تغير الوعي",
+        "فحص المنعكسات الوترية العميقة بدلا من تناظر القوة الحركية"
       ]
     },
     {
       en: [
         "escalate immediately as a possible intracranial bleed",
-        "give an antiemetic and reassess in an hour",
-        "document the headache as a side effect",
-        "encourage the patient to sleep"
+        "Administer an antiemetic and delay reassessment for sixty minutes",
+        "Record the headache as a medication side effect without investigation",
+        "Encourage the patient to rest and sleep through the symptoms"
       ],
       ar: [
         "التصعيد فوراً كاحتمال نزف داخل القحف",
-        "إعطاء مضاد للقيء وإعادة التقييم خلال ساعة",
-        "توثيق الصداع كأثر جانبي",
-        "تشجيع المريض على النوم"
+        "إعطاء مضاد قيء وإعادة التقييم بعد ستين دقيقة",
+        "تسجيل الصداع كتأثير جانبي للدواء دون تحقيق",
+        "تشجيع المريض على الراحة والنوم رغم الأعراض"
       ]
     },
     {
       en: [
         "Assess sedation, respiratory rate, pupils and glucose before attributing it to the opioid",
-        "Assume opioid effect and give the next dose",
-        "Record drowsiness and continue observations",
-        "Ask the family whether this is normal"
+        "Assume the drowsiness is an expected opioid effect and give the next scheduled morphine dose",
+        "Document the drowsiness and continue routine observations without further clinical assessment",
+        "Ask family members if this level of drowsiness is normal baseline for the patient"
       ],
       ar: [
         "تقييم التهدئة، معدل التنفس، الحدقتين والجلوكوز قبل نسبه إلى الأوبيود",
-        "افتراض تأثير الأوبيود وإعطاء الجرعة التالية",
-        "تسجيل النعاس ومتابعة الملاحظات",
-        "سؤال الأسرة عما إذا كان هذا طبيعياً"
+        "افترض أن النعاس تأثير أفيوني متوقع وأعط الجرعة المجدولة التالية من المورفين",
+        "وثق النعاس واستمر في الملاحظات الروتينية دون تقييم سريري إضافي",
+        "اسأل أفراد العائلة إن كان هذا المستوى من النعاس طبيعيًا كأساس للمريض"
       ]
     },
     {
       en: [
         "report the fall and the anticoagulant so the patient is assessed urgently despite the normal score",
-        "discharge the patient because the score is normal",
-        "record the fall and reassess in 24 hours",
-        "give vitamin K without an order"
+        "Discharge the patient home because the Glasgow Coma Scale score is fifteen",
+        "Record the fall in the notes and plan reassessment after twenty-four hours",
+        "Administer vitamin K without a prescriber order to reverse anticoagulation"
       ],
       ar: [
         "الإبلاغ عن السقوط ومضاد التخثر ليتم تقييم المريض بشكل عاجل رغم الدرجة الطبيعية",
-        "تخريج المريض لأن الدرجة طبيعية",
-        "تسجيل السقوط وإعادة التقييم خلال 24 ساعة",
-        "إعطاء فيتامين K دون وصفة"
+        "إخراج المريض للمنزل لأن درجة مقياس غلاسكو للغيبوبة خمسة عشر",
+        "تسجيل السقوط في الملاحظات وتخطيط إعادة التقييم بعد أربع وعشرين ساعة",
+        "إعطاء فيتامين ك دون أمر طبي لعكس مضاد التخثر"
       ]
     }
   ],
@@ -2317,71 +2317,71 @@ export default {
     {
       en: [
         "protect and lubricate the eye because the protective blink is lost",
-        "apply a warm compress",
-        "patch the eye tightly and review in a week",
-        "test visual acuity hourly"
+        "apply a warm compress to the eyelid to soothe the irritation",
+        "patch the eye tightly and schedule a follow-up review in a week",
+        "test visual acuity hourly to monitor for any progressive changes"
       ],
       ar: [
         "حماية وتزييت العين لأن رمش الحماية مفقود",
-        "وضع كمادة دافئة",
-        "تغطية العين بإحكام والمراجعة خلال أسبوع",
-        "فحص حدة البصر كل ساعة"
+        "ضع كمادة دافئة على الجفن لتهدئة التهيج",
+        "غطِّ العين بإحكام وحدد موعد مراجعة بعد أسبوع",
+        "اختبر حدة البصر كل ساعة لمراقبة أي تغييرات تدريجية"
       ]
     },
     {
       en: [
         "keep the patient nil by mouth and request a swallow assessment",
-        "thicken all fluids and continue feeding",
-        "give small sips with a straw",
-        "encourage fluids to prevent dehydration"
+        "thicken all fluids and continue feeding without further evaluation",
+        "give small sips with a straw to minimize the risk of aspiration",
+        "encourage fluids to prevent dehydration despite the coughing"
       ],
       ar: [
         "إبقاء المريض صائماً تماماً عن طريق الفم وطلب تقييم البلوع",
-        "تثخين جميع السوائل ومتابعة التغذية",
-        "إعطاء رشفات صغيرة باستخدام القشة",
-        "تشجيع السوائل لمنع الجفاف"
+        "كثّف جميع السوائل وواصل التغذية دون مزيد من التقييم",
+        "قدم رشفات صغيرة بمصاصة لتقليل خطر الاستنشاق",
+        "شجّع على السوائل لمنع الجفاف رغم السعال"
       ]
     },
     {
       en: [
         "escalate immediately as a possible third nerve compression",
-        "reassure the patient that double vision is common",
-        "cover one eye and continue the assessment tomorrow",
-        "record the finding and wait for the routine round"
+        "reassure the patient that double vision is common after a stroke",
+        "cover one eye and continue the assessment tomorrow morning",
+        "record the finding and wait for the routine round to report"
       ],
       ar: [
         "التصعيد فوراً كاحتمال انضغط العصب الثالث",
-        "طمأنة المريض بأن الرؤية المزدوجة شائعة",
-        "تغطية عين واحدة ومتابعة التقييم غداً",
-        "تسجيل النتيجة والانتظار للجولة الروتينية"
+        "طمئن المريض أن ازدواج الرؤية شائع بعد السكتة",
+        "غطِّ عينًا واحدة وواصل التقييم صباح الغد",
+        "سجّل الملاحظة وانتظر الجولة الروتينية للإبلاغ"
       ]
     },
     {
       en: [
         "a left-sided lower motor neuron lesion affecting VII and XII",
-        "a bilateral cortical lesion",
-        "an isolated trigeminal lesion",
-        "a cerebellar lesion only"
+        "a bilateral cortical lesion affecting both motor hemispheres",
+        "an isolated trigeminal nerve lesion sparing the facial muscles",
+        "a cerebellar lesion causing ataxia without cranial nerve palsy"
       ],
       ar: [
         "آفة العصب المحيطي السفلي في الجانب الأيسر تؤثر على VII و XII",
-        "آفة قشرية ثنائية الجانب",
-        "آفة عصبية توأمية معزولة",
-        "آفة مخيخية فقط"
+        "إصابة قشرية ثنائية الجانب تؤثر على كلا نصفي الكرة الدماغية",
+        "إصابة معزولة في العصب الثلاثي التوائم دون التأثير على عضلات الوجه",
+        "إصابة في الجسيم تسبب رعشة دون حدوث شلل في الأعصاب القحفية"
       ]
     },
     {
       en: [
         "keep the patient nil by mouth and escalate for airway and swallow assessment",
-        "offer water to test swallowing",
-        "reassure that voice change is expected after surgery",
-        "give ice chips and observe for an hour"
+        "offer small sips of water to assess the patient's swallowing ability",
+        "reassure the patient that voice changes are a normal postoperative finding",
+        "give the patient ice chips and monitor them for the next hour"
       ],
       ar: [
         "إبقاء المريض صائماً تماماً عن طريق الفم والتصعيد لتقييم مجرى الهواء والبلوع",
-        "تقديم الماء لاختبار البلوع",
-        "الطمأنة بأن تغير الصوت متوقع بعد الجراحة",
-        "إعطاء قطع الثلج والمراقبة لمدة ساعة"
+        "تقديم رشفات صغيرة من الماء لتقييم قدرة المريض على البلع بشكل صحيح",
+        "طمأنة المريض بأن تغيرات الصوت تعتبر عرضاً طبيعياً بعد العملية الجراحية",
+        "إعطاء المريض مكعبات ثلج ومراقبته عن كثب لمدة ساعة كاملة للتأكد من استقرار حالته"
       ]
     }
   ],
@@ -2389,57 +2389,57 @@ export default {
     {
       en: [
         "before percussion and palpation",
-        "after deep palpation",
-        "after percussion only",
-        "only when pain is present"
+        "after deep palpation of the abdomen",
+        "after percussion of the abdomen",
+        "only when abdominal pain is present"
       ],
       ar: [
         "قبل القرع والجس",
-        "بعد الجس العميقة",
-        "بعد القرع فقط",
-        "فقط عند وجود ألم"
+        "بعد الإحساس العميق للبطن",
+        "بعد الطرق على جدار البطن",
+        "فقط عند وجود ألم في البطن"
       ]
     },
     {
       en: [
         "Supine with knees slightly bent",
-        "Standing upright",
-        "Lying prone",
-        "Sitting fully forward"
+        "Standing upright with arms crossed",
+        "Lying prone with the head turned",
+        "Sitting fully forward on the edge"
       ],
       ar: [
         "الاستلقاء مع ثني الركبتين قليلاً",
-        "الوقوف بشيء مستقيم",
-        "الاستلقاء على البطن",
-        "الجلوس للأمام تماماً"
+        "الوقوف بشكل مستقيم مع تقاطع الذراعين أمام الصدر",
+        "الاستلقاء على البطن مع تدوير الرأس إلى الجانب",
+        "الجلوس بشكل مستقيم على حافة السرير"
       ]
     },
     {
       en: [
         "gas in the bowel",
-        "a solid organ",
-        "free fluid",
-        "a full bladder"
+        "a solid organ such as the liver or spleen",
+        "free fluid within the peritoneal cavity",
+        "a full urinary bladder distended with urine"
       ],
       ar: [
         "وجود غاز في الأمعاء",
-        "عضو صلب",
-        "سائل حر",
-        "مثانة ممتلئة"
+        "عضو صلب مثل الكبد أو الطحال",
+        "سائل حر داخل التجويف البريتوني",
+        "مثانة بولية ممتلئة منتفخة بالبول"
       ]
     },
     {
       en: [
         "Dullness over the liver",
-        "Tympany over the liver",
-        "A fluid wave",
-        "Shifting dullness"
+        "tympany heard over the liver during percussion",
+        "a fluid wave detected across the abdomen",
+        "shifting dullness noted with position change"
       ],
       ar: [
         "الخفوتة فوق الكبد",
-        "الطبلية فوق الكبد",
-        "موجة سائل",
-        "الخفوتة المتحركة"
+        "طبلية تُسمع فوق الكبد أثناء الطرق",
+        "موجة سائلة تُكتشف عبر البطن",
+        "كثافة متحركة تُلاحظ مع تغيير الوضعية"
       ]
     },
     {
@@ -2451,23 +2451,23 @@ export default {
       ],
       ar: [
         "انسداد معوي",
-        "علوج شللي (علج شللي)",
+        "إمساك معوي شلل",
         "هضم طبيعي",
-        "التهاب البريتون"
+        "التهاب الصفاق"
       ]
     },
     {
       en: [
         "report the finding and withhold oral intake pending review",
-        "give a laxative",
-        "encourage a large meal to stimulate the bowel",
-        "document normal findings"
+        "administer a stimulant laxative to promote immediate bowel evacuation",
+        "encourage the patient to consume a large meal to stimulate peristalsis",
+        "document the findings as normal and continue with routine care"
       ],
       ar: [
         "إبلاغ النتيجة وحجب التناول بالفم بانتظار المراجعة",
-        "إعطاء ملين",
-        "تشجيع وجبة كبيرة لتحفيز الأمعاء",
-        "توثيق النتائج الطبيعية"
+        "عطائي ملين منبه لتسريع حركة الأمعاء",
+        "شجعي المريض على تناول وجبة كبيرة لتحفيز الحركة",
+        "وثقي النتائج كطبيعية وواصلي الرعاية الروتينية"
       ]
     },
     {
@@ -2501,57 +2501,57 @@ export default {
     {
       en: [
         "rebound tenderness suggesting peritoneal irritation",
-        "a normal finding",
-        "evidence of constipation",
-        "a sign of a hernia"
+        "expected finding during routine abdominal assessment",
+        "indication of fecal impaction in the descending colon",
+        "manifestation of an incarcerated inguinal hernia"
       ],
       ar: [
         "إيلام ارتدادي يشير إلى تهيج بريتوني",
-        "نتيجة طبيعية",
-        "دليل على الإمساك",
-        "علامة على فتق"
+        "نتيجة متوقعة أثناء تقييم البطن الروتيني",
+        "دليل على انحشار البراز في القولون النازل",
+        "ظهور فتق أربي محتجز مع أعراض"
       ]
     },
     {
       en: [
         "keep the patient nil by mouth, start monitoring and escalate immediately",
-        "give a large drink to test tolerance",
-        "give oral analgesia and reassess in an hour",
-        "palpate deeply again to confirm the finding"
+        "offer a full glass of water to evaluate gastric tolerance",
+        "administer prescribed oral analgesic then reassess after sixty minutes",
+        "perform deep palpation once more to verify abdominal rigidity"
       ],
       ar: [
         "إبقاء المريض صائماً عن طريق الفم، وبدء المراقبة والتصعيد فوراً",
-        "إعطاء شراب كبير لاختبار التحمل",
-        "إعطاء مسكنات فموية وإعادة التقييم خلال ساعة",
-        "الجس العميق مرة أخرى لتأكيد النتيجة"
+        "تقديم كوب ماء كامل لتقييم تحمل المعدة",
+        "إعطاء مسكن فموي موصوف ثم إعادة التقييم بعد ستين دقيقة",
+        "إجراء جس عميق مرة أخرى للتحقق من تيبس البطن"
       ]
     },
     {
       en: [
         "treat the rigidity as significant and escalate despite mild symptoms",
-        "accept the mild pain as reassurance",
-        "wait for a higher temperature before acting",
-        "give an enema for presumed constipation"
+        "consider the low pain score as a reassuring clinical indicator",
+        "delay intervention until the fever rises above thirty-eight degrees",
+        "insert a rectal enema to relieve suspected constipation"
       ],
       ar: [
         "التعامل مع التصلب كأمر مهم والتصعيد على الرغم من الأعراض الخفيفة",
-        "تقبل الألم الخفيف كاطمئنان",
-        "انتظار حرارة أعلى قبل التصرف",
-        "إعطاء حقنة شرجية للاشتباه بالإمساك"
+        "اعتبار درجة الألم المنخفضة مؤشراً سريرياً مطمئناً",
+        "تأخير التدخل حتى ترتفع الحرارة فوق ثماني وثلاثين درجة",
+        "إدخال حقنة شرجية لتخفيف الإمساك المشتبه به"
       ]
     },
     {
       en: [
         "keep the patient nil by mouth, place a nasogastric tube if prescribed and report",
-        "encourage sips of water",
-        "ambulate the patient immediately to stimulate the bowel",
-        "document expected postoperative findings and continue"
+        "offer small sips of clear fluids to relieve thirst and nausea",
+        "mobilize the patient promptly to activate bowel motility and function",
+        "record findings as normal postoperative ileus and continue monitoring"
       ],
       ar: [
         "إبقاء المريض صائماً عن طريق الفم، ووضع أنبوب أنبوبي معدي إذا وصف والإبلاغ",
-        "تشجيع رشفات من الماء",
-        "إجبار المريض على المشي فوراً لتحفيز الأمعاء",
-        "توثيق النتائج بعد الجراحة المتوقعة والمتابعة"
+        "تقديم رشفات صغيرة من السوائل الصافية لتخفيف العطش والغثيان",
+        "تحريك المريض فوراً لتنشيط حركة الأمعاء ووظيفتها",
+        "توثيق النتائج على أنها شلل معوي طبيعي بعد الجراحة ومتابعة المراقبة"
       ]
     }
   ],
@@ -2559,15 +2559,15 @@ export default {
     {
       en: [
         "normal movement against full resistance",
-        "movement with gravity eliminated",
-        "no contraction at all",
-        "movement against gravity only"
+        "movement with gravity completely eliminated",
+        "no muscle contraction detected at all",
+        "movement against the force of gravity only"
       ],
       ar: [
         "حركة طبيعية ضد مقاومة كاملة",
-        "حركة مع إلغاء الجاذبية",
-        "لا تقلص على الإطلاق",
-        "حركة ضد الجاذبية فقط"
+        "حركة مع إلغاء الجاذبية بالكامل",
+        "لا يوجد أي انقباض عضلي على الإطلاق",
+        "حركة ضد قوة الجاذبية فقط"
       ]
     },
     {
@@ -2601,127 +2601,127 @@ export default {
     {
       en: [
         "Steppage gait with a high foot lift",
-        "Antalgic gait with a short stance",
-        "Wide-based unsteady gait",
-        "Shuffling small steps"
+        "Antalgic gait with a markedly shortened stance phase",
+        "Wide-based unsteady gait with lateral swaying",
+        "Shuffling gait with small hesitant steps forward"
       ],
       ar: [
         "مشية الخطو مع رفع عالٍ للقدم",
-        "مشية مؤلمة مع وقفة قصيرة",
-        "مشية غير مستقرة واسعة القاعدة",
-        "خطوات صغيرة متجعفرة"
+        "مشية مضادة للألم مع طور وقوف مختصر",
+        "مشية واسعة القاعدة غير مستقرة مع تمايل",
+        "مشية متثاقلة بخطوات صغيرة مترددة"
       ]
     },
     {
       en: [
         "a tendon or muscle problem",
-        "a joint surface problem",
-        "a normal finding in every adult",
-        "nerve damage only"
+        "a joint surface or cartilage problem",
+        "a normal finding in every healthy adult",
+        "isolated nerve damage without muscle involvement"
       ],
       ar: [
         "مدى الحركة السلبي أكبر بكثير من النشط في الكتف",
-        "مشكلة في سطح المفصل",
-        "نتيجة طبيعية في كل بالغ",
-        "تلف الأعصاب فقط"
+        "مشكلة في السطح المفصلي أو الغضروف",
+        "اكتشاف طبيعي في كل بالغ سليم",
+        "تلف عصبي معزول دون إصابة عضلية"
       ]
     },
     {
       en: [
         "escalate urgently for joint aspiration and antibiotics",
-        "apply heat and mobilise the joint",
-        "massage the joint to reduce swelling",
-        "wait for the pain to settle"
+        "apply warm compresses and mobilise the inflamed septic joint immediately",
+        "massage the swollen septic joint to reduce the inflammatory swelling",
+        "wait for the severe septic pain to settle spontaneously without treatment"
       ],
       ar: [
         "التصعيد العاجل لبزل المفصل والمضادات الحيوية",
-        "تطبيق الحرارة وتحريك المفصل",
-        "تدليك المفصل لتقليل الورم",
-        "انتظار زوال الألم"
+        "تطبيق كمادات دافئة وتحريك المفصل الملتهب الملوث فوراً",
+        "تدليك المفصل المتورم الملوث لتقليل التورم الالتهابي",
+        "انتظار زوال الألم الشديد الملوث تلقائياً دون علاج"
       ]
     },
     {
       en: [
         "assess strength, balance, vision, medicines and home hazards",
-        "advise bed rest to prevent further falls",
-        "assess only the injured limb",
-        "reassure the patient that falls are normal with age"
+        "advise strict bed rest to prevent any further falls",
+        "assess only the specific injured limb thoroughly",
+        "reassure the patient that falls are normal with ageing"
       ],
       ar: [
         "تقييم القوة والتوازن والرؤية والأدوية ومخاطر المنزل",
-        "نصح بالراحة في السرير لمنع السقوط اللاحق",
-        "تقييم الطرف المصاب فقط",
-        "طمأنة المريض بأن السقوط طبيعي مع التقدم في السن"
+        "نصيحة بالراحة التامة في الفراش لمنع السقوط",
+        "تقييم الطرف المصاب المحدد فقط بدقة",
+        "طمأنة المريض أن السقوط طبيعي مع الشيخوخة"
       ]
     },
     {
       en: [
         "strength, balance, prescribed assistance, footwear and environment",
-        "the patient’s weight only",
-        "the time of the last meal",
-        "the colour of the dressing"
+        "check the patient's body weight only before ambulation",
+        "check the time of the last meal eaten by the patient",
+        "check the colour of the surgical dressing applied"
       ],
       ar: [
         "القوة والتوازن والمساعدة الموصوفة والأحذية والبيئة",
-        "وزن المريض فقط",
-        "وقت الوجبة الأخيرة",
-        "لون الضمادة"
+        "فحص وزن جسم المريض فقط قبل المشي",
+        "فحص وقت آخر وجبة تناولها المريض",
+        "فحص لون الضماد الجراحي المطبق"
       ]
     },
     {
       en: [
         "report the duration and plan activity for later in the day",
-        "encourage vigorous exercise first thing in the morning",
-        "record the stiffness as expected osteoarthritis",
-        "apply ice to all joints before activity"
+        "encourage vigorous exercise immediately after the morning assessment to reduce stiffness",
+        "record the stiffness as a normal finding for osteoarthritis and reassure the patient",
+        "apply ice to all affected joints before any activity to control inflammation"
       ],
       ar: [
         "الإبلاغ عن المدة والتخطيط للنشاط في وقت لاحق من اليوم",
-        "تشجيع التمارين القوية أول شيء في الصباح",
-        "تسجيل التيبس كفصال عظمي متوقع",
-        "تطبيق الثلج على جميع المفاصل قبل النشاط"
+        "تشجيع التمارين القوية فور تقييم الصباح لتقليل التيبس",
+        "سجل التيبس كحالة طبيعية لالتهاب المفاصل العظمي وطمئن المريض",
+        "ضع الثلج على جميع المفاصل المتأثرة قبل أي نشاط للسيطرة على الالتهاب"
       ]
     },
     {
       en: [
         "report suspected compartment syndrome immediately and keep the limb at heart level",
-        "elevate the limb above the head and wait",
-        "give analgesia and reassess in two hours",
-        "encourage toe exercises to improve circulation"
+        "elevate the limb above the head and wait for symptoms to resolve before taking further action",
+        "give analgesia and reassess the foot in two hours to monitor for changes",
+        "encourage toe exercises to improve circulation, assuming the cast is not too tight"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بمتلازمة الحيز فوراً وإبقاء الطرف في مستوى القلب",
-        "رفع الطرف فوق الرأس والانتظار",
-        "إعطاء المسكنات وإعادة التقييم خلال ساعتين",
-        "تشجيع تمارين الأصابع لتحسين الدورة الدموية"
+        "رفع الطرف فوق الرأس والانتظار حتى يختفي الأعراض قبل اتخاذ أي إجراء آخر",
+        "إعطاء مسكن الألم وإعادة تقييم القدم بعد ساعتين لمراقبة التغيرات",
+        "تشجيع تمارين الأصابع لتحسين الدورة الدموية، مع افتراض أن القفاز غير ضيق جدًا"
       ]
     },
     {
       en: [
         "keep the patient still and escalate for suspected dislocation",
-        "help the patient walk to test the joint",
-        "perform passive range of motion to check",
-        "apply traction to reduce the joint"
+        "help the patient walk to test the joint, hoping it will reduce the dislocation",
+        "perform passive range of motion to check for any residual instability",
+        "apply traction to reduce the joint, assuming the dislocation is reducible"
       ],
       ar: [
         "إبقاء المريض ثابتاً والتصعيد للاشتباه بخلع",
-        "مساعدة المريض على المشي لاختبار المفصل",
-        "إجراء مدى حركي سلبي للتحقق",
-        "تطبيق الشد لرد المفصل"
+        "مساعدة المريض على المشي لاختبار المفصل، على أمل أن يقلل ذلك من الانحراف",
+        "إجراء مدى حركي سلبي للتحقق من أي عدم استقرار متبقي",
+        "تطبيق الشد لتقليل المفصل، مع افتراض أن الانحراف قابل للتقليل"
       ]
     },
     {
       en: [
         "stop mobilisation, keep the spine still and arrange urgent assessment",
-        "encourage walking to stretch the back",
-        "apply heat and continue the mobility plan",
-        "give analgesia and document the pain"
+        "encourage walking to stretch the back, believing gentle movement will alleviate pain",
+        "apply heat and continue the mobility plan, assuming the pain is mild and transient",
+        "give analgesia and document the pain, planning a follow‑up assessment later"
       ],
       ar: [
         "إيقاف التحريك، وإبقاء العمود الفقري ثابتاً وترتيب تقييم عاجل",
-        "تشجيع المشي لتمديد الظهر",
-        "تطبيق الحرارة ومتابعة خطة الحركة",
-        "إعطاء المسكنات وتوثيق الألم"
+        "تشجيع المشي لتمديد الظهر، معتقدًا أن الحركة اللطيفة ستخفف الألم",
+        "تطبيق الحرارة ومتابعة خطة الحركة، مع افتراض أن الألم خفيف ومؤقت",
+        "إعطاء مسكن الألم وتوثيق الألم، مع تخطيط لتقييم لاحق"
       ]
     }
   ],
@@ -2729,29 +2729,29 @@ export default {
     {
       en: [
         "non-blanchable erythema over a bony prominence",
-        "a deep open wound",
-        "black eschar",
-        "purulent discharge"
+        "a deep open wound with necrotic tissue exposing underlying fascia",
+        "black eschar covering the wound bed preventing accurate staging",
+        "purulent discharge indicating established wound infection present"
       ],
       ar: [
         "حمامى لا تبيض بالضغط فوق بروز عظمي",
-        "جرح عميق مفتوح",
-        "قشرة سوداء",
-        "إفرازات صديدية"
+        "جروح عميقة مفتوحة مع نسيج ناخر يكشف اللفافة الكامنة",
+        "إسشار أسود يغطي قاعدة الجرح ويمنع التصنيف الدقيق",
+        "إفرازات صديدية تدل على وجود عدوى جرحية ثابتة"
       ]
     },
     {
       en: [
         "a flat coloured lesion",
-        "a raised fluid blister",
-        "a pus-filled lesion",
-        "a deep nodule"
+        "a raised fluid blister on the skin surface",
+        "a pus-filled lesion indicating active infection",
+        "a deep nodule palpable beneath the epidermis"
       ],
       ar: [
         "آفة ملونة مسطحة",
-        "بثور مملوءة بالسائل مرتفعة",
-        "آفة مملوءة بالقيح",
-        "عقدة عميقة"
+        "بثرة مرتفعة مليئة بالسوائل على سطح الجلد",
+        "آفة مليئة بالصديد تشير إلى عدوى نشطة",
+        "عقيدة عميقة يمكن جسها تحت البشرة"
       ]
     },
     {
@@ -2771,15 +2771,15 @@ export default {
     {
       en: [
         "clear fluid",
-        "pus",
-        "blood only",
-        "keratin"
+        "pus filling the lesion cavity completely",
+        "blood only within the blister fluid",
+        "keratin material inside the small vesicle"
       ],
       ar: [
         "سائل صافٍ",
-        "قيح",
-        "دم فقط",
-        "كيراتين"
+        "صديد يملأ تجويف الآفة بالكامل",
+        "دم فقط داخل سائل البثرة",
+        "مادة كيراتين داخل الحويصلة الصغيرة"
       ]
     },
     {
@@ -2813,57 +2813,57 @@ export default {
     {
       en: [
         "Repositioning on a set schedule with a suitable support surface",
-        "Massaging reddened heels",
-        "Keeping the skin moist with soap and water",
-        "Raising the head of the bed to 90 degrees for long periods"
+        "Massaging reddened heels vigorously to stimulate circulation",
+        "Keeping the skin moist with frequent soap and water washing",
+        "Raising the head of the bed to ninety degrees for extended periods"
       ],
       ar: [
         "إعادة وضعية المريض وفق جدول محدد مع سطح دعم مناسب",
-        "تدليك الكعبين المحمرين",
-        "إبقاء الجلد رطباً بالماء والصابون",
-        "رفع رأس السرير إلى 90 درجة لفترات طويلة"
+        "تدليك الكعبين المحمرين بقوة لتحفيز الدورة الدموية",
+        "إبقاء الجلد رطباً بالغسيل المتكرر بالصابون والماء",
+        "رفع رأس السرير لتسعين درجة لفترات ممتدة"
       ]
     },
     {
       en: [
         "moisture-associated skin damage",
-        "a stage 2 pressure injury",
-        "a deep tissue injury",
-        "cellulitis of the thigh"
+        "a stage two pressure injury on the groin area",
+        "a deep tissue injury beneath intact skin surface",
+        "cellulitis of the thigh spreading from the groin"
       ],
       ar: [
         "تلف الجلد المرتبط بالرطوبة",
-        "قرحة ضغط من المرحلة 2",
-        "إصابة أنسجة عميقة",
-        "تهلل (التهاب نسيج خلوي) في الفخذ"
+        "إصابة ضغط من الدرجة الثانية في منطقة الأربية",
+        "إصابة نسيج عميق تحت سطح الجلد السليم",
+        "التهاب خلوي في الفخذ ينتشر من الأربية"
       ]
     },
     {
       en: [
         "increase prevention measures and inspect all pressure areas",
-        "document the score and continue the current plan",
-        "reduce repositioning to allow rest",
-        "apply a single dressing to the sacrum"
+        "document the score and continue the current plan unchanged",
+        "reduce repositioning frequency to allow patient rest periods",
+        "apply a single dressing to the sacrum for protection"
       ],
       ar: [
         "زيادة إجراءات الوقاية وفحص جميع مناطق الضغط",
-        "توثيق الدرجة ومتابعة الخطة الحالية",
-        "تقليل إعادة التموضع للسماح بالراحة",
-        "وضع ضمادة واحدة على العجز"
+        "توثيق الدرجة ومواصلة الخطة الحالية دون تغيير",
+        "تقليل تكرار تغيير الوضعية للسماح بفترات راحة",
+        "وضع ضمادة واحدة على العجز للحماية"
       ]
     },
     {
       en: [
         "escalate for assessment of infection and obtain wound cultures as ordered",
-        "clean the wound and reassess in three days",
-        "increase the dressing change interval",
-        "massage the surrounding skin"
+        "clean the wound with saline and schedule a follow-up assessment in three days",
+        "extend the time between dressing changes to allow the wound bed to rest",
+        "gently massage the periwound skin to improve local circulation and flow"
       ],
       ar: [
         "التصعيد لتقييم العدوى والحصول على مزرعة جرح حسب الوصفة الطبية",
-        "تنظيف الجرح وإعادة تقييمه خلال ثلاثة أيام",
-        "زيادة الفاصل الزمني لتغيير الضمادات",
-        "تدليك الجلد المحيط"
+        "نظف الجرح بالمحلول الملحي وحدد موعداً لتقييم متابعة بعد ثلاثة أيام",
+        "طوّل الفترة بين تغييرات الضمادة للسماح لسرير الجرح بالراحة التامة",
+        "ادلكي برفق الجلد المحيط بالجرح لتحسين الدورة الدموية المحلية"
       ]
     },
     {
@@ -2875,23 +2875,23 @@ export default {
       ],
       ar: [
         "إصابة ضغط الأنسجة العميقة",
-        "تصبغ طبيعي",
-        "إصابة المرحلة 1 فقط",
-        "كدمة لا تتطلب إجراءً"
+        "تلون طبيعي",
+        "إصابة من المرحلة الأولى فقط",
+        "كدمات لا تتطلب أي إجراء"
       ]
     },
     {
       en: [
         "leave the eschar intact, keep the area dry and refer to the tissue-viability service",
-        "debride the eschar at the bedside",
-        "massage the eschar with cream",
-        "cover it tightly and stop repositioning"
+        "debride the eschar at the bedside using sharp instruments immediately",
+        "massage the eschar with emollient cream to soften the hard tissue layer",
+        "cover the area tightly with an occlusive bandage and stop repositioning"
       ],
       ar: [
         "ترك القشرة سليمة، إبقاء المنطقة جافة والإحالة إلى خدمة سلامة الأنسجة",
-        "تنضير القشرة عند السرير",
-        "تدليك القشرة بالكريم",
-        "تغطيتها بإحكام وإيقاف إعادة التموضع"
+        "أزل القشور في سرير المريض باستخدام أدوات حادة على الفور",
+        "ادلك القشور بكريم مرطب لتليين طبقة الأنسجة الصلبة",
+        "غطِّ المنطقة بإحكام بضمادة حاجزة للرطوبة وتوقف عن إعادة الوضع"
       ]
     }
   ],
@@ -2899,29 +2899,29 @@ export default {
     {
       en: [
         "Posterior tibial",
-        "Dorsalis pedis",
-        "Popliteal",
-        "Femoral"
+        "Dorsalis pedis artery on the dorsum",
+        "Popliteal pulse in the popliteal fossa",
+        "Femoral pulse in the inguinal region"
       ],
       ar: [
         "الظنبي الخلفي",
-        "ظهر القدم",
-        "المأبضي",
-        "الفخذي"
+        "نبض الشريان الظهري للقدم",
+        "نبض الشريان المأبضي في الحفرة المأبضية",
+        "نبض الشريان الفخذي في المنطقة الأربية"
       ]
     },
     {
       en: [
         "bounding",
-        "absent",
-        "thready",
-        "normal"
+        "Absent pulse grade zero",
+        "Thready weak pulse grade one plus",
+        "Normal pulse grade two plus"
       ],
       ar: [
         "نابض بقوة",
-        "غائب",
-        "خيطي ضعيف",
-        "طبيعي"
+        "نبض معدوم مصنف درجة صفر",
+        "نبض خيطي ضعيف درجة زائد واحد",
+        "نبض طبيعي درجة زائد اثنان"
       ]
     },
     {
@@ -2941,29 +2941,29 @@ export default {
     {
       en: [
         "Brown pigmentation near the medial malleolus",
-        "Shiny hairless skin with absent pulses",
-        "A bounding pulse in the foot",
-        "Pale cool toes"
+        "Shiny hairless skin with absent pedal pulses indicates arterial disease",
+        "A bounding pedal pulse suggests high output or AV fistula",
+        "Pale cool toes signal acute arterial occlusion"
       ],
       ar: [
         "تصبغ بني قرب الكعب الإنسي",
-        "جلد لامع خالي من الشعر مع غياب النبضات",
-        "نبض قوي نابض في القدم",
-        "أصابع شاحبة باردة"
+        "جلد لامع بلا شعر مع نبضات قدم معدومة يدل على مرض شرياني",
+        "نبض قدم نابض بقوة يشير إلى مخرجات عالية أو ناسور وريدي شرياني",
+        "أصابع قدم شاحبة باردة تشير إلى انسداد شرياني حاد"
       ]
     },
     {
       en: [
         "report suspected deep vein thrombosis and avoid massage or compression",
-        "massage the calf to relieve the swelling",
-        "apply compression stockings immediately",
-        "encourage vigorous exercise of the leg"
+        "Massage the swollen calf to relieve the swelling and discomfort",
+        "Apply compression stockings immediately to the affected leg",
+        "Encourage vigorous exercise of the leg to promote circulation"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بتخثر الأوردة العميقة وتجنب التدليك أو الضغط",
-        "تدليك السمانة لتخفيف التورم",
-        "تطبيق جوارب ضغط فوراً",
-        "تشجيع التمرين القوي للساق"
+        "تدليك الساق المتورمة لتخفيف التورم وعدم الراحة",
+        "وضع جوارب ضاغطة فوراً على الساق المصابة",
+        "تشجيع تمارين قوية للساق لتحسين الدورة الدموية"
       ]
     },
     {
@@ -2983,29 +2983,29 @@ export default {
     {
       en: [
         "use a handheld Doppler to confirm flow",
-        "record the pulse as absent and move on",
-        "massage the foot to stimulate flow",
-        "apply a warm pack and recheck tomorrow"
+        "Record the pedal pulse as absent and continue the assessment",
+        "Massage the foot to stimulate arterial flow",
+        "Apply a warm pack to the foot and recheck tomorrow"
       ],
       ar: [
         "استخدام دوبلر محمول باليد لتأكيد التدفق",
-        "تسجيل النبض كغائب والانتقال لشيء آخر",
-        "تدليك القدم لتحفيز التدفق",
-        "وضع كمادة دافئة وإعادة الفحص غداً"
+        "توثيق نبض القدم كمعدوم ومتابعة التقييم",
+        "تدليك القدم لتحفيز التدفق الشرياني",
+        "وضع كمادة دافئة على القدم وإعادة الفحص غداً"
       ]
     },
     {
       en: [
         "measure at a marked point, compare sides, and report the asymmetry",
-        "record the oedema without measurement",
-        "elevate the limb and ignore the asymmetry",
-        "apply compression to both legs"
+        "Record the oedema severity without objective measurement",
+        "Elevate the limb and disregard the calf asymmetry",
+        "Apply compression bandages to both lower extremities"
       ],
       ar: [
         "القياس عند نقطة معلمة، ومقارنة الجانبين، والإبلاغ عن عدم التناظر",
-        "تسجيل الوذمة بدون قياس",
-        "رفع الطرف وتجاهل عدم التناظر",
-        "تطبيق الضغط على الساقين"
+        "تسجيل شدة الوذمة دون قياس موضوعي",
+        "رفع الطرف وتجاهل عدم تناظر الساق",
+        "وضع ضمادات ضاغطة على الطرفين السفليين"
       ]
     },
     {
@@ -3025,43 +3025,43 @@ export default {
     {
       en: [
         "call for urgent help, give oxygen as prescribed and keep the patient still",
-        "walk the patient to improve circulation",
-        "massage the leg to relieve pressure",
-        "give analgesia and reassess in an hour"
+        "walk the patient to improve circulation and risk dislodging the clot",
+        "massage the affected leg to relieve pressure and risk embolism",
+        "give analgesia and reassess in an hour delaying urgent treatment"
       ],
       ar: [
         "طلب المساعدة العاجلة، إعطاء الأكسجين حسب الوصفة والحفاظ على المريض هادئاً",
-        "جعل المريض يمشي لتحسين الدورة الدموية",
-        "تدليك الساق لتخفيف الضغط",
-        "إعطاء مسكن وإعادة التيقم خلال ساعة"
+        "المشي بالمريض لتحسين الدورة الدموية مع خطر إزاحة الخثرة",
+        "تدليك الساق المصابة لتخفيف الضغط مع خطر حدوث انصمام",
+        "إعطاء مسكن وإعادة التقييم بعد ساعة مما يؤخر العلاج العاجل"
       ]
     },
     {
       en: [
         "worsen ischaemic pain by reducing arterial inflow",
-        "improve arterial flow",
-        "have no effect either way",
-        "cure the swelling permanently"
+        "improve arterial flow by reducing gravitational resistance",
+        "have no effect either way on the ischaemic limb perfusion",
+        "cure the swelling permanently by enhancing venous drainage"
       ],
       ar: [
         "تفاقم الألم الإقصامي (نقص التروية) عن طريق تقليل تدفق الدم الشرياني",
-        "تحسين التدفق الشرياني",
-        "عدم وجود تأثير بأي اتجاه",
-        "شفاء التورم بشكل دائم"
+        "تحسين التدفق الشرياني عن طريق تقليل مقاومة الجاذبية",
+        "ليس له أي تأثير في كلا الاتجاهين على تروية الطرف الإقفاري",
+        "علاج التورم بشكل دائم عن طريق تعزيز التصريف الوريدي"
       ]
     },
     {
       en: [
         "record the finding and report it for review of the medicine",
-        "treat it as heart failure without further assessment",
-        "apply compression without assessment",
-        "ignore it because it is bilateral"
+        "treat it as heart failure without further clinical assessment",
+        "apply compression bandaging without prior vascular assessment",
+        "ignore it because it is bilateral and likely medication related"
       ],
       ar: [
         "تسجيل النتيجة والإبلاغ عنها لمراجعة الدواء",
-        "معاملته كفشل قلبي دون تقييم إضافي",
-        "تطبيق الضغط دون تقييم",
-        "تجاهله لأنه ثنائي"
+        "علاجه على أنه فشل قلبي دون تقييم سريري إضافي",
+        "تطبيق الضماد الضاغط دون تقييم وعائي مسبق",
+        "تجاهله لأنه ثنائي الجانب ومن المحتمل أنه متعلق بالدواء"
       ]
     }
   ],
@@ -3069,169 +3069,169 @@ export default {
     {
       en: [
         "on admission and when the patient is unstable",
-        "only when the patient asks",
-        "at every medicine round",
-        "only in intensive care"
+        "only when the patient specifically requests an assessment",
+        "at every scheduled medication administration round",
+        "only when the patient is admitted to intensive care"
       ],
       ar: [
         "عند القبول وعندما يكون المريض غير مستقر",
-        "فقط عندما يسأل المريض",
-        "في كل جولة أدوية",
-        "فقط في العناية المركزة"
+        "فقط عندما يطلب المريض تحديداً إجراء تقييم",
+        "في كل جولة إعطاء أدوية مجدولة",
+        "فقط عند دخول المريض وحدة العناية المركزة"
       ]
     },
     {
       en: [
         "one system or problem in depth",
-        "every system briefly",
-        "only the vital signs",
-        "the patient’s home environment"
+        "every body system is examined briefly",
+        "only the vital signs are measured",
+        "the patient's home environment is reviewed"
       ],
       ar: [
         "جهاز واحد أو مشكلة واحدة بعمق",
-        "كل جهاز باختصار",
-        "العلامات الحيوية فقط",
-        "بيئة منزل المريض"
+        "يتم فحص كل أجهزة الجسم بإيجاز",
+        "يتم قياس العلامات الحيوية فقط",
+        "تتم مراجعة بيئة منزل المريض"
       ]
     },
     {
       en: [
         "airway, breathing and circulation",
-        "a full skin inspection",
-        "the medication history",
-        "a nutritional screen"
+        "a full skin inspection is performed first",
+        "the medication history is obtained first",
+        "a nutritional screen is completed first"
       ],
       ar: [
         "المجرى الهوائي، التنفس والدورة الدموية",
-        "فحص شامل للجلد",
-        "التاريخ الدوائي",
-        "مسح تغذوي"
+        "يتم إجراء فحص كامل للجلد أولاً",
+        "يتم الحصول على التاريخ الدوائي أولاً",
+        "يتم إكمال الفحص الغذائي أولاً"
       ]
     },
     {
       en: [
         "A patient after major surgery with an epidural",
-        "A patient attending for a repeat prescription",
-        "A patient with a healed wound",
-        "A patient requesting health advice"
+        "A patient attending clinic for a repeat prescription",
+        "A patient with a fully healed surgical wound",
+        "A patient requesting general health advice"
       ],
       ar: [
         "مريض بعد جراحة كبرى مع قسطرة فوق الجافية",
-        "مريض يحضر لوصفة طبية متكررة",
-        "مريض بجرح ملتئم",
-        "مريض يطلب نصيحة صحية"
+        "مريض يحضر العيادة لوصفة طبية مكررة",
+        "مريض لديه جرح جراحي ملتئم بالكامل",
+        "مريض يطلب نصيحة صحية عامة"
       ]
     },
     {
       en: [
         "do a focused cardiac assessment now and a comprehensive one when stable",
-        "do only a comprehensive assessment",
-        "wait for the medical team before assessing",
-        "assess the chest only and nothing else"
+        "Perform a full comprehensive head-to-toe assessment immediately despite instability",
+        "Delay all nursing assessment until the medical team arrives at bedside",
+        "Limit the assessment strictly to the chest area and ignore other systems"
       ],
       ar: [
         "إجراء تقييم قلبي مركّز الآن وتقييم شامل عندما يستقر",
-        "إجراء تقييم شامل فقط",
-        "انتظار الفريق الطبي قبل التقييم",
-        "تقييم الصدر فقط ولا شيء غيره"
+        "إجراء تقييم شامل من الرأس إلى القدم فوراً رغم عدم الاستقرار",
+        "تأخير كل تقييم تمريضي حتى وصول الفريق الطبي لجانب السرير",
+        "حصر التقييم بمنطقة الصدر فقط وتجاهل الأجهزة الأخرى"
       ]
     },
     {
       en: [
         "Distal circulation, temperature and pain",
-        "The patient’s dietary likes",
-        "The number of visitors",
-        "The time of the last bath"
+        "The patient's dietary preferences are documented",
+        "The number of visitors is recorded in notes",
+        "The time of the last bath is noted in chart"
       ],
       ar: [
         "الدورة الدموية البعيدة، درجة الحرارة والألم",
-        "تفضيلات المريض الغذائية",
-        "عدد الزوار",
-        "وقت آخر حمام"
+        "توثيق تفضيلات المريض الغذائية",
+        "تسجيل عدد الزوار في الملاحظات",
+        "تدوين وقت آخر استحمام في الرسم البياني"
       ]
     },
     {
       en: [
         "a focused musculoskeletal and neurovascular assessment",
-        "a comprehensive head-to-toe assessment",
-        "a full nutritional screen",
-        "a complete medication review before assessment"
+        "a comprehensive head-to-toe physical examination",
+        "a full nutritional screening evaluation",
+        "a complete medication reconciliation prior to assessment"
       ],
       ar: [
         "تقييم عضلية هيكلية وعصبية وعائية مركّز",
-        "تقييم شامل من الرأس إلى القدمين",
-        "مسح تغذوي كامل",
-        "مراجعة كاملة للأدوية قبل التقييم"
+        "فحص بدني شامل من الرأس إلى القدمين",
+        "تقييم فحص تغذوي كامل",
+        "مراجعة دوائية كاملة قبل التقييم"
       ]
     },
     {
       en: [
         "widen the assessment to include cardiac and perfusion checks",
-        "finish the respiratory check and ignore the pain",
-        "record the pain for the next shift",
-        "repeat the same respiratory assessment"
+        "complete the respiratory examination and disregard the chest pain",
+        "document the chest pain for review during the next shift handover",
+        "perform the identical respiratory assessment again"
       ],
       ar: [
         "توسيع التقييم ليشمل فحوصات القلب والتروية",
-        "إنهاء فحص التنفس وتجاهل الألم",
-        "تسجيل الألم للوردية القادمة",
-        "تكرار نفس تقييم التنفس"
+        "إكمال الفحص التنفسي وتجاهل ألم الصدر",
+        "توثيق ألم الصدر للمراجعة في تسليم الوردية القادمة",
+        "إجراء نفس التقييم التنفسي مرة أخرى"
       ]
     },
     {
       en: [
         "Focused cardiac assessment for chest pain; respiratory and neurovascular also checked",
-        "Patient assessed",
-        "Full check done",
-        "Nothing abnormal found"
+        "Assessment of the patient completed without further detail",
+        "A full comprehensive check was performed and documented",
+        "No abnormal findings were identified during the examination"
       ],
       ar: [
         "تقييم قلبي مركّز لألم الصدر؛ وتم فحص الجهاز التنفسي والأوعية العصبية أيضاً",
-        "تم تقييم المريض",
-        "تم إجراء فحص كامل",
-        "لم يتم العثور على شيء غير طبيعي"
+        "تم تقييم المريض دون أي تفاصيل إضافية",
+        "تم إجراء وتوثيق فحص شامل كامل",
+        "لم يتم تحديد أي نتائج غير طبيعية أثناء الفحص"
       ]
     },
     {
       en: [
         "switch to a comprehensive assessment and escalate",
-        "repeat the same focused assessment",
-        "wait for the next scheduled round",
-        "record the confusion as anxiety"
+        "repeat the identical focused assessment previously performed",
+        "delay action until the next scheduled rounding interval",
+        "document the new confusion as an anxiety response"
       ],
       ar: [
         "التحول إلى تقييم شامل والتصعيد",
-        "تكرار نفس التقييم المركّز",
-        "انتظار الجولة المجدولة التالية",
-        "تسجيل التشوش كقلق"
+        "تكرار نفس التقييم المركز السابق",
+        "تأخير الإجراء حتى جولة المراجعة المجدولة التالية",
+        "توثيق الارتباك الجديد كاستجابة قلق"
       ]
     },
     {
       en: [
         "Not assessing delirium, hydration and pressure areas",
-        "Not measuring shoe size",
-        "Not reviewing hobbies",
-        "Not checking the family history"
+        "Failing to measure the patient's shoe size accurately",
+        "Failing to review the patient's hobbies and interests",
+        "Failing to check the patient's family medical history"
       ],
       ar: [
         "عدم تقييم الهذيان، الترطيب ومناطق الضغط",
-        "عدم قياس مقاس الحذاء",
-        "عدم مراجعة الهوايات",
-        "عدم التحقق من التاريخ العائلي"
+        "الإخفاق في قياس مقاس حذاء المريض بدقة",
+        "الإخفاق في مراجعة هوايات المريض واهتماماته",
+        "الإخفاق في فحص التاريخ الطبي العائلي للمريض"
       ]
     },
     {
       en: [
         "broaden the assessment to nutrition and systemic disease that impede healing",
-        "continue the same wound check without change",
-        "increase the dressing change frequency only",
-        "record the wound as stable and stop assessing"
+        "continue the unchanged focused wound check each shift",
+        "increase only the frequency of dressing changes",
+        "document the wound as stable and discontinue assessment"
       ],
       ar: [
         "توسيع التقييم ليشمل التغذية والأمراض الجهازية التي تعيق الشفاء",
-        "الاستمرار في نفس فحص الجرح دون تغيير",
+        "مواصلة فحص الجرح المركز دون تغيير كل وردية",
         "زيادة تكرار تغيير الضمادات فقط",
-        "تسجيل الجرح كـ مستقر والتوقف عن التقييم"
+        "توثيق الجرح كحالة مستقرة وإيقاف التقييم"
       ]
     }
   ],
@@ -3253,155 +3253,155 @@ export default {
     {
       en: [
         "an acute fluctuating change in attention and awareness",
-        "a chronic progressive memory loss",
-        "a persistent low mood",
-        "a normal part of ageing"
+        "a chronic progressive memory loss affecting daily function",
+        "a persistent low mood with loss of interest in usual activities",
+        "a normal part of ageing that requires no clinical assessment"
       ],
       ar: [
         "تغير حاد متقلب في الانتباه والوعي",
-        "فقدان ذاكرة تدريجي مزمن",
-        "مزاج منخفض مستمر",
-        "جزء طبيعي من الشيخوخة"
+        "فقدان ذاكرة مزمن متقدم يؤثر على الوظيفة اليومية",
+        "مزاج منخفض مستمر مع فقدان الاهتمام بالأنشطة المعتادة",
+        "جزء طبيعي من الشيخوخة لا يتطلب تقييماً سريرياً"
       ]
     },
     {
       en: [
         "Blood pressure lying and standing",
-        "Blood pressure sitting only",
-        "Pulse after exercise",
-        "Temperature at night"
+        "Blood pressure sitting only without positional changes",
+        "Pulse after exercise without orthostatic comparison",
+        "Temperature at night instead of postural blood pressure"
       ],
       ar: [
         "ضغط الدم في وضعية الاستلقاء والوقوف",
-        "ضغط الدم في وضعية الجلوس فقط",
-        "النبض بعد التمرين",
-        "درجة الحرارة في الليل"
+        "ضغط الدم في وضع الجلوس فقط دون تغييرات الوضعية",
+        "النبض بعد التمرين دون مقارنة انتصابية",
+        "درجة الحرارة ليلاً بدلاً من ضغط الدم الانتصابي"
       ]
     },
     {
       en: [
         "It shows whether confusion and decline are new",
-        "It replaces the patient’s own account entirely",
-        "It is legally required in every case",
-        "It avoids the need to examine the patient"
+        "It replaces the patient's own account entirely without verification",
+        "It is legally required in every case regardless of clinical need",
+        "It avoids the need to examine the patient thoroughly"
       ],
       ar: [
         "يوضح ما إذا كان التشوش والتدهور جديدين",
-        "يستبدل رواية المريض الخاصة بالكامل",
-        "مطلوب قانونياً في كل حالة",
-        "يتجنب الحاجة لفحص المريض"
+        "يحل محل رواية المريض بالكامل دون تحقق",
+        "مطلوب قانونياً في كل حالة بغض النظر عن الحاجة السريرية",
+        "يتجنب الحاجة لفحص المريض بدقة"
       ]
     },
     {
       en: [
         "assess for infection, dehydration and delirium rather than relying on the temperature",
-        "exclude infection because there is no fever",
-        "wait for a fever before investigating",
-        "attribute the fall to age alone"
+        "exclude infection because there is no fever despite hypothermia risk",
+        "wait for a fever before investigating the cause of the fall",
+        "attribute the fall to age alone without assessing acute illness"
       ],
       ar: [
         "التقييم بحثاً عن العدوى والجفاف والهذيان بدلاً من الاعتماد على درجة الحرارة",
-        "استبعاد العدوى لعدم وجود حمى",
-        "انتظار الحمى قبل التحقيق",
-        "عزو السقطة للعمر وحده"
+        "استبعاد العدوى لأن لا يوجد حمى رغم خطر انخفاض الحرارة",
+        "انتظار الحمى قبل التحقيق في سبب السقوط",
+        "عزو السقوط للسن وحده دون تقييم المرض الحاد"
       ]
     },
     {
       en: [
         "treat it as delirium and look for a cause such as pain, infection or retention",
-        "record it as expected dementia progression",
-        "restrain the patient to prevent falls",
-        "give a sedative without assessment"
+        "document the change as expected dementia progression without further clinical review or assessment",
+        "apply physical restraints to prevent falls before identifying the underlying cause of agitation",
+        "administer a sedative medication without first assessing for an underlying delirium cause"
       ],
       ar: [
         "التعامل معه كهذيان والبحث عن سبب مثل الألم، العدوى أو الاحتباس",
-        "تسجيله كتقدم متوقع للخرف",
-        "تقييد المريض لمنع السقوط",
-        "إعطاء مهدئ دون تقييم"
+        "توثيق التغير كتطور متوقع للخرف دون مراجعة سريرية أو تقييم إضافي",
+        "تطبيق القيود البدنية لمنع السقوط قبل تحديد السبب الكامن للهياج",
+        "إعطاء دواء مهدئ دون تقييم مسبق للسبب الكامن للهذيان"
       ]
     },
     {
       en: [
         "A newly started antihypertensive with a postural drop",
-        "A stable inhaled bronchodilator",
-        "A topical emollient cream",
-        "A vitamin D supplement"
+        "A stable inhaled bronchodilator used for chronic lung disease",
+        "A topical emollient cream applied for dry skin management",
+        "A vitamin D supplement prescribed for bone health maintenance"
       ],
       ar: [
         "خافض ضغط دم تم بدءใชؤه حديثاً مع هبوط وضعي",
-        "موسع قصبي استنشاقي مستقر",
-        "كريم ملطف موضعي",
-        "مكمل فيتامين د"
+        "موسع قصبي مستنشق مستقر يستخدم لمرض رئوي مزمن",
+        "كريم مرطب موضعي يطبق لإدارة جفاف الجلد",
+        "مكمل فيتامين د موصوف للحفاظ على صحة العظام"
       ]
     },
     {
       en: [
         "explain the reasons, explore concerns and respect the decision if capacity is intact",
-        "ask the family to overrule the patient",
-        "proceed because the doctor ordered it",
-        "record non-compliance and take no further step"
+        "request that relatives override the patient's informed refusal",
+        "continue the investigation solely because the physician ordered it",
+        "document the refusal as non-compliance and take no further action"
       ],
       ar: [
         "شرح الأسباب، استكشاف المخاوف واحترام القرار إذا كانت الأهلية سليمة",
-        "طلب من العائلة تجاوز المريض",
-        "المتابعة لأن الطبيب أمر بذلك",
-        "تسجيل عدم الامتثال وعدم اتخاذ أي خطوة أخرى"
+        "اطلب من الأقارب تجاوز رفض المريض المستنير",
+        "استمر في الفحص لمجرد أن الطبيب أمر به",
+        "سجل الرفض على أنه عدم امتثال ولا تتخذ أي إجراء آخر"
       ]
     },
     {
       en: [
         "Function, cognition, nutrition, continence and falls risk",
-        "Height, weight and blood group",
-        "Visual acuity and dental history only",
-        "Cardiac enzymes and chest radiograph"
+        "measure height, weight and determine the blood group type",
+        "assess visual acuity and review dental history exclusively",
+        "order cardiac enzyme tests and obtain a chest radiograph"
       ],
       ar: [
         "الوظيفة، الإدراك، التغذية، التحكم بالإخراج وخطر السقوط",
-        "الطول، الوزن وفصيلة الدم",
-        "حدة البصر والتاريخ الأسنان فقط",
-        "إنزيمات القلب وتصوير الصدر بالأشعة السينية"
+        "قم بقياس الطول والوزن وتحديد فصيلة الدم",
+        "قيم حدة البصر وراجع تاريخ الأسنان حصريًا",
+        "اطلب فحوصات إنزيمات القلب واحصل على صورة صدر شعاعية"
       ]
     },
     {
       en: [
         "treat this as delirium, treat the infection and address hydration, pain and constipation",
-        "accept drowsiness as part of ageing",
-        "restrict fluids to reduce urinary frequency",
-        "give a sedative at night for sleep"
+        "assume drowsiness and inattention are expected changes associated with normal ageing process",
+        "limit fluid intake to decrease the frequency of urination episodes during the shift",
+        "administer a sedative medication at bedtime to promote sleep without treating infection"
       ],
       ar: [
         "التعامل مع هذا كهذيان، علاج العدوى ومعالجة الترطيب، الألم والإمساك",
-        "قبول النعاس كجزء من الشيخوخة",
-        "تقييد السوائل لتقليل تكرار التبول",
-        "إعطاء مهدئ ليلاً للنوم"
+        "افتراض أن النعاس وقلة الانتباه تغيرات متوقعة مع عملية الشيخوخة الطبيعية",
+        "تقييد تناول السوائل لتقليل تكرار نوبات التبول خلال الوردية",
+        "إعطاء دواء مهدئ عند النوم لتعزيز النوم دون علاج العدوى"
       ]
     },
     {
       en: [
         "What matters most to the patient and what they would want if they deteriorated",
-        "Which clinic appointment comes first",
-        "What the family prefers without asking the patient",
-        "Which ward has the shortest waiting list"
+        "identify which clinic appointment is scheduled earliest for the patient this week",
+        "follow family preferences without consulting the patient's own wishes or values",
+        "determine which ward currently has the shortest admission waiting list today"
       ],
       ar: [
         "ما يهم المريض أكثر وما يريده إذا تدهورت حالته",
-        "أي موعد عيادة يأتي أولاً",
-        "ما تفضله العائلة دون سؤال المريض",
-        "أي جناح لديه أقصر قائمة انتظار"
+        "تحديد موعد العيادة المجدول الأسبق للمريض هذا الأسبوع",
+        "اتباع تفضيلات الأسرة دون استشارة رغبات المريض أو قيمه",
+        "تحديد الجناح الذي لديه أقصر قائمة انتظار للقبول اليوم"
       ]
     },
     {
       en: [
         "Look for pain, constipation, urinary retention, hypoxia and new drugs, and use non-drug measures",
-        "Apply wrist restraints at night to prevent falls",
-        "Reduce fluids to limit night-time toilet visits",
-        "Give a benzodiazepine to help the patient sleep"
+        "apply bilateral wrist restraints during night hours to prevent falls",
+        "decrease fluid administration to minimize nocturnal toileting needs",
+        "prescribe a benzodiazepine at bedtime to induce sleep in the patient"
       ],
       ar: [
         "البحث عن الألم، الإمساك، احتباس البول، نقص الأكسجين والأدوية الجديدة، واستخدام التدابير غير الدوائية",
-        "تطبيق قيود المعصم ليلاً لمنع السقوط",
-        "تقليل السوائل للحد من زيارات المرحاض الليلية",
-        "إعطاء بنزوديازepin لمساعدة المريض على النوم"
+        "ضع قيودًا على المعصمين ليلاً لمنع السقوط",
+        "قلل إعطاء السوائل لتقليل احتياجات التبول الليلي",
+        "صف بنزوديازيبين عند النوم لحث المريض على النوم"
       ]
     }
   ],
@@ -3409,29 +3409,29 @@ export default {
     {
       en: [
         "Assessment, diagnosis, planning, implementation, evaluation",
-        "Diagnosis, assessment, planning, evaluation, implementation",
-        "Planning, assessment, diagnosis, implementation, evaluation",
-        "Assessment, planning, diagnosis, evaluation, implementation"
+        "Diagnosis, assessment, planning, evaluation, and implementation",
+        "Planning, assessment, diagnosis, implementation, and evaluation",
+        "Assessment, planning, diagnosis, evaluation, and implementation"
       ],
       ar: [
         "التقييم، التشخيص، التخطيط، التنفيذ، التقويم",
-        "التشخيص، التقييم، التخطيط، التقويم، التنفيذ",
-        "التخطيط، التقييم، التشخيص، التنفيذ، التقويم",
-        "التقييم، التخطيط، التشخيص، التقويم، التنفيذ"
+        "التشخيص، التقييم، التخطيط، التقييم، والتنفيذ",
+        "التخطيط، التقييم، التشخيص، التنفيذ، والتقييم",
+        "التقييم، التخطيط، التشخيص، التقييم، والتنفيذ"
       ]
     },
     {
       en: [
         "the patient response to a health problem",
-        "the medical disease process",
-        "the prescribed treatment",
-        "the equipment in use"
+        "the underlying medical disease process causing the admission",
+        "the prescribed pharmacological treatment plan for the condition",
+        "the clinical equipment currently in use at the bedside"
       ],
       ar: [
         "استجابة المريض لمشكلة صحية",
-        "عملية المرض الطبي",
-        "العلاج الموصوف",
-        "المعدات قيد الاستخدام"
+        "العملية المرضية الطبية الكامنة المسببة للقبول",
+        "خطة العلاج الدوائي الموصوفة للحالة",
+        "المعدات السريرية المستخدمة حالياً بجانب السرير"
       ]
     },
     {
@@ -3479,15 +3479,15 @@ export default {
     {
       en: [
         "Tachypnoea, use of accessory muscles and a saturation of 91 percent",
-        "A healed scar, a healthy appetite and a normal pulse",
-        "A favourite television programme and a stable mood",
-        "A family visit and a request for a newspaper"
+        "A healed surgical scar, a healthy appetite and a normal pulse",
+        "A favourite television programme and a stable mood throughout the day",
+        "A family visit and a request for a newspaper from the nurses"
       ],
       ar: [
         "سرعة التنفس، استخدام العضلات الإضافية، وتشبع الأكسجين بنسبة 91 بالمئة",
-        "ندبة ملتئمة، شهية صحية، ونبض طبيعي",
-        "برنامج تلفزيوني مفضل ومزاج مستقر",
-        "زيارة عائلية وطلب صحيفة"
+        "ندبة جراحية متعافية، شهية صحية سليمة ونبض قلب طبيعي",
+        "برنامج تلفزيوني مفضل للمريض ومزاج مستقر طوال اليوم",
+        "زيارة عائلية للمريض وطلب جريدة يومية من الممرضين"
       ]
     },
     {
@@ -3507,71 +3507,71 @@ export default {
     {
       en: [
         "Was the diagnosis accurate and the goal realistic?",
-        "Who is to blame for the failure?",
-        "Should the documentation be changed?",
-        "Can the goal be removed from the plan?"
+        "Who is to blame for the failure of the care plan?",
+        "Should the documentation be changed to reflect this?",
+        "Can the goal be removed from the plan of care now?"
       ],
       ar: [
         "هل كان التشخيص دقيقاً والهدف واقعياً؟",
-        "من المسؤول عن الفشل؟",
-        "هل ينبغي تغيير توثيق السجلات؟",
-        "هل يمكن إزالة الهدف من الخطة؟"
+        "من هو المسؤول عن فشل خطة الرعاية المقدمة؟",
+        "هل يجب تعديل التوثيق ليعكس هذا الوضع؟",
+        "هل يمكن إزالة الهدف من خطة الرعاية الآن؟"
       ]
     },
     {
       en: [
         "Teaching the patient how to use an inhaler",
-        "Writing a measurable goal",
-        "Selecting an intervention with a rationale",
-        "Ranking the diagnoses"
+        "Writing a measurable goal for the patient's recovery",
+        "Selecting an intervention with a clinical rationale",
+        "Ranking the diagnoses by priority for the team"
       ],
       ar: [
         "تعليم المريض كيفية استخدام جهاز الاستنشاق",
-        "كتابة هدف قابل للقياس",
-        "اختيار تدخل مع مبرر علمي",
-        "ترتيب التشخيصات حسب الأولوية"
+        "كتابة هدف قابل للقياس لتعافي المريض",
+        "اختيار تدخلاً مع مبرر سريري واضح",
+        "ترتيب التشخيصات حسب الأولوية للفريق"
       ]
     },
     {
       en: [
         "return to assessment, gather data and escalate before continuing the plan",
-        "complete the planned tasks first",
-        "record the symptom for the next shift",
-        "increase the frequency of the existing intervention"
+        "finish all scheduled interventions before reassessing the patient's respiratory status",
+        "document the new dyspnea in the chart for the oncoming shift to address later",
+        "raise the rate of the current oxygen therapy without a new clinical assessment"
       ],
       ar: [
         "العودة إلى التقييم، جمع البيانات، والتصعيد قبل متابعة الخطة",
-        "إكمال المهام المخططة أولاً",
-        "تسجيل الأعراض للوردية التالية",
-        "زيادة تكرار التدخل الحالي"
+        "أكمل جميع التدخلات المجدولة قبل إعادة تقييم الحالة التنفسية للمريض",
+        "سجل ضيق التنفس الجديد في الملف ليتعامل معه الوردية القادمة",
+        "ارفع معدل علاج الأكسجين الحالي دون تقييم سريري جديد"
       ]
     },
     {
       en: [
         "The related factor blames a behaviour that the nurse can control in the plan",
-        "Risk diagnoses cannot be used at all",
-        "It needs an as evidenced by clause",
-        "It should name a medical diagnosis instead"
+        "risk diagnoses are never appropriate for use in any clinical care plan",
+        "the statement must include an as evidenced by phrase with defining signs",
+        "the label should reference a physician's medical diagnosis instead of a nursing one"
       ],
       ar: [
         "العامل المرتبط يلوم سلوكاً يمكن للممرض التحكم به في الخطة",
-        "لا يمكن استخدام تشخيصات الخطر نهائياً",
-        "يحتاج إلى عبارة \"كما يتضح من\"",
-        "يجب أن يذكر تشخيصاً طبياً بدلاً من ذلك"
+        "التشخيصات الخطرة غير مناسبة أبداً لأي خطة رعاية سريرية",
+        "يجب أن تتضمن العبارة عبارة كما يتضح من مع علامات مميزة",
+        "يجب أن يشير العنوان إلى تشخيص طبي للطبيب بدلاً من تشخيص تمريضي"
       ]
     },
     {
       en: [
         "Assess knowledge and fears, set a small achievable self-care goal and teach in steps",
-        "Take over all pouch changes and record non-compliance",
-        "Set a goal of independent care by tomorrow",
-        "Refer to the surgeon and end nursing involvement"
+        "perform every pouch change yourself and chart the patient as non-adherent",
+        "establish a target of full independent ostomy management by the next morning",
+        "transfer responsibility to the surgeon and discontinue nursing care for the stoma"
       ],
       ar: [
         "تقييم المعارف والمخاوف، وضع هدف رعاية ذاتية صغير وممكن تحقيقه، والتعليم على خطوات",
-        "تولّي جميع تغييرات الكيس وتسجيل عدم الامتثال",
-        "وضع هدف للرعاية المستقلة بحلول الغد",
-        "التحويل إلى الجراح وإنهاء دور التمريض"
+        "قم بتغيير الكيس بنفسك في كل مرة وسجل المريض على أنه غير ملتزم",
+        "ضع هدفاً للإدارة الذاتية الكاملة للفغرة بحلول صباح الغد",
+        "انقل المسؤولية للجراح وأوقف الرعاية التمريضية للفغرة"
       ]
     }
   ],
@@ -3579,57 +3579,57 @@ export default {
     {
       en: [
         "a patient response that nursing can treat",
-        "a disease process",
-        "a medical treatment",
-        "a nursing intervention"
+        "a disease process the nurse cannot independently treat",
+        "a medical treatment prescribed by the physician",
+        "a nursing intervention the nurse plans to implement"
       ],
       ar: [
         "استجابة مريض يمكن للتمريض علاجها",
-        "عملية مرضية",
-        "علاج طبي",
-        "تدخل تمريضي"
+        "عملية مرضية لا يستطيع الممرض علاجها بشكل مستقل",
+        "علاج طبي يصفه الطبيب المعالج",
+        "تدخل تمريضي يخطط الممرض لتنفيذه"
       ]
     },
     {
       en: [
         "Problem, related factor, defining characteristics",
-        "Problem, goal, intervention",
-        "Diagnosis, treatment, evaluation",
-        "Assessment, planning, evaluation"
+        "Problem, goal, and intervention written together as one statement",
+        "Diagnosis, treatment, and evaluation listed as sequential steps",
+        "Assessment, planning, and evaluation phases of the nursing process"
       ],
       ar: [
         "المشكلة، العامل المرتبط، الخصائص المميزة",
-        "المشكلة، الهدف، التدخل",
-        "التشخيص، العلاج، التقويم",
-        "التقييم، التخطيط، التقويم"
+        "مشكلة، هدف، وتدخل مكتوبون معاً كعبارة واحدة",
+        "تشخيص، علاج، وتقييم مدرجون كخطوات متسلسلة",
+        "مراحل التقييم، التخطيط، والتقييم في عملية التمريض"
       ]
     },
     {
       en: [
         "two parts, without defining characteristics",
-        "three parts, including as evidenced by",
-        "one part only",
-        "four parts including a goal"
+        "three parts including as evidenced by phrase",
+        "one part only without a related factor",
+        "four parts including a measurable goal"
       ],
       ar: [
         "جزأين، بدون خصائص مميزة",
-        "ثلاثة أجزاء، تتضمن كما يتضح من",
-        "جزء واحد فقط",
-        "أربعة أجزاء تتضمن هدفاً"
+        "ثلاثة أجزاء تتضمن عبارة كما يتضح بـ",
+        "جزء واحد فقط بدون عامل مرتبط",
+        "أربعة أجزاء تتضمن هدفاً قابلاً للقياس"
       ]
     },
     {
       en: [
         "As evidenced by",
-        "Related to",
-        "Secondary to",
-        "In order to"
+        "Related to the cause of the problem",
+        "Secondary to the medical diagnosis",
+        "In order to achieve the outcome"
       ],
       ar: [
         "كما يتضح من",
-        "مرتبط بـ",
-        "ثانوي لـ",
-        "من أجل"
+        "متعلق بسبب المشكلة",
+        "ثانوي للتشخيص الطبي",
+        "من أجل تحقيق النتيجة"
       ]
     },
     {
@@ -3649,15 +3649,15 @@ export default {
     {
       en: [
         "Acute pain related to surgical incision as evidenced by guarding and a score of 7",
-        "Risk for acute pain related to surgery",
-        "Impaired mobility related to the ward routine",
-        "Anxiety related to being anxious"
+        "Risk for acute pain related to surgical procedure",
+        "Impaired mobility related to postoperative pain",
+        "Anxiety related to unfamiliar hospital setting"
       ],
       ar: [
         "الألم الحاد المرتبط بالشق الجراحي كما يتضح من التحفظ الحركي ودرجة 7",
-        "خطر الألم الحاد المرتبط بالجراحة",
-        "ضعف الحركة المرتبط بروتين الجناح",
-        "القلق المرتبط بالشعور بالقلق"
+        "خطر الألم الحاد المرتبط بالإجراء الجراحي",
+        "ضعف الحركة المرتبط بالألم بعد الجراحة",
+        "القلق المرتبط ببيئة المستشفى غير المألوفة"
       ]
     },
     {
@@ -3677,71 +3677,71 @@ export default {
     {
       en: [
         "Anxiety related to unfamiliar self-care demands as evidenced by questions and avoidance",
-        "Risk for impaired skin integrity as evidenced by anxiety",
-        "Disturbed body image related to ileostomy as evidenced by a healed abdomen",
-        "Ineffective coping related to the hospital"
+        "Risk for impaired skin integrity related to appliance",
+        "Disturbed body image related to stoma presence",
+        "Ineffective coping related to lifestyle changes"
       ],
       ar: [
         "القلق المرتبط بمتطلبات الرعاية الذاتية غير المألوفة كما يتضح من الأسئلة والتجنب",
-        "خطر ضعف سلامة الجلد كما يتضح من القلق",
-        "اضطراب صورة الجسم المرتبط بالفغر اللفائفي كما يتضح من بطن ملتئم",
-        "التكيف غير الفعال المرتبط بالمستشفى"
+        "خطر ضعف سلامة الجلد المرتبط بالجهاز",
+        "اضطراب صورة الجسم المرتبط بوجود الفغرة",
+        "التكيف غير الفعال المرتبط بتغييرات نمط الحياة"
       ]
     },
     {
       en: [
         "Reviewing it whenever the data change and retiring it when resolved",
-        "Keeping it until discharge for continuity",
-        "Adding a new diagnosis each shift",
-        "Replacing it with the medical diagnosis"
+        "Maintaining the diagnosis unchanged until discharge to ensure continuity of care",
+        "Creating an additional nursing diagnosis every shift regardless of patient status",
+        "Substituting the nursing diagnosis with the physician's medical diagnosis"
       ],
       ar: [
         "مراجعته كلما تغيرت البيانات وإلغاؤه عند حل المشكلة",
-        "الاحتفاظ به حتى الخروج لضمان استمرارية الرعاية",
-        "إضافة تشخيص جديد في كل وردية",
-        "استبداله بالتشخيص الطبي"
+        "الإبقاء على التشخيص دون تغيير حتى الخروج لضمان استمرارية الرعاية",
+        "إنشاء تشخيص تمريضي إضافي كل وردية بغض النظر عن حالة المريض",
+        "استبدال التشخيص التمريضي بالتشخيص الطبي للطبيب"
       ]
     },
     {
       en: [
         "Risk for pressure injury related to immobility and malnutrition",
-        "Impaired skin integrity as evidenced by a Braden score of 10",
-        "Risk for infection related to bed rest",
-        "Impaired physical mobility as evidenced by low albumin"
+        "Documenting impaired skin integrity using the Braden score of 10 as evidence",
+        "Identifying risk for infection attributed to prolonged bed rest immobility",
+        "Stating impaired physical mobility evidenced by the low serum albumin level"
       ],
       ar: [
         "خطر الإصابة بقرحة الضغْط المرتبط بقصور الحركة سوء التغذية",
-        "ضعف سلامة الجلد كما يتضح من درجة برايدن 10",
-        "خطر العدوى المرتبط بالراحة في السرير",
-        "ضعف الحركة الجسدية كما يتضح من انخفاض الألبومين"
+        "توثيق سلامة الجلد المتغيرة باستخدام درجة برادن 10 كدليل",
+        "تحديد خطر العدوى المنسوبة إلى عدم الحركة من الراحة الطويلة في الفراش",
+        "ذكر الحركة البدنية المتغيرة المدعومة بمستوى الألبومين المصل المنخفض"
       ]
     },
     {
       en: [
         "A medical diagnosis is used as the related factor",
-        "It needs a third part",
-        "It uses a NANDA label",
-        "It has no defining characteristics"
+        "The statement requires a third component to be complete",
+        "The statement uses a NANDA-approved diagnostic label",
+        "The statement lacks defining characteristics for the diagnosis"
       ],
       ar: [
         "تم استخدام تشخيص طبي كعامل مرتبط",
-        "يحتاج إلى جزء ثالث",
-        "يستخدم تصنيف NANDA",
-        "ليس له خصائص مميزة"
+        "العبارة تتطلب مكوناً ثالثاً لتكون مكتملة",
+        "العبارة تستخدم تسمية تشخيصية معتمدة من ناندا",
+        "العبارة تفتقر للخصائص المميزة للتشخيص"
       ]
     },
     {
       en: [
         "Activity intolerance related to imbalance between oxygen supply and demand",
-        "Risk for infection related to chronic lung disease",
-        "Ineffective coping related to chronic illness",
-        "Impaired memory related to hypoxia"
+        "Risk for infection related to the underlying chronic lung disease process",
+        "Ineffective coping related to the burden of chronic respiratory illness",
+        "Impaired memory related to cerebral hypoxia from severe lung disease"
       ],
       ar: [
         "عدم تحمل النشاط المرتبط بعدم التوازن بين إمدادات الأكسجين والطلب عليه",
-        "خطر العدوى المرتبط بمرض الرئة المزمن",
-        "التكيف غير الفعال المرتبط بالمرض المزمن",
-        "ضعف الذاكرة المرتبط بنقص الأكسجة"
+        "خطر العدوى المرتبط بعملية مرض الرئة المزمن الأساسي",
+        "التكيف غير الفعال المرتبط بعبء المرض التنفسي المزمن",
+        "الذاكرة المتغيرة المرتبطة بنقص أكسجة الدماغ من مرض الرئة الشديد"
       ]
     }
   ],
@@ -3749,29 +3749,29 @@ export default {
     {
       en: [
         "Patient will walk 30 metres with one assistant by day three",
-        "Patient will feel better soon",
-        "Patient will improve mobility",
-        "Patient will be encouraged to mobilise"
+        "Patient will verbalise feeling more comfortable soon after treatment",
+        "Patient will ambulate further with a walker and standby assistance",
+        "Nurse will encourage the patient to mobilise regularly starting today"
       ],
       ar: [
         "سيمشي المريض 30 متراً بمساعدة شخص واحد بحلول اليوم الثالث",
-        "سيشعر المريض بتحسن قريباً",
-        "سيتحسن المريض حركياً",
-        "سيتم تشجيع المريض على الحركة"
+        "سيعبر المريض عن شعوره براحة أكبر بعد العلاج بقليل",
+        "سيمشي المريض مسافة أطول بمساعدة مشاية ومساعد احتياطي",
+        "ستشجع الممرضة المريض على التحرك بانتظام بدءاً من اليوم"
       ]
     },
     {
       en: [
         "Reposition the patient every two hours",
-        "Skin remains intact over the sacrum",
-        "Patient reports pain below 3 out of 10",
-        "Patient walks to the bathroom unaided"
+        "Sacral skin remains intact without erythema or breakdown",
+        "Patient rates pain intensity at two or less on a zero-to-ten scale",
+        "Patient ambulates to the bathroom independently without assistance"
       ],
       ar: [
         "إعادة وضع المريض كل ساعتين",
-        "يبقى الجلد سليماً فوق العجز",
-        "يبلغ المريض عن ألم أقل من 3 من 10",
-        "يمشي المريض إلى الحمام دون مساعدة"
+        "يظل جلد العجز سليماً دون احمرار أو انهيار",
+        "يقدر المريض شدة الألم باثنين أو أقل على مقياس من صفر إلى عشرة",
+        "يتوجه المريض إلى الحمام مستقلاً دون أي مساعدة"
       ]
     },
     {
@@ -3791,127 +3791,127 @@ export default {
     {
       en: [
         "the outcome expected by discharge or recovery",
-        "the next medicine round",
-        "the action to take this shift",
-        "the equipment needed"
+        "the immediate outcome expected before the next scheduled medication round",
+        "the specific nursing action planned for completion during this current shift",
+        "the specialised equipment required for safe patient handling and mobility"
       ],
       ar: [
         "النتيجة المتوقعة بحلول الخروج أو التعافي",
-        "جولة الأدوية التالية",
-        "الإجراء الواجب اتخاذه في هذه الوردية",
-        "المعدات المطلوبة"
+        "النتيجة الفورية المتوقعة قبل جولة الأدوية المجدولة التالية",
+        "الإجراء التمريضي المحدد المخطط لإنجازه خلال المناوبة الحالية",
+        "المعدات المتخصصة المطلوبة للتعامل الآمن مع المريض وتحركه"
       ]
     },
     {
       en: [
         "not achievable in that time",
-        "not measurable",
-        "not specific",
-        "not relevant"
+        "the distance walked cannot be objectively measured or documented",
+        "the goal lacks detail on assistive device type and level of assistance",
+        "the goal does not address the patient's priority rehabilitation needs"
       ],
       ar: [
         "غير قابل للتحقيق في ذلك الوقت",
-        "غير قابل للقياس",
-        "غير محدد",
-        "غير ذي صلة"
+        "لا يمكن قياس المسافة المقطوعة أو توثيقها بموضوعية",
+        "الهدف يفتقر لتفاصيل نوع الجهاز المساعد ومستوى المساعدة المطلوبة",
+        "الهدف لا يعالج احتياجات إعادة التأهيل ذات الأولوية للمريض"
       ]
     },
     {
       en: [
         "Patient will attend to the dressing change with the technique they chose by day two",
-        "Nurse will change the dressing twice daily",
-        "Wound will be clean",
-        "Patient will comply with instructions"
+        "Nurse will perform sterile dressing changes using aseptic technique every shift as ordered",
+        "Wound bed will appear clean with granulation tissue and no purulent drainage present",
+        "Patient will follow all wound care instructions given by the nursing staff daily"
       ],
       ar: [
         "سيشارك المريض في تغيير الضماد بالطريقة التي اختارها بحلول اليوم الثاني",
-        "سيقوم الممرض بتغيير الضماد مرتين يومياً",
-        "سيكون الجرح نظيفاً",
-        "سيلتزم المريض بالتعليمات"
+        "ستقوم الممرضة بإجراء تغييرات الضمادات المعقمة باستخدام تقنية معقمة كل وردية كما هو مطلوب",
+        "سيبدو سرير الجرح نظيفا مع نسيج حبيبي وبدون إفرازات صديدية ظاهرة",
+        "سيتبع المريض جميع تعليمات العناية بالجرح المقدمة من طاقم التمريض يوميا"
       ]
     },
     {
       en: [
         "partially met and revise the plan",
-        "met",
-        "unmet without comment",
-        "not applicable"
+        "goal met completely with no further action required at this time",
+        "goal unmet and documented without any explanatory clinical note",
+        "goal considered not applicable to the current patient care situation"
       ],
       ar: [
         "مقق جزئياً ومراجعة الخطة",
-        "مقق",
-        "غير محقق دون تعليق",
-        "غير مطبق"
+        "تحقق الهدف بالكامل دون الحاجة لإجراء إضافي في هذا الوقت",
+        "لم يتحقق الهدف وتم توثيقه دون أي ملاحظة سريرية تفسيرية",
+        "يُعتبر الهدف غير قابل للتطبيق على حالة رعاية المريض الحالية"
       ]
     },
     {
       en: [
         "A goal the patient values is more likely to be achieved",
-        "It shortens the documentation",
-        "It removes the need for evaluation",
-        "It transfers responsibility to the patient"
+        "It only shortens the required charting time for the assigned nurse",
+        "It removes the need for outcome evaluation by the care team",
+        "It shifts full accountability to the patient for the care outcome"
       ],
       ar: [
         "الهدف الذي يثمنه المريض يُحتمل تحقيقه بشكل أكبر",
-        "يختصر التوثيق",
-        "يزيل الحاجة إلى التقويم",
-        "ينقل المسؤولية إلى المريض"
+        "إنها تقصر فقط وقت التوثيق المطلوب للممرضة المكلفة",
+        "إنها تزيل الحاجة لتقييم النتائج من قبل فريق الرعاية",
+        "إنها تنقل المسؤولية الكاملة للمريض عن نتيجة الرعاية"
       ]
     },
     {
       en: [
         "Acute pain: reports pain below 3 of 10 within 60 minutes of analgesia",
-        "Acute pain: will receive analgesia",
-        "Acute pain: will be comfortable eventually",
-        "Acute pain: nurse will reassess"
+        "Acute pain: patient will receive prescribed analgesia promptly",
+        "Acute pain: patient will become comfortable eventually",
+        "Acute pain: nurse will reassess pain level regularly"
       ],
       ar: [
         "ألم حاد: يبلغ عن ألم أقل من 3 من 10 خلال 60 دقيقة من المسكن",
-        "ألم حاد: سيتلقى مسكناً",
-        "ألم حاد: سيكون مرتاحاً في النهاية",
-        "ألم حاد: سيعيد الممرض التقييم"
+        "ألم حاد: سيتلقى المريض المسكن الموصوف فوراً",
+        "ألم حاد: سيصبح المريض مرتاحاً في النهاية",
+        "ألم حاد: ستعيد الممرضة تقييم مستوى الألم بانتظام"
       ]
     },
     {
       en: [
         "assumes resources that do not exist",
-        "is not measurable",
-        "is not specific enough",
-        "lacks a time frame"
+        "The goal cannot be measured objectively",
+        "The goal lacks sufficient specificity",
+        "The goal omits a defined time frame"
       ],
       ar: [
         "يفترض موارد غير موجودة",
-        "غير قابل للقياس",
-        "غير محدد بدرجة كافية",
-        "يفتقر إلى إطار زمني"
+        "لا يمكن قياس الهدف موضوعياً",
+        "الهدف يفتقر للخصوصية الكافية",
+        "الهدف يغفل إطاراً زمنياً محدداً"
       ]
     },
     {
       en: [
         "nobody evaluated the outcome against the goal",
-        "the patient is improving slowly",
-        "the goal is long term",
-        "the interventions are independent"
+        "The patient is showing slow improvement in wound healing status",
+        "The goal is written as long term for the care plan period",
+        "The interventions are nurse independent and do not require evaluation"
       ],
       ar: [
         "لم يقيم أحد النتيجة مقابل الهدف",
-        "المريض يتحسن ببطء",
-        "الهدف طويل المدى",
-        "التدخلات مستقلة"
+        "يظهر المريض تحسنا بطيئا في حالة التئام الجرح",
+        "الهدف مكتوب كهدف طويل الأمد لفترة خطة الرعاية",
+        "التدخلات مستقلة للممرضة ولا تتطلب تقييما"
       ]
     },
     {
       en: [
         "Transfers from bed to chair with one assistant and no falls by day two",
-        "Nurse will check the bed rails every hour",
-        "Patient will be safe at all times",
-        "Patient will not fall"
+        "Nurse will check bed rails hourly each shift",
+        "Patient will remain safe at all times",
+        "Patient will not experience any falls"
       ],
       ar: [
         "ينتقل من السرير إلى الكرسي بمساعدة شخص واحد وبدون سقوط بحلول اليوم الثاني",
-        "سيتحقق الممرض من حواجز السرير كل ساعة",
-        "سيكون المريض آمناً في جميع الأوقات",
-        "لن يسقط المريض"
+        "ستتفقد الممرضة قضبان السرير كل ساعة في كل وردية",
+        "سيبقى المريض آمناً في جميع الأوقات",
+        "لن يتعرض المريض لأي سقوط"
       ]
     }
   ],
@@ -3919,169 +3919,169 @@ export default {
     {
       en: [
         "diagnoses, goals, interventions and evaluation criteria",
-        "only the medical orders",
-        "only the nursing tasks for the shift",
-        "the patient’s financial details"
+        "a list of physician orders without nursing diagnoses or goals",
+        "shift task checklist that omits outcomes and evaluation steps",
+        "the client's insurance and billing information instead of clinical data"
       ],
       ar: [
         "التشخيصات، الأهداف، التدخلات، ومعايير التقويم",
-        "الأوامر الطبية فقط",
-        "مهام التمريض الخاصة بالوردية فقط",
-        "التفاصيل المالية للمريض"
+        "قائمة بالأوامر الطبية دون تشخيصات تمريضية أو أهداف",
+        "قائمة مهام المناوبة التي تغفل المخرجات وخطوات التقييم",
+        "معلومات التأمين والفوترة الخاصة بالمريض بدلاً من البيانات السريرية"
       ]
     },
     {
       en: [
         "continuity of care between nurses and shifts",
-        "protecting the nurse legally",
-        "satisfying the pharmacy",
-        "recording the diagnosis for billing"
+        "serving as legal protection for the documenting nurse",
+        "meeting pharmacy department documentation requirements",
+        "recording the medical diagnosis to support reimbursement claims"
       ],
       ar: [
         "استمرارية الرعاية بين الممرضين والوردية",
-        "حماية الممرض قانونياً",
-        "إرضاء الصيدلية",
-        "تسجيل التشخيص للفوترة"
+        "العمل كحماية قانونية للممرضة الموثقة",
+        "تلبية متطلبات توثيق قسم الصيدلة",
+        "تسجيل التشخيص الطبي لدعم مطالبات السداد"
       ]
     },
     {
       en: [
         "Patient reports pain below 3 of 10 within one hour of analgesia",
-        "Give analgesia as prescribed",
-        "Assess pain every four hours",
-        "Patient has a history of back pain"
+        "administer prescribed analgesic medication on schedule as ordered by provider",
+        "perform pain reassessment at four-hour intervals routinely per unit protocol",
+        "document the client's chronic back pain history in the record for reference"
       ],
       ar: [
         "يبلغ المريض عن ألم أقل من 3 من 10 خلال ساعة من إعطاء المسكن",
-        "أعط المسكن كما هو موصوف",
-        "قيم الألم كل أربع ساعات",
-        "لدى المريض تاريخ من آلام الظهر"
+        "إعطاء دواء مسكن موصوف حسب الجدول كما أمر به مقدم الرعاية",
+        "إجراء إعادة تقييم الألم كل أربع ساعات روتينيا حسب بروتوكول الوحدة",
+        "توثيق تاريخ آلام الظهر المزمن للعميل في السجل للرجوع إليه"
       ]
     },
     {
       en: [
         "individualisation for this patient",
-        "no goals",
-        "no evaluation",
-        "replacement by medical orders"
+        "omitting measurable goals from the standardised template",
+        "leaving out evaluation criteria in the preprinted plan",
+        "substituting physician orders for the nursing care plan"
       ],
       ar: [
         "التخصيص الفردي لهذا المريض",
-        "بدون أهداف",
-        "بدون تقويم",
-        "الاستبدال بأوامر طبية"
+        "حذف الأهداف القابلة للقياس من النموذج المعياري",
+        "استبعاد معايير التقييم من الخطة الجاهزة للطباعة",
+        "استبدال أوامر الطبيب بخطة الرعاية التمريضية"
       ]
     },
     {
       en: [
         "One supported by evidence, within scope, feasible and acceptable to the patient",
-        "The one that takes the least time",
-        "The one the previous patient had",
-        "The one the family requests regardless of evidence"
+        "choosing the intervention that requires the least staff time",
+        "repeating the intervention used for the previous patient",
+        "following family requests even when evidence contradicts them"
       ],
       ar: [
         "تدخل مدعوم بالأدلة، ضمن نطاق الممارسة، قابل للتنفيذ ومقبول للمريض",
-        "التدخل الذي يستغرق وقتاً أقل",
-        "التدخل الذي كان للمريض السابق",
-        "التدخل الذي تطلبه العائلة بغض النظر عن الأدلة"
+        "اختيار التدخل الذي يتطلب أقل وقت من الكادر",
+        "تكرار التدخل المستخدم مع المريض السابق",
+        "اتباع طلبات العائلة حتى عندما يناقضها الدليل"
       ]
     },
     {
       en: [
         "adapt mobilisation and discharge teaching to the real home situation",
-        "ignore the home situation until discharge",
-        "set the same goals as for other patients",
-        "record the issue for the social worker only"
+        "postpone addressing the fourth-floor stair barrier until the actual discharge day arrives",
+        "use the identical mobility goals applied to other patients without individual adjustment",
+        "refer the stair access problem exclusively to the social worker for resolution"
       ],
       ar: [
         "ملاءمة الحركة وتعليم الخروج مع وضع المنزل الحقيقي",
-        "تجاهل وضع المنزل حتى الخروج",
-        "وضع نفس الأهداف المطبقة على المرضى الآخرين",
-        "تسجيل المشكلة للأخصائي الاجتماعي فقط"
+        "تأجيل معالجة حاجز السلالم في الطابق الرابع حتى يوم الخروج الفعلي",
+        "استخدام أهداف التنقل ذاتها المطبقة على مرضى آخرين دون تعديل فردي",
+        "إحالة مشكلة الوصول عبر السلالم حصرًا إلى الأخصائي الاجتماعي للحل"
       ]
     },
     {
       en: [
         "the method used and the patient’s demonstrated understanding",
-        "a statement that the patient was advised",
-        "the number of leaflets given",
-        "the time spent teaching"
+        "a statement noting the patient was verbally advised about the plan",
+        "the quantity of printed leaflets provided to the patient",
+        "the total minutes spent delivering the teaching session"
       ],
       ar: [
         "الطريقة المستخدمة وفهم المريض المُثبت",
-        "بيان يفيد بأن المريض قد أُعطي نصائح",
-        "عدد النشرات المُعطاة",
-        "الوقت المستغرق في التعليم"
+        "بيان يفيد بأن المريض أُبلغ شفهياً بالخطة",
+        "عدد المنشورات المطبوعة المقدمة للمريض",
+        "إجمالي الدقائق المستغرقة في جلسة التعليم"
       ]
     },
     {
       en: [
         "its current state: what is met, what changed and what is next",
-        "a full reading of every line",
-        "unchanged since admission",
-        "the doctor’s plan only"
+        "reading aloud every single line of the written care plan document verbatim",
+        "stating the plan has remained unchanged since the original admission day",
+        "describing only the physician's documented medical treatment plan details"
       ],
       ar: [
         "حالتها الحالية: ما تم تحقيقه، ما تغير، وما هو التالي",
-        "قراءة كاملة لكل سطر",
-        "بدون تغيير منذ الدخول",
-        "خطة الطبيب فقط"
+        "قراءة كل سطر من وثيقة خطة الرعاية المكتوبة حرفيًا بصوت عالٍ",
+        "القول إن الخطة ظلت دون تغيير منذ يوم القبول الأصلي",
+        "وصف خطة العلاج الطبي الموثقة من الطبيب فقط بتفاصيلها"
       ]
     },
     {
       en: [
         "Evaluation criteria and review dates",
-        "Diagnoses",
-        "Interventions",
-        "Patient identifiers"
+        "the nursing diagnoses listed in the care plan document",
+        "the specific interventions planned for each diagnosis",
+        "the patient's name and medical record number on the plan"
       ],
       ar: [
         "معايير التقويم وتواريخ المراجعة",
-        "التشخيصات",
-        "التدخلات",
-        "معرّفات المريض"
+        "التشخيصات التمريضية المدرجة في وثيقة الخطة",
+        "التدخلات المحددة المخططة لكل تشخيص",
+        "اسم المريض ورقم السجل الطبي في الخطة"
       ]
     },
     {
       en: [
         "treat the pain, renegotiate a smaller goal and document the agreement",
-        "continue the plan as written and record non-compliance",
-        "remove the goal from the plan",
-        "ask the family to insist"
+        "proceed with the original mobility plan unchanged and chart patient non-compliance",
+        "delete the walking goal entirely from the interdisciplinary care plan document",
+        "request family members to pressure the patient into walking despite pain"
       ],
       ar: [
         "عالج الألم، أعد التفاوض على هدف أصغر، ووثق الاتفاق",
-        "تابع الخطة كما هي مكتوبة وسجل عدم الامتثال",
-        "أزل الهدف من الخطة",
-        "اطلب من العائلة الإصرار"
+        "المضي في خطة التنقل الأصلية دون تغيير وتوثيق عدم امتثال المريض",
+        "حذف هدف المشي بالكامل من وثيقة خطة الرعاية متعددة التخصصات",
+        "طلب أفراد الأسرة الضغط على المريض للمشي رغم الألم"
       ]
     },
     {
       en: [
         "interventions continue for a problem the patient no longer has",
-        "the plan becomes legally invalid",
-        "the diagnosis becomes a medical diagnosis",
-        "the goals automatically update"
+        "the care plan loses its legal standing and clinical validity entirely",
+        "the resolved nursing diagnosis converts automatically to a medical one",
+        "the outcome criteria update themselves automatically without nurse input"
       ],
       ar: [
         "تستمر التدخلات لمشكلة لم يعد يعاني منها المريض",
-        "تصبح الخطة باطلة قانونياً",
-        "يصبح التشخيص تشخيصاً طبياً",
-        "تتحدث الأهداف تلقائياً"
+        "تفقد خطة الرعاية مكانتها القانونية وصلاحيتها السريرية بالكامل",
+        "يتحول التشخيص التمريضي المحول تلقائيًا إلى تشخيص طبي",
+        "تحدث معايير النتائج نفسها تلقائيًا دون تدخل الممرض"
       ]
     },
     {
       en: [
         "clarify the discrepancy with the prescriber and update both records",
-        "follow the nursing plan because it is newer",
-        "follow whichever is easier for the patient",
-        "ignore both until the next review"
+        "adhere to the nursing plan since it is the most recent",
+        "choose whichever plan is simpler for the patient to follow",
+        "delay action until the scheduled interdisciplinary review"
       ],
       ar: [
         "توضيح التعارض مع كاتب الوصفة الطبية وتحديث كلا السجلين",
-        "اتباع خطة التمريض لأنها أحدث",
-        "اتباع أيهما أسهل للمريض",
-        "تجاهل الاثنين حتى المراجعة التالية"
+        "الالتزام بالخطة التمريضية لأنها الأحدث",
+        "اختيار أي خطة أسهل للمريض في اتباعها",
+        "تأخير الإجراء حتى المراجعة متعددة التخصصات المجدولة"
       ]
     }
   ],
@@ -4089,169 +4089,169 @@ export default {
     {
       en: [
         "Airway",
-        "Circulation",
-        "Disability",
-        "Exposure"
+        "Check circulation status",
+        "Assess disability level",
+        "Perform full exposure"
       ],
       ar: [
         "المجرى الهوائي",
-        "الدورة الدموية",
-        "الإعاقة",
-        "الكشف"
+        "فحص حالة الدورة الدموية",
+        "تقييم مستوى الإعاقة العصبية",
+        "إجراء كشف كامل للجسم"
       ]
     },
     {
       en: [
         "disability, including consciousness and glucose",
-        "drainage of wounds",
-        "documentation",
-        "drug administration"
+        "Inspect wound drainage characteristics and volume",
+        "Complete required nursing documentation entries",
+        "Prepare and administer prescribed medications"
       ],
       ar: [
         "الإعاقة، بما في ذلك الوعي والجلوكوز",
-        "تصريف الجروح",
-        "التوثيق",
-        "إعطاء الأدوية"
+        "فحص خصائص وحجم إفرازات الجروح",
+        "إتمام توثيق التمريض المطلوب",
+        "تحضير وإعطاء الأدوية الموصوفة"
       ]
     },
     {
       en: [
         "A patient with stridor and drooling",
-        "A patient with a blood pressure of 100/60",
-        "A patient with a painful ankle",
-        "A patient with mild nausea"
+        "A patient with stable blood pressure readings",
+        "A patient reporting severe ankle pain only",
+        "A patient experiencing mild nausea only"
       ],
       ar: [
         "مريض مصاب بالصرير وسيلان اللعاب",
-        "مريض ضغط دم ه 100/60",
-        "مريض مصاب بألم في الكاحل",
-        "مريض يعاني من غثيان خفيف"
+        "مريض بضغط دم مستقر",
+        "مريض يشكو ألم كاحل شديد فقط",
+        "مريض يعاني غثيان خفيف فقط"
       ]
     },
     {
       en: [
         "examining the whole body for hidden problems while keeping the patient warm",
-        "removing all clothing and leaving it off",
-        "exposing the patient to light for photographs",
-        "telling the patient the diagnosis"
+        "Remove all garments and leave patient uncovered",
+        "Position patient under bright lights for photos",
+        "Inform the patient of the medical diagnosis"
       ],
       ar: [
         "فحص الجسم بالكامل بحثاً عن مشكلات مخفية مع إبقاء المريض دافئاً",
-        "إزالة جميع الملابس وعدم إعادتها",
-        "تعريض المريض للضوء لالتقاط صور",
-        "إخبار المريض بالتشخيص"
+        "نزع كل الملابس وترك المريض مكشوفا",
+        "وضع المريض تحت أضواء ساطعة للتصوير",
+        "إخبار المريض بالتشخيص الطبي"
       ]
     },
     {
       en: [
         "sit the patient up, give oxygen to target and call for urgent help",
-        "take a full history first",
-        "give oral fluids",
-        "record the observations and reassess in an hour"
+        "Obtain a comprehensive history before acting",
+        "Offer oral fluids to the breathless patient",
+        "Document findings and review in sixty minutes"
       ],
       ar: [
         "إجلاس المريض وإعطاء الأكسجين للوصول إلى النسبة المستهدفة وطلب المساعدة العاجلة",
-        "أخذ التاريخ المرضي كاملاً أولاً",
-        "إعطاء سوائل عن طريق الفم",
-        "تسجيل العلامات الحيوية وإعادة التقييم خلال ساعة"
+        "الحصول على قصة مرضية شاملة قبل التدخل",
+        "تقديم سوائل فموية للمريض ضيق التنفس",
+        "توثيق النتائج وإعادة التقييم بعد ستين دقيقة"
       ]
     },
     {
       en: [
         "disability",
-        "airway",
-        "breathing",
-        "exposure"
+        "Check airway patency first",
+        "Assess breathing pattern now",
+        "Undress patient for exposure"
       ],
       ar: [
         "الإعاقة",
-        "المجرى الهوائي",
-        "التنفس",
-        "الكشف"
+        "فحص سلامة المجرى الهوائي",
+        "تقييم نمط التنفس الآن",
+        "خلع ملابس المريض للكشف"
       ]
     },
     {
       en: [
         "Concealed bleeding into the abdomen",
-        "A visible cut on the arm",
-        "A bruise on the shin",
-        "A bloodstained dressing"
+        "A superficial laceration on the forearm",
+        "A small contusion over the tibia",
+        "A saturated gauze pad on the wound"
       ],
       ar: [
         "النزيف المخفي داخل البطن",
-        "جرح مرئي في الذراع",
-        "كدمة في عظمة الساق",
-        "ضمادة ملطخة بالدم"
+        "جروح سطحية على الساعد",
+        "كدمة صغيرة على الساق",
+        "شاش مشبع بالدم على الجرح"
       ]
     },
     {
       en: [
         "repeat the ABCDE assessment and escalate for senior review",
-        "wait for the next scheduled observation",
-        "assume the fluid was enough",
-        "increase oral fluids"
+        "Await the next routine vital signs round without further action",
+        "Presume the initial bolus has adequately restored perfusion",
+        "Encourage the patient to drink additional water orally"
       ],
       ar: [
         "إعادة تقييم ABCDE والتصعيد لمراجعة الطبيب الأقدم",
-        "انتظار القراءة المجدولة التالية",
-        "افتراض أن السوائل كانت كافية",
-        "زيادة السوائل الفموية"
+        "انتظار الجولة الروتينية القادمة للعلامات الحيوية دون اتخاذ إجراء",
+        "افتراض أن البلعة الأولية أعادت التروية بشكل كافٍ",
+        "تشجيع المريض على شرب ماء إضافي عن طريق الفم"
       ]
     },
     {
       en: [
         "Because treatment changes the findings and may reveal the next problem",
-        "Because the record requires repetition",
-        "Because each step takes equal time",
-        "Because the patient expects it"
+        "Because documentation standards mandate repeating the full sequence",
+        "Because every step in the algorithm demands identical time allocation",
+        "Because the patient anticipates the systematic reassessment process"
       ],
       ar: [
         "لان العلاج يغير النتائج وقد يكشف المشكلة التالية",
-        "لان السجل يتطلب التكرار",
-        "لان كل خطوة تستغرق وقتاً متساوياً",
-        "لان المريض يتوقع ذلك"
+        "لأن معايير التوثيق تفرض تكرار التسلسل الكامل",
+        "لأن كل خطوة في الخوارزمية تتطلب تخصيص وقت متطابق",
+        "لأن المريض يتوقع عملية إعادة التقييم المنهجية"
       ]
     },
     {
       en: [
         "Assess and clear the airway, suction if needed, and call for urgent help",
-        "Increase oxygen through the face mask only",
-        "Document the noise and reassess in thirty minutes",
-        "Give a nebuliser and wait"
+        "Raise the inspired oxygen concentration via the face mask alone",
+        "Chart the abnormal breath sounds and plan review in half an hour",
+        "Administer a bronchodilator nebuliser and observe the response"
       ],
       ar: [
         "تقييم وتنظيف المجرى الهوائي، الشفط إذا لزم الأمر، وطلب المساعدة العاجلة",
-        "زيادة الأكسجين عبر قناع الوجه فقط",
-        "توثيق الضوضاء وإعادة التقييم خلال ثلاثين دقيقة",
-        "إعطاء جلسة استنشاق والانظار"
+        "رفع تركيز الأكسجين المستنشق عبر قناع الوجه فقط",
+        "توثيق أصوات التنفس غير الطبيعية وتخطيط المراجعة خلال نصف ساعة",
+        "إعطاء نيبولايزر موسع للشعب ومراقبة الاستجابة"
       ]
     },
     {
       en: [
         "circulation, with urgent escalation for suspected internal bleeding",
-        "exposure to find bruises",
-        "a full history of the fall",
-        "pain relief before assessment"
+        "Perform full exposure to identify any external bruising patterns on the abdomen",
+        "Obtain a detailed narrative of the fall mechanism and circumstances from witnesses",
+        "Provide analgesic medication prior to completing the primary survey assessment"
       ],
       ar: [
         "الدورة الدموية، مع التصعيد العاجل للاشتباه بنزيف داخلي",
-        "الكشف للبحث عن كدمات",
-        "أخذ تاريخ مرضى كامل للسقوط",
-        "تسكين الألم قبل التقييم"
+        "أجرِ كشفاً كاملاً لتحديد أي أنماط كدمات خارجية على البطن",
+        "احصل على سرد تفصيلي لآلية السقوط والظروف من الشهود",
+        "قدم دواء مسكناً قبل إكمال تقييم المسح الأولي"
       ]
     },
     {
       en: [
         "Treat the airway as the emergency and get urgent help for definitive airway management",
-        "Give oxygen by mask and wait for the saturation to fall",
-        "Position the neck in full flexion to open the airway",
-        "Record the stridor and reassess in fifteen minutes"
+        "Apply high-flow oxygen via non-rebreather mask and monitor for deterioration",
+        "Flex the cervical spine fully forward in an attempt to relieve obstruction",
+        "Note the stridor in the chart and schedule a repeat assessment shortly"
       ],
       ar: [
         "معالجة المجرى الهوائي كحالة طارئة وطلب مساعدة عاجلة لإدارة المجرى الهوائي المتقدمة",
-        "إعطاء الأكسجين بالقناع وانتظار انخفاض التشبع",
-        "وضع الرقبة في وضعية الانثناء التام لفتح المجرى الهوائي",
-        "تسجيل الصرير وإعادة التقييم خلال خمس عشرة دقيقة"
+        "تطبيق أكسجين عالي التدفق عبر قناع عدم إعادة التنفس والمراقبة للتدهور",
+        "ثني العمود الفقري العنقي بالكامل للأمام في محاولة لتخفيف الانسداد",
+        "تدوين الصفير في المخطط وجدولة إعادة تقييم بعد فترة وجيزة"
       ]
     }
   ],
@@ -4259,169 +4259,169 @@ export default {
     {
       en: [
         "Oxygen and fluid balance",
-        "Self-esteem",
-        "Belonging",
-        "Self-actualisation"
+        "Recognition and self-worth concerns",
+        "Social connection and acceptance",
+        "Reaching full personal potential"
       ],
       ar: [
         "الأكسجين وتوازن السوائل",
-        "تقدير الذات",
-        "الانتماء",
-        "تحقيق الذات"
+        "مخاوف التقدير الذاتي والاعتراف",
+        "التواصل الاجتماعي والقبول",
+        "تحقيق الإمكانات الشخصية الكاملة"
       ]
     },
     {
       en: [
         "prevention of falls and infection",
-        "achieving personal potential",
-        "feeling respected by peers",
-        "belonging to a group"
+        "Striving toward full personal potential",
+        "Gaining respect and value from peers",
+        "Feeling part of a social group"
       ],
       ar: [
         "الوقاية من السقوط والعدوى",
-        "تحقيق الإمكانات الشخصية",
-        "الشعور بالاحترام من الأقران",
-        "الانتماء إلى مجموعة"
+        "السعي نحو تحقيق الإمكانات الشخصية الكاملة",
+        "اكتساب الاحترام والتقدير من الزملاء",
+        "الشعور بالانتماء إلى مجموعة اجتماعية"
       ]
     },
     {
       en: [
         "Readiness for enhanced spiritual wellbeing",
-        "Acute pain",
-        "Impaired gas exchange",
-        "Risk for falls"
+        "Severe acute pain limiting activity",
+        "Inadequate oxygenation of tissues",
+        "Potential for injury from falling"
       ],
       ar: [
         "الاستعداد لتحسين الرفاهية الروحية",
-        "الألم الحاد",
-        "ضعف تبادل الغازات",
-        "خطر السقوط"
+        "ألم حاد شديد يحد من النشاط",
+        "أكسجة غير كافية لأنسجة الجسم",
+        "احتمالية الإصابة نتيجة السقوط"
       ]
     },
     {
       en: [
         "unmet physiological needs dominate attention",
-        "the patient is unmotivated",
-        "the video is too long",
-        "discharge teaching is unnecessary"
+        "Acute dyspnea and hypoxia override cognitive processing capacity completely",
+        "Respiratory distress creates physiological urgency that supersedes learning ability",
+        "Unmet oxygenation needs consume mental focus required for video comprehension"
       ],
       ar: [
         "الاحتياجات الفسيولوجية غير الملباة تسيطر على الانتباه",
-        "المريض غير متحمس",
-        "الفيديو طويل جداً",
-        "تعليم الخروج غير ضروري"
+        "يؤدي ضيق التنفس الحاد ونقص الأكسجة إلى تجاوز القدرة المعرفية للمعالجة تماماً",
+        "يخلق ضيق التنفس إلحاحاً فسيولوجياً يتجاوز القدرة على التعلم",
+        "تستهلك احتياجات الأكسجة غير الملباة التركيز العقلي اللازم لفهم الفيديو"
       ]
     },
     {
       en: [
         "Impaired gas exchange, then risk for falls, then anxiety about body image",
-        "Anxiety, then impaired gas exchange, then risk for falls",
-        "Risk for falls, then anxiety, then impaired gas exchange",
-        "Anxiety about body image, then impaired gas exchange, then risk for falls"
+        "Anxiety about body image prioritized before impaired gas exchange and fall risk",
+        "Fall risk prevention ranked first ahead of anxiety and impaired gas exchange issues",
+        "Body image anxiety placed first before impaired gas exchange then falls risk priority"
       ],
       ar: [
         "ضعف تبادل الغازات، ثم خطر السقوط، ثم القلق بشأن صورة الجسم",
-        "القلق، ثم ضعف تبادل الغازات، ثم خطر السقوط",
-        "خطر السقوط، ثم القلق، ثم ضعف تبادل الغازات",
-        "القلق بشأن صورة الجسم، ثم ضعف تبادل الغازات، ثم خطر السقوط"
+        "يتم ترتيب القلق بشأن صورة الجسم قبل ضعف تبادل الغازات وخطر السقوط",
+        "يتم ترتيب منع خطر السقوط أولاً قبل القلق ومشكلات ضعف تبادل الغازات",
+        "يتم وضع قلق صورة الجسم أولاً قبل ضعف تبادل الغازات ثم أولوية خطر السقوط"
       ]
     },
     {
       en: [
         "pain is physiological and blocks movement, sleep and breathing",
-        "pain is a psychological need",
-        "pain only matters at discharge",
-        "pain relief is a comfort measure of low priority"
+        "Pain categorized incorrectly as psychological need rather than physiological priority",
+        "Pain management deferred incorrectly until discharge planning phase begins",
+        "Pain relief dismissed as low priority comfort measure instead of physiological need"
       ],
       ar: [
         "الألم فسيولوجي ويعيق الحركة والنوم والتنفس",
-        "الألم احتياج نفسي",
-        "الألم مهم فقط عند الخروج",
-        "تسكين الألم إجراء راحة منخفض الأولوية"
+        "يتم تصنيف الألم بشكل خاطئ كاحتياج نفسي بدلاً من أولوية فسيولوجية",
+        "يتم تأجيل إدارة الألم بشكل خاطئ حتى تبدأ مرحلة تخطيط الخروج",
+        "يتم تجاهل تخفيف الألم كإجراء راحة منخفض الأولوية بدلاً من حاجة فسيولوجية"
       ]
     },
     {
       en: [
         "explain the risks, explore alternatives and respect the informed choice",
-        "give the analgesia anyway",
-        "record non-compliance and leave",
-        "cancel the family visit"
+        "administer the analgesic despite the patient's clear refusal",
+        "document the refusal as non-adherence and discontinue the intervention",
+        "prohibit the scheduled family visit to ensure medication compliance"
       ],
       ar: [
         "يشرح المخاطر ويستكشف البدائل ويحترم الخيار المستنير",
-        "يعطي المسكن على أي حال",
-        "يسجل عدم الامتثال ويغادر",
-        "يلغي زيارة العائلة"
+        "إعطاء المسكن رغم رفض المريض الواضح",
+        "توثيق الرفض كعدم التزام وإيقاف التدخل",
+        "منع الزيارة العائلية المجدولة لضمان الالتزام بالدواء"
       ]
     },
     {
       en: [
         "Fear and anxiety about the diagnosis",
-        "Airway patency",
-        "Fluid balance",
-        "Pain control"
+        "maintaining a patent airway for adequate oxygenation",
+        "monitoring fluid balance to prevent dehydration risks",
+        "providing effective pain control for patient comfort"
       ],
       ar: [
         "الخوف والقلق بشأن التشخيص",
-        "سالكية المجرى الهوائي",
-        "توازن السوائل",
-        "التحكم في الألم"
+        "الحفاظ على مجرى هواء سالك للأكسجة الكافية",
+        "مراقبة توازن السوائل لمنع مخاطر الجفاف",
+        "توفير التحكم الفعال في الألم لراحة المريض"
       ]
     },
     {
       en: [
         "ABCDE takes precedence in an emergency regardless of the hierarchy",
-        "The hierarchy always overrides ABCDE",
-        "They are identical",
-        "ABCDE applies only to children"
+        "the needs hierarchy always takes precedence over ABCDE assessment",
+        "ABCDE and the hierarchy are identical in clinical priority",
+        "ABCDE assessment applies only to paediatric patients"
       ],
       ar: [
         "ABCDE له الأسبقية في حالات الطوارئ بغض النظر عن الهرم",
-        "الهرم يتجاوز دائماً ABCDE",
-        "هما متطابقان",
-        "ABCDE ينطبق على الأطفال فقط"
+        "هرم الاحتياجات يسبق دائماً تقييم ABCDE",
+        "ABCDE والهرم متطابقان في الأولوية السريرية",
+        "تقييم ABCDE ينطبق فقط على مرضى الأطفال"
       ]
     },
     {
       en: [
         "Meet physiological and safety needs now and agree a time to start teaching when the patient is ready",
-        "Insist on teaching today because discharge is soon",
-        "Postpone all stoma care indefinitely",
-        "Ask the family to take over all care"
+        "insist on completing stoma education today because discharge is scheduled soon",
+        "delay all stoma care education indefinitely until the patient initiates it",
+        "transfer full stoma care responsibility to family members immediately"
       ],
       ar: [
         "يُلبي الاحتياجات الفسيولوجية والسلامة الآن ويتفق على وقت لبدء التدريس عندما يكون المريض مستعداً",
-        "يصر على التدريس اليوم لأن الخروج قريب",
-        "يؤجل جميع رعاية الفغر إلى أجل غير مسمى",
-        "يطلب من العائلة تولي كل الرعاية"
+        "الإصرار على إكمال تعليم الفغرة اليوم لأن الخروج مقرر قريباً",
+        "تأجيل كل تعليمات رعاية الفغرة لأجل غير مسمى حتى يطلب المريض",
+        "نقل مسؤولية رعاية الفغرة الكاملة لأفراد العائلة فوراً"
       ]
     },
     {
       en: [
         "stabilise breathing first and promise to discuss results as soon as they are comfortable",
-        "give a detailed explanation immediately",
-        "say the results are not available",
-        "defer all questions to the doctor without explanation"
+        "provide a detailed explanation of the test results immediately",
+        "inform the patient that the test results are not yet available",
+        "refer all questions to the physician without offering any explanation"
       ],
       ar: [
         "يُثبت التنفس أولاً ويعد بمناقشة النتائج بمجرد أن يكون المريض مرتاحاً",
-        "يقدم شرحاً مفصلاً على الفور",
-        "يقول إن النتائج غير متوفرة",
-        "يؤجل كل الأسئلة للطبيب دون توضيح"
+        "تقديم شرح مفصل لنتائج الفحوصات فوراً",
+        "إبلاغ المريض أن نتائج الفحوصات غير متاحة بعد",
+        "إحالة كل الأسئلة للطبيب دون تقديم أي توضيح"
       ]
     },
     {
       en: [
         "Secure physical comfort and safety first, then plan the discharge with the support that makes it safe",
-        "Arrange discharge immediately because it is the patient’s wish",
-        "Refuse the request without discussion",
-        "Focus only on medical treatment and ignore the request"
+        "arrange immediate discharge home because it is the patient's expressed wish",
+        "refuse the discharge request without any discussion or alternatives",
+        "focus solely on medical treatment and disregard the discharge request"
       ],
       ar: [
         "يؤمن الراحة الجسدية والسلامة أولاً، ثم يخطط للخروج مع الدعم الذي يجعله آمناً",
-        "يرتب الخروج فوراً لأنه رغبة المريض",
-        "يرفض الطلب دون نقاش",
-        "يركز فقط على العلاج الطبي ويتجاهل الطلب"
+        "ترتيب الخروج الفوري للمنزل لأنه رغبة المريض المعلنة",
+        "رفض طلب الخروج دون أي نقاش أو بدائل",
+        "التركيز فقط على العلاج الطبي وتجاهل طلب الخروج"
       ]
     }
   ],
@@ -4443,155 +4443,155 @@ export default {
     {
       en: [
         "reviewing afterwards what worked and what to change",
-        "adjusting the action while it is happening",
-        "recording the intervention in the notes",
-        "asking the doctor for an order"
+        "reviewing the action after it is finished to see what worked",
+        "documenting the nursing intervention in the patient record",
+        "requesting a new physician order for the patient"
       ],
       ar: [
         "مراجعة ما نجح وما يجب تغييره بعد الفعل",
-        "ضبط الفعل أثناء حدوثه",
-        "تسجيل التداخل في الملاحظات",
-        "طلب أمر من الطبيب"
+        "مراجعة الإجراء بعد انتهائه لمعرفة ما نجح",
+        "توثيق تدخل التمريض في سجل المريض",
+        "طلب أمر طبي جديد للمريض"
       ]
     },
     {
       en: [
         "making sense of the patient’s story as a whole",
-        "applying a rule to a laboratory value",
-        "relying on intuition alone",
-        "following a protocol without question"
+        "applying a rule to a single laboratory value",
+        "relying solely on clinical intuition",
+        "following a protocol without critical thought"
       ],
       ar: [
         "فهم قصة المريض ككل",
         "تطبيق قاعدة على قيمة مخبرية",
-        "الاعتماد على الحدس وحده",
-        "اتباع بروتوكول دون سؤال"
+        "الاعتماد فقط على الحدس السريري",
+        "اتباع بروتوكول دون تفكير نقدي"
       ]
     },
     {
       en: [
         "noticing a change from the usual state",
-        "shortening the documentation",
-        "avoiding the need for reassessment",
-        "choosing the medicine dose"
+        "reducing the amount of documentation required",
+        "eliminating the need for ongoing reassessment",
+        "selecting the correct medication dosage"
       ],
       ar: [
         "ملاحظة التغير عن الحالة المعتادة",
-        "تقصير التوثيق",
-        "تجنب الحاجة لإعادة التقييم",
-        "اختيار جرعة الدواء"
+        "تقليل كمية التوثيق المطلوبة",
+        "إلغاء الحاجة لإعادة التقييم المستمر",
+        "اختيار جرعة الدواء الصحيحة"
       ]
     },
     {
       en: [
         "interpreting",
-        "noticing",
-        "responding",
-        "reflecting"
+        "noticing the abnormal respiratory rate",
+        "responding to the clinical finding",
+        "reflecting on the clinical situation"
       ],
       ar: [
         "التفسير",
-        "الملاحظة",
-        "الاستجابة",
-        "التأمل"
+        "ملاحظة معدل التنفس غير الطبيعي",
+        "الاستجابة للاكتشاف السريري",
+        "التأمل في الوضع السريري"
       ]
     },
     {
       en: [
         "A deliberate structured round at set intervals",
-        "Completing tasks in the order they arrive",
-        "Relying on the monitor alarm only",
-        "Reading the notes once at handover"
+        "completing tasks strictly in the order they arrive",
+        "relying only on the monitor alarm system",
+        "reading the patient notes once at handover"
       ],
       ar: [
         "جولة منظمة متعمدة في فترات زمنية محددة",
-        "إكمال المهام بالترتيب الذي تصل به",
-        "الاعتماد على إنذار الجهاز فقط",
-        "قراءة الملاحظات مرة واحدة عند التسليم والاستلام"
+        "إتمام المهام بترتيب وصولها فقط",
+        "الاعتماد فقط على نظام إنذار المراقب",
+        "قراءة ملاحظات المريض مرة واحدة عند التسليم"
       ]
     },
     {
       en: [
         "forcing the data into a familiar pattern",
-        "using too many hypotheses",
-        "reflecting too much",
-        "noticing too early"
+        "using too many hypotheses at the same time",
+        "reflecting excessively on the clinical data",
+        "noticing the presentation too early"
       ],
       ar: [
         "فرض البيانات في نمط مألوف",
-        "استخدام فرضيات أكثر من اللازم",
-        "التأمل أكثر من اللازم",
-        "الملاحظة مبكراً جداً"
+        "استخدام فرضيات كثيرة في وقت واحد",
+        "التأمل المفرط في البيانات السريرية",
+        "ملاحظة العرض مبكرًا جدًا"
       ]
     },
     {
       en: [
         "What would I do differently next time and why?",
-        "Whose fault was the delay?",
-        "Did I finish the checklist?",
-        "Should the plan be deleted?"
+        "Who was responsible for the delay in care delivery?",
+        "Did I complete every item on the safety checklist?",
+        "Should the current care plan be discontinued entirely?"
       ],
       ar: [
         "ما الذي كنت سأفعله بشكل مختلف في المرة القادمة ولماذا؟",
-        "من المسؤول عن التأخير؟",
-        "هل أنهيت قائمة التحقق؟",
-        "هل يجب حذف الخطة؟"
+        "من كان مسؤولاً عن التأخير في تقديم الرعاية؟",
+        "هل أكملت كل بند في قائمة التحقق من السلامة؟",
+        "هل ينبغي إيقاف خطة الرعاية الحالية بالكامل؟"
       ]
     },
     {
       en: [
         "intuitive reasoning built from similar patients",
-        "guessing without evidence",
-        "ignoring the data",
-        "following the protocol"
+        "Making an assumption without supporting clinical evidence",
+        "Disregarding the objective assessment findings entirely",
+        "Adhering strictly to the standard protocol steps"
       ],
       ar: [
         "الاستدلال الحدسي المبني من مرضى مشابهين",
-        "التخمين بدون دليل",
-        "تجاهل البيانات",
-        "اتباع البروتوكول"
+        "الافتراض دون دليل سريري يدعمه",
+        "تجاهل نتائج التقييم الموضوعي بالكامل",
+        "الالتزام الصارم بخطوات البروتوكول القياسي"
       ]
     },
     {
       en: [
         "Responding, including escalation and workload management",
-        "Noticing",
-        "Interpreting",
-        "Reflecting only"
+        "Failing to detect the subtle change in patient condition during assessment",
+        "Misunderstanding the clinical significance of the data collected",
+        "Reviewing the situation only after the shift ends without action"
       ],
       ar: [
         "الاستجابة، وتشمل التصعيد وإدارة عبء العمل",
-        "الملاحظة",
-        "التفسير",
-        "التأمل فقط"
+        "فشل اكتشاف التغير الدقيق في حالة المريض أثناء التقييم",
+        "سوء فهم الأهمية السريرية للبيانات المجمعة",
+        "مراجعة الموقف فقط بعد انتهاء المناوبة دون اتخاذ إجراء"
       ]
     },
     {
       en: [
         "noticing depends on prior knowledge and expectations",
-        "noticing is purely visual",
-        "reflection is unnecessary",
-        "interpretation always precedes noticing"
+        "Noticing relies solely on what is visually apparent",
+        "Reflecting on the event is not required for learning",
+        "Interpreting data must occur before noticing cues"
       ],
       ar: [
         "الملاحظة تعتمد على المعرفة المسبقة والتوقعات",
-        "الملاحظة بصرية بحتة",
-        "التأمل غير ضروري",
-        "التفسير يسبق الملاحظة دائماً"
+        "الملاحظة تعتمد فقط على ما هو ظاهر بصرياً",
+        "التأمل في الحدث ليس مطلوباً للتعلم",
+        "تفسير البيانات يجب أن يحدث قبل ملاحظة الإشارات"
       ]
     },
     {
       en: [
         "return to the patient together, gather data and reflect on both interpretations",
-        "defer to the more senior nurse without assessment",
-        "wait for the next shift to decide",
-        "record both opinions without acting"
+        "Accepting the senior nurse opinion without joint assessment",
+        "Delaying the decision until the oncoming shift arrives",
+        "Documenting both viewpoints without immediate intervention"
       ],
       ar: [
         "العودة إلى المريض معاً، جمع البيانات والتأمل في كلا التفسيرين",
-        "الإذعان للممرض الأقدم دون تقييم",
-        "الانتظار حتى الوردية القادمة للقرر",
-        "تسجيل كلا الرأيين دون تصرف"
+        "قبول رأي الممرضة الأقدم دون تقييم مشترك",
+        "تأجيل القرار حتى وصول المناوبة القادمة",
+        "توثيق وجهتي النظر دون تدخل فوري"
       ]
     }
   ],
@@ -4613,29 +4613,29 @@ export default {
     {
       en: [
         "Recognising cues",
-        "Taking action",
-        "Evaluating outcomes",
-        "Generating solutions"
+        "Performing interventions",
+        "Assessing patient responses",
+        "Developing care alternatives"
       ],
       ar: [
         "تمييز القرائن",
-        "اتخاذ الإجراء",
-        "تقويم النتائج",
-        "توليد الحلول"
+        "تنفيذ التدخلات التمريضية",
+        "تقييم استجابات المريض",
+        "تطوير بدائل الرعاية"
       ]
     },
     {
       en: [
         "ranking possible causes by urgency and likelihood",
-        "listing every possible diagnosis equally",
-        "choosing the most familiar diagnosis",
-        "waiting for the doctor to decide"
+        "listing all possible diagnoses with equal weight",
+        "selecting the diagnosis most familiar to the nurse",
+        "deferring the decision until the physician orders"
       ],
       ar: [
         "ترتيب الأسباب المحتملة حسب الإلحاح والترجيح",
-        "قائمة بكل تشخيص محتمل بالتساوي",
-        "اختيار التشخيص الأكثر ملوفة",
-        "انتظار الطبيب ليقرر"
+        "إدراج كل التشخيصات المحتملة بأوزان متساوية",
+        "اختيار التشخيص الأكثر ألفة للممرض",
+        "تأجيل القرار حتى يصدر الطبيب الأوامر"
       ]
     },
     {
@@ -4655,15 +4655,15 @@ export default {
     {
       en: [
         "Generating solutions",
-        "Recognising cues",
-        "Analysing cues",
-        "Evaluating outcomes"
+        "Identifying patient cues",
+        "Interpreting clinical cues",
+        "Judging care results later"
       ],
       ar: [
         "توليد الحلول",
-        "تمييز القرائن",
-        "تحليل القرائن",
-        "تقويم النتائج"
+        "تحديد مؤشرات المريض",
+        "تفسير المؤشرات السريرية",
+        "الحكم على نتائج الرعاية لاحقاً"
       ]
     },
     {
@@ -4683,43 +4683,43 @@ export default {
     {
       en: [
         "assess and escalate the possible infection first",
-        "change the dressing first because it is scheduled",
-        "document the observations and continue",
-        "wait for the next round"
+        "change the scheduled dressing before assessing infection signs",
+        "document vital signs and continue routine care activities",
+        "delay intervention until the next scheduled nursing round"
       ],
       ar: [
         "تقييم وتصعيد العدوى المحتملة أولاً",
-        "غيير تضميد الجرح أولاً لأنه مجدول",
-        "توثيق الملاحظات والمتابعة",
-        "انتظار الجولة القادمة"
+        "تغيير الضماد المجدول قبل تقييم علامات العدوى",
+        "توثيق العلامات الحيوية ومتابعة أنشطة الرعاية الروتينية",
+        "تأخير التدخل حتى الجولة التمريضية المجدولة التالية"
       ]
     },
     {
       en: [
         "Give oxygen, obtain cultures then start antibiotics as prescribed",
-        "Start antibiotics before any assessment",
-        "Delegate the assessment to an assistant",
-        "Document the plan before acting"
+        "Initiate antibiotic therapy before completing any patient assessment",
+        "Assign the initial clinical assessment to an unlicensed assistant",
+        "Record the intended care plan in the chart before implementing it"
       ],
       ar: [
         "إعطاء الأكسجين، الحصول على مزرعة ثم بدء المضادات الحيوية كما وصف",
-        "بدء المضادات الحيوية قبل أي تقييم",
-        "تفويض التقييم إلى مساعد",
-        "توثيق الخطة قبل التصرف"
+        "بدء العلاج بالمضادات الحيوية قبل إكمال أي تقييم للمريض",
+        "إسناد التقييم السريري الأولي لمساعد غير مرخص",
+        "تدوين خطة الرعاية المقصودة في السجل قبل تنفيذها"
       ]
     },
     {
       en: [
         "Recognising selects the data; analysing links it to conditions",
-        "They are the same skill",
-        "Analysing comes before any data is collected",
-        "Recognising requires a diagnosis"
+        "Recognising cues and analysing them represent identical cognitive processes in clinical reasoning",
+        "Analysing clinical data occurs before any patient assessment information is gathered",
+        "Recognising relevant cues depends on an established medical diagnosis being present"
       ],
       ar: [
         "التمييز يختار البيانات؛ والتحليل يربطها بالحالات",
-        "هما نفس المهارة",
-        "التحليل يأتي قبل جمع أي بيانات",
-        "التمييز يتطلب تشخيصاً"
+        "التعرف على المؤشرات وتحليلها يمثلان عملية معرفية متطابقة في التفكير السريري",
+        "تحليل البيانات السريرية يحدث قبل جمع أي معلومات تقييم المريض",
+        "التعرف على المؤشرات ذات الصلة يعتمد على وجود تشخيص طبي مؤكد مسبقاً"
       ]
     },
     {
@@ -4731,37 +4731,37 @@ export default {
       ],
       ar: [
         "اتخاذ الإجراء",
-        "تمييز القرائن",
-        "تحليل القرائن",
+        "التعرف على العلامات",
+        "تحليل العلامات السريرية",
         "توليد الحلول"
       ]
     },
     {
       en: [
         "recognising an inadequate response and escalating again",
-        "concluding the plan worked",
-        "repeating the same order without review",
-        "waiting for the next shift"
+        "concluding the fluid therapy plan was effective",
+        "repeating the same fluid order without clinical review",
+        "waiting for the next shift to review the patient"
       ],
       ar: [
         "تمييز الاستجابة غير الكافية والتصعيد مرة أخرى",
-        "استنتاج أن الخطة نجحت",
-        "تكرار نفس الأمر بدون مراجعة",
-        "انتظار الوردية القادمة"
+        "الاستنتاج بأن خطة العلاج بالسوائل كانت فعالة",
+        "تكرار نفس أمر السوائل دون مراجعة سريرية",
+        "الانتظار حتى وردية العمل التالية لمراجعة المريض"
       ]
     },
     {
       en: [
         "treat the trend as a significant cue and assess and escalate",
-        "accept the saturation as reassuring",
-        "wait for a drop in saturation",
-        "record the rate and continue routine care"
+        "accept the saturation of 94 percent as reassuring and stable",
+        "wait for a further drop in saturation before taking action",
+        "record the respiratory rate and continue routine care"
       ],
       ar: [
         "معاملة الاتجاه كقرن هام والتقييم والتصعيد",
-        "قبول التشبع كمطمئن",
-        "انتظار انخفاض التشبع",
-        "تسجيل المعدل ومتابعة الرعاية الروتينية"
+        "قبول تشبع الأكسجين عند 94 في المئة على أنه مطمئن",
+        "الانتظار حتى انخفاض التشبع بشكل أكبر قبل اتخاذ إجراء",
+        "توثيق معدل التنفس والاستمرار في تقديم الرعاية الروتينية"
       ]
     }
   ],
@@ -4797,71 +4797,71 @@ export default {
     {
       en: [
         "a sign of deterioration needing assessment",
-        "a normal part of hospitalisation",
-        "a reason to sedate the patient",
-        "an issue for the next shift"
+        "an expected outcome of hospital admission itself",
+        "a clinical indication for sedative medication",
+        "a task deferred to the oncoming shift team"
       ],
       ar: [
         "علامة على التدهور تستوجب التقييم",
-        "جزء طبيعي من الاستشفاء",
-        "سبب لتخدير المريض",
-        "مشكلة تخص المناوبة التالية"
+        "نتيجة متوقعة من مجرد دخول المستشفى",
+        "دليل سريري لإعطاء دواء مهدئ",
+        "مهمة مؤجلة لفريق الوردية القادمة"
       ]
     },
     {
       en: [
         "Accepting a value because it is inside the reference range",
-        "Comparing with the baseline",
-        "Reassessing when intuition says something changed",
-        "Reviewing the trend with each observation set"
+        "Comparing the current vital signs with the patient's documented baseline values",
+        "Reassessing the patient immediately when clinical intuition suggests a change",
+        "Reviewing the complete trend pattern with every new observation set recorded"
       ],
       ar: [
         "قبول القيمة لأنها داخل النطاق المرجعي",
-        "المقارنة مع خط الأساس",
-        "إعادة التقييم عندما يخبرك الحدس بتغير شيء ما",
-        "مراجعة الاتجاه مع كل مجموعة ملاحظات"
+        "مقارنة العلامات الحيوية الحالية بقيم الأساس الموثقة للمريض",
+        "إعادة تقييم المريض فوراً عندما يشير الحدس السريري لتغير",
+        "مراجعة نمط الاتجاه الكامل مع كل مجموعة ملاحظات جديدة"
       ]
     },
     {
       en: [
         "treat the increased work of breathing as deterioration and escalate",
-        "accept the saturation as reassuring",
-        "wait for the saturation to fall",
-        "record the rate and continue"
+        "accept the oxygen saturation reading as clinically reassuring evidence",
+        "delay action until the oxygen saturation value drops below the target range",
+        "document the respiratory rate elevation and continue routine monitoring only"
       ],
       ar: [
         "التعامل مع زيادة الجهد التنفسي كتدهور والتصعيد",
-        "قبول التشبع كعلامة مطمئنة",
-        "انتظار انخفاض التشبع",
-        "تسجيل المعدل والمتابعة"
+        "قبول قراءة تشبع الأكسجين كدليل مطمئن سريرياً",
+        "تأخير الإجراء حتى تنخفض قيمة تشبع الأكسجين دون النطاق المستهدف",
+        "توثيق ارتفاع معدل التنفس ومتابعة المراقبة الروتينية فقط"
       ]
     },
     {
       en: [
         "assess consciousness, breathing and pain rather than assuming comfort",
-        "assume the pain has resolved",
-        "record comfort and continue",
-        "give the next analgesia dose on schedule"
+        "assume the previous pain has completely resolved without further assessment",
+        "document the patient as comfortable and continue routine observations only",
+        "administer the next scheduled analgesic dose without evaluating current status"
       ],
       ar: [
         "تقييم مستوى الوعي والتنفس والألم بدلاً من افتراض الراحة",
-        "افتراض زوال الألم",
-        "تسجيل الشعور بالراحة والمتابعة",
-        "إعطاء جرعة المسكن التالية في موعدها المحدد"
+        "افتراض زوال الألم السابق تماماً دون تقييم إضافي",
+        "توثيق المريض كمريح ومتابعة الملاحظات الروتينية فقط",
+        "إعطاء الجرعة المسكنة المجدولة التالية دون تقييم الحالة الحالية"
       ]
     },
     {
       en: [
         "Copying the previous entry with minor changes",
-        "Recording each set with its time",
-        "Noting the change from baseline",
-        "Writing the trend in the handover"
+        "Recording each vital sign set accurately with its corresponding time stamp",
+        "Noting the specific deviation from the patient's established baseline values",
+        "Writing the observed trend pattern clearly in the shift handover documentation"
       ],
       ar: [
         "نسخ الإدخال السابق مع تغييرات طفيفة",
-        "تسجيل كل مجموعة مع وقتها",
-        "ملاحظة التغير عن خط الأساس",
-        "كتابة الاتجاه في التسليم والاستلام"
+        "تسجيل كل مجموعة علامات حيوية بدقة مع طابعها الزمني",
+        "تدوين الانحراف المحدد عن قيم الأساس الثابتة للمريض",
+        "كتابة نمط الاتجاه الملاحظ بوضوح في توثيق تسليم الوردية"
       ]
     },
     {
@@ -4881,57 +4881,57 @@ export default {
     {
       en: [
         "A patient with diabetes and a normal temperature who has become withdrawn",
-        "A patient with a visible wound infection",
-        "A patient with a fever of 39 and rigors",
-        "A patient who calls for help repeatedly"
+        "A patient who has a clearly visible wound infection with obvious purulent drainage",
+        "A patient who presents with a high fever of thirty-nine degrees and rigors",
+        "A patient who repeatedly activates the call bell requesting nursing assistance"
       ],
       ar: [
         "مريض مصاب بالسكري ودرجة حرارته طبيعية وأصبح منسحباً",
-        "مريض مصاب بالتهاب جرح مرئي",
-        "مريض مصاب بحرارة 39 وقشعريرة",
-        "مريض يطلب المساعدة مراراً وتكراراً"
+        "مريض لديه عدوى جرح واضحة مع صديد ظاهر",
+        "مريض يعاني من حمى عالية تسع وثلاثين درجة مع رعشة",
+        "مريض يضغط جرس النداء مراراً طالباً مساعدة التمريض"
       ]
     },
     {
       en: [
         "perform a full reassessment including glucose and urine output",
-        "reassure the patient and continue the round",
-        "attribute it to anxiety without assessment",
-        "wait for the monitor alarm"
+        "reassure the patient verbally and proceed with the scheduled medication round",
+        "document the complaint as anxiety without a focused clinical assessment",
+        "defer action until the cardiac monitor triggers an audible alarm"
       ],
       ar: [
         "إجراء تقييم شامل يشمل الجلوكوز وإدرار البول",
-        "طمأنة المريض ومتابعة الجولة",
-        "عزوه إلى القلق دون تقييم",
-        "انتظار إنذار الشاشة"
+        "طَمْئِنْ المَرِيضَ شَفَاهِيًّا وَأَكْمِلْ جَوْلَةَ الأَدْوِيَةِ الْمُجْدَوَلَةَ",
+        "سَجِّلْ الشَّكْوَى كَقَلَقٍ دُونَ تَقْيِيمٍ سَرِيرِيٍّ مُرَكَّزٍ",
+        "أَجِلْ التَّدَخُّلَ حَتَّى يُطْلِقَ مُرَاقِبُ الْقَلْبِ إِنْذَارًا سَمْعِيًّا"
       ]
     },
     {
       en: [
         "progressive deterioration that the diagnosis does not yet reflect",
-        "a documentation error",
-        "normal diurnal variation",
-        "anxiety"
+        "assume the score change reflects a charting error in the vital signs record",
+        "interpret the rise as expected circadian fluctuation in vital parameters",
+        "attribute the increase solely to patient anxiety without further evaluation"
       ],
       ar: [
         "تدهور تدريجي لا يعكسه التشخيص بعد",
-        "خطأ في التوثيق",
-        "تباين يومي طبيعي",
-        "قلق"
+        "افْتَرِضْ أَنَّ تَغَيُّرَ النَّقْطَةِ يَعْكِسُ خَطَأَ تَوْثِيقٍ فِي سِجِلِّ الْأَحْيَاءِ",
+        "فَسِّرِ الارْتِفَاعَ كَتَقَلُّبٍ يَوْمِيٍّ مُتَوَقَّعٍ فِي الْمَعْلَمَاتِ الْحَيَوِيَّةِ",
+        "عَزِّ الزِّيَادَةَ لِلْقَلَقِ فَقَطْ دُونَ تَقْيِيمٍ إِضَافِيٍّ"
       ]
     },
     {
       en: [
         "treat this as deterioration rather than improvement and escalate",
-        "record improvement because the fever has settled",
-        "reduce the observation frequency",
-        "wait for the next medical round"
+        "document clinical improvement based solely on the falling temperature reading",
+        "decrease the vital sign monitoring interval because the fever has resolved",
+        "delay escalation until the next scheduled physician ward round occurs"
       ],
       ar: [
         "التعامل مع ذلك كتدهور وليس تحسناً والتصعيد",
-        "تسجيل تحسن لأن الحمى قد هدأت",
-        "تقليل تكرار الملاحظات",
-        "انتظار الجولة الطبية القادمة"
+        "وَثِّقْ التَّحَسُّنَ السَّرِيرِيَّ اعْتِمَادًا عَلَى قِرَاءَةِ انْخِفَاضِ الْحَرَارَةِ وَحْدَهَا",
+        "قَلِّلْ فَتْرَةَ مُرَاقَبَةِ الْأَحْيَاءِ الْحَيَوِيَّةِ لِزَوَالِ الْحُمَّى",
+        "أَخِّرْ التَّصْعِيدَ حَتَّى تَحْدُثَ جَوْلَةُ الطَّبِيبِ الْمُجْدَوَلَةُ الْقَادِمَةُ"
       ]
     }
   ],
@@ -4939,29 +4939,29 @@ export default {
     {
       en: [
         "routine observations such as respiratory rate, pulse and blood pressure",
-        "laboratory results only",
-        "the medical diagnosis",
-        "the nursing care plan"
+        "routine laboratory results such as full blood count and electrolytes",
+        "the admitting medical diagnosis recorded in the notes",
+        "the current nursing care plan developed for the shift"
       ],
       ar: [
         "الملاحظات الروتينية مثل معدل التنفس والنبض وضغط الدم",
-        "نتائج المختبر فقط",
-        "التشخيص الطبي",
-        "خطة الرعاية التمريضية"
+        "نتائج المختبر الروتينية مثل تعداد الدم الكامل والشوارد",
+        "التشخيص الطبي عند القبول المسجل في الملاحظات",
+        "خطة الرعاية التمريضية الحالية المطورة للوردية"
       ]
     },
     {
       en: [
         "more frequent observation and review at the level the protocol specifies",
-        "no change until the next shift",
-        "immediate discharge planning",
-        "stopping observations to let the patient rest"
+        "make no change to observations until the next shift handover",
+        "begin immediate discharge planning with the multidisciplinary team",
+        "stop all observations to allow the patient uninterrupted rest"
       ],
       ar: [
         "ملاحظة ومراجعة أكثر تكراراً بالستوى الذي يحدده البروتوكول",
-        "لا توغيير حتى المناوبة التالية",
-        "التخطيط الفوري للخروج",
-        "إيقاف الملاحظات لترك المريض يرتاح"
+        "عدم إجراء أي تغيير على الملاحظات حتى تسليم الوردية القادمة",
+        "بدء تخطيط الخروج الفوري مع الفريق متعدد التخصصات",
+        "إيقاف جميع الملاحظات للسماح للمريض بالراحة دون انقطاع"
       ]
     },
     {
@@ -4981,127 +4981,127 @@ export default {
     {
       en: [
         "make the response consistent regardless of who is on duty",
-        "replace clinical assessment",
-        "reduce documentation",
-        "shorten the ward round"
+        "replace thorough clinical assessment by the bedside nurse",
+        "reduce the amount of required nursing documentation",
+        "shorten the duration of the consultant ward round"
       ],
       ar: [
         "جعل الاستجابة متسقة بغض النظر عن الشخص المناوب",
-        "استبدال التقييم السريري",
-        "تقليل التوثيق",
-        "تقصير جولة القسم"
+        "استبدال التقييم السريري الشامل من قبل ممرض السرير",
+        "تقليل كمية توثيق التمريض المطلوبة",
+        "تقليل مدة جولة الاستشاري في الجناح"
       ]
     },
     {
       en: [
         "escalate on the clinical picture and the trend despite the low score",
-        "reassure because the total score is low",
-        "recheck in four hours",
-        "document the score and continue"
+        "reassure the patient because the total score remains low despite tachycardia and bleeding",
+        "recheck the observations again in four hours time while the pulse remains elevated at 118",
+        "document the calculated score and continue routine care ignoring the clinical picture of shock"
       ],
       ar: [
         "التصعيد بناءً على الصورة السريرية والاتجاه على الرغم من انخفاض الدرجة",
-        "الطمأنة لأن الدرجة الكلية منخفضة",
-        "إعادة الفحص خلال أربع ساعات",
-        "توثيق الدرجة والمتابعة"
+        "طمأنة المريض لأن الدرجة الإجمالية لا تزال منخفضة على الرغم من تسرع القلب والنزيف",
+        "إعادة فحص الملاحظات مرة أخرى بعد أربع ساعات بينما لا يزال النبض مرتفعا عند 118",
+        "توثيق الدرجة المحسوبة ومتابعة الرعاية الروتينية متجاهلين الصورة السريرية للصدمة"
       ]
     },
     {
       en: [
         "the pulse cannot be relied on to show deterioration in this patient",
-        "the normal pulse excludes shock",
-        "the blood pressure must be wrong",
-        "the score will be accurate"
+        "the normal pulse rate cannot reliably exclude the presence of shock in this patient",
+        "the recorded blood pressure reading may be inaccurate due to cuff size error",
+        "the calculated early warning score will remain accurate despite the beta blocker"
       ],
       ar: [
         "لا يمكن الاعتماد على النبض لإظهار التدهور لدى هذا المريض",
-        "النبض الطبيعي يستبعد الصدمة",
-        "يجب أن يكون ضغط الدم خاطئاً",
-        "ستكون الدرجة دقيقة"
+        "معدل النبض الطبيعي لا يستبعد بشكل موثوق وجود صدمة لدى هذا المريض",
+        "قراءة ضغط الدم المسجلة قد تكون غير دقيقة بسبب خطأ في حجم الكفة",
+        "نتيجة نظام الإنذار المبكر المحسوبة ستبقى دقيقة رغم حاصرات بيتا"
       ]
     },
     {
       en: [
         "call again and escalate up the chain while staying with the patient",
-        "wait until the next round",
-        "record the call and continue other tasks",
-        "reduce the observation frequency"
+        "wait quietly until the next scheduled ward round occurs for medical review",
+        "record the call made and continue with other assigned tasks on the ward",
+        "reduce the frequency of patient observations immediately to save time"
       ],
       ar: [
         "الاتصال مرة أخرى والتصعيد عبر التسلسل مع البقاء مع المريض",
-        "الانتظار حتى الجولة التالية",
-        "تسجيل الاتصال ومتابعة المهام الأخرى",
-        "تقليل تكرار الملاحظات"
+        "انتظر بهدوء حتى تحدث جولة الأجنحة المجدولة التالية للمراجعة الطبية",
+        "سجل المكالمة التي أجريت واستمر في المهام الأخرى المخصصة في الجناح",
+        "قلل تكرار ملاحظات المريض فوراً لتوفير الوقت"
       ]
     },
     {
       en: [
         "The trend over time with the individual values",
-        "The total score alone",
-        "The patient’s occupation",
-        "The time of the next ward round"
+        "The absolute total score viewed in isolation",
+        "The patient's current job or occupation details",
+        "The scheduled time for the next ward round"
       ],
       ar: [
         "الاتجاه بمرور الوقت مع القيم الفردية",
-        "الدرجة الكلية وحدها",
-        "مهنة المريض",
-        "وقت الجولة القادمة في القسم"
+        "النتيجة الإجمالية المطلقة بمعزل عن السياق",
+        "تفاصيل وظيفة المريض الحالية أو مهنته",
+        "الوقت المحدد للجولة الطبية التالية"
       ]
     },
     {
       en: [
         "judge the value against the documented baseline rather than the healthy range",
-        "treat the saturation as acute hypoxia",
-        "increase oxygen to 100 percent",
-        "ignore all future saturations"
+        "Interpret the saturation reading as acute hypoxia requiring immediate intervention",
+        "Increase supplemental oxygen delivery to one hundred percent concentration",
+        "Discontinue all future saturation monitoring for this patient entirely"
       ],
       ar: [
         "تقييم القيمة مقابل خط الأساس الموثق بدلاً من النطاق الصحي",
-        "التعامل مع التشبع نقص توكسية حاد",
-        "زيادة الأكسجين إلى 100 بالمئة",
-        "تجاهل جميع مستويات التشبع المستقبلية"
+        "تفسير قراءة التشبع على أنها نقص أكسجة حادة تستدعي تدخلاً فورياً",
+        "زيادة توصيل الأكسجين التكميلي إلى تركيز مائة بالمائة",
+        "إيقاف مراقبة التشبع المستقبلية لهذا المريض بالكامل"
       ]
     },
     {
       en: [
         "state the concern clearly and escalate to a more senior clinician",
-        "accept the instruction without comment",
-        "stop recording the score",
-        "wait two hours and then decide"
+        "Accept the medical instruction without raising any clinical concern",
+        "Cease recording the early warning score documentation completely",
+        "Defer clinical decision making until after the two hour period"
       ],
       ar: [
         "توضيح القلق بوضوح والتصعيد إلى طبيب أعلى رتبة",
-        "قبول التعليمات دون تعليق",
-        "إيقاف تسجيل الدرجة",
-        "انتظار ساعتين ثم القرار"
+        "قبول التوجيه الطبي دون إثارة أي قلق سريري",
+        "التوقف عن توثيق درجة الإنذار المبكر تماماً",
+        "تأجيل اتخاذ القرار السريري حتى بعد فترة الساعتين"
       ]
     },
     {
       en: [
         "the response is being monitored but review is still required",
-        "the patient is cured",
-        "observations can stop",
-        "the score was wrong initially"
+        "Assume the patient has been completely cured of the septic condition",
+        "Discontinue all ongoing physiological observations immediately",
+        "Conclude the initial early warning score calculation was inaccurate"
       ],
       ar: [
         "يتم مراقبة الاستجابة ولكن المراجعة لا تزال مطلوبة",
-        "المريض قد شفي",
-        "يمكن إيقاف الملاحظات",
-        "كانت الدرجة خاطئة في البداية"
+        "افتراض شفاء المريض تماماً من الحالة الإنتانية",
+        "إيقاف جميع الملاحظات الفسيولوجية الجارية فوراً",
+        "الاستنتاج بأن حساب درجة الإنذار المبكر الأولية كان غير دقيق"
       ]
     },
     {
       en: [
         "assess immediately and escalate on the clinical change",
-        "wait for the next score to confirm",
-        "attribute it to anxiety and observe",
-        "document the change for the next shift"
+        "Delay assessment until the next scheduled early warning score calculation",
+        "Attribute the sudden change to anxiety and continue routine observation",
+        "Document the clinical deterioration for handover to the oncoming shift"
       ],
       ar: [
         "التقييم الفوري والتصعيد بناءً على التغير السريري",
-        "انتظار الدرجة التالية للتأكيد",
-        "عزوه إلى القلق والمراقبة",
-        "توثيق التغير للمناوبة التالية"
+        "تأخير التقييم حتى حساب درجة الإنذار المبكر المجدول التالي",
+        "نسب التغير المفاجئ للقلق ومواصلة المراقبة الروتينية",
+        "توثيق التدهور السريري لتسليمه للوردية القادمة"
       ]
     }
   ],
@@ -5109,169 +5109,169 @@ export default {
     {
       en: [
         "Situation",
-        "Summary",
-        "Symptoms",
-        "Safety"
+        "Summary overview of events",
+        "Presenting symptoms list",
+        "Safety concern statement"
       ],
       ar: [
         "الوضع",
-        "الملخص",
-        "الأعراض",
-        "السلامة"
+        "ملخص عام للأحداث",
+        "قائمة الأعراض الظاهرة",
+        "بيان مخاوف السلامة"
       ]
     },
     {
       en: [
         "Assessment",
-        "Background",
-        "Situation",
-        "Recommendation"
+        "Background information given",
+        "Current situation described",
+        "Recommendation action requested"
       ],
       ar: [
         "التقييم",
-        "الخلفية",
-        "الوضع",
-        "التوصية"
+        "معلومات الخلفية المقدمة",
+        "وصف الوضع الحالي",
+        "طلب إجراء التوصية"
       ]
     },
     {
       en: [
         "a specific request and a time frame",
-        "the full medical history",
-        "the patient’s family details",
-        "the discharge plan"
+        "complete medical history details included",
+        "patient family contact details listed",
+        "discharge planning summary provided"
       ],
       ar: [
         "طلب محدد وإطار زمني",
-        "التاريخ الطبي الكامل",
-        "تفاصيل عائلة المريض",
-        "خطة الخروج"
+        "تفاصيل التاريخ الطبي الكامل",
+        "قائمة تفاصيل اتصال العائلة",
+        "تقديم ملخص خطة الخروج"
       ]
     },
     {
       en: [
         "escalation calls and handovers",
-        "discharge summaries only",
-        "prescription writing",
-        "staff rostering"
+        "discharge summary documentation only",
+        "medication prescription writing tasks",
+        "staff rostering schedule creation"
       ],
       ar: [
         "مكالمات التصعيد والتسليم",
-        "ملخصات الخروج فقط",
-        "كتابة الوصفات",
-        "جدولة الموظفين"
+        "توثيق ملخص الخروج فقط",
+        "مهام كتابة الوصفات الدوائية",
+        "إنشاء جدول مناوبات الموظفين"
       ]
     },
     {
       en: [
         "This is Sara on ward four about Mr Ali in bed six, who has become breathless in the last hour",
-        "I have been busy all morning and the patient in bed six is not himself",
-        "Can you come quickly, we have a problem",
-        "I would like to discuss a long-standing issue with a patient"
+        "I have been extremely busy all morning and the patient in bed six is acting strangely",
+        "Can you please come quickly because we have a serious problem with the patient",
+        "I would like to discuss a long-standing clinical issue regarding a specific patient"
       ],
       ar: [
         "هذه سارة من القسم الرابع بخصوص السيد علي في السرير السادس، الذي أصبح يعاني من ضيق في التنفس في الساعة الأخيرة",
-        "كنت مشغولة طوال الصباح والمريض في السرير السادس ليس على ما يرام",
-        "هل يمكنك الحضور بسرعة، لدينا مشكلة",
-        "أود مناقشة مشكلة طويلة الأمد مع مريض"
+        "لقد كنت مشغولة للغاية طوال الصباح والمريض في السرير السادس يتصرف بغرابة",
+        "هل يمكنك الحضور بسرعة لأن لدينا مشكلة خطيرة مع المريض",
+        "أود مناقشة قضية سريرية طويلة الأمد تتعلق بمريض محدد"
       ]
     },
     {
       en: [
         "Admission diagnosis, current treatment and baseline observations",
-        "The patient’s childhood illnesses",
-        "The family’s contact numbers",
-        "The ward’s staffing levels"
+        "The patient's past childhood medical illnesses history",
+        "The family's emergency contact phone numbers list",
+        "The ward's current nursing staffing levels today"
       ],
       ar: [
         "تشخيص الدخول، العلاج الحالي والملاحظات الأساسية",
-        "أمراض الطفولة لدى المريض",
-        "أرقام الاتصال بالعائلة",
-        "مستويات توظيف القسم"
+        "تاريخ الأمراض الطبية في طفولة المريض",
+        "قائمة أرقام هاتف اتصال الطوارئ للعائلة",
+        "مستويات التوظيف التمريضي الحالية في الجناح اليوم"
       ]
     },
     {
       en: [
         "repeat it back and record it with the time",
-        "end the call quickly",
-        "wait for written confirmation",
-        "tell the patient the doctor refused"
+        "end the telephone call immediately after speaking",
+        "wait for written confirmation before taking action",
+        "inform the patient the doctor refused to attend"
       ],
       ar: [
         "إعادة ذكرها وتسجيلها مع الوقت",
-        "إنهاء المكالمة بسرعة",
-        "انتظار التأكيد الكتابي",
-        "إخبار المريض بأن الطبيب رفض"
+        "انهاء المكالمة الهاتفية فوراً بعد الحديث",
+        "انتظار التأكيد المكتوب قبل اتخاذ الاجراء",
+        "اخبار المريض برفض الطبيب الحضور"
       ]
     },
     {
       en: [
         "The assessment with values and trend",
-        "The situation",
-        "The recommendation",
-        "The caller’s name"
+        "the situation description with patient identifiers",
+        "the recommendation for immediate medical review",
+        "the caller name and professional designation"
       ],
       ar: [
         "التقييم مع القيم والاتجاه",
-        "الوضع",
-        "التوصية",
-        "اسم المتصل"
+        "وصف الحالة مع بيانات تعريف المريض",
+        "التوصية بمراجعة طبية فورية",
+        "اسم المتصل واللقب المهني"
       ]
     },
     {
       en: [
         "It forces the nurse to organise findings before speaking",
-        "It replaces the need for observations",
-        "It removes the need for escalation",
-        "It guarantees a correct diagnosis"
+        "it replaces the need for systematic patient observations",
+        "it removes the requirement for clinical escalation pathways",
+        "it guarantees an accurate medical diagnosis every time"
       ],
       ar: [
         "يجبر الممرض على تنظيم النتائج قبل التحدث",
-        "يستبدل الحاجة إلى الملاحظات",
-        "يزيل الحاجة إلى التصعيد",
-        "يضمن التشخيص الصحيح"
+        "يحل محل الحاجة للملاحظة المنهجية للمريض",
+        "يزيل متطلب مسارات التصعيد السريري",
+        "يضمن تشخيص طبي دقيق في كل مرة"
       ]
     },
     {
       en: [
         "state the concern, ask for a time and escalate if it is not met",
-        "accept the answer and continue routine care",
-        "call the family to apply pressure",
-        "wait until the end of the shift"
+        "accept the delayed response and continue routine observations without escalation",
+        "contact the family to pressure the doctor for attendance at the bedside",
+        "wait until the end of the current nursing shift before taking further action"
       ],
       ar: [
         "ذكر القلق، طلب وقت والتصعيد إذا لم يتم الوفاء به",
-        "قبول الإجابة ومواصلة الرعاية الروتينية",
-        "الاتصال بالعائلة لتطبيق الضغط",
-        "الانتظار حتى نهاية النوبة"
+        "اقبل الاستجابة المتأخرة واستمر في الملاحظات الروتينية دون تصعيد",
+        "اتصل بالعائلة للضغط على الطبيب للحضور إلى جانب السرير",
+        "انتظر حتى نهاية وردية التمريض الحالية قبل اتخاذ إجراء آخر"
       ]
     },
     {
       en: [
         "summarise the situation, background, current assessment and recommended actions",
-        "skip the handover if the notes are complete",
-        "describe only the tasks completed",
-        "give the medical history in full"
+        "skip the verbal handover entirely if written notes are complete and up to date",
+        "describe only the nursing tasks completed this shift without clinical assessment",
+        "give the full medical history from admission date instead of current situation"
       ],
       ar: [
         "تلخيص الوضع، الخلفية، التقييم الحالي والإجراءات الموصى بها",
-        "تخطي التسليم إذا كانت الملاحظات مكتملة",
-        "وصف المهام المكتملة فقط",
-        "إعطاء التاريخ الطبي بالكامل"
+        "تجاوز التسليم اللفظي بالكامل إذا كانت الملاحظات المكتوبة كاملة ومحدثة",
+        "صف فقط مهام التمريض المنجزة هذه الوردية دون تقييم سريري",
+        "قدم التاريخ الطبي الكامل من تاريخ القبول بدلاً من الوضع الحالي"
       ]
     },
     {
       en: [
         "rehearse the SBAR content with her and confirm the escalation policy",
-        "tell her to wait until morning",
-        "call on her behalf and take over the case",
-        "advise her to document the concern only"
+        "tell her to wait until morning before calling the doctor",
+        "call the doctor on her behalf and assume patient care",
+        "advise her to document the clinical concern only"
       ],
       ar: [
         "التدرب على محتوى SBAR معها وتأكيد سياسة التصعيد",
-        "إخبارها بالانتظار حتى الصباح",
-        "الاتصال نيابة عنها وتولي الحالة",
-        "نصحها بتوثيق القلق فقط"
+        "اخبارها بالانتظار حتى الصباح قبل الاتصال بالطبيب",
+        "الاتصال بالطبيب نيابة عنها وتولي رعاية المريض",
+        "نصحها بتوثيق القلق السريري فقط"
       ]
     }
   ],
@@ -5279,29 +5279,29 @@ export default {
     {
       en: [
         "Patient declined to turn and reported pain of 8 of 10",
-        "Patient was difficult",
-        "Patient seemed lazy",
-        "Patient behaved badly"
+        "The nurse documented the patient as being uncooperative and difficult to manage during care.",
+        "The nurse described the patient as appearing lazy and unwilling to participate in care activities.",
+        "The nurse recorded that the patient behaved inappropriately and disrupted the care environment."
       ],
       ar: [
         "رفض المريض التقلب وأبلغ عن ألم بمقدار 8 من 10",
-        "كان المريض صعب المراس",
-        "بدا المريض كسولاً",
-        "تصرف المريض بشكل سيء"
+        "سجلت الممرضة المريض على أنه غير متعاون ويصعب التعامل معه أثناء الرعاية.",
+        "وصفت الممرضة المريض بأنه يبدو كسولاً وغير راغب في المشاركة في أنشطة الرعاية.",
+        "سجلت الممرضة أن المريض تصرف بشكل غير لائق وأزعج بيئة الرعاية."
       ]
     },
     {
       en: [
         "a reader who was not present",
-        "the nurse’s own memory",
-        "the finance department",
-        "the patient’s family"
+        "Documentation is written primarily for the nurse's own future reference and recall.",
+        "Documentation is prepared mainly to satisfy finance department billing requirements.",
+        "Documentation is created chiefly to keep the patient's family fully informed."
       ],
       ar: [
         "قارئ لم يكن حاضراً",
-        "ذاكرة الممرض الخاصة",
-        "القسم المالي",
-        "عائلة المريض"
+        "التوثيق يُكتب بشكل أساسي لمرجع الممرضة المستقبلي وتذكرها.",
+        "يتم إعداد التوثيق بشكل رئيسي لتلبية متطلبات فوترة قسم المالية.",
+        "يتم إنشاء التوثيق بشكل رئيسي لإبقاء عائلة المريض على اطلاع كامل."
       ]
     },
     {
@@ -5321,43 +5321,43 @@ export default {
     {
       en: [
         "Single line through it, correction, date, time and signature",
-        "Erase it completely",
-        "Write over it in correction fluid",
-        "Rewrite the whole page"
+        "The nurse completely erases the incorrect entry from the record using an eraser or delete key.",
+        "The nurse applies correction fluid over the error and writes the new information on top.",
+        "The nurse rewrites the entire page of documentation to eliminate the single incorrect entry."
       ],
       ar: [
         "خط واحد فوقه، التصحيح، التاريخ، الوقت والتوقيع",
-        "محوه تماماً",
-        "الكتابة فوقه بسائل التصحيح",
-        "إعادة كتابة الصفحة بأكملها"
+        "تمحو الممرضة الإدخال الخاطئ تماماً من السجل باستخدام ممحاة أو مفتاح الحذف.",
+        "تضع الممرضة سائل التصحيح فوق الخطأ وتكتب المعلومات الجديدة أعلاه.",
+        "تعيد الممرضة كتابة صفحة التوثيق بالكامل لإزالة الإدخال الخاطئ الوحيد."
       ]
     },
     {
       en: [
         "Copying the previous entry without reassessing the patient",
-        "Recording the time of each observation",
-        "Quoting the patient’s own words",
-        "Noting who provided information"
+        "The nurse records the exact time of each vital sign observation in the patient's chart.",
+        "The nurse quotes the patient's exact words regarding symptoms directly in the progress notes.",
+        "The nurse documents the specific source who provided the clinical information for the entry."
       ],
       ar: [
         "نسخ الإدخال السابق دون إعادة تقييم المريض",
-        "تسجيل وقت كل ملاحظة",
-        "اقتباس كلمات المريض نفسها",
-        "ملاحظة من قدم المعلومات"
+        "تسجل الممرضة الوقت الدقيق لكل مراقبة للعلامات الحيوية في رسم المريض.",
+        "تقتبس الممرضة كلمات المريض الدقيقة بخصوص الأعراض مباشرة في ملاحظات التقدم.",
+        "توثق الممرضة المصدر المحدد الذي قدم المعلومات السريرية للإدخال."
       ]
     },
     {
       en: [
         "the refusal, what the patient was told and who was informed",
-        "only the word refused",
-        "a judgement about the patient’s attitude",
-        "nothing, to avoid a conflict"
+        "The nurse documents only the single word refused without any additional clinical context.",
+        "The nurse includes a subjective judgement about the patient's negative attitude toward care.",
+        "The nurse omits the refusal entirely from the record to prevent potential interpersonal conflict."
       ],
       ar: [
         "الرفض، ما قيل للمريض ومن تم إبلاغه",
-        "كلمة مرفوض فقط",
-        "حكم على موقف المريض",
-        "لا شيء، لتجنب النزاع"
+        "توثق الممرضة كلمة رفض فقط دون أي سياق سريري إضافي.",
+        "تتضمن الممرضة حكماً ذاتياً عن موقف المريض السلبي تجاه الرعاية.",
+        "تغفل الممرضة الرفض بالكامل من السجل لمنع النزاع الشخصي المحتمل."
       ]
     },
     {
@@ -5377,71 +5377,71 @@ export default {
     {
       en: [
         "the next clinician cannot see that a change was identified",
-        "the finding becomes unimportant",
-        "the patient is protected legally",
-        "the record becomes more concise"
+        "The verbal report causes the clinical finding to lose its significance for future care decisions.",
+        "The lack of documentation legally protects the patient from any adverse consequences.",
+        "The missing entry makes the health record more concise and easier for clinicians to review."
       ],
       ar: [
         "لا يستطيع السريري التالي رؤية أنه تم تحديد تغير",
-        "تصبح النتيجة غير مهمة",
-        "المريض محمي قانونياً",
-        "يصبح السجل أكثر إيجازاً"
+        "يجعل التقرير الشفهي النتيجة السريرية تفقد أهميتها لقرارات الرعاية المستقبلية.",
+        "إن عدم التوثيق يحمي المريض قانونياً من أي عواقب سلبية.",
+        "يجعل الإدخال المفقود السجل الصحي أكثر إيجازاً وأسهل للأطباء للمراجعة."
       ]
     },
     {
       en: [
         "Assessment findings, escalation call and time, response received",
-        "The care plan only",
-        "The medicine chart",
-        "A note that the doctor was informed"
+        "Documentation of the nursing care plan alone without escalation details",
+        "Entries on the medication administration record without response times",
+        "A progress note stating the physician was notified of the change"
       ],
       ar: [
         "نتائج التقييم، مكالمة التصعيد ووقتها، الاستجابة المستلمة",
-        "خطة الرعاية فقط",
-        "جدول الأدوية",
-        "ملاحظة بأن الطبيب قد تم إبلاغه"
+        "توثيق خطة الرعاية التمريضية وحدها دون تفاصيل التصعيد",
+        "إدخالات في سجل إعطاء الأدوية دون أوقات الاستجابة",
+        "ملاحظة تقدم تفيد بإبلاغ الطبيب بالتغيير الحاصل"
       ]
     },
     {
       en: [
         "record the omission honestly and inform the nurse in charge",
-        "write a plausible value",
-        "leave the chart blank",
-        "ask a colleague to record a value"
+        "Enter a fabricated vital sign value to complete the observation chart",
+        "Leave the observation chart blank with no explanation documented",
+        "Request a coworker to document a retrospective observation value"
       ],
       ar: [
         "تسجيل السهو بصدق وإبلاغ الممرضة المسؤولة",
-        "كتابة قيمة معقولة",
-        "ترك الرسم البياني فارغاً",
-        "طلب من زميل تسجل قيمة"
+        "إدخال قيمة علامات حيوية ملفقة لإكمال رسم المراقبة",
+        "ترك رسم المراقبة فارغاً دون أي توثيق للتفسير",
+        "طلب من زميل توثيق قيمة مراقبة بأثر رجعي"
       ]
     },
     {
       en: [
         "what advice was received and when",
-        "the patient’s address",
-        "the nurse’s break times",
-        "the ward temperature"
+        "The residential address of the patient in the medical record",
+        "The scheduled break periods assigned to the nurse on duty",
+        "The ambient temperature reading of the ward at that time"
       ],
       ar: [
         "ما هي النصيحة التي تم تلقيها ومتى",
-        "عنوان المريض",
-        "أوقات استراحة الممرض",
-        "درجة حرارة الجناح"
+        "عنوان السكن الخاص بالمريض في السجل الطبي",
+        "فترات الاستراحة المجدولة للممرضة المناوبة",
+        "قراءة درجة حرارة الجناح المحيطة في ذلك الوقت"
       ]
     },
     {
       en: [
         "refuse and add a factual addendum if something was missed",
-        "rewrite the notes as requested",
-        "delete the original entry",
-        "ask another nurse to rewrite them"
+        "Alter the clinical notes to correspond with the incident report form",
+        "Remove the original documentation entry from the patient record",
+        "Have a different nurse rewrite the notes to match the incident form"
       ],
       ar: [
         "الرفض وإضافة ملحق واقعي إذا فات شيء ما",
-        "إعادة كتابة الملاحظات كما طلبت",
-        "حذف الإدخال الأصلي",
-        "طلب من ممرض آخر إعادة كتابتها"
+        "تعديل الملاحظات السريرية لتطابق نموذج تقرير الحادث",
+        "إزالة إدخال التوثيق الأصلي من سجل المريض",
+        "جعل ممرضة أخرى تعيد كتابة الملاحظات لتطابق نموذج الحادث"
       ]
     }
   ],
@@ -5463,29 +5463,29 @@ export default {
     {
       en: [
         "A urine output of 20 mL in the last hour",
-        "The patient’s description of dizziness",
-        "The patient’s fear of surgery",
-        "The patient’s report of itch"
+        "Patient states feeling dizzy and lightheaded",
+        "Patient expresses anxiety about upcoming surgery",
+        "Patient complains of persistent itching sensation"
       ],
       ar: [
         "مخرج بول بـ 20 مل في الساعة الأخيرة",
-        "وصف المريض للدوخة",
-        "خوف المريض من الجراحة",
-        "بلاغ المريض عن حكة"
+        "يذكر المريض شعوره بالدوار والدوخة",
+        "يعبر المريض عن قلقه من الجراحة القادمة",
+        "يشتكي المريض من إحساس حكة مستمر"
       ]
     },
     {
       en: [
         "the patient’s reported pain score",
-        "a measured finding like a blood pressure",
-        "an objective sign",
-        "the nurse’s opinion"
+        "A measured finding like a blood pressure",
+        "An objective clinical sign observed",
+        "The nurse's personal clinical opinion"
       ],
       ar: [
         "درجة الألم التي بلغ عنها المريض",
         "نتيجة مقاسة مثل ضغط الدم",
-        "علامة موضوعية",
-        "رأي الممرض"
+        "علامة سريرية موضوعية مشاهدة",
+        "الرأي السريري الشخصي للممرضة"
       ]
     },
     {
@@ -5519,99 +5519,99 @@ export default {
     {
       en: [
         "Reports dizziness and has a standing pressure 24 mmHg lower than lying",
-        "Reports dizziness and reports nausea",
-        "Has crackles and has a fever",
-        "Has a rash and has a raised pulse"
+        "Patient reports dizziness and also reports nausea without any objective measurement recorded",
+        "Auscultated crackles and measured fever present without any subjective symptom reported by patient",
+        "Visible rash noted and elevated pulse palpated without any patient reported symptom included"
       ],
       ar: [
         "يبلغ عن دوخة ولديه ضغط وقوف أقل بـ 24 ملم زئبق من الاستلقاء",
-        "يبلغ عن دوخة ويبلغ عن غثيان",
-        "لديه خراخر ولديه حمى",
-        "لديه طفح ولديه نبض مرتفع"
+        "المريض يبلغ عن دوخة ويبلغ عن غثيان دون تسجيل أي قياس موضوعي",
+        "أزيز مسموع بالسماعة وحمى مقاسة موجودان دون أي عرض ذاتي يبلغ عنه المريض",
+        "طفح جلدي مرئي ملاحظ ونبض مرتفع ملموس دون تضمين أي عرض مبلغ عنه من المريض"
       ]
     },
     {
       en: [
         "missing the problem the patient actually experiences",
-        "being too detailed",
-        "needing no further assessment",
-        "being legally invalid"
+        "Creating an overly detailed assessment record that still omits the patient's subjective experience",
+        "Eliminating the need for further assessment by relying solely on measurable objective findings",
+        "Rendering the diagnosis legally invalid because the patient's reported symptoms were ignored"
       ],
       ar: [
         "فقدان المشكلة التي يعاني منها المريض فعلياً",
-        "أن يكون مفصلاً أكثر من اللازم",
-        "ألا يحتاج تقييماً إضافياً",
-        "كونه غير صالح قانونياً"
+        "إنشاء سجل تقييم مفصل بشكل مفرط لكنه لا يزال يستبعد تجربة المريض الذاتية",
+        "إلغاء الحاجة لمزيد من التقييم بالاعتماد فقط على النتائج الموضوعية القابلة للقياس",
+        "جعل التشخيص غير صالح قانونا لأن الأعراض المبلغ عنها من المريض تم تجاهلها"
       ]
     },
     {
       en: [
         "Describe the behaviour observed, such as relaxed posture and undisturbed sleep",
-        "Record it as an objective finding",
-        "Record it as the patient’s own words",
-        "Leave it out entirely"
+        "Document it as an objective clinical finding",
+        "Document it as the patient's own words",
+        "Omit the observation from the record entirely"
       ],
       ar: [
         "وصف السلوك الملاحظ، مثل الوضعية المسترخية والنوم غير المضطرب",
-        "تسجيلها كنتيجة موضوعية",
-        "تسجيلها ككلمات المريض نفسه",
-        "حذفها بالكامل"
+        "سجلها كنتيجة سريرية موضوعية",
+        "سجلها بكلمات المريض الخاصة",
+        "احذف الملاحظة من السجل تماماً"
       ]
     },
     {
       en: [
         "The record must show what was measured and what was reported",
-        "It reduces the length of notes",
-        "It protects the nurse from complaints",
-        "It replaces the need for consent"
+        "It reduces the overall length of documentation by combining subjective and objective data entries",
+        "It protects the nurse from formal complaints by showing both measured and reported data clearly",
+        "It replaces the requirement for informed consent by documenting both data types thoroughly"
       ],
       ar: [
         "يجب أن يوضح السجل ما تم قياسه وما تم الإبلاغ عنه",
-        "إنه يقلل من طول الملاحظات",
-        "إنه يحمي الممرض من الشكاوى",
-        "إنه يحل محل الحاجة للموافقة"
+        "تقلل الطول الكلي للتوثيق بدمج البيانات الذاتية والموضوعية في إدخالات واحدة",
+        "تحمي الممرض من الشكاوى الرسمية بإظهار البيانات المقاسة والمبلغ عنها بوضوح",
+        "تستبدل متطلب الموافقة المستنيرة بتوثيق نوعي البيانات بدقة"
       ]
     },
     {
       en: [
         "Grimaces and guards the right hip when repositioned; behavioural pain score 5",
-        "Patient is in severe pain",
-        "Patient denies pain",
-        "No pain reported"
+        "Document 'patient grimaces and guards right hip during repositioning; behavioural pain score 5'",
+        "Record 'patient states no pain when asked directly during routine assessment'",
+        "Chart 'no verbal pain report obtained; patient unable to communicate discomfort verbally'"
       ],
       ar: [
         "يقطّب وجهه ويحمي الورك الأيمن عند إعادة التموضع؛ درجة ألم سلوكية 5",
-        "المريض يعاني من ألم شديد",
-        "المريض ينفي وجود ألم",
-        "لم يُبلغ عن ألم"
+        "سجّل 'المريض يتململ ويحرس الورك الأيمن عند تغيير الوضع؛ درجة الألم السلوكية 5'",
+        "دوّن 'المريض ينفي وجود ألم عند سؤاله مباشرة أثناء التقييم الروتيني'",
+        "أثبت 'لم يتم الحصول على تقرير لفظي عن الألم؛ المريض غير قادر على توصيل الانزعاج لفظياً'"
       ]
     },
     {
       en: [
         "reassess together at the bedside and document the agreed finding",
-        "keep both entries and let the doctor decide",
-        "delete the earlier entry",
-        "record the more reassuring finding"
+        "Retain both chart entries and request the physician to determine the accurate finding",
+        "Remove the initial documentation and replace it with the most recent assessment note",
+        "Enter only the finding that suggests a stable respiratory status for the patient"
       ],
       ar: [
         "إعادة التقييم معاً عند السرير وتوثيق النتيجة المتفق عليها",
-        "الاحتفاظ بالمدخلين وترك الطبيب يقرر",
-        "حذف الإدخال الأسبق",
-        "تسجيل النتيجة الأكثر اطمئناناً"
+        "احتفظ بكلتا المدخلتين واطلب من الطبيب تحديد النتيجة الدقيقة",
+        "أزل التوثيق الأولي واستبدله بملاحظة التقييم الأحدث",
+        "سجّل فقط النتيجة التي تشير إلى حالة تنفسية مستقرة للمريض"
       ]
     },
     {
       en: [
         "treat the report as valid data, compare with baseline and assess further",
-        "dismiss it because the measurements are normal",
-        "record it as objective data",
-        "wait for the next round"
+        "Disregard the family's concern since all current vital signs and measurements are normal",
+        "Document the family's observation as measurable clinical data in the permanent record",
+        "Postpone any further evaluation until the next scheduled nursing assessment round"
       ],
       ar: [
         "معاملة البلاغ كبيانات صحيحة، والمقارنة مع الخط الأساس والتقييم الإضافي",
-        "رفضه لأن القياسات طبيعية",
-        "تسجيله كبيانات موضوعية",
-        "انتظار الجولة التالية"
+        "تجاهل قلق الأسرة لأن جميع العلامات الحيوية والقياسات الحالية طبيعية",
+        "وثّق ملاحظة الأسرة كبيانات سريرية قابلة للقياس في السجل الدائم",
+        "أجل أي تقييم إضافي حتى جولة التقييم التمريضي المجدولة التالية"
       ]
     }
   ],
@@ -5619,29 +5619,29 @@ export default {
     {
       en: [
         "grouping findings that point to one underlying process",
-        "listing every finding in order",
-        "recording only abnormal values",
-        "averaging the observations"
+        "listing every finding in the order they were obtained",
+        "recording only the abnormal values found",
+        "averaging all the observations together"
       ],
       ar: [
         "تجميع النتائج التي تشير إلى عملية أساسية واحدة",
-        "إدراج كل نتيجة بالترتيب",
-        "تسجيل القيم غير الطبيعية فقط",
-        "أخذ متوسط الملاحظات"
+        "إدراج كل نتيجة بالترتيب الذي تم الحصول عليه",
+        "تسجيل القيم غير الطبيعية التي تم العثور عليها فقط",
+        "احتساب متوسط جميع الملاحظات معاً"
       ]
     },
     {
       en: [
         "Fever, tachycardia and new confusion",
-        "A dry mouth and a healed scar",
-        "A normal pulse and a request for water",
-        "A stable weight and a family visit"
+        "A dry mouth and a healed surgical scar",
+        "A normal pulse rate and a request for water",
+        "A stable body weight and a scheduled family visit"
       ],
       ar: [
         "حمى، وتسرع نبض، وتشوش جديد",
-        "جفاف الفم وندبة ملتئمة",
-        "نبض طبيعي وطلب ماء",
-        "وزن مستقر وزيارة عائلية"
+        "جفاف الفم وندبة جراحية ملتئمة",
+        "معدل نبض طبيعي وطلب للماء",
+        "وزن جسم مستقر وزيارة عائلية مجدولة"
       ]
     },
     {
@@ -5661,29 +5661,29 @@ export default {
     {
       en: [
         "accepting the first explanation as the only one",
-        "closing the record early",
-        "ending the assessment too late",
-        "discharging the patient quickly"
+        "closing the patient record before the shift ends",
+        "ending the assessment later than required",
+        "discharging the patient before review is complete"
       ],
       ar: [
         "قبول التفسير الأول باعتباره الوحيد",
-        "إغلاق السجل مبكراً",
-        "إنهاء التقييم متأخراً جداً",
-        "خروج المريض بسرعة"
+        "إغلاق سجل المريض قبل نهاية الوردية",
+        "إنهاء التقييم لاحقاً مما هو مطلوب",
+        "إخراج المريض قبل اكتمال المراجعة"
       ]
     },
     {
       en: [
         "check urine output, glucose and the timing of new medicines",
-        "start antibiotics without further assessment",
-        "wait for the next observation set",
-        "record the cluster and continue"
+        "start antibiotics before completing the assessment",
+        "wait for the next scheduled observation set",
+        "record the cluster findings and continue monitoring"
       ],
       ar: [
         "فحص إخراج البول، والجلوكوز، وتوقيت الأدوية الجديدة",
-        "بدء المضادات الحيوية دون تقييم إضافي",
-        "انتظار مجموعة الملاحظات التالية",
-        "تسجيل التجمع والاستمرار"
+        "بدء المضادات الحيوية قبل إكمال التقييم",
+        "الانتظار لمجموعة الملاحظات المجدولة التالية",
+        "تسجيل نتائج العنقود ومتابعة المراقبة"
       ]
     },
     {
@@ -5703,29 +5703,29 @@ export default {
     {
       en: [
         "It reduces the number of plausible explanations",
-        "It is easier to document",
-        "It needs no verification",
-        "It avoids the need for a diagnosis"
+        "It is easier to document in the record without extra effort",
+        "It requires no further verification steps after clustering",
+        "It avoids the need for a formal diagnosis entirely"
       ],
       ar: [
         "إنه يقلل من عدد التفسيرات المعقولة",
-        "إنه أسهل للتوثيق",
-        "إنه لا يحتاج تحققاً",
-        "إنه يتجنب الحاجة للتشخيص"
+        "أيسر توثيقاً في السجل دون جهد إضافي",
+        "لا يتطلب خطوات تحقق إضافية بعد التجميع",
+        "يتجنب الحاجة لتشخيص رسمي تماماً"
       ]
     },
     {
       en: [
         "glucose, alcohol withdrawal history and recent medicines",
-        "the patient’s dietary preferences",
-        "the visiting hours",
-        "the wound dressing"
+        "the patient's dietary preferences and allergies on the chart",
+        "the current visiting hours and policy for the unit",
+        "the wound dressing condition and site for signs of infection"
       ],
       ar: [
         "الجلوكوز، وتاريخ انسحاب الكحول، والأدوية الحديثة",
-        "تفضيلات المريض الغذائية",
-        "ساعات الزيارة",
-        "ضمادة الجرح"
+        "تفضيلات المريض الغذائية والحساسية المدونة في الملف",
+        "ساعات الزيارة الحالية وسياسة الوحدة المعمول بها",
+        "حالة وموقع الضماد الجراحي بحثاً عن علامات العدوى"
       ]
     },
     {
@@ -5745,43 +5745,43 @@ export default {
     {
       en: [
         "possible sepsis despite the normal temperature",
-        "anxiety after surgery",
-        "expected postoperative fatigue",
-        "a reaction to the anaesthetic"
+        "postoperative anxiety causing transient tachycardia",
+        "normal postoperative fatigue and mild confusion",
+        "residual effects of the anaesthetic agents"
       ],
       ar: [
         "تعفن محتمل رغم الحرارة الطبيعية",
-        "قلق بعد الجراحة",
-        "إرهاق متوقع ما بعد الجراحة",
-        "رد فعل للمخدر"
+        "قلق ما بعد الجراحة يسبب تسارعًا مؤقتًا في النبض",
+        "إرهاق ما بعد الجراحة الطبيعي مع بعض التشوش",
+        "آثار متبقية من عوامل التخدير المستخدمة"
       ]
     },
     {
       en: [
         "recognise the conflicting cues and look for another explanation such as anaemia",
-        "continue the same plan because the treatment is harmless",
-        "ignore the normal findings",
-        "stop all treatment without review"
+        "continue the current heart failure plan as it is safe",
+        "disregard the normal physical examination findings",
+        "discontinue all medications without further review"
       ],
       ar: [
         "الاعتراف بالقرائن المتناقضة والبحث عن تفسير آخر مثل فقر الدم",
-        "متابعة نفس الخطة لأن العلاج غير ضار",
-        "تجاهل النتائج الطبيعية",
-        "إيقاف كل العلاج دون مراجعة"
+        "مواصلة خطة علاج قصور القلب الحالية لأنها آمنة",
+        "تجاهل نتائج الفحص البدني الطبيعي للمريض",
+        "إيقاف جميع الأدوية دون إجراء مراجعة إضافية"
       ]
     },
     {
       en: [
         "choose the one with the more dangerous treatable cause and investigate both",
-        "choose the more common one and stop",
-        "wait until one becomes obvious",
-        "record both without acting"
+        "select the statistically more common diagnosis and stop",
+        "wait passively until one cluster becomes obvious",
+        "document both clusters in the chart without acting"
       ],
       ar: [
         "اختيار السبب القابل للعلاج الأكثر خطورة والتحقيق في الاثنين",
-        "اختيار السبب الأكثر شيوعاً والتوقف",
-        "الانتظار حتى يصبح أحدها واضحاً",
-        "تسجيل الاثنين دون تصرف"
+        "اختيار التشخيص الأكثر شيوعًا إحصائيًا والتوقف",
+        "انتظار بشكل سلبي حتى يصبح أحد المجموعات واضحًا",
+        "توثيق كلا المجموعتين في السجل دون اتخاذ إجراء"
       ]
     }
   ],
@@ -5789,85 +5789,85 @@ export default {
     {
       en: [
         "the goal set for this patient",
-        "the ward average",
-        "the previous patient’s outcome",
-        "the textbook range"
+        "the average outcome on this ward",
+        "the outcome of the previous patient",
+        "the standard textbook reference range"
       ],
       ar: [
         "الهدف المحدد لهذا المريض",
-        "متوسط الجناح",
+        "متوسط النتائج في هذا الجناح",
         "نتيجة المريض السابق",
-        "نطاق الكتاب المدرسي"
+        "المدى المرجعي في الكتب القياسية"
       ]
     },
     {
       en: [
         "Partially met: pain fell from 8 to 5 and the patient still cannot sleep",
-        "Met: the patient seems better",
-        "Unmet: the nurse was busy",
-        "Met: the family was satisfied"
+        "Met: the patient appears subjectively improved without measured pain scores",
+        "Unmet: the assigned nurse had a heavy workload during the shift",
+        "Met: the family expressed satisfaction with the care provided"
       ],
       ar: [
         "مُحقَّق جزئياً: انخفض الألم من 8 إلى 5 وما زال المريض غير قادر على النوم",
-        "مُحقَّق: يبدو المريض بحالة أفضل",
-        "غير مُحقَّق: كان الممرض مشغولاً",
-        "مُحقَّق: كانت العائلة راضية"
+        "محقق: يبدو المريض متحسناً ذاتياً دون درجات ألم مقاسة",
+        "غير محقق: كانت الممرضة المكلفة بأعباء عمل ثقيلة خلال الوردية",
+        "محقق: عبرت الأسرة عن رضاها عن الرعاية المقدمة"
       ]
     },
     {
       en: [
         "the next shift to act on the real problem",
-        "the nurse avoid criticism",
-        "the record look complete",
-        "the patient leave sooner"
+        "the nurse avoids criticism from the charge nurse",
+        "the documentation appears complete for the audit",
+        "the patient is discharged earlier than planned"
       ],
       ar: [
         "النوبة التالية للعمل على المشكلة الحقيقية",
-        "تجنب الممرض للنقد",
-        "ظهور السجل مكتملاً",
-        "مغادرة المريض مبكراً"
+        "تتجنب الممرضة انتقاد الممرضة المسؤولة",
+        "يبدو التوثيق مكتملاً للتدقيق",
+        "يخرج المريض مبكراً عما كان مخططاً"
       ]
     },
     {
       en: [
         "Partially met",
-        "Met in full",
-        "Unmet in full",
-        "Not evaluated"
+        "Fully met the stated criteria",
+        "Completely unmet the goal",
+        "Not evaluated at all"
       ],
       ar: [
         "مُحقَّق جزئياً",
-        "مُحقَّق بالكامل",
-        "غير مُحقَّق بالكامل",
-        "لم يُقيَّم"
+        "محقق بالكامل المعايير المحددة",
+        "غير محقق بالكامل الهدف",
+        "لم يتم تقييمه على الإطلاق"
       ]
     },
     {
       en: [
         "treat the new problem and revise the goal and its date",
-        "extend the same goal unchanged",
-        "record the goal as met to avoid a gap",
-        "remove mobility from the plan"
+        "extend the original goal date without any clinical reassessment",
+        "document the goal as met to prevent a care gap in records",
+        "remove the mobility goal from the care plan entirely now"
       ],
       ar: [
         "علاج المشكلة الجديدة وتعديل الهدف وتاريخه",
-        "تمديد نفس الهدف دون تغيير",
-        "تسجيل الهدف كمُحقَّق لتجنب الفجوة",
-        "إزالة الحركة من الخطة"
+        "تمديد تاريخ الهدف الأصلي دون أي إعادة تقييم سريري",
+        "توثيق الهدف كمُحقق لمنع فجوة في سجلات الرعاية",
+        "إزالة هدف التنقل من خطة الرعاية بالكامل الآن"
       ]
     },
     {
       en: [
         "whether the intervention was actually given",
-        "the patient’s diagnosis again",
-        "the staffing ratio only",
-        "the ward policy"
+        "reassess the patient's medical diagnosis again",
+        "review the nurse-to-patient staffing ratio only",
+        "check the current ward policy manual"
       ],
       ar: [
         "ما إذا كان التدخل قد قُدم فعلياً",
-        "تشخيص المريض مرة أخرى",
-        "نسبة طاقم العمل فقط",
-        "سياسة الجناح"
+        "إعادة تقييم التشخيص الطبي للمريض مجدداً",
+        "مراجعة نسبة التمريض إلى المرضى فقط",
+        "فحص دليل سياسة الجناح الحالي"
       ]
     },
     {
@@ -5887,15 +5887,15 @@ export default {
     {
       en: [
         "It delays recognition that the plan is not working",
-        "It makes the record longer",
-        "It changes the diagnosis",
-        "It confuses the family"
+        "It lengthens the clinical documentation without adding value",
+        "It alters the medical diagnosis recorded in the chart",
+        "It creates confusion for family members at the bedside"
       ],
       ar: [
         "إنه يؤخر إدراك أن الخطة لا تنجح",
-        "إنه يجعل السجل أطول",
-        "إنه يغير التشخيص",
-        "إنه يربك الأسرة"
+        "يطيل التوثيق السريري دون إضافة قيمة",
+        "يغير التشخيص الطبي المسجل في الملف",
+        "يحدث ارتباكاً لأفراد الأسرة عند السرير"
       ]
     },
     {
@@ -5915,29 +5915,29 @@ export default {
     {
       en: [
         "reassess the pain, the diagnosis and the analgesic plan with the prescriber",
-        "keep giving the same medicine and record the failure",
-        "set the goal to zero so it can be met",
-        "conclude the patient is exaggerating"
+        "continue administering the identical analgesic and document the lack of effect",
+        "revise the pain target to zero so the goal appears achieved",
+        "decide the patient is magnifying the discomfort reported"
       ],
       ar: [
         "إعادة تقييم الألم والتشخيص وخطة المسكنات مع الوصف",
-        "الاستمرار في إعطاء نفس الدواء وتسجيل الفشل",
-        "ضبط الهدف على صفر ليمكن تحقيقه",
-        "الاستنتاج بأن المريض يبالغ"
+        "الاستمرار في إعطاء المسكن نفسه وتوثيق عدم الفعالية",
+        "تعديل هدف الألم إلى صفر لكي يبدو الهدف محقق",
+        "الاستنتاج بأن المريض يبالغ في الانزعاج المبلغ عنه"
       ]
     },
     {
       en: [
         "a system problem rather than individual failure",
-        "that the goals were too easy",
-        "that patients are unmotivated",
-        "that evaluation should stop"
+        "the mobility targets established were not sufficiently challenging",
+        "the patients on the ward lack motivation to participate",
+        "the evaluation process for mobility should be discontinued"
       ],
       ar: [
         "مشكلة في النظام وليست فشلاً فردياً",
-        "أن الأهداف كانت سهلة جداً",
-        "أن المرضى غير متحمسين",
-        "أن التقويم يجب أن يتوقف"
+        "أهداف التنقل الموضوعة لم تكن صعبة بما يكفي",
+        "مرضى القسم يفتقرون للدافع للمشاركة",
+        "يجب إيقاف عملية تقييم التنقل"
       ]
     },
     {
@@ -5959,29 +5959,29 @@ export default {
     {
       en: [
         "a set of practised habits of questioning and verifying",
-        "a personality trait some nurses have",
-        "memorising protocols",
-        "following orders without question"
+        "a personality trait that only certain nurses naturally possess",
+        "memorising clinical protocols without understanding rationale",
+        "following prescriber orders without questioning their appropriateness"
       ],
       ar: [
         "مجموعة من العادات الممارَسة للتساؤل والتحقق",
-        "سمة شخصية يمتلكها بعض المرضى",
-        "حفظ البروتوكولات",
-        "اتباع الأوامر دون تساؤل"
+        "سمة شخصية يمتلكها بعض الممرضين فقط بطبيعتهم",
+        "حفظ البروتوكولات السريرية دون فهم المبررات",
+        "اتباع أوامر الواصف دون التشكيك في مدى ملاءمتها"
       ]
     },
     {
       en: [
         "not evidence for practice",
-        "a valid rationale",
-        "a guideline",
-        "a quality indicator"
+        "a valid rationale for continuing current practice",
+        "a clinical guideline approved by the committee",
+        "a quality indicator of safe patient outcomes"
       ],
       ar: [
         "ليست دليلاً للممارسة",
-        "مبرراً صالحاً",
-        "إرشادات",
-        "مؤشراً للجودة"
+        "مبرر مشروع للاستمرار في الممارسة الحالية",
+        "دليل إكلينيكي معتمد من اللجنة",
+        "مؤشر جودة لنتائج المرضى الآمنة"
       ]
     },
     {
@@ -6001,127 +6001,127 @@ export default {
     {
       en: [
         "shows a system weakness before harm occurred",
-        "proves the nurse was careless",
-        "needs no discussion",
-        "should be removed from the record"
+        "proves the nurse involved was careless and negligent",
+        "needs no discussion since no patient was harmed",
+        "should be removed from the incident reporting record"
       ],
       ar: [
         "يوضح ضعف النظام قبل وقوع الضرر",
-        "يثبت أن الممرض كان مهملاً",
-        "لا يحتاج مناقشة",
-        "يجب إزالته من السجل"
+        "يثبت أن الممرض المعني كان مهملا ومقصرا",
+        "لا يحتاج مناقشة لأن لم يلحق ضرر بالمريض",
+        "يجب إزالته من سجل تقارير الحوادث"
       ]
     },
     {
       en: [
         "apply it with judgement, considering frailty and goals of care",
-        "apply it exactly as written",
-        "ignore it completely",
-        "ask the family to choose the treatment"
+        "apply it exactly as written without individualising for frailty",
+        "ignore it completely and create a new plan from scratch",
+        "ask the family to choose the treatment plan themselves"
       ],
       ar: [
         "تطبيقه بحكم مع مراعاة الوهن وأهداف الرعاية",
-        "تطبيقه تماماً كما كتب",
-        "تجاهله بالكامل",
-        "طلب اختيار العلاج من العائلة"
+        "تطبيقه حرفيا كما ورد دون تخصيص للضعف",
+        "تجاهله بالكامل ووضع خطة جديدة من الصفر",
+        "طلب من الأسرة اختيار خطة العلاج بأنفسهم"
       ]
     },
     {
       en: [
         "Selective attention to confirming data",
-        "Overgeneralisation",
-        "Confusing sequence with cause",
-        "Reflecting on action"
+        "Overgeneralisation from a single patient encounter",
+        "Confusing temporal sequence with direct causation",
+        "Reflecting on action after the clinical situation ends"
       ],
       ar: [
         "الانتباه الانتقائي لبيانات التأكيد",
-        "التعميم المفرط",
-        "الخلط بين التسلسل والسبب",
-        "التفكير في الفعل"
+        "التعميم المفرط من مواجهة مريض واحد",
+        "الخلط بين التتابع الزمني والسببية المباشرة",
+        "التأمل في الفعل بعد انتهاء الموقف الإكلينيكي"
       ]
     },
     {
       en: [
         "verifying an assumption that carries risk",
-        "delaying care",
-        "distrusting the doctor",
-        "following the five rights only"
+        "delaying necessary care while awaiting clarification",
+        "distrusting the prescriber's clinical judgement entirely",
+        "following the five rights checklist without further thought"
       ],
       ar: [
         "التحقق من افتراض يحمل خطراً",
-        "تأخير الرعاية",
-        "عدم ثقة في الطبيب",
-        "اتباع الحقوق الخمسة فقط"
+        "تأخير الرعاية اللازمة أثناء انتظار التوضيح",
+        "عدم الثقة في الحكم الإكلينيكي للواصف بالكامل",
+        "اتباع قائمة التحقق من الحقوق الخمس دون تفكير إضافي"
       ]
     },
     {
       en: [
         "A team debrief about the conditions that allowed it",
-        "A private warning to the nurse involved",
-        "Removing the incident from the notes",
-        "Waiting for the annual audit"
+        "Issuing a private verbal warning to the nurse involved only",
+        "Removing the incident documentation from the patient record",
+        "Delaying review until the scheduled annual audit occurs"
       ],
       ar: [
         "جلسة استخلاص معلومات جماعية للفريق حول الظروف التي سمحت بحدوثه",
-        "تحذير خاص للممرض المعني",
-        "إزالة الحادثة من الملاحظات",
-        "انتظار التدقيق السنوي"
+        "إصدار إنذار شفهي خاص للممرضة المعنية فقط",
+        "إزالة توثيق الحادث من سجل المريض الطبي",
+        "تأجيل المراجعة حتى حدوث التدقيق السنوي المجدول"
       ]
     },
     {
       en: [
         "clinical expertise and patient values",
-        "hospital policy alone",
-        "the nurse’s seniority",
-        "the family’s preference alone"
+        "Relying solely on current hospital policy directives",
+        "Deferring to the nurse’s years of seniority alone",
+        "Following only the family’s stated preference"
       ],
       ar: [
         "الخبرة السريرية وقيم المريض",
-        "سياسة المستشفى وحدها",
-        "أقدمية الممرض",
-        "تفضيل العائلة وحدها"
+        "الاعتماد فقط على سياسات المستشفى الحالية",
+        "الرجوع لسنوات أقدمية الممرضة وحدها",
+        "اتباع تفضيل الأسرة المعلن فقط"
       ]
     },
     {
       en: [
         "reassess with the colleague and discuss the objective findings",
-        "accept the colleague’s view because of seniority",
-        "record both views and wait",
-        "report the colleague for negligence"
+        "Accepting the colleague’s opinion based on seniority rank",
+        "Documenting both perspectives and delaying action",
+        "Filing a formal negligence report against the colleague"
       ],
       ar: [
         "إعادة التقييم مع الزميل ومناقشة النتائج الموضوعية",
-        "قبول وجهة نظر الزميل بسبب الأقدمية",
-        "تسجيل وجهتي النظر والانتظار",
-        "الإبلاغ عن الزميل للإهمال"
+        "قبول رأي الزميل استناداً لرتبة الأقدمية",
+        "توثيق المنظورين وتأخير الإجراء اللازم",
+        "تقديم تقرير إهمال رسمي ضد الزميل"
       ]
     },
     {
       en: [
         "ask about the strength of the evidence and how it applies here",
-        "adopt it immediately because it is new",
-        "reject all new practices",
-        "wait until a colleague uses it first"
+        "Adopting the new practice immediately because it is recent",
+        "Rejecting every newly introduced practice outright",
+        "Waiting until another colleague implements it first"
       ],
       ar: [
         "السؤال عن قوة الدليل وكيف ينطبق هنا",
-        "اعتماده فوراً لأنه جديد",
-        "رفض كل الممارسات الجديدة",
-        "انتظار استخدام زميل له أولاً"
+        "تبني الممارسة الجديدة فوراً لحداثتها",
+        "رفض كل ممارسة مقدمة حديثاً تماماً",
+        "الانتظار حتى يطبقها زميل آخر أولاً"
       ]
     },
     {
       en: [
         "reflect on what cue was missed and share the learning",
-        "keep it private to avoid criticism",
-        "change the documentation",
-        "avoid similar patients in future"
+        "Keeping the error private to avoid professional criticism",
+        "Altering the clinical documentation after the shift",
+        "Avoiding future patients with similar presentations"
       ],
       ar: [
         "التفكير في القرينة التي فُوتت ومشاركة التعلم",
-        "إبقاؤه سراً لتجنب النقد",
-        "تغيير التوثيق",
-        "تجنب المرضى المشابهين مستقبلاً"
+        "إبقاء الخطأ خاصاً لتجنب النقد المهني",
+        "تعديل التوثيق السريري بعد انتهاء الوردية",
+        "تجنب مرضى مستقبليين بعروض سريرية مشابهة"
       ]
     }
   ],
@@ -6129,29 +6129,29 @@ export default {
     {
       en: [
         "Reviewing a patient whose early warning score has risen",
-        "Changing a routine dressing",
-        "Completing discharge paperwork",
-        "Restocking the trolley"
+        "Replacing a clean dressing on a stable surgical wound site",
+        "Finalizing the discharge summary for a ready patient",
+        "Replenishing the sterile supplies on the bedside trolley"
       ],
       ar: [
         "تقييم مريض ارتفع تقييم الإنذار المبكر لديه",
-        "تغيير ضماد روتينيا",
-        "إتمام أوراق الخروج",
-        "إعادة تخزين عربة الإسعافات"
+        "استبدال ضمادة نظيفة على جرح جراحي مستقر في موقعه",
+        "إنهاء ملخص الخروج للمريض الذي أصبح جاهزاً للمغادرة",
+        "إعادة تعبئة المستلزمات المعقمة على العربة الجانبية"
       ]
     },
     {
       en: [
         "supervision and evaluation",
-        "documentation only",
-        "verbal consent",
-        "a written policy"
+        "written documentation",
+        "verbal patient consent",
+        "a signed policy form"
       ],
       ar: [
         "الإشراف والتقييم",
-        "التوثيق فقط",
-        "الموافقة الشفهية",
-        "سياسة مكتوبة"
+        "التوثيق الكتابي",
+        "موافقة المريض الشفهية",
+        "نموذج سياسة موقّع"
       ]
     },
     {
@@ -6171,127 +6171,127 @@ export default {
     {
       en: [
         "the nurse who delegated it",
-        "the assistant who performed it",
-        "the ward manager",
-        "the patient"
+        "the aide who performed the task",
+        "the ward manager on duty",
+        "the patient receiving care"
       ],
       ar: [
         "الممرض الذي قام بالتفويض",
-        "المساعد الذي نفذها",
-        "مدير الجناح",
-        "المريض"
+        "المساعد الذي قام بتنفيذ المهمة",
+        "مدير القسم المناوب",
+        "المريض الذي يتلقى الرعاية"
       ]
     },
     {
       en: [
         "delegating without supervision or evaluation",
-        "delegating an inappropriate task",
-        "choosing the wrong person",
-        "giving unclear direction"
+        "assigning a task beyond the assistant's scope",
+        "selecting a staff member without relevant training",
+        "providing vague instructions without clear parameters"
       ],
       ar: [
         "التفويض دون إشراف أو تقييم",
-        "تفويض مهمة غير مناسبة",
-        "اختيار الشخص الخطأ",
-        "تقديم توجيهات غير واضحة"
+        "تفويض مهمة تتجاوز نطاق صلاحيات المساعد",
+        "اختيار موظف يفتقر إلى التدريب المناسب",
+        "إعطاء تعليمات غامضة تفتقر إلى معايير واضحة"
       ]
     },
     {
       en: [
         "Group tasks by patient and time and protect critical observations",
-        "Do tasks in the order they are requested",
-        "Start with the easiest tasks",
-        "Wait for the ward round before planning"
+        "Execute interventions strictly in the order they are received",
+        "Begin the shift by addressing the least complex clinical duties",
+        "Delay creating the schedule until the medical team arrives"
       ],
       ar: [
         "تجميع المهام حسب المريض والوقت وحماية الملاحظات السريرية الحرجة",
-        "إنجاز المهام بترتيب طلبها",
-        "الابتداد بالمهام الأسهل",
-        "انتظار جولة الجناح قبل التخطيط"
+        "تنفيذ الإجراءات بدقة بالترتيب الذي تم استلامها فيه",
+        "بدء الوردية بمعالجة المهام السريرية الأقل تعقيداً",
+        "تأجيل إنشاء الجدول حتى وصول الفريق الطبي للعيادة"
       ]
     },
     {
       en: [
         "assess and escalate the deterioration and reschedule the dressing",
-        "complete the dressing first because it is scheduled",
-        "delegate the assessment to an assistant",
-        "do both at once without help"
+        "finish the dressing change because it is already scheduled",
+        "assign the clinical assessment to an unlicensed assistant",
+        "perform the assessment and dressing simultaneously alone"
       ],
       ar: [
         "تقييم التصعيد والتدهور وإعادة جدولة الضماد",
-        "إتمام الضماد أولاً لأنه مجدول",
-        "تفويض التقييم لمساعد",
-        "القيام بالأمرين معاً دون مساعدة"
+        "إنهاء تغيير الضمادة لأنها مجدولة مسبقاً",
+        "تفويض التقييم السريري لمساعد غير مرخص",
+        "إجراء التقييم وتغيير الضمادة في وقت واحد بمفردك"
       ]
     },
     {
       en: [
         "Check Mr Ali’s blood pressure at 14:00 and tell me the reading and his pulse",
-        "Keep an eye on Mr Ali",
-        "Check on bed six when you can",
-        "Do the observations"
+        "Observe Mr Ali closely for any changes in his condition and report them promptly",
+        "Assess the patient in bed six at your earliest convenience and document findings",
+        "Perform the full set of vital sign measurements and record them accurately"
       ],
       ar: [
         "افحص ضغط دم السيد علي الساعة 14:00 وأخبرني بالقرائة ونبضه",
-        "راقب السيد علي",
-        "اطمأن على السرير السادس متى استطعت",
-        "قم بالملاحظات"
+        "راقب السيد علي عن كثب لأي تغيرات في حالته وأبلغ عنها فوراً",
+        "قم بتقييم المريض في السرير السادس في أقرب وقت ممكن وسجل النتائج",
+        "أجرِ مجموعة كاملة من قياسات العلامات الحيوية وسجلها بدقة"
       ]
     },
     {
       en: [
         "report the unsafe workload and ask for help early",
-        "skip the observations silently",
-        "document values from memory later",
-        "leave the tasks for the next shift without telling anyone"
+        "Omit the required observations without informing anyone on the team",
+        "Enter estimated observation values from recall instead of actual measurements",
+        "Transfer all unfinished observation tasks to the oncoming shift without handover"
       ],
       ar: [
         "الإبلاغ عن عبء العمل غير الآمن وطلب المساعدة مبكراً",
-        "تخطي الملاحظات صمتًا",
-        "توثيق القيم من الذاكرة لاحقاً",
-        "ترك المهام للوردية القادمة دون إخبار أحد"
+        "تجاهل الملاحظات المطلوبة دون إبلاغ أي شخص في الفريق",
+        "أدخل قيم الملاحظات المقدرة من الذاكرة بدلاً من القياسات الفعلية",
+        "انقل جميع مهام الملاحظات غير المكتملة للوردية القادمة دون تسليم"
       ]
     },
     {
       en: [
         "take the observations personally and assess the patient",
-        "accept the report and continue",
-        "record the observations as normal",
-        "ask the assistant to write a value from memory"
+        "Accept the assistant's verbal assurance without verifying the patient's status",
+        "Document the vital signs as within normal limits despite missing data",
+        "Request the assistant to enter a guessed value for the missing observations"
       ],
       ar: [
         "أخذ الملاحظات بنفسي وتقييم المريض",
-        "قبول التقرير والمتابعة",
-        "تسجيل الملاحظات بشكل طبيعي",
-        "طلب كتابة قيمة من الذاكرة من المساعد"
+        "اقبل تأكيد المساعد الشفهي دون التحقق من حالة المريض",
+        "وثق العلامات الحيوية كأنها ضمن الحدود الطبيعية رغم غياب البيانات",
+        "اطلب من المساعد إدخال قيمة تخمينية للملاحظات المفقودة"
       ]
     },
     {
       en: [
         "treat the physically unstable patient first and arrange support for the distressed one",
-        "treat the distressed patient first because distress is urgent",
-        "alternate between them",
-        "delegate the unstable patient to an assistant"
+        "attend to the distressed patient first since emotional crisis demands immediate action",
+        "shift attention back and forth between both patients repeatedly",
+        "assign the unstable patient to an unlicensed assistive person"
       ],
       ar: [
         "معالجة المريض غير المستقر جسدياً أولاً وترتيب الدعم للمتضايق",
-        "معالجة المريض المضطرب أولاً لأن الضيق عاجل",
-        "التناوب بينهما",
-        "تفويض المريض غير المستقر لمساعد"
+        "رعاية المريض المضطرب أولاً لأن الأزمة العاطفية تتطلب إجراءً فورياً",
+        "تحويل الانتباه ذهاباً وإياباً بين المريضين بشكل متكرر",
+        "تكليف الشخص المساعد غير المرخص بالمريض غير المستقر"
       ]
     },
     {
       en: [
         "arrange a specific time soon and address any immediate concern now",
-        "explain in detail immediately",
-        "say there is no time at all",
-        "ask the assistant to explain the diagnosis"
+        "provide a comprehensive explanation of the diagnosis right now",
+        "inform the family no time exists for discussion whatsoever",
+        "request the nursing assistant to clarify the new diagnosis"
       ],
       ar: [
         "ترتيب وقت محدد قريب ومعالجة أي مخاوف فورية الآن",
-        "الشرح بالتفصيل فوراً",
-        "القول بأنه لا توجد فرصة للوقت نهائياً",
-        "طلب شرح التشخيص من المساعد"
+        "تقديم شرح شامل للتشخيص في الوقت الحالي",
+        "إخبار العائلة بعدم وجود وقت للمناقشة على الإطلاق",
+        "طلب مساعد الممرض لتوضيح التشخيص الجديد"
       ]
     }
   ],
@@ -6299,15 +6299,15 @@ export default {
     {
       en: [
         "life-threatening organ dysfunction from a dysregulated response to infection",
-        "any infection with a fever",
-        "bacteria in the bloodstream only",
-        "an allergic reaction to antibiotics"
+        "any infection accompanied by a fever and elevated white count",
+        "bacteria isolated only from the bloodstream cultures",
+        "an allergic reaction triggered by antibiotic therapy"
       ],
       ar: [
         "خلل وظيفي في الأعضاء مهدد للحياة ناتج عن استجابة غير منظمة للعدوى",
-        "أي عدوى مصحوبة بحمى",
-        "البكتيريا في مجرى الدم فقط",
-        "رد فعل تحسسي للمضادات الحيوية"
+        "أي عدوى مصحوبة بحمى وارتفاع في عدد الكريات البيض",
+        "بكتيريا معزولة فقط من مزارع مجرى الدم",
+        "رد فعل تحسسي ناتج عن العلاج بالمضادات الحيوية"
       ]
     },
     {
@@ -6327,43 +6327,43 @@ export default {
     {
       en: [
         "An older adult with a weakened immune response",
-        "A healthy teenager with a sprained ankle",
-        "A child with chickenpox and a rash",
-        "An adult with a fresh laceration"
+        "A healthy teenager with a sprained ankle injury",
+        "A child with chickenpox and a vesicular rash",
+        "An adult with a fresh laceration on the forearm"
       ],
       ar: [
         "مسن ذو استجابة مناعية ضعيفة",
         "مراهق سليم يعاني من التواء في الكاحل",
-        "طفل مصاب بجدري الماء وطفح جلدي",
-        "بالغ يعاني من جرح طازج"
+        "طفل مصاب بجدري الماء وطفح حويصلي",
+        "بالغ يعاني من جرح طازج في الساعد"
       ]
     },
     {
       en: [
         "vasopressors to maintain blood pressure after fluids",
-        "oral antibiotics",
-        "a wound dressing",
-        "oxygen alone"
+        "oral antibiotics prescribed for the identified organism",
+        "a sterile wound dressing applied to the incision site",
+        "oxygen therapy delivered via nasal cannula only"
       ],
       ar: [
         "مُقبضات الأوعية الدموية للحفاظ على ضغط الدم بعد السوائل",
-        "المضادات الحيوية الفموية",
-        "ضمادة الجرح",
-        "الأكسجين بمفرده"
+        "مضادات حيوية فموية موصوفة للكائن المحدد",
+        "ضمادة معقمة توضع على موقع الشق الجراحي",
+        "علاج بالأكسجين عبر قنية أنفية فقط"
       ]
     },
     {
       en: [
         "take cultures promptly and give antibiotics within the protocol time",
-        "delay antibiotics until cultures return",
-        "give antibiotics and skip cultures",
-        "wait for the next shift"
+        "delay antibiotics until culture results are reported",
+        "give antibiotics and omit the blood culture draw",
+        "wait for the oncoming shift to obtain cultures"
       ],
       ar: [
         "أخذ المزرعة فوراً وإعطاء المضادات الحيوية ضمن وقت البروتوكول",
-        "تأخير المضادات الحيوية حتى تظهر نتائج المزرعة",
-        "إعطاء المضادات الحيوية وتخطي المزارع",
-        "انتظار الوردية القادمة"
+        "تأخير المضادات الحيوية حتى صدور نتائج المزارع",
+        "إعطاء المضادات الحيوية وتجاهل سحب المزارع الدموية",
+        "الانتظار حتى يحضر الوردية القادمة لأخذ المزارع"
       ]
     },
     {
@@ -6383,85 +6383,85 @@ export default {
     {
       en: [
         "removing or changing the infected device",
-        "increasing the antibiotic dose",
-        "giving more fluids",
-        "monitoring the temperature"
+        "increasing the prescribed antibiotic dose amount",
+        "administering additional intravenous fluid boluses",
+        "monitoring the patient temperature every hour"
       ],
       ar: [
         "إزالة أو تغيير الجهاز المصاب",
-        "زيادة جرعة المضاد الحيوي",
-        "إعطاء المزيد من السوائل",
-        "مراقبة درجة الحرارة"
+        "زيادة جرعة المضاد الحيوي الموصوفة",
+        "إعطاء دفعات إضافية من السوائل الوريدية",
+        "مراقبة حرارة المريض كل ساعة"
       ]
     },
     {
       en: [
         "Rising urine output with falling lactate",
-        "Falling urine output with rising lactate",
-        "A stable pulse with mottled skin",
-        "A rising respiratory rate with confusion"
+        "Falling urine output with rising lactate levels",
+        "A stable pulse with cool mottled skin appearance",
+        "A rising respiratory rate with new confusion"
       ],
       ar: [
         "ارتفاع إخراج البول مع انخفاض اللاكتات",
-        "انخفاض إخراج البول مع ارتفاع اللاكتات",
-        "نبض مستقر مع جلد متبقع",
-        "ارتفاع معدل التنفس مع الارتباك"
+        "انخفاض مخرجات البول مع ارتفاع مستويات اللاكتات",
+        "نبض مستقر مع مظهر جلد بارد مرقش",
+        "ارتفاع معدل التنفس مع ارتباك جديد"
       ]
     },
     {
       en: [
         "Delay directly affects survival and the times document the response",
-        "They are needed for billing",
-        "They replace the observations",
-        "They determine the antibiotic choice"
+        "They are required for accurate billing and reimbursement coding documentation",
+        "They replace the clinical observations recorded during patient assessment",
+        "They determine the specific antibiotic choice for the infection source"
       ],
       ar: [
         "التأخير يؤثر بشكل مباشر على البقاء والأوقات توثق الاستجابة",
-        "إنه مطلوب للفوترة",
-        "إنها تحل محل الملاحظات",
-        "تحدد اختيار المضاد الحيوي"
+        "مطلوبة لترميز الفوترة والتعويض الدقيق في الوثائق",
+        "تحل محل الملاحظات السريرية المسجلة أثناء تقييم المريض",
+        "تحدد اختيار المضاد الحيوي المحدد لمصدر العدوى"
       ]
     },
     {
       en: [
         "treat this as possible septic shock and escalate immediately",
-        "give paracetamol and reassess in four hours",
-        "assume a viral illness and discharge",
-        "wait for the lactate to be repeated"
+        "Administer paracetamol for fever and reassess the patient in four hours",
+        "Assume a viral illness is present and discharge the patient home",
+        "Wait for the lactate level to be repeated before taking action"
       ],
       ar: [
         "التعامل مع هذا كصدمة إنتانية محتملة والتصعيد فوراً",
-        "إعطاء الباراسيتامول وإعادة التقييم خلال أربع ساعات",
-        "افتراض وجود مرض فيروسي والخروج",
-        "انتظار تكرار اللاكتات"
+        "إعطاء باراسيتامول للحمى وإعادة تقييم المريض بعد أربع ساعات",
+        "افتراض وجود مرض فيروسي وخروج المريض للمنزل",
+        "انتظار تكرار مستوى اللاكتات قبل اتخاذ إجراء"
       ]
     },
     {
       en: [
         "look for an uncontrolled source such as an abscess or a new line infection",
-        "assume the antibiotic is ineffective and stop it",
-        "continue the same plan without reassessment",
-        "record a relapse and wait"
+        "Assume the antibiotic is ineffective and discontinue the current therapy",
+        "Continue the same management plan without clinical reassessment",
+        "Document a clinical relapse in the notes and wait for review"
       ],
       ar: [
         "البحث عن مصدر غير منضبط مثل الخراج أو عدوى خط جديدة",
-        "افتراض أن المضاد الحيوي غير فعال وإيقافه",
-        "متابعة نفس الخطة دون إعادة تقييم",
-        "تسجيل الانتكاسة والانتظار"
+        "افتراض عدم فعالية المضاد الحيوي وإيقاف العلاج الحالي",
+        "استمرار نفس خطة الإدارة دون إعادة تقييم سريري",
+        "توثيق انتكاسة سريرية في الملاحظات وانتظار المراجعة"
       ]
     },
     {
       en: [
         "screen for sepsis and escalate for urgent assessment",
-        "record the confusion as age-related",
-        "wait for a fever before acting",
-        "reduce the observation frequency"
+        "Record the new confusion as an expected age-related cognitive change",
+        "Wait for a fever to develop before initiating any clinical action",
+        "Reduce the frequency of routine vital sign observations for comfort"
       ],
       ar: [
         "فحص الإنتان والتصعيد للتقييم العاجل",
-        "تسجيل التشوش كأمر متعلق بالعمر",
-        "انتظار الحمى قبل التصرف",
-        "تقليل وتيرة الملاحظة"
+        "تسجيل الارتباك الجديد كتغير معرفي متوقع مرتبط بالعمر",
+        "انتظار تطور الحمى قبل بدء أي إجراء سريري",
+        "تقليل تكرار مراقبة العلامات الحيوية الروتينية للراحة"
       ]
     }
   ],
@@ -6469,169 +6469,169 @@ export default {
     {
       en: [
         "after any change in condition or medicines",
-        "only on admission",
-        "only after a fall",
-        "once a week"
+        "only during the initial admission assessment period",
+        "only after the patient has already fallen",
+        "on a fixed weekly schedule regardless of status"
       ],
       ar: [
         "بعد أي تغير في الحالة أو الأدوية",
-        "فقط عند القبول",
-        "فقط بعد السقوط",
-        "مرة في الأسبوع"
+        "فقط أثناء تقييم القبول المبدئي",
+        "فقط بعد أن يسقط المريض فعليًا",
+        "وفق جدول أسبوعي ثابت بغض النظر عن الحالة"
       ]
     },
     {
       en: [
         "A wet bathroom floor",
-        "Muscle weakness",
-        "Low vision",
-        "Postural hypotension"
+        "Generalized muscle weakness",
+        "Uncorrected low vision impairment",
+        "Symptomatic postural hypotension episodes"
       ],
       ar: [
         "أرضية حمام مبللة",
-        "ضعف العضلات",
-        "ضعف الرؤية",
-        "انخفاض ضغط الدم الانتصابي"
+        "ضعف عضلي معمّم",
+        "ضعف بصر غير مصحح",
+        "نوبات هبوط ضغط انتصابي عرضية"
       ]
     },
     {
       en: [
         "Keeping the call bell within reach and the bed at its lowest height",
-        "Restraining the patient at night",
-        "Leaving the bathroom light off to encourage sleep",
-        "Removing the walking aid to encourage independence"
+        "Applying physical restraints to the patient overnight",
+        "Turning off the bathroom light to promote sleep",
+        "Taking away the walking aid to foster independence"
       ],
       ar: [
         "إبقاء جرس الاستدعاء في المتناول والسرير في أدنى ارتفاع له",
-        "تقييد المريض ليلاً",
+        "تطبيق قيود بدنية على المريض ليلًا",
         "إطفاء ضوء الحمام لتشجيع النوم",
-        "إزالة مساعدة المشي لتشجيع الاستقلالية"
+        "إزالة وسيلة المشي لتعزيز الاستقلالية"
       ]
     },
     {
       en: [
         "increase injury and agitation",
-        "cost too much",
-        "need no supervision",
-        "are never documented"
+        "incur excessive material and staffing costs",
+        "eliminate the need for close supervision",
+        "require no formal documentation at all"
       ],
       ar: [
         "تزيد الإصابات والاضطراب",
-        "تكلف الكثير",
-        "لا تحتاج إلى إشراف",
-        "لا توثق أبداً"
+        "تتسبب في تكاليف مادية وبشرية باهظة",
+        "تلغي الحاجة إلى إشراف وثيق",
+        "لا تتطلب أي توثيق رسمي على الإطلاق"
       ]
     },
     {
       en: [
         "check lying and standing blood pressure and plan toileting assistance",
-        "advise the patient to walk more quickly",
-        "stop the diuretic without an order",
-        "record the dizziness only"
+        "encourage the patient to ambulate more rapidly",
+        "discontinue the diuretic without a prescriber order",
+        "document the dizziness without further action"
       ],
       ar: [
         "فحص ضغط الدم في وضعية الاستلقاء والوقوف والتخطيط لمساعدة الذهاب للحمام",
-        "نصح المريض بالمشي بشكل أسرع",
-        "إيقاف مدر البول بدون أمر طبي",
-        "تسجيل الدوار فقط"
+        "تشجيع المريض على المشي بسرعة أكبر",
+        "إيقاف مدر البول دون أمر من الواصف",
+        "توثيق الدوخة دون اتخاذ إجراء إضافي"
       ]
     },
     {
       en: [
         "A patient with confusion, a previous fall and a sedative at night",
-        "A patient with a healed ankle sprain",
-        "A patient awaiting a blood test",
-        "A patient with a stable chronic illness and no aids"
+        "A patient recovering from a healed ankle sprain",
+        "A patient waiting for a routine blood test",
+        "A patient with stable chronic disease and no aids"
       ],
       ar: [
         "مريض يعاني من تشوش، وسقوط سابق، ومهدئ ليلاً",
-        "مريض يعاني من التواء كاحل ملتئم",
-        "مريض ينتظر إجراء تحليل دم",
-        "مريض يعاني من مرض مزمن مستقر وبدون مساعدات"
+        "مريض يتعافى من التواء كاحل شُفي",
+        "مريض ينتظر فحص دم روتيني",
+        "مريض بمرض مزمن مستقر دون وسائل مساعدة"
       ]
     },
     {
       en: [
         "assess for injury and consciousness without moving them, and call for help",
-        "help the patient up immediately",
-        "document the fall before assessment",
-        "ask the patient why they got up"
+        "Assess the patient for injury and consciousness without moving them, then call for help immediately",
+        "Complete the fall incident documentation thoroughly before performing any clinical assessment",
+        "Question the patient about their reason for getting up before checking for injuries"
       ],
       ar: [
         "تقييم الإصابة والوعي دون تحريك المريض، وطلب المساعدة",
-        "مساعدة المريض على النهوض فوراً",
-        "توثيق السقوط قبل التقييم",
-        "سؤال المريض عن سبب نهوضه"
+        "تقييم المريض للإصابات والوعي دون تحريكه، ثم طلب المساعدة فوراً",
+        "إكمال توثيق حادث السقوط بدقة قبل إجراء أي تقييم سريري",
+        "سؤال المريض عن سبب نهوضه قبل فحص الإصابات"
       ]
     },
     {
       en: [
         "A headache and drowsiness in a patient on warfarin",
-        "A small bruise on the forearm",
-        "A complaint of mild knee soreness",
-        "A request for a different pillow"
+        "A small bruise noted on the forearm during the post-fall skin inspection",
+        "A complaint of mild knee soreness reported by the patient after the fall",
+        "A request for a different pillow to improve comfort while resting in bed"
       ],
       ar: [
         "صداع ونعاس لدى مريض يتناول الوارفارين",
-        "كدمة صغيرة على الساعد",
-        "شكوى من ألم خفيف في الركبة",
-        "طلب وسادة مختلفة"
+        "كدمة صغيرة ملاحظة على الساعد أثناء فحص ما بعد السقوط",
+        "شكوى من ألم خفيف في الركبة أبلغ عنها المريض بعد السقوط",
+        "طلب وسادة مختلفة لتحسين الراحة أثناء الاستلقاء في السرير"
       ]
     },
     {
       en: [
         "address the cause of agitation and use a sensor with closer supervision",
-        "apply wrist restraints",
-        "raise all four side rails",
-        "give a sedative every night"
+        "Apply bilateral wrist restraints to prevent the patient from climbing out of bed",
+        "Raise all four side rails to create a physical barrier against bed exit attempts",
+        "Administer a scheduled nightly sedative medication to reduce agitation and wandering"
       ],
       ar: [
         "معالجة سبب الاضطراب واستخدام مستشعر مع إشراف أقرب",
-        "تطبيق قيود الرسغ",
-        "رفع جوانب السرير الأربعة",
-        "إعطاء مهدئ كل ليلة"
+        "تطبيق قيود على المعصمين لمنع المريض من تسلق السرير",
+        "رفع القضبان الجانبية الأربعة لإنشاء حاجز مادي ضد محاولات الخروج",
+        "إعطاء دواء مهدئ ليلي مجدول لتقليل الهياج والتجول"
       ]
     },
     {
       en: [
         "keep the patient still and escalate for suspected fracture or dislocation",
-        "help the patient walk to check the joint",
-        "apply traction to straighten the leg",
-        "give analgesia and reassess tomorrow"
+        "Assist the patient to ambulate briefly to evaluate hip joint stability and weight-bearing",
+        "Apply manual traction to the affected leg to correct the apparent shortening deformity",
+        "Administer prescribed analgesia and defer further clinical reassessment until tomorrow"
       ],
       ar: [
         "إبقاء المريض ساكناً وإبلاغ الفريق الطبي للاشتباه في حدوث كسر أو خلع",
-        "مساعدة المريض على المشي لفحص المفصل",
-        "تطبيق الشد لتعديل الساق",
-        "إعطاء مسكن وإعادة التقييم غداً"
+        "مساعدة المريض على المشي لفترة وجيزة لتقييم ثبات مفصل الورك وتحمل الوزن",
+        "تطبيق شد يدوي على الساق المصابة لتصحيح تشوه التقصير الظاهري",
+        "إعطاء مسكنات الألم الموصوفة وتأجيل إعادة التقييم السريري حتى الغد"
       ]
     },
     {
       en: [
         "whether the documented plan was actually carried out and what was missing",
-        "who should be disciplined",
-        "whether the documentation was necessary",
-        "whether the patient should be moved to another ward"
+        "Identify which specific staff member should face disciplinary action for the fall incident",
+        "Determine if the high-risk documentation entry was clinically justified and necessary",
+        "Decide whether the patient requires transfer to a different ward for closer monitoring"
       ],
       ar: [
         "ما إذا كانت الخطة الموثقة قد نُفذت بالفعل وما الذي كان مفقوداً",
-        "من الذي يجب تأديبه",
-        "ما إذا كان التوثيق ضرورياً",
-        "ما إذا كان يجب نقل المريض إلى جناح آخر"
+        "تحديد عضو الطاقم المحدد الذي يجب أن يواجه إجراء تأديبياً بسبب حادث السقوط",
+        "تحديد ما إذا كان إدخال التوثيق عالي الخطورة مبرراً سريرياً وضرورياً",
+        "اتخاذ قرار بشأن حاجة المريض للنقل إلى جناح مختلف للمراقبة الأقرب"
       ]
     },
     {
       en: [
         "negotiate assistance, provide a clear lit path and reassess the risk with the patient",
-        "forbid walking at night",
-        "restrain the patient to prevent a fall",
-        "remove the walking aid so they cannot try"
+        "Prohibit the patient from ambulating independently during night hours to eliminate fall risk",
+        "Apply physical restraints to the patient to prevent any attempts to get out of bed",
+        "Remove the walking aid from the bedside to make independent ambulation impossible"
       ],
       ar: [
         "التفاوض بشأن المساعدة، وتوفير مسار مضاء بوضوح وإعادة تقييم الخطر مع المريض",
-        "منع المشي ليلاً",
-        "تقييد المريض لمنع السقوط",
-        "إزالة مساعدة المشي حتى لا يحاول ذلك"
+        "منع المريض من المشي بشكل مستقل خلال ساعات الليل لإزالة خطر السقوط",
+        "تطبيق قيود بدنية على المريض لمنع أي محاولات للخروج من السرير",
+        "إزالة أداة المشي من جانب السرير لجعل المشي المستقل مستحيلاً"
       ]
     }
   ],
@@ -6639,15 +6639,15 @@ export default {
     {
       en: [
         "the patient hears the plan and can correct errors",
-        "it is faster than a written handover",
-        "it removes the need for documentation",
-        "it keeps visitors informed"
+        "it takes less time than a written shift report",
+        "it does not replace the required written record",
+        "it may keep visitors updated on the care plan"
       ],
       ar: [
         "يسمع المريض الخطة ويمكنه تصحيح الأخطاء",
-        "هو أسرع من التسليم المكتوب",
-        "يزيل الحاجة إلى التوثيق",
-        "يبقي الزوار على اطلاع"
+        "تستغرق وقتًا أقل من تقرير التسليم المكتوب",
+        "لا تغني عن السجل المكتوب المطلوب",
+        "قد تبقي الزوار مطلعين على خطة الرعاية"
       ]
     },
     {
@@ -6667,141 +6667,141 @@ export default {
     {
       en: [
         "Identification band and allergy status",
-        "The patient’s occupation",
-        "The ward menu",
-        "The visitor list"
+        "the patient's current job or occupation",
+        "the daily ward menu for meal selection",
+        "the list of approved visitors for today"
       ],
       ar: [
         "شريط التحديد وحالة الحساسية",
-        "مهنة المريض",
-        "قائمة طعام الجناح",
-        "قائمة الزوار"
+        "مهنة المريض الحالية أو عمله",
+        "قائمة الوجبات اليومية لاختيار الطعام",
+        "قائمة الزوار المعتمدين لليوم"
       ]
     },
     {
       en: [
         "respect the decision and hand over away from the bed",
-        "insist because it is policy",
-        "hand over in front of the visitors instead",
-        "skip the handover entirely"
+        "insist on bedside handover because policy requires it",
+        "conduct the handover while visitors remain present",
+        "omit the handover completely for this shift"
       ],
       ar: [
         "يحترم القرار ويسلم بعيداً عن السرير",
-        "يصر لأنه سياسة",
-        "يسلم أمام الزوار بدلاً من ذلك",
-        "يتخطى التسليم تماماً"
+        "الإصرار على التسليم بجانب السرير لأن السياسة تقتضيه",
+        "إجراء التسليم بينما الزوار حاضرون",
+        "إلغاء التسليم بالكامل لهذه الوردية"
       ]
     },
     {
       en: [
         "check the record and correct the handover immediately",
-        "reassure the patient that the record is right",
-        "continue and check later",
-        "ask the family to confirm"
+        "reassure the patient that the chart is correct",
+        "proceed with handover and verify the detail later",
+        "ask the relatives to confirm the operated side"
       ],
       ar: [
         "يفحص السجل ويصحح التسليم فوراً",
-        "يطمئن المريض بأن السجل صحيح",
-        "يستمر ويتحقق لاحقاً",
-        "يطلب من العائلة التأكيد"
+        "طمأنة المريض بأن السجل صحيح",
+        "متابعة التسليم والتحقق من التفصيل لاحقًا",
+        "سؤال الأقارب لتأكيد الجانب الذي أجريت عليه العملية"
       ]
     },
     {
       en: [
         "discuss it away from the bedside and say only what the patient knows at the bed",
-        "mention it quietly at the bedside",
-        "tell the patient during handover",
-        "leave it out of the handover entirely"
+        "state the new cancer diagnosis in a low voice while standing at the bedside",
+        "disclose the recent malignancy finding to the patient during the handover report",
+        "omit the new cancer diagnosis entirely from the verbal handover communication"
       ],
       ar: [
         "يناقشه بعيداً عن السرير ويقول فقط ما يعرفه المريض عند السرير",
-        "يذكره بهدوء عند السرير",
-        "يخبر المريض أثناء التسليم",
-        "يحذفه من التسليم تماماً"
+        "اذكر تشخيص السرطان الجديد بصوت منخفض وأنت تقف بجانب السرير",
+        "أفصح عن اكتشاف الورم الأخير للمريض أثناء تقرير التسليم",
+        "استبعد تشخيص السرطان الجديد بالكامل من التواصل الشفهي للتسليم"
       ]
     },
     {
       en: [
         "A patient in isolation precautions for a resistant organism",
-        "A patient who is asleep after a settled night",
-        "A patient who asks a question",
-        "A patient with a visitor present"
+        "a patient sleeping soundly after a quiet night",
+        "a patient who wants to ask a clinical question",
+        "a patient who currently has a visitor present"
       ],
       ar: [
         "مريض في احتياطات العزل لكائنات مقاومة",
-        "مريض نائم بعد ليلة هادئة",
-        "مريض يطرح سؤالاً",
-        "مريض مع وجود زائر"
+        "مريض نائم بعمق بعد ليلة هادئة",
+        "مريض يرغب في طرح سؤال سريري",
+        "مريض يوجد لديه زائر حاليًا"
       ]
     },
     {
       en: [
         "A fixed structure and a few minutes per patient",
-        "A long discussion at each bed",
-        "Skipping the safety checks",
-        "Doing it only for complex patients"
+        "Extended clinical debate at each bedside station",
+        "Omitting mandatory safety verification steps entirely",
+        "Limiting the process solely to complex case patients"
       ],
       ar: [
         "هيكل ثابت وبضع دقائق لكل مريض",
-        "مناقشة طويلة عند كل سرير",
-        "تخطي فحوصات السلامة",
-        "القيام بذلك فقط للمرضى المعقدين"
+        "نقاش سريري مطول عند كل سرير",
+        "تخطي خطوات التحقق الإلزامية للسلامة",
+        "حصر العملية في حالات المرضى المعقدة فقط"
       ]
     },
     {
       en: [
         "This is my colleague who will care for you today; is there anything you want to add?",
-        "We will discuss you now, please wait quietly",
-        "You do not need to listen to this",
-        "We will talk about you at the desk"
+        "We will review your case now; please remain silent and listen without interrupting",
+        "You are not required to listen to this handover discussion at all",
+        "We will discuss your care plan at the nursing station desk instead"
       ],
       ar: [
         "هذا زميلي الذي سيعتبي... [تجاهل الخطأ البشري] هذا زميلي الذي سيعتني بك اليوم؛ هل هناك أي شيء تريد إضافته؟",
-        "سنناقش أمرك الآن، يرجى الانتظار بهدوء",
-        "لا تحتاج إلى الاستماع إلى هذا",
-        "سنتحدث عنك في المكتب"
+        "سنراجع حالتك الآن؛ يرجى البقاء صامتاً والاستماع دون مقاطعة",
+        "لست مطالباً بالاستماع إلى نقاش التسليم هذا على الإطلاق",
+        "سنناقش خطة رعايتك في مكتب محطة التمريض بدلاً من ذلك"
       ]
     },
     {
       en: [
         "inspect it together, document it and add it to the plan",
-        "mention it after the round",
-        "assume it is known",
-        "record it in the notes without telling anyone"
+        "Defer reporting the pressure area until after the bedside round concludes",
+        "Presume the wound is already documented and known to the team",
+        "Chart the finding silently in the record without verbal communication"
       ],
       ar: [
         "يفحصانها معاً، يوثقانها ويضيفانها إلى الخطة",
-        "يذكرها بعد الجولة",
-        "يفترض أنها معروفة",
-        "يسجلها في الملاحظات دون إخبار أحد"
+        "تأجيل الإبلاغ عن منطقة الضغط حتى انتهاء الجولة",
+        "افتراض أن الجرح موثق ومعروف للفريق بالفعل",
+        "توثيق النتيجة صامتاً في السجل دون تواصل شفهي"
       ]
     },
     {
       en: [
         "shorten the bedside part, move the rest outside and reassess the agitation",
-        "continue the full handover at the bed",
-        "restrain the patient to finish",
-        "skip the handover completely"
+        "Proceed with the complete handover process at the bedside despite agitation",
+        "Apply physical restraints to the patient to complete the handover",
+        "Cancel the entire handover session and leave the bedside immediately"
       ],
       ar: [
         "يقصر جزء السرير، ينقل الباقي للخارج ويعيد تقييم هياج المريض",
-        "يستمر في التسليم الكامل عند السرير",
-        "يقيد المريض لإنهاء الأمر",
-        "يتخطى التسليم تماماً"
+        "متابعة عملية التسليم الكاملة عند السرير رغم الهياج",
+        "تطبيق القيود الجسدية على المريض لإكمال التسليم",
+        "إلغاء جلسة التسليم بالكامل ومغادرة السرير فوراً"
       ]
     },
     {
       en: [
         "address the patient directly and confirm their own account",
-        "accept the family account as the patient’s",
-        "ask the family to leave the ward",
-        "document the family account as the patient’s words"
+        "Accept the family member's account as the definitive patient history",
+        "Request the family member to exit the ward area immediately",
+        "Record the family member's statement as the patient's own words"
       ],
       ar: [
         "يخاطب المريض مباشرة ويؤكد روايته الخاصة",
-        "يقبل رواية العائلة كرواية المريض",
-        "يطلب من العائلة مغادرة الجناح",
-        "يوثق رواية العائلة ككلمات للمريض"
+        "قبول رواية فرد العائلة باعتبارها التاريخ المرضي النهائي",
+        "طلب مغادرة فرد العائلة لمنطقة الجناح فوراً",
+        "تسجيل بيان فرد العائلة بصفته كلمات المريض نفسه"
       ]
     }
   ],
@@ -6809,169 +6809,169 @@ export default {
     {
       en: [
         "grouping findings into a pattern that guides priority",
-        "listing every finding in order",
-        "recording findings only",
-        "waiting for the diagnosis before acting"
+        "documenting each finding separately without grouping them into a pattern",
+        "recording assessment data only without interpreting their significance",
+        "delaying intervention until a medical diagnosis is confirmed"
       ],
       ar: [
         "تجميع النتائج في نمط يوجه الأولوية",
-        "سرد كل نتيجة بالترتيب",
-        "تسجيل النتائج فقط",
-        "انتظار التشخيص قبل التصرف"
+        "توثيق كل نتيجة على حدة دون تجميعها في نمط",
+        "تسجيل بيانات التقييم فقط دون تفسير دلالتها",
+        "تأخير التدخل حتى تأكيد التشخيص الطبي"
       ]
     },
     {
       en: [
         "check for findings that should be present if a hypothesis is right",
-        "avoid taking a history",
-        "confirm a diagnosis without tests",
-        "list findings in order"
+        "skipping the patient history and relying solely on physical examination",
+        "establishing a diagnosis without ordering any diagnostic tests",
+        "listing assessment findings in sequence without clinical reasoning"
       ],
       ar: [
         "التحقق من النتائج التي يجب أن تكون موجودة إذا كانت الفرضية صحيحة",
-        "تجنب أخذ التاريخ المرضي",
-        "تأكيد التشخيص بدون اختبارات",
-        "سرد النتائج بالترتيب"
+        "تخطي التاريخ المرضي للمريض والاعتماد فقط على الفحص البدني",
+        "تحديد التشخيص دون طلب أي فحوصات تشخيصية",
+        "إدراج نتائج التقييم بالتسلسل دون تفكير سريري"
       ]
     },
     {
       en: [
         "Confusion that fluctuates over hours",
-        "A gradual decline over two years",
-        "Stable memory loss for a year",
-        "A family history of dementia"
+        "a progressive cognitive decline developing slowly over two years",
+        "steady memory impairment persisting unchanged for a full year",
+        "a positive family history of dementia in first-degree relatives"
       ],
       ar: [
         "ارتباك يتقلب على مدار ساعات",
-        "انخفاض تدريجي على مدى عامين",
-        "فقدان ذاكرة مستقر لمدة عام",
-        "تاريخ عائلي للخرف"
+        "تراجع معرفي تدريجي يتطور ببطء على مدى عامين",
+        "ضعف ذاكرة ثابت مستمر دون تغيير لمدة عام كامل",
+        "تاريخ عائلي إيجابي للخرف لدى أقارب من الدرجة الأولى"
       ]
     },
     {
       en: [
         "who the patient is, the key findings and the likely problem",
-        "the full medical history",
-        "every observation of the shift",
-        "the plan for the next week"
+        "including the complete past medical and surgical history in detail",
+        "recording every single observation made during the entire shift",
+        "outlining the comprehensive management plan for the coming week"
       ],
       ar: [
         "من هو المريض، والنتائج الرئيسية، والمشكلة المحتملة",
-        "التاريخ الطبي الكامل",
-        "كل ملاحظة في المناوبة",
-        "خطة الأسبوع القادم"
+        "تضمين التاريخ الطبي والجراحي السابق الكامل بتفصيل",
+        "تسجيل كل ملاحظة تمت خلال المناوبة بأكملها",
+        "تحديد خطة الإدارة الشاملة للأسبوع القادم"
       ]
     },
     {
       en: [
         "Give oxygen as prescribed and escalate for review",
-        "Document the findings and continue the round",
-        "Order a chest x-ray yourself",
-        "Wait for the next set of observations"
+        "charting the abnormal findings and proceeding with routine rounds",
+        "requesting a chest radiograph independently without a provider order",
+        "deferring intervention until the next scheduled vital signs check"
       ],
       ar: [
         "إعطاء الأكسجين كما هو موصوف والتصعيد للمراجعة",
-        "توثيق النتائج ومتابعة الجولة",
-        "طلب أشعة سينية على الصدر بنفسك",
-        "انتظار مجموعة الملاحظات التالية"
+        "تدوين النتائج غير الطبيعية والمتابعة في الجولات الروتينية",
+        "طلب صورة شعاعية للصدر بشكل مستقل دون أمر طبي",
+        "تأجيل التدخل حتى فحص العلامات الحيوية المجدول التالي"
       ]
     },
     {
       en: [
         "Pain worse on inspiration and relieved by sitting forward",
-        "Pain radiating to the jaw",
-        "Pain relieved by rest",
-        "Pain with sweating and nausea"
+        "chest discomfort radiating to the jaw or left arm",
+        "pain that improves with rest and nitroglycerin administration",
+        "pain accompanied by diaphoresis and nausea or vomiting"
       ],
       ar: [
         "ألم يسوء عند الشهيق ويخف بالجلوس إلى الأمام",
-        "ألم ينتشر إلى الفك",
-        "ألم يخف بالراحة",
-        "ألم مصحوب بتعرق وغثيان"
+        "انزعاج صدري يمتد إلى الفك أو الذراع الأيسر",
+        "ألم يتحسن مع الراحة وإعطاء النتروجليسرين",
+        "ألم مصحوب بالتعرق والغثيان أو القيء"
       ]
     },
     {
       en: [
         "escalate for assessment of a possible clot and avoid massaging the leg",
-        "massage the leg to reduce swelling",
-        "apply a warm compress and reassess in a day",
-        "assume it is heart failure"
+        "Massage the affected calf vigorously to decrease the swelling quickly",
+        "Apply a warm moist compress to the limb and reassess after twenty-four hours",
+        "Assume the unilateral swelling is caused by decompensated heart failure"
       ],
       ar: [
         "التصعيد لتقييم جلطة محتملة وتجنب تدليك الساق",
-        "تدليك الساق تقليلاً للتورم",
-        "وضع كمادة دافئة وإعادة التقييم خلال يوم",
-        "افتراض أنه فشل قلبي"
+        "تدليك الساق المصابة بقوة لتقليل التورم بسرعة",
+        "وضع كمادة دافئة رطبة على الطرف وإعادة التقييم بعد أربع وعشرين ساعة",
+        "افتراض أن التورم الأحادي سببه فشل قلبي نازع"
       ]
     },
     {
       en: [
         "Fever, dysuria and new confusion in an older patient",
-        "Headache, ankle sprain and earwax",
-        "Rash, healed fracture and myopia",
-        "Constipation, tinnitus and a scar"
+        "Headache, ankle sprain and excessive earwax buildup",
+        "Skin rash, old healed tibial fracture and myopia",
+        "Chronic constipation, persistent tinnitus and a surgical scar"
       ],
       ar: [
         "حمى، وعسر بول، وارتباك جديد لدى مريض مسن",
-        "صداع، والتواء الكاحل، وشمع الأذن",
-        "طفح جلدي، وكسر ملتئم، وقصر نظر",
-        "إمساك، وطنين، وندبة"
+        "صداع، التواء كاحل، وتراكم شمع أذن مفرط",
+        "طفح جلدي، كسر قصبة ساق قديم ملتئم، وقصر نظر",
+        "إمساك مزمن، طنين مستمر، وندبة جراحية"
       ]
     },
     {
       en: [
         "lets the listener act and test the reasoning",
-        "removes the need for findings",
-        "prevents other diagnoses",
-        "avoids documentation"
+        "Removes the requirement to share supporting clinical findings",
+        "Prevents the team from considering alternative diagnoses",
+        "Avoids the need to document the handover conversation"
       ],
       ar: [
         "يتيح للمستمع التصرف واختبار الاستدلال",
-        "يزيل الحاجة إلى النتائج",
-        "يمنع التشخيصات الأخرى",
-        "يتجنب التوثيق"
+        "يلغي ضرورة مشاركة النتائج السريرية الداعمة",
+        "يمنع الفريق من النظر في تشخيصات بديلة",
+        "يتجنب الحاجة لتوثيق محادثة التسليم"
       ]
     },
     {
       en: [
         "Is the cough worse lying flat, and what is the weight trend?",
-        "Does the patient have a family history of asthma?",
-        "Has the patient travelled recently?",
-        "Does the patient wear glasses?"
+        "Does the patient have a documented family history of bronchial asthma or atopy?",
+        "Has the patient undertaken any recent long-distance travel involving prolonged immobility?",
+        "Does the patient currently wear prescription spectacles for distance or reading?"
       ],
       ar: [
         "هل الكحة تسوء عند الاستلقاء مسطحاً، وما هو اتجاه الوزن؟",
-        "هل لدى المريض تاريخ عائلي للربو؟",
-        "هل سافر المريض مؤخراً؟",
-        "هل يرتدي المريض نظارات؟"
+        "هل لدى المريض تاريخ عائلي موثق للربو الشعبي أو التأتب؟",
+        "هل قام المريض بأي سفر مسافات طويلة مؤخراً تضمن عدم حركة مطول؟",
+        "هل يرتدي المريض حالياً نظارات طبية للنظر البعيد أو للقراءة؟"
       ]
     },
     {
       en: [
         "ask why it is absent and keep the hypothesis provisional",
-        "ignore the gap",
-        "abandon the hypothesis at once",
-        "document the expected finding anyway"
+        "Ignore the missing finding and proceed with the current plan",
+        "Abandon the working hypothesis immediately without review",
+        "Document the expected finding as if it were present"
       ],
       ar: [
         "السؤال عن سبب غيابها والحفاظ على الفرضية مؤقتة",
-        "تجاهل الفجوة",
-        "التخلي عن الفرضية فوراً",
-        "توثيق النتيجة المتوقعة على أي حال"
+        "تجاهل النتيجة المفقودة والمضي في الخطة الحالية",
+        "التخلي عن الفرضية العاملة فورًا دون مراجعة",
+        "توثيق النتيجة المتوقعة وكأنها موجودة"
       ]
     },
     {
       en: [
         "Deliberately look for features of ischaemia before settling on the benign explanation",
-        "Reassure the patient and move on",
-        "Give analgesia and reassess in the morning",
-        "Record the benign explanation as confirmed"
+        "Reassure the patient that the pain is benign and continue the shift",
+        "Administer prescribed analgesia and reassess the pain tomorrow morning",
+        "Record the musculoskeletal explanation as a confirmed diagnosis"
       ],
       ar: [
         "البحث عمداً عن ملامح نقص التروية قبل الاستقرار على التفسير الحميد",
-        "طمأنة المريض والمضي قدماً",
-        "إعطاء مسكن وإعادة التقييم في الصباح",
-        "تسجيل التفسير الحميد كأمر مؤكد"
+        "طمأنة المريض بأن الألم حميد ومواصلة الوردية",
+        "إعطاء مسكن موصوف وإعادة تقييم الألم صباح الغد",
+        "تسجيل التفسير العضلي الهيكلي كتشخيص مؤكد"
       ]
     }
   ],
@@ -6979,169 +6979,169 @@ export default {
     {
       en: [
         "Testing yourself after closing the notes",
-        "Re-reading the notes several times",
-        "Highlighting the textbook",
-        "Watching a video twice"
+        "Reading the lecture notes over and over again",
+        "Marking textbook passages with a highlighter pen",
+        "Viewing the recorded lecture video two times"
       ],
       ar: [
         "اختبار نفسك بعد إغلاق الملاحظات",
-        "إعادة قراءة الملاحظات عدة مرات",
-        "تحديد النصوص بمحدد اللون",
-        "مشاهدة فيديو مرتين"
+        "قراءة ملاحظات المحاضرة مرارا وتكرارا",
+        "تمييز فقرات الكتاب بقلم التأشير",
+        "مشاهدة الفيديو المسجل مرتين"
       ]
     },
     {
       en: [
         "Inspect, auscultate, percuss, palpate",
-        "Palpate, percuss, inspect, auscultate",
-        "Inspect, palpate, auscultate, percuss",
-        "Percuss, palpate, inspect, auscultate"
+        "Palpate first, then percuss, inspect, auscultate last",
+        "Inspect, then palpate, auscultate, percuss abdomen",
+        "Percuss first, then palpate, inspect, auscultate last"
       ],
       ar: [
         "الفحص، التسمع، القرع، المجس",
-        "المجس، القرع، الفحص، التسمع",
-        "الفحص، المجس، التسمع، القرع",
-        "القرع، المجس، الفحص، التسمع"
+        "الجس أولا ثم الطرق والفحص والاستماع أخيرا",
+        "فحص ثم جس واستماع وطرق البطن",
+        "الطرق أولا ثم الجس والفحص والاستماع أخيرا"
       ]
     },
     {
       en: [
         "airway, breathing and circulation",
-        "the family history",
-        "the skin condition",
-        "the discharge plan"
+        "Obtaining the patient family history details",
+        "Assessing the patient skin condition thoroughly",
+        "Preparing the patient discharge plan early"
       ],
       ar: [
         "المجرى الهوائي والتنفس والدورة الدموية",
-        "التاريخ العائلي",
-        "حالة الجلد",
-        "خطة الخروج"
+        "الحصول على تفاصيل التاريخ العائلي للمريض",
+        "تقييم حالة جلد المريض بدقة تامة",
+        "إعداد خطة خروج المريض في وقت مبكر"
       ]
     },
     {
       en: [
         "completing the documentation on time",
-        "correct identification",
-        "early detection of deterioration",
-        "prevention of infection"
+        "Ensuring correct patient identification always",
+        "Detecting patient deterioration early on",
+        "Preventing healthcare associated infection"
       ],
       ar: [
         "إكمال التوثيق في الوقت المحدد",
-        "التحديد الصحيح",
-        "الاكتشاف المبكر للتدهور",
-        "الوقاية من العدوى"
+        "ضمان التعريف الصحيح بالمريض دائما",
+        "اكتشاف تدهور المريض في وقت مبكر",
+        "منع العدوى المرتبطة بالرعاية الصحية"
       ]
     },
     {
       en: [
         "the last line, to see what is being asked",
-        "the patient’s age",
-        "the vital signs",
-        "the first option"
+        "Reading the patient age in the scenario first",
+        "Checking the vital signs listed in the stem",
+        "Looking at the first answer option provided"
       ],
       ar: [
         "السطر الأخير، لمعرفة ما يُطلب",
-        "عمر المريض",
-        "العلامات الحيوية",
-        "الخيار الأول"
+        "قراءة عمر المريض في السيناريو أولا",
+        "فحص العلامات الحيوية المذكورة في السؤال",
+        "النظر إلى خيار الإجابة الأول المقدم"
       ]
     },
     {
       en: [
         "assesses before treating",
-        "treats before assessing",
-        "waits for the next shift",
-        "delegates to a colleague"
+        "Treating the patient before assessing fully",
+        "Waiting for the next nursing shift to act",
+        "Delegating the decision to another colleague"
       ],
       ar: [
         "يقيّم قبل أن يعالج",
-        "يعالج قبل أن يقيّم",
-        "ينتظر المناوبة التالية",
-        "يفوض زميلاً"
+        "علاج المريض قبل التقييم الكامل",
+        "انتظار نوبة التمريض القادمة للتصرف",
+        "تفويض القرار لزميل آخر"
       ]
     },
     {
       en: [
         "One that feels familiar but has not been recalled from memory",
-        "One that was studied last",
-        "One that is easiest to read",
-        "One with the fewest pages"
+        "The topic last reviewed before the exam period started weeks ago",
+        "The topic with the clearest layout and simplest wording in the textbook",
+        "The topic covering the smallest number of textbook pages in the syllabus"
       ],
       ar: [
         "موضوع يبدو مألوفاً ولكن لم يتم استرجاعه من الذاكرة",
-        "موضوع تمت دراسته آخراً",
-        "موضوع هو الأسهل للقراءة",
-        "موضوع بأقل عدد من الصفحات"
+        "الموضوع الذي تمت مراجعته آخر مرة قبل بدء فترة الامتحان بأسبوعين",
+        "الموضوع ذو التخطيط الأوضح والألفاظ الأبسط في الكتاب الدراسي",
+        "الموضوع الذي يغطي أقل عدد من صفحات الكتاب في المنهج"
       ]
     },
     {
       en: [
         "write the sequence out repeatedly until reliable",
-        "read the chapter once more",
-        "avoid auscultation questions",
-        "memorise the answer options"
+        "Reread the auscultation chapter one more time carefully",
+        "Skip every exam question that involves auscultation skills",
+        "Memorise the multiple-choice options for stethoscope use"
       ],
       ar: [
         "كتابة التسلسل مراراً وتكراراً حتى يصبح موثوقاً",
-        "قراءة الفصل مرة أخرى",
-        "تجنب أسئلة التسمع",
-        "حفظ خيارات الإجابة"
+        "أعد قراءة فصل الاستماع مرة أخرى بعناية تامة",
+        "تخطى كل سؤال امتحاني يتضمن مهارات الاستماع",
+        "احفظ خيارات الاختيار المتعدد الخاصة باستخدام السماعة"
       ]
     },
     {
       en: [
         "A rising respiratory rate with new confusion",
-        "A dry mouth",
-        "A healed scar",
-        "A request for a blanket"
+        "The patient complains of a dry mouth and thirst",
+        "An old surgical scar appears fully healed on inspection",
+        "The patient asks for an extra blanket due to feeling cold"
       ],
       ar: [
         "معدل تنفس متزايد مع ارتباك جديد",
-        "جفاف الفم",
-        "ندبة ملتئمة",
-        "طلب بطانية"
+        "يشكو المريض من جفاف الفم والعطش",
+        "تظهر ندبة جراحية قديمة ملتئمة تماماً عند الفحص",
+        "يطلب المريض بطانية إضافية لشعوره بالبرد"
       ]
     },
     {
       en: [
         "When the patient is unstable and needs urgent medical review after your immediate stabilising actions",
-        "Whenever the diagnosis is unclear",
-        "Whenever the family asks",
-        "When the shift is ending"
+        "Select 'call the doctor' whenever the clinical diagnosis remains uncertain after your initial assessment findings",
+        "Select 'call the doctor' whenever the patient's family members explicitly request direct physician involvement",
+        "Select 'call the doctor' when your nursing shift is ending and you want to transfer responsibility"
       ],
       ar: [
         "عندما يكون المريض غير مستقر ويحتاج إلى مراجعة طبية عاجلة بعد إجراءات التثبيت الفورية الخاصة بك",
-        "كلما كان التشخيص غير واضح",
-        "كلما طلبت العائلة",
-        "عندما تنتهي المناوبة"
+        "اختر 'استدعِ الطبيب' كلما ظل التشخيص السريري غير مؤكد بعد نتائج تقييمك الأولي",
+        "اختر 'استدعِ الطبيب' كلما طلب أفراد عائلة المريض مشاركة الطبيب المباشرة صراحة",
+        "اختر 'استدعِ الطبيب' عندما تنتهي مناوبتك التمريضية وتريد نقل المسؤولية"
       ]
     },
     {
       en: [
         "applying knowledge to a changing situation rather than recalling it",
-        "a lack of memorisation",
-        "poor reading speed",
-        "not enough textbook detail"
+        "Insufficient memorisation of the normal assessment parameters",
+        "Slow reading speed when reviewing the clinical scenario text",
+        "Textbook detail on normal findings was not studied deeply enough"
       ],
       ar: [
         "تطبيق المعرفة على وضع متغيّر بدلاً من استرجاعها",
-        "نقص الحفظ",
-        "ضعف سرعة القراءة",
-        "عدم كفاية تفاصيل الكتاب المدرسي"
+        "عدم كفاية حفظ معايير التقييم الطبيعية",
+        "بطء سرعة القراءة عند مراجعة نص السيناريو السريري",
+        "لم تتم دراسة تفاصيل الكتاب المدرسي عن النتائج الطبيعية بعمق كافٍ"
       ]
     },
     {
       en: [
         "Spaced system blocks with mixed practice questions and review of every error",
-        "One long session the night before",
-        "Reading the summary of each chapter only",
-        "Memorising normal values without cases"
+        "One extended cramming session the night before the examination date",
+        "Reading only the end-of-chapter summary for each system covered",
+        "Memorising reference ranges without linking them to patient cases"
       ],
       ar: [
         "كتل النظام المتباعدة مع أسئلة ممارسة مختلطة ومراجعة كل خطأ",
-        "جلسة طويلة واحدة في الليلة السابقة",
-        "قراءة ملخص كل فصل فقط",
-        "حفظ القيم الطبيعية بدون حالات"
+        "جلسة حشو مطولة في الليلة السابقة لتاريخ الامتحان",
+        "قراءة ملخص نهاية الفصل فقط لكل نظام مغطى",
+        "حفظ النطاقات المرجعية دون ربطها بحالات المرضى"
       ]
     }
   ]
