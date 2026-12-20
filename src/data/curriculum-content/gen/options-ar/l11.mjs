@@ -23,15 +23,15 @@ export default {
     {
       en: [
         "About 2 months",
-        "At birth",
-        "6 months",
-        "12 months"
+        "At birth, immediately",
+        "About 6 months old",
+        "About 12 months old"
       ],
       ar: [
         "حوالي شهرين",
-        "عند الولادة",
-        "6 أشهر",
-        "12 شهراً"
+        "عند الولادة مباشرة",
+        "حوالي 6 أشهر من العمر",
+        "حوالي 12 شهراً من العمر"
       ]
     },
     {
@@ -65,29 +65,29 @@ export default {
     {
       en: [
         "The first 3 months",
-        "The second year",
-        "School age",
-        "Puberty"
+        "During the second year",
+        "At school age years",
+        "During puberty growth"
       ],
       ar: [
         "الأشهر الثلاثة الأولى",
-        "السنة الثانية",
-        "سن المدرسة",
-        "البلوغ"
+        "خلال السنة الثانية من العمر",
+        "في سن المدرسة الابتدائية",
+        "أثناء نمو مرحلة البلوغ"
       ]
     },
     {
       en: [
         "Unable to sit without support",
-        "Babbling",
-        "Stranger anxiety",
-        "Pincer grasp emerging"
+        "Babbling with consonant sounds",
+        "Stranger anxiety with unfamiliar people",
+        "Pincer grasp emerging between fingers"
       ],
       ar: [
         "غير قادر على الجلوس بلا سند",
-        "الغمغمة",
-        "قلق الغرباء",
-        "ظهور قبضة الكماشة"
+        "الغمغمة بأصوات الحروف الساكنة",
+        "قلق الغرباء من الأشخاص غير المألوفين",
+        "ظهور قبضة الكماشة بين الأصابع"
       ]
     },
     {
@@ -121,29 +121,29 @@ export default {
     {
       en: [
         "Arrange developmental assessment and hearing test",
-        "Reassure that boys talk late",
-        "Advise waiting until school",
-        "Start speech exercises only"
+        "Reassure parents that boys always talk late and need no assessment",
+        "Advise waiting until school age before assessing speech development",
+        "Start speech exercises only, without hearing or developmental checks"
       ],
       ar: [
         "ترتيب تقييم تطوري واختبار سمع",
-        "طمأنة بأن الأولاد يتأخرون في الكلام",
-        "نصح بالانتظار حتى المدرسة",
-        "بدء تمارين النطق فقط"
+        "طمأنة بأن الأولاد يتأخرون في الكلام دائماً",
+        "نصح بالانتظار حتى المدرسة قبل تقييم تطور الكلام",
+        "بدء تمارين النطق فقط دون فحص السمع أو التطور"
       ]
     },
     {
       en: [
         "Developmental regression needing urgent review",
-        "Normal variation",
-        "Tiredness only",
-        "Teething"
+        "Normal variation in development between individual babies",
+        "Tiredness only, after a busy day of playing",
+        "Teething discomfort causing temporary unsettled behaviour"
       ],
       ar: [
         "تراجع تطوري يتطلب مراجعة عاجلة",
-        "تباين طبيعي",
-        "تعب فقط",
-        "تسنين"
+        "تباين طبيعي في التطور بين الأطفال الأفراد",
+        "تعب فقط بعد يوم مزدحم من اللعب",
+        "تسنين يسبب انزعاجاً مؤقتاً وسلوكاً مضطرباً"
       ]
     },
     {
@@ -163,15 +163,15 @@ export default {
     {
       en: [
         "Talk, sing and read face to face every day",
-        "Television in the background",
-        "Silence during feeds",
-        "Only recorded sounds"
+        "Television playing in the background all day long",
+        "Silence during feeds with no talking to baby",
+        "Only recorded sounds played from a device"
       ],
       ar: [
         "التحدث والغناء والقراءة وجهاً لوجه كل يوم",
-        "تلفزيون في الخلفية",
-        "صمت أثناء الرضاعة",
-        "أصوات مسجلة فقط"
+        "تلفزيون في الخلفية طوال اليوم بأكمله",
+        "صمت أثناء الرضاعة دون التحدث للطفل",
+        "أصوات مسجلة فقط مشغلة من جهاز إلكتروني طوال اليوم"
       ]
     }
   ],
@@ -235,29 +235,29 @@ export default {
     {
       en: [
         "Stay calm, keep the child safe and wait it out",
-        "Shout back",
-        "Buy the toy to stop it",
-        "Leave the child alone in the shop"
+        "Shout back at the child loudly in the shop to stop the tantrum",
+        "Buy the toy immediately to stop the tantrum and crying quickly",
+        "Leave the child alone in the shop and walk away from him"
       ],
       ar: [
         "البقاء هادئة، الحفاظ على سلامة الطفل والانتظار حتى ينتهي",
-        "الصراخ بالمثل",
-        "شراء اللعبة لإيقافه",
-        "ترك الطفل وحده في المتجر"
+        "الصراخ بالمثل على الطفل بصوت عالٍ في المتجر لإيقاف نوبة الغضب",
+        "شراء اللعبة لإيقافه فوراً ووقف البكاء بسرعة كبيرة",
+        "ترك الطفل وحده في المتجر والمغادرة بعيداً عنه"
       ]
     },
     {
       en: [
         "Dry for two hours and interest in the toilet",
-        "Age of exactly 18 months",
-        "Parent's work schedule",
-        "Ability to read"
+        "Age of exactly 18 months, whatever the child signs",
+        "Parent work schedule and convenience for the family",
+        "Ability to read simple words in a picture book"
       ],
       ar: [
         "جاف لساعة ونصف أو ساعتين والاهتمام بالحمام",
-        "عمر 18 شهراً بالضبط",
-        "جدول عمل الأم",
-        "القدرة على القراءة"
+        "عمر 18 شهراً بالضبط مهما كانت علامات الطفل الظاهرة",
+        "جدول عمل الأم وراحة العائلة في التدريب",
+        "القدرة على القراءة لكلمات بسيطة في كتاب"
       ]
     },
     {
@@ -305,43 +305,43 @@ export default {
     {
       en: [
         "Night control often comes later, up to 3 to 4 years",
-        "This is abnormal and needs surgery",
-        "He should be woken hourly",
-        "Fluids must be stopped after noon"
+        "This is abnormal and needs surgery to correct the bladder problem",
+        "He should be woken hourly throughout the night for toilet",
+        "Fluids must be stopped completely after noon every day"
       ],
       ar: [
         "التحكم الليلي غالباً يتأخر حتى 3 إلى 4 سنوات",
-        "هذا غير طبيعي ويحتاج جراحة",
-        "يجب إيقاظه كل ساعة",
-        "يجب إيقاف السوائل بعد الظهر"
+        "هذا غير طبيعي ويحتاج جراحة لتصحيح مشكلة المثانة",
+        "يجب إيقاظه كل ساعة طوال الليل للحمام",
+        "يجب إيقاف السوائل بعد الظهر تماماً كل يوم"
       ]
     },
     {
       en: [
         "Running usually appears between 18 and 24 months, so review at the next visit",
-        "He needs immediate brain imaging",
-        "This means cerebral palsy",
-        "Ignore all movement concerns"
+        "He needs immediate brain imaging today to look for a serious neurological cause of delay",
+        "This definitely means cerebral palsy and a lifelong disability for the child ahead",
+        "Ignore all movement concerns completely and never review his development again at all"
       ],
       ar: [
         "الركض يظهر عادة بين 18 و24 شهراً، لذا تتم المراجعة في الزيارة القادمة",
-        "يحتاج تصوير دماغ فوري",
-        "هذا يعني شلل دماغي",
-        "تجاهل كل مخاوف الحركة"
+        "يحتاج تصوير دماغ فوري اليوم للبحث عن سبب عصبي خطير جداً للتأخر في النمو",
+        "هذا يعني شلل دماغي بالتأكيد وإعاقة مدى الحياة للطفل مستقبلاً",
+        "تجاهل كل مخاوف الحركة تماماً وعدم مراجعة تطوره مجدداً إطلاقاً"
       ]
     },
     {
       en: [
         "Childproofing for poisons, stairs and drowning",
-        "Driving lessons",
-        "School readiness",
-        "Sports registration"
+        "Driving lessons for road safety awareness in toddlers",
+        "School readiness testing for formal education entry",
+        "Sports registration for organised team activities"
       ],
       ar: [
         "حماية الطفل من السموم، السلالم والغرق",
-        "دروس قيادة",
-        "الاستعداد للمدرسة",
-        "تسجيل رياضي"
+        "دروس قيادة للوعي بسلامة الطريق للأطفال",
+        "الاستعداد للمدرسة واختبار الدخول للتعليم",
+        "تسجيل رياضي لأنشطة فريق منظمة للأطفال"
       ]
     }
   ],
@@ -405,15 +405,15 @@ export default {
     {
       en: [
         "Cooperative play with roles and rules",
-        "Solitary play only",
-        "Onlooker play only",
-        "Competitive team sport"
+        "Solitary play only, beside other children quietly",
+        "Onlooker play only, watching others play games",
+        "Competitive team sport with formal league rules"
       ],
       ar: [
         "اللعب التعاوني بالأدوار والقواعد",
-        "اللعب الانفرادي فقط",
-        "اللعب المراقب فقط",
-        "رياضة فريق تنافسية"
+        "اللعب الانفرادي فقط بجانب أطفال آخرين",
+        "اللعب المراقب فقط مشاهدة الآخرين يلعبون",
+        "رياضة فريق تنافسية بقواعد دوري رسمية"
       ]
     },
     {
@@ -447,15 +447,15 @@ export default {
     {
       en: [
         "About 2000 words or more",
-        "50 words",
-        "200 words",
-        "10 000 words"
+        "About 50 words in total vocabulary",
+        "About 200 words in total vocabulary",
+        "About 10 000 words in total vocabulary"
       ],
       ar: [
         "حوالي 2000 كلمة أو أكثر",
-        "50 كلمة",
-        "200 كلمة",
-        "10000 كلمة"
+        "حوالي 50 كلمة في المفردات الكلية",
+        "حوالي 200 كلمة في المفردات الكلية",
+        "حوالي 10000 كلمة في المفردات الكلية"
       ]
     },
     {
@@ -503,15 +503,15 @@ export default {
     {
       en: [
         "Cannot be understood by strangers",
-        "Asks many questions",
-        "Hopping on one foot",
-        "Drawing a person"
+        "Asks many questions about everything around him",
+        "Hopping on one foot across the room floor",
+        "Drawing a person with head, body and limbs"
       ],
       ar: [
         "لا يمكن فهمه من قِبل الغرباء",
-        "يسأل أسئلة كثيرة",
-        "القفز على قدم واحدة",
-        "رسم شخص"
+        "يسأل أسئلة كثيرة عن كل شيء حوله",
+        "القفز على قدم واحدة عبر أرضية الغرفة",
+        "رسم شخص برأس وجسم وأطراف واضحة"
       ]
     }
   ],
@@ -645,15 +645,15 @@ export default {
     {
       en: [
         "Psychosocial stress or bullying, plus physical causes",
-        "Normal development",
-        "Attention seeking",
-        "Laziness"
+        "Normal development expected at this age in boys",
+        "Attention seeking behaviour only, nothing more serious",
+        "Laziness and lack of effort at school work"
       ],
       ar: [
         "ضغط نفسي أو تنمر، بالإضافة إلى أسباب جسدية",
-        "نمو طبيعي",
-        "لفت الانتباه",
-        "الكسل"
+        "نمو طبيعي متوقع في هذا العمر للأولاد في المدرسة",
+        "لفت الانتباه فقط دون أي شيء أخطر",
+        "الكسل وقلة الجهد في العمل المدرسي"
       ]
     },
     {
@@ -673,15 +673,15 @@ export default {
     {
       en: [
         "Around 10 to 12 years where the service provides it",
-        "At 2 years",
-        "Only after symptoms",
-        "Never"
+        "At 2 years of age, during toddler checks",
+        "Only after symptoms of back pain appear in the adolescent child",
+        "Never, because screening has no value at all"
       ],
       ar: [
         "حوالي 10 إلى 12 سنة حيث توفر الخدمة ذلك",
-        "في عمر سنتين",
-        "فقط بعد ظهور الأعراض",
-        "أبداً"
+        "في عمر سنتين أثناء فحوصات الطفل الدارج",
+        "فقط بعد ظهور الأعراض لألم الظهر عند الطفل المراهق",
+        "أبداً لأن الفحص لا قيمة له إطلاقاً"
       ]
     }
   ],
@@ -703,15 +703,15 @@ export default {
     {
       en: [
         "Testicular enlargement",
-        "Voice change",
-        "Facial hair",
-        "Growth spurt"
+        "Voice change deepening noticeably",
+        "Facial hair growth on chin and lip",
+        "Growth spurt in height rapidly"
       ],
       ar: [
         "تكبر الخصيتين",
-        "تغير الصوت",
-        "شعر الوجه",
-        "قفزة النمو"
+        "تغير الصوت وازدياد خشونته بوضوح",
+        "شعر الوجه النامي على الذقن والشفة",
+        "قفزة النمو في الطول بسرعة كبيرة"
       ]
     },
     {
@@ -731,15 +731,15 @@ export default {
     {
       en: [
         "About 2 to 2.5 years",
-        "2 months",
-        "6 years",
-        "The same week"
+        "About 2 months later on",
+        "About 6 years later on",
+        "The same week as budding"
       ],
       ar: [
         "نحو سنتين إلى سنتين ونصف",
-        "شهرين",
-        "6 سنوات",
-        "نفس الأسبوع"
+        "نحو شهرين في وقت لاحق",
+        "نحو 6 سنوات في وقت لاحق",
+        "نفس الأسبوع الذي يحدث فيه التبرعم"
       ]
     },
     {
@@ -787,15 +787,15 @@ export default {
     {
       en: [
         "Ask open, normalising questions privately",
-        "Interview only the parent",
-        "Read a lecture on risks",
-        "Demand eye contact"
+        "Interview only the parent without the teenager present",
+        "Read a long lecture on risks to the teenager",
+        "Demand constant eye contact throughout conversation"
       ],
       ar: [
         "اطرح أسئلة مفتوحة ومعيارية على انفراد",
-        "قابل الوالدين فقط",
-        "اقرأ محاضرة عن المخاطر",
-        "اططلب تواصل بصري"
+        "قابل الوالدين فقط دون حضور المراهق نفسه",
+        "اقرأ محاضرة عن المخاطر طويلة للمراهق",
+        "اططلب تواصل بصري مستمر طوال المحادثة"
       ]
     },
     {
@@ -829,29 +829,29 @@ export default {
     {
       en: [
         "Explain the limits of confidentiality and involve the team to keep them safe",
-        "Promise complete secrecy",
-        "Ignore it to preserve trust",
-        "Tell the whole class"
+        "Promise complete secrecy and tell absolutely nobody about the self-harm disclosure",
+        "Ignore it completely to preserve trust and say nothing to the clinical team",
+        "Tell the whole school class about it so they can watch over them"
       ],
       ar: [
         "اشرح حدود السرية وأشرك الفريق للحفاظ على سلامتهم",
-        "اعد بصرامة تامة",
-        "تجاهل الأمر للحفاظ على الثقة",
-        "أخبر الفصل كله"
+        "اعد بصرامة تامة وعدم إخبار أي شخص إطلاقاً عن إفصاح إيذاء النفس",
+        "تجاهل الأمر للحفاظ على الثقة وعدم قول أي شيء للفريق السريري",
+        "أخبر الفصل كله بذلك حتى يتمكنوا من مراقبته في المدرسة"
       ]
     },
     {
       en: [
         "No testicular enlargement by 14 years",
-        "Voice change at 14",
-        "Pubic hair at 13",
-        "Growth spurt at 14"
+        "Voice change deepening at 14 years of age",
+        "Pubic hair appearing at 13 years of age",
+        "Growth spurt in height at 14 years old"
       ],
       ar: [
         "عدم تكبر الخصيتين بحلول عمر 14 سنة",
-        "تغير الصوت عند 14",
-        "شعر العانة عند 13",
-        "قفزة النمو عند 14"
+        "تغير الصوت عند 14 سنة من العمر وازدياد خشونته",
+        "شعر العانة عند 13 سنة من العمر",
+        "قفزة النمو عند 14 سنة من العمر"
       ]
     }
   ],
@@ -873,15 +873,15 @@ export default {
     {
       en: [
         "Hypoxia and impending arrest",
-        "Good fitness",
-        "Pain",
-        "Normal sleep"
+        "Good physical fitness in an athletic child",
+        "Pain causing distress and crying in child",
+        "Normal sleep in a healthy resting child"
       ],
       ar: [
         "نقص الأكسجين وتوقف قريب",
-        "اللياقة البدنية الجيدة",
-        "الألم",
-        "النوم الطبيعي"
+        "اللياقة البدنية الجيدة عند طفل رياضي",
+        "الألم المسبب للضيق والبكاء عند الطفل",
+        "النوم الطبيعي عند طفل سليم مستريح"
       ]
     },
     {
@@ -901,15 +901,15 @@ export default {
     {
       en: [
         "A full minute",
-        "5 seconds",
-        "15 seconds",
-        "10 seconds"
+        "For 5 seconds only",
+        "For 15 seconds only",
+        "For 10 seconds only"
       ],
       ar: [
         "لمدة دقيقة كاملة",
-        "5 ثوانٍ",
-        "15 ثانية",
-        "10 ثوانٍ"
+        "لمدة 5 ثوانٍ فقط",
+        "لمدة 15 ثانية فقط",
+        "لمدة 10 ثوانٍ فقط"
       ]
     },
     {
@@ -943,15 +943,15 @@ export default {
     {
       en: [
         "70 to 110 beats per minute",
-        "40 to 60",
-        "140 to 160",
-        "180"
+        "40 to 60 beats per minute at rest",
+        "140 to 160 beats per minute at rest",
+        "About 180 beats per minute at rest"
       ],
       ar: [
         "70 إلى 110 نبضات في الدقيقة",
-        "40 إلى 60",
-        "140 إلى 160",
-        "180"
+        "40 إلى 60 نبضة في الدقيقة أثناء الراحة",
+        "140 إلى 160 نبضة في الدقيقة أثناء الراحة",
+        "حوالي 180 نبضة في الدقيقة أثناء الراحة"
       ]
     },
     {
@@ -971,15 +971,15 @@ export default {
     {
       en: [
         "Tachycardia, cool mottled skin and capillary refill over 3 seconds",
-        "Warm dry skin and bradycardia",
-        "Normal perfusion and urine output",
-        "Hypertension and flushing"
+        "Warm dry skin and slow bradycardia pulse with good perfusion throughout",
+        "Normal perfusion and good urine output with warm pink skin colour",
+        "Hypertension and flushing of the face with bounding peripheral pulses"
       ],
       ar: [
         "تسرع القلب، الجلد البارد المبرقش وإعادة الامتلاء الشعري لأكثر من 3 ثوانٍ",
-        "جلد دافئ جاف وبطء القلب",
-        "التروية الطبيعية وإخراج البول",
-        "ارتفاع ضغط الدم والاحمرار"
+        "جلد دافئ جاف وبطء القلب مع تروية جيدة في جميع أنحاء الجسم والأطراف والوجه",
+        "التروية الطبيعية وإخراج البول الجيد مع جلد وردي دافئ اللون",
+        "ارتفاع ضغط الدم والاحمرار في الوجه مع نبضات محيطية قوية"
       ]
     },
     {
@@ -1013,15 +1013,15 @@ export default {
     {
       en: [
         "Capillary refill of 4 seconds with lethargy",
-        "One loose stool",
-        "Mild thirst",
-        "Temperature 37.5"
+        "One loose stool passed during the day today",
+        "Mild thirst with normal urine output maintained",
+        "Temperature 37.5 degrees with child playing"
       ],
       ar: [
         "إعادة الامتلاء الشعري لـ 4 ثوانٍ مع خمول",
-        "تبرز لين واحد",
-        "عطش خفيف",
-        "درجة الحرارة 37.5"
+        "تبرز لين واحد حدث أثناء اليوم الحالي دون خمول",
+        "عطش خفيف مع إخراج بول طبيعي محفوظ",
+        "درجة الحرارة 37.5 مع لعب الطفل"
       ]
     }
   ],
@@ -1043,29 +1043,29 @@ export default {
     {
       en: [
         "Inspect, auscultate, percuss, palpate last",
-        "Palpate first, then inspect",
-        "Auscultate after palpation",
-        "Start with the painful area"
+        "Palpate first, then inspect the child afterwards",
+        "Auscultate only after palpation is completed",
+        "Start with the painful area before anything else"
       ],
       ar: [
         "افحص، استمع، اطرق، واجس أخيراً",
-        "جس أولاً، ثم افحص",
-        "استمع بعد جس",
-        "ابدأ بالمنطقة المؤلمة"
+        "جس أولاً، ثم افحص الطفل بعد ذلك",
+        "استمع بعد جس البطن واكتمال الفحص",
+        "ابدأ بالمنطقة المؤلمة قبل أي شيء آخر"
       ]
     },
     {
       en: [
         "Raised intracranial pressure",
-        "Dehydration",
-        "Normal variation",
-        "Malnutrition"
+        "Dehydration with sunken fontanelle and dry mouth",
+        "Normal variation in a healthy thriving infant",
+        "Malnutrition with poor weight gain over time"
       ],
       ar: [
         "ارتفاع الضغط داخل القحف",
-        "الجفاف",
-        "تغير طبيعي",
-        "سوء النشوء والتغذية"
+        "الجفاف مع يافوخ غائر وفم جاف",
+        "تغير طبيعي عند رضيع سليم ينمو جيداً",
+        "سوء النشوء والتغذية مع ضعف زيادة الوزن"
       ]
     },
     {
@@ -1085,15 +1085,15 @@ export default {
     {
       en: [
         "On the carer's lap, warm and settled",
-        "Alone on a cold couch",
-        "Restrained by four staff",
-        "After a long fast"
+        "Alone on a cold examination couch without carer",
+        "Restrained firmly by four staff members holding",
+        "After a long fast without any milk feeds"
       ],
       ar: [
         "على حجر المرافق، دافئاً ومستقراً",
-        "وحيداً على سرير بارد",
-        "مقيداً بأربعة موظفين",
-        "بعد صيام طويل"
+        "وحيداً على سرير بارد دون وجود المرافق",
+        "مقيداً بأربعة موظفين يمسكون به بقوة",
+        "بعد صيام طويل دون أي رضعات حليب"
       ]
     },
     {
@@ -1127,29 +1127,29 @@ export default {
     {
       en: [
         "Possible brachial plexus injury or fracture",
-        "Normal finding",
-        "Dehydration",
-        "Sepsis only"
+        "Normal finding in a healthy newborn baby",
+        "Dehydration with poor skin turgor and thirst",
+        "Sepsis infection only, with no other cause"
       ],
       ar: [
         "عدم تماثل منعكس مورو عند الوليد يوحي بـ",
-        "موجودة طبيعية",
-        "الجفاف",
-        "الإنتان فقط"
+        "موجودة طبيعية عند مولود جديد سليم تماماً نشيط",
+        "الجفاف مع ضعف مرونة الجلد والعطش",
+        "الإنتان فقط دون أي سبب آخر ممكن"
       ]
     },
     {
       en: [
         "Urgent assessment for serious infection or bleeding disorder",
-        "Reassurance only",
-        "Delayed review",
-        "Topical cream"
+        "Reassurance only, with no assessment or blood tests needed at all",
+        "Delayed review at a routine appointment next week sometime",
+        "Topical cream applied to the rash and discharge home"
       ],
       ar: [
         "تقييم عاجل لعدوى خطيرة أو اضطراب نزفي",
-        "طمأنة فقط",
-        "مراجعة متأخرة",
-        "مرهم موضعي"
+        "طمأنة فقط دون أي تقييم أو فحوصات دم مطلوبة إطلاقاً",
+        "مراجعة متأخرة في موعد روتيني الأسبوع القادم",
+        "مرهم موضعي يوضع على الطفح والخروج للمنزل"
       ]
     },
     {
@@ -1213,15 +1213,15 @@ export default {
     {
       en: [
         "Treated as a stop signal and checked",
-        "Given as calculated",
-        "Rounded up",
-        "Doubled"
+        "Given as calculated without any further checking",
+        "Rounded up to the nearest whole vial amount",
+        "Doubled to be certain the dose is enough"
       ],
       ar: [
         "تعامل كإشارة توقف وتتحقق منها",
-        "تعطى كما حُسبت",
-        "تقرب لأعلى",
-        "تضاعف"
+        "تعطى كما حُسبت دون أي تحقق إضافي",
+        "تقرب لأعلى لأقرب كمية قارورة كاملة",
+        "تضاعف للتأكد من كفاية الجرعة المعطاة"
       ]
     },
     {
@@ -1353,15 +1353,15 @@ export default {
     {
       en: [
         "An independent double check of the calculation",
-        "Checking alone quickly",
-        "Relying on memory",
-        "Skipping unit conversion"
+        "Checking the calculation alone quickly by yourself",
+        "Relying on memory of previous dose calculations",
+        "Skipping unit conversion steps to save time"
       ],
       ar: [
         "مراجعة ثانية مستقلة للحساب",
-        "الفحص بمفردك بسرعة",
-        "الاعتماد على الذاكرة",
-        "تخطي تحويل الوحدات"
+        "الفحص بمفردك بسرعة دون مساعدة أي شخص",
+        "الاعتماد على الذاكرة لحسابات جرعات سابقة",
+        "تخطي تحويل الوحدات لتوفير الوقت المتاح"
       ]
     }
   ],
@@ -1369,29 +1369,29 @@ export default {
     {
       en: [
         "Doses depend on a measured weight and small errors scale up",
-        "They metabolise all drugs faster",
-        "Their kidneys are mature",
-        "Adult doses always apply"
+        "They metabolise all drugs much faster than adults do in every case",
+        "Their kidneys are fully mature from birth onwards",
+        "Adult doses always apply unchanged to every child"
       ],
       ar: [
         "تعتمد الجرعات على الوزن المقاس والأخطاء الصغيرة تتفاقم",
-        "تستقلب كل الأدوية بشكل أسرع",
-        "كلاها ناضجة",
-        "جرعات الكبار تنطبق دائماً"
+        "تستقلب كل الأدوية بشكل أسرع بكثير من الكبار في كل الحالات",
+        "كلاها ناضجة تماماً منذ الولادة فصاعداً مثل الكبار",
+        "جرعات الكبار تنطبق دائماً دون تغيير لكل طفل"
       ]
     },
     {
       en: [
         "Recalculates from the order without seeing the first answer",
-        "Copies the first calculation",
-        "Signs without calculating",
-        "Checks only the label"
+        "Copies the first calculation exactly as written down",
+        "Signs the chart without calculating anything herself",
+        "Checks only the medicine label on the bottle and nothing else"
       ],
       ar: [
         "تعيد الحساب من الوصفة دون رؤية الإجابة الأولى",
-        "تنسخ الحساب الأول",
-        "توقع دون حساب",
-        "تتحقق من الملصق فقط"
+        "تنسخ الحساب الأول تماماً كما هو مكتوب",
+        "توقع دون حساب أي شيء بنفسها إطلاقاً",
+        "تتحقق من الملصق فقط على زجاجة الدواء دون أي شيء آخر"
       ]
     },
     {
@@ -1439,29 +1439,29 @@ export default {
     {
       en: [
         "The oral syringe supplied with the medicine",
-        "A soup spoon",
-        "A medicine glass",
-        "A baby bottle"
+        "A soup spoon from the kitchen drawer at home",
+        "A medicine glass with markings on its side",
+        "A baby bottle teat used as a measure"
       ],
       ar: [
         "محقنة الفم المرفقة مع الدواء",
-        "ملعقة حساء",
-        "كأس دواء",
-        "رضّاعة أطفال"
+        "ملعقة حساء من درج المطبخ في المنزل",
+        "كأس دواء به علامات على جانبه",
+        "رضّاعة أطفال حلمتها تستخدم كمقياس"
       ]
     },
     {
       en: [
         "Two products containing paracetamol",
-        "Paracetamol and water",
-        "Ibuprofen and food",
-        "Antibiotic and juice"
+        "Paracetamol medicine and a glass of water",
+        "Ibuprofen medicine taken together with food",
+        "Antibiotic medicine and a glass of juice"
       ],
       ar: [
         "منتجان يحتويان على الباراسيتامول",
-        "الباراسيتامول والماء",
-        "الإيبوبروفين والطعام",
-        "المضاد الحيوي والعصير"
+        "الباراسيتامول والماء في كأس للشرب",
+        "الإيبوبروفين والطعام المتناول معه",
+        "المضاد الحيوي والعصير في كأس للشرب"
       ]
     },
     {
@@ -1481,57 +1481,57 @@ export default {
     {
       en: [
         "Assess the child, inform the team and report it",
-        "Hide it to avoid blame",
-        "Wait for the next shift",
-        "Only document if harm occurs"
+        "Hide the error to avoid blame from colleagues and managers",
+        "Wait for the next nursing shift to deal with the error",
+        "Only document it if harm occurs to the child afterwards"
       ],
       ar: [
         "تقييم الطفل، إبلاغ الفريق والإبلاغ عن الخطأ",
-        "إخفاؤه لتجنب اللوم",
-        "الانتظار للنوبة القادمة",
-        "التوثيق فقط في حال حدوث ضرر"
+        "إخفاؤه لتجنب اللوم من الزملاء والمديرين في العمل",
+        "الانتظار للنوبة القادمة للتعامل مع الخطأ الحادث",
+        "التوثيق فقط في حال حدوث ضرر للطفل بعد ذلك"
       ]
     },
     {
       en: [
         "Stop, do not give, and recalculate with a second nurse",
-        "Give the 5 mL",
-        "Give half of the 5 mL",
-        "Ask the parent"
+        "Give the 5 mL dose as drawn up in the syringe to the child",
+        "Give half of the 5 mL drawn up in the syringe to the child",
+        "Ask the parent to decide which dose should be given to child"
       ],
       ar: [
         "توقف، لا تُعطِ، وأعد الحساب مع ممرضة ثانية",
-        "أعطِ الـ 5 مل",
-        "أعطِ نصف الـ 5 مل",
-        "اسأل الوالد"
+        "أعطِ الـ 5 مل كما هي مسحوبة بالمحقنة للطفل الصغير",
+        "أعطِ نصف الـ 5 مل المسحوبة بالمحقنة للطفل الصغير",
+        "اسأل الوالد ليقرر أي جرعة تُعطى للطفل الصغير"
       ]
     },
     {
       en: [
         "They demonstrate measuring the dose with the syringe",
-        "They repeat the number back",
-        "They sign the leaflet",
-        "They buy a spoon"
+        "They repeat the dose number back to the nurse correctly twice",
+        "They sign the information leaflet they received from pharmacy",
+        "They buy a kitchen spoon to measure doses at home daily"
       ],
       ar: [
         "يوضحون قياس الجرعة بالمحقنة",
-        "يرددون الرقم",
-        "يوقعون على النشرة",
-        "يشترون ملعقة"
+        "يرددون الرقم للجرعة على الممرضة بشكل صحيح مرتين",
+        "يوقعون على النشرة المعلوماتية المستلمة من الصيدلية",
+        "يشترون ملعقة مطبخ لقياس الجرعات في المنزل"
       ]
     },
     {
       en: [
         "Reported like an error, because it reveals a system weakness",
-        "Ignored since no harm occurred",
-        "Kept in the ward diary only",
-        "Blamed on the prescriber"
+        "Ignored completely since no harm occurred to anyone at all today",
+        "Kept only in the ward diary and nowhere else in the records",
+        "Blamed entirely on the prescriber who wrote the original order"
       ],
       ar: [
         "يُبلّغ عنه مثل الخطأ لأنه يكشف ضعفاً في النظام",
-        "يتجاهل لعدم حدوث ضرر",
-        "يُحفظ في سجل القسم فقط",
-        "يُلام الوصف للكاتب"
+        "يتجاهل لعدم حدوث ضرر لأي شخص إطلاقاً اليوم تماماً",
+        "يُحفظ في سجل القسم فقط دون غيره في السجلات",
+        "يُلام الوصف للكاتب الذي كتب الوصفة الأصلية"
       ]
     }
   ],
@@ -1595,15 +1595,15 @@ export default {
     {
       en: [
         "Low grade fever and a sore leg",
-        "Anaphylaxis",
-        "Permanent paralysis",
-        "Sepsis"
+        "Anaphylaxis severe allergic reaction immediately",
+        "Permanent paralysis of the vaccinated leg",
+        "Sepsis infection spreading through bloodstream"
       ],
       ar: [
         "حرارة خفيفة وساق مؤلمة",
-        "الحساسية المفرطة",
-        "شلل دائم",
-        "إنتان"
+        "الحساسية المفرطة رد فعل تحسسي شديد",
+        "شلل دائم في الساق التي تم تطعيمها",
+        "إنتان عدوى منتشرة عبر مجرى الدم"
       ]
     },
     {
@@ -1623,15 +1623,15 @@ export default {
     {
       en: [
         "Anterolateral thigh",
-        "Deltoid",
-        "Buttock",
-        "Abdomen"
+        "Deltoid muscle of the upper arm",
+        "Buttock muscle in the gluteal region",
+        "Abdomen wall beside the umbilicus"
       ],
       ar: [
         "الفخذ الأمامي الوحشي",
-        "الدلتية",
-        "الألية",
-        "البطن"
+        "الدلتية عضلة أعلى الذراع الصغيرة",
+        "الألية عضلة منطقة الألوية الخلفية",
+        "البطن جداره بجانب سرة الطفل"
       ]
     },
     {
@@ -1651,57 +1651,57 @@ export default {
     {
       en: [
         "Listen, explain with local data and document the refusal",
-        "Argue until the parent agrees",
-        "Vaccinate secretly",
-        "Discharge the family"
+        "Argue with the parent until they agree to vaccination for their child",
+        "Vaccinate the child secretly without parental consent or knowledge",
+        "Discharge the family from clinic without any discussion at all"
       ],
       ar: [
         "استمع، اشرح ببيانات محلية ووثق الرفض",
-        "جادل حتى يوافق الوالد",
-        "حَصّن سرّاً",
-        "صرف العائلة"
+        "جادل حتى يوافق الوالد على التطعيم لطفله الصغير",
+        "حَصّن سرّاً دون موافقة الوالدين على ذلك أو علمهما",
+        "صرف العائلة من العيادة دون أي مناقشة إطلاقاً"
       ]
     },
     {
       en: [
         "Postpone vaccination and assess the illness",
-        "Vaccinate anyway",
-        "Give half the dose",
-        "Give the vaccine orally"
+        "Vaccinate anyway despite fever and lethargy today",
+        "Give half the vaccine dose to reduce reactions",
+        "Give the vaccine orally instead of by injection"
       ],
       ar: [
         "تأجيل التحصين وتقييم المرض",
-        "حَصّن بغض النظر",
-        "أعطِ نصف الجرعة",
-        "أعطِ اللقاح فموياً"
+        "حَصّن بغض النظر عن الحمى والخمول اليوم",
+        "أعطِ نصف الجرعة من اللقاح لتقليل التفاعلات",
+        "أعطِ اللقاح فموياً بدلاً من الحقن العضلي"
       ]
     },
     {
       en: [
         "He cannot receive live vaccines and depends on others being vaccinated",
-        "He is immune to all diseases",
-        "Vaccines do not work in children",
-        "It reduces cost only"
+        "He is naturally immune to all infectious diseases around him in the community",
+        "Vaccines do not work at all in children with any illness or condition",
+        "It reduces the cost of vaccination programmes only for health services"
       ],
       ar: [
         "لا يمكنه تلقي اللقاحات الحية ويعتمد على تحصين الآخرين",
-        "هو منيع ضد كل الأمراض",
-        "اللقاحات لا تعمل عند الأطفال",
-        "يقلل التكلفة فقط"
+        "هو منيع ضد كل الأمراض المعدية من حوله طبيعياً في المجتمع",
+        "اللقاحات لا تعمل عند الأطفال المصابين بأي مرض أو حالة",
+        "يقلل التكلفة فقط لبرامج التطعيم للخدمات الصحية العامة"
       ]
     },
     {
       en: [
         "Not use it and follow the cold chain incident policy",
-        "Use it immediately",
-        "Freeze it and use it",
-        "Use it only for adults"
+        "Use it immediately before it warms up any further in the fridge",
+        "Freeze it solid and then use it for vaccination of children",
+        "Use it only for adults attending the same clinic that day"
       ],
       ar: [
         "لا تستخدمه واتبع سياسة حادثة سلسلة التبريد",
-        "استخدمه فوراً",
-        "جمّده واستخدمه",
-        "استخدمه للكبار فقط"
+        "استخدمه فوراً قبل أن يسخن أكثر من ذلك في الثلاجة",
+        "جمّده واستخدمه بعد ذلك للتطعيم للأطفال الصغار",
+        "استخدمه للكبار فقط المراجعين لنفس العيادة ذلك اليوم"
       ]
     }
   ],
@@ -1737,15 +1737,15 @@ export default {
     {
       en: [
         "Drooling and sitting forward",
-        "Barking cough",
-        "Hoarse cry",
-        "Rash"
+        "Barking cough like a seal at night time",
+        "Hoarse cry with a barking cough present",
+        "Rash spreading over trunk and limbs skin"
       ],
       ar: [
         "سيلان اللعاب والجلوس إلى الأمام",
-        "سعال نباحي",
-        "صوت أجش",
-        "طفح"
+        "سعال نباحي مثل الفقمة أثناء الليل",
+        "صوت أجش مع سعال نباحي موجود",
+        "طفح منتشر على جلد الجذع والأطراف"
       ]
     },
     {
@@ -1779,15 +1779,15 @@ export default {
     {
       en: [
         "Oral rehydration solution",
-        "Fizzy drinks",
-        "Fruit juice only",
-        "Plain water only"
+        "Fizzy drinks with high sugar content given",
+        "Fruit juice only, without any added salts",
+        "Plain water only, without any added salts"
       ],
       ar: [
         "محلول الإماهة الفموي",
-        "المشروبات الغازية",
-        "عصير الفواكه فقط",
-        "الماء العادي فقط"
+        "المشروبات الغازية عالية السكر المعطاة",
+        "عصير الفواكه فقط دون أي أملاح مضافة",
+        "الماء العادي فقط دون أي أملاح مضافة"
       ]
     },
     {
@@ -1821,57 +1821,57 @@ export default {
     {
       en: [
         "A non-blanching rash",
-        "A runny nose",
-        "Mild cough",
-        "One vomit"
+        "A runny nose with clear discharge",
+        "Mild cough without difficulty",
+        "One vomit after a large feed"
       ],
       ar: [
         "طفح لا يزول بالضغط",
-        "سيلان الأنف",
-        "سعال خفيف",
-        "قيء واحد"
+        "سيلان الأنف مع إفرازات أنفية صافية",
+        "سعال خفيف دون علامات صعوبة تنفس",
+        "قيء واحد بعد رضعة حليب كبيرة"
       ]
     },
     {
       en: [
         "Keep calm, give oxygen and dexamethasone and escalate",
-        "Examine the throat with a depressor",
-        "Send home with cough syrup",
-        "Start antibiotics"
+        "Examine the throat with a tongue depressor to see inside the airway",
+        "Send the child home with cough syrup medicine only and no review",
+        "Start antibiotics immediately without assessing the airway first at all"
       ],
       ar: [
         "حافظ على الهدوء، أعطِ الأكسجين والديكساميثازون وصعد الحالة",
-        "افحص الحلق بخافض اللسان",
-        "أرسله للمنزل بشراب الكحة",
-        "ابدأ المضادات الحيوية"
+        "افحص الحلق بخافض اللسان لرؤية الداخل بوضوح كامل ومباشر تماماً",
+        "أرسله للمنزل بشراب الكحة فقط دون تقييم أو مراجعة لاحقة",
+        "ابدأ المضادات الحيوية فوراً دون تقييم المجرى الهوائي أولاً"
       ]
     },
     {
       en: [
         "Avoid throat examination and get urgent airway help",
-        "Use a tongue depressor to look",
-        "Give oral fluids",
-        "Reassure and discharge"
+        "Use a tongue depressor to look inside the throat directly now",
+        "Give oral fluids to drink despite refusal to swallow anything",
+        "Reassure the mother and discharge them home today without review"
       ],
       ar: [
         "تجنب فحص الحلق واطلب مساعدة عاجلة للمجرى الهوائي",
-        "استخدم خافض اللسان للنظر",
-        "أعطِ سوائل فموية",
-        "طمئن واصرف"
+        "استخدم خافض اللسان للنظر داخل الحلق مباشرة الآن بوضوح",
+        "أعطِ سوائل فموية للشرب رغم رفض البلع لأي شيء",
+        "طمئن واصرف الأم والطفل للمنزل اليوم دون مراجعة"
       ]
     },
     {
       en: [
         "Hand hygiene, respiratory etiquette and keeping the child away from unvaccinated contacts",
-        "Sharing towels",
-        "Keeping windows closed",
-        "Continuing school attendance"
+        "Sharing towels between all family members in the household bathroom every single day",
+        "Keeping all windows closed tightly throughout the whole illness at home always day and night",
+        "Continuing school attendance as normal while the child is still infectious to other children"
       ],
       ar: [
         "نظافة اليدين، آداب الجهاز التنفسي وإبعاد الطفل عن المخالطين غير الملقحين",
-        "مشاركة المناشف",
-        "إبقاء النوافذ مغلقة",
-        "متابعة الحضور المدرسي"
+        "مشاركة المناشف بين جميع أفراد العائلة في حمام المنزل كل يوم دون استثناء",
+        "إبقاء النوافذ مغلقة بإحكام طوال فترة المرض في المنزل دائماً ليلاً ونهاراً",
+        "متابعة الحضور المدرسي كالمعتاد بينما الطفل ما زال معدياً للأطفال الآخرين"
       ]
     }
   ],
@@ -1907,15 +1907,15 @@ export default {
     {
       en: [
         "Inhaler with a valved spacer",
-        "Nebuliser only",
-        "Oral syrup",
-        "Injection"
+        "Nebuliser machine only, for every attack",
+        "Oral syrup medicine given by spoon",
+        "Injection given into muscle or vein"
       ],
       ar: [
         "بخاخ مع محدد صمامات",
-        "جهاز رذاذ فقط",
-        "شراب فموي",
-        "حقنة"
+        "جهاز رذاذ فقط لكل نوبة ربو",
+        "شراب فموي يعطى بالملعقة للطفل",
+        "حقنة تعطى في العضل أو الوريد"
       ]
     },
     {
@@ -1935,113 +1935,113 @@ export default {
     {
       en: [
         "Every day even when the child is well",
-        "Only during attacks",
-        "Only in winter",
-        "Once a month"
+        "Only during asthma attacks when wheezing",
+        "Only in winter months when colds occur",
+        "Once a month on a fixed calendar date"
       ],
       ar: [
         "كل يوم حتى عندما يكون الطفل بحالة جيدة",
-        "أثناء النوبات فقط",
-        "في الشتاء فقط",
-        "مرة شهرياً"
+        "أثناء النوبات فقط عند حدوث الصفير وضيق التنفس",
+        "في الشتاء فقط عند حدوث نزلات البرد",
+        "مرة شهرياً في تاريخ ثابت بالتقويم"
       ]
     },
     {
       en: [
         "About five",
-        "One",
-        "Twenty",
-        "None"
+        "About one breath",
+        "About twenty breaths",
+        "No breaths at all"
       ],
       ar: [
         "حوالي خمسة",
-        "واحدة",
-        "عشرون",
-        "لا شيء"
+        "حوالي نفس واحد فقط",
+        "حوالي عشرون نفساً كاملاً",
+        "لا شيء من الأنفاس إطلاقاً"
       ]
     },
     {
       en: [
         "A completely smoke free home and car",
-        "Removing all carpets",
-        "Keeping windows shut",
-        "Avoiding all exercise"
+        "Removing all carpets from every room at home",
+        "Keeping windows shut tightly all day and night",
+        "Avoiding all exercise and physical activity daily"
       ],
       ar: [
         "منزل وسيارة خاليان تماماً من التدخين",
-        "إزالة كل السجاد",
-        "إبقاء النوافذ مغلقة",
-        "تجنب كل التمارين"
+        "إزالة كل السجاد من كل غرف المنزل",
+        "إبقاء النوافذ مغلقة بإحكام طوال اليوم",
+        "تجنب كل التمارين والنشاط البدني يومياً"
       ]
     },
     {
       en: [
         "What to do as symptoms change and when to get help",
-        "Only the diagnosis",
-        "The pharmacy address",
-        "Nothing about treatment"
+        "Only the diagnosis name written at the top of page",
+        "The pharmacy address and opening hours for collection",
+        "Nothing about treatment or what to do in attack"
       ],
       ar: [
         "ما يجب فعله عند تغير الأعراض ومتى تحصل على المساعدة",
-        "التشخيص فقط",
-        "عنوان الصيدلية",
-        "لا شيء عن العلاج"
+        "التشخيص فقط الاسم المكتوب أعلى الصفحة الأولى للخطة العلاجية",
+        "عنوان الصيدلية وساعات عملها لاستلام الدواء",
+        "لا شيء عن العلاج أو ما يجب فعله بالنوبة"
       ]
     },
     {
       en: [
         "How many nights did your child wake with symptoms this week",
-        "What is the child's height",
-        "Has the child had a cold this year",
-        "Does the child like sport"
+        "What is the child height measured at the last clinic visit you attended",
+        "Has the child had a cold at any time during this year so far",
+        "Does the child like sport and playing games with friends at school"
       ],
       ar: [
         "كم عدد المرات التي استيقظ فيها طفلك بأعراض ليلاً هذا الأسبوع",
-        "ما هو طول الطفل",
-        "هل أصيب الطفل بنزلة برد هذا العام",
-        "هل يحب الطفل الرياضة"
+        "ما هو طول الطفل المقاس في آخر زيارة عيادة حضرتموها معاً في المستشفى",
+        "هل أصيب الطفل بنزلة برد هذا العام حتى الآن في أي وقت",
+        "هل يحب الطفل الرياضة ولعب الألعاب مع الأصدقاء"
       ]
     },
     {
       en: [
         "Give oxygen, salbutamol with a spacer, ipratropium and steroids and escalate",
-        "Give oral salbutamol and observe",
-        "Send home",
-        "Give antibiotics"
+        "Give oral salbutamol syrup and observe the child quietly in the waiting area",
+        "Send the child home with advice to return if breathing gets worse overnight",
+        "Give antibiotics immediately without oxygen or bronchodilator treatment first"
       ],
       ar: [
         "أعطِ الأكسجين، سالبوتامول بمباعد، إبراتروبيوم وستيرويدات وصعد الحالة",
-        "أعطِ سالبوتامول فموي وراقب",
-        "أرسل للمنزل",
-        "أعطِ مضادات حيوية"
+        "أعطِ سالبوتامول فموي وراقب الطفل بهدوء في منطقة الانتظار بالمستشفى العام",
+        "أرسل للمنزل مع نصيحة بالعودة إذا ساء التنفس ليلاً أثناء النوم",
+        "أعطِ مضادات حيوية فوراً دون أكسجين أو موسع قصبات أولاً"
       ]
     },
     {
       en: [
         "Control is poor and treatment should be reviewed",
-        "Asthma is well controlled",
-        "The inhaler is faulty",
-        "Nothing important"
+        "Asthma is well controlled and no change is needed at all",
+        "The reliever inhaler is faulty and should be thrown away",
+        "Nothing important, because reliever use does not matter"
       ],
       ar: [
         "التحكم ضعيف ويجب مراجعة العلاج",
-        "الربو مضبوط جيداً",
-        "البخاخ معطل",
-        "لا شيء مهم"
+        "الربو مضبوط جيداً ولا حاجة لأي تغيير إطلاقاً",
+        "البخاخ معطل ويجب التخلص منه فوراً الآن",
+        "لا شيء مهم لأن استخدام المسكن لا يهم"
       ]
     },
     {
       en: [
         "Encourage activity, with pre treatment if advised",
-        "Forbid all sport",
-        "Allow sport only indoors",
-        "Stop the preventer before sport"
+        "Forbid all sport and physical exercise for the child completely",
+        "Allow sport only indoors in a heated sports hall building",
+        "Stop the preventer inhaler before sport to avoid side effects"
       ],
       ar: [
         "شجع النشاط مع علاج مسبق إذا نُصح بذلك",
-        "امنع كل الرياضة",
-        "اسمح بالرياضة داخلياً فقط",
-        "أوقف الواقي قبل الرياضة"
+        "امنع كل الرياضة والتمارين البدنية للطفل تماماً",
+        "اسمح بالرياضة داخلياً فقط في صالة رياضية مدفأة",
+        "أوقف الواقي قبل الرياضة لتجنب الآثار الجانبية"
       ]
     }
   ],
@@ -2049,43 +2049,43 @@ export default {
     {
       en: [
         "Under 5 per cent of body weight",
-        "10 to 15 per cent",
-        "20 per cent",
-        "Over 15 per cent"
+        "10 to 15 per cent of total body weight lost",
+        "About 20 per cent of total body weight lost",
+        "Over 15 per cent of total body weight lost"
       ],
       ar: [
         "أقل من 5 بالمئوية من وزن الجسم",
-        "10 إلى 15 بالمئوية",
-        "20 بالمئوية",
-        "أكثر من 15 بالمئوية"
+        "10 إلى 15 بالمئوية من وزن الجسم الكلي",
+        "20 بالمئوية تقريباً من وزن الجسم الكلي",
+        "أكثر من 15 بالمئوية من وزن الجسم الكلي"
       ]
     },
     {
       en: [
         "Oral rehydration solution",
-        "Intravenous bolus",
-        "Antidiarrhoeal",
-        "Antibiotic"
+        "Intravenous fluid bolus given rapidly by infusion",
+        "Antidiarrhoeal medicine to stop stool losses",
+        "Antibiotic medicine for presumed bowel infection"
       ],
       ar: [
         "محلول الإماهة الفموية",
-        "بلعة وريدية",
-        "مضاد للإسهال",
-        "مضاد حيوي"
+        "بلعة وريدية من السوائل تعطى بسرعة بالتسريب",
+        "مضاد للإسهال لوقف فقدان البراز السائل",
+        "مضاد حيوي لعدوى أمعاء مفترضة عند الطفل"
       ]
     },
     {
       en: [
         "Lethargy with poor perfusion",
-        "Dry mouth only",
-        "Mild thirst",
-        "One loose stool"
+        "Dry mouth only, with normal perfusion and alertness",
+        "Mild thirst with normal urine output maintained",
+        "One loose stool passed during the day today"
       ],
       ar: [
         "خمول مع ضعف التروية",
-        "جفاف الفم فقط",
-        "عطش خفيف",
-        "براز رخو واحد"
+        "جفاف الفم فقط مع تروية ويقظة طبيعية",
+        "عطش خفيف مع إخراج بول طبيعي محفوظ",
+        "براز رخو واحد حدث أثناء اليوم الحالي"
       ]
     },
     {
@@ -2133,15 +2133,15 @@ export default {
     {
       en: [
         "It prolongs diarrhoea and delays recovery",
-        "It cures the infection",
-        "It prevents dehydration",
-        "It reduces fever"
+        "It cures the bowel infection causing the diarrhoea completely",
+        "It prevents dehydration by resting the gut completely",
+        "It reduces fever faster than giving fluids by mouth"
       ],
       ar: [
         "لأنه يطيل أمد الإسهال ويؤخر التعافي",
-        "لأنه يشفي العدوى",
-        "لأنه يمنع الجفاف",
-        "لأنه يخفض الحمى"
+        "لأنه يشفي العدوى المسببة للإسهال بشكل كامل",
+        "لأنه يمنع الجفاف بإراحة الأمعاء بشكل كامل",
+        "لأنه يخفض الحمى أسرع من إعطاء السوائل فموياً"
       ]
     },
     {
@@ -2161,15 +2161,15 @@ export default {
     {
       en: [
         "Rising respiratory rate and new oedema",
-        "Falling heart rate",
-        "Increased urine output",
-        "Dry mouth improving"
+        "Falling heart rate towards normal range for age",
+        "Increased urine output with improving perfusion signs",
+        "Dry mouth improving as rehydration progresses well"
       ],
       ar: [
         "ارتفاع معدل التنفس ووذمة جديدة",
-        "انخفاض معدل ضربات القلب",
-        "زيادة إخراج البول",
-        "تحسن جفاف الفم"
+        "انخفاض معدل ضربات القلب نحو الطبيعي",
+        "زيادة إخراج البول مع تحسن علامات التروية",
+        "تحسن جفاف الفم مع تقدم الإماهة جيداً"
       ]
     },
     {
@@ -2247,15 +2247,15 @@ export default {
     {
       en: [
         "Increases systemic resistance and improves oxygenation",
-        "Worsens cyanosis",
-        "Indicates normal development",
-        "Means heart failure"
+        "Worsens the cyanosis and makes oxygen levels fall further down",
+        "Indicates normal development expected in every healthy older child",
+        "Means heart failure has developed and needs emergency treatment"
       ],
       ar: [
         "يزيد المقاومة الجهازية ويحسن الأكسجة",
-        "يزيد الزرقة سوءاً",
-        "يدل على نمو طبيعي",
-        "يعني فشل القلب"
+        "يزيد الزرقة سوءاً ويجعل مستويات الأكسجين تنخفض أكثر",
+        "يدل على نمو طبيعي متوقع عند كل طفل سليم أكبر",
+        "يعني فشل القلب قد تطور ويحتاج علاجاً طارئاً"
       ]
     },
     {
@@ -2275,43 +2275,43 @@ export default {
     {
       en: [
         "Knee to chest position with oxygen",
-        "Rapid fluid bolus",
-        "Lay flat and observe",
-        "Give antibiotics"
+        "Rapid intravenous fluid bolus given over few minutes",
+        "Lay the child flat and observe without oxygen given",
+        "Give antibiotics immediately for presumed chest infection"
       ],
       ar: [
         "وضعية الركبة للصدر مع الأكسجين",
-        "بلعة سوائل سريعة",
-        "الاستلقاء ومراقبة",
-        "إعطاء مضادات حيوية"
+        "بلعة سوائل سريعة وريدية تعطى خلال دقائق",
+        "الاستلقاء ومراقبة الطفل دون إعطاء أكسجين",
+        "إعطاء مضادات حيوية فوراً لعدوى صدر مفترضة"
       ]
     },
     {
       en: [
         "Pre and post ductal pulse oximetry",
-        "Chest X-ray",
-        "ECG only",
-        "Blood culture"
+        "Chest X-ray image of heart and lungs together",
+        "ECG tracing only, recorded from limb leads",
+        "Blood culture taken from a peripheral vein sample"
       ],
       ar: [
         "قياس التأكسج النبضي قبل وبعد القناة",
-        "صورة الصدر بالأشعة السينية",
-        "تخطيط القلب فقط",
-        "زرع الدم"
+        "صورة الصدر بالأشعة السينية للقلب والرئتين",
+        "تخطيط القلب فقط المسجل من أطراف الجسم",
+        "زرع الدم المأخوذ من عينة وريد محيطي"
       ]
     },
     {
       en: [
         "Keep the ductus arteriosus open",
-        "Close the ductus",
-        "Lower blood pressure",
-        "Treat infection"
+        "Close the ductus arteriosus after birth",
+        "Lower the baby blood pressure readings",
+        "Treat infection in the newborn baby"
       ],
       ar: [
         "إبقاء القناة الشريانية مفتوحة",
-        "إغلاق القناة",
-        "خفض ضغط الدم",
-        "علاج العدوى"
+        "إغلاق القناة الشريانية بعد الولادة",
+        "خفض ضغط الدم عند الطفل الصغير",
+        "علاج العدوى عند المولود الجديد"
       ]
     },
     {
@@ -2345,29 +2345,29 @@ export default {
     {
       en: [
         "Assess for heart failure and support feeding and treatment",
-        "Increase feed volume only",
-        "Reassure and review in 3 months",
-        "Give antibiotics"
+        "Increase feed volume only, without assessing heart failure signs",
+        "Reassure parents and review again in 3 months at clinic",
+        "Give antibiotics immediately for presumed chest infection"
       ],
       ar: [
         "التقييم بحثاً عن فشل القلب ودعم الرضاعة والعلاج",
-        "زيادة كمية الرضاعة فقط",
-        "الطمأنة والمراجعة خلال 3 أشهر",
-        "إعطاء مضادات حيوية"
+        "زيادة كمية الرضاعة فقط دون تقييم علامات فشل القلب",
+        "الطمأنة والمراجعة خلال 3 أشهر في العيادة الخارجية",
+        "إعطاء مضادات حيوية فوراً لعدوى صدر مفترضة"
       ]
     },
     {
       en: [
         "A hypercyanotic spell needing urgent treatment",
-        "A normal variant",
-        "Recovery",
-        "Sepsis only"
+        "A normal variant seen in healthy infants with tetralogy",
+        "Recovery from the heart condition without any treatment",
+        "Sepsis infection only, with no cardiac cause involved"
       ],
       ar: [
         "نوبة فرط زرقة تحتاج علاجاً عاجلاً",
-        "متغير طبيعي",
-        "تعافي",
-        "انتان فقط"
+        "متغير طبيعي يرى عند رضع أصحاء مصابين برباعية",
+        "تعافي من حالة القلب دون أي علاج طبي",
+        "انتان فقط دون أي سبب قلبي مشارك"
       ]
     },
     {
@@ -2403,15 +2403,15 @@ export default {
     {
       en: [
         "Vomiting, abdominal pain and deep breathing",
-        "Mild thirst only",
-        "Weight gain",
-        "Bradycardia"
+        "Mild thirst only, with normal breathing and alertness",
+        "Weight gain steadily over recent weeks and months",
+        "Bradycardia slow pulse with normal blood glucose"
       ],
       ar: [
         "قيء وألم بطني وتفسس عميق",
-        "عطش خفيف فقط",
-        "زيادة الوزن",
-        "بطء القلب"
+        "عطش خفيف فقط مع تنفس ويقظة طبيعية",
+        "زيادة الوزن بثبات خلال الأسابيع الأخيرة",
+        "بطء القلب نبض بطيء مع جلوكوز طبيعي"
       ]
     },
     {
@@ -2431,15 +2431,15 @@ export default {
     {
       en: [
         "15 g of fast acting carbohydrate",
-        "A chocolate bar",
-        "Insulin",
-        "Water only"
+        "A chocolate bar eaten slowly over several minutes",
+        "Insulin injection given immediately by the nurse",
+        "Water only to drink, with no carbohydrate given"
       ],
       ar: [
         "15 غ من الكربوهيدرات سريعة المفعول",
-        "لوح شوكولاتة",
-        "أنسولين",
-        "ماء فقط"
+        "لوح شوكولاتة يؤكل ببطء خلال دقائق عديدة",
+        "أنسولين حقنة تعطى فوراً من الممرضة",
+        "ماء فقط للشرب دون أي كربوهيدرات"
       ]
     },
     {
@@ -2459,29 +2459,29 @@ export default {
     {
       en: [
         "Glucagon and emergency help",
-        "Oral glucose",
-        "Insulin",
-        "Juice by mouth"
+        "Oral glucose gel placed inside the mouth",
+        "Insulin injection given immediately by nurse",
+        "Juice by mouth poured into unconscious child"
       ],
       ar: [
         "الجلوكاجون والمساعدة الطارئة",
-        "جلوكوز فموي",
-        "أنسولين",
-        "عصير عن طريق الفم"
+        "جلوكوز فموي جل يوضع داخل الفم",
+        "أنسولين حقنة تعطى فوراً من الممرضة",
+        "عصير عن طريق الفم يصب للطفل فاقد الوعي"
       ]
     },
     {
       en: [
         "Continued with glucose and ketone checks",
-        "Stopped completely",
-        "Doubled blindly",
-        "Given only if eating"
+        "Stopped completely until vomiting settles down fully",
+        "Doubled blindly without checking glucose or ketones",
+        "Given only if eating normal meals that day"
       ],
       ar: [
         "المتابعة مع فحوصات الجلوكوز والكيتون",
-        "التوقف تماماً",
-        "المضاعفة بشكل أعمى",
-        "الإعطاء فقط عند الأكل"
+        "التوقف تماماً حتى يهدأ القيء بشكل كامل",
+        "المضاعفة بشكل أعمى دون فحص الجلوكوز",
+        "الإعطاء فقط عند الأكل وجبات عادية"
       ]
     },
     {
@@ -2515,43 +2515,43 @@ export default {
     {
       en: [
         "Treat as impending DKA and escalate for fluids and insulin",
-        "Give oral fluids at home",
-        "Stop insulin",
-        "Give a large snack"
+        "Give oral fluids at home and wait until tomorrow morning",
+        "Stop insulin injections completely until vomiting settles down",
+        "Give a large snack of carbohydrate food to the child"
       ],
       ar: [
         "العلاج كحماض كيتوني وشيك والتصعيد للسوائل والأنسولين",
-        "إعطاء سوائل فموية في المنزل",
-        "إيقاف الأنسولين",
-        "إعطاء وجبة خفيفة كبيرة"
+        "إعطاء سوائل فموية في المنزل والانتظار حتى الغد صباحاً",
+        "إيقاف الأنسولين تماماً حتى يهدأ القيء ويتوقف",
+        "إعطاء وجبة خفيفة كبيرة من طعام كربوهيدراتي"
       ]
     },
     {
       en: [
         "Access to fast carbohydrate and glucagon with trained staff",
-        "No physical activity",
-        "Insulin stored in a locked office only",
-        "No meal timing"
+        "No physical activity allowed at school at any time of day",
+        "Insulin stored in a locked office only, far from the classroom",
+        "No meal timing plan needed during the school day"
       ],
       ar: [
         "الوصول إلى الكربوهيدرات السريعة والجلوكاجون مع طاقم مدرب",
-        "عدم وجود نشاط بدني",
-        "تخزين الأنسولين في مكتب مقفل فقط",
-        "عدم توقيت الوجبات"
+        "عدم وجود نشاط بدني مسموح في المدرسة في أي وقت",
+        "تخزين الأنسولين في مكتب مقفل فقط بعيداً عن فصل الدراسة بالمدرسة",
+        "عدم توقيت الوجبات مطلوب أثناء اليوم الدراسي"
       ]
     },
     {
       en: [
         "The dawn phenomenon and review basal insulin",
-        "Stopping all insulin",
-        "Giving more sugar at night",
-        "Ignoring the pattern"
+        "Stopping all insulin doses in the evening before bed",
+        "Giving more sugar at night before going to sleep",
+        "Ignoring the pattern of high morning readings completely"
       ],
       ar: [
         "ظاهرة الفجر ومراجعة الأنسولين القاعدي",
-        "إيقاف كل الأنسولين",
-        "إعطاء المزيد من السكر ليلاً",
-        "تجاهل النمط"
+        "إيقاف كل الأنسولين في المساء قبل النوم",
+        "إعطاء المزيد من السكر ليلاً قبل النوم",
+        "تجاهل النمط لقراءات الصباح المرتفعة تماماً"
       ]
     }
   ],
@@ -2587,15 +2587,15 @@ export default {
     {
       en: [
         "Protect the child from injury and time the seizure",
-        "Put a spoon in the mouth",
-        "Restrain the limbs",
-        "Give oral fluids"
+        "Put a spoon in the mouth to protect the tongue from biting",
+        "Restrain the limbs firmly to stop movements",
+        "Give oral fluids to drink during the seizure"
       ],
       ar: [
         "حماية الطفل من الإصابة وتوقيت التشنج",
-        "وضع ملعقة في الفم",
-        "تقييد الأطراف",
-        "إعطاء سوائل فموية"
+        "وضع ملعقة في الفم لحماية اللسان من العض",
+        "تقييد الأطراف بقوة لإيقاف الحركات",
+        "إعطاء سوائل فموية للشرب أثناء التشنج"
       ]
     },
     {
@@ -2615,29 +2615,29 @@ export default {
     {
       en: [
         "Focal or longer than 15 minutes",
-        "Always generalised",
-        "Shorter than 2 minutes",
-        "Afebrile"
+        "Always generalised involving the whole body every time",
+        "Shorter than 2 minutes in duration every time",
+        "Afebrile, occurring without any fever at all"
       ],
       ar: [
         "بؤري أو أطول من 15 دقيقة",
-        "معمم دائماً",
-        "أقصر من دقيقتين",
-        "غير مصحوب بحمى"
+        "معمم دائماً يشمل الجسم بأكمله كل مرة",
+        "أقصر من دقيقتين في المدة كل مرة",
+        "غير مصحوب بحمى يحدث دون حمى"
       ]
     },
     {
       en: [
         "Relieve discomfort but do not prevent seizures",
-        "Prevent all recurrences",
-        "Must be given round the clock",
-        "Are contraindicated"
+        "Prevent all recurrences of febrile seizures in future",
+        "Must be given round the clock at fixed times",
+        "Are contraindicated in every child with febrile seizures"
       ],
       ar: [
         "تخفف الانزعاج لكنها لا تمنع التشنجات",
-        "تمنع كل النوبات المتكررة",
-        "يجب أن تُعطى على مدار الساعة",
-        "مضادة للاستطباب"
+        "تمنع كل النوبات المتكررة للتشنجات الحرارية",
+        "يجب أن تُعطى على مدار الساعة بأوقات ثابتة",
+        "مضادة للاستطباب عند كل طفل مصاب بتشنجات"
       ]
     },
     {
@@ -2685,43 +2685,43 @@ export default {
     {
       en: [
         "Urgent assessment for possible CNS infection",
-        "Discharge without review",
-        "Home observation only",
-        "Start anticonvulsants"
+        "Discharge home without any medical review or assessment",
+        "Home observation only by parents without hospital review",
+        "Start anticonvulsant medicines immediately for long term"
       ],
       ar: [
         "تقييم عاجل لاحتمال عدوى الجهاز العصبي المركزي",
-        "الخروج دون مراجعة",
-        "مراقبة منزلية فقط",
-        "بدء مضادات الاختلاج"
+        "الخروج دون مراجعة طبية أو تقييم لحالة الطفل الصغير",
+        "مراقبة منزلية فقط من الوالدين دون مراجعة",
+        "بدء مضادات الاختلاج فوراً على المدى الطويل"
       ]
     },
     {
       en: [
         "A simple febrile seizure does not cause brain damage",
-        "It always causes damage",
-        "It causes epilepsy in most children",
-        "It requires lifelong medication"
+        "It always causes permanent brain damage in every child",
+        "It causes epilepsy in most children who have one",
+        "It requires lifelong anticonvulsant medication for child"
       ],
       ar: [
         "التشنج الحراري البسيط لا يسبب تلفاً للدماغ",
-        "يسبب تلفاً دائماً",
-        "يسبب الصرع لدى معظم الأطفال",
-        "يتطلب أدوية مدى الحياة"
+        "يسبب تلفاً دائماً للدماغ عند كل طفل مصاب به",
+        "يسبب الصرع لدى معظم الأطفال المصابين به",
+        "يتطلب أدوية مدى الحياة مضادة للاختلاج"
       ]
     },
     {
       en: [
         "The child remains drowsy and does not return to normal",
-        "The child cries",
-        "The child wants water",
-        "The fever is 38.5"
+        "The child cries loudly and seeks comfort from his parent",
+        "The child wants water to drink after the seizure",
+        "The fever is 38.5 degrees after the seizure ends"
       ],
       ar: [
         "يبقى الطفل نعساً ولا يعود لحالته الطبيعية",
-        "يبكي الطفل",
-        "يريد الطفل ماء",
-        "الحرارة 38.5"
+        "يبكي الطفل بصوت عالٍ ويطلب راحة الوالد",
+        "يريد الطفل ماء للشرب بعد حدوث التشنج",
+        "الحرارة 38.5 درجة بعد انتهاء التشنج الحراري"
       ]
     }
   ],
@@ -2729,15 +2729,15 @@ export default {
     {
       en: [
         "Face, legs, activity, cry and consolability",
-        "Blood pressure and heart rate only",
-        "A blood test",
-        "Pupil size only"
+        "Blood pressure and heart rate only, measured by monitor",
+        "A blood test taken from a vein in the arm",
+        "Pupil size only, checked with a torch light"
       ],
       ar: [
         "الوجه، الساقين، النشاط، البكاء، وقابلية التهدئة",
-        "ضغط الدم ومعدل ضربات القلب فقط",
-        "تحليل دم",
-        "حجم البؤبؤ فقط"
+        "ضغط الدم ومعدل ضربات القلب فقط بالمراقب الإلكتروني",
+        "تحليل دم مأخوذ من وريد في ذراع الطفل",
+        "حجم البؤبؤ فقط المفحوص بضوء مصباح صغير في العين"
       ]
     },
     {
@@ -2785,15 +2785,15 @@ export default {
     {
       en: [
         "He may still be in pain and needs assessment",
-        "He is comfortable",
-        "He is asleep",
-        "Pain is impossible"
+        "He is comfortable and completely pain free after surgery",
+        "He is asleep deeply and should not be disturbed",
+        "Pain is impossible after this type of operation"
       ],
       ar: [
         "قد يكون ما زال يعاني من الألم ويحتاج إلى تقييم",
-        "هو مرتاح",
-        "هو نائم",
-        "الألم مستحيل"
+        "هو مرتاح وخالٍ تماماً من الألم بعد الجراحة الكبرى",
+        "هو نائم بعمق ولا يجب إزعاجه إطلاقاً",
+        "الألم مستحيل بعد هذا النوع من العمليات"
       ]
     },
     {
@@ -2827,15 +2827,15 @@ export default {
     {
       en: [
         "It is a strong secondary source, especially for non-verbal children",
-        "It should be ignored",
-        "It replaces the child's report always",
-        "It is unreliable in all cases"
+        "It should be ignored completely when assessing child pain levels in hospital",
+        "It replaces the child report always, even when child can speak clearly",
+        "It is unreliable in all cases and should never be used by nurses"
       ],
       ar: [
         "إنه مصدر ثانوي قوي، خاصة للأطفال غير القادرين على الكلام",
-        "يجب تجاهله",
-        "يحل محل تقرير الطفل دائماً",
-        "غير موثوق به في جميع الحالات"
+        "يجب تجاهله تماماً عند تقييم مستويات ألم الطفل في المستشفى",
+        "يحل محل تقرير الطفل دائماً حتى عندما يستطيع الكلام بوضوح",
+        "غير موثوق به في جميع الحالات ولا يجب استخدامه أبداً"
       ]
     },
     {
@@ -2855,15 +2855,15 @@ export default {
     {
       en: [
         "An honest simple explanation with play and a choice of comfort position",
-        "Telling him it will not hurt at all",
-        "No explanation",
-        "Restraining without words"
+        "Telling him it will not hurt at all, when it may sting a little during test",
+        "No explanation given to the child before the blood test procedure starts",
+        "Restraining him firmly without any words of explanation or comfort given"
       ],
       ar: [
         "شرح بسيط وصادق مع اللعب واختيار وضعية مريحة",
-        "إخبار الطفل أنه لن يؤلم على الإطلاق",
-        "بدون شرح",
-        "التثبيت بالقوة بدون كلام"
+        "إخبار الطفل أنه لن يؤلم على الإطلاق بينما قد يلسع قليلاً",
+        "بدون شرح مقدم للطفل قبل بدء إجراء فحص الدم إطلاقاً",
+        "التثبيت بالقوة بدون كلام أو شرح أو راحة مقدمة له"
       ]
     },
     {
@@ -2883,15 +2883,15 @@ export default {
     {
       en: [
         "Documented tool, score, intervention and reassessment for every child",
-        "Assessing pain only when the child cries",
-        "Using vital signs alone",
-        "Recording a single score per admission"
+        "Assessing pain only when the child cries loudly on the ward during day",
+        "Using vital signs alone to judge pain in every child on the ward",
+        "Recording a single pain score per hospital admission for each child"
       ],
       ar: [
         "أداة موثقة، الدرجة، التدخل، وإعادة التقييم لكل طفل",
-        "تقييم الألم فقط عندما يبكي الطفل",
-        "استخدام العلامات الحيوية وحدها",
-        "تسجيل درجة واحدة لكل دخول"
+        "تقييم الألم فقط عندما يبكي الطفل بصوت عالٍ في الجناح",
+        "استخدام العلامات الحيوية وحدها للحكم على الألم لكل طفل",
+        "تسجيل درجة واحدة لكل دخول للمستشفى لكل طفل مريض"
       ]
     }
   ],
@@ -2941,29 +2941,29 @@ export default {
     {
       en: [
         "10 to 15 mg/kg every 4 to 6 hours",
-        "50 mg/kg every 2 hours",
-        "1 mg/kg daily",
-        "100 mg/kg once"
+        "50 mg/kg every 2 hours around the clock",
+        "1 mg/kg daily as a single dose only",
+        "100 mg/kg once as a single large dose"
       ],
       ar: [
         "10 إلى 15 ملغ/كغ كل 4 إلى 6 ساعات",
-        "50 ملغ/كغ كل ساعتين",
-        "1 ملغ/كغ يومياً",
-        "100 ملغ/كغ مرة واحدة"
+        "50 ملغ/كغ كل ساعتين على مدار الساعة",
+        "1 ملغ/كغ يومياً كجرعة واحدة فقط",
+        "100 ملغ/كغ مرة واحدة كجرعة كبيرة"
       ]
     },
     {
       en: [
         "Dehydration and renal impairment",
-        "Mild fever",
-        "A healthy toddler",
-        "Post operative pain"
+        "Mild fever in an otherwise well hydrated child",
+        "A healthy toddler with normal kidney function",
+        "Post operative pain after minor day surgery"
       ],
       ar: [
         "الجفاف والقصور الكلوي",
-        "الحمى الخفيفة",
-        "طفل سليم في سن المشي",
-        "الألم بعد الجراحة"
+        "الحمى الخفيفة عند طفل مرطب جيداً",
+        "طفل سليم في سن المشي بوظائف كلى طبيعية",
+        "الألم بعد الجراحة البسيطة اليومية الصغرى"
       ]
     },
     {
@@ -2983,15 +2983,15 @@ export default {
     {
       en: [
         "Sedation score and respiratory rate",
-        "Blood glucose only",
-        "Urine colour only",
-        "Weight"
+        "Blood glucose level only, checked once daily",
+        "Urine colour only, observed in the nappy",
+        "Body weight measured on scales each morning"
       ],
       ar: [
         "درجة التهدئة ومعدل التنفس",
-        "سكر الدم فقط",
-        "لون البول فقط",
-        "الوزن"
+        "سكر الدم فقط المفحوص مرة يومياً",
+        "لون البول فقط الملاحظ في الحفاضة",
+        "الوزن المقاس على الميزان كل صباح"
       ]
     },
     {
@@ -3025,43 +3025,43 @@ export default {
     {
       en: [
         "Stop the opioid, support airway and breathing and give naloxone",
-        "Give another dose",
-        "Document and recheck in an hour",
-        "Give paracetamol"
+        "Give another morphine dose to settle the child further down into sleep",
+        "Document the findings and recheck the child in an hour",
+        "Give paracetamol medicine and leave the child to sleep"
       ],
       ar: [
         "إيقاف الأفيون، دعم مجرى الهواء والتنفس، وإعطاء النالوكسون",
-        "إعطاء جرعة أخرى",
-        "التوثيق وإعادة الفحص خلال ساعة",
-        "إعطاء باراسيتامول"
+        "إعطاء جرعة أخرى من المورفين لتهدئة الطفل أكثر نحو النوم العميق",
+        "التوثيق وإعادة الفحص خلال ساعة للطفل النائم",
+        "إعطاء باراسيتامول وترك الطفل ينام بهدوء دون مراقبة تنفسه"
       ]
     },
     {
       en: [
         "Scheduled paracetamol and ibuprofen with opioid for breakthrough",
-        "Opioid only when the child screams",
-        "No analgesia until pain is severe",
-        "Non-drug measures only"
+        "Opioid medicine only when the child screams in severe pain after surgery",
+        "No analgesia at all until pain becomes severe and unbearable",
+        "Non-drug measures only, with no analgesic medicines given"
       ],
       ar: [
         "باراسيتامول وإيبوبروفين بجدول زمني مع أفيون للألم الاختراقي",
-        "أفيون فقط عندما يصرخ الطفل",
-        "بدون مسكنات حتى يصبح الألم شديداً",
-        "تدابير غير دوائية فقط"
+        "أفيون فقط عندما يصرخ الطفل من ألم شديد بعد العملية الجراحية الكبرى",
+        "بدون مسكنات حتى يصبح الألم شديداً لا يحتمل على الإطلاق",
+        "تدابير غير دوائية فقط دون أي مسكنات معطاة للطفل بعد الجراحة"
       ]
     },
     {
       en: [
         "Gradual weaning to prevent withdrawal",
-        "Abrupt stopping",
-        "Doubling the dose",
-        "No monitoring"
+        "Abrupt stopping of the opioid after prolonged use",
+        "Doubling the dose suddenly without medical review",
+        "No monitoring of sedation or withdrawal symptoms"
       ],
       ar: [
         "الفطام التدريجي لمنع الانسحاب",
-        "الإيقاف المفاجئ",
-        "مضاعفة الجرعة",
-        "بدون مراقبة"
+        "الإيقاف المفاجئ للأفيون بعد استخدام طويل",
+        "مضاعفة الجرعة فجأة دون مراجعة طبية",
+        "بدون مراقبة للتهدئة أو أعراض الانسحاب"
       ]
     }
   ],
@@ -3097,15 +3097,15 @@ export default {
     {
       en: [
         "Reduce physical and psychological distress",
-        "Speed up discharge only",
-        "Reduce cost",
-        "Avoid all procedures"
+        "Speed up discharge only, whatever the child distress",
+        "Reduce the cost of hospital care for services",
+        "Avoid all procedures that the child may need"
       ],
       ar: [
         "تقليل الضيق الجسدي والنفسي",
-        "تسريع الخروج فقط",
-        "تقليل التكلفة",
-        "تجنب جميع الإجراءات"
+        "تسريع الخروج فقط مهما كان ضيق الطفل",
+        "تقليل التكلفة لرعاية المستشفى للخدمات",
+        "تجنب جميع الإجراءات التي قد يحتاجها الطفل"
       ]
     },
     {
@@ -3125,15 +3125,15 @@ export default {
     {
       en: [
         "Choosing which arm for the cannula",
-        "Deciding the drug dose",
-        "Refusing the procedure",
-        "Choosing to go home"
+        "Deciding the drug dose to be given by nurse",
+        "Refusing the procedure completely without discussion",
+        "Choosing to go home before treatment is finished"
       ],
       ar: [
         "اختيار أي ذراع للكانولا",
-        "تحديد جرعة الدواء",
-        "رفض الإجراء",
-        "اختيار العودة للمنزل"
+        "تحديد جرعة الدواء التي ستعطيها الممرضة",
+        "رفض الإجراء تماماً دون أي مناقشة",
+        "اختيار العودة للمنزل قبل انتهاء العلاج"
       ]
     },
     {
@@ -3153,15 +3153,15 @@ export default {
     {
       en: [
         "Explanation in their language and a role",
-        "To be kept away entirely",
-        "No information",
-        "Punishment for regression"
+        "To be kept away entirely from the hospital ward",
+        "No information about their brother or sister illness",
+        "Punishment for regression in behaviour at home"
       ],
       ar: [
         "الشرح بلغتهم ومنحهم دوراً",
-        "إبعادهم تماماً",
-        "بدون معلومات",
-        "العقاب على التراجع السلوكي"
+        "إبعادهم تماماً عن جناح المستشفى دائماً",
+        "بدون معلومات عن مرض أخيهم أو أختهم",
+        "العقاب على التراجع السلوكي في المنزل"
       ]
     },
     {
@@ -3181,57 +3181,57 @@ export default {
     {
       en: [
         "Explain or show the care in their own words",
-        "Sign a form",
-        "Repeat the ward rules",
-        "Pay the bill"
+        "Sign a form confirming they received written leaflets",
+        "Repeat the ward rules back to the nursing staff",
+        "Pay the hospital bill for treatment received here"
       ],
       ar: [
         "شرح أو إظهار الرعاية بكلماتهم الخاصة",
-        "التوقيع على استمارة",
-        "تكرار قواعد القسم",
-        "دفع الفاتورة"
+        "التوقيع على استمارة تؤكد استلام النشرات",
+        "تكرار قواعد القسم على طاقم التمريض",
+        "دفع الفاتورة لعلاج المستشفى المستلم هنا"
       ]
     },
     {
       en: [
         "Ask what would help and involve social work or community services",
-        "Tell them to find a way",
-        "Cancel follow up",
-        "Ignore the concern"
+        "Tell them to find a way to afford the journey themselves somehow or other",
+        "Cancel all follow up appointments for the child from now onwards",
+        "Ignore the concern about travel costs and change the subject"
       ],
       ar: [
         "السؤال عما يمكن أن يساعد وإشراك الخدمة الاجتماعية أو مجتمع الخدمات",
-        "إخباره بأن يجد طريقة",
-        "إلغاء المتابعة",
-        "تجاهل القلق"
+        "إخباره بأن يجد طريقة لتحمل تكاليف الرحلة بنفسه بأي وسيلة ممكنة لديه",
+        "إلغاء المتابعة لجميع مواعيد الطفل من الآن فصاعداً دون بديل",
+        "تجاهل القلق حول تكاليف السفر وتغيير الموضوع لشيء آخر"
       ]
     },
     {
       en: [
         "Keep routines, bring familiar toys and provide play",
-        "Keep the child in bed all day",
-        "Avoid all visitors",
-        "Stop all naps"
+        "Keep the child in bed all day without play or activities",
+        "Avoid all visitors from family during the hospital stay",
+        "Stop all daytime naps so the child sleeps at night"
       ],
       ar: [
         "الحفاظ على الروتين، إحضار الألعاب المألوفة وتوفير اللعب",
-        "إبقاء الطفل في السرير طوال اليوم",
-        "منع جميع الزوار",
-        "إيقاف جميع قيلولات النوم"
+        "إبقاء الطفل في السرير طوال اليوم دون لعب أو أنشطة ترفيهية",
+        "منع جميع الزوار من العائلة أثناء الإقامة في المستشفى",
+        "إيقاف جميع قيلولات النوم لينام الطفل ليلاً"
       ]
     },
     {
       en: [
         "Ask about the need and negotiate a safe plan",
-        "Refuse all requests",
-        "Report the family",
-        "Ignore the family"
+        "Refuse all requests related to cultural practice on ward",
+        "Report the family to authorities for their practice",
+        "Ignore the family wishes and enforce routine strictly"
       ],
       ar: [
         "السؤال عن الحاجة التفاوض على خطة آمنة",
-        "رفض جميع الطلبات",
-        "التبليغ عن الأسرة",
-        "تجاهل الأسرة"
+        "رفض جميع الطلبات المتعلقة بالممارسة الثقافية",
+        "التبليغ عن الأسرة للسلطات بسبب ممارستها",
+        "تجاهل الأسرة ورغباتها وفرض الروتين بصرامة"
       ]
     }
   ],
@@ -3253,15 +3253,15 @@ export default {
     {
       en: [
         "Treated as suspicious and referred",
-        "Ignored as normal",
-        "Attributed to play",
-        "Covered up"
+        "Ignored as a normal finding in a young infant baby",
+        "Attributed to play with toys during the daytime hours",
+        "Covered up with clothing so nobody notices the bruising"
       ],
       ar: [
         "التعامل معها كأمر مشبوه وتحويلها",
-        "تجاهلها كأمر طبيعي",
-        "نسبها إلى اللعب",
-        "إخفاؤها"
+        "تجاهلها كأمر طبيعي عند رضيع صغير السن",
+        "نسبها إلى اللعب بالألعاب أثناء ساعات النهار",
+        "إخفاؤها بالملابس حتى لا يلاحظ أحد الكدمات"
       ]
     },
     {
@@ -3309,99 +3309,99 @@ export default {
     {
       en: [
         "Explain gently that you must tell someone who can help",
-        "Promise secrecy",
-        "Say nothing to anyone",
-        "Ask the child to tell a friend"
+        "Promise complete secrecy and tell nobody about the abuse disclosure",
+        "Say nothing to anyone and pretend the conversation never happened",
+        "Ask the child to tell a friend instead of a trusted adult"
       ],
       ar: [
         "الشرح بلطف أنه يجب عليك إخبار شخص يمكنه المساعدة",
-        "الوعد بالسرية",
-        "عدم قول أي شيء لأحد",
-        "طلب إخبار صديق"
+        "الوعد بالسرية التامة وعدم إخبار أحد عن إفصاح الإيذاء للطفل",
+        "عدم قول أي شيء لأحد والتظاهر بعدم حدوث الحديث",
+        "طلب إخبار صديق بدلاً من شخص بالغ موثوق"
       ]
     },
     {
       en: [
         "Highly suggestive of inflicted injury",
-        "A normal finding",
-        "A birthmark",
-        "A sign of infection"
+        "A normal finding in an active toddler who plays outside",
+        "A birthmark present since birth on the child skin",
+        "A sign of skin infection needing antibiotic treatment"
       ],
       ar: [
         "توحي بشدة بوجود إصابة متعمدة",
-        "نتيجة طبيعية",
-        "وحمة",
-        "علامة عدوى"
+        "نتيجة طبيعية عند طفل دارج نشيط يلعب خارجاً",
+        "وحمة موجودة منذ الولادة على جلد الطفل",
+        "علامة عدوى تحتاج علاجاً بالمضادات الحيوية"
       ]
     },
     {
       en: [
         "Repeated missed appointments and poor growth",
-        "A healed graze",
-        "A single missed injection",
-        "A cold"
+        "A healed graze on the knee from falling outside",
+        "A single missed vaccination injection appointment once",
+        "A common cold with runny nose and mild cough"
       ],
       ar: [
         "المواعيد المتكررة الفائتة وسوء النمو",
-        "سحجة ملتئمة",
-        "حقنة واحدة فائتة",
-        "نزلة برد"
+        "سحجة ملتئمة على الركبة من السقوط خارجاً",
+        "حقنة واحدة فائتة لموعد تطعيم واحد فقط",
+        "نزلة برد مع سيلان أنف وسعال خفيف"
       ]
     },
     {
       en: [
         "Factual, timed and in the child's own words",
-        "Interpretive and diagnostic",
-        "Brief and vague",
-        "Written days later"
+        "Interpretive and diagnostic opinions of the nurse",
+        "Brief and vague notes with no times recorded",
+        "Written days later from memory of the event"
       ],
       ar: [
         "واقعية، مؤرخة، وبكلمات الطفل نفسه",
-        "تفسيرية وتشخيصية",
-        "موجزة وغامضة",
-        "تُكتب بعد أيام"
+        "تفسيرية وتشخيصية آراء الممرضة الشخصية",
+        "موجزة وغامضة ملاحظات دون أوقات مسجلة",
+        "تُكتب بعد أيام من ذاكرة الحدث"
       ]
     },
     {
       en: [
         "Treat the injury and refer to safeguarding immediately",
-        "Send home with analgesia",
-        "Question the parents alone",
-        "Wait for the next appointment"
+        "Send the baby home with analgesia medicine only today",
+        "Question the parents alone to test their differing accounts",
+        "Wait for the next routine appointment to review fracture"
       ],
       ar: [
         "علاج الإصابة والتحويل للحماية فوراً",
-        "الإرسال للمنزل مع المسكنات",
-        "استجواب الوالدين بمفردهما",
-        "انتظار الموعد القادم"
+        "الإرسال للمنزل مع المسكنات فقط اليوم",
+        "استجواب الوالدين بمفردهما لاختبار رواياتهما",
+        "انتظار الموعد القادم الروتيني لمراجعة الكسر"
       ]
     },
     {
       en: [
         "Interviewing the family to test the abuse allegation",
-        "Recording observations",
-        "Referring to the safeguarding lead",
-        "Treating the child's injuries"
+        "Recording factual observations in the child clinical notes",
+        "Referring the concern to the safeguarding lead nurse",
+        "Treating the child injuries and providing pain relief"
       ],
       ar: [
         "مقابلة الأسرة لاختبار ادعاء الإيذاء",
-        "تسجيل الملاحظات",
-        "التحويل لمسؤول الحماية",
-        "علاج إصابات الطفل"
+        "تسجيل الملاحظات الواقعية في ملاحظات الطفل",
+        "التحويل لمسؤول الحماية الممرضة المسؤولة",
+        "علاج إصابات الطفل وتوفير تسكين الألم"
       ]
     },
     {
       en: [
         "Assessed and referred under safeguarding procedures",
-        "Told off for behaviour",
-        "Given antibiotics and discharged",
-        "Ignored"
+        "Told off firmly for the sexualised behaviour shown",
+        "Given antibiotics and discharged home without referral",
+        "Ignored completely because children explore their bodies"
       ],
       ar: [
         "التقييم والتحويل وفق إجراءات الحماية",
-        "توبيخه على السلوك",
-        "إعطاؤه مضادات حيوية وتخريجه",
-        "تجاهله"
+        "توبيخه على السلوك الجنسي الظاهر منه",
+        "إعطاؤه مضادات حيوية وتخريجه دون تحويل",
+        "تجاهله تماماً لأن الأطفال يستكشفون أجسادهم"
       ]
     }
   ],
@@ -3437,29 +3437,29 @@ export default {
     {
       en: [
         "Does not plant the idea and can open honest discussion",
-        "Increases the risk",
-        "Is forbidden",
-        "Should be avoided"
+        "Increases the risk of suicide in adolescents who are asked",
+        "Is forbidden practice for nurses in every clinical setting",
+        "Should be avoided completely to keep the teenager safe"
       ],
       ar: [
         "لا يزرع الفكرة ويمكن أن يفتح نقاشاً صادقاً",
-        "يزيد الخطر",
-        "ممنوع",
-        "يجب تجنبه"
+        "يزيد الخطر للانتحار عند المراهقين المسؤولين",
+        "ممنوع ممارسته للممرضات في كل بيئة سريرية",
+        "يجب تجنبه تماماً للحفاظ على سلامة المراهق"
       ]
     },
     {
       en: [
         "Deliberate harm without intent to die",
-        "Always a suicide attempt",
-        "Attention seeking only",
-        "A normal phase"
+        "Always a suicide attempt with intent to die present",
+        "Attention seeking only, with no distress behind behaviour",
+        "A normal phase of adolescence needing no assessment"
       ],
       ar: [
         "أذى متعمد دون نية الموت",
-        "دائمًا محاولة انتحار",
-        "لفت انتباه فقط",
-        "مرحلة طبيعية"
+        "دائمًا محاولة انتحار مع نية موت موجودة",
+        "لفت انتباه فقط دون ضيق خلف السلوك",
+        "مرحلة طبيعية من المراهقة لا تحتاج تقييماً"
       ]
     },
     {
@@ -3507,15 +3507,15 @@ export default {
     {
       en: [
         "Warning signs, coping steps, contacts and access to means",
-        "Only a phone number",
-        "A promise to be happy",
-        "No family involvement"
+        "Only a phone number written on a card for crisis times at night",
+        "A promise to be happy and never feel distressed again",
+        "No family involvement in supporting the teenager at home"
       ],
       ar: [
         "علامات تحذيرية، خطوات التأقلم، جهات الاتصال وإمكانية الوصول للوسائل",
-        "رقم هاتف فقط",
-        "وعد بأن يكون سعيداً",
-        "لا توجد مشاركة عائلية"
+        "رقم هاتف فقط مكتوب على بطاقة لأوقات الأزمة أثناء الليل دون غيره إطلاقاً",
+        "وعد بأن يكون سعيداً ولا يشعر بالضيق مجدداً في أي وقت لاحق",
+        "لا توجد مشاركة عائلية في دعم المراهق بالمنزل أو المدرسة إطلاقاً"
       ]
     },
     {
@@ -3535,15 +3535,15 @@ export default {
     {
       en: [
         "Explain the limits of confidentiality and involve the mental health team",
-        "Promise secrecy",
-        "Ignore the disclosure",
-        "Tell the whole school"
+        "Promise complete secrecy and tell nobody about the cutting disclosure at all",
+        "Ignore the disclosure completely and change subject to school work topics",
+        "Tell the whole school staff and students about the teenager self harm"
       ],
       ar: [
         "شرح حدود السرية وإشراك فريق الصحة النفسية",
-        "الوعد بالسرية",
-        "تجاهل الإفصاح",
-        "إخبار المدرسة بأكملها"
+        "الوعد بالسرية التامة وعدم إخبار أحد عن إفصاح القطع إطلاقاً",
+        "تجاهل الإفصاح تماماً وتغيير الموضوع لمواضيع العمل المدرسي",
+        "إخبار المدرسة بأكملها طاقماً وطلاباً عن إيذاء المراهق لنفسه"
       ]
     },
     {
@@ -3579,15 +3579,15 @@ export default {
     {
       en: [
         "The reward system matures before the control system",
-        "The brain is fully mature",
-        "Dopamine is absent",
-        "Memory is poor"
+        "The brain is fully mature by early adolescence years",
+        "Dopamine is absent from the adolescent brain reward system",
+        "Memory is poor so consequences are forgotten quickly"
       ],
       ar: [
         "نظام المكافأة ينضج قبل نظام التحكم",
-        "الدماغ ناضج بالكامل",
-        "الدوبامين غائب",
-        "الذاكرة ضعيفة"
+        "الدماغ ناضج بالكامل في سنوات المراهقة المبكرة",
+        "الدوبامين غائب من نظام مكافأة دماغ المراهق",
+        "الذاكرة ضعيفة لذا تُنسى العواقب بسرعة كبيرة"
       ]
     },
     {
@@ -3607,43 +3607,43 @@ export default {
     {
       en: [
         "Not harmless and predicts later smoking",
-        "Completely safe",
-        "Free of nicotine",
-        "Recommended for stress"
+        "Completely safe for adolescent lungs and brain development",
+        "Free of nicotine in every vaping product sold",
+        "Recommended for stress relief in anxious teenagers daily"
       ],
       ar: [
         "ليس غير ضار ويتنبأ بالتدخين لاحقاً",
-        "آمن تماماً",
-        "خالٍ من النيكوتين",
-        "موصى به للتوتر"
+        "آمن تماماً لرئتي المراهق وتطور دماغه",
+        "خالٍ من النيكوتين في كل منتج تدخين إلكتروني",
+        "موصى به للتوتر لتخفيفه عند المراهقين القلقين"
       ]
     },
     {
       en: [
         "Brief intervention with motivational interviewing",
-        "Lecturing and shaming",
-        "Ignoring it",
-        "Immediate discharge"
+        "Lecturing and shaming the teenager about drinking behaviour",
+        "Ignoring it completely and hoping it stops by itself",
+        "Immediate discharge from services without any support offered"
       ],
       ar: [
         "التدخل الموجز مع المقابلة التحفيزية",
-        "المحاضرات والتأنيب",
-        "تجاهله",
-        "الخروج الفوري"
+        "المحاضرات والتأنيب للمراهق حول سلوك الشرب",
+        "تجاهله تماماً والأمل أن يتوقف من تلقاء نفسه",
+        "الخروج الفوري من الخدمات دون أي دعم مقدم"
       ]
     },
     {
       en: [
         "Do not drive after using and never share needles",
-        "Use alone so no one sees",
-        "Mix substances to reduce dose",
-        "Use faster to finish sooner"
+        "Use substances alone so no one sees what you are doing",
+        "Mix substances together to reduce the dose of each one",
+        "Use faster and take more to finish sooner than others"
       ],
       ar: [
         "لا تقد السيارة بعد الاستخدام ولا تشارك الإبر أبداً",
-        "استخدم بمفردك كي لا يراك أحد",
-        "اخلط المواد لتقليل الجرعة",
-        "استخدم بشكل أسرع للانتهاء مبكراً"
+        "استخدم بمفردك كي لا يراك أحد ماذا تفعل في الخفاء وحيداً",
+        "اخلط المواد لتقليل الجرعة من كل واحدة منها",
+        "استخدم بشكل أسرع للانتهاء مبكراً من الآخرين"
       ]
     },
     {
@@ -3663,15 +3663,15 @@ export default {
     {
       en: [
         "Freedom, information and capacity to understand",
-        "Being over 16 only",
-        "Parental permission always",
-        "Silence"
+        "Being over 16 only, with nothing else required at all",
+        "Parental permission always, whatever the young person wishes",
+        "Silence from the person, taken as agreement to activity"
       ],
       ar: [
         "الحرية، المعلومات والقدرة على الفهم",
-        "كونه فوق 16 فقط",
-        "إذن الوالدين دائماً",
-        "الصمت"
+        "كونه فوق 16 فقط دون أي شيء آخر مطلوب",
+        "إذن الوالدين دائماً مهما كانت رغبة الشاب",
+        "الصمت من الشخص مأخوذ كموافقة على النشاط"
       ]
     },
     {
@@ -3705,43 +3705,43 @@ export default {
     {
       en: [
         "Offer confidential advice, testing and contraception within local law",
-        "Inform the parents immediately",
-        "Refuse to discuss it",
-        "Moralise about behaviour"
+        "Inform the parents immediately about the unprotected sex disclosure made",
+        "Refuse to discuss it with the teenager at all in clinic",
+        "Moralise about behaviour and lecture on right and wrong choices"
       ],
       ar: [
         "تقديم مشورة سرية، اختبارات ووسائل منع الحمل ضمن القانون المحلي",
-        "إبلاغ الوالدين فوراً",
-        "رفض مناقشتها",
-        "إعطاء عظات حول السلوك"
+        "إبلاغ الوالدين فوراً عن إفصاح الجنس غير المحمي الذي أخبرك به المراهق",
+        "رفض مناقشتها مع المراهق إطلاقاً في العيادة أو أي مكان آخر",
+        "إعطاء عظات حول السلوك والمحاضرة عن الصواب والخطأ الأخلاقي"
       ]
     },
     {
       en: [
         "Opioid use",
         "Anxiety only",
-        "Asthma",
-        "Diabetes"
+        "Asthma disease",
+        "Diabetes mellitus"
       ],
       ar: [
         "استخدام المواد الأفيونية",
-        "القلق فقط",
-        "الربو",
-        "السكري"
+        "القلق فقط دون أي سبب آخر محتمل",
+        "الربو مرض في الجهاز التنفسي",
+        "السكري مرض استقلابي مزمن"
       ]
     },
     {
       en: [
         "An older boyfriend controlling money and phone plus unexplained gifts",
-        "Trying alcohol once at a party",
-        "Curiosity about vaping",
-        "Occasional cannabis at weekends"
+        "Trying alcohol once at a party with friends of similar age group",
+        "Curiosity about vaping products seen advertised on social media platforms",
+        "Occasional cannabis use at weekends with peers from school friendship group"
       ],
       ar: [
         "صديق أكبر سناً يتحكم بالمال والهاتف بالإضافة إلى هدايا غير مبررة",
-        "تجربة الكحول مرة في حفلة",
-        "الفضول بشأن التدخين الإلكتروني",
-        "القنب العرضي في عطلات نهاية الأسبوع"
+        "تجربة الكحول مرة في حفلة مع أصدقاء من نفس العمر والمدرسة",
+        "الفضول بشأن التدخين الإلكتروني المعلن على منصات التواصل",
+        "القنب العرضي في عطلات نهاية الأسبوع مع أقران المدرسة والأصدقاء المقربين"
       ]
     }
   ],
@@ -3749,15 +3749,15 @@ export default {
     {
       en: [
         "Appearance, work of breathing and circulation",
-        "Weight, height and age",
-        "Blood tests",
-        "Urine output only"
+        "Weight, height and age measured at clinic appointment",
+        "Blood tests taken from vein for laboratory analysis",
+        "Urine output only, measured over twenty four hours"
       ],
       ar: [
         "المظهر، جهد التنفس والدورة الدموية",
-        "الوزن، الطول والعمر",
-        "تحاليل الدم",
-        "إخراج البول فقط"
+        "الوزن، الطول والعمر المقاسة عند موعد العيادة",
+        "تحاليل الدم المأخوذة من الوريد للتحليل المخبري",
+        "إخراج البول فقط المقاس خلال أربع وعشرين ساعة"
       ]
     },
     {
@@ -3819,15 +3819,15 @@ export default {
     {
       en: [
         "Back blows and chest thrusts",
-        "Abdominal thrusts",
-        "A drink of water",
-        "A finger sweep"
+        "Abdominal thrusts given to the infant abdomen",
+        "A drink of water to wash object down",
+        "A finger sweep blindly inside the mouth"
       ],
       ar: [
         "ضربات على الظهر وضغطات على الصدر",
-        "ضغطات على البطن",
-        "شرب الماء",
-        "مسح بالإصبع"
+        "ضغطات على البطن تعطى لبطن الرضيع",
+        "شرب الماء لغسل الجسم الغريب لأسفل",
+        "مسح بالإصبع بشكل أعمى داخل الفم"
       ]
     },
     {
@@ -3889,29 +3889,29 @@ export default {
     {
       en: [
         "Call for help, give oxygen and a fluid bolus",
-        "Give oral fluids",
-        "Wait for blood results",
-        "Arrange a routine review"
+        "Give oral fluids by mouth to the floppy infant",
+        "Wait for blood test results before giving treatment",
+        "Arrange a routine review appointment next week sometime"
       ],
       ar: [
         "طلب المساعدة، إعطاء الأكسجين وجرعة بلعة من السوائل",
-        "إعطاء سوائل فموية",
-        "انتظار نتائج الدم",
-        "ترتيب مراجعة روتينية"
+        "إعطاء سوائل فموية بالفم للرضيع المترهل المبرقش الجلد",
+        "انتظار نتائج الدم قبل إعطاء أي علاج للرضيع المترهل",
+        "ترتيب مراجعة روتينية الأسبوع القادم في وقت ما"
       ]
     },
     {
       en: [
         "Closed loop communication with named roles",
-        "Everyone acting independently",
-        "Silence during resuscitation",
-        "One person doing everything"
+        "Everyone acting independently without communicating with team",
+        "Silence during resuscitation with no verbal updates given",
+        "One person doing everything alone without asking for help"
       ],
       ar: [
         "التواصل المغلق مع أدوار محددة بالأسماء",
-        "تصرف الجميع بشكل مستقل",
-        "الصمت أثناء الإنعاش",
-        "شخص واحد يفعل كل شيء"
+        "تصرف الجميع بشكل مستقل دون تواصل مع الفريق",
+        "الصمت أثناء الإنعاش دون تحديثات لفظية مقدمة",
+        "شخص واحد يفعل كل شيء وحده دون طلب مساعدة"
       ]
     }
   ],
@@ -3961,15 +3961,15 @@ export default {
     {
       en: [
         "Dexamethasone and nebulised adrenaline",
-        "Antibiotics",
-        "Salbutamol alone",
-        "Chest physiotherapy"
+        "Antibiotic medicines for presumed bacterial infection",
+        "Salbutamol inhaler alone without steroid treatment",
+        "Chest physiotherapy with percussion and drainage"
       ],
       ar: [
         "ديكساميثازون والأدرينالين المستنشق بالرذاذ",
-        "المضادات الحيوية",
-        "سالبوتامول بمفرده",
-        "العلاج الطبيعي للصدر"
+        "المضادات الحيوية لعدوى بكتيرية مفترضة في الحلق",
+        "سالبوتامول بمفرده دون علاج بالستيرويدات",
+        "العلاج الطبيعي للصدر مع الطرق والتصريف"
       ]
     },
     {
@@ -3989,15 +3989,15 @@ export default {
     {
       en: [
         "90 to 92 per cent",
-        "98 per cent",
-        "85 per cent",
-        "80 per cent"
+        "Below 98 per cent saturation in air",
+        "Below 85 per cent saturation in air",
+        "Below 80 per cent saturation in air"
       ],
       ar: [
         "90 إلى 92 بالمئة",
-        "98 بالمئة",
-        "85 بالمئة",
-        "80 بالمئة"
+        "أقل من 98 بالمئة تشبع في الهواء",
+        "أقل من 85 بالمئة تشبع في الهواء",
+        "أقل من 80 بالمئة تشبع في الهواء"
       ]
     },
     {
@@ -4031,29 +4031,29 @@ export default {
     {
       en: [
         "Small frequent feeds or a nasogastric tube",
-        "Large feeds once daily",
-        "No fluids",
-        "Only intravenous for all"
+        "Large milk feeds given once daily only",
+        "No fluids at all until breathing improves",
+        "Only intravenous fluids for all babies admitted"
       ],
       ar: [
         "وجبات صغيرة ومتكررة أو أنبوب أنفي معدي",
-        "وجبات كبيرة مرة يومياً",
-        "لا سوائل",
-        "وريدي فقط للجميع"
+        "وجبات كبيرة مرة يومياً فقط للرضيع المصاب بالتهاب القصيبات",
+        "لا سوائل إطلاقاً حتى يتحسن التنفس",
+        "وريدي فقط للجميع من الأطفال المدخلين"
       ]
     },
     {
       en: [
         "Escalate for high flow oxygen and feeding support",
-        "Give salbutamol and observe",
-        "Send home",
-        "Give antibiotics"
+        "Give salbutamol inhaler and observe in waiting area",
+        "Send the baby home with parents to watch breathing",
+        "Give antibiotics immediately without oxygen assessment"
       ],
       ar: [
         "التصعيد لأكسجين عالي التدفق ودعم التغذية",
-        "إعطاء سالبوتامول والمراقبة",
-        "الإرسال للمنزل",
-        "إعطاء المضادات الحيوية"
+        "إعطاء سالبوتامول والمراقبة في منطقة الانتظار",
+        "الإرسال للمنزل مع الوالدين لمراقبة التنفس",
+        "إعطاء المضادات الحيوية فوراً دون تقييم أكسجين"
       ]
     },
     {
@@ -4073,15 +4073,15 @@ export default {
     {
       en: [
         "Drooling and a muffled voice in a child sitting forward",
-        "Barking cough",
-        "Hoarse cry with a runny nose",
-        "Wheeze on expiration"
+        "Barking cough like a seal, worse at night time in bed",
+        "Hoarse cry with a runny nose and mild fever present",
+        "Wheeze heard on expiration with prolonged expiratory phase"
       ],
       ar: [
         "سيلان اللعاب والصوت المكتوم في طفل يجلس مائلًا للأمام",
-        "سعال نباحي",
-        "صوت أجش مع سيلان أنفي",
-        "أزيز عند الزفير"
+        "سعال نباحي مثل الفقمة أسوأ ليلاً في الفراش أثناء النوم",
+        "صوت أجش مع سيلان أنفي وحمى خفيفة موجودة عند الطفل",
+        "أزيز عند الزفير مع مرحلة زفير مطولة وضيق تنفس"
       ]
     }
   ],
@@ -4159,15 +4159,15 @@ export default {
     {
       en: [
         "Never give a bolus and always use a pump",
-        "Give as a fast bolus",
-        "Give undiluted",
-        "Give before urine output"
+        "Give as a fast intravenous bolus push injection",
+        "Give undiluted potassium directly from the ampoule",
+        "Give before urine output is established in child"
       ],
       ar: [
         "لا يُعطى أبداً كجرعة تحميلية ويُستخدم جهاز ضخ دائماً",
-        "يُعطى كجرعة تحميلية سريعة",
-        "يُعطى بدون تمديد",
-        "يُعطى قبل إخراج البول"
+        "يُعطى كجرعة تحميلية سريعة بالحقن الوريدي المباشر السريع",
+        "يُعطى بدون تمديد مباشرة من الأمبولة بالحقن الوريدي",
+        "يُعطى قبل إخراج البول المؤكد عند الطفل المريض"
       ]
     },
     {
@@ -4187,57 +4187,57 @@ export default {
     {
       en: [
         "Headache, confusion and seizures",
-        "Polyuria with thirst",
-        "Peaked T waves",
-        "Doughy skin"
+        "Polyuria with excessive thirst and large urine volumes",
+        "Peaked T waves seen on electrocardiogram tracing",
+        "Doughy skin texture felt on palpation of abdomen"
       ],
       ar: [
         "صداع، ارتباك واختلاجات",
-        "بولي تزايدي مع عطش",
-        "موجات T مرتفعة",
-        "جلد عجيني"
+        "بولي تزايدي مع عطش وكميات بول كبيرة",
+        "موجات T مرتفعة ترى على تخطيط القلب",
+        "جلد عجيني الملمس عند جس البطن"
       ]
     },
     {
       en: [
         "A high pitched cry and doughy skin",
-        "Hypotonia only",
-        "Bradycardia",
-        "Weight loss only"
+        "Hypotonia only, with floppy limbs and poor tone",
+        "Bradycardia slow heart rate below normal range",
+        "Weight loss only, with no other clinical signs"
       ],
       ar: [
         "صكوك عالي النبرة وجلد عجيني",
-        "نقص مقوية فقط",
-        "بطء نبض",
-        "فقدان وزن فقط"
+        "نقص مقوية فقط مع أطراف مترهلة وضعيفة",
+        "بطء نبض القلب دون المعدل الطبيعي",
+        "فقدان وزن فقط دون علامات سريرية أخرى"
       ]
     },
     {
       en: [
         "Start intravenous isotonic fluid and monitor closely",
-        "Continue oral fluid only",
-        "Give hypotonic fluid rapidly",
-        "Withhold fluids"
+        "Continue oral fluid only despite failed oral rehydration attempts",
+        "Give hypotonic fluid rapidly by intravenous infusion line",
+        "Withhold all fluids completely until diarrhoea stops entirely"
       ],
       ar: [
         "البدء بسوائل وريدية متوازنة التوتر والمراقبة عن كثب",
-        "الاستمرار بالسوائل الفموية فقط",
-        "إعطاء سوائل ناقصة التوتر بسرعة",
-        "حجب السوائل"
+        "الاستمرار بالسوائل الفموية فقط رغم فشل محاولات الإماهة الفموية",
+        "إعطاء سوائل ناقصة التوتر بسرعة بالتسريب الوريدي",
+        "حجب السوائل تماماً حتى يتوقف الإسهال كلياً"
       ]
     },
     {
       en: [
         "Suspect fluid overload and escalate",
-        "Increase the rate",
-        "Give a bolus",
-        "Ignore the weight"
+        "Increase the intravenous fluid rate further still",
+        "Give an extra fluid bolus by intravenous infusion",
+        "Ignore the weight gain and fast breathing signs"
       ],
       ar: [
         "الاشتباه بفرط الحمل السائلي والتصعيد",
-        "زيادة المعدل",
-        "إعطاء جرعة تحميلية",
-        "تجاهل الوزن"
+        "زيادة المعدل للسوائل الوريدية أكثر من ذلك",
+        "إعطاء جرعة تحميلية إضافية بالتسريب الوريدي",
+        "تجاهل الوزن المكتسب وعلامات سرعة التنفس"
       ]
     },
     {
@@ -4259,15 +4259,15 @@ export default {
     {
       en: [
         "About 6 months",
-        "2 months",
-        "12 months",
-        "2 years"
+        "About 2 months of age",
+        "About 12 months of age",
+        "About 2 years of age"
       ],
       ar: [
         "نحو 6 أشهر",
-        "شهرين",
-        "12 شهراً",
-        "سنتان"
+        "نحو شهرين من العمر",
+        "نحو 12 شهراً من العمر",
+        "نحو سنتان من العمر"
       ]
     },
     {
@@ -4287,29 +4287,29 @@ export default {
     {
       en: [
         "High in protein and sodium and low in iron",
-        "Too low in protein",
-        "Free of calcium",
-        "Too high in iron"
+        "Too low in protein for growing infant needs",
+        "Free of calcium needed for bone growth",
+        "Too high in iron for infant kidney handling"
       ],
       ar: [
         "عالي البروتينات والصوديوم ومنخفض الحديد",
-        "منخفض البروتينات جداً",
-        "خالٍ من الكالسيوم",
-        "عالي الحديد جداً"
+        "منخفض البروتينات جداً لاحتياجات الرضيع النامي",
+        "خالٍ من الكالسيوم اللازم لنمو العظام",
+        "عالي الحديد جداً لتعامل كلى الرضيع"
       ]
     },
     {
       en: [
         "Shows readiness signs at about 6 months",
-        "Is 3 months old",
-        "Has all teeth",
-        "Refuses milk"
+        "Is 3 months old, whatever readiness signs show",
+        "Has all teeth erupted in upper and lower jaws",
+        "Refuses milk feeds at the breast or bottle"
       ],
       ar: [
         "تظهر علامات الجاهزية عند عمر 6 أشهر تقريباً",
-        "عمره 3 أشهر",
-        "لديه كل الأسنان",
-        "يرفض الحليب"
+        "عمره 3 أشهر مهما كانت علامات الجاهزية",
+        "لديه كل الأسنان بزغت في الفكين العلوي والسفلي",
+        "يرفض الحليب رضعات الثدي أو الزجاجة"
       ]
     },
     {
@@ -4357,71 +4357,71 @@ export default {
     {
       en: [
         "Coughing and cyanosis during feeds",
-        "Sleeping after feeds",
-        "Slow feeding once",
-        "Spitting small amounts"
+        "Sleeping peacefully after feeds in the cot",
+        "Slow feeding once during a tiring day",
+        "Spitting small amounts of milk after feeds"
       ],
       ar: [
         "سعال وزرقة أثناء الرضعات",
-        "نوم بعد الرضعات",
-        "بطء الرضاعة مرة واحدة",
-        "بصق كميات صغيرة"
+        "نوم بعد الرضعات بهدوء في السرير",
+        "بطء الرضاعة مرة واحدة أثناء يوم متعب",
+        "بصق كميات صغيرة من الحليب بعد الرضعات"
       ]
     },
     {
       en: [
         "Brushing twice daily with fluoride toothpaste",
-        "Bottle at bedtime",
-        "Juice in a bottle",
-        "No dental review"
+        "Bottle of milk given at bedtime in the cot overnight",
+        "Juice in a bottle given throughout the day",
+        "No dental review appointments attended at all"
       ],
       ar: [
         "تنظيف الأسنان مرتين يومياً بمعجون فلورايد",
-        "رضاعة عند النوم",
-        "عصير في زجاجة",
-        "لا توجد مراجعة أسنان"
+        "رضاعة عند النوم في سرير الطفل طوال الليل",
+        "عصير في زجاجة يعطى طوال اليوم للطفل الصغير",
+        "لا توجد مراجعة أسنان مواعيد محضورة"
       ]
     },
     {
       en: [
         "Assess feeding and swallowing and refer",
-        "Advise more milk",
-        "Change formula brand",
-        "Reassure only"
+        "Advise giving more milk at each feed time daily",
+        "Change formula brand to another manufacturer product",
+        "Reassure only and review at next routine visit"
       ],
       ar: [
         "تقييم التغذية والبلع والتحويل",
-        "نصح بمزيد من الحليب",
-        "تغيير ماركة الحليب الاصطناعي",
-        "طمأنة فقط"
+        "نصح بمزيد من الحليب في كل رضعة يومياً",
+        "تغيير ماركة الحليب الاصطناعي لمنتج آخر",
+        "طمأنة فقط والمراجعة في الزيارة الروتينية"
       ]
     },
     {
       en: [
         "Supplement according to national guidance from soon after birth",
-        "No supplement is needed",
-        "Only after 2 years",
-        "Give sunlight only"
+        "No supplement is needed for breast fed infants at all in first year",
+        "Only after 2 years of age should vitamin supplement start for baby",
+        "Give sunlight exposure only, with no vitamin supplement given at all"
       ],
       ar: [
         "مكمل حسب الإرشادات الوطنية منذ وقت قريباً من الولادة",
-        "لا حاجة لمكمل",
-        "فقط بعد سنتين",
-        "التعرض للشمس فقط"
+        "لا حاجة لمكمل للرضع الذين يرضعون طبيعياً في السنة الأولى",
+        "فقط بعد سنتين من العمر يبدأ مكمل الفيتامين للطفل",
+        "التعرض للشمس فقط دون مكمل فيتامين د معطى إطلاقاً"
       ]
     },
     {
       en: [
         "Family level changes in drinks, activity, screens and sleep",
-        "A strict diet for the child alone",
-        "Weight loss pills",
-        "Skipping breakfast"
+        "A strict calorie diet imposed on the child alone at home every day",
+        "Weight loss pills prescribed for the child to take daily at home",
+        "Skipping breakfast every day to reduce total calorie intake overall"
       ],
       ar: [
         "تغييرات على مستوى الأسرة في المشروبات والنشاط والشاشات والنوم",
-        "نظام غذائي صارم للطفل وحده",
-        "حبوب إنقاص الوزن",
-        "تخطي وجبة الإفطار"
+        "نظام غذائي صارم للطفل وحده في المنزل كل يوم دون مشاركة العائلة",
+        "حبوب إنقاص الوزن الموصوفة للطفل يومياً في المنزل",
+        "تخطي وجبة الإفطار كل يوم لتقليل السعرات الكلية"
       ]
     }
   ],
@@ -4429,15 +4429,15 @@ export default {
     {
       en: [
         "Serial measurements plotted on a growth chart",
-        "One weight measurement",
-        "The parent's impression only",
-        "A blood test"
+        "One weight measurement taken at a single clinic visit",
+        "The parent impression only, without any measurements taken",
+        "A blood test result taken from a vein sample"
       ],
       ar: [
         "قياسات متسلسلة مرسومة على مخطط نمو",
-        "قياس وزن واحد",
-        "انطباع الوالدين فقط",
-        "فحص دم"
+        "قياس وزن واحد مأخوذ في زيارة عيادة",
+        "انطباع الوالدين فقط دون أي قياسات مأخوذة",
+        "فحص دم نتيجة مأخوذة من عينة وريدية"
       ]
     },
     {
@@ -4457,29 +4457,29 @@ export default {
     {
       en: [
         "The lowest centile line",
-        "The 50th",
-        "The 91st",
-        "The 98th"
+        "The 50th centile line on the growth chart",
+        "The 91st centile line on the growth chart",
+        "The 98th centile line on the growth chart"
       ],
       ar: [
         "خط المئوية الأدنى",
-        "الخمسون",
-        "الحادي والتسعون",
-        "الثامن والتسعون"
+        "الخمسون خط المئوية على مخطط النمو",
+        "الحادي والتسعون خط المئوية على المخطط",
+        "الثامن والتسعون خط المئوية على المخطط"
       ]
     },
     {
       en: [
         "How the formula is prepared and what is eaten in 24 hours",
-        "Whether the child likes the colour of the cup",
-        "The mother's height",
-        "The child's shoe size"
+        "Whether the child likes the colour of the cup used for drinking milk",
+        "The mother height measured accurately in centimetres at clinic visit",
+        "The child shoe size measured at the last shoe shop visit recently"
       ],
       ar: [
         "كيفية تحضير الحليب الاصطناعي وما يتم تناوله في 24 ساعة",
-        "ما إذا كان الطفل يحب لون الكوب",
-        "طول الأم",
-        "مقاس حذاء الطفل"
+        "ما إذا كان الطفل يحب لون الكوب المستخدم لشرب الحليب يومياً",
+        "طول الأم المقاس بدقة بالسنتيمترات في زيارة العيادة",
+        "مقاس حذاء الطفل المقاس عند آخر زيارة متجر أحذية"
       ]
     },
     {
@@ -4499,15 +4499,15 @@ export default {
     {
       en: [
         "Increase energy density with dietitian support",
-        "Start growth hormone",
-        "Restrict fat",
-        "Admit for a full investigation"
+        "Start growth hormone injections immediately without dietitian review",
+        "Restrict fat in the diet to reduce calorie intake further",
+        "Admit for a full investigation before any feeding changes"
       ],
       ar: [
         "زيادة كثافة الطاقة بدعم من اخصائي تغذية",
-        "البدء بهرمون النمو",
-        "تقييد الدهون",
-        "الإدخال لاستقصاء شامل"
+        "البدء بهرمون النمو حقناً فوراً دون مراجعة تغذية",
+        "تقييد الدهون في النظام لتقليل السعرات أكثر",
+        "الإدخال لاستقصاء شامل قبل أي تغييرات تغذية"
       ]
     },
     {
@@ -4555,29 +4555,29 @@ export default {
     {
       en: [
         "Recent inadequate intake rather than long standing disease",
-        "Constitutional short stature",
-        "A genetic syndrome",
-        "Normal growth"
+        "Constitutional short stature inherited from both parents heights together",
+        "A genetic syndrome affecting growth and development together severely",
+        "Normal growth pattern expected for a healthy infant baby boy"
       ],
       ar: [
         "مدخول غير كافي مؤرخ حديثاً بدلاً من مرض طويل الأمد",
-        "قامة قصيرة دستورية",
-        "متلازمة جينية",
-        "نمو طبيعي"
+        "قامة قصيرة دستورية موروثة من طول الوالدين معاً في العائلة",
+        "متلازمة جينية تؤثر على النمو والتطور معاً بشدة",
+        "نمو طبيعي نمط متوقع لرضيع سليم تماماً ذكر"
       ]
     },
     {
       en: [
         "Provide practical support and involve social services",
-        "Tell them to add water",
-        "Report them to the police",
-        "Stop the feeds"
+        "Tell them to add extra water to make formula last longer",
+        "Report them to the police for diluting baby formula milk",
+        "Stop the feeds completely until they can afford formula"
       ],
       ar: [
         "تقديم دعم عملي وإشراك الخدمات الاجتماعية",
-        "إخبارهم بإضافة الماء",
-        "الإبلاغ عنهم للشرطة",
-        "إيقاف الرضعات"
+        "إخبارهم بإضافة الماء لجعل الحليب يدوم أطول",
+        "الإبلاغ عنهم للشرطة لتخفيف حليب الرضيع",
+        "إيقاف الرضعات تماماً حتى يستطيعوا شراء الحليب"
       ]
     },
     {
@@ -4599,29 +4599,29 @@ export default {
     {
       en: [
         "Interrupted play, school and friendships",
-        "Faster growth",
-        "Early puberty only",
-        "No risk"
+        "Faster growth than healthy children of same age group",
+        "Early puberty only, with no other developmental effects",
+        "No risk at all to development, school or friendships"
       ],
       ar: [
         "اللعب والمدرسة والصداقات المتقطعة",
-        "نمو أسرع",
-        "بلوغ مبكر فقط",
-        "لا يوجد خطر"
+        "نمو أسرع من الأطفال الأصحاء بنفس العمر",
+        "بلوغ مبكر فقط دون آثار تطورية أخرى",
+        "لا يوجد خطر إطلاقاً على النمو أو المدرسة"
       ]
     },
     {
       en: [
         "A family behaviour shaped by barriers",
-        "A test of willpower",
-        "A sign of intelligence",
-        "Fixed and unchangeable"
+        "A test of willpower in the child and parents together",
+        "A sign of intelligence level in the child and family",
+        "Fixed and unchangeable whatever support is offered family"
       ],
       ar: [
         "سلوك عائلي تشكله الحواجز",
-        "اختبار للإرادة",
-        "علامة ذكاء",
-        "ثابت وغير قابل للتغيير"
+        "اختبار للإرادة عند الطفل والوالدين معاً",
+        "علامة ذكاء مستوى عند الطفل والعائلة",
+        "ثابت وغير قابل للتغيير مهما قدم دعم"
       ]
     },
     {
@@ -4641,127 +4641,127 @@ export default {
     {
       en: [
         "Reduced attention and anxiety or guilt",
-        "No effect",
-        "Better health",
-        "More attention"
+        "No effect at all on siblings emotional wellbeing at home",
+        "Better health than siblings of healthy children generally",
+        "More attention from parents than the ill child receives"
       ],
       ar: [
         "انتباه أقل وقلق أو شعور بالذنب",
-        "لا تأثير",
-        "صحة أفضل",
-        "انتباه أكثر"
+        "لا تأثير إطلاقاً على رفاه الإخوة العاطفي",
+        "صحة أفضل من إخوة الأطفال الأصحاء عموماً",
+        "انتباه أكثر من الوالدين مما يتلقاه الطفل"
       ]
     },
     {
       en: [
         "Keep school work, play and routines",
-        "Cancel all play",
-        "Stop school work",
-        "Isolate the child"
+        "Cancel all play activities during hospital admission stay",
+        "Stop school work completely until discharge home again",
+        "Isolate the child away from other children on ward"
       ],
       ar: [
         "الحفاظ على العمل المدرسي واللعب والروتين",
-        "إلغاء كل اللعب",
-        "إيقاف العمل المدرسي",
-        "عزل الطفل"
+        "إلغاء كل اللعب أثناء إقامة المستشفى",
+        "إيقاف العمل المدرسي تماماً حتى الخروج للمنزل",
+        "عزل الطفل بعيداً عن الأطفال الآخرين بالجناح"
       ]
     },
     {
       en: [
         "In early adolescence with stepwise self management",
-        "At age 18 suddenly",
-        "In infancy",
-        "Only if requested"
+        "At age 18 suddenly, with no preparation beforehand given to teenager",
+        "In infancy, before the child can understand anything about condition",
+        "Only if requested by parents at the last clinic visit appointment"
       ],
       ar: [
         "في المراهقة المبكرة مع الإدارة الذاتية التدريجية",
-        "في سن 18 فجأة",
-        "في الرضاعة",
-        "فقط إذا طُلب"
+        "في سن 18 فجأة دون تحضير مسبق مقدم للمراهق أو عائلته",
+        "في الرضاعة قبل أن يفهم الطفل أي شيء عن حالته",
+        "فقط إذا طُلب من الوالدين بآخر زيارة عيادة"
       ]
     },
     {
       en: [
         "It can run alongside curative treatment",
-        "It means stopping all treatment",
-        "It is only for the last days",
-        "It excludes symptom control"
+        "It means stopping all treatment for disease",
+        "It is only for the last days of life before death occurs",
+        "It excludes symptom control measures for pain and distress relief"
       ],
       ar: [
         "يمكن أن يعمل جنباً إلى جنب مع العلاج الشافي",
-        "يعني إيقاف كل العلاج",
-        "هو للأيام الأخيرة فقط",
-        "يستبعد السيطرة على الأعراض"
+        "يعني إيقاف كل العلاج للمرض الأساسي تماماً وكلياً",
+        "هو للأيام الأخيرة فقط من الحياة قبل حدوث الموت",
+        "يستبعد السيطرة على الأعراض للألم وتخفيف الضيق"
       ]
     },
     {
       en: [
         "A named key worker coordinating the team",
-        "The pharmacist only",
-        "The radiographer",
-        "The porter"
+        "The pharmacist only, dispensing medicines for the child",
+        "The radiographer taking imaging pictures of the child",
+        "The porter transporting patients around hospital corridors"
       ],
       ar: [
         "أخصائي رئيسي مسمى ينسق الفريق",
-        "الصيدلاني فقط",
-        "أخصائي الأشعة",
-        "حمال المستشفى"
+        "الصيدلاني فقط المصرف أدوية الطفل المريض",
+        "أخصائي الأشعة الملتقط صور تصوير الطفل",
+        "حمال المستشفى الناقل مرضى حول الممرات"
       ]
     },
     {
       en: [
         "Link doses to daily routines and use reminders",
-        "Take them all at bedtime",
-        "Stop when the child feels well",
-        "Double the dose if missed"
+        "Take them all together at bedtime every single night without fail",
+        "Stop medicines when the child feels well and healthy again",
+        "Double the dose if a dose is missed by accident once"
       ],
       ar: [
         "ربط الجرعات بالروتين اليومي واستخدام التذكيرات",
-        "تناولها كلها عند النوم",
-        "التوقف عندما يشعر الطفل بتحسن",
-        "مضاعفة الجرعة إذا فُتِت"
+        "تناولها كلها عند النوم كل ليلة واحدة دون فشل أو نسيان",
+        "التوقف عندما يشعر الطفل بتحسن وصحة جيدة مجدداً",
+        "مضاعفة الجرعة إذا فُتِت جرعة بالخطأ مرة واحدة"
       ]
     },
     {
       en: [
         "Explore the reasons and negotiate a workable plan",
-        "Threaten admission",
-        "Tell the parents only",
-        "Ignore it"
+        "Threaten hospital admission if medication is skipped again by teenager",
+        "Tell the parents only, without talking to teenager first about it",
+        "Ignore it completely and hope adherence improves by itself soon"
       ],
       ar: [
         "استكشاف الأسباب والتفاوض على خطة قابلة للتطبيق",
-        "التهديد بالإدخال",
-        "إخبار الوالدين فقط",
-        "تجاهله"
+        "التهديد بالإدخال إذا تخطى الدواء مجدداً من المراهق",
+        "إخبار الوالدين فقط دون التحدث للمراهق أولاً عنه",
+        "تجاهله تماماً والأمل أن يتحسن الالتزام وحده قريباً"
       ]
     },
     {
       en: [
         "Treat her exhaustion as part of the plan and arrange respite",
-        "Tell her to be stronger",
-        "Focus only on the child",
-        "Discharge them quickly"
+        "Tell her to be stronger and cope without any help or respite care",
+        "Focus only on the child needs and ignore mother exhaustion completely",
+        "Discharge them quickly home without arranging any support services"
       ],
       ar: [
         "معالجة إرهاقها كجزء من الخطة وترتيب استراحة",
-        "إخبارها بأن تكون أقوى",
-        "التركيز على الطفل فقط",
-        "تخريجهم بسرعة"
+        "إخبارها بأن تكون أقوى وتتأقلم دون أي مساعدة أو استراحة",
+        "التركيز على الطفل فقط وتجاهل إرهاق الأم بشكل كامل",
+        "تخريجهم بسرعة للمنزل دون ترتيب أي خدمات دعم"
       ]
     },
     {
       en: [
         "Conflicting advice from different teams",
-        "A named key worker",
-        "A written care plan",
-        "Shared records"
+        "A named key worker coordinating care across different teams",
+        "A written care plan shared with family and all teams",
+        "Shared records accessible to every professional involved here"
       ],
       ar: [
         "نصائح متضاربة من فرق مختلفة",
-        "أخصائي رئيسي مسمى",
-        "خطة رعاية مكتوبة",
-        "سجلات مشتركة"
+        "أخصائي رئيسي مسمى ينسق الرعاية عبر فرق مختلفة",
+        "خطة رعاية مكتوبة مشتركة مع العائلة والفرق",
+        "سجلات مشتركة متاحة لكل مهني مشارك هنا"
       ]
     }
   ],
@@ -4783,15 +4783,15 @@ export default {
     {
       en: [
         "Bulky greasy stools with poor weight gain",
-        "Constipation with hard stools",
-        "Bloody diarrhoea",
-        "Clear watery stool"
+        "Constipation with hard infrequent stools passed with straining",
+        "Bloody diarrhoea with mucus and abdominal pain present",
+        "Clear watery stool with no fat globules visible"
       ],
       ar: [
         "براز غزير دهني مع ضعف في زيادة الوزن",
-        "إمساك مع براز صلب",
-        "إسهال مدمى",
-        "براز مائي صافٍ"
+        "إمساك مع براز صلب قليل التكرار مع حزق",
+        "إسهال مدمى مع مخاط وألم بطني موجود",
+        "براز مائي صافٍ دون كريات دهن ظاهرة"
       ]
     },
     {
@@ -4826,14 +4826,14 @@ export default {
       en: [
         "Thinning DNA in sputum",
         "Dilating the bronchi",
-        "Killing bacteria",
+        "Killing bacteria in sputum",
         "Reducing inflammation"
       ],
       ar: [
         "بتقليل لزوجة الحمض النووي (DNA) في البلغم",
-        "بتوسيع القصبات",
-        "قتل البكتيريا",
-        "تقليل الالتهاب"
+        "بتوسيع القصبات الهوائية في رئتي الطفل المصاب بالتليف الكيسي",
+        "قتل البكتيريا الموجودة في إفرازات الجهاز التنفسي للطفل",
+        "تقليل الالتهاب في جدران الشعب الهوائية عند الطفل"
       ]
     },
     {
@@ -4895,43 +4895,43 @@ export default {
     {
       en: [
         "Escalate for an exacerbation review and antibiotics",
-        "Reassure and review in a month",
-        "Stop enzymes",
-        "Reduce fluids"
+        "Reassure parents and review again in a month at routine clinic",
+        "Stop pancreatic enzyme capsules until cough settles down",
+        "Reduce fluid intake to dry up sputum production daily"
       ],
       ar: [
         "التصعيد لمراجعة التفاقم ووصف المضادات الحيوية",
-        "الطمأنة والمراجعة خلال شهر",
-        "إيقاف الأنزيمات",
-        "تقليل السوائل"
+        "الطمأنة والمراجعة خلال شهر في العيادة الروتينية",
+        "إيقاف الأنزيمات كبسولات البنكرياس حتى يهدأ السعال",
+        "تقليل السوائل لتجفيف إنتاج البلغم اليومي"
       ]
     },
     {
       en: [
         "Explain that enzymes must be swallowed whole with a cold drink",
-        "Praise the technique",
-        "Recommend hot milk instead",
-        "Double the dose"
+        "Praise the technique of crushing enzymes into apple puree food for baby",
+        "Recommend mixing enzymes with hot milk instead of apple puree",
+        "Double the enzyme dose because crushing reduces its effect"
       ],
       ar: [
         "شرح أن الأنزيمات يجب أن تُبتلع كاملة مع مشروب بارد",
-        "الإشادة بالتقنية",
-        "التوصية بالحليب الساخن بدلاً من ذلك",
-        "مضاعفة الجرعة"
+        "الإشادة بالتقنية لسحق الأنزيمات في هريس التفاح للطفل",
+        "التوصية بالحليب الساخن بدلاً من ذلك لخلط الأنزيمات",
+        "مضاعفة الجرعة لأن السحق يقلل تأثير الأنزيم"
       ]
     },
     {
       en: [
         "Falling adherence as independence grows",
-        "Complete resolution",
-        "No psychosocial impact",
-        "Early menopause only"
+        "Complete resolution of cystic fibrosis during adolescence years",
+        "No psychosocial impact on teenager or family life at all",
+        "Early menopause only, with no other adolescent issues arising"
       ],
       ar: [
         "تراجع الالتزام مع تنامي استقلالية المراهق",
-        "الشفاء التام",
-        "عدم وجود تأثير نفسي اجتماعي",
-        "انقطاع الطمث المبكر فقط"
+        "الشفاء التام من التليف الكيسي أثناء المراهقة",
+        "عدم وجود تأثير نفسي اجتماعي على المراهق",
+        "انقطاع الطمث المبكر فقط دون قضايا مراهقة أخرى"
       ]
     }
   ],
@@ -4939,15 +4939,15 @@ export default {
     {
       en: [
         "Acute lymphoblastic leukaemia",
-        "Lung cancer",
-        "Colorectal cancer",
-        "Melanoma"
+        "Lung cancer arising in bronchial tissue of children",
+        "Colorectal cancer of colon and rectum in childhood",
+        "Melanoma skin cancer from pigmented moles changing"
       ],
       ar: [
         "سرطان الدم الليمفاوي الحاد",
-        "سرطان الرئة",
-        "سرطان القولون والمستقيم",
-        "الورم الميلانيني"
+        "سرطان الرئة الناشئ في نسيج القصبات",
+        "سرطان القولون والمستقيم في مرحلة الطفولة",
+        "الورم الميلانيني سرطان جلد من شامات مصطبغة"
       ]
     },
     {
@@ -4967,29 +4967,29 @@ export default {
     {
       en: [
         "Morning vomiting and headache that wakes the child",
-        "A runny nose",
-        "A single vomit",
-        "Mild fatigue"
+        "A runny nose with clear discharge and sneezing during daytime hours",
+        "A single vomit after eating a large meal at a party celebration",
+        "Mild fatigue after a busy day at school with sports activities"
       ],
       ar: [
         "قيء صباحي وصداع يوقظ الطفل",
-        "سيلان الأنف",
-        "نوبة قيء واحدة",
-        "إرهاق خفيف"
+        "سيلان الأنف مع إفرازات صافية وعطس أثناء النهار",
+        "نوبة قيء واحدة بعد تناول وجبة كبيرة في حفلة",
+        "إرهاق خفيف بعد يوم مزدحم في المدرسة مع رياضة"
       ]
     },
     {
       en: [
         "Anaemia, infection and bleeding",
-        "Hair growth",
-        "Weight gain only",
-        "Hypertension"
+        "Hair growth becoming thicker",
+        "Weight gain only, with no blood count changes occurring",
+        "Hypertension raised blood pressure"
       ],
       ar: [
         "فقر الدم، والعدوى، والنزيف",
-        "نمو الشعر",
-        "زيادة الوزن فقط",
-        "ارتفاع ضغط الدم"
+        "نمو الشعر يصبح أكثر كثافة أثناء العلاج الكيميائي",
+        "زيادة الوزن فقط دون تغيرات في تعداد الدم",
+        "ارتفاع ضغط الدم قراءات مرتفعة باستمرار عالياً"
       ]
     },
     {
@@ -5009,15 +5009,15 @@ export default {
     {
       en: [
         "An emergency needing immediate action",
-        "A routine event",
-        "Harmless",
-        "Only a cosmetic issue"
+        "A routine event needing no action or documentation at all",
+        "Harmless leakage with no tissue damage risk to the child",
+        "Only a cosmetic issue affecting appearance of the skin"
       ],
       ar: [
         "حالة طارئة تتطلب تدخلاً فورياً",
-        "حدث روتيني",
-        "غير ضار",
-        "مجرد مشكلة تجميلية"
+        "حدث روتيني لا يحتاج إجراء أو توثيق إطلاقاً",
+        "غير ضار تسرب دون خطر تلف أنسجة الطفل",
+        "مجرد مشكلة تجميلية تؤثر على مظهر الجلد"
       ]
     },
     {
@@ -5051,57 +5051,57 @@ export default {
     {
       en: [
         "Treatment may affect fertility and options exist",
-        "It is irrelevant in children",
-        "It is legally required only at 18",
-        "It reduces costs"
+        "It is irrelevant in children receiving cancer treatment at any age",
+        "It is legally required only at 18 years of age by law",
+        "It reduces costs of treatment for hospital services overall"
       ],
       ar: [
         "قد يؤثر العلاج على الخصوبة وتوجد خيارات متاحة",
-        "إنه غير ذي صلة بالأطفال",
-        "مطلوب قانونياً فقط في عمر 18",
-        "إنه يقلل التكاليف"
+        "إنه غير ذي صلة بالأطفال الذين يتلقون علاج سرطان",
+        "مطلوب قانونياً فقط في عمر 18 سنة بالقانون",
+        "إنه يقلل التكاليف لعلاج خدمات المستشفى عموماً"
       ]
     },
     {
       en: [
         "Take cultures and give intravenous antibiotics within an hour",
-        "Give paracetamol and observe",
-        "Wait for the next ward round",
-        "Send home"
+        "Give paracetamol for fever and observe the child on ward overnight",
+        "Wait for the next ward round tomorrow morning to review child",
+        "Send the child home with parents to watch temperature there"
       ],
       ar: [
         "أخذ المزارع وإعطاء المضادات الحيوية الوريدية خلال ساعة",
-        "إعطاء الباراسيتامول والمراقبة",
-        "انتظار جولة العنابر القادمة",
-        "الإرسال إلى المنزل"
+        "إعطاء الباراسيتامول والمراقبة للطفل في الجناح ليلاً دون مضادات",
+        "انتظار جولة العنابر القادمة غداً صباحاً لمراجعة الطفل",
+        "الإرسال إلى المنزل مع الوالدين لمراقبة الحرارة"
       ]
     },
     {
       en: [
         "Oral care, topical analgesia, systemic analgesia and nutrition support",
-        "Stop all oral intake indefinitely",
-        "Only cold drinks",
-        "Antibiotics alone"
+        "Stop all oral intake indefinitely until mouth ulcers heal completely by themselves",
+        "Only cold drinks offered, with no analgesia or nutrition support given",
+        "Antibiotics alone prescribed, without oral care or pain relief measures"
       ],
       ar: [
         "العناية بالفم، المسكنات الموضعية، المسكنات الجهازية ودعم التغذية",
-        "إيقاف جميع المدخلات الفموية لأجل غير مسمى",
-        "المشروبات الباردة فقط",
-        "المضادات الحيوية وحدها"
+        "إيقاف جميع المدخلات الفموية لأجل غير مسمى حتى تلتئم قرح الفم تماماً",
+        "المشروبات الباردة فقط دون مسكنات أو دعم تغذية مقدم",
+        "المضادات الحيوية وحدها دون عناية فم أو تسكين ألم"
       ]
     },
     {
       en: [
         "It can be introduced at diagnosis alongside curative treatment",
-        "It means stopping chemotherapy",
-        "It is only for the final week",
-        "It excludes the family"
+        "It means stopping chemotherapy treatment completely from that point onwards",
+        "It is only for the final week of life before death occurs",
+        "It excludes the family from discussions about care planning decisions"
       ],
       ar: [
         "يمكن إدخاله عند التشخيص جنباً إلى جنب مع العلاج الشافٍ",
-        "يعني إيقاف العلاج الكيميائي",
-        "إنه للأسبوع الأخير فقط",
-        "إنه يستثني العائلة"
+        "يعني إيقاف العلاج الكيميائي تماماً من تلك النقطة فصاعداً",
+        "إنه للأسبوع الأخير فقط من الحياة قبل حدوث الموت",
+        "إنه يستثني العائلة من مناقشات قرارات تخطيط الرعاية"
       ]
     }
   ],
@@ -5123,43 +5123,43 @@ export default {
     {
       en: [
         "Frequent swallowing and vomiting fresh blood",
-        "Mild sore throat",
-        "Sleeping",
-        "Hoarse voice"
+        "Mild sore throat pain after tonsillectomy operation recovery",
+        "Sleeping peacefully in bed after returning from theatre",
+        "Hoarse voice when speaking after anaesthetic tube removal"
       ],
       ar: [
         "البلع المتكرر وتقيء دم طازج",
-        "التهاب حلق خفيف",
-        "النوم",
-        "بح صوت"
+        "التهاب حلق خفيف ألم بعد عملية استئصال اللوزتين",
+        "النوم بهدوء في الفراش بعد العودة من العمليات",
+        "بح صوت عند التحدث بعد إزالة أنبوب التخدير"
       ]
     },
     {
       en: [
         "Projectile non-bilious vomiting at 3 to 6 weeks",
-        "Bilious vomiting at birth",
-        "Bloody diarrhoea",
-        "Constipation"
+        "Bilious vomiting at birth within first hours of life",
+        "Bloody diarrhoea with mucus in stools passed frequently",
+        "Constipation with hard stools and straining to pass"
       ],
       ar: [
         "قيء نافوري غير مصحوب بالصفراء في عمر 3 إلى 6 أسابيع",
-        "قيء مصحوب بالصفراء عند الولادة",
-        "إسهال مدمى",
-        "إمساك"
+        "قيء مصحوب بالصفراء عند الولادة بالساعات الأولى من الحياة",
+        "إسهال مدمى مع مخاط في البراز المتكرر عند الرضيع",
+        "إمساك مع براز صلب وحزق للإخراج عند الرضيع الصغير"
       ]
     },
     {
       en: [
         "Active warming and covering",
-        "Cold fluids",
-        "Open windows",
-        "Ice packs"
+        "Cold intravenous fluids given",
+        "Open windows letting cold draughts in",
+        "Ice packs applied to skin to cool the child down"
       ],
       ar: [
         "التدفئة والتغطية النشطة",
-        "السوائل الباردة",
-        "النوافذ المفتوحة",
-        "كمادات الثلج"
+        "السوائل الباردة الوريدية المعطاة بسرعة بعد التخدير",
+        "النوافذ المفتوحة التي تدخل تيارات باردة لغرفة الإفاقة",
+        "كمادات الثلج الموضوعة على الجلد لتبريد الطفل"
       ]
     },
     {
@@ -5207,57 +5207,57 @@ export default {
     {
       en: [
         "It dehydrates the child and complicates induction",
-        "It improves sleep",
-        "It prevents infection",
-        "It reduces pain"
+        "It improves sleep quality the night before surgery operation",
+        "It prevents wound infection after the surgical operation",
+        "It reduces postoperative pain after anaesthesia recovery period"
       ],
       ar: [
         "لأنه يسبب جفاف الطفل ويزيد من تعقيد عملية الإحداث",
-        "لانه يحسن النوم",
-        "لانه يمنع العدوى",
-        "لانه يقلل الألم"
+        "لانه يحسن النوم جودة الليلة قبل عملية الجراحة للطفل",
+        "لانه يمنع العدوى للجرح بعد العملية الجراحية",
+        "لانه يقلل الألم بعد الجراحة وفترة الإفاقة"
       ]
     },
     {
       en: [
         "Teach-back with written information",
-        "A single verbal explanation",
-        "A leaflet only",
-        "A phone call later"
+        "A single verbal explanation given once by the nurse",
+        "A leaflet only handed to parents without any discussion",
+        "A phone call later after discharge home from hospital"
       ],
       ar: [
         "إعادة الشرح (Teach-back) مع معلومات مكتوبة",
-        "شرح شفهي واحد",
-        "منشور ورقي فقط",
-        "مكالمة هاتفية لاحقاً"
+        "شرح شفهي واحد مقدم مرة واحدة من الممرضة للوالدين",
+        "منشور ورقي فقط مسلم للوالدين دون مناقشة",
+        "مكالمة هاتفية لاحقاً بعد الخروج للمنزل"
       ]
     },
     {
       en: [
         "Call for urgent surgical help and prepare for resuscitation",
-        "Give oral fluids",
-        "Send home",
-        "Reassure the parent"
+        "Give oral fluids to drink despite vomiting fresh blood now today",
+        "Send the child home with parents to watch bleeding",
+        "Reassure the parent that bleeding is normal after surgery"
       ],
       ar: [
         "طلب مساعدة جراحية عاجلة والاستعداد للإنعاش",
-        "إعطاء سوائل فموية",
-        "الإرسال إلى المنزل",
-        "طمأنة الوالدين"
+        "إعطاء سوائل فموية للشرب رغم تقيء دم طازج",
+        "الإرسال إلى المنزل مع الوالدين لمراقبة النزيف",
+        "طمأنة الوالدين بأن النزيف طبيعي بعد الجراحة"
       ]
     },
     {
       en: [
         "Assess hydration and electrolytes before surgery",
-        "Feed more",
-        "Start antibiotics",
-        "Discharge"
+        "Feed the baby more milk at every feed time offered",
+        "Start antibiotics immediately for presumed stomach infection",
+        "Discharge the neonate home without surgical assessment review"
       ],
       ar: [
         "تقييم الترطيب والشوارد قبل الجراحة",
-        "إطعام المزيد",
-        "بدء المضادات الحيوية",
-        "الخروج من المستشفى"
+        "إطعام المزيد من الحليب في كل رضعة مقدمة",
+        "بدء المضادات الحيوية فوراً لعدوى معدة مفترضة",
+        "الخروج من المستشفى دون تقييم جراحي للمولود"
       ]
     },
     {
@@ -5279,29 +5279,29 @@ export default {
     {
       en: [
         "Short, concrete and one idea at a time",
-        "Long and detailed",
-        "Abstract and metaphorical",
-        "Written only"
+        "Long and detailed explanations with many ideas together",
+        "Abstract and metaphorical language beyond toddler understanding",
+        "Written only instructions handed to the toddler child"
       ],
       ar: [
         "قصير، ملموس وفكرة واحدة في كل مرة",
-        "طويل ومفصل",
-        "مجرد ومجازي",
-        "مكتوب فقط"
+        "طويل ومفصل شروحات بأفكار كثيرة معاً",
+        "مجرد ومجازي لغة تفوق فهم الطفل الدارج",
+        "مكتوب فقط تعليمات مسلمة للطفل الدارج"
       ]
     },
     {
       en: [
         "Destroys trust in care",
-        "Improves cooperation",
-        "Is recommended",
-        "Has no effect"
+        "Improves cooperation with procedures",
+        "Is recommended practice for behaviour",
+        "Has no effect on child trust at all"
       ],
       ar: [
         "يدمر الثقة في الرعاية",
-        "يحسن التعاون",
-        "موصى به",
-        "ليس له تأثير"
+        "يحسن التعاون مع إجراءات مستقبلية بالمستشفى",
+        "موصى به ممارسة لإدارة سلوك طفل صعب",
+        "ليس له تأثير على ثقة الطفل مستقبلاً"
       ]
     },
     {
@@ -5349,15 +5349,15 @@ export default {
     {
       en: [
         "Help children process experiences",
-        "Distract staff",
-        "Replace consent",
-        "Test intelligence"
+        "Distract staff from watching the child during procedures",
+        "Replace consent discussions with parents",
+        "Test intelligence level of children admitted to hospital"
       ],
       ar: [
         "مساعدة الأطفال على معالجة التجارب",
-        "إلهاء الطاقم",
-        "استبدال الموافقة",
-        "اختبار الذكاء"
+        "إلهاء الطاقم عن مراقبة الطفل أثناء الإجراءات",
+        "استبدال الموافقة مناقشات مع الوالدين قبل العلاج",
+        "اختبار الذكاء مستوى الأطفال المدخلين للمستشفى"
       ]
     },
     {
@@ -5377,15 +5377,15 @@ export default {
     {
       en: [
         "Shortly before with honest simple words",
-        "Days in advance in detail",
-        "Not at all",
-        "By another child"
+        "Days in advance in great detail about every step",
+        "Not at all, with no explanation given to child",
+        "By another child patient explaining what will happen"
       ],
       ar: [
         "قبل الإجراء بقليل بكلمات بسيطة وصادقة",
-        "قبل أيام بالتفصيل",
-        "ليس على الإطلاق",
-        "بواسطة طفل آخر"
+        "قبل أيام بالتفصيل الكبير عن كل خطوة للإجراء",
+        "ليس على الإطلاق دون شرح مقدم للطفل",
+        "بواسطة طفل آخر مريض يشرح ما سيحدث"
       ]
     },
     {
@@ -5405,29 +5405,29 @@ export default {
     {
       en: [
         "Correct the belief clearly and reassure her she did nothing wrong",
-        "Agree with her",
-        "Ignore the comment",
-        "Tell her to be good"
+        "Agree with her that illness is punishment for being naughty at home",
+        "Ignore the comment completely and change subject to toys in room",
+        "Tell her to be good from now on so she gets better quickly"
       ],
       ar: [
         "تصحيح الاعتقاد بوضوح وطمأنتها بأنها لم تفعل شيئاً خاطئاً",
-        "الموافقة عليها",
-        "تجاهل التعليق",
-        "إخبارها بأن تكون عاقلة"
+        "الموافقة عليها بأن المرض عقاب لكونها شقية بالمنزل مع أهلها",
+        "تجاهل التعليق تماماً وتغيير الموضوع لألعاب الغرفة",
+        "إخبارها بأن تكون عاقلة من الآن لتتحسن بسرعة"
       ]
     },
     {
       en: [
         "Negotiate, explain the reason and give him control",
-        "Hold him down",
-        "Ask the parent to insist",
-        "Skip the dressing indefinitely"
+        "Hold him down firmly and change dressing against his wishes",
+        "Ask the parent to insist he complies without any discussion",
+        "Skip the dressing change indefinitely until he agrees someday"
       ],
       ar: [
         "التفاوض، شرح السبب ومنحه السيطرة",
-        "تثبيته بالقوة",
-        "طلب إصرار الوالدين",
-        "تخطي تغيير الضماد لأجل غير مسمى"
+        "تثبيته بالقوة وتغيير الضماد ضد رغباته",
+        "طلب إصرار الوالدين على امتثاله دون مناقشة",
+        "تخطي تغيير الضماد لأجل غير مسمى حتى يوافق"
       ]
     },
     {
@@ -5477,15 +5477,15 @@ export default {
     {
       en: [
         "Real or toy equipment and child-led exploration",
-        "Staff instruction only",
-        "Written tests",
-        "Silent observation"
+        "Staff instruction only, directed by nurses throughout play session",
+        "Written tests completed by child about hospital procedures",
+        "Silent observation of child by staff without any interaction"
       ],
       ar: [
         "معدات حقيقية أو ألعاب واستكشاف بقيادة الطفل",
-        "تعليمات الطاقم فقط",
-        "اختبارات كتابية",
-        "ملاحظة صامتة"
+        "تعليمات الطاقم فقط موجهة من الممرضات طوال اللعب",
+        "اختبارات كتابية يكملها الطفل حول إجراءات المستشفى",
+        "ملاحظة صامتة للطفل من الطاقم دون تفاعل"
       ]
     },
     {
@@ -5505,57 +5505,57 @@ export default {
     {
       en: [
         "Space that is not childish, with privacy",
-        "Only toddler toys",
-        "No activities",
-        "Constant supervision"
+        "Only toddler toys suitable for very young children play",
+        "No activities provided during long hospital admission stay",
+        "Constant supervision by staff at all times day and night"
       ],
       ar: [
         "مساحة ليست طفولية، مع الخصوصية",
-        "ألعاب الأطفال الصغار فقط",
-        "لا توجد أنشطة",
-        "إشراف مستمر"
+        "ألعاب الأطفال الصغار فقط مناسبة لصغار السن",
+        "لا توجد أنشطة مقدمة أثناء إقامة مستشفى طويلة",
+        "إشراف مستمر من الطاقم طوال الوقت ليلاً ونهاراً"
       ]
     },
     {
       en: [
         "Practising on a doll with safe equipment",
-        "Promising it will not hurt",
-        "Skipping preparation",
-        "Restraining quietly"
+        "Promising it will not hurt at all during the procedure",
+        "Skipping preparation completely and surprising child at procedure",
+        "Restraining quietly without explanation while procedure is done"
       ],
       ar: [
         "التدرب على دمية باستخدام معدات آمنة",
-        "العد بـأن ذلك لن يؤلم",
-        "تخطي التحضير",
-        "التثبيت بهدوء"
+        "العد بـأن ذلك لن يؤلم إطلاقاً أثناء الإجراء",
+        "تخطي التحضير تماماً ومفاجأة الطفل عند الإجراء",
+        "التثبيت بهدوء دون شرح بينما يتم الإجراء"
       ]
     },
     {
       en: [
         "Used to replay and regain mastery",
-        "Stopped",
-        "Punished",
-        "Ignored"
+        "Stopped completely after the procedure",
+        "Punished if child replays procedure themes in play",
+        "Ignored by staff who focus only on physical care"
       ],
       ar: [
         "يُستخدم لإعادة التمثيل واستعادة السيطرة",
-        "التوقف",
-        "العقاب",
-        "التجاهل"
+        "التوقف تماماً بعد انتهاء الإجراء المؤلم للطفل",
+        "العقاب إذا أعاد الطفل تمثيل مواضيع الإجراء",
+        "التجاهل من الطاقم المركز فقط على الرعاية"
       ]
     },
     {
       en: [
         "Persistent themes of fear or aggression",
-        "Building a tower",
-        "Drawing a house",
-        "Playing with cars"
+        "Building a tower with wooden blocks on the floor",
+        "Drawing a house with family members inside it",
+        "Playing with cars racing around a toy track"
       ],
       ar: [
         "مواضيع الخوف أو العدوان المستمرة",
-        "بناء برج",
-        "رسم منزل",
-        "اللعب بالسيارات"
+        "بناء برج بمكعبات خشبية على أرضية الغرفة",
+        "رسم منزل مع أفراد العائلة بداخله",
+        "اللعب بالسيارات تتسابق حول مسار لعبة"
       ]
     },
     {
@@ -5575,43 +5575,43 @@ export default {
     {
       en: [
         "Play preparation, a job to do and distraction",
-        "Holding him down without explanation",
-        "Skipping dressing changes",
-        "Sedation every time"
+        "Holding him down without explanation during dressing changes",
+        "Skipping dressing changes altogether until wound heals itself",
+        "Sedation every time a dressing change is due for child"
       ],
       ar: [
         "التحضير باللعب، مهمة للقيام بها والإلهاء",
-        "إمساكه بالقوة دون توضيح",
-        "تخطي تغيير الضمادات",
-        "المهدئ في كل مرة"
+        "إمساكه بالقوة دون توضيح أثناء تغيير الضمادات",
+        "تخطي تغيير الضمادات تماماً حتى يلتئم الجرح وحده",
+        "المهدئ في كل مرة يحين تغيير ضماد الطفل"
       ]
     },
     {
       en: [
         "Fear that needs exploration and gentle play",
-        "Nothing important",
-        "Aggression",
-        "A need for discipline"
+        "Nothing important that needs any attention from nursing staff",
+        "Aggression towards staff that must be punished immediately",
+        "A need for discipline and firmer boundaries from parents"
       ],
       ar: [
         "الخوف الذي يحتاج إلى استكشاف ولعب لطيف",
-        "لا شيء مهم",
-        "العدوان",
-        "الحاجة إلى الانضباط"
+        "لا شيء مهم يحتاج أي اهتمام من التمريض",
+        "العدوان تجاه الطاقم الذي يجب معاقبته فوراً",
+        "الحاجة إلى الانضباط وحدود أكثر صرامة"
       ]
     },
     {
       en: [
         "It maintains identity and normal life",
-        "It fills time only",
-        "It is required by law",
-        "It replaces play"
+        "It fills time only during long hospital admission days",
+        "It is required by law for every hospitalised child",
+        "It replaces play activities completely during admission stay"
       ],
       ar: [
         "يحافظ على الهوية والحياة الطبيعية",
-        "يملأ الوقت فقط",
-        "مطلوب بموجب القانون",
-        "يستبدل اللعب"
+        "يملأ الوقت فقط أثناء أيام إقامة مستشفى طويلة",
+        "مطلوب بموجب القانون لكل طفل مدخل مستشفى",
+        "يستبدل اللعب أنشطة تماماً أثناء إقامة المستشفى"
       ]
     }
   ],
@@ -5661,15 +5661,15 @@ export default {
     {
       en: [
         "Answer honestly at the child's level",
-        "Promise they will recover",
-        "Avoid all discussion",
-        "Let the child guess"
+        "Promise they will recover completely from terminal illness",
+        "Avoid all discussion about dying with the child always",
+        "Let the child guess what is happening to his body"
       ],
       ar: [
         "أجب بصدق على مستوى الطفل",
-        "اعده أنه سيشفى",
-        "تجنب كل النقاش",
-        "اترك الطفل يخمن"
+        "اعده أنه سيشفى تماماً من مرضه العضال",
+        "تجنب كل النقاش حول الموت مع الطفل دائماً",
+        "اترك الطفل يخمن ما يحدث لجسمه"
       ]
     },
     {
@@ -5689,43 +5689,43 @@ export default {
     {
       en: [
         "Provides something to hold after death",
-        "Distracts from the child",
-        "Replaces bereavement support",
-        "Speeds up discharge"
+        "Distracts parents from spending time with dying child",
+        "Replaces bereavement support services after child death",
+        "Speeds up discharge home from hospital for family"
       ],
       ar: [
         "يوفر شيئاً للتمسك به بعد الموت",
-        "يلهي عن الطفل",
-        "يستبدل دعم الفقد",
-        "يسرع الخروج"
+        "يلهي عن الطفل الوالدين عن قضاء الوقت",
+        "يستبدل دعم الفقد خدمات بعد وفاة الطفل",
+        "يسرع الخروج للمنزل من المستشفى للعائلة"
       ]
     },
     {
       en: [
         "Changes in breathing, colour and consciousness",
-        "Nothing at all",
-        "Sudden recovery",
-        "Only pain"
+        "Nothing at all changes before death in children",
+        "Sudden recovery and return to normal health again",
+        "Only pain increasing, with no other changes occurring"
       ],
       ar: [
         "التغيرات في التنفس، اللون والوعي",
-        "لاشيء على الإطلاق",
-        "الشفاء المفاجئ",
-        "الألم فقط"
+        "لاشيء على الإطلاق يتغير قبل الموت",
+        "الشفاء المفاجئ والعودة للصحة الطبيعية مجدداً",
+        "الألم فقط المتزايد دون تغيرات أخرى تحدث"
       ]
     },
     {
       en: [
         "The multidisciplinary team including bereavement services",
-        "Only the porter",
-        "The finance office",
-        "No one"
+        "Only the porter who transported the child around the hospital corridors",
+        "The finance office dealing with hospital bills and payment charges",
+        "No one at all supports bereaved families after child death occurs"
       ],
       ar: [
         "الفريق متعدد التخصصات بما في ذلك خدمات الفقد",
-        "حامل الأمتعة فقط",
-        "مكتب الشؤون المالية",
-        "لا أحد"
+        "حامل الأمتعة فقط الذي نقل الطفل بالمستشفى حول الممرات",
+        "مكتب الشؤون المالية المتعامل مع فواتير المستشفى والدفع",
+        "لا أحد إطلاقاً يدعم العائلات بعد وفاة الطفل"
       ]
     },
     {
@@ -5745,29 +5745,29 @@ export default {
     {
       en: [
         "Explore the family's fears and the child's own questions before deciding",
-        "Tell the child immediately regardless",
-        "Agree and never revisit",
-        "Ask the child to ask the father"
+        "Tell the child immediately regardless of family fears or child questions asked",
+        "Agree and never revisit the conversation with father or child again",
+        "Ask the child to ask the father directly about his diagnosis himself"
       ],
       ar: [
         "استكشاف مخاوف العائلة وأسئلة الطفل الخاصة قبل اتخاذ القرار",
-        "إخبار الطفل فوراً بغض النظر",
-        "الموافقة وعدم العودة للأمر أبداً",
-        "طلب من الطفل سؤال الأب"
+        "إخبار الطفل فوراً بغض النظر عن مخاوف العائلة وأسئلته الخاصة",
+        "الموافقة وعدم العودة للأمر أبداً مع الأب أو الطفل",
+        "طلب من الطفل سؤال الأب مباشرة عن تشخيصه بنفسه"
       ]
     },
     {
       en: [
         "Positioning, a fan, oxygen if hypoxic, low dose opioid and anxiety treatment",
-        "Only oxygen",
-        "Sedation first",
-        "Reassurance alone"
+        "Only oxygen given by mask, with no other symptom relief measures offered at all",
+        "Sedation first, before positioning or treating breathlessness and panic symptoms at all",
+        "Reassurance alone, without medicines or positioning to ease breathing difficulty at all"
       ],
       ar: [
         "الوضعيات، المروحة، الأكسجين إذا كان هناك نقص أكسجين، أفيون بجرعة منخفضة وعلاج القلق",
-        "الأكسجين فقط",
-        "المهدئات أولاً",
-        "الطمأنة وحدها"
+        "الأكسجين فقط المعطى بقناع دون تدابير تخفيف أعراض مقدمة إطلاقاً للطفل المحتضر في سريره",
+        "المهدئات أولاً قبل الوضعيات أو علاج ضيق التنفس وأعراض الذعر عند الطفل المحتضر",
+        "الطمأنة وحدها دون أدوية أو وضعيات لتسهيل صعوبة التنفس إطلاقاً للطفل المحتضر"
       ]
     },
     {
@@ -5789,15 +5789,15 @@ export default {
     {
       en: [
         "Engineering and legislation with education",
-        "Education alone",
-        "Warning labels only",
-        "Parental memory"
+        "Education alone given to parents at clinic appointments",
+        "Warning labels only placed on dangerous household products",
+        "Parental memory relied upon to keep children safe daily"
       ],
       ar: [
         "الهندسة والتشريع مع التعليم",
-        "التعليم وحده",
-        "لافتات التحذير فقط",
-        "ذاكرة الوالدين"
+        "التعليم وحده المقدم للوالدين بمواعيد العيادة",
+        "لافتات التحذير فقط الموضوعة على منتجات خطرة",
+        "ذاكرة الوالدين المعتمد عليها لحماية الأطفال يومياً"
       ]
     },
     {
@@ -5859,15 +5859,15 @@ export default {
     {
       en: [
         "With an elbow or thermometer before bathing",
-        "By hand after the child enters",
-        "Not at all",
-        "By the child"
+        "By hand after the child enters the bath water already filled",
+        "Not at all, because bath water is always safe temperature for baby",
+        "By the child dipping toes in and reporting temperature feeling"
       ],
       ar: [
         "باستخدام الكوع أو مقياس الحرارة قبل الاستحمام",
-        "باليد بعد دخول الطفل",
-        "لا تُفحص إطلاقاً",
-        "بواسطة الطفل"
+        "باليد بعد دخول الطفل ماء الحمام بالفعل الممتلئ",
+        "لا تُفحص إطلاقاً لأن ماء الحمام آمن دائماً للطفل",
+        "بواسطة الطفل غمس أصابع قدميه والإبلاغ عن الحرارة"
       ]
     },
     {
@@ -5887,71 +5887,71 @@ export default {
     {
       en: [
         "Behaviour changes only with specific repeated advice and design",
-        "Parents do not care",
-        "Children are naughty",
-        "It is too expensive"
+        "Parents do not care about safety of their children at home in general",
+        "Children are naughty and deliberately ignore all safety advice given them",
+        "It is too expensive to provide safety education to families in community"
       ],
       ar: [
         "يتغير السلوك فقط مع النصيحة المتكررة المحددة والتصميم",
-        "الوالدان لا يهتمان",
-        "الأطفال مشاغبون",
-        "إنه مكلف للغاية"
+        "الوالدان لا يهتمان بسلامة أطفالهم في المنزل عموماً",
+        "الأطفال مشاغبون ويتجاهلون عمداً كل نصائح السلامة المقدمة",
+        "إنه مكلف للغاية تقديم تعليم السلامة للعائلات بالمجتمع"
       ]
     },
     {
       en: [
         "An injury that does not fit the developmental stage",
-        "A fall while learning to walk",
-        "A grazed knee at play",
-        "A burn from a hot drink"
+        "A fall while learning to walk across living room floor at home",
+        "A grazed knee at play in the garden with other children",
+        "A burn from a hot drink spilled accidentally at table"
       ],
       ar: [
         "إصابة لا تتناسب مع المرحلة النمائية",
-        "سقوط أثناء تعلم المشي",
-        "ركبة مجروحة أثناء اللعب",
-        "حرق من مشروب ساخن"
+        "سقوط أثناء تعلم المشي عبر أرضية غرفة المعيشة",
+        "ركبة مجروحة أثناء اللعب في الحديقة مع أطفال",
+        "حرق من مشروب ساخن انسكب بالخطأ على الطاولة"
       ]
     },
     {
       en: [
         "Offer practical help and local schemes",
-        "Tell them to hold the child",
-        "Advise no travel",
-        "Ignore it"
+        "Tell them to hold the child in arms while travelling by car",
+        "Advise no travel by car at all until child is much older",
+        "Ignore it completely and say nothing about car seat safety"
       ],
       ar: [
         "تقديم مساعدة عملية وبرامج محلية",
-        "إخبارهما بحمل الطفل",
-        "النصح بعدم السفر",
-        "تجاهل الأمر"
+        "إخبارهما بحمل الطفل بالذراعين أثناء السفر بالسيارة",
+        "النصح بعدم السفر بالسيارة إطلاقاً حتى يكبر الطفل",
+        "تجاهل الأمر تماماً وعدم قول شيء عن سلامة المقعد"
       ]
     },
     {
       en: [
         "Teach without blame and offer equipment",
-        "Scold the parent",
-        "Report to the police",
-        "Ignore the cause"
+        "Scold the parent harshly for allowing poisoning episode to happen",
+        "Report to the police immediately for negligence investigation",
+        "Ignore the cause of poisoning and offer no safety equipment"
       ],
       ar: [
         "التعليم بدون لوم وتقديم المعدات",
-        "توبيخ الوالد",
-        "التبليغ للشرطة",
-        "تجاهل السبب"
+        "توبيخ الوالد بقسوة للسماح بحدوث نوبة التسمم",
+        "التبليغ للشرطة فوراً للتحقيق في الإهمال",
+        "تجاهل السبب للتسمم وعدم تقديم معدات سلامة"
       ]
     },
     {
       en: [
         "Fencing, emptying buckets and constant supervision",
-        "Swimming lessons alone",
-        "Warning signs",
-        "A phone call"
+        "Swimming lessons alone without supervision around water at home",
+        "Warning signs placed beside ponds and buckets in garden",
+        "A phone call to parents reminding them about water safety"
       ],
       ar: [
         "التسوير، تفريغ الدلاء والإشراف المستمر",
-        "دروس السباحة وحدها",
-        "علامات تحذيرية",
-        "مكالمة هاتفية"
+        "دروس السباحة وحدها دون إشراف حول الماء بالمنزل",
+        "علامات تحذيرية موضوعة بجانب برك ودلاء الحديقة",
+        "مكالمة هاتفية للوالدين تذكرهما بسلامة الماء"
       ]
     }
   ],
@@ -5973,15 +5973,15 @@ export default {
     {
       en: [
         "Protect from injury and time the seizure",
-        "Insert a spoon in the mouth",
-        "Restrain the limbs",
-        "Give oral medicine"
+        "Insert a spoon in the mouth between the child teeth",
+        "Restrain the limbs firmly to stop seizure movements",
+        "Give oral medicine by mouth during tonic clonic seizure"
       ],
       ar: [
         "الحماية من الإصابة وتوقيت التشنج",
-        "إدخال ملعقة في الفم",
-        "تقييد الأطراف",
-        "إعطاء دواء فموي"
+        "إدخال ملعقة في الفم بين أسنان الطفل",
+        "تقييد الأطراف بقوة لإيقاف حركات التشنج",
+        "إعطاء دواء فموي بالفم أثناء التشنج التوتري"
       ]
     },
     {
@@ -6029,15 +6029,15 @@ export default {
     {
       en: [
         "Rescue medicine, who gives it and when to call an ambulance",
-        "Only the diagnosis",
-        "No sport",
-        "No school trips"
+        "Only the diagnosis name written on the school plan document for staff",
+        "No sport allowed for the child at school at any time whatsoever",
+        "No school trips allowed for child with epilepsy diagnosis at all"
       ],
       ar: [
         "دواء الإنقاذ، من يعطيه ومتى يتم الاتصال بالإسعاف",
-        "التشخيص فقط",
-        "بدون رياضة",
-        "بدون رحلات مدرسية"
+        "التشخيص فقط الاسم المكتوب على وثيقة خطة المدرسة للطاقم",
+        "بدون رياضة مسموحة للطفل في المدرسة إطلاقاً أبداً",
+        "بدون رحلات مدرسية مسموحة لطفل مصاب بالصرع إطلاقاً"
       ]
     },
     {
@@ -6058,70 +6058,70 @@ export default {
       en: [
         "EEG",
         "Blood pressure",
-        "Weight",
+        "Body weight",
         "Urine dipstick"
       ],
       ar: [
         "تخطيط الدماغ الكهربائي (EEG)",
-        "ضغط الدم",
-        "الوزن",
-        "شريط تحليل البول"
+        "ضغط الدم المقاس بجهاز قياس الضغط",
+        "الوزن المقاس على ميزان الأطفال",
+        "شريط تحليل البول المغموس بالعينة"
       ]
     },
     {
       en: [
         "Most children with epilepsy can take part with precautions",
-        "Sport is forbidden",
-        "Only swimming is allowed",
-        "Only individual sport is allowed"
+        "Sport is forbidden completely for every child with epilepsy diagnosis confirmed",
+        "Only swimming is allowed, with no other sports permitted at school",
+        "Only individual sport is allowed, never team games with classmates"
       ],
       ar: [
         "معظم الأطفال المصابين بالصرع يمكنهم المشاركة مع الاحتياطات",
-        "الرياضة ممنوعة",
-        "السباحة مسموحة فقط",
-        "الرياضة الفردية مسموحة فقط"
+        "الرياضة ممنوعة تماماً لكل طفل مصاب بتشخيص الصرع المؤكد طبياً",
+        "السباحة مسموحة فقط دون رياضات أخرى مسموحة بالمدرسة",
+        "الرياضة الفردية مسموحة فقط دون ألعاب جماعية مع الزملاء"
       ]
     },
     {
       en: [
         "Give the rescue medicine and call emergency services",
-        "Wait for it to stop",
-        "Give water",
-        "Restrain the child"
+        "Wait for it to stop by itself however long seizure lasts",
+        "Give water to drink by mouth during ongoing seizure activity",
+        "Restrain the child limbs firmly to stop seizure movements"
       ],
       ar: [
         "إعطاء دواء الإنقاذ والاتصال بخدمات الطوارئ",
-        "انتظار توقفه",
-        "إعطاء الماء",
-        "تقييد الطفل"
+        "انتظار توقفه بنفسه مهما طالت مدة التشنج",
+        "إعطاء الماء للشرب بالفم أثناء نشاط التشنج",
+        "تقييد الطفل أطرافه بقوة لإيقاف حركات التشنج"
       ]
     },
     {
       en: [
         "Explain the legal seizure free period and review control",
-        "Say it is impossible forever",
-        "Ignore the question",
-        "Tell him to lie about it"
+        "Say it is impossible forever for anyone with epilepsy to drive a car",
+        "Ignore the question completely and change subject to school work",
+        "Tell him to lie about it on the driving licence application form"
       ],
       ar: [
         "شرح فترة الخلو من التشنجات القانونية ومراجعة السيطرة",
-        "القول إنه مستحيل للأبد",
-        "تجاهل السؤال",
-        "إخباره بالكذب بشأن ذلك"
+        "القول إنه مستحيل للأبد لأي مصاب بالصرع قيادة سيارة في المستقبل",
+        "تجاهل السؤال تماماً وتغيير الموضوع للعمل المدرسي",
+        "إخباره بالكذب بشأن ذلك في نموذج طلب الرخصة"
       ]
     },
     {
       en: [
         "Eyes closed, asynchronous movements and no post-ictal confusion",
-        "Tongue biting and confusion",
-        "Incontinence and drowsiness",
-        "A clear focal onset"
+        "Tongue biting and post ictal confusion after the event has finished",
+        "Incontinence of urine and drowsiness after the seizure event ends",
+        "A clear focal onset with jerking starting in one limb only"
       ],
       ar: [
         "العينان مغمضتان، حركات غير متزامنة ولا ارتباك ما بعد النوبة",
-        "قضم اللسان والارتباك",
-        "سلس البول والنعاس",
-        "بداية بؤرية واضحة"
+        "قضم اللسان والارتباك بعد انتهاء الحدث التشنجي عند المراهق المصاب",
+        "سلس البول والنعاس بعد انتهاء حدث التشنج عند الطفل المصاب",
+        "بداية بؤرية واضحة مع اهتزاز يبدأ بطرف واحد من الجسم"
       ]
     }
   ],
@@ -6157,15 +6157,15 @@ export default {
     {
       en: [
         "The anterolateral thigh",
-        "The deltoid",
-        "The buttock",
-        "The abdomen"
+        "The deltoid muscle of upper arm",
+        "The buttock gluteal muscle area",
+        "The abdomen wall beside umbilicus"
       ],
       ar: [
         "الجانب الأمامي الوحشي للفخذ",
-        "العضلة الدالية",
-        "الألية",
-        "البطن"
+        "العضلة الدالية في أعلى الذراع",
+        "الألية منطقة عضلة الألوية الخلفية",
+        "البطن جداره بجانب سرة الطفل"
       ]
     },
     {
@@ -6185,15 +6185,15 @@ export default {
     {
       en: [
         "Flat with legs raised, or sitting if breathless",
-        "Standing",
-        "Walking to the ambulance",
-        "Head down over a chair"
+        "Standing upright and walking around the room during reaction",
+        "Walking to the ambulance outside the building entrance doors",
+        "Head down over a chair with legs dangling below"
       ],
       ar: [
         "بشكل مسطح مع رفع الساقين، أو الجلوس في حال ضيق النفس",
-        "واقفاً",
-        "المشي إلى سيارة الإسعاف",
-        "الرأس للأسفل فوق كرسي"
+        "واقفاً منتصباً ويمشي حول الغرفة أثناء التفاعل التحسسي الشديد",
+        "المشي إلى سيارة الإسعاف خارج أبواب المدخل",
+        "الرأس للأسفل فوق كرسي مع تدلي الساقين لأسفل"
       ]
     },
     {
@@ -6241,15 +6241,15 @@ export default {
     {
       en: [
         "Written, shared with school and rehearsed",
-        "Verbal only",
-        "Kept at home",
-        "Known only to the doctor"
+        "Verbal only instructions given once to parents at clinic",
+        "Kept at home in a drawer away from school staff",
+        "Known only to the doctor who prescribed adrenaline device"
       ],
       ar: [
         "مكتوبة، مُشاركة مع المدرسة، ومُتدرَّب عليها",
-        "لفظية فقط",
-        "محفوظة في المنزل",
-        "معروفة لدى الطبيب فقط"
+        "لفظية فقط تعليمات مقدمة مرة للوالدين بالعيادة",
+        "محفوظة في المنزل بدرج بعيداً عن طاقم المدرسة",
+        "معروفة لدى الطبيب فقط الذي وصف جهاز الأدرينالين"
       ]
     },
     {
@@ -6269,29 +6269,29 @@ export default {
     {
       en: [
         "Advise checking dates regularly and carrying two devices",
-        "Say it never expires",
-        "Advise using it only if severe",
-        "Say one device is enough for school"
+        "Say it never expires and can be kept indefinitely at home",
+        "Advise using it only if reaction becomes severe and worsening",
+        "Say one device is enough for school and home use"
       ],
       ar: [
         "نصح بفحص التواريخ بانتظام وحمل جهازين",
-        "القول إنه لا ينتهي صلاحيته أبداً",
-        "نصح باستخدامه فقط في الحالات الشديدة",
-        "القول إن جهازاً واحداً يكفي للمدرسة"
+        "القول إنه لا ينتهي صلاحيته أبداً ويحفظ للأبد",
+        "نصح باستخدامه فقط في الحالات الشديدة المتفاقمة",
+        "القول إن جهازاً واحداً يكفي للمدرسة والمنزل"
       ]
     },
     {
       en: [
         "Ask about ingredients and cross contamination every time",
-        "Assume safe if no nuts listed",
-        "Order fried food only",
-        "Avoid all restaurants"
+        "Assume safe if no nuts are listed on the menu description",
+        "Order fried food only from the restaurant menu choices",
+        "Avoid all restaurants completely for the rest of childhood"
       ],
       ar: [
         "السؤال عن المكونات والتلوث التبادلي في كل مرة",
-        "افتراض الأمان إذا لم يتم ذكر المكسرات",
-        "طلب الطعام المقلي فقط",
-        "تجنب جميع المطاعم"
+        "افتراض الأمان إذا لم يتم ذكر المكسرات بالقائمة",
+        "طلب الطعام المقلي فقط من خيارات قائمة المطعم",
+        "تجنب جميع المطاعم تماماً لبقية مرحلة الطفولة"
       ]
     }
   ],
@@ -6313,99 +6313,99 @@ export default {
     {
       en: [
         "Medicines, warning signs and who to call",
-        "Visiting hours",
-        "Hospital history",
-        "Parking rules"
+        "Visiting hours for the ward during hospital admission stay",
+        "Hospital history and when the building was first opened",
+        "Parking rules for cars outside the hospital main entrance"
       ],
       ar: [
         "الأدوية، علامات التحذير، ومن يجب الاتصال به",
-        "ساعات الزيارة",
-        "التاريخ المرضي بالمستشفى",
-        "قواعد وقوف السيارات"
+        "ساعات الزيارة للجناح أثناء إقامة المستشفى",
+        "التاريخ المرضي بالمستشفى ومتى افتتح المبنى",
+        "قواعد وقوف السيارات خارج مدخل المستشفى الرئيسي"
       ]
     },
     {
       en: [
         "Confirm understanding by asking the family to explain",
-        "Test intelligence",
-        "Save time",
-        "Avoid written information"
+        "Test intelligence level of parents before discharge home",
+        "Save time for nursing staff during busy ward rounds",
+        "Avoid written information given to family at discharge"
       ],
       ar: [
         "تأكيد الفهم من خلال طلب الشرح من العائلة",
-        "اختبار الذكاء",
-        "توفير الوقت",
-        "تجنب المعلومات المكتوبة"
+        "اختبار الذكاء مستوى الوالدين قبل الخروج للمنزل",
+        "توفير الوقت لطاقم التمريض أثناء جولات مزدحمة",
+        "تجنب المعلومات المكتوبة المقدمة للعائلة عند الخروج"
       ]
     },
     {
       en: [
         "In plain language and the family's language",
-        "In technical English only",
-        "Verbal only",
-        "Very long and complete"
+        "In technical English only, with medical jargon throughout text",
+        "Verbal only instructions with nothing written down for family",
+        "Very long and complete with every possible detail included"
       ],
       ar: [
         "بلغة بسيطة وبلغة العائلة",
-        "باللغة الإنجليزية التقنية فقط",
-        "لفظية فقط",
-        "طويلة جداً وشاملة"
+        "باللغة الإنجليزية التقنية فقط مع مصطلحات طبية",
+        "لفظية فقط تعليمات دون شيء مكتوب للعائلة",
+        "طويلة جداً وشاملة مع كل تفصيل ممكن مضمن"
       ]
     },
     {
       en: [
         "Ask about barriers and involve social work",
-        "Tell them to walk",
-        "Cancel follow up",
-        "Discharge anyway"
+        "Tell them to walk to follow up appointments however far away",
+        "Cancel follow up appointments completely",
+        "Discharge anyway without discussing transport difficulties with family"
       ],
       ar: [
         "السؤال عن العوائق وإشراك الخدمة الاجتماعية",
-        "إخبارهم بالمشي",
-        "إلغاء المتابعة",
-        "الخروج على أي حال"
+        "إخبارهم بالمشي لمواعيد المتابعة مهما بعدت المسافة",
+        "إلغاء المتابعة مواعيد تماماً دون ترتيبات بديلة",
+        "الخروج على أي حال دون مناقشة صعوبات النقل"
       ]
     },
     {
       en: [
         "One or two priority actions agreed with the family",
-        "A long list of changes",
-        "A lecture",
-        "Written warnings only"
+        "A long list of changes given all at once to family",
+        "A lecture delivered to parents about healthy lifestyle choices",
+        "Written warnings only handed out without discussion or agreement"
       ],
       ar: [
         "إجراء واحد أو إجراءان ذو أولوية متفق عليهما مع العائلة",
-        "قائمة طويلة من التغييرات",
-        "محاضرة",
-        "تحذيرات مكتوبة فقط"
+        "قائمة طويلة من التغييرات مقدمة دفعة واحدة للعائلة في العيادة",
+        "محاضرة مقدمة للوالدين حول خيارات نمط حياة صحي",
+        "تحذيرات مكتوبة فقط مسلمة دون مناقشة أو اتفاق"
       ]
     },
     {
       en: [
         "No heating or no food at home",
-        "A busy parent",
-        "A small flat",
-        "A pet"
+        "A busy parent working long hours during the week days",
+        "A small flat with limited space for child equipment",
+        "A pet dog or cat living inside the family home"
       ],
       ar: [
         "عدم وجود تدفئة أو طعام في المنزل",
-        "أب أو أم مشغول",
-        "شقة صغيرة",
-        "حيوان أليف"
+        "أب أو أم مشغول يعمل ساعات طويلة أسبوعياً",
+        "شقة صغيرة بمساحة محدودة لمعدات الطفل",
+        "حيوان أليف كلب أو قطة يعيش بالمنزل"
       ]
     },
     {
       en: [
         "A child with asthma admitted twice this year",
-        "A child after a minor fall",
-        "A child with a new plaster",
-        "A child with a cold"
+        "A child after a minor fall with grazed knee injury",
+        "A child with a new plaster cast on broken arm",
+        "A child with a common cold and runny nose symptoms"
       ],
       ar: [
         "طفل مصاب بالربو تم قبوله مرتين هذا العام",
-        "طفل بعد سقوط بسيط",
-        "طفل بجبيرة جديدة",
-        "طفل مصاب بالزكام"
+        "طفل بعد سقوط بسيط مع إصابة ركبة مجروحة خفيفة",
+        "طفل بجبيرة جديدة على ذراع مكسورة العظم",
+        "طفل مصاب بالزكام وأعراض سيلان الأنف"
       ]
     },
     {
@@ -6425,43 +6425,43 @@ export default {
     {
       en: [
         "Use a professional interpreter, written information in their language and teach-back",
-        "Ask the child to translate",
-        "Give verbal instructions only",
-        "Delay discharge indefinitely"
+        "Ask the child to translate complex medicine instructions for his parents at home today",
+        "Give verbal instructions only in local language family barely speaks",
+        "Delay discharge indefinitely until family learns local language fluently"
       ],
       ar: [
         "استخدام مترجم محترف، معلومات مكتوبة بلغتهم، والشرح العكسي",
-        "طلب الترجمة من الطفل",
-        "إعطاء تعليمات لفظية فقط",
-        "تأجيل الخروج إلى أجل غير مسمى"
+        "طلب الترجمة من الطفل لتعليمات أدوية معقدة للوالدين بالمنزل",
+        "إعطاء تعليمات لفظية فقط بلغة محلية بالكاد يتحدثونها",
+        "تأجيل الخروج إلى أجل غير مسمى حتى يتعلموا اللغة"
       ]
     },
     {
       en: [
         "Arrange a seat or an alternative safe transport plan before discharge",
-        "Let them travel without one",
-        "Advise holding the baby",
-        "Ignore it"
+        "Let them travel without one in the car journey home today from hospital",
+        "Advise holding the baby in arms during car journey home",
+        "Ignore it completely and say nothing about car seat safety"
       ],
       ar: [
         "ترتيب مقعد أو خطة نقل آمنة بديلة قبل الخروج",
-        "السفر بدون مقعد",
-        "نصح بحمل الطفل",
-        "تجاهل الأمر"
+        "السفر بدون مقعد في رحلة السيارة للمنزل اليوم من المستشفى",
+        "نصح بحمل الطفل بالذراعين أثناء رحلة السيارة",
+        "تجاهل الأمر تماماً وعدم قول شيء عن سلامة المقعد"
       ]
     },
     {
       en: [
         "A written plan shared with the community team and school",
-        "A verbal message",
-        "No documentation",
-        "A single phone call after a month"
+        "A verbal message passed on by word of mouth only",
+        "No documentation shared with community team or school staff",
+        "A single phone call after a month from discharge date"
       ],
       ar: [
         "خطة مكتوبة مُشاركة مع فريق المجتمع والمدرسة",
-        "رسالة لفظية",
-        "بدون توثيق",
-        "مكالمة هاتفية واحدة بعد شهر"
+        "رسالة لفظية منقولة شفهياً فقط دون توثيق مكتوب",
+        "بدون توثيق مشترك مع فريق المجتمع أو المدرسة",
+        "مكالمة هاتفية واحدة بعد شهر من تاريخ الخروج"
       ]
     }
   ],
@@ -6469,15 +6469,15 @@ export default {
     {
       en: [
         "Holding several problems together and deciding what harms first",
-        "Treating one diagnosis at a time",
-        "Ignoring social factors",
-        "Relying on one test"
+        "Treating one diagnosis at a time in isolation from others",
+        "Ignoring social factors affecting child and family health outcomes",
+        "Relying on one test result to decide all treatment plans"
       ],
       ar: [
         "ربط عدة مشكلات ببعضها وتحديد ما يسبب الضرر أولاً",
-        "علاج تشخيص واحد في كل مرة",
-        "تجاهل العوامل الاجتماعية",
-        "الاعتماد على اختبار واحد"
+        "علاج تشخيص واحد في كل مرة بمعزل عن الآخرين تماماً",
+        "تجاهل العوامل الاجتماعية المؤثرة على صحة الطفل",
+        "الاعتماد على اختبار واحد لتقرير كل خطط العلاج"
       ]
     },
     {
@@ -6511,15 +6511,15 @@ export default {
     {
       en: [
         "Weight, allergies and access",
-        "Favourite food",
-        "School name only",
-        "Parent's job"
+        "Favourite food the child likes eating at home meals",
+        "School name only, with no clinical details included",
+        "Parent job occupation and workplace address details"
       ],
       ar: [
         "الوزن، الحساسية والوصول الوريدي",
-        "الطعام المفضل",
-        "اسم المدرسة فقط",
-        "وظيفة الوالد"
+        "الطعام المفضل الذي يحب الطفل تناوله بالمنزل",
+        "اسم المدرسة فقط دون تفاصيل سريرية مضمنة",
+        "وظيفة الوالد مهنة وعنوان مكان العمل"
       ]
     },
     {
@@ -6539,15 +6539,15 @@ export default {
     {
       en: [
         "Is it airway, breathing or circulation, and is it worsening",
-        "Who is the parent",
-        "What is the room number",
-        "Has the child eaten"
+        "Who is the parent staying with the child on ward today",
+        "What is the room number where child is being nursed currently",
+        "Has the child eaten a meal since admission to hospital ward"
       ],
       ar: [
         "هل هو مجرى الهواء أو التنفس أو الدورة الدموية، وهل تتدهور الحالة",
-        "من هو الوالد",
-        "ما هو رقم الغرفة",
-        "هل تناول الطفل طعاماً"
+        "من هو الوالد المقيم مع الطفل في الجناح اليوم أثناء ساعات الزيارة",
+        "ما هو رقم الغرفة حيث يرعى الطفل حالياً في المستشفى",
+        "هل تناول الطفل طعاماً منذ إدخاله جناح المستشفى للعلاج"
       ]
     },
     {
@@ -6567,71 +6567,71 @@ export default {
     {
       en: [
         "Two year old with diarrhoea, shocked, responding to fluid",
-        "Sick child",
-        "Needs review",
-        "Unwell since yesterday"
+        "Sick child admitted to the paediatric ward for observation and treatment today",
+        "Needs review by a doctor at some point during the hospital admission stay",
+        "Unwell since yesterday with symptoms reported by parents at home overnight"
       ],
       ar: [
         "طفل عمره سنتان مصاب بإسهال، في حالة صدمة، ويستجيب للسوائل",
-        "طفل مريض",
-        "بحاجة لمراجعة",
-        "غير بحالة جيدة منذ الأمس"
+        "طفل مريض مدخل لجناح الأطفال للمراقبة والعلاج اليوم في المستشفى",
+        "بحاجة لمراجعة من طبيب في وقت ما أثناء الإقامة",
+        "غير بحالة جيدة منذ الأمس مع أعراض أبلغها الوالدان"
       ]
     },
     {
       en: [
         "The next nurse understands why the plan changed",
-        "It fills space",
-        "It is legally required only",
-        "It replaces observation"
+        "It fills space in the notes so pages look complete and thorough",
+        "It is legally required only, with no clinical value for next nurse",
+        "It replaces observation of the child during subsequent nursing shifts"
       ],
       ar: [
         "تدرك الممرضة التالية سبب تغير الخطة",
-        "يملأ الفراغ فقط",
-        "مطلوب قانونياً فقط",
-        "يستبدل الملاحظة"
+        "يملأ الفراغ فقط في الملاحظات لتبدو الصفحات كاملة",
+        "مطلوب قانونياً فقط دون قيمة سريرية للممرضة التالية",
+        "يستبدل الملاحظة للطفل أثناء مناوبات تمريض لاحقة"
       ]
     },
     {
       en: [
         "Address medical, mental health and safeguarding needs together",
-        "Discharge once medically stable",
-        "Focus on the overdose only",
-        "Ignore the home situation"
+        "Discharge home once medically stable, whatever home situation may be like",
+        "Focus on the overdose only, ignoring mental health and safeguarding needs",
+        "Ignore the home situation completely because teenager is medically stable"
       ],
       ar: [
         "معالجة الاحتياجات الطبية والنفسية وحماية الطفل معاً",
-        "الخروج بمجرد الاستقرار طبياً",
-        "التركيز على الجرعة الزائدة فقط",
-        "تجاهل وضع المنزل"
+        "الخروج بمجرد الاستقرار طبياً مهما كان وضع المنزل",
+        "التركيز على الجرعة الزائدة فقط متجاهلاً الصحة النفسية",
+        "تجاهل وضع المنزل تماماً لأن المراهق مستقر طبياً"
       ]
     },
     {
       en: [
         "Escalate on clinical concern and reassess",
-        "Wait for abnormal numbers",
-        "Document and move on",
-        "Reassure the parent"
+        "Wait for abnormal numbers before escalating",
+        "Document normal observations and move on to next patient care",
+        "Reassure the parent that normal numbers mean child is fine"
       ],
       ar: [
         "التصعيد بناءً على القلق الإكلينيكي وإعادة التقييم",
-        "انتظار الأرقام غير الطبيعية",
-        "التوثيق والابتعاد",
-        "طمأنة الوالد"
+        "انتظار الأرقام غير الطبيعية قبل تصعيد القلق للطبيب",
+        "التوثيق والابتعاد لرعاية المريض التالي في الجناح",
+        "طمأنة الوالد بأن الأرقام الطبيعية تعني سلامة الطفل"
       ]
     },
     {
       en: [
         "Confirming the message was received and documenting the response",
-        "Sending a message and leaving",
-        "Telling a colleague informally",
-        "Writing in the notes only"
+        "Sending a message and leaving the ward without checking receipt",
+        "Telling a colleague informally in corridor with no documentation",
+        "Writing in the notes only, without telling anyone responsible directly"
       ],
       ar: [
         "تأكيد استلام الرسالة وتوثيق الاستجابة",
-        "إرسال رسالة والمغادرة",
-        "إخبار الزميل شفهياً",
-        "الكتابة في الملاحظات فقط"
+        "إرسال رسالة والمغادرة للجناح دون التحقق من الاستلام",
+        "إخبار الزميل شفهياً في الممر دون أي توثيق مكتوب",
+        "الكتابة في الملاحظات فقط دون إخبار مسؤول مباشرة"
       ]
     }
   ],
@@ -6723,85 +6723,85 @@ export default {
     {
       en: [
         "Weight in kilograms with an independent double check",
-        "Estimating weight",
-        "Using household spoons",
-        "Relying on memory"
+        "Estimating child weight by looking at size and age appearance",
+        "Using household spoons to measure liquid medicine doses at home",
+        "Relying on memory of dose calculations done previously before"
       ],
       ar: [
         "الوزن بالكิلوغرام مع التحقق المزدوج المستقل",
-        "تقدير الوزن",
-        "استخدام ملاعق المنزل",
-        "الاعتماد على الذاكرة"
+        "تقدير الوزن بالنظر لحجم ومظهر عمر الطفل",
+        "استخدام ملاعق المنزل لقياس جرعات دواء سائل",
+        "الاعتماد على الذاكرة لحسابات جرعات سابقة منجزة"
       ]
     },
     {
       en: [
         "Addresses airway, breathing or circulation first",
-        "Gives a diagnosis",
-        "Calls the family",
-        "Documents"
+        "Gives a diagnosis of the underlying condition causing symptoms",
+        "Calls the family to inform them about child condition",
+        "Documents findings in notes before assessing airway breathing"
       ],
       ar: [
         "يعالج مجرى الهواء أو التنفس أو الدورة الدموية أولاً",
-        "يعطي تشخيصاً",
-        "يتصل بالعائلة",
-        "يوثق"
+        "يعطي تشخيصاً للحالة الأساسية المسببة للأعراض عند الطفل",
+        "يتصل بالعائلة لإبلاغهم عن حالة الطفل الصحية",
+        "يوثق النتائج بالملاحظات قبل تقييم مجرى الهواء"
       ]
     },
     {
       en: [
         "Most harm comes from a small set of recurring errors",
-        "Errors are random and unavoidable",
-        "Only doctors cause harm",
-        "Documentation prevents all harm"
+        "Errors are random and unavoidable in every clinical setting always",
+        "Only doctors cause harm to patients in hospital care settings",
+        "Documentation alone prevents all harm to children in hospital"
       ],
       ar: [
         "معظم الضرر يأتي من مجموعة صغيرة من الأخطاء المتكررة",
-        "الأخطاء عشوائية ولا يمكن تفاديها",
-        "الأطباء وحدهم يسببون الضرر",
-        "التوثيق يمنع كل الضرر"
+        "الأخطاء عشوائية ولا يمكن تفاديها في كل بيئة سريرية دائماً",
+        "الأطباء وحدهم يسببون الضرر للمرضى بالمستشفى",
+        "التوثيق يمنع كل الضرر للأطفال في المستشفى"
       ]
     },
     {
       en: [
         "Withhold the drug and query the prescriber",
-        "Give it and observe",
-        "Give half the dose",
-        "Ask the parent to decide"
+        "Give it and observe child for allergic reaction afterwards closely",
+        "Give half the dose prescribed to reduce allergy risk severity",
+        "Ask the parent to decide whether drug should be given"
       ],
       ar: [
         "حجب الدواء والاستعلام من الطبيب المعالج",
-        "إعطاؤه والمراقبة",
-        "إعطاء نصف الجرعة",
-        "طلب اتخاذ القرار من الوالد"
+        "إعطاؤه والمراقبة للطفل بحثاً عن تفاعل تحسسي",
+        "إعطاء نصف الجرعة الموصوفة لتقليل خطر الحساسية",
+        "طلب اتخاذ القرار من الوالد بشأن إعطاء الدواء"
       ]
     },
     {
       en: [
         "The child's clinical safety first, then the mother's concerns",
-        "The mother's demands first",
-        "Discharging quickly",
-        "Ignoring both"
+        "The mother demands first, before assessing child clinical safety needs",
+        "Discharging quickly home to avoid further conflict with mother",
+        "Ignoring both child safety and mother concerns completely today"
       ],
       ar: [
         "السلامة الإكلينيكية للطفل أولاً، ثم مخاوف الأم",
-        "مطالب الأم أولاً",
-        "الخروج السريع",
-        "تجاهل الاثنين"
+        "مطالب الأم أولاً قبل تقييم احتياجات سلامة الطفل",
+        "الخروج السريع للمنزل لتجنب مزيد من النزاع",
+        "تجاهل الاثنين سلامة الطفل ومخاوف الأم تماماً"
       ]
     },
     {
       en: [
         "Trending early warning scores and escalating on concern",
-        "Single observations per shift",
-        "Relying on the parent",
-        "Waiting for abnormal blood results"
+        "Single observations taken once per nursing shift on ward",
+        "Relying on the parent to notice deterioration in child",
+        "Waiting for abnormal blood results before escalating concern"
       ],
       ar: [
         "متابعة اتجاهات درجات الإنذار المبكر والتصعيد عند القلق",
-        "ملاحظات فردية لكل مناوبة",
-        "الاعتماد على الوالد",
-        "انتظار نتائج الدم غير الطبيعية"
+        "ملاحظات فردية لكل مناوبة تمريضية في جناح الأطفال بالمستشفى",
+        "الاعتماد على الوالد لملاحظة تدهور حالة الطفل",
+        "انتظار نتائج الدم غير الطبيعية قبل تصعيد القلق"
       ]
     }
   ]

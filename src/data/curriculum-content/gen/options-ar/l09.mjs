@@ -12,168 +12,168 @@ export default {
       en: [
         "Helicobacter pylori",
         "Escherichia coli",
-        "Candida",
-        "Salmonella"
+        "Candida albicans yeast",
+        "Salmonella enterica"
       ],
       ar: [
         "الملوية البوابية",
         "الإشريكية القولونية",
-        "المبيضات",
-        "السالمونيلا"
+        "خميرة المبيضات البيضاء",
+        "سالمونيلا معوية المصدر"
       ]
     },
     {
       en: [
         "Proton pump inhibitor",
-        "Diuretic",
-        "Beta blocker",
-        "Statin"
+        "Oral diuretic agent",
+        "Oral beta blocker",
+        "HMG-CoA statin drug"
       ],
       ar: [
         "مثبط مضخة البروتون",
-        "مدر للبول",
-        "حاصر بيتا",
-        "ستاتين"
+        "عوامل مدرة للبول فموية",
+        "حاصرات بيتا الفموية",
+        "أدوية الستاتين القلبية"
       ]
     },
     {
       en: [
         "Black tarry stool",
-        "Green stool",
+        "Green colored stool",
         "Pale stool only",
-        "Hard stool"
+        "Hard formed stool"
       ],
       ar: [
         "براز أسود لزج",
-        "براز أخضر",
+        "براز بلون أخضر ظاهري",
         "براز شاحب فقط",
-        "براز صلب"
+        "براز صلب متكتل القوام"
       ]
     },
     {
       en: [
         "Smoking and NSAIDs",
         "Regular meals",
-        "Taking PPI",
-        "Resting"
+        "Taking oral PPI medication",
+        "Resting quietly"
       ],
       ar: [
         "التدخين ومضادات الالتهاب اللاستيرويدية",
         "الوجبات المنتظمة",
-        "تناول مثبطات مضخة البروتون",
-        "الراحة"
+        "تناول أدوية مثبطات مضخة البروتون الفموية",
+        "الراحة بهدوء تام"
       ]
     },
     {
       en: [
         "Perforation",
         "Constipation",
-        "Gas",
+        "Intestinal gas",
         "Gastritis"
       ],
       ar: [
         "الانثقاب",
         "الإمساك",
-        "الغازات",
+        "غازات الأمعاء",
         "التهاب المعدة"
       ]
     },
     {
       en: [
         "They can cause false negative results",
-        "They cause diarrhoea",
-        "They cause fever",
-        "They stain breath"
+        "They cause frequent diarrhoea",
+        "They cause sudden body fever",
+        "They visibly stain breath odor"
       ],
       ar: [
         "يمكن أن تسبب نتائج سلبية كاذبة",
-        "تسبب إسهالاً",
-        "تسبب حمى",
-        "تصبغ التنفس"
+        "إنها تسبب حدوث الإسهال المتكرر",
+        "إنها تسبب حدوث الحمى الجسمية المفاجئة",
+        "إنها تصبغ رائحة التنفس بشكل واضح"
       ]
     },
     {
       en: [
         "Occurs at night and eases with food",
         "Worsens immediately with food",
-        "Occurs only on waking",
-        "Has no pattern"
+        "Occurs only upon waking up",
+        "Has no consistent pattern"
       ],
       ar: [
         "يحدث ليلاً ويخف مع الطعام",
         "يسوء فوراً مع الطعام",
-        "يحدث عند الاستيقاظ فقط",
-        "ليس له نمط محدد"
+        "يحدث عند الاستيقاظ من النوم فقط",
+        "ليس له أي نمط زمني محدد وثابت"
       ]
     },
     {
       en: [
         "Gastric outlet obstruction",
-        "Appendicitis",
-        "Hepatitis",
-        "Cystitis"
+        "Appendiceal inflammation",
+        "Viral hepatitis",
+        "Bladder inflammation"
       ],
       ar: [
         "انسداد مخرج المعدة",
         "التهاب الزائدة الدودية",
-        "التهاب الكبد",
-        "التهاب المثانة"
+        "التهاب الكبد الفيروسي",
+        "التهاب المثانة البولية"
       ]
     },
     {
       en: [
         "Separate them from other medicines",
-        "Take them with all medicines",
+        "Take them with all oral medicines",
         "Take them only with antibiotics",
-        "Avoid always"
+        "Avoid taking them always daily"
       ],
       ar: [
         "الفصل بينها وبين الأدوية الأخرى",
-        "تناولها مع جميع الأدوية",
+        "تناولها مع جميع الأدوية الفموية المختلفة",
         "تناولها مع المضادات الحيوية فقط",
-        "تجنبها دائماً"
+        "تجنب تناولها بشكل دائري ويومي دائماً"
       ]
     },
     {
       en: [
         "Assess vital signs and report possible bleeding urgently",
-        "Give more ibuprofen",
-        "Give antacid and wait",
-        "Encourage fluids only"
+        "Give more ibuprofen tablets to settle the epigastric pain quickly",
+        "Give liquid antacid and wait",
+        "Encourage oral fluid intake only"
       ],
       ar: [
         "تقييم العلامات الحيوية والإبلاغ عن احتمال حدوث نزف بشكل عاجل",
-        "إعطاء المزيد من الإيبوبروفين",
-        "إعطاء مضاد للحموضة والانتظار",
-        "تشجيع السوائل فقط"
+        "إعطاء المزيد من أقراص الإيبوبروفين لتسكين ألم الشرسوف بسرعة وفعالية",
+        "إعطاء مضاد حموضة سائل والانتظار قليلاً",
+        "تشجيع تناول السوائل الفموية فقط حالياً"
       ]
     },
     {
       en: [
         "Assess whether it is bismuth effect or bleeding",
-        "Ignore",
-        "Double the dose",
-        "Stop all fluids"
+        "Ignore the dark stool finding",
+        "Double the oral tablet dose",
+        "Stop all oral fluid intake now"
       ],
       ar: [
         "تقييم ما إذا كان ذلك تأثير البزموت أم نزفاً",
-        "تجاهل الأمر",
-        "مضاعفة الجرعة",
-        "إيقاف جميع السوائل"
+        "تجاهل علامة البراز الداكن تماماً",
+        "مضاعفة جرعة الأقراص الفموية",
+        "إيقاف تناول جميع السوائل الفموية حالاً"
       ]
     },
     {
       en: [
         "Persistent weight loss and vomiting",
-        "Reduced pain",
-        "Improved appetite",
-        "Regular meals"
+        "Reduced epigastric pain symptoms",
+        "Improved daily food appetite",
+        "Regular daily meal schedules"
       ],
       ar: [
         "فقدان الوزن المستمر والقيء",
-        "انخفاض الألم",
-        "تحسن الشهية",
-        "انتظام الوجبات"
+        "انخفاض أعراض الألم الشرسوفي الموضعي",
+        "تحسن الشهية اليومية لتناول الطعام",
+        "انتظام مواعيد وجبات الطعام اليومية"
       ]
     }
   ],
@@ -181,169 +181,169 @@ export default {
     {
       en: [
         "Airway, breathing and circulation",
-        "Diet history",
-        "Discharge plan",
-        "Weight"
+        "A detailed diet history covering the previous week of meals",
+        "Hospital discharge care plan",
+        "Total body weight measurement"
       ],
       ar: [
         "مجرى الهواء والتنفس والدورة الدموية",
-        "تاريخ النظام الغذائي",
-        "خطة الخروج",
-        "الوزن"
+        "تاريخ غذائي مفصل يغطي وجبات الأسبوع السابق بالكامل بدقة",
+        "خطة رعاية خروج المريض من المستشفى",
+        "قياس الوزن الكلي لجسم المريض"
       ]
     },
     {
       en: [
         "Blood partly digested by acid",
-        "Bile only",
-        "Food",
-        "Water"
+        "Hepatic bile secretion only",
+        "Undigested food particles",
+        "Plain oral tap water intake"
       ],
       ar: [
         "دم مهضوم جزئياً بواسطة الحمض",
-        "عصارة صفراوية فقط",
-        "طعام",
-        "ماء"
+        "إفراز عصارة الكبد الصفراوية فقط",
+        "جزيئات الطعام غير المهضومة تماماً",
+        "تناول ماء الصنبور العادي عن الفم"
       ]
     },
     {
       en: [
         "Two large-bore IV cannulae",
-        "One small cannula",
-        "Oral fluids",
-        "Nasogastric feeding"
+        "One small peripheral cannula",
+        "Clear oral hydration fluids",
+        "Enteral nasogastric tube feeding"
       ],
       ar: [
         "قسطرتان وريديتان كبيرتا الحجم",
-        "قسطرة صغيرة واحدة",
-        "سوائل عن طريق الفم",
-        "التغذية عن طريق الأنبوب الأنف المعدي"
+        "قسطرة وريدية طرفية صغيرة واحدة",
+        "سوائل ترطيب واضحة عن طريق الفم",
+        "التغذية عبر الأنبوب الأنفي المعدي"
       ]
     },
     {
       en: [
         "Nil by mouth",
-        "Eating normally",
-        "Given tea",
-        "Walking"
+        "Regular food diet intake",
+        "Warm oral tea beverage",
+        "Active physical walking"
       ],
       ar: [
         "الصيام التام عن الطعام والشراب",
-        "تناول الطعام بشكل طبيعي",
-        "إعطاء الشاي",
-        "المشي"
+        "تناول النظام الغذائي المعتاد",
+        "مشروب الشاي الدافئ بالفم",
+        "المشي البدني النشط للمريض"
       ]
     },
     {
       en: [
         "Terlipressin",
-        "Furosemide",
-        "Digoxin",
-        "Warfarin"
+        "Intravenous furosemide diuretic",
+        "Oral digoxin medication pill",
+        "Oral warfarin anticoagulant drug"
       ],
       ar: [
         "تيرليبريسين",
-        "فورسيميد",
-        "ديجوكسين",
-        "وارفارين"
+        "مدر بول فوريسميد الوريدي",
+        "حبوب دواء ديجوكسين الفموية",
+        "دواء وارفارين مضاد التخثر الفموي"
       ]
     },
     {
       en: [
         "Rising pulse and falling blood pressure",
-        "Falling pulse",
-        "Rising BP",
-        "Stable"
+        "Progressively falling pulse rate",
+        "Progressively rising blood pressure",
+        "Completely stable vital signs"
       ],
       ar: [
         "ارتفاع النبض وانخفاض ضغط الدم",
-        "انخفاض النبض",
-        "ارتفاع ضغط الدم",
-        "مستقر"
+        "معدل نبض متراجع تدريجياً للمريض",
+        "ضغط دم مرتفع تدريجياً للمريض",
+        "العلامات الحيوية المستقرة تماماً"
       ]
     },
     {
       en: [
         "Reduce infection and mortality in cirrhosis",
-        "Reduce pain",
-        "Lower fever",
-        "Increase appetite"
+        "Reduce localized pain intensity",
+        "Lower elevated body temperature",
+        "Increase daily patient food appetite"
       ],
       ar: [
         "تقليل العدوى والوفيات في تليف الكبد",
-        "تقليل الألم",
-        "خفض الحمى",
-        "زيادة الشهية"
+        "تقليل شدة الألم الموضعي",
+        "خفض درجة حرارة الجسم المرتفعة",
+        "زيادة شهية طعام المريض اليومية"
       ]
     },
     {
       en: [
         "70 to 80 g/L",
-        "30 g/L",
-        "140 g/L",
-        "160 g/L"
+        "Targeting 30 g/L value",
+        "Targeting 140 g/L value",
+        "Targeting 160 g/L value"
       ],
       ar: [
         "70 إلى 80 غرام/لتر",
-        "30 غرام/لتر",
-        "140 غرام/لتر",
-        "160 غرام/لتر"
+        "استهداف قيمة 30 غرام/لتر",
+        "استهداف قيمة 140 غرام/لتر",
+        "استهداف قيمة 160 غرام/لتر"
       ]
     },
     {
       en: [
         "Airway protection and positioning",
-        "Oral water",
-        "Lying flat on back",
-        "Sedation"
+        "Clear water by oral route",
+        "Lying flat on the back",
+        "Sedation to stop the vomiting and keep the patient still"
       ],
       ar: [
         "حماية مجرى الهواء وتعديل وضعية المريض",
-        "ماء عن طريق الفم",
-        "الاستلقاء بشكل مسطح على الظهر",
-        "التخدير"
+        "ماء صافٍ عن طريق الفم",
+        "الاستلقاء بوضع مسطح على الظهر",
+        "التهدئة لإيقاف القيء وإبقاء المريض ساكناً دون أي حركة"
       ]
     },
     {
       en: [
         "Reverse anticoagulation as prescribed and resuscitate",
-        "Continue warfarin",
-        "Give aspirin",
-        "Wait"
+        "Continue daily oral warfarin therapy",
+        "Administer oral aspirin medication dose",
+        "Wait for spontaneous recovery"
       ],
       ar: [
         "عكس تأثير مضادات التخثر كما هو موصوف والإنعاش",
-        "متابعة الوارفارين",
-        "إعطاء الأسبرين",
-        "الانتظار"
+        "متابعة العلاج اليومي بالوارفارين بالفم",
+        "إعطاء جرعة دواء الأسبرين الفموية",
+        "انتظار حدوث التعافي التلقائي"
       ]
     },
     {
       en: [
         "Call urgently, restart resuscitation and prepare for repeat intervention",
-        "Give oral fluids",
-        "Observe quietly",
-        "Discharge"
+        "Provide oral fluids for rehydration",
+        "Observe quietly without any intervention",
+        "Prepare rapid discharge documentation papers"
       ],
       ar: [
         "الاستدعاء بشكل عاجل، وإعادة بدء الإنعاش، والاستعداد لتكرار التدخل",
-        "إعطاء السوائل عن طريق الفم",
-        "المراقبة بهدوء",
-        "الخروج"
+        "توفير السوائل الفموية لإعادة الترطيب",
+        "المراقبة بهدوء دون أي تدخل علاجى",
+        "تحضير أوراق مستندات الخروج السريع"
       ]
     },
     {
       en: [
         "Elderly with cirrhosis and shock",
-        "Young healthy",
-        "Stable mild",
-        "Hungry patient"
+        "Young healthy person without illness",
+        "Stable mild clinical condition patient",
+        "Hungry patient waiting for meal"
       ],
       ar: [
         "المسن الذي يعاني من تليف الكبد وصدمة",
-        "الشاب السليم",
-        "الحالة المستقرة البسيطة",
-        "المريض الجائع"
+        "شخص شاب سليم بلا أي مرض",
+        "مريض ذو حالة سريرية مستقرة وبسيطة",
+        "مريض جائع ينتظر وجبة الطعام"
       ]
     }
   ],
@@ -351,169 +351,169 @@ export default {
     {
       en: [
         "Lower GI source",
-        "Gastric ulcer only",
-        "Oesophagitis",
-        "Hepatitis"
+        "Gastric ulcer condition",
+        "Oesophageal inflammation",
+        "Hepatocellular disorder"
       ],
       ar: [
         "مصدر في الجهاز الهضمي السفلي",
-        "قرحة معدية فقط",
-        "التهاب المريء",
-        "التهاب الكبد"
+        "حالة قرحة المعدة",
+        "التهاب المريء الحاد",
+        "اضطراب خلايا الكبد"
       ]
     },
     {
       en: [
         "Diverticular disease",
-        "Appendicitis",
-        "Hepatitis",
-        "Pneumonia"
+        "Appendiceal inflammation",
+        "Hepatic tissue disease",
+        "Pulmonary infection"
       ],
       ar: [
         "مرض الرتج",
-        "التهاب الزائدة الدودية",
-        "التهاب الكبد",
-        "التهاب رئوي"
+        "التهاب الزائدة",
+        "مرض النسيج الكبدي",
+        "العدوى الرئوية"
       ]
     },
     {
       en: [
         "High fibre and fluids",
-        "Low fibre",
-        "Dehydration",
-        "Constipation"
+        "Low dietary fibre intake",
+        "Fluid deficit",
+        "Intestinal constipation"
       ],
       ar: [
         "ألياف وسوائل عالية",
-        "ألياف منخفضة",
-        "الجفاف",
-        "الإمساك"
+        "تناول الألياف المنخفض",
+        "نقص السوائل",
+        "الإمساك المعوي المزمن"
       ]
     },
     {
       en: [
         "Pulse and blood pressure",
-        "Height",
-        "Hair colour",
-        "Diet"
+        "Patient body height measurement",
+        "Scalp head hair colour assessment",
+        "Daily food nutritional diet intake"
       ],
       ar: [
         "النبض وضغط الدم",
-        "الطول",
-        "لون الشعر",
-        "النظام الغذائي"
+        "قياس طول جسم المريض",
+        "تقييم لون شعر رأس المريض",
+        "تناول النظام الغذائي اليومي"
       ]
     },
     {
       en: [
         "Colonoscopy",
         "Chest X-ray",
-        "ECG",
+        "Standard resting electrocardiogram test",
         "Spirometry"
       ],
       ar: [
         "تنظير القولون",
         "تصوير الصدر بالأشعة السينية",
-        "تخطيط كهربية القلب",
+        "فحص تخطيط القلب الكهربائي",
         "قياس التنفس"
       ]
     },
     {
       en: [
         "A brisk upper GI source",
-        "Haemorrhoids only",
-        "Fissure",
-        "Skin tag"
+        "Internal haemorrhoids condition only",
+        "Anal fissure mucosal tear lesion",
+        "Cutaneous benign skin tag growth"
       ],
       ar: [
         "مصدر نشط في الجهاز الهضمي العلوي",
-        "البواسير فقط",
-        "الشق الشرجي",
-        "زوائد جلدية"
+        "حالة البواسير الداخلية فقط",
+        "تمزق الغشاء المخاطي للشق الشرجي",
+        "نمو الزوائد الجلدية الحميدة"
       ]
     },
     {
       en: [
         "Anticoagulant",
-        "Vitamin",
-        "Antacid",
-        "Laxative only"
+        "Essential dietary vitamin",
+        "Stomach antacid medicine",
+        "Oral bowel laxative drug only"
       ],
       ar: [
         "مضاد التخثر",
-        "فيتامين",
-        "مضاد الحموضة",
-        "ملين فقط"
+        "فيتامين غذائي أساسي",
+        "دواء مضاد حموضة المعدة",
+        "دواء ملين الأمعاء الفموي فقط"
       ]
     },
     {
       en: [
         "Bowel preparation and fluids",
-        "Eating a big meal",
-        "Taking iron only",
-        "No instructions"
+        "Eating a large heavy meal",
+        "Taking iron supplement pills only",
+        "No preprocedure nursing instructions"
       ],
       ar: [
         "تحضير الأمعاء والسوائل",
-        "تناول وجبة كبيرة",
-        "تناول الحديد فقط",
-        "لا توجد تعليمات"
+        "تناول وجبة طعام كبيرة وثقيلة",
+        "تناول حبوب مكملات الحديد فقط",
+        "عدم وجود تعليمات تمريضية مسبقة"
       ]
     },
     {
       en: [
         "Change in bowel habit with weight loss",
-        "Mild cough",
-        "Headache",
-        "Rash"
+        "Mild upper respiratory tract cough symptom",
+        "Primary tension headache pain presentation",
+        "Non-specific cutaneous skin rash lesion"
       ],
       ar: [
         "تغير في عادات الأمعاء مع فقدان الوزن",
-        "سعال خفيف",
-        "صداع",
-        "طفح جلدي"
+        "عراض سععال الجهاز التنفسي الخفيف",
+        "مظلم ألم صداع الرأس التوتري الأساسي",
+        "آفة طفح الجلد الجلدي غير المعينة"
       ]
     },
     {
       en: [
         "Lie him down, check vitals and escalate",
-        "Encourage walking",
-        "Give laxative",
-        "Wait"
+        "Encourage him to walk around the ward to improve circulation",
+        "Administer a prescribed oral laxative",
+        "Wait for the physician to arrive later"
       ],
       ar: [
         "إرقاده، وفحص العلامات الحيوية، وتصعيد الرعاية",
-        "تشجيع المشي",
-        "إعطاء ملين",
-        "الانتظار"
+        "تشجيعه على المشي حول الجناح لتحسين الدورة الدموية في الجسم",
+        "إعطاء ملين فموي موصوف للمريض",
+        "الانتظار حتى وصول الطبيب لاحقاً"
       ]
     },
     {
       en: [
         "I will report dizziness or large bleeding",
-        "I will take NSAIDs freely",
-        "I will avoid fluids",
-        "I will strain"
+        "I will take NSAID pain relief medications",
+        "I will restrict and avoid drinking fluids",
+        "I will strain hard during bowel movements"
       ],
       ar: [
         "سأبلغ عن الدوار أو النزيف الشديد",
-        "سأتناول مضادات الالتهاب غير الستيرويدية بحرية",
-        "سأتجنب السوائل",
-        "سأقوم بالإجهاد"
+        "سأتناول مسكنات ألم مضادات الالتهاب",
+        "سأتقيد وأتجنب شرب السوائل تماماً",
+        "سأقوم بالإجهاد بشدة أثناء التبرز"
       ]
     },
     {
       en: [
         "BP 85/50 and confusion",
-        "Normal appetite",
-        "Mild itch",
-        "Occasional cough"
+        "Normal daily nutritional appetite level",
+        "Mild dermal skin itch sensation",
+        "Occasional throat cough reflex"
       ],
       ar: [
         "ضغط الدم 85/50 والارتباك",
-        "شهية طبيعية",
-        "حكة خفيفة",
-        "سعال عرضي"
+        "مستوى شهية الغذاء اليومية الطبيعي",
+        "إحساس حكة الجلد الجلدي الخفيف",
+        "منعكس سعال الحلق العرضي"
       ]
     }
   ],
@@ -523,25 +523,25 @@ export default {
         "Raise the head of the bed",
         "Lie flat after meals",
         "Eat large late meals",
-        "Drink alcohol"
+        "Consume recreational alcohol beverages"
       ],
       ar: [
         "رفع رأس السرير",
         "الاستلقاء بشكل مسطح بعد الوجبات",
         "تناول وجبات كبيرة متأخرة",
-        "شرب الكحول"
+        "استهلاك المشروبات الكحولية الترفيهية"
       ]
     },
     {
       en: [
         "Heartburn",
-        "Rash",
+        "Cutaneous rash",
         "Joint pain",
         "Polyuria"
       ],
       ar: [
         "حرقة المعدة",
-        "طفح جلدي",
+        "طفح جلدي ظاهري",
         "ألم المفاصل",
         "كثرة التبول"
       ]
@@ -551,13 +551,13 @@ export default {
         "Omeprazole",
         "Furosemide",
         "Warfarin",
-        "Insulin"
+        "Subcutaneous insulin hormone injection"
       ],
       ar: [
         "أوميبرازول",
         "فوروسيميد",
         "وارفارين",
-        "إنسولين"
+        "حقن هرمون الإنسولين تحت الجلد"
       ]
     },
     {
@@ -577,113 +577,113 @@ export default {
     {
       en: [
         "Difficulty swallowing and weight loss",
-        "Mild heartburn",
-        "Burping",
-        "Bloating after pizza"
+        "Mild occasional heartburn symptom",
+        "Benign intermittent burping reflex",
+        "Abdominal bloating after pizza meal"
       ],
       ar: [
         "صعوبة البلع وفقدان الوزن",
-        "حرقة معدة خفيفة",
-        "تجشؤ",
-        "انتفاخ بعد تناول البيتزا"
+        "عرض حرقة المعدة الخفيفة العرضية",
+        "منعكس التجشؤ المتققطع الحميد",
+        "انتفاخ البطن بعد وجبة البيتزا"
       ]
     },
     {
       en: [
         "Change of lining that raises cancer risk",
-        "Peptic ulcer",
-        "Hernia",
-        "Infection"
+        "Benign gastric peptic ulcer condition",
+        "Abdominal wall diaphragmatic hernia defect",
+        "Localized mucosal bacterial infection process"
       ],
       ar: [
         "تغير في بطانة المريء يزيد من خطر الإصابة بالسرطان",
-        "قرحة هضمية",
-        "فتق",
-        "عدوى"
+        "حالة القرحة الهضمية المعدية الحميدة",
+        "عيب فتق الحجاب الحاجز لجدار البطن",
+        "عملية عدوى بكتيرية مخاطية موضعية"
       ]
     },
     {
       en: [
         "Before meals",
         "After vomiting only",
-        "At random",
+        "At random irregular schedule times",
         "Only with milk"
       ],
       ar: [
         "قبل الوجبات",
         "بعد القيء فقط",
-        "عشوائياً",
+        "في أوقات جدول عشوائية غير منتظمة",
         "مع الحليب فقط"
       ]
     },
     {
       en: [
         "Be assessed for cardiac cause",
-        "Be assumed reflux",
-        "Be ignored",
+        "Be assumed reflux condition presentation",
+        "Be completely ignored by clinician",
         "Be treated with antacid only"
       ],
       ar: [
         "يجب تقييمه للأسباب القلبية",
-        "يُفترض أنه ارتداد مريئي",
-        "يجب تجاهله",
+        "يُفترض أنه عرض حالة ارتداد",
+        "يتم تجاهله تماماً من قِبل الطبيب",
         "يجب علاجه بمضادات الحموضة فقط"
       ]
     },
     {
       en: [
         "Calcium channel blocker",
-        "Antacid",
-        "PPI",
-        "Alginate"
+        "Basic chemical neutralizing antacid agent",
+        "Oral proton pump inhibitor medication",
+        "Protective mucosal alginate barrier compound"
       ],
       ar: [
         "حاصرات قناة الكالسيوم",
-        "مضاد الحموضة",
-        "مثبط مضخة البروتون",
-        "ألجينات"
+        "عامل مضاد للحموضة معادل كيميائي أساسي",
+        "دواء مثبط مضخة البروتون الفموي",
+        "مركب حاجز الألجينات المخاطي الواقي"
       ]
     },
     {
       en: [
         "Report for urgent endoscopy",
-        "Reassure",
-        "Give more antacids",
-        "Avoid"
+        "Reassure the anxious client",
+        "Give more oral liquid antacids",
+        "Avoid clinical intervention completely"
       ],
       ar: [
         "الإبلاغ لإجراء تنظير عاجل",
-        "طمأنة المريض",
-        "إعطاء المزيد من مضادات الحموضة",
-        "التجنّب"
+        "طمأنة العميل القلق",
+        "إعطاء المزيد من مضادات الحموضة السائلة الفموية",
+        "تجنب التدخل السريري تماماً"
       ]
     },
     {
       en: [
         "Take before meals and stay upright after eating",
-        "Take at bedtime only",
-        "Lie flat",
-        "Double dose"
+        "Take the medication at bedtime only",
+        "Lie flat horizontally on the bed",
+        "Double the prescribed daily medication dose"
       ],
       ar: [
         "تناوله قبل الوجبات والبقاء في وضع مستقيم بعد الأكل",
-        "تناوله في وقت النوم فقط",
-        "الاستلقاء بشكل مسطح",
-        "مضاعفة الجرعة"
+        "تناول الدواء في وقت النوم فقط",
+        "الاستلقاء بشكل أفقي مسطح على السرير",
+        "مضاعفة جرعة الدواء اليومية الموصوفة"
       ]
     },
     {
       en: [
         "Daily NSAID and alcohol user",
-        "Healthy teenager",
-        "Light sleeper",
-        "Vegetarian"
+        "Healthy young adolescent teenager person",
+        "Light sleeper individual person with insomnia",
+        "Strict vegetarian diet follower person"
       ],
       ar: [
         "مستخدم يومي لمضادات الالتهاب غير الستيرويدية والكحول",
-        "مراهق سليم",
-        "خفيف النوم",
-        "نباتي"
+        "شخص مراهق شاب سليم",
+        "شخص فرد خفيف النوم يعاني من الأرق",
+        "شخص مناتب يتبع نظاماً غذائياً نباتياً صارماً"
       ]
     }
   ],
@@ -691,57 +691,57 @@ export default {
     {
       en: [
         "Terminal ileum",
-        "Stomach only",
-        "Rectum only",
-        "Oesophagus only"
+        "Gastric region involvement only",
+        "Rectal region involvement only",
+        "Oesophageal tissue involvement only"
       ],
       ar: [
         "اللفائفي النهائي",
-        "المعدة فقط",
-        "المستقيم فقط",
-        "المريء فقط"
+        "إصابة منطقة المعدة فقط",
+        "إصابة منطقة المستقيم فقط",
+        "إصابة أنسجة المريء فقط"
       ]
     },
     {
       en: [
         "Smoking",
-        "Walking",
-        "Sleep",
+        "Regular daily walking activity",
+        "Adequate daily sleep duration",
         "Fluids"
       ],
       ar: [
         "التدخين",
-        "المشي",
-        "النوم",
+        "نشاط المشي اليومي المنتظم",
+        "مدة النوم اليومي الكافية",
         "السوائل"
       ]
     },
     {
       en: [
         "Patchy inflammation with normal areas between",
-        "Continuous rectal disease",
-        "Polyps",
-        "Infection"
+        "Continuous inflammation starting in the rectum and spreading upwards",
+        "Benign mucosal polyps of the colon",
+        "Bacterial infection of the intestine"
       ],
       ar: [
         "التهاب متفرق مع وجود مناطق سليمة بينه",
-        "مرض مستقيمي مستمر",
-        "السلائل",
-        "العدوى"
+        "التهاب مستمر يبدأ في المستقيم وينتشر إلى الأعلى دون انقطاع",
+        "السلائل المخاطية الحميدة للقولون",
+        "العدوى البكتيرية للأمعاء"
       ]
     },
     {
       en: [
         "Faecal calprotectin",
-        "Urine dipstick",
-        "Stool culture only",
-        "Occult blood only"
+        "Urine reagent strip analysis",
+        "Stool culture analysis only",
+        "Faecal occult blood test only"
       ],
       ar: [
         "البروكتيكتين في البراز",
-        "شريط فحص البول",
-        "مزرعة البراز فقط",
-        "الدم الخفي فقط"
+        "تحليل شريط كاشف البول",
+        "تحليل مزرعة البراز فقط",
+        "اختبار الدم الخفي في البراز فقط"
       ]
     },
     {
@@ -777,83 +777,83 @@ export default {
         "Infliximab",
         "Paracetamol",
         "Omeprazole",
-        "Loperamide"
+        "Oral loperamide medication"
       ],
       ar: [
         "إينفليكسيماب",
         "باراسيتامول",
         "أوميبرازول",
-        "لوبيراميد"
+        "دواء لوبيراميد الفموي"
       ]
     },
     {
       en: [
         "To reduce infection risk",
-        "To lower fever",
-        "To increase appetite",
-        "To clear stool"
+        "To lower elevated body temperature",
+        "To increase daily dietary appetite",
+        "To completely clear bowel stool"
       ],
       ar: [
         "لتقليل خطر العدوى",
-        "لخفض الحرارة",
-        "لزيادة الشهية",
-        "لتنظيف البراز"
+        "لخفض حرارة الجسم المرتفعة",
+        "لزيادة الشهية الغذائية اليومية",
+        "لتنظيف براز الأمعاء تماما"
       ]
     },
     {
       en: [
         "Low residue and high energy",
-        "High fibre seeds",
-        "Raw vegetables",
-        "Nuts"
+        "High fibre whole seeds diet",
+        "Raw vegetables diet selection",
+        "Nuts dietary consumption"
       ],
       ar: [
         "منخفض البقايا وعالي الطاقة",
-        "ألياف وبذور عالية",
-        "خضروات نيئة",
-        "المكسرات"
+        "نظام بذور الألياف العالية",
+        "اختيار نظام الخضروات النيئة",
+        "تناسب المكسرات الغذائي"
       ]
     },
     {
       en: [
         "Report suspected obstruction and keep nil by mouth",
-        "Give laxative",
-        "Encourage fibre",
-        "Wait"
+        "Administer oral strong laxative medication",
+        "Encourage high dietary fibre intake",
+        "Wait for spontaneous symptom resolution"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بوجود انسداد وإبقاء المريض صائماً عن طريق الفم",
-        "إعطاء ملين",
-        "تشجيع تناول الألياف",
-        "الانتظار"
+        "إعطاء دواء ملين فموي قوي",
+        "تشجيع تناول الألياف الغذائية العالية",
+        "الانتظار لحدوث زوال تلقائي للأعراض"
       ]
     },
     {
       en: [
         "Assess and report for possible infection",
-        "Ignore",
-        "Give extra dose",
-        "Stop fluids"
+        "Ignore transient symptom reaction",
+        "Give extra intravenous drug dose",
+        "Stop all maintenance intravenous fluids"
       ],
       ar: [
         "التقييم والإبلاغ عن احتمال وجود عدوى",
-        "التجاهل",
-        "إعطاء جرعة إضافية",
-        "إيقاف السوائل"
+        "تجاهل تفاعل الأعراض العابرة",
+        "إعطاء جرعة دواء وريدية إضافية",
+        "إيقاف جميع سوائل الوريد الداعمة"
       ]
     },
     {
       en: [
         "Extra-intestinal manifestations",
-        "Allergy",
-        "Gout",
-        "Cellulitis only"
+        "Localized drug allergy reaction",
+        "Primary metabolic joint gout condition",
+        "Cellulitis skin infection only"
       ],
       ar: [
         "مظاهر خارج الأمعاء",
-        "حساسية",
-        "نقرس",
-        "التهاب النسيج الخلوي فقط"
+        "تفاعل حساسية الدواء الموضعي",
+        "حالة نقرس المفاصل الأيضي الأساسية",
+        "التهاب الجلد الخلوي فقط"
       ]
     }
   ],
@@ -862,111 +862,111 @@ export default {
       en: [
         "Rectum",
         "Duodenum",
-        "Stomach",
-        "Oesophagus"
+        "Stomach mucosa",
+        "Oesophageal tissue"
       ],
       ar: [
         "المستقيم",
         "الإثني عشر",
-        "المعدة",
-        "المريء"
+        "غشاء المعدة",
+        "أنسجة المريء"
       ]
     },
     {
       en: [
         "Bloody diarrhoea with mucus",
-        "Constipation only",
-        "Vomiting only",
-        "Jaundice only"
+        "Constipation only, with hard stools and straining",
+        "Vomiting episodes only",
+        "Jaundice signs only"
       ],
       ar: [
         "إسهال مصحوب بالدم والمخاط",
-        "إمساك فقط",
-        "قيء فقط",
-        "يرقان فقط"
+        "الإمساك فقط مع براز صلب وحزق شديد أثناء التبرز",
+        "نوبات القيء فقط",
+        "علامات اليرقان فقط"
       ]
     },
     {
       en: [
         "5-aminosalicylate",
-        "Diuretic",
-        "Statin",
-        "Antibiotic"
+        "Diuretic agent",
+        "Statin medication",
+        "Antibiotic tablet drug"
       ],
       ar: [
         "5-أمينيوساليسيلات",
-        "مدر للبول",
-        "ستاتين",
-        "مضاد حيوي"
+        "عامل مدر للبول",
+        "دواء ستاتين",
+        "دواء قرص مضاد حيوي"
       ]
     },
     {
       en: [
         "Colorectal cancer",
-        "Asthma",
-        "Gout",
-        "Pneumonia"
+        "Asthma condition",
+        "Gout disorder",
+        "Pneumonia illness"
       ],
       ar: [
         "سرطان القولون والمستقيم",
-        "الربو",
-        "النقرس",
-        "الالتهاب الرئوي"
+        "حالة الربو",
+        "اضطراب النقرس",
+        "مرض الالتهاب الرئوي"
       ]
     },
     {
       en: [
         "Distension, fever and tachycardia",
-        "Hunger",
-        "Mild itch",
-        "Normal bowel"
+        "Persistent hunger",
+        "Mild skin itch",
+        "Normal bowel habit with soft formed stools daily"
       ],
       ar: [
         "الانتفاخ، والحمى، وتسرع القلب",
-        "الجوع",
-        "حكة خفيفة",
-        "أمعاء طبيعية"
+        "الجوع المستمر",
+        "حكة الجلد الخفيفة",
+        "عادة أمعاء طبيعية مع براز لين متشكل كل يوم بانتظام"
       ]
     },
     {
       en: [
         "Opioids and loperamide",
-        "IV steroids",
-        "Fluids",
-        "Potassium"
+        "Intravenous steroids",
+        "Intravenous fluids",
+        "Potassium supplement"
       ],
       ar: [
         "المسكنات الأفيونية ولوبيراميد",
         "الستيرويدات الوريدية",
-        "السوائل",
-        "البوتاسيوم"
+        "السوائل الوريدية",
+        "مكمل البوتاسيوم"
       ]
     },
     {
       en: [
         "Inflammation increases clotting risk",
-        "To stop bleeding",
-        "To treat pain",
-        "To raise haemoglobin"
+        "To stop gastrointestinal bleeding",
+        "To treat abdominal muscle pain",
+        "To raise low blood haemoglobin"
       ],
       ar: [
         "الالتهاب يزيد من خطر التجلط",
-        "لوقف النزيف",
-        "لعلاج الألم",
-        "لرفع الهيموجلوبين"
+        "لوقف النزيف المعوي المعدي",
+        "لعلاج ألم عضلات البطن",
+        "لرفع هيموجلوبين الدم المنخفض"
       ]
     },
     {
       en: [
         "Potassium",
         "Iron",
-        "Zinc only",
+        "Zinc supplement only",
         "Copper"
       ],
       ar: [
         "البوتاسيوم",
         "الحديد",
-        "الزنك فقط",
+        "مكمل الزنك فقط",
         "النحاس"
       ]
     },
@@ -987,43 +987,43 @@ export default {
     {
       en: [
         "Escalate urgently for suspected toxic megacolon",
-        "Give loperamide",
-        "Walk him",
-        "Give fibre"
+        "Give loperamide to slow the bowel and reduce the diarrhoea",
+        "Ambulate the patient around ward",
+        "Provide dietary fibre supplement"
       ],
       ar: [
         "التصعيد بشكل عاجل للاشتباه بتضخم القولون السام",
-        "إعطاء لوبيراميد",
-        "إمشاؤه",
-        "إعطاء ألياف"
+        "إعطاء لوبيراميد لإبطاء حركة الأمعاء وتقليل الإسهال لدى المريض",
+        "إمشاء المريض حول العنابر",
+        "توفير مكمل الألياف الغذائية"
       ]
     },
     {
       en: [
         "Eat gradually, chew well and keep fluids up",
-        "Fast",
-        "Avoid all food",
-        "Eat only raw foods"
+        "Fast completely from all foods",
+        "Avoid all types of food items",
+        "Eat only raw vegetable foods"
       ],
       ar: [
         "تناول الطعام تدريجياً، والمضغ جيداً، والإكثار من السوائل",
-        "الصيام",
-        "تجنب كل الطعام",
-        "تناول الأطعمة النيئة فقط"
+        "الصيام تماما عن كل الأطعمة",
+        "تجنب كل أنواع العناصر الغذائية",
+        "تناول الأطعمة النباتية النيئة فقط"
       ]
     },
     {
       en: [
         "Sore throat and unexplained bruising",
-        "Mild nausea",
-        "Better appetite",
-        "Reduced stools"
+        "Experience mild nausea symptoms",
+        "Show a better daily appetite",
+        "Have reduced bowel stool frequency"
       ],
       ar: [
         "التهاب الحلق والكدمات غير المبررة",
-        "غثيان خفيف",
-        "تحسن الشهية",
-        "قلة التبرز"
+        "اختبار أعراض الغثيان الخفيف",
+        "إظهار شهية يومية أفضل",
+        "امتلاك معدل تبرز معوي أقل"
       ]
     }
   ],
@@ -1033,41 +1033,41 @@ export default {
         "Adhesions",
         "Hepatitis",
         "Gastritis",
-        "Asthma"
+        "Asthma attack"
       ],
       ar: [
         "الالتصاقات",
         "التهاب الكبد",
         "التهاب المعدة",
-        "الربو"
+        "نوبة الربو"
       ]
     },
     {
       en: [
         "Obstruction",
         "Diarrhoea",
-        "Hunger",
-        "Reflux"
+        "Stomach hunger",
+        "Acid reflux"
       ],
       ar: [
         "انسداد",
         "إسهال",
-        "جوع",
-        "ارتجاع"
+        "جوع المعدة",
+        "ارتجاع الحمض"
       ]
     },
     {
       en: [
         "Nil by mouth",
         "On normal diet",
-        "On laxatives",
-        "On fibre"
+        "On oral laxatives",
+        "On high fibre food"
       ],
       ar: [
         "الصيام التام عن الطعام والشراب",
         "على نظام غذائي طبيعي",
-        "على ملينات",
-        "على ألياف"
+        "على ملينات فموية",
+        "على طعام غني بالألياف"
       ]
     },
     {
@@ -1075,55 +1075,55 @@ export default {
         "Decompression",
         "Feeding only",
         "Giving laxatives",
-        "Oxygen"
+        "Oxygen mask"
       ],
       ar: [
         "إزالة الضغط",
         "التغذية فقط",
         "إعطاء ملينات",
-        "أكسجين"
+        "قناع الأكسجين"
       ]
     },
     {
       en: [
         "Distal obstruction",
-        "Gastritis",
-        "Reflux",
-        "Migraine"
+        "Gastric inflammation issue",
+        "Upper gastric reflux",
+        "Headache migraine pain"
       ],
       ar: [
         "انسداد القناة الهضمية البعيدة",
-        "التهاب المعدة",
-        "ارتجاع",
-        "صداع نصفي"
+        "مشكلة التهاب المعدة",
+        "ارتجاع المعدة العلوي",
+        "ألم الصداع النصفي للرأس"
       ]
     },
     {
       en: [
         "Constant severe pain, fever and tachycardia",
-        "Mild cramps",
-        "Good appetite",
-        "Normal vitals"
+        "Mild abdominal cramps",
+        "Good patient appetite",
+        "Normal baseline vital sign numbers"
       ],
       ar: [
         "ألم حاد مستمر، حمى، وتسرع القلب",
-        "تقلصات خفيفة",
-        "شهية جيدة",
-        "علامات حيوية طبيعية"
+        "تقلصات البطن الخفيفة",
+        "شهية المريض الجيدة",
+        "أرقام العلامات الحيوية الأساسية الطبيعية"
       ]
     },
     {
       en: [
         "Post-operative opioid use and hypokalaemia",
-        "Hunger",
-        "Exercise",
-        "Sleep"
+        "Stomach hunger feeling",
+        "Regular vigorous exercise and early walking after surgery",
+        "Deep prolonged sleep"
       ],
       ar: [
         "استخدام المواد الأفيونية بعد الجراحة ونقص بوتاسيوم الدم",
-        "جوع",
-        "تمارين",
-        "نوم"
+        "شعور جوع المعدة",
+        "التمارين القوية المنتظمة والمشي المبكر بعد إجراء الجراحة للمريض",
+        "النوم العميق لفترات طويلة"
       ]
     },
     {
@@ -1143,7 +1143,7 @@ export default {
     {
       en: [
         "Abdominal X-ray or CT",
-        "Chest X-ray only",
+        "Chest X-ray imaging only",
         "ECG",
         "Ultrasound of heart"
       ],
@@ -1157,43 +1157,43 @@ export default {
     {
       en: [
         "Record and replace fluids and electrolytes as prescribed",
-        "Clamp the tube",
-        "Remove it",
-        "Ignore"
+        "Clamp the nasogastric tube",
+        "Completely remove the tube",
+        "Completely ignore the output"
       ],
       ar: [
         "تسجيل السوائل وتعويض السوائل والكهارل حسب الوصفة الطبية",
-        "إغلاق الأنبوب بمشبك",
-        "إزالته",
-        "تجاهل"
+        "إغلاق الأنبوب الأنفي المعدي بمشبك",
+        "إتمام إزالة الأنبوب بشكل كامل",
+        "تجاهل إخراج السوائل بشكل تام"
       ]
     },
     {
       en: [
         "Escalate urgently for suspected perforation",
-        "Give laxative",
-        "Encourage walking",
-        "Give food"
+        "Administer oral daily laxative",
+        "Encourage active hospital hallway walking",
+        "Administer heavy solid food"
       ],
       ar: [
         "التصعيد العاجل لاحتمال وجود ثقب",
-        "إعطاء ملين",
-        "تشجيع المشي",
-        "إعطاء طعام"
+        "إعطاء ملين فموي يومي بانتظام",
+        "تشجيع المشي النشط في ممر المستشفى",
+        "إعطاء طعام صلب ثقيل للمريض"
       ]
     },
     {
       en: [
         "Early mobilisation and electrolyte correction",
-        "Strict bed rest",
-        "High-dose opioids",
-        "Fasting for days"
+        "Strict bed rest without mobilisation for several days after surgery",
+        "Intravenous opioid medication",
+        "Prolonged fasting for days"
       ],
       ar: [
         "التحرك المبكر وتصحيح اضطرابات الكهارل",
-        "الراحة التامة في الفراش",
-        "جرعات عالية من المواد الأفيونية",
-        "الصيام لأيام"
+        "الراحة التامة في الفراش دون تحرك لعدة أيام بعد الجراحة",
+        "دواء الأفيون الوريدي",
+        "الصيام المطول لعدة أيام متواصلة"
       ]
     }
   ],
@@ -1201,169 +1201,169 @@ export default {
     {
       en: [
         "Right iliac fossa",
-        "Left shoulder",
-        "Epigastrium",
-        "Back"
+        "Left shoulder region",
+        "Epigastric region",
+        "Lower back region"
       ],
       ar: [
         "الحفرة الحرقفية اليمنى",
-        "الكتف الأيسر",
-        "الشراسيف",
-        "الظهر"
+        "منطقة الكتف الأيسر",
+        "منطقة الشراسيف",
+        "منطقة أسفل الظهر"
       ]
     },
     {
       en: [
         "Right lower quadrant",
         "Left upper quadrant",
-        "Chest",
-        "Groin only"
+        "Anterior chest area",
+        "Inguinal area only"
       ],
       ar: [
         "الربع السفلي الأيمن",
         "الربع العلوي الأيسر",
-        "الصدر",
+        "منطقة الصدر الأمامية",
         "المنطقة الأربية فقط"
       ]
     },
     {
       en: [
         "Nil by mouth",
-        "Eating",
+        "Eating food",
         "Taking laxatives",
         "Using heat packs"
       ],
       ar: [
         "الصيام التام عن الطعام والشراب",
-        "تناول الطعام",
-        "تناول ملينات",
+        "تناول الأطعمة",
+        "تناول الملينات",
         "استخدام كمادات ساخنة"
       ]
     },
     {
       en: [
         "Laxatives and heat packs",
-        "IV fluids",
-        "Analgesia",
-        "Antibiotics"
+        "Intravenous fluid therapy",
+        "Analgesic medication use",
+        "Antibiotic drug treatment"
       ],
       ar: [
         "الملينات وكمادات الحرارة",
-        "السوائل الوريدية",
-        "المسكنات",
-        "المضادات الحيوية"
+        "العلاج بالسوائل الوريدية",
+        "استخدام الأدوية المسكنة",
+        "العلاج بالأدوية المضادة"
       ]
     },
     {
       en: [
         "Perforation",
-        "Recovery",
-        "Gas",
+        "Full recovery",
+        "Bowel gas buildup",
         "Constipation"
       ],
       ar: [
         "ثقب",
-        "تعافي",
-        "غازات",
+        "التعافي التام",
+        "تراكم الغازات المعوية",
         "إمساك"
       ]
     },
     {
       en: [
         "High WCC and CRP",
-        "Low CRP",
-        "Low WCC",
-        "High glucose only"
+        "Low blood CRP level",
+        "Low white cell count",
+        "High blood glucose only"
       ],
       ar: [
         "ارتفاع تعداد خلايا الدم البيضاء والبروتين التفاعلي C",
-        "انخفاض البروتين التفاعلي C",
-        "انخفاض تعداد خلايا الدم البيضاء",
-        "ارتفاع الجلوكوز فقط"
+        "انخفاض مستوى بروتين C",
+        "انخفاض كرات الدم البيضاء",
+        "ارتفاع جلوكوز الدم فقط"
       ]
     },
     {
       en: [
         "Faster recovery and less pain",
-        "Longer stay always",
-        "More pain",
-        "More scars"
+        "Longer hospital stay",
+        "More severe post pain",
+        "More surgical scars"
       ],
       ar: [
         "تعافي أسرع وألم أقل",
-        "إقامة أطول دائماً",
-        "ألم أكثر",
-        "ندبات أكثر"
+        "فترة إقامة أطول بالمستشفى",
+        "ألم شديد لاحق أكثر",
+        "ندبات جراحية أكثر عدداً"
       ]
     },
     {
       en: [
         "Retained gas irritating the diaphragm",
-        "Heart attack",
-        "Wound infection",
-        "Pneumonia"
+        "Acute myocardial infarct",
+        "Surgical wound infection",
+        "Bacterial pneumonia case"
       ],
       ar: [
         "الغازات المحتبسة التي تهيج الحجاب الحاجز",
-        "نوبة قلبية",
-        "عدوى الجرح",
-        "التهاب رئوي"
+        "احتشاء عضلة القلب الحاد",
+        "عدوى الجرح الجراحي",
+        "حالة التهاب رئوي بكتيري"
       ]
     },
     {
       en: [
         "Fever with purulent wound discharge",
-        "Mild soreness",
-        "Good appetite",
-        "Walking"
+        "Mild surgical soreness",
+        "Good dietary appetite",
+        "Walking in corridors"
       ],
       ar: [
         "الحمى مع إفرازات جرح صديدية",
-        "ألم خفيف",
-        "شهية جيدة",
-        "المشي"
+        "ألم جراحي خفيف بسيط",
+        "شهية غذائية جيدة طبيعية",
+        "المشي في الممرات العامة"
       ]
     },
     {
       en: [
         "Escalate urgently for perforation and peritonitis",
-        "Give oral fluids",
-        "Give laxative",
-        "Observe"
+        "Give oral fluids and encourage eating a light meal",
+        "Administer laxatives",
+        "Observe patient state"
       ],
       ar: [
         "التصعيد العاجل لاحتمال وجود ثقب والتهاب البريتون",
-        "إعطاء سوائل عن طريق الفم",
-        "إعطاء ملين",
-        "مراقبة"
+        "إعطاء سوائل فموية وتشجيع تناول وجبة خفيفة في الوقت الحالي",
+        "إعطاء الأدوية الملينة",
+        "مراقبة حالة المريض"
       ]
     },
     {
       en: [
         "Ectopic pregnancy and ovarian causes",
-        "Hepatitis",
-        "Asthma",
-        "Gout"
+        "Viral hepatitis case",
+        "Bronchial asthma condition",
+        "Acute gout arthropathy"
       ],
       ar: [
         "الحمل خارج الرحم والأسباب المبييضية",
-        "التهاب الكبد",
-        "الربو",
-        "النقرس"
+        "حالة التهاب كبد فيروسي",
+        "حالة ربو تشعبي هوائي",
+        "اعتلال مفصلي نقرسي حاد"
       ]
     },
     {
       en: [
         "Infection, abscess or ileus",
-        "Normal recovery",
-        "Hunger",
-        "Anxiety only"
+        "Normal recovery process",
+        "Physical hunger feeling",
+        "Anxiety condition only"
       ],
       ar: [
         "عدوى، خراج، أو علوص",
-        "تعافي طبيعي",
-        "جوع",
-        "قلق فقط"
+        "عملية التعافي الطبيعية",
+        "شعور بالجوع الجسدي",
+        "حالة قلق نفسي فقط"
       ]
     }
   ],
@@ -1371,97 +1371,97 @@ export default {
     {
       en: [
         "Adenomatous polyps",
-        "Haemorrhoids",
-        "Appendix",
-        "Gallstones"
+        "Bleeding haemorrhoids",
+        "Inflamed appendix",
+        "Obstructing gallstones"
       ],
       ar: [
         "السلائل الغدية",
-        "البواسير",
-        "الزائدة الدودية",
-        "حصوات المرارة"
+        "البواسير النازفة",
+        "الزائدة الدودية الملتهبة",
+        "حصوات المرارة المنسدة"
       ]
     },
     {
       en: [
         "Pink to red and moist",
-        "Black",
-        "Pale and dry",
-        "Dusky"
+        "Necrotic black stoma",
+        "Pale dry stoma mucosa",
+        "Dusky cyanotic stoma tissue"
       ],
       ar: [
         "وردي إلى أحمر ورطب",
-        "أسود",
-        "شاحب وجاف",
-        "داكن اللون"
+        "الغرغرينا السوداء في الثغرة",
+        "الغشاء المخاطي للثغرة الجاف والشاحب",
+        "أنسجة الثغرة الزرقاء الداكنة"
       ]
     },
     {
       en: [
         "Faecal immunochemical test",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Diagnostic chest radiograph",
+        "Standard electrocardiogram",
+        "Pulmonary function spirometry"
       ],
       ar: [
         "اختبار الدم الخفي في البراز المناعي",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط كهربية القلب",
-        "قياس التنفس"
+        "صورة الأشعة السينية التشخيصية للصدر",
+        "تخطيط كهربية القلب القياسي",
+        "قياس وظائف التنفس الرئوي"
       ]
     },
     {
       en: [
         "High fibre diet and exercise",
-        "Processed meat",
-        "Smoking",
-        "Alcohol"
+        "Dietary processed meat intake",
+        "Regular cigarette smoking habits",
+        "Excessive daily alcohol consumption"
       ],
       ar: [
         "نظام غذائي غني بالأنسجة الألياف وممارسة الرياضة",
-        "اللحوم المصنعة",
-        "التدخين",
-        "الكحول"
+        "تناول اللحوم المصنعة الغذائية",
+        "عادات التدخين المنتظم للسجائر",
+        "الاستهلاك اليومي المفرط للكحول"
       ]
     },
     {
       en: [
         "Iron deficiency anaemia",
-        "Obstruction early",
-        "Tenesmus",
-        "Diarrhoea only"
+        "Early bowel lumen obstruction",
+        "Painful rectal tenesmus symptom",
+        "Intermittent watery diarrhoea only"
       ],
       ar: [
         "فقر الدم الناجم عن نقص الحديد",
-        "الانسداد المبكر",
-        "الزحير",
-        "الإسهال فقط"
+        "انسداد تجويف الأمعاء المبكر",
+        "عرض الزحير المستقيمي المؤلم",
+        "الإسهال المائي المتقطع فقط"
       ]
     },
     {
       en: [
         "Obstruction and change in bowel habit",
-        "Anaemia only",
-        "Jaundice",
-        "Cough"
+        "Systemic chronic anaemia only",
+        "Progressive jaundice with pale stools and dark urine",
+        "Persistent chronic cough"
       ],
       ar: [
         "الانسداد وتغير في عادات الأمعاء",
-        "فقر الدم فقط",
-        "اليرقان",
-        "السعال"
+        "فقر الدم المزمن الجهازى فقط",
+        "يرقان متقدم مع براز شاحب وبول داكن اللون بشكل واضح",
+        "السعال المزمن المستمر"
       ]
     },
     {
       en: [
         "CEA",
-        "CRP only",
+        "Inflammatory CRP level only",
         "TSH",
         "BNP"
       ],
       ar: [
         "مستضد السرطان المضغي (CEA)",
-        "بروتين التفاعل C فقط",
+        "مستوى بروتين التفاعل C الالتهابي فقط",
         "هرمون تنشيط الغدة الدرقية (TSH)",
         "الببتيد الناتريوتريك البشري (BNP)"
       ]
@@ -1470,70 +1470,70 @@ export default {
       en: [
         "Dusky or black colour",
         "Pink moist mucosa",
-        "Mild odour",
-        "Flatus"
+        "Foul microbial odour",
+        "Passing intestinal flatus"
       ],
       ar: [
         "اللون الداكن أو الأسود",
         "الغشاء المخاطي الوردي الرطب",
-        "رائحة خفيفة",
-        "الغازات المعوية"
+        "الرائحة المكروبية الكريهة",
+        "خروج الغازات المعوية"
       ]
     },
     {
       en: [
         "Maintain hydration due to high output",
-        "Restrict all fluids",
-        "Avoid salt",
-        "Skip meals"
+        "Aggressive fluid restriction plan",
+        "Strict dietary salt restriction",
+        "Skipping routine daily meals"
       ],
       ar: [
         "الحفاظ على الترطيب بسبب ارتفاع الإخراج",
-        "تقييد جميع السوائل",
-        "تجنب الملح",
-        "تخطي الوجبات"
+        "خطة تقييد السوائل العدوانية",
+        "تقييد ملح الطعام الصارم",
+        "تخطي الوجبات اليومية الروتينية"
       ]
     },
     {
       en: [
         "Report suspected obstruction",
-        "Give laxatives",
-        "Encourage food",
-        "Ignore"
+        "Prescribing oral laxatives",
+        "Encourage normal food and fluids by mouth as usual",
+        "Ignoring reported symptoms"
       ],
       ar: [
         "الإبلاغ عن الاشتباه في حدوث انسداد",
-        "إعطاء ملينات",
-        "تشجيع تناول الطعام",
-        "التجاهل"
+        "وصف الملينات الفموية",
+        "تشجيع الطعام والسوائل العادية عن طريق الفم كالمعتاد تماماً",
+        "تجاهل الأعراض المبلغ عنها"
       ]
     },
     {
       en: [
         "Refer for GI investigation",
-        "Iron only without tests",
-        "Reassure",
-        "Diet only"
+        "Oral iron therapy without diagnostic tests",
+        "Reassuring without medical investigation",
+        "Dietary modification only without referral"
       ],
       ar: [
         "الإحالة لإجراء تقييم للجهاز الهضمي",
-        "الحديد فقط بدون فحوصات",
-        "الطمأنة",
-        "النظام الغذائي فقط"
+        "علاج الحديد الفموي بدون فحوصات تشخيصية",
+        "الطمأنة بدون تحقيق طبي",
+        "تعديل النظام الغذائي فقط بدون إحالة"
       ]
     },
     {
       en: [
         "Acknowledge feelings and arrange stoma nurse and peer support",
-        "Dismiss",
-        "Avoid topic",
-        "Say it is easy"
+        "Dismissing patient emotional concerns completely",
+        "Avoiding the difficult emotional topic entirely",
+        "Telling the patient stoma care is easy"
       ],
       ar: [
         "الاعتراف بالمشاعر وترتيب ممرضة ستوما ودعم الأقران",
-        "الرفض",
-        "تجنب الموضوع",
-        "القول إنه أمر سهل"
+        "رفض المخاوف العاطفية للمريض تماما",
+        "تجنب الموضوع العاطفي الصعب كليا",
+        "إخبار المريض بأن العناية بالستوما سهلة"
       ]
     }
   ],
@@ -1541,29 +1541,29 @@ export default {
     {
       en: [
         "Sigmoid colon",
-        "Duodenum",
-        "Oesophagus",
-        "Stomach"
+        "Duodenal segment",
+        "Oesophageal region",
+        "Stomach organ"
       ],
       ar: [
         "القولون السيني",
-        "الإثنا عشر",
-        "المريء",
-        "المعدة"
+        "جزء الإثنا عشر",
+        "منطقة المريء",
+        "عضو المعدة"
       ]
     },
     {
       en: [
         "Left iliac fossa",
-        "Right shoulder",
+        "Right shoulder pain",
         "Epigastrium only",
-        "Chest"
+        "Chest wall pain"
       ],
       ar: [
         "الحفرة الحرقفية اليسرى",
-        "الكتف الأيمن",
+        "ألم الكتف الأيمن",
         "المنطقة الشرسوفية فقط",
-        "الصَدْر"
+        "ألم جدار الصدر"
       ]
     },
     {
@@ -1571,139 +1571,139 @@ export default {
         "High fibre",
         "Low fibre",
         "High fat only",
-        "Fasting"
+        "Fasting therapy"
       ],
       ar: [
         "عالي الألياف",
         "منخفض الألياف",
         "عالي الدهون فقط",
-        "الصيام"
+        "علاج الصيام"
       ]
     },
     {
       en: [
         "CT scan",
-        "Colonoscopy",
-        "Barium enema",
+        "Colonoscopy exam",
+        "Barium enema test",
         "Ultrasound of heart"
       ],
       ar: [
         "التصوير المقطعي المحوسب",
-        "تنظير القولون",
-        "حقنة الباريوم",
+        "فحص تنظير القولون",
+        "اختبار حقنة الباريوم",
         "الموجات فوق الصوتية للقلب"
       ]
     },
     {
       en: [
         "Risk of perforation",
-        "It is painless",
-        "It is expensive",
-        "It lowers fever"
+        "Procedure is painless",
+        "Test is very expensive",
+        "It lowers body fever"
       ],
       ar: [
         "خطر الانثقاب",
-        "إنه غير مؤلم",
-        "إنه مكلف",
-        "إنه خافض للحرارة"
+        "الإجراء غير مؤلم",
+        "الاختبار مكلف للغاية",
+        "إنه يخفض حرارة الجسم"
       ]
     },
     {
       en: [
         "Perforation and peritonitis",
-        "Gas",
-        "Hunger",
-        "Constipation"
+        "Intestinal gas buildup",
+        "Severe acute hunger",
+        "Bowel constipation issue"
       ],
       ar: [
         "الانثقاب والتهاب البريتون",
-        "الغازات",
-        "الجوع",
-        "الإمساك"
+        "تراكم الغازات المعوية",
+        "الجوع الشديد الحاد",
+        "مشكلة إمساك الأمعاء"
       ]
     },
     {
       en: [
         "Hartmann procedure",
-        "Appendectomy",
+        "Appendectomy surgery",
         "Cholecystectomy",
-        "Hernia repair"
+        "Hernia repair surgery"
       ],
       ar: [
         "عملية هارتمن",
-        "استئصال الزائدة الدودية",
+        "جراحة استئصال الزائدة",
         "استئصال المرارة",
-        "إصلاح الفتق"
+        "جراحة إصلاح الفتق"
       ]
     },
     {
       en: [
         "Colovesical fistula",
-        "Abscess",
-        "Haemorrhoid",
-        "Polyp"
+        "An intra-abdominal abscess beside the sigmoid colon",
+        "Anal haemorrhoid",
+        "Colonic polyp"
       ],
       ar: [
         "الناسور القولوني المثاني",
-        "الخراج",
-        "البواسير",
-        "السلائل"
+        "خراج داخل البطن بجوار القولون السيني في الجهة اليسرى",
+        "البواسير الشرجي",
+        "السلائل القولونية"
       ]
     },
     {
       en: [
         "NSAIDs and opioids",
-        "Paracetamol",
-        "Fluids",
-        "Fibre"
+        "Oral paracetamol drug",
+        "Intravenous fluids",
+        "Dietary fibre intake"
       ],
       ar: [
         "مضادات الالتهاب غير الستيرويدية والمواد الأفيونية",
-        "الباراسيتامول",
-        "السوائل",
-        "الألياف"
+        "دواء الباراسيتامول الفموي",
+        "السوائل الوريدية",
+        "تناول الألياف الغذائية"
       ]
     },
     {
       en: [
         "Start sepsis escalation immediately",
-        "Give oral fluids",
-        "Encourage fibre",
-        "Observe"
+        "Administer oral fluids",
+        "Encourage dietary fibre",
+        "Routine vital observe"
       ],
       ar: [
         "بدء تصعيد علاج تعفن الدم فوراً",
-        "إعطاء سوائل عن طريق الفم",
-        "تشجيع الألياف",
-        "الملاحظة"
+        "إعطاء سوائل فموية",
+        "تشجيع الألياف الغذائية",
+        "ملاحظة العلامات الروتينية"
       ]
     },
     {
       en: [
         "No need to avoid them",
-        "Avoid forever",
-        "Only eat seeds",
-        "Avoid all fibre"
+        "Avoid them forever",
+        "Only eat seed items",
+        "Avoid all fibre foods"
       ],
       ar: [
         "لا حاجة لتجنبها",
         "تجنبها للأبد",
-        "تناول البذور فقط",
-        "تجنب جميع الألياف"
+        "تناول بذور فقط",
+        "تجنب طعام الألياف"
       ]
     },
     {
       en: [
         "Colonoscopy to exclude cancer",
-        "No follow-up",
-        "Surgery always",
-        "Fasting"
+        "No clinical follow-up",
+        "Required surgery always",
+        "Prolonged fasting with no further investigation planned"
       ],
       ar: [
         "تنظير القولون لاستبعاد السرطان",
-        "بدون متابعة",
-        "الجراحة دائماً",
-        "الصيام"
+        "بدون متابعة سريرية",
+        "جراحة مطلوبة دائماً",
+        "الصيام المطول دون التخطيط لأي فحوصات إضافية لاحقة للمريض"
       ]
     }
   ],
@@ -1711,27 +1711,27 @@ export default {
     {
       en: [
         "Peritonitis",
-        "Gas",
-        "Hunger",
-        "Constipation"
+        "Bowel gas distension",
+        "Acute hunger state",
+        "Severe constipation"
       ],
       ar: [
         "التهاب البريتون",
-        "غازات",
-        "الجوع",
-        "الإمساك"
+        "انتفاخ غازات الأمعاء",
+        "حالة الجوع الشديد",
+        "إمساك شديد وحاد"
       ]
     },
     {
       en: [
         "Lie still",
-        "Walk around",
+        "Active walking around",
         "Curl and roll",
         "Want to run"
       ],
       ar: [
         "يستلقون بهدوء",
-        "يتجولون",
+        "التجول والتحرك بنشاط",
         "يتقورون ويتقلبون",
         "يرغبون في الجري"
       ]
@@ -1739,57 +1739,57 @@ export default {
     {
       en: [
         "ABC and IV access",
-        "Feeding",
-        "Walking",
-        "Discharge"
+        "Oral feeding",
+        "Ambulation walking",
+        "Hospital discharge"
       ],
       ar: [
         "مجرى التنفس والتنفس والدورة الدموية والحصول على خط وريدي",
-        "التغذية",
-        "المشي",
+        "التغذية الفموية",
+        "المشي والحركة",
         "الخروج من المستشفى"
       ]
     },
     {
       en: [
         "Nil by mouth",
-        "Normal diet",
+        "Regular normal diet",
         "Fluids orally",
-        "Snacks"
+        "Light snacks food"
       ],
       ar: [
         "لا شيء عن طريق الفم",
-        "نظام غذائي عادي",
+        "نظام غذائي عادي منتظم",
         "سوائل عن طريق الفم",
-        "وجبات خفيفة"
+        "وجبات خفيفة خفيفة"
       ]
     },
     {
       en: [
         "Peritonitis",
-        "Normal",
-        "Dehydration",
-        "Bleeding"
+        "Normal appearance",
+        "Body dehydration",
+        "Vascular bleeding"
       ],
       ar: [
         "التهاب البريتون",
-        "طبيعي",
-        "الجفاف",
-        "النزيف"
+        "مظهر طبيعي عادي",
+        "جفاف الجسم الكامل",
+        "النزيف والأوعية الدموية"
       ]
     },
     {
       en: [
         "250 per microlitre",
-        "10",
-        "50",
-        "100000"
+        "10 neutrophils per microlitre",
+        "50 neutrophils per microlitre",
+        "100000 neutrophils per microlitre"
       ],
       ar: [
         "250 لكل ميكرولتر",
-        "10",
-        "50",
-        "100000"
+        "10 عدلات لكل ميكرولتر من السائل",
+        "50 عدلة لكل ميكرولتر من السائل",
+        "100000 عدلة لكل ميكرولتر من السائل"
       ]
     },
     {
@@ -1809,71 +1809,71 @@ export default {
     {
       en: [
         "Falling urine output and BP",
-        "Good appetite",
-        "Warm skin",
-        "Normal HR"
+        "Healthy good appetite",
+        "Warm peripheral skin",
+        "Normal heart rate"
       ],
       ar: [
         "انخفاض إخراج البول وضغط الدم",
-        "شهية جيدة",
-        "جلد دافئ",
+        "شهية جيدة وصحية",
+        "جلد طرفي دافئ ودافئ",
         "معدل ضربات قلب طبيعي"
       ]
     },
     {
       en: [
         "Atelectasis and thrombosis",
-        "Hunger",
-        "Rash",
-        "Eye strain"
+        "Acute hunger feeling",
+        "Cutaneous skin rash",
+        "Visual eye strain"
       ],
       ar: [
         "انكماش الرئة والجلطات",
-        "الجوع",
-        "طفح جلدي",
-        "إجهاد العين"
+        "شعور الجوع الشديد",
+        "طفح جلدي ظاهري",
+        "إجهاد العين البصري"
       ]
     },
     {
       en: [
         "Start resuscitation and escalate for emergency surgery",
-        "Give oral analgesia",
-        "Observe",
-        "Encourage fluids"
+        "Administer oral analgesia medication",
+        "Observe quietly and repeat the vital signs in a few hours",
+        "Encourage oral fluids consumption"
       ],
       ar: [
         "بدء الإنعاش وإبلاغ الفريق الطبي لجراحة طارئة",
-        "إعطاء مسكنات عن طريق الفم",
-        "الملاحظة",
-        "تشجيع السوائل"
+        "إعطاء أدوية مسكنة عن طريق الفم",
+        "الملاحظة بهدوء وإعادة قياس العلامات الحيوية بعد بضع ساعات",
+        "تشجيع استهلاك السوائل الفموية"
       ]
     },
     {
       en: [
         "Diagnostic paracentesis",
-        "Discharge",
-        "No tests",
-        "High fibre diet"
+        "Immediate hospital discharge",
+        "No diagnostic tests",
+        "High fibre meal diet"
       ],
       ar: [
         "بزل تشخيصي للسوائل",
-        "الخروج من المستشفى",
-        "بدون فحوصات",
-        "نظام غذائي عالي الألياف"
+        "الخروج العاجل من المستشفى",
+        "بدون أي فحوصات تشخيصية",
+        "وجبة نظام غذائي غنية بالألياف"
       ]
     },
     {
       en: [
         "Wound discharge, fever and rising pain",
-        "Mild soreness",
-        "Walking",
-        "Appetite"
+        "Mild surgical soreness",
+        "Active patient walking",
+        "Normal food appetite"
       ],
       ar: [
         "إفرازات الجرح، الحمى وزيادة الألم",
-        "ألم خفيف",
-        "المشي",
-        "الشهية"
+        "ألم جراحي طفيف وخفيف",
+        "مشي المريض ونشاطه",
+        "شهية الطعام الطبيعية"
       ]
     }
   ],
@@ -1881,15 +1881,15 @@ export default {
     {
       en: [
         "Disappears on lying down",
-        "Is fixed",
-        "Is hot",
-        "Is black"
+        "Remains fixed in place",
+        "Feels hot to touch",
+        "Appears completely black"
       ],
       ar: [
         "يختفي عند الاستلقاء",
-        "ثابت",
-        "ساخن",
-        "أسود"
+        "يبقى ثابتاً في مكانه",
+        "يشعر بأنه ساخن عند اللمس",
+        "يظهر بلون أسود تماماً"
       ]
     },
     {
@@ -1909,29 +1909,29 @@ export default {
     {
       en: [
         "Heavy lifting and straining",
-        "Walking",
-        "Sleeping",
-        "Reading"
+        "Gentle physical walking activity",
+        "Extended resting in bed",
+        "Quiet book reading session"
       ],
       ar: [
         "رفع الأثقال الثقيلة والجهد",
-        "المشي",
-        "النوم",
-        "القراءة"
+        "نشاط المشي البدني الخفيف",
+        "الراحة الممتدة في السرير",
+        "جلسة قراءة الكتب الهادئة"
       ]
     },
     {
       en: [
         "Heavy lifting",
-        "Walking",
-        "Fluids",
-        "Rest"
+        "Physical walking",
+        "Oral fluid drinks",
+        "Prolonged body rest"
       ],
       ar: [
         "رفع الأثقال الثقيلة",
-        "المشي",
-        "السوائل",
-        "الراحة"
+        "المشي البدني",
+        "مشروبات السوائل الفموية",
+        "الراحة المطولة للجسم"
       ]
     },
     {
@@ -1951,99 +1951,99 @@ export default {
     {
       en: [
         "Severe pain, tender irreducible lump and vomiting",
-        "Painless lump",
-        "Reducible lump",
-        "Normal bowel"
+        "A painless soft lump that reduces easily when lying down",
+        "Reducible and non-tender mass",
+        "Normal bowel function and sounds"
       ],
       ar: [
         "ألم شديد، كتلة مؤلمة وغير قابلة ردها مع قيء",
-        "كتلة غير مؤلمة",
-        "كتلة قابلة للرد",
-        "أمعاء طبيعية"
+        "كتلة ناعمة غير مؤلمة تُرد بسهولة عند الاستلقاء على الظهر",
+        "كتلة قابلة للرد وغير مؤلمة بالضغط",
+        "وظيفة وأصوات أمعاء طبيعية تماماً"
       ]
     },
     {
       en: [
         "Reduce strain on the wound",
-        "Increase pain",
-        "Stop breathing",
-        "Cause nausea"
+        "Increase surgical pain",
+        "Stop breathing pattern",
+        "Cause frequent nausea"
       ],
       ar: [
         "تقليل الضغط على الجرح",
-        "زيادة الألم",
-        "وقف التنفس",
-        "إحداث الغثيان"
+        "زيادة الألم الجراحي",
+        "إيقاف نمط التنفس",
+        "إحداث الغثيان المتكرر"
       ]
     },
     {
       en: [
         "Inability to pass urine",
-        "Mild bruising",
-        "Tiredness",
-        "Appetite"
+        "Mild local bruising",
+        "General body tiredness",
+        "A temporary loss of appetite on the first day after surgery"
       ],
       ar: [
         "عدم القدرة على التبول",
-        "كدمات خفيفة",
-        "التعب",
-        "الشهية"
+        "كدمات موضعية خفيفة",
+        "التعب الجسدي العام",
+        "فقدان مؤقت للشهية في اليوم الأول بعد إجراء الجراحة"
       ]
     },
     {
       en: [
         "Reflux",
-        "Asthma only",
-        "Gout",
-        "Rash"
+        "Asthma-like symptoms",
+        "Gout symptoms",
+        "Skin rash condition"
       ],
       ar: [
         "الارتجاع المريئي",
-        "الربو فقط",
-        "النقرس",
-        "طفح جلدي"
+        "أعراض تشبه الربو",
+        "أعراض النقرس",
+        "حالة الطفح الجلدي"
       ]
     },
     {
       en: [
         "Escalate urgently and keep nil by mouth",
-        "Massage the lump",
-        "Give laxative",
-        "Observe"
+        "Firmly massage the irreducible lump",
+        "Give oral laxative medication to patient",
+        "Observe the patient condition in room"
       ],
       ar: [
         "إبلاغ الفريق الطبي فوراً والامتناع عن تناول أي شيء عن طريق الفم",
-        "تدليك الكتلة",
-        "إعطاء ملين",
-        "الملاحظة"
+        "تدليك الكتلة غير القابلة للرد بقوة",
+        "إعطاء دواء ملين فموياً للمريض",
+        "ملاحظة حالة المريض في الغرفة"
       ]
     },
     {
       en: [
         "Haematoma",
-        "Normal",
+        "Normal postoperative finding",
         "Constipation",
-        "Allergy"
+        "Allergic reaction"
       ],
       ar: [
         "ورم دموي",
-        "طبيعي",
+        "نتيجة جراحية طبيعية",
         "الإمساك",
-        "حساسية"
+        "تفاعل تحسسي"
       ]
     },
     {
       en: [
         "Avoid constipation, smoke cessation and gradual activity",
-        "Heavy lifting at once",
-        "Lie flat for weeks",
-        "No fluids"
+        "Perform heavy lifting at once",
+        "Lie flat in bed for weeks",
+        "Consume no fluids at any time"
       ],
       ar: [
         "تجنب الإمساك، الإقلاع عن التدخين والنشاط التدريجي",
-        "رفع الأثقال الثقيلة فوراً",
-        "الاستلقاء بشكل مسطح لأسابيع",
-        "بدون سوائل"
+        "القيام برفع الأثقال الثقيلة فوراً",
+        "الاستلقاء بشكل مسطح في السرير لأسابيع",
+        "عدم استهلاك أي سوائل في أي وقت"
       ]
     }
   ],
@@ -2065,57 +2065,57 @@ export default {
     {
       en: [
         "Pale, offensive and floating",
-        "Black",
-        "Watery clear",
-        "Hard"
+        "Dark tarry stool appearance",
+        "Watery clear fluid stool",
+        "Hard firm formed stool"
       ],
       ar: [
         "شاحب وذو رائحة كريهة وطافٍ",
-        "أسود",
-        "صافٍ مائي",
-        "صلب"
+        "مظهر براز قطرانى داكن اللون",
+        "براز سائل صافٍ مائي المظهر",
+        "براز صلب متماسك وقوي القوام"
       ]
     },
     {
       en: [
         "Lifelong gluten-free diet",
-        "Steroids only",
-        "Surgery",
-        "Antibiotics"
+        "Corticosteroid therapy alone",
+        "Surgical bowel resection",
+        "Broad spectrum antibiotics"
       ],
       ar: [
         "حمية خالية من الجلوتين مدى الحياة",
-        "مستحضرات الستيرويد فقط",
-        "جراحة",
-        "مضادات حيوية"
+        "علاج الكورتيكوستيرويد بمفرده",
+        "استئصال جراحي للأمعاء",
+        "مضادات حيوية واسعة النطاق"
       ]
     },
     {
       en: [
         "Tissue transglutaminase antibodies",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Routine chest radiograph scan",
+        "Standard 12 lead ECG tracing",
+        "Bedside spirometry lung test"
       ],
       ar: [
         "أجسام مضادة للترانسغلوتاميناس النسيجي",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب الكهربائي",
-        "قياس التنفس"
+        "فحص تصوير شعاعي روتيني للصدر",
+        "تخطيط قلب كهربائي قياسي بـ12 اتجاهاً",
+        "اختبار قياس وظائف الرئة بجانب السرير"
       ]
     },
     {
       en: [
         "Antibodies and biopsy may be falsely normal otherwise",
-        "To reduce pain",
-        "To lose weight",
-        "To check diet"
+        "To reduce abdominal pain and discomfort",
+        "To lose excess body weight safely",
+        "To check whether the usual diet is balanced and varied enough"
       ],
       ar: [
         "قد تكون الأجسام المضادة وخزعة الأنسجة طبيعية بشكل خاطئ بخلاف ذلك",
-        "لتقليل الألم",
-        "لإنقاص الوزن",
-        "للتحقق من النظام الغذائي"
+        "لتقليل ألم البطن والانزعاج المرتبط به",
+        "لإنقاص الوزن الزائد للجسم بشكل آمن",
+        "للتحقق مما إذا كان النظام الغذائي المعتاد متوازناً ومتنوعاً بما يكفي"
       ]
     },
     {
@@ -2135,15 +2135,15 @@ export default {
     {
       en: [
         "Dermatitis herpetiformis",
-        "Psoriasis only",
-        "Eczema only",
-        "Acne"
+        "Psoriasis skin condition only",
+        "Eczema skin dermatitis only",
+        "Acne vulgaris skin spots"
       ],
       ar: [
         "التهاب الجلد الهربسي الشكل",
-        "الصدفية فقط",
-        "الإكزيما فقط",
-        "حب الشباب"
+        "حالة الصدفية الجلدية فقط",
+        "التهاب الجلد الإكزيما فقط",
+        "بثور حب الشباب الشائع"
       ]
     },
     {
@@ -2163,57 +2163,57 @@ export default {
     {
       en: [
         "Sauces and some medicine fillers",
-        "Fresh fruit",
-        "Plain rice",
-        "Fresh meat"
+        "Fresh raw fruit snack items",
+        "Plain cooked white rice food",
+        "Fresh raw meat protein cuts"
       ],
       ar: [
         "الصلصات وبعض حشوات الأدوية",
-        "الفواكه الطازجة",
-        "الأرز العادي",
-        "اللحوم الطازجة"
+        "وجبات الفواكه الطازجة النيئة خفيفة",
+        "طعام الأرز الأبيض المطهو العادي",
+        "قطع بروتين اللحوم الطازجة النيئة"
       ]
     },
     {
       en: [
         "Explore hidden gluten and refer to a dietitian",
-        "Stop diet",
-        "Increase gluten",
-        "Ignore"
+        "Stop gluten free diet completely",
+        "Increase the amount of gluten eaten each day to build tolerance",
+        "Ignore symptoms and wait"
       ],
       ar: [
         "استقصاء الجلوتين الخفي والتحويل إلى أخصائي تغذية",
-        "إيقاف الحمية",
-        "زيادة الجلوتين",
-        "تجاهل الأمر"
+        "إيقاف الحمية الخالية من الجلوتين تماماً",
+        "زيادة كمية الجلوتين المتناولة يومياً لبناء قدرة على تحمله تدريجياً",
+        "تجاهل الأعراض والانتظار بدون تدخل"
       ]
     },
     {
       en: [
         "Osteoporosis or osteomalacia from calcium and vitamin D malabsorption",
-        "Gout",
-        "Tendinitis",
-        "Anxiety"
+        "Metabolic gout arthropathy arthritis",
+        "Chronic joint tendinitis inflammation",
+        "Generalized psychological anxiety stress"
       ],
       ar: [
         "هشاشة العظام أو لين العظام الناتج عن سوء امتصاص الكالسيوم وفيتامين D",
-        "النقرس",
-        "التهاب الأوتار",
-        "القلق"
+        "التهاب المفاصل النقري الاستقلابي المرضي",
+        "التهاب الأوتار المفصلية المزمن المرتبط",
+        "التوتر والقلق النفسي العام المصاحب"
       ]
     },
     {
       en: [
         "Hyposplenism increases infection risk",
-        "To lose weight",
-        "To treat rash",
-        "To reduce stool"
+        "To lose excess body weight safely",
+        "To treat skin rash lesions directly",
+        "To reduce bowel stool frequency daily"
       ],
       ar: [
         "قصور الطحال يزيد من خطر العدوى",
-        "لإنقاص الوزن",
-        "لعلاج الطفح الجلدي",
-        "لتقليل البراز"
+        "لإنقاص الوزن الزائد للجسم بشكل آمن",
+        "لعلاج آفات الطفح الجلدي بشكل مباشر",
+        "لتقليل تكرار براز الأمعاء اليومي"
       ]
     }
   ],
@@ -2221,155 +2221,155 @@ export default {
     {
       en: [
         "Alcohol and viral hepatitis",
-        "Asthma",
-        "Gout",
-        "Anaemia"
+        "Asthma pulmonary condition",
+        "Gout joint disease",
+        "Anaemia blood disorder"
       ],
       ar: [
         "الكحول والالتهاب الكبدي الفيروسي",
-        "الربو",
-        "النقرس",
-        "فقر الدم"
+        "حالة الربو الرئوية",
+        "مرض النقرس المفاصل",
+        "اضطراب الدم فقر الدم"
       ]
     },
     {
       en: [
         "Spider naevi",
-        "Wheeze",
-        "Tremor",
-        "Barrel chest"
+        "Wheeze sound",
+        "Tremor action",
+        "Barrel chest shape"
       ],
       ar: [
         "الوحمات العنكبوتية",
-        "الأزيز",
-        "الرعاش",
-        "الصدر البرميلي"
+        "صوت الأزيز",
+        "حركة الرعاش",
+        "شكل الصدر البرميلي"
       ]
     },
     {
       en: [
         "Weight and girth",
-        "Height",
-        "Vision",
-        "Hearing"
+        "Height metric",
+        "Vision acuity test",
+        "Hearing test"
       ],
       ar: [
         "الوزن ومحيط البطن",
-        "الطول",
-        "الرؤية",
-        "السمع"
+        "مقياس الطول",
+        "اختبار حدة الرؤية",
+        "اختبار السمع"
       ]
     },
     {
       en: [
         "Spironolactone",
-        "Insulin",
-        "Warfarin",
-        "Digoxin"
+        "Insulin hormone",
+        "Warfarin pill",
+        "Digoxin drug"
       ],
       ar: [
         "سبيرونولاكتون",
-        "الأنسولين",
-        "وارفارين",
-        "ديجوكسين"
+        "هرمون الأنسولين",
+        "دواء وارفارين",
+        "دواء ديجوكسين"
       ]
     },
     {
       en: [
         "Reduces overnight catabolism",
-        "Raises BP",
-        "Causes weight loss",
-        "Prevents bleeding"
+        "Raises the blood pressure during the night while asleep",
+        "Causes body mass loss",
+        "Prevents vascular bleeding"
       ],
       ar: [
         "يقلل من تقويض الأنسجة ليلاً",
-        "يرفع ضغط الدم",
-        "يسبب فقدان الوزن",
-        "يمنع النزيف"
+        "يرفع ضغط الدم أثناء الليل خلال ساعات النوم العميق",
+        "يسبب فقدان كتلة الجسم",
+        "يمنع النزيف الوعائي"
       ]
     },
     {
       en: [
         "Spontaneous bacterial peritonitis",
-        "Appendicitis",
-        "Hernia",
-        "Gastritis"
+        "Acute appendicitis inflammation",
+        "Abdominal wall hernia",
+        "Inflammatory gastritis condition"
       ],
       ar: [
         "التهاب البريتون البكتيري العفوي",
-        "التهاب الزائدة الدودية",
-        "الفتق",
-        "التهاب المعدة"
+        "التهاب الزائدة الحاد",
+        "فتق جدار البطن",
+        "حالة التهاب المعدة"
       ]
     },
     {
       en: [
         "Ultrasound every six months",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Thoracic X-ray imaging",
+        "Cardiac ECG rhythm test",
+        "Spirometry to measure the forced expiratory volume of the lungs"
       ],
       ar: [
         "الموجات فوق الصوتية كل ستة أشهر",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب الكهربائي",
-        "قياس التنفس"
+        "تصوير الصدر بالأشعة",
+        "اختبار نظم القلب الكهربائي",
+        "قياس التنفس لقياس حجم الزفير القسري في الرئتين بدقة"
       ]
     },
     {
       en: [
         "NSAIDs and sedatives",
-        "Vitamins",
-        "Lactulose",
-        "Spironolactone"
+        "Dietary supplement vitamins",
+        "Osmotic laxative lactulose",
+        "Diuretic spironolactone pill"
       ],
       ar: [
         "مضادات الالتهاب غير الستيرويدية والمهدئات",
-        "الفيتامينات",
-        "لاكتولوز",
-        "سبيرونولاكتون"
+        "مكملات الفيتامينات الغذائية",
+        "ملين لاكتولوز الأسموزي",
+        "حبة سبيرونولاكتون المدرة"
       ]
     },
     {
       en: [
         "Prolonged INR and low albumin",
-        "High haemoglobin",
-        "Low CRP",
-        "High calcium"
+        "Elevated red haemoglobin",
+        "Low inflammatory protein",
+        "Elevated serum calcium"
       ],
       ar: [
         "ارتفاع زمن INR وانخفاض الألبومين",
-        "ارتفاع الهيموجلوبين",
-        "انخفاض البروتين التفاعلي C",
-        "ارتفاع الكالسيوم"
+        "هيموجلوبين الأحمر المرتفع",
+        "بروتين الالتهاب المنخفض",
+        "كالسيوم المصل المرتفع"
       ]
     },
     {
       en: [
         "Hepatic encephalopathy and checks for triggers",
-        "Anxiety",
-        "Hunger",
-        "Boredom"
+        "Anxiety about the illness and being admitted to hospital",
+        "Hunger nutritional state",
+        "Boredom mental state"
       ],
       ar: [
         "اعتلال الدماغ الكبدي والتحقق من المحفزات",
-        "القلق",
-        "الجوع",
-        "الملل"
+        "القلق بشأن المرض والدخول إلى المستشفى للعلاج والمتابعة",
+        "الحالة الغذائية للجوع",
+        "الحالة العقلية للملل"
       ]
     },
     {
       en: [
         "Hepatorenal syndrome or dehydration",
-        "Normal",
-        "Asthma",
-        "Gout"
+        "Normal renal function",
+        "Asthma respiratory condition",
+        "Gout metabolic joint disorder"
       ],
       ar: [
         "متلازمة الكبد الكليوي أو الجفاف",
-        "طبيعي",
-        "الربو",
-        "النقرس"
+        "وظيفة الكلى الطبيعية",
+        "حالة الربو التنفسية",
+        "اضطراب المفاصل الاستقلابي النقرس"
       ]
     },
     {
@@ -2377,13 +2377,13 @@ export default {
         "I will avoid alcohol and ibuprofen",
         "I will drink wine moderately",
         "I will take ibuprofen for pain",
-        "I will skip lactulose"
+        "I will skip laxative syrup"
       ],
       ar: [
         "سأتجنب الكحول والإيبوبروفين",
         "سأشرب النبيذ باعتدال",
         "سأتناول الإيبوبروفين للألم",
-        "سأتخلى عن اللاكتولوز"
+        "سأترك شراب الملين"
       ]
     }
   ],
@@ -2393,41 +2393,41 @@ export default {
         "Ammonia",
         "Calcium",
         "Insulin",
-        "Iron"
+        "Iron mineral element"
       ],
       ar: [
         "الأمونيا",
         "الكالسيوم",
         "الأنسولين",
-        "الحديد"
+        "عنصر الحديد المعدني"
       ]
     },
     {
       en: [
         "A flapping tremor of outstretched hands",
-        "A rash",
-        "A cough",
-        "A murmur"
+        "A skin rash lesion",
+        "A persistent cough reflex",
+        "A cardiac murmur sound"
       ],
       ar: [
         "رعشة رفرافية في اليدين الممتدتين",
-        "طفح جلدي",
-        "سعال",
-        "نفخة قلبية"
+        "آفة طفح جلدي",
+        "منعكس سعال مستمر",
+        "صوت نفخة قلبية"
       ]
     },
     {
       en: [
         "2 to 3 soft stools daily",
-        "Hard stool",
-        "No stool",
-        "Watery stool 10 times"
+        "Hard formed stool consistency",
+        "No stool elimination output",
+        "Watery loose stool 10 times"
       ],
       ar: [
         "2 إلى 3 براز لين يومياً",
-        "براز صلب",
-        "لا براز",
-        "براز مائي 10 مرات"
+        "قوام براز صلب ومتشكل",
+        "عدم إخراج أي براز",
+        "براز مائي رخو 10 مرات"
       ]
     },
     {
@@ -2447,15 +2447,15 @@ export default {
     {
       en: [
         "GI bleeding or infection",
-        "Walking",
-        "Good sleep",
-        "Hydration"
+        "Physical walking activity",
+        "Good restorative sleep",
+        "Fluid hydration status"
       ],
       ar: [
         "نزيف الجهاز الهضمي أو العدوى",
-        "المشي",
-        "النوم الجيد",
-        "الترطيب"
+        "نشاط المشي البدني",
+        "نوم تصحيحي جيد",
+        "حالة ترطيب السوائل"
       ]
     },
     {
@@ -2476,84 +2476,84 @@ export default {
       en: [
         "Prevent recurrence",
         "Cause diarrhoea",
-        "Treat pain",
-        "Treat gout"
+        "Treat physical pain",
+        "Treat joint gout condition"
       ],
       ar: [
         "منع الانتكاس",
         "إحداث إسهال",
-        "علاج الألم",
-        "علاج النقرس"
+        "علاج الألم الجسدي",
+        "علاج حالة نقرس المفاصل"
       ]
     },
     {
       en: [
         "Day-night reversal",
         "Insomnia only",
-        "Normal sleep",
-        "Sleepwalking"
+        "Normal sleep pattern",
+        "Sleepwalking behavior"
       ],
       ar: [
         "انعكاس الليل والنهار",
         "الأرق فقط",
-        "النوم الطبيعي",
-        "المشي أثناء النوم"
+        "نمط النوم الطبيعي",
+        "سلوك المشي أثناء النوم"
       ]
     },
     {
       en: [
         "Adequate protein with late snack",
-        "Strict protein restriction",
-        "Starvation",
-        "High salt"
+        "Strict dietary protein restriction",
+        "Complete starvation period",
+        "High salt diet intake"
       ],
       ar: [
         "بروتين كافٍ مع وجبة خفيفة متأخرة",
-        "تقييد صارم للبروتين",
-        "الامتناع عن الطعام",
-        "ملح مرتفع"
+        "تقييد صارم للبروتين الغذائي",
+        "فترة امتناع تامة عن الطعام",
+        "تناول نظام غني بالملح"
       ]
     },
     {
       en: [
         "ABC, check vitals and escalate for GI bleed",
-        "Give sedative",
-        "Discharge",
-        "Give protein shake"
+        "Give a sedative to settle the confusion and help him sleep peacefully through the night",
+        "Discharge patient home now",
+        "Provide high protein shake drink"
       ],
       ar: [
         "تقييم مجرى الهواء والتنفس والدورة الدموية، فحص العلامات الحيوية والتصعيد لنزيف الجهاز الهضمي",
-        "إعطاء مهدئ",
-        "خروج المريض",
-        "إعطاء مخفوق البروتين"
+        "إعطاء مهدئ لتهدئة الارتباك ومساعدته على النوم بهدوء طوال ساعات الليل دون إزعاج أو مراقبة بسلام",
+        "خروج المريض للمنزل الآن",
+        "توفير مشروب مخفوق بروتين عالي"
       ]
     },
     {
       en: [
         "Report for dose review and check electrolytes and volume",
-        "Increase dose",
-        "Stop fluids",
-        "Ignore"
+        "Double lactulose drug dose",
+        "Completely stop oral fluids",
+        "Completely ignore the symptoms"
       ],
       ar: [
         "الإبلاغ لمراجعة الجرعة وفحص الكهارل والحجم",
-        "زيادة الجرعة",
-        "إيقاف السوائل",
-        "التجاهل"
+        "مضاعفة جرعة دواء اللاكتولوز",
+        "إيقاف السوائل الفموية تماماً",
+        "تجاهل الأعراض تماماً"
       ]
     },
     {
       en: [
         "Airway monitoring and nursing supervision",
-        "Free walking",
-        "Sedatives",
-        "Large meal"
+        "Unsupervised free walking activity",
+        "Sedatives to keep her asleep and prevent her wandering",
+        "Eat a large meal portion"
       ],
       ar: [
         "مراقبة مجرى الهواء والإشراف التمريضي",
-        "المشي الحر",
-        "المهدئات",
-        "وجبة كبيرة"
+        "نشاط مشي حر بدون إشراف",
+        "المهدئات لإبقائها نائمة ومنعها من التجول خارج السرير ليلاً",
+        "تناول وجبة طعام كبيرة الحجم"
       ]
     }
   ],
@@ -2575,99 +2575,99 @@ export default {
     {
       en: [
         "Caput medusae",
-        "Wheeze",
-        "Clubbing only",
-        "Rash"
+        "Respiratory wheeze sound",
+        "Digital clubbing only",
+        "Dermal skin rash eruption"
       ],
       ar: [
         "رأس الميدوسا (توسع الأوردة البطنية)",
-        "أزيز",
-        "تعقر الأصابع فقط",
-        "طفح جلدي"
+        "صوت أزيز تنفسي بالحالة",
+        "تعقر الأصابع باليد فقط",
+        "طفح جلدي ظاهر بالبشرة"
       ]
     },
     {
       en: [
         "ABC and large-bore access",
-        "Oral fluids",
-        "Food",
-        "Discharge"
+        "Oral fluid intake drinks",
+        "Solid food meal intake",
+        "Patient hospital discharge"
       ],
       ar: [
         "تقييم مجرى الهواء والتنفس والدورة الدموية وتوفير قنية وريدية واسعة",
-        "السوائل الفموية",
-        "الطعام",
-        "خروج المريض"
+        "شرب السوائل عبر الفم",
+        "تناول وجبات الطعام الغذائية",
+        "خروج المريض من المستشفى"
       ]
     },
     {
       en: [
         "Propranolol",
-        "Insulin",
+        "Insulin injection hormone",
         "Furosemide",
-        "Digoxin"
+        "Digoxin medication drug"
       ],
       ar: [
         "البروبرانولول",
-        "الأنسولين",
+        "هرمون حقن الأنسولين",
         "الفوروسيميد",
-        "الديجوكسين"
+        "دواء عقار الديجوكسين"
       ]
     },
     {
       en: [
         "Band ligation",
-        "Skin graft",
-        "Dialysis",
-        "Biopsy"
+        "Surgical skin graft area",
+        "Hemodialysis machine unit",
+        "Tissue biopsy procedure"
       ],
       ar: [
         "ربط الدوالي",
-        "طعم جلدي",
-        "غسيل كلوي",
-        "خزعة"
+        "منطقة طعم جلدي جراحي",
+        "وحدة جهاز غسيل الكلى",
+        "إجراء أخذ خزعة نسيجية"
       ]
     },
     {
       en: [
         "Terlipressin",
         "Adrenaline",
-        "Dopamine",
-        "Atropine"
+        "Dopamine infusion drug",
+        "Atropine injection drug"
       ],
       ar: [
         "الترليبريسين",
         "الأدرينالين",
-        "الدوبامين",
-        "الأتروبين"
+        "دواء تسريب الدوبامين",
+        "دواء حقن الأتروبين"
       ]
     },
     {
       en: [
         "It raises portal pressure and rebleeding",
-        "It lowers BP",
-        "It causes fever",
-        "It stops clotting"
+        "It significantly lowers blood pressure levels",
+        "It directly causes acute body fever episodes",
+        "It completely stops normal blood clotting action"
       ],
       ar: [
         "يرفع الضغط البابي ويعيد النزيف",
-        "يخفض ضغط الدم",
-        "يسبب حمى",
-        "يوقف التخثر"
+        "إنه يخفض مستويات ضغط الدم بشكل ملحوظ",
+        "إنه يسبب نوبات حمى جسمية حادة مباشرة",
+        "إنه يوقف عملية تخثر الدم الطبيعية تماماً"
       ]
     },
     {
       en: [
         "Chest pain and dysphagia",
-        "Mild thirst",
-        "Better appetite",
-        "Walking"
+        "Mild throat thirst sensation",
+        "Better daily appetite status",
+        "Active patient walking motion"
       ],
       ar: [
         "ألم في الصدر وصعوبة في البلع",
-        "عطش خفيف",
-        "شهية أفضل",
-        "المشي"
+        "إحساس بالعطش الخفيف بالحلق",
+        "حالة شهية يومية أفضل حالاً",
+        "حركة مشي للمريض بنشاط تام"
       ]
     },
     {
@@ -2687,43 +2687,43 @@ export default {
     {
       en: [
         "Start resuscitation and call for urgent endoscopy",
-        "Give oral fluids",
-        "Give aspirin",
-        "Observe"
+        "Administer prescribed oral fluids by mouth route",
+        "Administer oral aspirin medication pill for pain",
+        "Strictly observe vital signs without any action"
       ],
       ar: [
         "بدء الإنعاش وطلب منظار عاجل",
-        "إعطاء سوائل فموية",
-        "إعطاء الأسبرين",
-        "المراقبة"
+        "إعطاء السوائل الموصوفة عن طريق الفم للمريض",
+        "إعطاء حبة دواء الأسبرين الفموية لتسكين الألم",
+        "مراقبة العلامات الحيوية بدقة دون أي إجراء علاجي"
       ]
     },
     {
       en: [
         "I should not stop it suddenly and report dizziness",
-        "I can stop it when well",
-        "I take extra doses",
-        "I avoid checking pulse"
+        "I can safely stop taking it when feeling well again",
+        "I always take extra medication doses when needed badly",
+        "I avoid checking my daily heart pulse rate regularly"
       ],
       ar: [
         "يجب ألا أوقفه فجأة والإبلاغ عن الدوار",
-        "يمكنني إيقافه عندما أكون بصحة جيدة",
-        "أخذ جرعات إضافية",
-        "أتجنب قياس النبض"
+        "يمكنني التوقف عن تناوله بأمان عندما أكون بصحة جيدة",
+        "دوماً آخذ جرعات دواء إضافية عندما تكون الحاجة ماسة",
+        "أتجنب فحص معدل نبض قلبي اليومي بصورة منتظمة تماماً"
       ]
     },
     {
       en: [
         "Hepatic encephalopathy",
-        "Anxiety only",
-        "Hunger",
-        "Boredom"
+        "Anxiety symptoms only",
+        "Stomach hunger feeling",
+        "Hospital room boredom"
       ],
       ar: [
         "اعتلال الدماغ الكبدي",
-        "قلق فقط",
-        "جوع",
-        "ملل"
+        "أراض القلق النفسي فقط",
+        "شعور بجوع المعدة حقاً",
+        "ملل غرفة المستشفى طوال"
       ]
     }
   ],
@@ -2731,56 +2731,56 @@ export default {
     {
       en: [
         "Faecal-oral route",
-        "Needles only",
-        "Mosquitoes",
-        "Cough"
+        "Contaminated needle exposure",
+        "Vector-borne mosquito bites",
+        "Airborne respiratory cough"
       ],
       ar: [
         "الطريق البرازي الفموي",
-        "الإبر فقط",
-        "البعوض",
-        "السعال"
+        "التعرض للإبر الملوثة",
+        "لسعات البعوض الناقل للأمراض",
+        "السعال التنفسي المحمول جواً"
       ]
     },
     {
       en: [
         "Vaccination",
         "Antibiotics",
-        "Fluids",
-        "Rest"
+        "Oral hydration fluids",
+        "Bedrest management"
       ],
       ar: [
         "التطعيم",
         "المضادات الحيوية",
-        "السوائل",
-        "الراحة"
+        "سوائل التروية الفموية",
+        "إدارة الراحة في السرير"
       ]
     },
     {
       en: [
         "Dark urine and pale stool",
-        "Clear urine",
-        "Black stool",
-        "Green urine"
+        "Clear renal urine output",
+        "Gastrointestinal black stool",
+        "Abnormal green urine excretion"
       ],
       ar: [
         "بول داكن وبراز شاحب",
-        "بول صافٍ",
-        "براز أسود",
-        "بول أخضر"
+        "إخراج البول الكلوي الصافي",
+        "البراز الأسود بالجهاز الهضمي",
+        "إفراز البول الأخضر غير الطبيعي"
       ]
     },
     {
       en: [
         "Curable with antivirals",
-        "Incurable",
-        "Treated with steroids",
+        "Permanently incurable condition",
+        "Managed with steroid therapy",
         "Vaccine-preventable"
       ],
       ar: [
         "قابل للشفاء بمضادات الفيروسات",
-        "غير قابل للشفاء",
-        "يُعالج بالستيرويدات",
+        "حالة غير قابلة للشفاء نهائياً",
+        "يُدار بالعلاج بالستيرويدات",
         "يمكن الوقاية منه باللقاح"
       ]
     },
@@ -2801,99 +2801,99 @@ export default {
     {
       en: [
         "Wash, report and seek post-exposure advice",
-        "Ignore",
-        "Squeeze hard and wait",
-        "Continue work"
+        "Ignore the puncture wound completely",
+        "Squeeze wound hard and wait",
+        "Continue your daily work routine"
       ],
       ar: [
         "الغسل والتبليغ وطلب المشورة بعد التعرض",
-        "التجاهل",
-        "العصر بقوة والانتظار",
-        "مواصلة العمل"
+        "تجاهل وخزة الجرح تماماً",
+        "عصر الجرح بقوة والانتظار",
+        "مواصلة روتين العمل اليومي"
       ]
     },
     {
       en: [
         "Standard and enteric precautions",
-        "Airborne",
-        "Droplet only",
-        "None"
+        "Strict airborne respiratory isolation",
+        "Droplet precaution measures only",
+        "No special infection control actions"
       ],
       ar: [
         "الاحتياطات القياسية واحتياطات الجهاز الهضمي",
-        "المحمولة جواً",
-        "القطرات فقط",
-        "لا شيء"
+        "العزل التنفسي الصارم جواً",
+        "تدابير احتياطات القطرات فقط",
+        "لا توجد إجراءات خاصة لمكافحة العدوى"
       ]
     },
     {
       en: [
         "Newborns of infected mothers",
-        "Healthy adults",
-        "Older adults only",
-        "Children with colds"
+        "Healthy adult community members",
+        "Older adult population only",
+        "Pediatric children with viral colds"
       ],
       ar: [
         "حديثو الولادة لأمهات مصابات",
-        "البالغون الأصحاء",
-        "كبار السن فقط",
-        "الأطفال المصابون بنزلات البرد"
+        "أفراد مجتمع البالغين الأصحاء",
+        "فئة كبار السن فقط",
+        "الأطفال المصابون بنزلات البرد الفيروسية"
       ]
     },
     {
       en: [
         "Excess paracetamol",
-        "Vitamin C",
-        "Water",
-        "Fibre"
+        "Dietary vitamin C supplement",
+        "Pure drinking hydration water",
+        "Plant dietary nutrient fibre"
       ],
       ar: [
         "الباراسيتامول الزائد",
-        "فيتامين C",
-        "الماء",
-        "الألياف"
+        "مكمل فيتامين C الغذائي",
+        "ماء تروية الشرب النقي",
+        "ألياف المغذيات النباتية الغذائية"
       ]
     },
     {
       en: [
         "Report urgently for suspected liver failure",
-        "Reassure",
-        "Give sedative",
-        "Encourage fluids"
+        "Reassure the patient that bruising is expected and needs no review",
+        "Administer a prescribed central sedative",
+        "Encourage oral intake of fluids"
       ],
       ar: [
         "الإبلاغ بشكل عاجل للاشتباه في فشل كبدي",
-        "الطمأنة",
-        "إعطاء مهدئ",
-        "تشجيع تناول السوائل"
+        "طمأنة المريض بأن الكدمات متوقعة ولا تحتاج إلى أي مراجعة طبية",
+        "إعطاء مهدئ مركزي موصوف",
+        "تشجيع تناول السوائل عن طريق الفم"
       ]
     },
     {
       en: [
         "Family should be screened and vaccinated",
-        "Isolate",
-        "No action",
-        "Share razors"
+        "Isolate family members in room",
+        "No medical action is necessary",
+        "Share personal grooming razors safely"
       ],
       ar: [
         "يجب فحص أفراد العائلة وتطعيمهم",
-        "العزل",
-        "لا يوجد إجراء",
-        "مشاركة أمواس الحلاقة"
+        "عزل أفراد العائلة في الغرفة",
+        "لا يوجد إجراء طبي ضروري",
+        "مشاركة أمواس الحلاقة الشخصية بأمان"
       ]
     },
     {
       en: [
         "I will wash hands and drink safe water",
-        "I will share cups",
-        "I will skip vaccines",
-        "I will eat street food only"
+        "I will share drinking cups daily",
+        "I will skip recommended vaccines entirely",
+        "I will eat street food vendors only"
       ],
       ar: [
         "سأغسل يدي وأشرب ماءً آمناً",
-        "سأشارك الأكواب",
-        "سأتخلى عن اللقاحات",
-        "سأتناول طعام الشارع فقط"
+        "سأشارك أكواب الشرب يومياً",
+        "سأتخلى عن اللقاحات الموصى بها تماماً",
+        "سأتناول طعام باعة الشارع فقط"
       ]
     }
   ],
@@ -2901,13 +2901,13 @@ export default {
     {
       en: [
         "Paracetamol",
-        "Vitamin C",
+        "Ascorbic acid",
         "Iron tablet only",
         "Insulin only"
       ],
       ar: [
         "الباراسيتامول",
-        "فيتامين C",
+        "حمض الأسكوربيك",
         "أقراص الحديد فقط",
         "الأنسولين فقط"
       ]
@@ -2915,27 +2915,27 @@ export default {
     {
       en: [
         "N-acetylcysteine",
-        "Naloxone",
-        "Flumazenil",
-        "Atropine"
+        "Opioid antidote",
+        "Benzodiazepine antagonist",
+        "Anticholinergic drug"
       ],
       ar: [
         "إن-أستيل سيستهين",
-        "نالوكسون",
-        "فلومازينيل",
-        "أتروبين"
+        "مضاد الأفيونات",
+        "ناهض البنزوديازيبين",
+        "دواء مضاد الكولين"
       ]
     },
     {
       en: [
         "Raised INR",
-        "Low CRP",
+        "Inflammation test",
         "High HbA1c",
         "High sodium"
       ],
       ar: [
         "ارتفاع INR",
-        "انخفاض CRP",
+        "اختبار الالتهاب",
         "ارتفاع HbA1c",
         "ارتفاع الصوديوم"
       ]
@@ -2943,13 +2943,13 @@ export default {
     {
       en: [
         "30 degrees",
-        "Flat",
+        "Horizontal",
         "90 degrees chair",
         "Head down"
       ],
       ar: [
         "30 درجة",
-        "مسطح",
+        "وضعية مسطحة",
         "كرسي بزاوية 90 درجة",
         "الرأس للأسفل"
       ]
@@ -2957,14 +2957,14 @@ export default {
     {
       en: [
         "Blood glucose",
-        "Weight",
-        "Height",
+        "Body mass",
+        "Patient body height",
         "Temperature of room"
       ],
       ar: [
         "سكر الدم",
-        "الوزن",
-        "الطول",
+        "كتلة الجسم",
+        "طول جسم المريض",
         "درجة حرارة الغرفة"
       ]
     },
@@ -2972,98 +2972,98 @@ export default {
       en: [
         "Hypertension and bradycardia",
         "Hypotension and tachycardia",
-        "Fever only",
-        "Rash"
+        "Fever with increased body temperature",
+        "Skin rash with localized erythema"
       ],
       ar: [
         "ارتفاع ضغط الدم وبطء القلب",
         "انخفاض ضغط الدم وتسارع القلب",
-        "حمى فقط",
-        "طفح جلدي"
+        "حمى مع زيادة في درجات حرارة الجسم",
+        "طفح جلدي مع احمرار موضعي ظاهر"
       ]
     },
     {
       en: [
         "Sedatives",
         "Dextrose",
-        "NAC",
+        "Antidote infusion",
         "Antibiotics when indicated"
       ],
       ar: [
         "المهدئات",
         "الدكستروز",
-        "NAC",
+        "تسريب الترياق",
         "المضادات الحيوية عند الإشارة إليها"
       ]
     },
     {
       en: [
         "Acute kidney injury",
-        "Gout",
-        "Asthma",
-        "Eczema"
+        "Joint uric acid",
+        "Bronchial asthma",
+        "Skin eczema"
       ],
       ar: [
         "قصور الكلى الحاد",
-        "النقرس",
-        "الربو",
-        "الأكزيما"
+        "حمض يوريك المفاصل",
+        "الربو القصباتي",
+        "أكزيما الجلد"
       ]
     },
     {
       en: [
         "Marks severity and prognosis",
-        "Shows glucose",
-        "Shows sodium",
-        "Shows weight"
+        "Shows blood glucose level",
+        "Shows serum sodium level",
+        "Shows patient body weight"
       ],
       ar: [
         "يحدد الشدة والإنذار",
-        "يظهر الجلوكوز",
-        "يظهر الصوديوم",
-        "يظهر الوزن"
+        "يظهر مستوى جلوكوز الدم",
+        "يظهر مستوى صوديوم المصل",
+        "يظهر وزن جسم المريض"
       ]
     },
     {
       en: [
         "Escalate urgently for raised ICP",
-        "Give sedative",
-        "Observe",
-        "Give oral fluid"
+        "Administer calming sedative drug",
+        "Observe patient condition closely",
+        "Give oral fluid replacement therapy"
       ],
       ar: [
         "التصعيد بشكل عاجل لارتفاع الضغط القحفي",
-        "إعطاء مهدئ",
-        "الملاحظة",
-        "إعطاء سائل عن طريق الفم"
+        "إعطاء دواء مهدئ مهدئ",
+        "ملاحظة حالة المريض عن كثب",
+        "إعطاء علاج تعويض السوائل الفموية"
       ]
     },
     {
       en: [
         "Give IV glucose per protocol and recheck",
-        "Give insulin",
-        "Give oral tea",
-        "Ignore"
+        "Administer subcutaneous insulin injection",
+        "Administer warm oral sweet tea drink",
+        "Ignore abnormal laboratory test result"
       ],
       ar: [
         "إعطاء جلوكوز وريدي حسب البروتوكول وإعادة الفحص",
-        "إعطاء الأنسولين",
-        "إعطاء شاي فموي",
-        "التجاهل"
+        "إعطاء حقنة الأنسولين تحت الجلد",
+        "إعطاء مشروب الشاي الحلو الفموي الدافئ",
+        "تجاهل نتيجة اختبار المختبر غير الطبيعية"
       ]
     },
     {
       en: [
         "Early in suspected ALF",
-        "After discharge",
-        "Never",
-        "After one month"
+        "After hospital discharge",
+        "Never contact transplant unit",
+        "After one month follow-up"
       ],
       ar: [
         "مبكراً عند الاشتباه بالفشل الكبدي الحاد",
-        "بعد الخروج",
-        "أبداً",
-        "بعد شهر واحد"
+        "بعد الخروج من المستشفى",
+        "عدم الاتصال بوحدة الزراعة أبداً",
+        "بعد متابعة لمدة شهر واحد"
       ]
     }
   ],
@@ -3071,14 +3071,14 @@ export default {
     {
       en: [
         "Fatty meals",
-        "Exercise",
-        "Sleep",
+        "Physical exercise",
+        "Night sleep duration",
         "Cold drinks"
       ],
       ar: [
         "الوجبات الدسمة",
-        "التمارين الرياضية",
-        "النوم",
+        "التمارين البدنية",
+        "مدة النوم الليلية",
         "المشروبات الباردة"
       ]
     },
@@ -3086,42 +3086,42 @@ export default {
       en: [
         "Ultrasound",
         "Chest X-ray",
-        "ECG",
-        "Bone scan"
+        "Cardiac ECG test",
+        "Skeletal bone scan"
       ],
       ar: [
         "الموجات فوق الصوتية",
         "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب (ECG)",
-        "مسح العظام"
+        "فحص تخطيط القلب الكهربائي",
+        "فحص مسح العظام الهيكلية"
       ]
     },
     {
       en: [
         "Cholecystitis",
         "Appendicitis",
-        "Gastritis",
-        "Hernia"
+        "Stomach gastritis",
+        "Abdominal hernia wall"
       ],
       ar: [
         "التهاب المرارة",
         "التهاب الزائدة الدودية",
-        "التهاب المعدة",
-        "الفتق"
+        "التهاب بطانة المعدة",
+        "فتق جدار البطن الأمامي"
       ]
     },
     {
       en: [
         "Cholecystectomy",
-        "Antacids",
-        "Diet only",
-        "Steroids"
+        "Oral antacid drugs",
+        "Strict diet restriction only",
+        "Oral steroid hormone drugs"
       ],
       ar: [
         "استئصال المرارة",
-        "مضادات الحموضة",
-        "النظام الغذائي فقط",
-        "الستيرويدات"
+        "أدوية مضادات الحموضة الفموية",
+        "قيود النظام الغذائي الصارم فقط",
+        "أدوية هرمونات الستيرويد الفموية"
       ]
     },
     {
@@ -3141,99 +3141,99 @@ export default {
     {
       en: [
         "ERCP",
-        "Chest X-ray",
-        "ECG",
-        "CT head"
+        "Thoracic chest X-ray image test",
+        "Cardiac ECG rhythm strip tracing",
+        "Cranial head CT scan examination"
       ],
       ar: [
         "تصوير الأقنية الصفراوية والبنكرياس بالمنظار (ERCP)",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب (ECG)",
-        "التصوير المقطعي للرأس"
+        "فحص تصوير الصدر بالأشعة السينية الصدرية",
+        "تخطيط إيقاع ضربات القلب الكهربائي السطحي",
+        "فحص التصوير المقطعي المحوسب لرأس الدماغ"
       ]
     },
     {
       en: [
         "Bile duct obstruction",
-        "Gastritis",
-        "Dehydration only",
-        "Anaemia"
+        "Stomach gastritis process",
+        "Dehydration fluid deficit state only",
+        "Systemic blood anaemia condition"
       ],
       ar: [
         "انسداد القناة الصفراوية",
-        "التهاب المعدة",
-        "الجفاف فقط",
-        "فقر الدم"
+        "عملية التهاب جدار المعدة",
+        "حالة نقص السوائل والجفاف فقط",
+        "حالة فقر الدم في الجهاز الدوري"
       ]
     },
     {
       en: [
         "Gas irritating the diaphragm",
-        "MI",
-        "Infection",
-        "Stone"
+        "Myocardial infarction heart event",
+        "Postoperative surgical wound infection",
+        "Residual common bile duct stone"
       ],
       ar: [
         "تهيج الغشاء الحاجز بسبب الغازات",
-        "احتشاء عضلة القلب (MI)",
-        "عدوى",
-        "حصوة"
+        "حدث احتشاء عضلة القلب القلبي",
+        "عدوى الجرح الجراحي بعد العملية",
+        "حصوة القناة الصفراوية المشتركة المتبقية"
       ]
     },
     {
       en: [
         "Obesity",
-        "Age",
-        "Sex",
+        "Chronological age",
+        "Biological sex",
         "Family history"
       ],
       ar: [
         "السمنة",
-        "العمر",
-        "الجنس",
+        "العمر الزمني",
+        "الجنس البيولوجي",
         "التاريخ العائلي"
       ]
     },
     {
       en: [
         "Escalate for suspected cholangitis and sepsis",
-        "Give oral diet",
-        "Observe",
-        "Discharge"
+        "Resume normal oral food diet feeding",
+        "Continue routine clinical observation monitoring",
+        "Process routine hospital discharge paperwork"
       ],
       ar: [
         "إبلاغ الطبيب للاشتباه في التهاب القنوات الصفراوية والإنتان",
-        "إعطاء نظام غذائي عن طريق الفم",
-        "الملاحظة",
-        "الخروج من المستشفى"
+        "استئناف تغذية الطعام الفموي العادي الطبيعي",
+        "متابعة مراقبة الملاحظة السريرية الروتينية المستمرة",
+        "معالجة أوراق خروج المريض الروتينية من المستشفى"
       ]
     },
     {
       en: [
         "Bile leak",
-        "Normal",
-        "Gas",
-        "Constipation"
+        "Normal postoperative healing",
+        "Intestinal gas bloating",
+        "Bowel constipation blockage"
       ],
       ar: [
         "تسرب عصارة صفراوية",
-        "طبيعي",
-        "غازات",
-        "إمساك"
+        "التئام جراحي طبيعي بعد العملية",
+        "انتفاخ الغازات المعوية البطنية",
+        "انسداد الإمساك المعوي البرازي"
       ]
     },
     {
       en: [
         "Gradual weight loss reduces risk",
-        "Fast diet is best",
-        "Avoid all food",
-        "Take fat only"
+        "Rapid weight loss crash diet",
+        "Complete starvation food avoidance plan",
+        "High dietary fat intake consumption"
       ],
       ar: [
         "فقدان الوزن التدريجي يقلل الخطر",
-        "الحمية السريعة هي الأفضل",
-        "تجنب جميع الأطعمة",
-        "تناول الدهون فقط"
+        "حمية فقدان الوزن السريع القاسية",
+        "خطة تجنب الطعام والصيام الكاملة",
+        "تناول استهلاك الدهون الغذائية العالية"
       ]
     }
   ],
@@ -3241,37 +3241,37 @@ export default {
     {
       en: [
         "Gallstones and alcohol",
-        "Asthma and eczema",
-        "Gout and anaemia",
-        "Cold and cough"
+        "Severe asthma and eczema",
+        "Recurrent gout and anaemia",
+        "Severe cold and cough"
       ],
       ar: [
         "حصوات المرارة والكحول",
-        "الربو والإكزيما",
-        "النقرس وفقر الدم",
-        "البرد والسعال"
+        "الربو الشديد والإكزيما",
+        "النقرس المتكرر وفقر الدم",
+        "البرد والسعال الشديد"
       ]
     },
     {
       en: [
         "Leaning forward",
-        "Lying flat",
-        "Exercise",
-        "Eating"
+        "Supine flat lying position",
+        "Strenuous physical exercise",
+        "Heavy food eating process"
       ],
       ar: [
         "الانحناء للأمام",
-        "الاستلقاء بشكل مسطح",
-        "التمارين الرياضية",
-        "تناول الطعام"
+        "وضعية الاستلقاء المسطح",
+        "التمارين الرياضية الشاقة",
+        "عملية تناول الطعام الثقيل"
       ]
     },
     {
       en: [
         "Lipase",
         "Troponin",
-        "TSH",
-        "INR"
+        "Thyroid stimulating hormone",
+        "International normalised ratio"
       ],
       ar: [
         "الليباز",
@@ -3283,29 +3283,29 @@ export default {
     {
       en: [
         "Periumbilical bruising",
-        "Facial rash",
-        "Joint swelling",
-        "Pupil change"
+        "Generalized facial skin rash",
+        "Painful joint swelling condition",
+        "Abnormal pupil light change"
       ],
       ar: [
         "كدمات حول السرة",
-        "طفح وجهي",
-        "تورم المفاصل",
-        "تغير الحدقة"
+        "طفح جلدي وجهي عام",
+        "حالة تورم المفاصل المؤلمة",
+        "تغير ضوء الحدقة غير الطبيعي"
       ]
     },
     {
       en: [
         "IV fluids and oxygen",
-        "Heavy meal",
-        "Walking",
-        "Laxatives"
+        "Consuming heavy food meal",
+        "Continuous fast walking exercise",
+        "Oral laxative medication intake"
       ],
       ar: [
         "السوائل الوريدية والأكسجين",
-        "وجبة دسمة",
-        "المشي",
-        "الملينات"
+        "تناول وجبة طعام دسمة",
+        "تمرين المشي السريع المستمر",
+        "تناول أدوية الملينات الفموية"
       ]
     },
     {
@@ -3313,69 +3313,69 @@ export default {
         "Calcium",
         "Chloride only",
         "Zinc only",
-        "Iron"
+        "Serum iron level"
       ],
       ar: [
         "الكالسيوم",
         "الكلوريد فقط",
         "الزنك فقط",
-        "الحديد"
+        "مستوى حديد المصل"
       ]
     },
     {
       en: [
         "Not routinely recommended",
-        "Always",
-        "Weekly",
-        "Required"
+        "Always indicated prophylactically",
+        "Administered weekly routinely",
+        "Required for all patients"
       ],
       ar: [
         "لا يُنصح بها روتينياً",
-        "دائماً",
-        "أسبوعياً",
-        "مطلوبة"
+        "مشار بها دائماً للوقاية",
+        "تعطى أسبوعياً بشكل روتينى",
+        "مطلوبة لجميع المرضى"
       ]
     },
     {
       en: [
         "Early orally or enterally as tolerated",
-        "After weeks",
-        "Never",
-        "Only IV"
+        "After many weeks",
+        "Never start nutrition",
+        "Only IV nutrition"
       ],
       ar: [
         "مبكرًا عن طريق الفم أو التغذية المعوية حسب تحمل المريض",
-        "بعد أسابيع",
-        "أبدًا",
-        "عن طريق الوريد فقط"
+        "بعد عدة أسابيع",
+        "عدم البدء بالتغذية أبدًا",
+        "التغذية الوريدية فقط"
       ]
     },
     {
       en: [
         "ARDS",
-        "Gout",
-        "Eczema",
-        "Constipation"
+        "Acute gout",
+        "Severe eczema",
+        "Bowel constipation"
       ],
       ar: [
         "متلازمة الضائقة التنفسية الحادة (ARDS)",
-        "النقرس",
-        "الإكزيما",
-        "الإمساك"
+        "النقرس الحاد",
+        "الإكزيما الشديدة",
+        "إمساك الأمعاء"
       ]
     },
     {
       en: [
         "Escalate urgently for organ failure and give oxygen",
-        "Give oral fluids",
-        "Observe",
-        "Walk"
+        "Give oral fluids and encourage deep breathing without oxygen",
+        "Observe patient",
+        "Walk patient"
       ],
       ar: [
         "إبلاغ الفريق الطبي عاجلاً للاشتباه في فشل الأعضاء وإعطاء الأكسجين",
-        "إعطاء سوائل عن طريق الفم",
-        "الملاحظة",
-        "المشي"
+        "إعطاء سوائل فموية وتشجيع التنفس العميق دون إعطاء أكسجين إضافي إضافي إطلاقاً",
+        "ملاحظة المريض",
+        "مشي المريض"
       ]
     },
     {
@@ -3395,15 +3395,15 @@ export default {
     {
       en: [
         "During the same admission for mild disease",
-        "After years",
-        "Never",
-        "After alcohol"
+        "After many years",
+        "Never remove the gallbladder, whatever the future risk of recurrence",
+        "After alcohol cessation"
       ],
       ar: [
         "خلال نفس فترة التنويم للحالات الخفيفة",
-        "بعد سنوات",
-        "أبدًا",
-        "بعد الكحول"
+        "بعد سنوات عديدة",
+        "عدم استئصال المرارة أبداً مهما كان خطر تكرار النوبات مستقبلاً",
+        "بعد التوقف عن الكحول"
       ]
     }
   ],
@@ -3411,43 +3411,43 @@ export default {
     {
       en: [
         "Long-term alcohol use",
-        "Vitamin C",
-        "Exercise",
-        "Hunger"
+        "Dietary vitamin C intake",
+        "Physical body exercise",
+        "Prolonged daily hunger state"
       ],
       ar: [
         "استخدام الكحول على المدى الطويل",
-        "فيتامين سي",
-        "التمارين الرياضية",
-        "الجوع"
+        "تناول فيتامين سي الغذائي",
+        "التمارين البدنية للجسم",
+        "حالة الجوع اليومي المطول"
       ]
     },
     {
       en: [
         "With the first mouthfuls of meals",
-        "After meals",
-        "At bedtime",
-        "Weekly"
+        "Taken after main meals",
+        "Taken strictly at bedtime",
+        "Taken once weekly schedule"
       ],
       ar: [
         "مع اللقمات الأولى من الوجبات",
-        "بعد الوجبات",
-        "عند وقت النوم",
-        "أسبوعياً"
+        "تؤخذ بعد الوجبات الرئيسية",
+        "تؤخذ بصرامة عند وقت النوم",
+        "تؤخذ حسب جدول أسبوعي واحد"
       ]
     },
     {
       en: [
         "Pancreatic head tumour",
-        "Gastritis",
-        "Reflux",
-        "Constipation"
+        "Gastric mucosal inflammation",
+        "Gastroesophageal reflux",
+        "Bowel movement constipation"
       ],
       ar: [
         "ورم رأس البنكرياس",
-        "التهاب المعدة",
-        "الارتجاع",
-        "الإمساك"
+        "التهاب الغشاء المخاطي للمعدة",
+        "الارتجاع المعدي المريئي",
+        "إمساك حركة الأمعاء"
       ]
     },
     {
@@ -3467,113 +3467,113 @@ export default {
     {
       en: [
         "Lipase deficiency",
-        "Excess bile",
-        "Infection",
-        "Low fibre"
+        "Excess bile secretion",
+        "Gastrointestinal infection",
+        "Dietary low fibre intake"
       ],
       ar: [
         "نقص إنزيم الإبيز",
-        "فائض العصارة الصفراوية",
-        "العدوى",
-        "انخفاض الألياف"
+        "فائض إفراز العصارة الصفراوية",
+        "العدوى المعدية المعوية",
+        "انخفاض تناول الألياف الغذائية"
       ]
     },
     {
       en: [
         "Palpable non-tender gallbladder with jaundice",
-        "Painful lump",
-        "Rash",
-        "Cough"
+        "Painful abdominal lump condition",
+        "Generalized dermal skin rash",
+        "Persistent dry cough symptom"
       ],
       ar: [
         "مرارة محسوسة غير مؤلمة مع اليرقان",
-        "كتلة مؤلمة",
-        "طفح جلدي",
-        "سعال"
+        "حالة الكتلة البطنية المؤلمة",
+        "طفح الجلد الجلدي المعمم",
+        "عراض السعال الجاف المستمر"
       ]
     },
     {
       en: [
         "Whipple procedure",
-        "Appendectomy",
-        "Hernia repair",
-        "Colectomy"
+        "Surgical appendectomy",
+        "Abdominal hernia repair",
+        "Surgical bowel colectomy"
       ],
       ar: [
         "إجراء ويبل",
-        "استئصال الزائدة الدودية",
-        "إصلاح الفتق",
-        "استئصال القولون"
+        "استئصال الزائدة الجراحي",
+        "إصلاح فتق البطن",
+        "استئصال القولون المعوي الجراحي"
       ]
     },
     {
       en: [
         "CA 19-9",
-        "PSA",
+        "Prostate specific antigen",
         "AFP only",
-        "TSH"
+        "Thyroid stimulating hormone"
       ],
       ar: [
         "CA 19-9",
-        "PSA",
+        "مستضد البروستاتا النوعي",
         "AFP فقط",
-        "TSH"
+        "هرمون تحفيز الغدة الدرقية"
       ]
     },
     {
       en: [
         "A, D, E and K",
-        "C only",
-        "B6 only",
-        "None"
+        "Vitamin C supplement only",
+        "Vitamin B6 supplement only",
+        "No vitamin supplements"
       ],
       ar: [
         "A و D و E و K",
-        "C فقط",
-        "B6 فقط",
-        "لاشيء"
+        "مكمل فيتامين سي فقط",
+        "مكمل فيتامين B6 فقط",
+        "بلا مكملات فيتامينات"
       ]
     },
     {
       en: [
         "Non-judgemental support and addiction referral",
-        "Scold",
-        "Increase opioids only",
-        "Ignore"
+        "Scold patient for drinking behavior",
+        "Increase the opioid dose only, without any other support offered",
+        "Ignore patient complaints completely"
       ],
       ar: [
         "دعم خالٍ من الأحكام والإحالة لعلاج الإدمان",
-        "التوبيخ",
-        "زيادة المسكنات فقط",
-        "التجاهل"
+        "توبيخ المريض على سلوك الشرب",
+        "زيادة جرعة الأفيون فقط دون تقديم أي دعم آخر للمريض إطلاقاً",
+        "تجاهل شكاوى المريض تماما"
       ]
     },
     {
       en: [
         "Delayed gastric emptying",
-        "Hunger",
-        "Normal",
-        "Anxiety"
+        "Sensation of physical hunger",
+        "Normal post-surgical recovery state",
+        "Situational patient anxiety state"
       ],
       ar: [
         "تأخر تفريغ المعدة",
-        "الجوع",
-        "طبيعي",
-        "القلق"
+        "الإحساس بالجوع الجسدي",
+        "حالة التعافي الطبيعي بعد الجراحة",
+        "حالة قلق المريض الظرفية"
       ]
     },
     {
       en: [
         "Request palliative care and analgesic review",
-        "Withhold opioids",
-        "Delay",
-        "Give paracetamol only"
+        "Withhold prescribed opioid medications",
+        "Delay pain management intervention",
+        "Administer paracetamol drug only"
       ],
       ar: [
         "طلب الرعاية التلطيفية ومراجعة المسكنات",
-        "حجب المواد الأفيونية",
-        "التأخير",
-        "إعطاء الباراسيتامول فقط"
+        "حجب الأدوية الأفيونية الموصوفة",
+        "تأخير تدخل إدارة الألم",
+        "إعطاء دواء الباراسيتامول فقط"
       ]
     }
   ],
@@ -3581,42 +3581,42 @@ export default {
     {
       en: [
         "A wound communicating with the break",
-        "Intact skin",
-        "No pain",
-        "No swelling"
+        "Completely intact skin over the site of the broken bone",
+        "Absence of localized body pain",
+        "Absence of tissue swelling"
       ],
       ar: [
         "جرح متواصل مع مكان الكسر",
-        "جلد سليم",
-        "لا يوجد ألم",
-        "لا يوجد تورم"
+        "جلد سليم تماماً فوق موضع العظم المكسور دون أي جرح",
+        "غياب ألم الجسم الموضعي",
+        "غياب تورم الأنسجة"
       ]
     },
     {
       en: [
         "Neurovascular status",
-        "Pain only",
-        "Nutrition",
-        "Infection"
+        "Isolated patient pain assessment",
+        "Nutritional status assessment",
+        "Wound infection monitoring"
       ],
       ar: [
         "الحالة الوعائية العصبية",
-        "الألم فقط",
-        "التغذية",
-        "العدوى"
+        "تقييم ألم المريض المعزول",
+        "تقييم الحالة الغذائية",
+        "مراقبة عدوى الجروح"
       ]
     },
     {
       en: [
         "Immobilising the limb",
-        "Massaging it",
-        "Weight bearing",
+        "Gentle massaging of the limb",
+        "Immediate weight bearing action",
         "Straightening forcefully"
       ],
       ar: [
         "تثبيت الطرف",
-        "تدليكه",
-        "تحميل الوزن",
+        "تدليك الطرف اللطيف",
+        "إجراء تحمل الوزن الفوري",
         "التقويم بقوة"
       ]
     },
@@ -3637,113 +3637,113 @@ export default {
     {
       en: [
         "Compartment syndrome",
-        "Normal healing",
-        "Muscle strain",
-        "Anxiety"
+        "Normal expected bone healing",
+        "Simple skeletal muscle strain",
+        "General patient psychological anxiety"
       ],
       ar: [
         "متلازمة الحيز",
-        "الالتئام الطبيعي",
-        "إجهاد عضلي",
-        "القلق"
+        "التئام العظام الطبيعي المتوقع",
+        "إجهاد العضلات الهيكلية البسيط",
+        "قلق المريض النفسي العام"
       ]
     },
     {
       en: [
         "Long bones such as femur",
-        "Finger",
-        "Rib only",
-        "Skull only"
+        "Small finger bone fracture",
+        "Isolated rib bone fracture",
+        "Isolated skull bone fracture"
       ],
       ar: [
         "العظام الطويلة مثل عظمة الفخذ",
-        "الإصبع",
-        "الضلع فقط",
-        "الجمجمة فقط"
+        "كسر عظمة الإصبع الصغيرة",
+        "كسر عظمة الضلع المعزولة",
+        "كسر عظمة الجمجمة المعزولة"
       ]
     },
     {
       en: [
         "Antibiotics, tetanus and sterile dressing",
-        "Washing with soap only",
-        "Leaving open",
-        "Weight bearing"
+        "Washing with sterile soap solution",
+        "Leaving open for natural drainage",
+        "Early weight bearing ambulation"
       ],
       ar: [
         "المضادات الحيوية، الكزاز، والضماد المعقم",
-        "الغسيل بالماء والصابون فقط",
-        "الترك مفتوحاً",
-        "تحميل الوزن"
+        "الغسيل بمحلول الصابون المعقم",
+        "الترك مفتوحاً للتصريف الطبيعي",
+        "المشي مع تحمل الوزن المبكر"
       ]
     },
     {
       en: [
         "Pale cold limb with absent pulse",
-        "Warm pink limb",
-        "Bruising only",
-        "Itching"
+        "Warm pink vascular extremity",
+        "Localized bruising manifestation only",
+        "Isolated dermal itching sensation"
       ],
       ar: [
         "طرف بارد شاحب مع غياب النبض",
-        "طرف دافئ وردي",
-        "كدمات فقط",
-        "الحكة"
+        "طرف وعائي دافئ وردي",
+        "تظهر كدمات موضعية فقط",
+        "إحساس حكة جلدي معزول"
       ]
     },
     {
       en: [
         "Fat embolism",
-        "Gout",
+        "Acute joint gout inflammation",
         "Cellulitis",
-        "Dehydration"
+        "Systemic cellular dehydration state"
       ],
       ar: [
         "الانسداد الدهني",
-        "النقرس",
+        "التهاب المفاصل النقري الحاد",
         "التهاب النسيج الخلوي",
-        "الجفاف"
+        "حالة جفاف الخلايا الجهازية"
       ]
     },
     {
       en: [
         "Report urgently as possible compartment syndrome",
-        "Give more analgesia and wait",
-        "Tighten the cast",
-        "Apply heat"
+        "Administer oral analgesia and monitor vitals",
+        "Tighten the rigid plaster cast further",
+        "Apply localized warm thermal compress"
       ],
       ar: [
         "الإبلاغ بشكل عاجل كاحتمال الإصابة بمتلازمة الحيز",
-        "إعطاء مسكنات إضافية والانتظار",
-        "شد الجبيرة",
-        "تطبيق الحرارة"
+        "إعطاء مسكنات فموية ومراقبة العلامات الحيوية",
+        "شد الجبيرة الجبسية الصلبة أكثر",
+        "تطبيق كمادة حرارية دافئة موضعية"
       ]
     },
     {
       en: [
         "Fat embolism",
-        "Asthma",
-        "Gout",
-        "Anxiety"
+        "Acute chronic asthma bronchospasm",
+        "Acute joint gout inflammation",
+        "General patient emotional anxiety state"
       ],
       ar: [
         "الانسداد الدهني",
-        "الربو",
-        "النقرس",
-        "القلق"
+        "تشنج القصبات الربوي المزمن الحاد",
+        "التهاب المفاصل النقري الحاد",
+        "حالة القلق العاطفي العام للمريض"
       ]
     },
     {
       en: [
         "Start resuscitation, avoid pelvic rocking and apply binder per protocol",
-        "Walk him",
-        "Roll him repeatedly",
-        "Give oral fluids"
+        "Help the injured patient walk",
+        "Roll him over repeatedly in bed",
+        "Give oral fluids quickly and sit the patient up to drink them comfortably"
       ],
       ar: [
         "بدء الإنعاش، وتجنب هز الحوض، ووضع حزام الحوض حسب البروتوكول",
-        "إمشاؤه",
-        "تدحرجه بشكل متكرر",
-        "إعطاء السوائل عن طريق الفم"
+        "مساعدة المريض المصاب على المشي",
+        "تدحرجه مراراً وتكراراً في السرير",
+        "إعطاء سوائل فموية بسرعة وإجلاس المريض ليشربها براحة تامة دون مساعدة"
       ]
     }
   ],
@@ -3751,43 +3751,43 @@ export default {
     {
       en: [
         "Palms of hands",
-        "Fingertips",
+        "Using active fingertips",
         "Hard objects",
-        "Pressure"
+        "Direct application of pressure"
       ],
       ar: [
         "باطن الكفين",
-        "أطراف الأصابع",
+        "استخدام أطراف الأصابع النشطة",
         "الأجسام الصلبة",
-        "الضغط"
+        "التطبيق المباشر للضغط"
       ]
     },
     {
       en: [
         "Elevated above heart level",
-        "Hanging down",
-        "Covered tightly",
-        "Heated"
+        "Hanging down unsupported",
+        "Covered tightly with plastic",
+        "Heated directly with external lamps"
       ],
       ar: [
         "مرفوعاً فوق مستوى القلب",
-        "متدلياً لأسفل",
-        "مغطى بإحكام",
-        "مُسخناً"
+        "متدلياً دون دعم كاف",
+        "مغطى بإحكام بالبلاستيك",
+        "مُسخناً مباشرة بمصابيح خارجية"
       ]
     },
     {
       en: [
         "Sharp objects to scratch",
         "Fingers moving",
-        "Elevation",
-        "Pillows outside"
+        "Elevation of the limb",
+        "Pillows outside the cast"
       ],
       ar: [
         "الأجسام الحادة للخدش",
         "تحريك الأصابع",
-        "الرفع",
-        "الوسائد في الخارج"
+        "رفع الطرف المصاب",
+        "الوسائد خارج الجبيرة"
       ]
     },
     {
@@ -3807,27 +3807,27 @@ export default {
     {
       en: [
         "Cold pale or blue fingers",
-        "Pink warm fingers",
-        "Mild itch",
-        "Dry cast"
+        "Pink warm fingers that move freely and feel normal",
+        "Mild localized skin itch",
+        "Completely dry hard cast"
       ],
       ar: [
         "أصابع باردة شاحبة أو زرقاء",
-        "أصابع وردية دافئة",
-        "حكة خفيفة",
-        "جبيرة جافة"
+        "أصابع وردية دافئة تتحرك بحرية ويشعر بها المريض طبيعية",
+        "حكة جلدية خفيفة موضعية",
+        "جبيرة صلبة جافة تماماً"
       ]
     },
     {
       en: [
         "Infection",
-        "Fever",
+        "Systemic fever",
         "Diarrhoea",
         "Weight loss"
       ],
       ar: [
         "العدوى",
-        "الحمى",
+        "الحمى الجهازية",
         "الإسهال",
         "فقدان الوزن"
       ]
@@ -3835,85 +3835,85 @@ export default {
     {
       en: [
         "Leg exercises and thromboprophylaxis",
-        "Bed rest only",
-        "Crossing legs",
-        "Avoid fluids"
+        "Maintaining strict bed rest only",
+        "Crossing lower extremities together",
+        "Complete avoidance of oral fluids"
       ],
       ar: [
         "تمارين الساق والوقاية من الجلطات العميقة",
-        "الراحة في السرير فقط",
-        "تقاطع الساقين",
-        "تجنب السوائل"
+        "الحفاظ على الراحة التامة بالسرير فقط",
+        "تقاطع الأطراف السفلية معاً",
+        "التجنب التام للسوائل الفموية"
       ]
     },
     {
       en: [
         "Protein, calcium and vitamin D",
-        "Sugar only",
-        "Low protein",
-        "Fat only"
+        "High refined sugar intake only",
+        "Very low dietary protein intake",
+        "High dietary fat intake only"
       ],
       ar: [
         "البروتين والكالسيوم وفيتامين د",
-        "السكر فقط",
-        "منخفض البروتين",
-        "الدهون فقط"
+        "تناول السكر المكرر العالي فقط",
+        "تناول البروتين الغذائي المنخفض جداً",
+        "تناول الدهون الغذائية العالية فقط"
       ]
     },
     {
       en: [
         "Infection or pressure sore",
-        "Normal drying",
-        "Allergy",
-        "Cold"
+        "Normal cast material drying",
+        "Systemic allergic drug reaction",
+        "Mild environmental cold exposure"
       ],
       ar: [
         "العدوى أو تقرح الضغط",
-        "الجفاف الطبيعي",
-        "الحساسية",
-        "البرودة"
+        "جفاف مادة الجبيرة الطبيعي",
+        "تفاعل تحسسي جهازي للأدوية",
+        "التعرض للبرودة البيئية الخفيفة"
       ]
     },
     {
       en: [
         "Elevate, check neurovascular status and report urgently",
-        "Wait",
-        "Give more fluids",
-        "Apply ice only"
+        "Wait for the next clinical shift",
+        "Give more intravenous fluids and wait for the pain to settle",
+        "Apply cold ice packs locally only"
       ],
       ar: [
         "رفع الساق، وفحص الحالة العصبي وعائية، والإبلاغ بشكل عاجل",
-        "الانتظار",
-        "إعطاء المزيد من السوائل",
-        "وضع الثلج فقط"
+        "الانتظار حتى وردية العمل السريري التالية",
+        "إعطاء المزيد من السوائل الوريدية والانتظار حتى يخف الألم تدريجياً",
+        "وضع كمادات ثلج باردة محلياً فقط"
       ]
     },
     {
       en: [
         "Report suspected pin site infection",
-        "Remove pin",
-        "Apply cream only",
-        "Ignore"
+        "Surgically remove the metal pin",
+        "Apply medicated topical cream only",
+        "Completely ignore the clinical finding"
       ],
       ar: [
         "الإبلاغ عن الاشتباه في عدوى موضع الدبوس",
-        "إزالة الدبوس",
-        "وضع الكريم فقط",
-        "التجاهل"
+        "إزالة الدبوس المعدني جراحياً",
+        "وضع كريم موضعي علاجي فقط",
+        "تجاهل النتيجة السريرية تماماً"
       ]
     },
     {
       en: [
         "I will move my toes and call if numb",
-        "I will scratch with a knitting needle",
-        "I will get it wet",
-        "I will trim it"
+        "I will scratch inside with a knitting needle",
+        "I will get it wet during my daily shower",
+        "I will trim the rough edges of it myself"
       ],
       ar: [
         "سأحرك أصابعي وأتصل إذا شعرت بتنميل",
-        "سأحك بإبرة حياكة",
-        "سأعرضها للبلل",
-        "سأقوم بتقليمها"
+        "سأحك من الداخل باستخدام إبرة حياكة",
+        "سأعرضها للبلل خلال استحمامي اليومي",
+        "سأقوم بتقليم الحواف الخشنة بنفسي"
       ]
     }
   ],
@@ -3921,15 +3921,15 @@ export default {
     {
       en: [
         "Shortened and externally rotated",
-        "Lengthened",
-        "Internally rotated",
-        "Normal"
+        "Permanently lengthened leg posture",
+        "Internally rotated foot position",
+        "Completely normal limb alignment"
       ],
       ar: [
         "قصير ومُدار للخارج",
-        "طويل",
-        "مُدار للداخل",
-        "طبيعي"
+        "وضعية الساق المطولة بشكل دائم",
+        "وضع القدم المدارة للداخل",
+        "محاذاة الطرف الطبيعية تماماً"
       ]
     },
     {
@@ -3937,27 +3937,27 @@ export default {
         "Within 36 hours",
         "After 2 weeks",
         "After 1 month",
-        "Never"
+        "Never performed surgically"
       ],
       ar: [
         "خلال 36 ساعة",
         "بعد أسبوعين",
         "بعد شهر واحد",
-        "أبداً"
+        "لا يتم إجراؤها جراحياً أبداً"
       ]
     },
     {
       en: [
         "Older women with osteoporosis",
-        "Young athletes",
-        "Children",
-        "Healthy men aged 20"
+        "Young athletic individuals",
+        "Pediatric patients",
+        "Healthy men aged 20 years"
       ],
       ar: [
         "النساء الأكبر سناً المصابات بهشاشة العظام",
-        "الرياضيون الشباب",
-        "الأطفال",
-        "الرجال الأصحاء في سن 20"
+        "الأفراد الرياضيون الشباب",
+        "المرضى الأطفال",
+        "رجال أصحاء تبلغ أعمارهم 20 عاماً"
       ]
     },
     {
@@ -3965,125 +3965,125 @@ export default {
         "The day after",
         "After one week",
         "After one month",
-        "Never"
+        "Never mobilized postop"
       ],
       ar: [
         "في اليوم التالي",
         "بعد أسبوع واحد",
         "بعد شهر واحد",
-        "أبداً"
+        "لا يتم تحريكه بعد الجراحة أبداً"
       ]
     },
     {
       en: [
         "Avoid flexion beyond 90 degrees",
-        "Cross legs",
-        "Deep squats",
-        "Sit low often"
+        "Cross the lower legs together",
+        "Perform deep squatting exercises",
+        "Sit on low furniture frequently"
       ],
       ar: [
         "تجنب الثني لأكثر من 90 درجة",
-        "تقاطع الساقين",
-        "القرفصاء العميقة",
-        "الجلوس منخفضاً بشكل متكرر"
+        "تقاطع الساقين السفليين معاً",
+        "أداء تمارين القرفصاء العميقة",
+        "الجلوس على أثاث منخفض بشكل متكرر"
       ]
     },
     {
       en: [
         "Delirium",
-        "Eczema",
-        "Gout",
+        "Eczema skin rash",
+        "Gout joint inflammation",
         "Migraine"
       ],
       ar: [
         "الهذيان",
-        "الإكزيما",
-        "النقرس",
+        "طفح جلدي بالإكزيما",
+        "التهاب المفاصل النقرسي",
         "الصداع النصفي"
       ]
     },
     {
       en: [
         "Low-molecular-weight heparin",
-        "Paracetamol",
-        "Antacid",
-        "Insulin"
+        "Oral paracetamol analgesic tablet",
+        "Oral antacid suspension medicine",
+        "Subcutaneous insulin injection dose"
       ],
       ar: [
         "هيبارين منخفض الوزن الجزيئي",
-        "باراسيتامول",
-        "مضاد الحموضة",
-        "إنسولين"
+        "قرص مسكن باراسيتامول عن طريق الفم",
+        "دواء معلق مضاد للحموضة بالفم",
+        "جرعة حقن إنسولين تحت الجلد"
       ]
     },
     {
       en: [
         "Bisphosphonate with calcium and vitamin D",
-        "Rest only",
-        "Steroids",
-        "Painkillers only"
+        "Complete physical rest only",
+        "Prescribed systemic steroid drugs",
+        "Strong painkiller medications only"
       ],
       ar: [
         "البايسفوسفونات مع الكالسيوم وفيتامين د",
-        "الراحة فقط",
-        "الستيرويدات",
-        "مسكنات الألم فقط"
+        "الراحة البدنية التامة فقط",
+        "أدوية الستيرويدات الجهازية الموصوفة",
+        "أدوية مسكنات الألم القوية فقط"
       ]
     },
     {
       en: [
         "Sudden pain, shortening and rotation",
-        "Mild stiffness",
-        "Warmth",
-        "Itch"
+        "Mild joint stiffness feeling",
+        "Local skin warmth sensation",
+        "Localized skin itch sensation"
       ],
       ar: [
         "ألم مفاجئ، وقصر، ودوران",
-        "تيبس خفيف",
-        "دفء",
-        "حكة"
+        "شعور بتيبس خفيف في المفصل",
+        "إحساس بالدفء الجلدي المحلي",
+        "إحساس بحكة جلدية موضعية"
       ]
     },
     {
       en: [
         "Look for causes such as pain, infection, constipation and retention",
-        "Sedate",
-        "Ignore",
-        "Restrain"
+        "Administer a chemical sedative drug dose",
+        "Ignore the cognitive confusion symptoms",
+        "Restrain him in bed until the confusion settles down by itself overnight"
       ],
       ar: [
         "البحث عن أسباب مثل الألم، والعدوى، والإمساك، واحتباس البول",
-        "تهدئة بمهدئ",
-        "التجاهل",
-        "التقييد"
+        "إعطاء جرعة دواء مهدئ كيميائي",
+        "تجاهل أعراض الارتباك المعرفي",
+        "تقييده في السرير حتى يزول الارتباك من تلقاء نفسه تدريجياً ليلاً"
       ]
     },
     {
       en: [
         "DVT with pulmonary embolism",
-        "Pain",
-        "Anxiety",
-        "Gout"
+        "Localized limb pain symptom",
+        "General anxiety disorder state",
+        "Acute gout flare-up"
       ],
       ar: [
         "جلطة الأوردة العميقة مع الانسداد الرئوي",
-        "الألم",
-        "القلق",
-        "النقرس"
+        "عراض ألم الطرف الموضعي",
+        "حالة اضطراب القلق العام",
+        "نوبة نقرس حادة"
       ]
     },
     {
       en: [
         "Physiotherapy, home safety check and falls prevention",
-        "No follow-up",
-        "Bed rest only",
-        "Stop all activity"
+        "No medical follow-up care",
+        "Strict bed rest therapy only",
+        "Complete stop of physical activity"
       ],
       ar: [
         "العلاج الطبيعي، وفحص سلامة المنزل، والوقاية من السقوط",
-        "بدون متابعة",
-        "الراحة في السرير فقط",
-        "إيقاف جميع الأنشطة"
+        "بدون رعاية متابعة طبية",
+        "علاج الراحة في السرير الصارمة فقط",
+        "إيقاف تام للنشاط البدني"
       ]
     }
   ],
@@ -4091,43 +4091,43 @@ export default {
     {
       en: [
         "Fragility fractures",
-        "Asthma",
-        "Gout",
-        "Anaemia"
+        "Bronchial asthma",
+        "Articular gouty arthritis",
+        "Iron deficiency anaemia"
       ],
       ar: [
         "كسور هشاشة العظام",
-        "الربو",
-        "النقرس",
-        "فقر الدم"
+        "الربو القصبي",
+        "النقرس المفصل",
+        "فقر الدم الناجم عن نقص الحديد"
       ]
     },
     {
       en: [
         "DXA scan",
         "Chest X-ray",
-        "ECG",
+        "Cardiac ECG recording",
         "Spirometry"
       ],
       ar: [
         "فحص قياس كثافة العظام (DXA)",
         "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب (ECG)",
+        "تخطيط قلب كهربائي للقلب",
         "اختبار وظائف التنفس (قياس التنفس)"
       ]
     },
     {
       en: [
         "Weight-bearing exercise",
-        "Swimming only",
-        "Bed rest",
-        "No exercise"
+        "Non-weight aquatic swimming",
+        "Complete prolonged bed rest",
+        "Absence of physical exercise"
       ],
       ar: [
         "تمارين تحمل الوزن",
-        "السباحة فقط",
-        "الراحة في الفراش",
-        "بدون تمارين"
+        "السباحة المائية غير الحاملة للوزن",
+        "الراحة التامة في السرير لفترة طويلة",
+        "انعدام التمارين البدنية الرياضية"
       ]
     },
     {
@@ -4135,125 +4135,125 @@ export default {
         "Low oestrogen",
         "High calcium",
         "High vitamin D",
-        "Exercise"
+        "Regular physical exercise"
       ],
       ar: [
         "انخفاض الاستروجين",
         "ارتفاع الكالسيوم",
         "ارتفاع فيتامين د",
-        "التمارين الرياضية"
+        "التمارين الرياضية البدنية المنتظمة"
       ]
     },
     {
       en: [
         "On waking with water, upright for 30 minutes",
-        "With coffee",
-        "Before bed lying down",
-        "With food"
+        "Oral ingestion with warm coffee",
+        "Take it just before bed and lie flat straight afterwards to rest overnight",
+        "Oral ingestion alongside daily food"
       ],
       ar: [
         "يُؤخذ عند الاستيقاظ مع الماء، مع البقاء في وضعية الجلوس أو الوقوف لمدة 30 دقيقة",
-        "مع القهوة",
-        "قبل النوم في وضعية الاستلقاء",
-        "مع الطعام"
+        "تناول الدواء الفموي مع القهوة الدافئة",
+        "تناوله قبل النوم مباشرة والاستلقاء فوراً بعده للراحة طوال الليل دون جلوس أو وقوف",
+        "تناول الدواء الفموي بالتزامن مع الطعام اليومي"
       ]
     },
     {
       en: [
         "Osteoporosis",
-        "Normal",
+        "Normal bone mass score",
         "Osteopenia",
-        "Arthritis"
+        "Degenerative joint arthritis"
       ],
       ar: [
         "هشاشة العظام",
-        "طبيعي",
+        "نتيجة كتلة عظمية طبيعية",
         "نقص كتلة العظام",
-        "التهاب المفاصل"
+        "التهاب المفاصل التنكسي المفصلي"
       ]
     },
     {
       en: [
         "Long-term corticosteroids",
-        "Vitamin D",
-        "Calcium",
-        "Bisphosphonates"
+        "Supplemental dietary vitamin D",
+        "Elemental calcium dietary supplements",
+        "Oral bisphosphonate medication drugs"
       ],
       ar: [
         "الكورتيكوستيرويدات طويلة الأمد",
-        "فيتامين د",
-        "الكالسيوم",
-        "البايوسفوسفونات"
+        "فيتامين د الغذائي المكمل",
+        "مكملات الكالسيوم الغذائية العنصرية",
+        "أدوية البايوسفوسفونات الفموية العلاجية"
       ]
     },
     {
       en: [
         "Osteonecrosis of the jaw",
-        "Hearing loss",
-        "Diabetes",
-        "Gout"
+        "Sensorineural inner ear hearing loss",
+        "Endocrine metabolic diabetes mellitus",
+        "Metabolic articular crystal gout"
       ],
       ar: [
         "نخر العظام في الفك",
-        "فقدان السمع",
-        "مرض السكري",
-        "النقرس"
+        "فقدان السمع العصبي الحسي الداخلي",
+        "مرض السكري الاستقلابي الغدي",
+        "مرض النقرس البلوري المفصلي الاستقلابي"
       ]
     },
     {
       en: [
         "Vertebral compression fracture",
-        "Muscle strain",
-        "Gout",
-        "Infection only"
+        "Acute dorsal muscle strain",
+        "Acute podagra gout attack",
+        "Microbial bacterial infection only"
       ],
       ar: [
         "كسر انضغاطي في الفقرات",
-        "إجهاد عضلي",
-        "النقرس",
-        "عدوى فقط"
+        "إجهاد عضلي ظهري حاد",
+        "نوبة نقرس قدمي حادة",
+        "عدوى بكتيرية جرثومية فقط"
       ]
     },
     {
       en: [
         "Re-teach upright technique and report symptoms",
-        "Increase dose",
-        "Ignore",
-        "Stop all drugs"
+        "Double the oral medication dose",
+        "Completely ignore the reported symptoms",
+        "Immediately stop all prescribed drugs"
       ],
       ar: [
         "إعادة توجيه التعليمات حول تقنية البقاء في وضعية الجلوس والإبلاغ عن الأعراض",
-        "زيادة الجرعة",
-        "التجاهل",
-        "إيقاف جميع الأدوية"
+        "مضاعفة جرعة الدواء الفموي الموصوف",
+        "تجاهل الأعراض التي تم الإبلاغ عنها تماماً",
+        "إيقاف جميع الأدوية الموصوفة فوراً"
       ]
     },
     {
       en: [
         "Woman after a wrist fracture from standing height",
-        "Healthy 25-year-old",
-        "Child",
-        "Active 30-year-old"
+        "Healthy young adult aged 25 years",
+        "Growing pediatric young child patient",
+        "Physically active young adult aged 30"
       ],
       ar: [
         "امرأة بعد تعرضها لكسر في الرسغ نتيجة السقوط من وضعية الوقوف",
-        "شخص سالم في عمر 25 عاماً",
-        "طفل",
-        "شخص نشط في عمر 30 عاماً"
+        "شخص بالغ بصحة جيدة عمره 25 عاماً",
+        "طفل صغير نمو طبيعي مريض",
+        "شخص بالغ نشيط بدنياً عمره 30 عاماً"
       ]
     },
     {
       en: [
         "Remove rugs, improve lighting and review sedatives",
-        "Wear loose slippers",
-        "Dim lights",
-        "Add sedatives"
+        "Wear loose textile indoor slippers",
+        "Dim interior household room lights",
+        "Add a sedative at night to help her sleep more deeply"
       ],
       ar: [
         "إزالة السجاد، وتحسين الإضاءة، ومراجعة الأدوية المهدئة",
-        "ارتداء خف فضفاض",
-        "إخفات الإضاءة",
-        "إضافة أدوية مهدئة"
+        "ارتداء خف قماشي فضفاض داخلي",
+        "إخفات أضواء الغرف المنزلية الداخلية",
+        "إضافة مهدئ ليلاً لمساعدتها على النوم بعمق أكبر وهدوء أكثر"
       ]
     }
   ],
@@ -4262,28 +4262,28 @@ export default {
       en: [
         "Worsens with activity and eases with rest",
         "Is worst at rest",
-        "Is absent",
-        "Is only at night"
+        "Is totally absent",
+        "Is only felt at night"
       ],
       ar: [
         "يتفاقم مع النشاط ويتحسن مع الراحة",
         "يكون في أسوأ حالاته أثناء الراحة",
-        "غير موجود",
-        "يكون ليلاً فقط"
+        "يكون غائباً تماماً",
+        "يكون شعوره ليلاً فقط"
       ]
     },
     {
       en: [
         "Under 30 minutes",
-        "Hours",
-        "All day",
-        "Weeks"
+        "Persists for hours",
+        "Lasts all day",
+        "Lasts for weeks"
       ],
       ar: [
         "أقل من 30 دقيقة",
-        "ساعات",
-        "طوال اليوم",
-        "أسابيع"
+        "يستمر لعدة ساعات",
+        "يستمر طوال اليوم",
+        "يستمر لأسابيع"
       ]
     },
     {
@@ -4303,127 +4303,127 @@ export default {
     {
       en: [
         "Weight loss and exercise",
-        "Bed rest",
+        "Strict bed rest",
         "Cold baths only",
-        "Smoking"
+        "Continuing to smoke heavily every day without cutting down"
       ],
       ar: [
         "إنقاص الوزن وممارسة التمارين الرياضية",
-        "الراحة في الفراش",
+        "الراحة التامة بالفراش",
         "الحمامات الباردة فقط",
-        "التدخين"
+        "الاستمرار في التدخين بكثافة كل يوم دون أي تقليل للكمية"
       ]
     },
     {
       en: [
         "Distal interphalangeal joints",
-        "Knees",
-        "Spine",
-        "Hips"
+        "The knee joint areas",
+        "The spinal column joints",
+        "The large hip joint structures"
       ],
       ar: [
         "المفاصل بين السلالمية البعيدة",
-        "الركبتين",
-        "العمود الفقري",
-        "وركين"
+        "مناطق مفاصل الركبتين",
+        "مفاصل العمود الفقري",
+        "هياكل مفاصل الوركين الكبيرة"
       ]
     },
     {
       en: [
         "Topical NSAID",
-        "Opioids",
-        "Antibiotics",
-        "Insulin"
+        "Strong opioid drugs",
+        "Oral antibiotic pills",
+        "Subcutaneous insulin"
       ],
       ar: [
         "مضادات الالتهاب غير الستيرويدية الموضعية",
-        "المخدرات الأفيونية",
-        "المضادات الحيوية",
-        "الإنسولين"
+        "أدوية الأفيون القوية",
+        "حبوب المضادات الحيوية",
+        "إنسولين تحت الجلد"
       ]
     },
     {
       en: [
         "At lowest dose with gastroprotection",
-        "At high dose",
-        "With alcohol",
-        "Without review"
+        "At high therapeutic dose",
+        "Taken with heavy alcohol",
+        "Prescribed without medical review"
       ],
       ar: [
         "بأقل جرعة فعالة مع حماية المعدة",
-        "بجرعة عالية",
-        "مع الكحول",
-        "بدون مراجعة طبية"
+        "بجرعة علاجية عالية",
+        "تؤخذ مع الكحول الثقيل",
+        "توصَف بدون مراجعة طبية"
       ]
     },
     {
       en: [
         "Hot swollen painful joint with fever",
-        "Mild stiffness",
-        "Gradual pain",
-        "Crepitus"
+        "Mild morning stiffness",
+        "Gradual joint pain",
+        "Crepitus felt in the joint when it is moved passively"
       ],
       ar: [
         "مفصل حار ومتورم ومؤلم مع وجود حمى",
-        "تصلب خفيف",
-        "ألم تدريجي",
-        "صوت الطقطقة المفصلية"
+        "تصلب صباحي خفيف",
+        "ألم تدريجي بالمفصل",
+        "طقطقة محسوسة في المفصل عند تحريكه بشكل سلبي متكرر"
       ]
     },
     {
       en: [
         "Severe pain and disability persist despite treatment",
-        "Mild pain",
-        "Stiffness for a day",
-        "Patient is young and active"
+        "When experiencing mild pain",
+        "Joint stiffness for a single day",
+        "When the patient is young and active"
       ],
       ar: [
         "استمرار الألم الشديد والإعاقة بالرغم من العلاج",
-        "ألم خفيف",
-        "تصلب لمدة يوم واحد",
-        "المريض صغير في السن ونشيط"
+        "عند المعاناة من ألم خفيف",
+        "تصلب مفصلي ليوم واحد فقط",
+        "عندما يكون المريض شاباً ونشطاً"
       ]
     },
     {
       en: [
         "Low-impact exercise with weight loss support",
-        "Avoid all exercise",
-        "Run daily",
-        "Bed rest"
+        "Strictly avoid all physical exercise",
+        "Run on hard surfaces daily",
+        "Complete and continuous bed rest"
       ],
       ar: [
         "تمارين منخفضة التأثير مع دعم إنقاص الوزن",
-        "تجنب جميع التمارين",
-        "الجري يومياً",
-        "الراحة في الفراش"
+        "تجنب جميع التمارين البدنية تماماً",
+        "الجري على الأسطح الصلبة يومياً",
+        "الراحة التامة والمستمرة بالفراش"
       ]
     },
     {
       en: [
         "Report suspected GI bleeding urgently",
-        "Reassure",
-        "Increase dose",
-        "Ignore"
+        "Reassure the client calmly",
+        "Increase the drug dose",
+        "Ignore the black stools and reassure him they are harmless"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بنزيف الجهاز الهضمي بشكل عاجل",
-        "الطمأنة",
-        "زيادة الجرعة",
-        "التجاهل"
+        "طمأنة العميل بهدوء تام",
+        "زيادة جرعة الدواء الموصوف",
+        "تجاهل البراز الأسود وطمأنته بأنه غير ضار إطلاقاً دون مراجعة"
       ]
     },
     {
       en: [
         "I will pace activity and use a walking aid",
-        "I will avoid all movement",
-        "I will lift heavy loads",
-        "I will ignore pain"
+        "I will avoid all body movement",
+        "I will lift heavy home loads",
+        "I will completely ignore pain"
       ],
       ar: [
         "سأقوم بتنظيم وتوزيع الأنشطة واستخدام مساعد على المشي",
-        "سأتجنب جميع الحركات",
-        "سأرفع أحمالاً ثقيلة",
-        "سأتجاهل الألم"
+        "سأتجنب جميع حركات الجسم",
+        "سأتولى رفع الأحمال المنزلية الثقيلة",
+        "سأتجاهل الألم تماماً وبشكل كامل"
       ]
     }
   ],
@@ -4438,7 +4438,7 @@ export default {
       ar: [
         "بشكل متناظر",
         "جانب واحد فقط",
-        "العمود الفقري فقط",
+        "الفقرات فقط",
         "الوركان فقط"
       ]
     },
@@ -4446,13 +4446,13 @@ export default {
       en: [
         "Over 30 minutes",
         "5 minutes",
-        "None",
+        "No morning stiffness at all on waking",
         "1 minute"
       ],
       ar: [
         "أكثر من 30 دقيقة",
-        "5 دقائق",
-        "لا يوجد",
+        "خمس دقائق",
+        "لا يوجد أي تصلب صباحي إطلاقاً عند الاستيقاظ من النوم",
         "دقيقة واحدة"
       ]
     },
@@ -4466,7 +4466,7 @@ export default {
       ar: [
         "مضاد الببتيد السيتروليني الدائري (Anti-CCP)",
         "مضاد الحمض النووي ثنائي السلسلة (Anti-dsDNA)",
-        "الأجسام المضادة للسيتوبلازم المتعادلة (ANCA)",
+        "مضاد السيتوبلازم",
         "مضاد البيروبوكسيديز الدرقي (Anti-TPO)"
       ]
     },
@@ -4479,9 +4479,9 @@ export default {
       ],
       ar: [
         "أسبوعياً",
-        "يومياً",
+        "بشكل يومي",
         "كل ساعة",
-        "شهرياً"
+        "بشكل شهري"
       ]
     },
     {
@@ -4489,13 +4489,13 @@ export default {
         "Folic acid",
         "Iron",
         "Vitamin C",
-        "Zinc"
+        "Zinc mineral"
       ],
       ar: [
         "حمض الفوليك",
-        "الحديد",
+        "عنصر الحديد",
         "فيتامين C",
-        "الزنك"
+        "معدن الزنك"
       ]
     },
     {
@@ -4507,9 +4507,9 @@ export default {
       ],
       ar: [
         "صورة دم كاملة، وفحوصات الكبد والكلى",
-        "اختبار السمع",
-        "تخطيط القلب (ECG)",
-        "قياس التنفس (Spirometry) فقط"
+        "فحص السمع Audiometry",
+        "تخطيط القلب الكهربائي ECG",
+        "فحص وظائف التنفس فقط"
       ]
     },
     {
@@ -4521,8 +4521,8 @@ export default {
       ],
       ar: [
         "الحمل",
-        "البالغين",
-        "السمنة",
+        "فئة البالغين",
+        "حالة السمنة",
         "ارتفاع ضغط الدم"
       ]
     },
@@ -4535,23 +4535,23 @@ export default {
       ],
       ar: [
         "انحراف الزند (Ulnar deviation)",
-        "القدم القوسية (Pes cavus)",
-        "الحداب (Kyphosis)",
-        "الركبة الروحاء (Genu valgum)"
+        "تشوه القدم",
+        "تقوس الظهر",
+        "ركبة فحجاء"
       ]
     },
     {
       en: [
         "Avoid live vaccines and report fever",
         "Take extra doses",
-        "Avoid all vaccines",
+        "Avoid all vaccines of every type while on this treatment",
         "No precautions"
       ],
       ar: [
         "تجنب اللقاحات الحية والإبلاغ عن الحمى",
-        "تناول جرعات إضافية",
-        "تجنب جميع اللقاحات",
-        "لا توجد احتياطات"
+        "تناول جرعات دوائية إضافية",
+        "تجنب جميع اللقاحات بأنواعها كافة أثناء تلقي هذا العلاج البيولوجي",
+        "عدم اتخاذ أي تدابير وقائية"
       ]
     },
     {
@@ -4563,23 +4563,23 @@ export default {
       ],
       ar: [
         "الإبلاغ بشكل عاجل لفحص الدم",
-        "إعطاء أقراص مص فقط",
-        "التجاهل",
-        "زيادة الجرعة"
+        "مص قرص مهدئ للفم فقط",
+        "تجاهل هذه الأعراض تماماً",
+        "رفع مقدار جرعة الدواء"
       ]
     },
     {
       en: [
         "Septic arthritis",
-        "Normal flare",
+        "A normal flare of rheumatoid arthritis in a single joint",
         "Gout",
         "Anxiety"
       ],
       ar: [
         "التهاب المفاصل الإنتاني",
-        "نوبة تهيج طبيعية",
-        "النقرس",
-        "القلق"
+        "تهيج طبيعي لالتهاب المفاصل الروماتويدي في مفصل واحد فقط",
+        "مرض التهاب النقرس",
+        "حالة القلق النفسي"
       ]
     },
     {
@@ -4591,9 +4591,9 @@ export default {
       ],
       ar: [
         "تنظيم النشاط، وممارسة الرياضة، وحضور المتابعة",
-        "إيقاف الأدوية عند الشعور بالتحسن",
-        "البقاء في الفراش",
-        "تجنب المراجعة الطبية"
+        "التوقف عن الأدوية عند التحسن",
+        "الالتزام بالبقاء في الفراش",
+        "تجنب المراجعة الطبية الدورية"
       ]
     }
   ],
@@ -4602,28 +4602,28 @@ export default {
       en: [
         "Monosodium urate",
         "Calcium oxalate",
-        "Cholesterol",
-        "Phosphate"
+        "Serum cholesterol lipids",
+        "Phosphate mineral salt"
       ],
       ar: [
         "بلورات يورات أحادي الصوديوم",
         "بلورات أكسالات الكالسيوم",
-        "الكوليسترول",
-        "الفوسفات"
+        "دهون الكوليسترول في الدم",
+        "ملح الفوسفات المعدني"
       ]
     },
     {
       en: [
         "First metatarsophalangeal joint",
-        "Elbow",
-        "Shoulder",
-        "Spine"
+        "The elbow joint of the upper arm",
+        "Shoulder joint of upper limb",
+        "Spine vertebral column bone"
       ],
       ar: [
         "مفصل مشط القدم والإصبع الأول",
-        "المرفق",
-        "الكتف",
-        "العمود الفقري"
+        "مفصل المرفق في الذراع العلوية من الطرف العلوي",
+        "مفصل الكتف في الطرف العلوي",
+        "عظام العمود الفقري للظهر"
       ]
     },
     {
@@ -4631,41 +4631,41 @@ export default {
         "Beer",
         "Water",
         "Milk",
-        "Tea"
+        "Herbal tea beverage"
       ],
       ar: [
         "البيرة",
         "الماء",
         "الحليب",
-        "الشاي"
+        "مشروب الشاي بالأعشاب"
       ]
     },
     {
       en: [
         "Reduce red meat, seafood and alcohol",
-        "Increase beer",
-        "Add sugary drinks",
-        "Skip fluids"
+        "Increase alcoholic beer intake",
+        "Add sugary beverages to daily diet",
+        "Skip daily fluids and hydration"
       ],
       ar: [
         "التقليل من اللحوم الحمراء والمأكولات البحرية والكحول",
-        "الإكثار من البيرة",
-        "إضافة المشروبات السكرية",
-        "تجنب السوائل"
+        "زيادة تناول مشروب البيرة",
+        "إضافة المشروبات السكرية للنظام اليومي",
+        "تجنب السوائل والترطيب اليومي"
       ]
     },
     {
       en: [
         "After the acute attack settles",
-        "During the attack",
-        "Never",
-        "With every NSAID"
+        "During the painful acute attack",
+        "Never during any joint flare",
+        "With every NSAID medication"
       ],
       ar: [
         "بعد هدوء النوبة الحادة",
-        "أثناء النوبة",
-        "أبداً",
-        "مع كل مضاد للالتهاب غير استروئيدي (NSAID)"
+        "أثناء النوبة الحادة المؤلمة",
+        "أبداً خلال أي تهيج مفصلي",
+        "مع كل دواء مضاد للالتهاب"
       ]
     },
     {
@@ -4685,85 +4685,85 @@ export default {
     {
       en: [
         "Thiazide diuretic",
-        "Allopurinol",
-        "Colchicine",
-        "Vitamin C"
+        "Allopurinol drug",
+        "Colchicine medication",
+        "Vitamin C supplement"
       ],
       ar: [
         "مدر البول الثيازي",
-        "الألوبورينول",
-        "الكولشيسين",
-        "فيتامين C"
+        "دواء الألوبورينول",
+        "دواء الكولشيسين",
+        "مكمل فيتامين C"
       ]
     },
     {
       en: [
         "Calcium pyrophosphate crystals",
-        "Uric acid",
-        "Iron",
-        "Calcium carbonate"
+        "Serum uric acid metabolic waste",
+        "Dietary iron trace mineral",
+        "Calcium carbonate mineral salt"
       ],
       ar: [
         "بلورات بيروفوسفات الكالسيوم",
-        "حمض اليوريك",
-        "الحديد",
-        "كربونات الكالسيوم"
+        "ففضات حمض اليوريك الاستقلابية",
+        "عنصر الحديد المعدني الغذائي",
+        "ملح كربونات الكالسيوم المعدني"
       ]
     },
     {
       en: [
         "Urate deposits under the skin",
-        "Blisters",
-        "Bruises",
-        "Cysts of fluid only"
+        "Cutaneous skin blisters",
+        "Subcutaneous skin bruises",
+        "Cysts of fluid accumulation"
       ],
       ar: [
         "ترسبات اليورات تحت الجلد",
-        "بثور",
-        "كدمات",
-        "أكياس سائلة فقط"
+        "بثور الجلد السطحية",
+        "كدمات الجلد تحت الجلدية",
+        "أكياس تجمع السوائل فقط"
       ]
     },
     {
       en: [
         "Urgent joint aspiration to exclude septic arthritis",
-        "Start allopurinol",
-        "Ice only",
-        "Discharge"
+        "Start allopurinol today to bring the uric acid level down",
+        "Apply cold ice packs only",
+        "Discharge home from hospital"
       ],
       ar: [
         "شفط المفصل بشكل عاجل لاستبعاد التهاب المفاصل الإنتاني",
-        "بدء الألوبورينول",
-        "الثلج فقط",
-        "الخروج من المستشفى"
+        "بدء الألوبورينول اليوم لخفض مستوى حمض اليوريك في الدم بدقة",
+        "وضع كمادات الثلج الباردة فقط",
+        "الخروج من المستشفى للمنزل"
       ]
     },
     {
       en: [
         "Advise to check with prescriber as NSAIDs may harm kidneys",
-        "Give freely",
-        "Double the dose",
-        "Ignore"
+        "Give ibuprofen freely without checking",
+        "Double the ibuprofen drug dose",
+        "Ignore patient request completely"
       ],
       ar: [
         "الاستشارة مع الطبيب المعالج لأن مضادات الالتهاب غير الاستروئيدية قد تضر الكلى",
-        "الإعطاء بحرية",
-        "مضاعفة الجرعة",
-        "التجاهل"
+        "إعطاء الإيبروبروفين بحرية دون فحص",
+        "مضاعفة جرعة دواء الإيبروبروفين",
+        "تجاهل طلب المريض بشكل تام"
       ]
     },
     {
       en: [
         "It is a long-term preventive treatment",
-        "It is only for attacks",
-        "Stop forever",
-        "Take with alcohol"
+        "It is only for active attacks",
+        "Stop taking it forever",
+        "Take pill with alcohol beverage"
       ],
       ar: [
         "إنه علاج وقائي طويل الأمد",
-        "إنه للنوبات فقط",
-        "التوقف للأبد",
-        "التناول مع الكحول"
+        "إنه للنوبات النشطة فقط",
+        "التوقف عن تناوله للأبد",
+        "تناول الحبة مع مشروب كحولي"
       ]
     }
   ],
@@ -4771,15 +4771,15 @@ export default {
     {
       en: [
         "Non-specific mechanical",
-        "Cancer",
-        "Infection",
-        "Fracture"
+        "Malignant spinal cord tumor growth",
+        "Bacterial vertebral bone infection",
+        "Vertebral compression bone fracture"
       ],
       ar: [
         "ميكانيكي غير محدد",
-        "سرطان",
-        "عدوى",
-        "كسر"
+        "نمو الورم الخبيث في الحبل الشوكي",
+        "عدوى عظام الفقرات البكتيرية",
+        "كسر عظمي انضغاطي فقري"
       ]
     },
     {
@@ -4799,57 +4799,57 @@ export default {
     {
       en: [
         "Bending knees and keeping load close",
-        "Bending the back",
-        "Twisting while lifting",
-        "Lifting alone always"
+        "Improperly flexing spinal column back",
+        "Rotating torso while lifting objects",
+        "Lifting heavy weights alone without help"
       ],
       ar: [
         "ثني الركبتين وإبقاء الحمل قريباً",
-        "ثني الظهر",
-        "الالتواء أثناء الرفع",
-        "الرفع بمفردك دائماً"
+        "ثني العمود الفقري الخلفي بشكل خاطئ",
+        "دوران الجذع أثناء رفع الأشياء الثقيلة",
+        "رفع الأجسام الثقيلة بمفردك دون مساعدة"
       ]
     },
     {
       en: [
         "Leg following the sciatic nerve",
-        "Arm",
-        "Chest",
-        "Jaw"
+        "Radiating extremity pain into the upper arm",
+        "Radiating extremity pain into the chest wall",
+        "Radiating extremity pain into the lower jaw"
       ],
       ar: [
         "الساق على مسار العصب الوركي",
-        "الذراع",
-        "الصدر",
-        "الفك"
+        "ألم الطرف الممتد إلى الذراع العلوي",
+        "ألم الطرف الممتد إلى جدار الصدر",
+        "ألم الطرف الممتد إلى الفك السفلي"
       ]
     },
     {
       en: [
         "Saddle numbness and urinary retention",
-        "Muscle ache",
-        "Stiffness after sitting",
-        "Mild pain"
+        "Generalized benign skeletal muscle ache",
+        "Musculoskeletal stiffness after prolonged sitting",
+        "Intermittent mild musculoskeletal back pain"
       ],
       ar: [
         "خدر السرج واحتباس البول",
-        "ألم عضلي",
-        "تيبس بعد الجلوس",
-        "ألم خفيف"
+        "ألم العيكل العضلي الحميد العام",
+        "التيبس العضلي الهيكلي بعد الجلوس المطول",
+        "ألم الظهر العضلي الهيكلي الخفيف المتقطع"
       ]
     },
     {
       en: [
         "Non-specific back pain",
         "Fever with back pain",
-        "Cancer history",
-        "Trauma"
+        "Malignant cancer history in patient records",
+        "Sudden physical trauma from an accident"
       ],
       ar: [
         "آلام الظهر غير المحددة",
         "الحمى مع ألام الظهر",
-        "التاريخ المرضي للسرطان",
-        "الإصابة الرضحية"
+        "التاريخ المرضي للسرطان الخبيث في السجلات",
+        "الإصابة الرضحية المفاجئة من حادث"
       ]
     },
     {
@@ -4869,71 +4869,71 @@ export default {
     {
       en: [
         "Log-rolling",
-        "Twisting",
-        "Pulling arms",
-        "Sitting up fast"
+        "Sudden spinal twisting movement",
+        "Pulling upper extremity arms",
+        "Sitting up straight fast"
       ],
       ar: [
         "الدحرجة كقطعة خشب واحدة",
-        "الالتواء",
-        "سحب الذراعين",
-        "الجلوس بسرعة"
+        "حركة التواء العمود الفقري المفاجئة",
+        "سحب أذرع الأطراف العلوية",
+        "الجلوس باستقامة بسرعة"
       ]
     },
     {
       en: [
         "Retention or new incontinence",
-        "Frequent drinking",
-        "Mild urgency",
-        "Normal voiding"
+        "Frequent daily fluid drinking",
+        "Mild urinary urgency sensation",
+        "Normal physiological bladder voiding"
       ],
       ar: [
         "احتباس البول أو سلس البول الجديد",
-        "الإكثار من الشرب",
-        "الحاجة الملحة البسيطة",
-        "التبول الطبيعي"
+        "الشرب المتكرر للسوائل يومياً",
+        "الإحساس باللحاجة الملحة للتبول البسيطة",
+        "إفراغ المثانة الفسيولوجي الطبيعي"
       ]
     },
     {
       en: [
         "Report suspected spinal infection urgently",
-        "Give heat pack",
-        "Advise rest",
-        "Discharge"
+        "Apply a heat pack to the back and reassess tomorrow",
+        "Advise physical rest in bed",
+        "Complete hospital discharge process"
       ],
       ar: [
         "الإبلاغ عن الاشتباه في عدوى شوكية بشكل عاجل",
-        "وضع كمادة ساخنة",
-        "نصح بالراحة",
-        "الخروج من المستشفى"
+        "وضع كمادة ساخنة على الظهر وإعادة التقييم في اليوم التالي",
+        "نصح بالراحة الجسدية في السرير",
+        "إتمام عملية الخروج من المستشفى"
       ]
     },
     {
       en: [
         "Escalate emergency for cauda equina",
-        "Give analgesia",
-        "Reassure",
-        "Observe"
+        "Administering oral pain relief medication",
+        "Offering emotional reassurance support",
+        "Continuous clinical neurological observation"
       ],
       ar: [
         "تصعيد الحالة كطوارئ لمتلازمة ذيل الفرس",
-        "إعطاء مسكنات للألم",
-        "طمأنة المريض",
-        "المراقبة"
+        "إعطاء دواء تخفيف الألم الفموي",
+        "تقديم دعم الطمأنة العاطفية للمريض",
+        "المراقبة العصبية السريرية المستمرة"
       ]
     },
     {
       en: [
         "I will keep moving and report leg weakness",
-        "I will rest for weeks",
-        "I will lift quickly",
-        "I will ignore numbness"
+        "I will rest in bed for several weeks",
+        "I will lift heavy objects very quickly",
+        "I will completely ignore limb numbness"
       ],
       ar: [
         "سأستمر في الحركة والإبلاغ عن ضعف الساقين",
-        "سأرتاح لأسابيع",
-        "سأرفع الأجسام بسرعة",
-        "سأتجاهل الخدر"
+        "سأرتاح في السرير لعدة أسابيع",
+        "سأرفع الأجسام الثقيلة بسرعة كبيرة",
+        "سأتجاهل خدر الأطراف تماماً"
       ]
     }
   ],
@@ -4941,169 +4941,169 @@ export default {
     {
       en: [
         "Jaw thrust",
-        "Head tilt",
-        "Neck flexion",
+        "Head tilt maneuver",
+        "Anterior neck flexion",
         "Neck rotation"
       ],
       ar: [
         "مناورة دفع الفك",
-        "إمالة الرأس",
-        "ثني الرقبة",
+        "مناورة إمالة الرأس",
+        "ثني الرقبة الأمامي",
         "دوران الرقبة"
       ]
     },
     {
       en: [
         "Arms, trunk and legs",
-        "Legs only",
-        "Arms only",
-        "Face"
+        "Lower limbs only",
+        "Upper limbs only",
+        "Facial muscles only"
       ],
       ar: [
         "الذراعين والجذع والساقين",
         "الساقين فقط",
         "الذراعين فقط",
-        "الوجه"
+        "عضلات الوجه فقط"
       ]
     },
     {
       en: [
         "Hypotension and bradycardia",
-        "Hypertension",
-        "Tachycardia",
-        "Fever"
+        "Arterial hypertension",
+        "Reflex tachycardia",
+        "A high fever with sweating and a fast pulse"
       ],
       ar: [
         "انخفاض ضغط الدم وبطء القلب",
-        "ارتفاع ضغط الدم",
-        "سرعة القلب",
-        "الحمى"
+        "ارتفاع ضغط الدم الشرياني",
+        "سرعة القلب الانعكاسية",
+        "حمى عالية مع تعرق ونبض سريع في القلب"
       ]
     },
     {
       en: [
         "Log-rolling",
-        "Twisting",
-        "Pulling",
-        "Sitting up"
+        "Trunk twisting",
+        "Axial pulling",
+        "Upright sitting position"
       ],
       ar: [
         "الدحرجة كقطعة خشب واحدة",
-        "الالتواء",
-        "السحب",
-        "الجلوس"
+        "التواء الجذع",
+        "السحب المحوري",
+        "وضع الجلوس المستقيم"
       ]
     },
     {
       en: [
         "Bladder distension",
-        "Hunger",
-        "Cold",
-        "Sleep"
+        "Stomach hunger",
+        "External cold exposure",
+        "Normal sleep period"
       ],
       ar: [
         "امتلاء المثانة",
-        "الجوع",
-        "البرودة",
-        "النوم"
+        "الجوع المعدي",
+        "التعرض للبرودة الخارجية",
+        "فترة النوم الطبيعية"
       ]
     },
     {
       en: [
         "Sit upright and look for the trigger",
-        "Lie flat",
-        "Give fluids",
-        "Give sedative"
+        "Immediate flat position lying",
+        "Intravenous fluid administration",
+        "Oral sedative administration"
       ],
       ar: [
         "الجلوس في وضع مستقيم والبحث عن المسبب",
-        "الاستلقاء بشكل مسطح",
-        "إعطاء السوائل",
-        "إعطاء مهدئ"
+        "الاستلقاء في وضع مسطح فوري",
+        "إعطاء السوائل الوريدية",
+        "إعطاء المهدئ الفموي"
       ]
     },
     {
       en: [
         "Pressure injury",
-        "Gout",
-        "Asthma",
-        "Anaemia"
+        "Joint gout flare",
+        "Bronchial asthma attack",
+        "Severe iron deficiency anemia"
       ],
       ar: [
         "قرحة الضغط",
-        "النقرس",
-        "الربو",
-        "فقر الدم"
+        "نوبة النقرس المفصلي",
+        "نوبة الربو القصبي",
+        "فقر الدم الشديد بنقص الحديد"
       ]
     },
     {
       en: [
         "Intermittent catheterisation",
         "Permanent catheter always",
-        "No management",
-        "Tight clamping"
+        "Complete bladder management omission",
+        "Tight tubing clamping"
       ],
       ar: [
         "القسطرة المتقطعة",
         "القسطرة الدائمة دائماً",
-        "بدون تدبير",
-        "الربط المحكم"
+        "الإغفال التام لتدبير المثانة",
+        "الربط المحكم للأنابيب"
       ]
     },
     {
       en: [
         "Breathing",
-        "Hearing",
-        "Taste",
-        "Vision"
+        "Acoustic hearing sense",
+        "Lingual taste sense",
+        "Ocular vision sense"
       ],
       ar: [
         "التنفس",
-        "السمع",
-        "التذوق",
-        "الرؤية"
+        "حاسة السمع الصوتية",
+        "حاسة التذوق اللسانية",
+        "حاسة الرؤية البصرية"
       ]
     },
     {
       en: [
         "Sit up, check catheter and bowel, and escalate",
-        "Lie flat",
-        "Give sedative",
-        "Wait"
+        "Immediate flat position lying down",
+        "Prescribed oral sedative medication",
+        "Wait quietly and repeat the blood pressure in a few hours"
       ],
       ar: [
         "الجلوس، وفحص القسطرة والأمعاء، والتصعيد",
-        "الاستلقاء بشكل مسطح",
-        "إعطاء مهدئ",
-        "الانتظار"
+        "الاستلقاء في وضع مسطح بشكل مباشر",
+        "دواء المهدئ الفموي الموصوف للمريض",
+        "الانتظار بهدوء وإعادة قياس ضغط الدم بعد بضع ساعات"
       ]
     },
     {
       en: [
         "Check and unblock the catheter",
-        "Give laxative",
-        "Give fluids",
-        "Ignore"
+        "Oral laxative medication",
+        "Intravenous fluid infusion",
+        "Complete clinical condition ignoring"
       ],
       ar: [
         "فحص القسطرة وإزالة الانسداد",
-        "إعطاء ملين",
-        "إعطاء سوائل",
-        "التجاهل"
+        "دواء الملينة الفموية",
+        "حقن السوائل الوريدية",
+        "التجاهل التام للحالة السريرية"
       ]
     },
     {
       en: [
         "Provide honest support and early psychology input",
-        "Dismiss",
-        "Avoid topic",
-        "Promise full recovery"
+        "Complete patient emotional feelings dismissal",
+        "Active emotional topic avoidance behavior",
+        "Guaranteed full clinical recovery promise"
       ],
       ar: [
         "تقديم دعم صادق وإشراف نفسي مبكر",
-        "الرفض",
-        "تجنب الموضوع",
-        "الوعد بالتعافي التام"
+        "الرفض التام لمشاعر المريض العاطفية",
+        "سلوك تجنب موضوع المشاعر النشط",
+        "الوعد بتحقيق التعافي السريري التام"
       ]
     }
   ],
@@ -5111,169 +5111,169 @@ export default {
     {
       en: [
         "Severe pain and disability",
-        "Mild stiffness",
-        "Cold",
-        "Cough"
+        "Joint stiffness ache",
+        "Environmental coldness",
+        "Respiratory cough"
       ],
       ar: [
         "الألم الشديد والعجز",
-        "اليبوسة الخفيفة",
-        "البرد",
-        "السعال"
+        "ألم تيبس المفاصل",
+        "البرودة البيئية",
+        "السعال التنفسي"
       ]
     },
     {
       en: [
         "Flexion beyond 90 degrees",
-        "Walking",
-        "Lying on back",
-        "Deep breathing"
+        "Unassisted ambulation",
+        "Lying flat on the back with the legs straight",
+        "Deep pulmonary breathing"
       ],
       ar: [
         "ثني الورك لأكثر من 90 درجة",
-        "المشي",
-        "الاستلقاء على الظهر",
+        "المشي بدون مساعدة",
+        "الاستلقاء على الظهر مع مد الساقين بشكل مستقيم تماماً",
         "التنفس العميق"
       ]
     },
     {
       en: [
         "Raised toilet seat",
-        "Low chair",
-        "Sofa",
-        "Floor cushion"
+        "Low seating chair",
+        "Living room sofa",
+        "Floor sitting cushion"
       ],
       ar: [
         "مقعد المرحاض المرتفع",
         "الكرسي المنخفض",
-        "الأريكة",
-        "وسادة الأرضية"
+        "أריكة غرفة المعيشة",
+        "وسادة الجلوس على الأرض"
       ]
     },
     {
       en: [
         "Anticoagulant and mobilisation",
-        "Bed rest",
-        "Crossing legs",
-        "No fluids"
+        "Prolonged bed rest period",
+        "Crossing lower extremities",
+        "Restriction of fluid intake"
       ],
       ar: [
         "مضادات التخثر والتحرك",
-        "الراحة في السرير",
-        "تقاطع الساقين",
-        "عدم تناول السوائل"
+        "فترة الراحة الطويلة بالسرير",
+        "تقاطع الأطراف السفلية",
+        "تقييد تناول السوائل"
       ]
     },
     {
       en: [
         "Dislocation",
         "Normal healing",
-        "Gout",
+        "Metabolic joint gout",
         "Muscle ache"
       ],
       ar: [
         "الخلع",
         "الالتئام الطبيعي",
-        "النقرس",
+        "النقرس المفصلي الاستقلابي",
         "ألم العضلات"
       ]
     },
     {
       en: [
         "Maintain abduction",
-        "Cause rotation",
-        "Increase flexion",
-        "Add warmth"
+        "Inappropriate joint rotation",
+        "Excessive joint flexion",
+        "Added thermal warmth"
       ],
       ar: [
         "الحفاظ على الإبعاد",
-        "تسبب الدوران",
-        "زيادة الثني",
-        "إضافة الدفء"
+        "الدوران المفصلابي غير المناسب",
+        "ثني المفاصل المفرط",
+        "الدفء الحراري المضاف"
       ]
     },
     {
       en: [
         "Redness, discharge and fever",
-        "Mild bruising",
-        "Dry scab",
-        "Itch only"
+        "Superficial tissue bruising",
+        "Dry surgical wound scab",
+        "Local skin itch sensation"
       ],
       ar: [
         "الاحمرار والإفرازات والحمى",
-        "الكدمات الخفيفة",
-        "القشرة الجافة",
-        "الحكة فقط"
+        "الكدمات النسيجية السطحية",
+        "قشرة الجرح الجراحي الجافة",
+        "إحساس حكة الجلد الموضعي"
       ]
     },
     {
       en: [
         "DVT",
-        "Normal",
-        "Hunger",
-        "Cold"
+        "Normal physical state",
+        "Physiological hunger state",
+        "Environmental cold feeling"
       ],
       ar: [
         "الجلطة الوريدية العميقة",
-        "طبيعي",
-        "الجوع",
-        "البرد"
+        "الحالة الجسدية الطبيعية",
+        "حالة الجوع الفسيولوجية",
+        "شعور بالبرد البيئي"
       ]
     },
     {
       en: [
         "Day of or day after surgery",
-        "After 2 weeks",
-        "After 1 month",
-        "Never"
+        "Delayed until after 2 weeks",
+        "Delayed until after 1 month",
+        "Complete absence ever"
       ],
       ar: [
         "يوم الجراحة أو اليوم التالي لها",
-        "بعد أسبوعين",
-        "بعد شهر واحد",
-        "أبداً"
+        "التأجيل حتى ما بعد 2 أسبوع",
+        "التأجيل حتى ما بعد 1 شهر",
+        "الغياب التام أبداً"
       ]
     },
     {
       en: [
         "Give oxygen and escalate for possible PE",
-        "Give analgesia and wait",
-        "Walk him",
-        "Give fluids"
+        "Administer medication and wait",
+        "Walk him around the ward to improve his breathing and circulation",
+        "Administer IV fluid volume"
       ],
       ar: [
         "إعطاء الأكسجين والتصعيد تحسباً لاحتمال الإصابة بالانصمام الرئوي",
-        "إعطاء مسكنات الألم والانتظار",
-        "مساعدته على المشي",
-        "إعطاء السوائل"
+        "إعطاء الأدوية والانتظار",
+        "تمشيته حول الجناح لتحسين تنفسه والدورة الدموية في جسمه بالكامل تماماً",
+        "إعطاء حجم السوائل الوريدية"
       ]
     },
     {
       en: [
         "Teach precautions and reposition",
-        "Ignore",
-        "Scold",
+        "Completely ignore behavior",
+        "Scold the adult patient",
         "Move patient hurriedly"
       ],
       ar: [
         "تعليم الاحتياطات وتعديل الوضعية",
-        "التجاهل",
-        "التوبيخ",
+        "تجاهل السلوك تماماً",
+        "توبيخ المريض البالغ",
         "نقل المريض على عجالة"
       ]
     },
     {
       en: [
         "Precautions, exercises, wound care and warning signs",
-        "Bed rest",
-        "No follow-up",
-        "Return to heavy lifting"
+        "Prolonged bed rest period",
+        "Absolute lack of follow up",
+        "Return immediately to heavy lifting and manual work at home"
       ],
       ar: [
         "الاحتياطات، التمارين، العناية بالجرح وعلامات التحذير",
-        "الراحة في السرير",
-        "عدم المتابعة",
-        "العودة إلى رفع الأجسام الثقيلة"
+        "فترة الراحة الطويلة بالسرير",
+        "الغياب التام للمتابعة الطبية",
+        "العودة فوراً إلى رفع الأثقال والعمل اليدوي الشاق في المنزل"
       ]
     }
   ],
@@ -5281,43 +5281,43 @@ export default {
     {
       en: [
         "Exercise and preparation before surgery",
-        "Rest before surgery",
-        "Surgery only",
-        "Medication only"
+        "Physical inactivity and resting before surgery",
+        "Surgical intervention without physical preparation",
+        "Pharmacological therapy only without exercises"
       ],
       ar: [
         "التمارين والتحضير قبل الجراحة",
-        "الراحة قبل الجراحة",
-        "الجراحة فقط",
-        "الأدوية فقط"
+        "الراحة البدنية وعدم النشاط قبل الجراحة",
+        "تدخل جراحي فقط دون تحضير بدني مسبق",
+        "العلاج الدوائي فقط دون أي تمارين بدنية"
       ]
     },
     {
       en: [
         "Day of or day after surgery",
-        "After 1 month",
-        "After 6 weeks",
-        "Never"
+        "Delayed ambulation after 1 month",
+        "Delayed mobilization after 6 weeks",
+        "Complete prohibition of all walking"
       ],
       ar: [
         "يوم الجراحة أو اليوم التالي لها",
-        "بعد شهر واحد",
-        "بعد 6 أسابيع",
-        "أبداً"
+        "المشي المتأخر بعد شهر واحد تماماً",
+        "الحركة المتأخرة بعد 6 أسابيع كاملة",
+        "منع المشي نهائياً وعدم الحركة أبداً"
       ]
     },
     {
       en: [
         "Swelling and pain",
-        "Fever",
-        "Cough",
-        "Weight"
+        "Elevated body temperature",
+        "Persistent breathing cough",
+        "Total body weight gain"
       ],
       ar: [
         "التورم والألم",
-        "الحمى",
-        "السعال",
-        "الوزن"
+        "ارتفاع درجة حرارة الجسم",
+        "السعال التنفسي المستمر",
+        "زيادة الوزن الكلي للجسم"
       ]
     },
     {
@@ -5337,113 +5337,113 @@ export default {
     {
       en: [
         "Common peroneal nerve injury",
-        "Normal",
-        "Gout",
-        "Infection only"
+        "Normal neurological status",
+        "Metabolic joint gout flare",
+        "Bacterial wound infection only"
       ],
       ar: [
         "إصابة العصب الشظوي المشترك",
-        "طبيعي",
-        "النقرس",
-        "العدوى فقط"
+        "الحالة العصبية السليمة والطبيعية",
+        "نوبة النقرس المفصلي الاستقلابي",
+        "العدوى الجرثومية في الجرح فقط"
       ]
     },
     {
       en: [
         "DVT",
-        "Gout",
-        "Asthma",
-        "Anaemia"
+        "Acute joint gout inflammation",
+        "Pulmonary bronchial asthma",
+        "Systemic iron deficiency anaemia"
       ],
       ar: [
         "الجلطة الوريدية العميقة",
-        "النقرس",
-        "الربو",
-        "فقر الدم"
+        "التهاب النقرس المفصلي الحاد",
+        "الربو القصبي التنفسي الحاد",
+        "فقر الدم الناجم عن نقص الحديد"
       ]
     },
     {
       en: [
         "Enables movement and reduces stiffness",
-        "Cause sleep",
-        "Reduce BP",
-        "Treat nausea"
+        "Induce deep patient sleep",
+        "Lower systemic blood pressure",
+        "Treat acute postoperative nausea"
       ],
       ar: [
         "يتيح الحركة ويقلل اليبوسة",
-        "يسبب النعاس",
-        "يخفض ضغط الدم",
-        "يعالج الغثيان"
+        "إحداث النوم العميق للمريض",
+        "خفض ضغط الدم الجهازى العام",
+        "علاج الغثيان الجراحي الحاد"
       ]
     },
     {
       en: [
         "High-impact sports",
-        "Walking",
-        "Cycling",
-        "Swimming"
+        "Slow routine casual walking",
+        "Regular outdoor bicycle riding",
+        "Recreational indoor pool swimming"
       ],
       ar: [
         "الرياضات عالية التأثير",
-        "المشي",
-        "ركوب الدراجات",
-        "السباحة"
+        "المشي الروتينى البطيء والعادي",
+        "ركوب الدراجات الهوائية بانتظام",
+        "السباحة الترفيهية في المسبح"
       ]
     },
     {
       en: [
         "15 to 20 years",
-        "1 year",
-        "3 years",
-        "60 years"
+        "Short duration of 1 year",
+        "Early failure at 3 years",
+        "Extended period of 60 years"
       ],
       ar: [
         "15 إلى 20 سنة",
-        "سنة واحدة",
-        "3 سنوات",
-        "60 سنة"
+        "مدة قصيرة تبلغ سنة واحدة",
+        "فشل مبكر بعد 3 سنوات كاملة",
+        "فترة طويلة تبلغ 60 سنة كاملة"
       ]
     },
     {
       en: [
         "Report suspected infection urgently",
-        "Apply ice",
-        "Delay",
-        "Give fluids only"
+        "Apply cold local ice packs",
+        "Delay nursing interventions",
+        "Administer IV fluid therapy only"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بوجود عدوى بشكل عاجل",
-        "وضع الثلج",
-        "التأخير",
-        "إعطاء السوائل فقط"
+        "وضع كمادات الثلج الباردة محلياً",
+        "تأخير التدخلات التمريضية اللازمة",
+        "إعطاء العلاج السائلي الوريدي فقط"
       ]
     },
     {
       en: [
         "Optimise analgesia and encourage gradual activity",
-        "Allow bed rest",
-        "Force movement",
-        "Ignore"
+        "Permit continuous strict bed rest",
+        "Force aggressive passive movement",
+        "Ignore patient complaints totally"
       ],
       ar: [
         "تحسين إدارة الألم وتشجيع النشاط التدريجي",
-        "السماح بالراحة في السرير",
-        "فرض الحركة",
-        "التجاهل"
+        "السماح بالراحة التامة والمستمرة بالسرير",
+        "فرض الحركة السلبية والعدوانية بشدة",
+        "تجاهل شكاوى المريض بالكامل تماماً"
       ]
     },
     {
       en: [
         "I will do my exercises and report calf swelling",
-        "I will kneel",
-        "I will skip exercises",
-        "I will ignore fever"
+        "I will kneel on the floor",
+        "I will skip my exercises until the leg feels completely normal",
+        "I will ignore the high fever"
       ],
       ar: [
         "سأقوم بتماريني وأبلغ عن تورم الساق",
-        "سأركع",
-        "سأتخلى عن التمارين",
-        "سأتجاهل الحمى"
+        "سأركع على الأرض بشكل مباشر",
+        "سأتخطى تماريني حتى تبدو الساق طبيعية تماماً دون أي ألم",
+        "سأتجاهل الحمى المرتفعة تماماً"
       ]
     }
   ],
@@ -5451,28 +5451,28 @@ export default {
     {
       en: [
         "Peripheral arterial disease and diabetes",
-        "Asthma",
-        "Gout",
-        "Migraine"
+        "Asthma condition",
+        "Gout arthritis disorder",
+        "Migraine headache neurological disorder"
       ],
       ar: [
         "مرض الشرايين المحيطية والسكري",
-        "الربو",
-        "النقرس",
-        "الصداع النصفي"
+        "حالة الربو",
+        "اضطراب التهاب المفاصل النقرس",
+        "اضطراب الصداع النصفي العصبي"
       ]
     },
     {
       en: [
         "Common and real",
-        "Imaginary only",
-        "Rare",
+        "Imaginary feeling",
+        "Rare occurrence",
         "Always psychiatric"
       ],
       ar: [
         "شائعة وحقيقية",
-        "خيالية فقط",
-        "نادرة",
+        "شعور خيالي",
+        "حدث نادر",
         "نفسية دائماً"
       ]
     },
@@ -5480,14 +5480,14 @@ export default {
       en: [
         "Figure-of-eight technique",
         "Tight circular bandage at the top",
-        "No bandage",
-        "Loose wrap"
+        "Absence of bandage wrap",
+        "Loose wrap method"
       ],
       ar: [
         "تقنية الشكل الرقم ثمانية",
         "ضماد دائري ضيق في الأعلى",
-        "بدون ضماد",
-        "رباط فضفاض"
+        "غياب لفافة الضماد",
+        "طريقة لف فضفاضة"
       ]
     },
     {
@@ -5495,26 +5495,26 @@ export default {
         "Below knee",
         "Above knee",
         "Hip disarticulation",
-        "Same"
+        "Equal mobility outcome"
       ],
       ar: [
         "تحت الركبة",
         "فوق الركبة",
         "فصل الورك",
-        "نفس الشيء"
+        "نتيجة حركة متساوية"
       ]
     },
     {
       en: [
         "Gabapentin",
         "Amoxicillin",
-        "Insulin",
+        "Insulin hormone",
         "Warfarin"
       ],
       ar: [
         "غابابنتين",
         "أموكسيسيلين",
-        "إنسولين",
+        "هرمون الإنسولين",
         "وارفارين"
       ]
     },
@@ -5523,27 +5523,27 @@ export default {
         "Mirror therapy",
         "Heat therapy",
         "Radiotherapy",
-        "Music"
+        "Music therapy intervention"
       ],
       ar: [
         "العلاج بالمرايا",
         "العلاج بالحرارة",
         "العلاج الإشعاعي",
-        "الموسيقى"
+        "تدخل العلاج بالموسيقى"
       ]
     },
     {
       en: [
         "Causes hip flexion contracture",
-        "Prevents swelling",
-        "Improves healing",
-        "Reduces pain"
+        "Prevents swelling from collecting in the residual limb tissues",
+        "Improves tissue healing",
+        "Reduces pain sensation"
       ],
       ar: [
         "يسبب انقباض ثني الورك",
-        "يمنع التورم",
-        "يحسن التئام الجروح",
-        "يقلل الألم"
+        "يمنع تجمع التورم في أنسجة الطرف المتبقي بعد البتر",
+        "يحسن التئام الأنسجة",
+        "يقلل الإحساس بالألم"
       ]
     },
     {
@@ -5564,56 +5564,56 @@ export default {
       en: [
         "Neuroma",
         "Normal healing",
-        "Gout",
-        "Hunger"
+        "Gout condition",
+        "Hunger sensation"
       ],
       ar: [
         "ورم عصبي",
         "التئام طبيعي",
-        "النقرس",
-        "الجوع"
+        "حالة النقرس",
+        "إحساس الجوع"
       ]
     },
     {
       en: [
         "Phantom sensations are common and treatable",
-        "It is in your head",
-        "Ignore",
-        "Avoid topic"
+        "It is entirely in your mind",
+        "Ignore the strange feeling",
+        "Avoid discussing this topic"
       ],
       ar: [
         "الأحاسيس الوهمية شائعة وقابلة للعلاج",
-        "هذا في عقلك",
-        "تجاهل الأمر",
-        "تجنب الموضوع"
+        "الأمر في عقلك تماماً",
+        "تجاهل هذا الشعور الغريب",
+        "تجنب مناقشة هذا الموضوع"
       ]
     },
     {
       en: [
         "Report suspected ischaemia or infection",
-        "Massage",
-        "Apply heat",
-        "Ignore"
+        "Perform gentle massage",
+        "Apply a warm heat pack to improve the local circulation",
+        "Ignore the dusky edges"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بنقص الإروية أو العدوى",
-        "التدليك",
-        "وضع الحرارة",
-        "تجاهل"
+        "إجراء تدليك لطیف",
+        "وضع كمادة دافئة لتحسين الدورة الدموية الموضعية في الجذعة",
+        "تجاهل الحواف الداكنة"
       ]
     },
     {
       en: [
         "I will check my stump daily and keep my knee straight",
         "I will rest with a pillow under my knee",
-        "I will skip the sock",
-        "I will ignore redness"
+        "I will skip the prosthetic stump sock",
+        "I will completely ignore mild skin redness"
       ],
       ar: [
         "سأفحص جذعي يومياً وأبقي ركبتي مستقيمة",
         "سأرتاح مع وضع وسادة تحت ركبتي",
-        "سأتخلى عن الجورب",
-        "سأتجاهل الاحمرار"
+        "سأتخلى عن جورب الجذع الاصطناعي",
+        "سأتجاهل احمرار الجلد البسيط تماماً"
       ]
     }
   ],
@@ -5623,53 +5623,53 @@ export default {
         "Emollients",
         "Antibiotics",
         "Steroid tablets",
-        "Heat"
+        "Thermal heat"
       ],
       ar: [
         "الملطفات",
         "المضادات الحيوية",
         "حبوب الستيرويد",
-        "الحرارة"
+        "المرارة الحرارية"
       ]
     },
     {
       en: [
         "Silvery scale",
-        "Blisters",
-        "Pus",
-        "Hair"
+        "Fluid blisters",
+        "Purulent pus",
+        "Body hair"
       ],
       ar: [
         "قشور فضية",
-        "بثور",
-        "قيح",
-        "شعر"
+        "البثور السائلية",
+        "القيح القيحي",
+        "شعر الجسم"
       ]
     },
     {
       en: [
         "Harsh soaps",
         "Emollients",
-        "Cotton",
+        "Cotton fabric",
         "Lukewarm water"
       ],
       ar: [
         "الصابون القاسي",
         "الملطفات",
-        "القطن",
+        "قماش القطن",
         "الماء الفاتر"
       ]
     },
     {
       en: [
         "Short and lukewarm",
-        "Hot and long",
+        "Hot bath water",
         "With strong soap",
         "Daily scrubbing"
       ],
       ar: [
         "قصير وفاتر",
-        "ساخن وطويل",
+        "ماء الحمام الساخن",
         "مع صابون قوي",
         "فرك يومي"
       ]
@@ -5677,29 +5677,29 @@ export default {
     {
       en: [
         "Weeping and crusting",
-        "Dryness",
-        "Mild redness",
-        "Scale"
+        "Cutaneous skin dryness",
+        "Mild localized redness",
+        "Epithelial scale"
       ],
       ar: [
         "الترشح والتقشر",
-        "الجفاف",
-        "احمرار خفيف",
-        "قشور"
+        "جفاف الجلد الجلدي",
+        "احمرار موضعي خفيف",
+        "قشور ظرفية"
       ]
     },
     {
       en: [
         "Painful punched-out blisters and fever",
-        "Mild itch",
-        "Dry skin",
-        "Scale"
+        "Mild dermal itch",
+        "Persistent dry skin",
+        "Epithelial scale"
       ],
       ar: [
         "بثور مؤلمة مقعرة وحمى",
-        "حكة خفيفة",
-        "جفاف الجلد",
-        "قشور"
+        "حكة جلدية خفيفة",
+        "جفاف جلد مستمر",
+        "قشور ظرفية"
       ]
     },
     {
@@ -5719,71 +5719,71 @@ export default {
     {
       en: [
         "Weakest effective potency for shortest time",
-        "Strongest always",
-        "Daily forever",
-        "Never"
+        "The strongest potency always, for as long as symptoms continue",
+        "Daily use forever",
+        "Never apply"
       ],
       ar: [
         "أضعف قوة فعالة لأقصر وقت",
-        "الأقوى دائماً",
-        "يومياً إلى الأبد",
-        "أبداً"
+        "الأقوى فعالية دائماً طوال مدة استمرار الأعراض الجلدية لدى المريض",
+        "استخدام يومي للأبد",
+        "عدم التطبيق أبداً"
       ]
     },
     {
       en: [
         "Arthritis and depression",
-        "Asthma",
-        "Gout",
-        "Anaemia"
+        "Pulmonary asthma",
+        "Articular gout",
+        "Systemic anaemia"
       ],
       ar: [
         "التهاب المفاصل والاكتئاب",
-        "الربو",
-        "النقرس",
-        "فقر الدم"
+        "الربو الرئوي",
+        "النقرس المفصلي",
+        "فقر الدم الجهازية"
       ]
     },
     {
       en: [
         "Report suspected infection",
-        "Add more steroid",
-        "Ignore",
-        "Stop emollient"
+        "Apply more topical steroid cream to the weeping areas",
+        "Completely ignore",
+        "Stop topical emollient"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بوجود عدوى",
-        "إضافة المزيد من الستيرويد",
-        "تجاهل",
-        "إيقاف الملطف"
+        "وضع المزيد من كريم الستيرويد الموضعي على المناطق النازة",
+        "التجاهل التام تماماً",
+        "إيقاف الملطف الموضعي"
       ]
     },
     {
       en: [
         "Use only as prescribed to avoid skin thinning",
-        "Use more",
-        "No change",
-        "Use on eyes"
+        "Use much more steroid",
+        "Make no clinical change",
+        "Use directly on eyes"
       ],
       ar: [
         "استخدمه فقط حسب الوصفة لتجنب ترقق الجلد",
-        "استخدم المزيد",
-        "بدون تغيير",
-        "استخدمه على العينين"
+        "استخدم المزيد من الستيرويد",
+        "إحداث تغيير سريري بدون",
+        "استخدامه مباشرة على العينين"
       ]
     },
     {
       en: [
         "Refer for psoriatic arthritis assessment",
-        "Ignore",
-        "Add cream",
-        "Rest only"
+        "Completely ignore symptoms",
+        "Add topical cream",
+        "Physical rest only"
       ],
       ar: [
         "التحويل لتقييم التهاب المفاصل الصدفي",
-        "تجاهل",
-        "إضافة كريم",
-        "الراحة فقط"
+        "تجاهل الأعراض بشكل تام",
+        "إضافة كريم موضعي جديد",
+        "الراحة الفيزيائية فقط"
       ]
     }
   ],
@@ -5791,169 +5791,169 @@ export default {
     {
       en: [
         "Bony prominences",
-        "Soft abdomen",
-        "Scalp hair",
-        "Eyelids"
+        "Soft abdominal area",
+        "Scalp hair region",
+        "Eyelid tissue areas"
       ],
       ar: [
         "النتوءات العظمية",
-        "البطن الرخوة",
-        "شعر فروة الرأس",
-        "الجفون"
+        "منطقة البطن الرخوة",
+        "منطقة شعر فروة الرأس",
+        "مناطق أنسجة الجفون"
       ]
     },
     {
       en: [
         "Braden scale",
         "Glasgow scale",
-        "APGAR",
-        "MUST"
+        "APGAR scoring tool",
+        "MUST screening tool"
       ],
       ar: [
         "مقياس برادين",
         "مقياس غلاسكو",
-        "مقياس أبجار",
-        "أداة فحص سوء التغذية"
+        "أداة تقييم مقياس أبجار",
+        "أداة فحص خطر سوء التغذية"
       ]
     },
     {
       en: [
         "Non-blanchable erythema with intact skin",
-        "Open ulcer",
-        "Exposed bone",
-        "Black eschar"
+        "Open ulcer lesion on the skin surface",
+        "Exposed bone tissue area at wound base",
+        "Black eschar covering the base of a full-thickness wound"
       ],
       ar: [
         "احمرار لا يبيض عند الضغط مع سلامة الجلد",
-        "قرحة مفتوحة",
-        "عظم مكشوف",
-        "نسخ متيبس أسود"
+        "آفة قرحة مفتوحة على سطح الجلد",
+        "منطقة عسيج عظم مكشوف بقاعدة الجرح",
+        "نسيج أسود متيبس يغطي قاعدة جرح كامل السماكة في الجلد"
       ]
     },
     {
       en: [
         "Every two hours",
-        "Daily",
-        "Weekly",
-        "Never"
+        "Once every single day",
+        "Once every one week",
+        "Never repositioning"
       ],
       ar: [
         "كل ساعتين",
-        "يومياً",
-        "أسبوعياً",
-        "أبداً"
+        "مرة واحدة كل يوم واحد",
+        "مرة واحدة كل أسبوع واحد",
+        "عدم تغيير الوضعية أبداً"
       ]
     },
     {
       en: [
         "Lifting instead of dragging",
-        "Dragging",
-        "Pulling arms",
-        "Slouching"
+        "Dragging patient along sheet",
+        "Pulling patient upper arms",
+        "Slouching position in bed"
       ],
       ar: [
         "الرفع بدلاً من السحب",
-        "السحب",
-        "شد الذراعين",
-        "الاسترخاء بانحناء"
+        "سحب المريض على طول الملاءة",
+        "شد ذراعين المريض العلويتين",
+        "وضعية الاسترخاء بانحناء في السرير"
       ]
     },
     {
       en: [
         "Exposed bone, tendon or muscle",
-        "Blister",
-        "Redness only",
-        "Dry skin"
+        "Fluid filled skin blister",
+        "Localized redness only area",
+        "Dry skin surface area"
       ],
       ar: [
         "عظم أو وتر أو عضلة مكشوفة",
-        "نفاطة",
-        "احمرار فقط",
-        "جفاف الجلد"
+        "نفاطة جلدية مليئة بالسائل",
+        "منطقة احمرار موضعي فقط",
+        "منطقة سطح جلد جاف تماماً"
       ]
     },
     {
       en: [
         "30 degrees",
         "90 degrees",
-        "Flat",
-        "Sitting"
+        "Flat lying position",
+        "Sitting up position"
       ],
       ar: [
         "30 درجة",
         "90 درجة",
-        "مستوٍ",
-        "جلوس"
+        "وضعية الاستلقاء المستوي",
+        "وضعية الجلوس للأعلى"
       ]
     },
     {
       en: [
         "Protein, calories and fluids",
-        "Low protein",
-        "Sugar only",
-        "Fasting"
+        "A low-protein diet with restricted calories and fluids",
+        "Dietary sugar intake only",
+        "Strict fasting period"
       ],
       ar: [
         "البروتين والسعرات الحرارية والسوائل",
-        "بروتين منخفض",
-        "سكر فقط",
-        "الصيام"
+        "نظام غذائي منخفض البروتين مع تقليل السعرات الحرارية والسوائل",
+        "تناول السكر الغذائي فقط",
+        "فترة صيام صارمة وتامّة"
       ]
     },
     {
       en: [
         "Not recommended",
-        "Advised",
-        "Required",
-        "Therapeutic"
+        "Advised massage action",
+        "Required massage action",
+        "Therapeutic massage care"
       ],
       ar: [
         "غير موصى به",
-        "موصى به",
-        "مطلوب",
-        "علاجي"
+        "إجراء المساج الموصى به",
+        "إجراء المساج المطلوب تماماً",
+        "رعاية المساج ذات التأثير العلاجي"
       ]
     },
     {
       en: [
         "Deep tissue injury",
-        "Normal skin",
-        "Rash",
-        "Bruise only"
+        "Normal skin condition area",
+        "Skin rash lesion area",
+        "Bruise injury area only"
       ],
       ar: [
         "إصابة الأنسجة العميقة",
-        "جلد طبيعي",
-        "طفح جلدي",
-        "كدمة فقط"
+        "منطقة حالة الجلد الطبيعية",
+        "منطقة آفة الطفح الجلدي",
+        "منطقة إصابة الكدمة فقط"
       ]
     },
     {
       en: [
         "Unstageable",
-        "Stage 1",
-        "Stage 2",
-        "Healed"
+        "Stage 1 injury level",
+        "Stage 2 injury level",
+        "Healed skin wound status"
       ],
       ar: [
         "غير قابلة للتصنيف",
-        "المرحلة 1",
-        "المرحلة 2",
-        "ملتئمة"
+        "مستوى إصابة المرحلة 1",
+        "مستوى إصابة المرحلة 2",
+        "حالة جرح الجلد الملتئم تماماً"
       ]
     },
     {
       en: [
         "Report suspected infection and obtain wound swab per protocol",
-        "Apply cream",
-        "Ignore",
-        "Cover with plastic"
+        "Apply topical skin cream to wound base",
+        "Ignore wound symptoms and signs entirely",
+        "Cover wound base completely with plastic"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بوجود عدوى وأخذ مسحة للجرح حسب البروتوكول",
-        "وضع كريم",
-        "تجاهل",
-        "التغطية بالبلاستيك"
+        "وضع كريم جلد موضعي على قاعدة الجرح",
+        "تجاهل أعراض وعلامات الجرح بشكل تام",
+        "تغطية قاعدة الجرح بالكامل بالبلاستيك"
       ]
     }
   ],
@@ -5961,15 +5961,15 @@ export default {
     {
       en: [
         "Cool running water for 20 minutes",
-        "Ice",
-        "Butter",
-        "Toothpaste"
+        "Direct application of solid ice cubes",
+        "Household cooking butter spread",
+        "Household mint fluoride toothpaste"
       ],
       ar: [
         "ماء بارد جارٍ لمدة 20 دقيقة",
-        "ثَلج",
-        "زبدة",
-        "معجون أسنان"
+        "التطبيق المباشر لمكعبات الثلج الصلبة",
+        "دهن زبدة الطبخ المنزلية",
+        "معجون الأسنان المنزلي بالفلورايد"
       ]
     },
     {
@@ -5989,141 +5989,141 @@ export default {
     {
       en: [
         "Leathery and painless",
-        "Red and painful",
-        "Blistered moist",
-        "Pink"
+        "Superficial red and painful skin",
+        "Blistered moist dermal tissue",
+        "Superficial pink dermal area"
       ],
       ar: [
         "جلدي خشن وغير مؤلم",
-        "أحمر ومؤلم",
-        "متبلل بنفاطات",
-        "وردي"
+        "جلد سطحي أحمر ومؤلم",
+        "نسيج أدمة متبلل بنفاطات",
+        "منطقة أدمية وردية سطحية"
       ]
     },
     {
       en: [
         "Burn surface area",
-        "Burn depth",
-        "Pain",
-        "Age"
+        "Estimated burn tissue depth",
+        "Reported patient pain scale",
+        "Chronological patient age"
       ],
       ar: [
         "مساحة سطح الحروق",
-        "عمق الحرق",
-        "الألم",
-        "العمر"
+        "عمق الأنسجة المحترقة المقدر",
+        "مقياس ألم المريض المبلغ عنه",
+        "عمر المريض الزمني الحالي"
       ]
     },
     {
       en: [
         "Inhalation injury",
-        "Dehydration",
-        "Gastritis",
-        "Asthma only"
+        "Severe systemic dehydration",
+        "Acute inflammatory gastritis",
+        "Chronic bronchial asthma only"
       ],
       ar: [
         "إصابة استنشاقية",
-        "جفاف",
-        "التهاب المعدة",
-        "ربو فقط"
+        "جفاف جهازي شديد الحزم",
+        "التهاب المعدة الالتهابي الحاد",
+        "ربو شعبي مزمن فقط"
       ]
     },
     {
       en: [
         "Facial or hand burns",
-        "Minor sunburn",
-        "Tiny blister",
-        "Small superficial burn"
+        "Localized minor solar sunburn",
+        "Single tiny fluid blister",
+        "Small superficial thermal burn"
       ],
       ar: [
         "حروق الوجه أو اليدين",
-        "حروق شمس خفيفة",
-        "نفاطة صغيرة",
-        "حرق سطحي صغير"
+        "حرق شمس شمسي طفيف موضعي",
+        "نفاطة سائل صغيرة واحدة",
+        "حرق حراري سطحي صغير الحجم"
       ]
     },
     {
       en: [
         "Compartment syndrome",
-        "Gout",
-        "Anaemia",
-        "Obesity"
+        "Metabolic joint gout flare",
+        "Systemic iron deficiency anaemia",
+        "General clinical body obesity"
       ],
       ar: [
         "متلازمة الحجرات",
-        "النقرس",
-        "فقر الدم",
-        "السمنة"
+        "نوبات نقرس المفاصل الأيضية",
+        "فقر دم نقص الحديد الجهازي",
+        "سمنة الجسم السريرية العامة"
       ]
     },
     {
       en: [
         "Brushed off before irrigation",
-        "Washed with little water",
-        "Covered",
-        "Ignored"
+        "Washed off with a small amount of water straight away",
+        "Covered with dressing",
+        "Ignored entirely"
       ],
       ar: [
         "تنظيف المسحوق بالفرشاة قبل الغسل",
-        "الغسل بقليل من الماء",
-        "التغطية",
-        "التجاهل"
+        "غسله بكمية صغيرة من الماء مباشرة دون إزالته أولاً",
+        "التغطية بالضمادة",
+        "التجاهل التام"
       ]
     },
     {
       en: [
         "Carbon monoxide",
-        "Lead",
-        "Iron",
-        "Mercury"
+        "Heavy toxic lead metal",
+        "Essential dietary iron mineral",
+        "Toxic liquid mercury metal"
       ],
       ar: [
         "أول أكسيد الكربون",
-        "الرصاص",
-        "الحديد",
-        "الزئبق"
+        "معدن الرصاص السام الثقيل",
+        "معادن الحديد الغذائية الأساسية",
+        "معدن الزئبق السائل السام"
       ]
     },
     {
       en: [
         "Warm the patient and stop cooling",
-        "Continue cooling",
-        "Apply ice",
-        "Remove blankets"
+        "Continue cold water irrigation process",
+        "Apply direct cold ice cubes",
+        "Remove protective warm blankets"
       ],
       ar: [
         "تدفئة المريض وإيقاف التبريد",
-        "مواصلة التبريد",
-        "وضع الثلج",
-        "إزالة البطانيات"
+        "مواصلة عملية الري بالماء البارد",
+        "تطبيق مكعبات الثلج الباردة المباشرة",
+        "إزالة البطانيات الدافئة الواقية"
       ]
     },
     {
       en: [
         "Call urgently for airway protection",
-        "Give oral fluids",
-        "Observe",
-        "Apply cream"
+        "Give oral liquid refreshments",
+        "Observe the patient condition",
+        "Apply soothing topical cream"
       ],
       ar: [
         "طلب حماية مجرى الهواء بشكل عاجل",
-        "إعطاء سوائل عن طريق الفم",
-        "المراقبة",
-        "وضع كريم"
+        "إعطاء المرطبات السائلة الفموية",
+        "مراقبة حالة المريض السريرية",
+        "وضع كريم موضعي مهدئ للجلد"
       ]
     },
     {
       en: [
         "Burn depth can evolve over 48 hours",
-        "The first assessment was wrong",
-        "Burn is healed",
-        "Infection only"
+        "The first clinical assessment was wrong",
+        "Burn injury has completely healed",
+        "Secondary microbial infection only"
       ],
       ar: [
         "عمق الحرق يمكن أن يتطور خلال 48 ساعة",
-        "التقييم الأول كان خاطئاً",
-        "الحرق قد التئم",
-        "عدوى فقط"
+        "التقييم السريري الأول كان خاطئاً تماماً",
+        "إصابة الحرق قد التئمت بشكل كامل",
+        "عدوى ميكروبية ثانوية فقط"
       ]
     }
   ],
@@ -6131,169 +6131,169 @@ export default {
     {
       en: [
         "Parkland formula",
-        "Apgar",
-        "Glasgow",
-        "Braden"
+        "Apgar scale",
+        "Glasgow scale",
+        "Braden scale"
       ],
       ar: [
         "صيغة باركلاند",
-        "أوبغار",
-        "غلاسكو",
-        "برادين"
+        "مقياس أبغار",
+        "مقياس غلاسكو",
+        "مقياس برادين"
       ]
     },
     {
       en: [
         "0.5 to 1 mL/kg/hour",
-        "5 mL/kg/hour",
-        "0 mL",
-        "10 mL/kg/hour"
+        "5 mL per kg per hour",
+        "0 mL per hour total",
+        "10 mL per kg per hour"
       ],
       ar: [
         "0.5 إلى 1 مل/كغ/ساعة",
-        "5 مل/كغ/ساعة",
-        "0 مل",
-        "10 مل/كغ/ساعة"
+        "5 مل لكل كغ لكل ساعة",
+        "0 مل لكل ساعة إجمالاً",
+        "10 مل لكل كغ لكل ساعة"
       ]
     },
     {
       en: [
         "Early within 24 hours",
-        "After one week",
-        "Never",
-        "Only IV"
+        "After one full week",
+        "Never start feeding",
+        "Only intravenous route"
       ],
       ar: [
         "مبجراً خلال 24 ساعة",
-        "بعد أسبوع",
-        "أبداً",
-        "وريدياً فقط"
+        "بعد أسبوع كامل",
+        "عدم البدء بالتغذية أبداً",
+        "الطريق الوريدي فقط"
       ]
     },
     {
       en: [
         "Excision and skin grafting",
-        "Dressings only",
-        "Ice",
-        "Nothing"
+        "Topical dressings only",
+        "Apply ice cube therapy",
+        "Do nothing for wound"
       ],
       ar: [
         "الاستئصال وترقيع الجلد",
-        "الضمادات فقط",
-        "الثلج",
-        "لاشيء"
+        "الضمادات الموضعية فقط",
+        "تطبيق علاج مكعبات الثلج",
+        "عدم فعل أي شيء للجرح"
       ]
     },
     {
       en: [
         "First 8 hours from burn",
-        "First hour",
-        "Last 8 hours",
-        "First week"
+        "First hour of burn",
+        "Last 8 hours of the formula",
+        "First week of injury"
       ],
       ar: [
         "أول 8 ساعات من الحرق",
-        "الساعة الأولى",
-        "آخر 8 ساعات",
-        "الأسبوع الأول"
+        "الساعة الأولى من الحرق",
+        "آخر 8 ساعات من حساب الصيغة",
+        "الأسبوع الأول للإصابة"
       ]
     },
     {
       en: [
         "Oedema and compartment syndrome",
-        "Dehydration",
-        "Hypothermia",
-        "Anaemia"
+        "Systemic dehydration",
+        "Hypothermia from exposure during the initial burn assessment",
+        "Progressive anaemia"
       ],
       ar: [
         "الوذمة ومتلازمة الحيز",
-        "الجفاف",
-        "انخفاض حرارة الجسم",
-        "فقر الدم"
+        "الجفاف الجهازى",
+        "انخفاض حرارة الجسم بسبب التعرض أثناء التقييم الأولي للحرق",
+        "فقر الدم التدريجي"
       ]
     },
     {
       en: [
         "Contractures",
-        "Gout",
-        "Asthma",
-        "Anaemia"
+        "Joint gout",
+        "Bronchial asthma",
+        "Severe anaemia"
       ],
       ar: [
         "الانقباضات (التقلصات)",
-        "النقرس",
-        "الربو",
-        "فقر الدم"
+        "نقرس المفاصل",
+        "الربو القصبى",
+        "فقر الدم الشديد"
       ]
     },
     {
       en: [
         "Hypertrophic scarring",
-        "Fever",
-        "Cough",
-        "Diarrhoea"
+        "Systemic fever",
+        "Persistent cough",
+        "Acute diarrhoea"
       ],
       ar: [
         "التندب الضخامي",
-        "الحمى",
-        "السعال",
-        "الإسهال"
+        "الحمى الجهازية",
+        "السعال المستمر",
+        "الإسهال الحاد"
       ]
     },
     {
       en: [
         "Myoglobinuria and kidney injury risk",
-        "Normal",
-        "Dehydration only",
-        "Infection"
+        "Completely normal urine colour after a major burn injury",
+        "Dehydration only state",
+        "Localized infection"
       ],
       ar: [
         "بيلة الميوجلوبين وخطر إصابة الكلى",
-        "طبيعي",
-        "الجفاف فقط",
-        "العدوى"
+        "لون بول طبيعي تماماً بعد إصابة حرق كبيرة في الجسم",
+        "حالة جفاف فقط",
+        "عدوى موضعية"
       ]
     },
     {
       en: [
         "Report and expect fluid rate to increase",
-        "Reduce fluid",
-        "Stop fluid",
-        "Ignore"
+        "Reduce fluid rate",
+        "Stop fluid infusion",
+        "Ignore urine output"
       ],
       ar: [
         "الإبلاغ وتوقع زيادة معدل السوائل",
-        "تقليل السوائل",
-        "إيقاف السوائل",
-        "التجاهل"
+        "تقليل معدل السوائل",
+        "إيقاف تسريب السوائل",
+        "تجاهل إخراج البول"
       ]
     },
     {
       en: [
         "Report suspected infection and take swab",
-        "Apply ice",
-        "Ignore",
+        "Apply ice to wound",
+        "Ignore wound findings",
         "Remove dressing and leave open"
       ],
       ar: [
         "الإبلاغ عن الاشتباه بوجود عدوى وأخذ مسحة",
-        "وضع الثلج",
-        "التجاهل",
+        "وضع الثلج على الجرح",
+        "تجاهل نتائج الجرح",
         "إزالة الضماد وترك الجرح مكشوفاً"
       ]
     },
     {
       en: [
         "Offer psychological support and peer networks",
-        "Dismiss",
-        "Isolate",
-        "Force mirror use"
+        "Dismiss patient feelings",
+        "Isolate the patient",
+        "Force daily mirror use until she accepts her appearance"
       ],
       ar: [
         "تقديم الدعم النفسي شبكات الدعم من الأقران",
-        "الصرف",
-        "العزل",
-        "إجبار المريض على استخدام المرآة"
+        "رفض مشاعر المريض",
+        "عزل المريض",
+        "إجبارها على استخدام المرآة يومياً حتى تتقبل مظهرها الجديد"
       ]
     }
   ],
@@ -6302,138 +6302,138 @@ export default {
       en: [
         "Iron deficiency",
         "B12 deficiency",
-        "Alcohol",
+        "Chronic alcohol intake",
         "Hypothyroidism"
       ],
       ar: [
         "نقص الحديد",
         "نقص فيتامين B12",
-        "الكحول",
+        "تناول الكحول المزمن",
         "قصور الغدة الدرقية"
       ]
     },
     {
       en: [
         "Dark stools and constipation",
-        "Diarrhoea only",
-        "Hypertension",
-        "Cough"
+        "Severe diarrhoea only",
+        "Primary hypertension",
+        "Persistent dry cough"
       ],
       ar: [
         "البراز الداكن والإمساك",
-        "الإسهال فقط",
-        "ارتفاع ضغط الدم",
-        "السعال"
+        "الإسهال الشديد فقط",
+        "ارتفاع ضغط الدم الأولي",
+        "السعال الجاف المستمر"
       ]
     },
     {
       en: [
         "Vitamin C",
-        "Tea",
-        "Calcium",
-        "Antacid"
+        "Black tea beverage",
+        "Calcium supplement",
+        "Antacid medication"
       ],
       ar: [
         "فيتامين C",
-        "الشاي",
-        "الكالسيوم",
-        "مضاد الحموضة"
+        "مشروب الشاي الأسود",
+        "مكمل الكالسيوم الغذائي",
+        "دواء مضاد الحموضة"
       ]
     },
     {
       en: [
         "Koilonychia",
-        "Clubbing",
-        "Pitting",
+        "Digital clubbing",
+        "Nail plate pitting",
         "Leukonychia"
       ],
       ar: [
         "الأظافر الملعقية",
         "تعادي الأصابع",
-        "التنقير",
+        "تنقير صفيحة الظفر",
         "ابيضاض الأظافر"
       ]
     },
     {
       en: [
         "B12 or folate deficiency",
-        "Iron deficiency",
-        "Acute bleeding",
+        "Chronic iron deficiency",
+        "Acute bleeding from the stomach or bowel in recent days",
         "Thalassaemia trait"
       ],
       ar: [
         "نقص فيتامين B12 أو الفولات",
-        "نقص الحديد",
-        "النزيف الحاد",
+        "نقص الحديد المزمن",
+        "نزيف حاد من المعدة أو الأمعاء خلال الأيام الأخيرة الماضية",
         "سمة الثلاسيميا"
       ]
     },
     {
       en: [
         "Lifelong IM B12",
-        "Oral iron",
-        "Folic acid only",
-        "Steroids"
+        "Oral iron supplement",
+        "Folic acid tablet only",
+        "Systemic corticosteroid"
       ],
       ar: [
         "الحقن العضلي لفيتامين B12 مدى الحياة",
-        "حديد عن طريق الفم",
-        "حمض الفوليك فقط",
-        "الستيرويدات"
+        "مكمل الحديد الفموي",
+        "قرص حمض الفوليك فقط",
+        "الستيرويد القشري الجهازى"
       ]
     },
     {
       en: [
         "Tannins reduce absorption",
-        "It causes bleeding",
-        "It causes fever",
-        "It raises BP"
+        "It causes GI bleeding",
+        "It causes high fever",
+        "It raises blood pressure"
       ],
       ar: [
         "التانين يقلل الامتصاص",
-        "يسبب النزيف",
-        "يسبب الحمى",
+        "يسبب نزيف الجهاز الهضمي",
+        "يسبب الحمى العالية",
         "يرفع ضغط الدم"
       ]
     },
     {
       en: [
         "Search for GI bleeding",
-        "Reassure",
-        "Iron only",
-        "Diet only"
+        "Reassure the patient",
+        "Oral iron supplement only",
+        "Dietary modification only"
       ],
       ar: [
         "البحث عن نزيف الجهاز الهضمي",
-        "الطمأنة",
-        "الحديد فقط",
-        "النظام الغذائي فقط"
+        "طمأنة المريض",
+        "مكمل الحديد الفموي فقط",
+        "التعديل الغذائي فقط"
       ]
     },
     {
       en: [
         "Avoid staining teeth",
         "Increase absorption",
-        "Reduce nausea",
-        "Mask taste"
+        "Reduce gastric nausea",
+        "Mask bad liquid taste"
       ],
       ar: [
         "تجنب تصبغ الأسنان",
         "زيادة الامتصاص",
-        "تقليل الغثيان",
-        "إخفاء الطعم"
+        "تقليل الغثيان المعدي",
+        "إخفاء طعم السائل السيئ"
       ]
     },
     {
       en: [
         "Give oxygen and escalate urgently",
-        "Give iron tablet",
-        "Advise rest",
-        "Discharge"
+        "Give oral iron tablet",
+        "Advise patient to rest",
+        "Discharge from hospital"
       ],
       ar: [
         "إعطاء الأكسجين والتصعيد بشكل عاجل",
-        "إعطاء قرص حديد",
+        "إعطاء قرص الحديد الفموي",
         "نصح المريض بالراحة",
         "الخروج من المستشفى"
       ]
@@ -6441,29 +6441,29 @@ export default {
     {
       en: [
         "B12 deficiency",
-        "Iron deficiency",
-        "Gout",
-        "Diabetes"
+        "Severe iron deficiency",
+        "Acute joint gout",
+        "Diabetes mellitus"
       ],
       ar: [
         "نقص فيتامين B12",
-        "نقص الحديد",
-        "النقرس",
-        "السكري"
+        "نقص الحديد الشديد",
+        "النقرس المفصلي الحاد",
+        "مرض السكري"
       ]
     },
     {
       en: [
         "Assess for bleeding rather than assume iron effect",
-        "Ignore",
-        "Increase iron",
-        "Give laxative"
+        "Ignore the symptom and reassure",
+        "Increase the iron dose to replace the blood being lost",
+        "Give prescribed bowel laxative drug"
       ],
       ar: [
         "تقييم وجود نزيف بدلاً من افتراض تأثير الحديد",
-        "التجاهل",
-        "زيادة الحديد",
-        "إعطاء ملين"
+        "تجاهل العرض والاطمئنان للمريض",
+        "زيادة جرعة الحديد لتعويض الدم المفقود من الجسم تدريجياً",
+        "إعطاء دواء الملين المعوي الموصوف"
       ]
     }
   ],
@@ -6473,54 +6473,54 @@ export default {
         "Acute lymphoblastic",
         "Chronic lymphocytic",
         "Chronic myeloid",
-        "Hairy cell"
+        "Hairy cell leukaemia"
       ],
       ar: [
         "السرطان الليمفاوي الحاد للأرومة الليمفاوية",
         "السرطان الليمفاوي المزمن",
         "السرطان النخاعي المزمن",
-        "الخلية المشعرة"
+        "سرطان خلية الدم المشعرة"
       ]
     },
     {
       en: [
         "Bruising and bleeding",
-        "Infection",
-        "Pallor",
-        "Cough"
+        "Bacterial infection",
+        "Systemic pallor",
+        "Persistent cough"
       ],
       ar: [
         "الكدمات والنزيف",
-        "العدوى",
-        "شحوب الجلد",
-        "السعال"
+        "العدوى البكتيرية",
+        "شحوب الجسم العام",
+        "السعال المستمر"
       ]
     },
     {
       en: [
         "Infection",
         "Bruising",
-        "Anaemia",
-        "Oedema"
+        "Low haemoglobin",
+        "Tissue oedema"
       ],
       ar: [
         "العدوى",
         "الكدمات",
-        "فقر الدم",
-        "الوذمة"
+        "فقر الدم الحاد",
+        "الوذمة النسيجية"
       ]
     },
     {
       en: [
         "Chronic myeloid leukaemia",
         "ALL only",
-        "Lymphoma",
-        "Myeloma"
+        "Lymphoma cancer",
+        "Multiple myeloma"
       ],
       ar: [
         "سرطان الدم النخاعي المزمن",
         "السرطان الليمفاوي الحاد للأرومة الليمفاوية فقط",
-        "السرطان الليمفاوي",
+        "سرطان الغدد الليمفاوية",
         "الورم النخاعي المتعدد"
       ]
     },
@@ -6528,14 +6528,14 @@ export default {
       en: [
         "CML",
         "ALL",
-        "Sepsis",
-        "Anaemia"
+        "Blood sepsis",
+        "Iron anaemia"
       ],
       ar: [
         "سرطان الدم النخاعي المزمن",
         "السرطان الليمفاوي الحاد للأرومة الليمفاوية",
-        "تعفن الدم",
-        "فقر الدم"
+        "تعفن الدم الخطير",
+        "فقر الدم الناجم عن الحديد"
       ]
     },
     {
@@ -6555,22 +6555,22 @@ export default {
     {
       en: [
         "High potassium, urate and phosphate",
-        "Low potassium",
-        "High sodium",
-        "Low urate"
+        "Low blood potassium level",
+        "Elevated blood sodium level",
+        "Decreased blood urate level"
       ],
       ar: [
         "ارتفاع البوتاسيوم وحمض اليوريك والفوسفات",
-        "انخفاض البوتاسيوم",
-        "ارتفاع الصوديوم",
-        "انخفاض حمض اليوريك"
+        "انخفاض مستوى البوتاسيوم بالدم",
+        "ارتفاع مستوى الصوديوم بالدم",
+        "انخفاض مستوى حمض اليوريك بالدم"
       ]
     },
     {
       en: [
         "Live vaccines",
         "Inactivated vaccines",
-        "Flu shot",
+        "Flu shot vaccine",
         "Pneumococcal"
       ],
       ar: [
@@ -6583,57 +6583,57 @@ export default {
     {
       en: [
         "Soft toothbrush and rinses",
-        "Alcohol mouthwash",
-        "Hard brush",
-        "None"
+        "Alcohol mouthwash solution",
+        "Hard toothbrush",
+        "No oral care given"
       ],
       ar: [
         "فرشاة أسنان ناعمة ومضمضة",
-        "غسول فم يحتوي على الكحول",
-        "فرشاة صلبة",
-        "لا شيء"
+        "محلول غسول الفم الكحولي",
+        "فرشاة الأسنان الصلبة",
+        "عدم تقديم عناية فموية"
       ]
     },
     {
       en: [
         "Start sepsis pathway and antibiotics urgently",
-        "Give paracetamol and wait",
-        "Observe",
-        "Delay"
+        "Administer oral paracetamol medication and wait",
+        "Observe patient condition",
+        "Delay clinical action"
       ],
       ar: [
         "بدء مسار تعفن الدم والمضادات الحيوية بشكل عاجل",
-        "إعطاء الباراسيتامول والانتظار",
-        "المراقبة",
-        "التأجيل"
+        "إعطاء دواء باراسيتامول عن طريق الفم والانتظار",
+        "مراقبة حالة المريض المريض الحالية بدقة",
+        "تأجيل التدخل السريري المطلوب للحالة"
       ]
     },
     {
       en: [
         "Report urgently and anticipate platelet transfusion",
-        "Brush gums harder",
-        "Give aspirin",
-        "Ignore"
+        "Brush the gums harder to remove plaque and stop bleeding",
+        "Give oral aspirin tablet",
+        "Ignore bleeding symptoms"
       ],
       ar: [
         "الإبلاغ بشكل عاجل وتوقع نقل صفائح دموية",
-        "تنظيف اللثة بفرشاة بشكل أقوى",
-        "إعطاء الأسبرين",
-        "التجاهل"
+        "تنظيف اللثة بفرشاة أقوى لإزالة البلاك وإيقاف النزيف الحاصل",
+        "إعطاء قرص أسبرين عن طريق الفم",
+        "تجاهل أعراض النزيف الظاهرة تماماً"
       ]
     },
     {
       en: [
         "Arrange fertility counselling before treatment",
-        "Say no effect",
-        "Avoid",
-        "Delay"
+        "Say treatment has no effect",
+        "Avoid fertility discussion",
+        "Delay fertility referral"
       ],
       ar: [
         "ترتيب استشارة الخصوبة قبل العلاج",
-        "القول إنه لا يوجد تأثير",
-        "التجنب",
-        "التأجيل"
+        "القول إن العلاج ليس له أي تأثير",
+        "تجنب مناقشة موضوع الخصوبة نهائياً",
+        "تأجيل تحويل الخصوبة الطبي اللازم"
       ]
     }
   ],
@@ -6641,57 +6641,57 @@ export default {
     {
       en: [
         "Painless lymph node swelling",
-        "Cough only",
-        "Rash only",
-        "Diarrhoea only"
+        "Persistent respiratory cough",
+        "Localized cutaneous skin rash",
+        "Watery gastrointestinal diarrhoea"
       ],
       ar: [
         "تورم غير مؤلم في العقد الليمفاوية",
-        "سعال فقط",
-        "طفح جلدي فقط",
-        "إسهال فقط"
+        "سعال تنفسي مستمر",
+        "طفح جلدي موضعي",
+        "إسهال معوي مائي"
       ]
     },
     {
       en: [
         "Fever, night sweats and weight loss",
-        "Cough and sputum",
-        "Rash and itch",
-        "Headache"
+        "Persistent cough and thick sputum",
+        "Cutaneous rash and pruritic itch",
+        "Throbbing tension headache pain"
       ],
       ar: [
         "الحمى والتعرق الليلي وفقدان الوزن",
-        "السعال والبلغم",
-        "الطفح الجلدي والحكة",
-        "الصداع"
+        "السعال المستمر والبلغم السميك",
+        "الطفح الجلدي والحكة الجلدية",
+        "ألم الصداع التوتري النابض"
       ]
     },
     {
       en: [
         "Hodgkin lymphoma",
         "Non-Hodgkin lymphoma",
-        "CML",
-        "Anaemia"
+        "Chronic myeloid leukaemia",
+        "Iron deficiency anaemia"
       ],
       ar: [
         "سرطان هودجكين الليمفاوي",
         "السرطان الليمفاوي غير الهودجكيني",
         "سرطان الدم النخاعي المزمن",
-        "فقر الدم"
+        "فقر الدم الناجم عن نقص الحديد"
       ]
     },
     {
       en: [
         "Lymph node biopsy",
-        "Chest X-ray",
-        "ECG",
-        "Urine test"
+        "Chest radiography",
+        "Electrocardiography",
+        "Urinalysis test"
       ],
       ar: [
         "خزعة العقدة الليمفاوية",
         "تصوير الصدر بالأشعة السينية",
         "تخطيط كهربية القلب",
-        "اختبار البول"
+        "اختبار تحليل البول"
       ]
     },
     {
@@ -6725,85 +6725,85 @@ export default {
     {
       en: [
         "SVC obstruction",
-        "Asthma",
-        "Anaemia",
-        "Gout"
+        "Bronchial asthma",
+        "Haematological anaemia",
+        "Articular gout"
       ],
       ar: [
         "انسداد الوريد الأجوف العلوي",
-        "الربو",
-        "فقر الدم",
-        "النقرس"
+        "الربو القصبي",
+        "فقر الدم الدموي",
+        "النقرس المفصلي"
       ]
     },
     {
       en: [
         "Spinal cord compression",
-        "Muscle strain",
-        "Gout",
-        "Infection only"
+        "Skeletal muscle strain injury",
+        "Articular joint gout arthritis",
+        "Bacterial infection condition"
       ],
       ar: [
         "انضغاط الحبل الشوكي",
-        "إجهاد عضلي",
-        "النقرس",
-        "العدوى فقط"
+        "إصابة إجهاد العضلات الهيكل",
+        "التهاب المفاصل النقرسي",
+        "حالة العدوى البكتيرية"
       ]
     },
     {
       en: [
         "Systemic B symptoms present",
-        "No symptoms",
-        "Bone disease",
-        "Brain disease"
+        "Absence of disease symptoms",
+        "Primary bone pathology disease",
+        "Primary brain pathology disease"
       ],
       ar: [
         "وجود أعراض (بي) الجهازية",
-        "عدم وجود أعراض",
-        "مرض العظام",
-        "مرض الدماغ"
+        "غياب أعراض المرض",
+        "مرض أمراض العظام الأساسي",
+        "مرض أمراض الدماغ الأساسي"
       ]
     },
     {
       en: [
         "Treat as neutropenic sepsis and escalate",
-        "Give paracetamol and wait",
-        "Observe",
-        "Discharge"
+        "Administer oral paracetamol medication and wait",
+        "Perform routine clinical observation monitoring",
+        "Process hospital discharge documentation paperwork"
       ],
       ar: [
         "التعامل مع الحالة كتعفن دم ناجم عن قلة النتروفيلات والتصعيد",
-        "إعطاء الباراسيتامول والانتظار",
-        "المراقبة",
-        "الخروج من المستشفى"
+        "إعطاء دواء الباراسيتامول الفموي والانتظار",
+        "إجراء مراقبة الملاحظة السريرية الروتينية",
+        "معالجة أوراق وثائق خروج المستشفى"
       ]
     },
     {
       en: [
         "Arrange fertility preservation discussion before treatment",
-        "Say no risk",
-        "Ignore",
-        "Delay"
+        "Inform patient there is absolute zero risk",
+        "Ignore the question and focus only on starting treatment quickly",
+        "Postpone discussion until a much later date"
       ],
       ar: [
         "ترتيب مناقشة الحفاظ على الخصوبة قبل العلاج",
-        "القول إنه لا توجد خطورة",
-        "التجاهل",
-        "التأجيل"
+        "إبلاغ المريض بأنه لا يوجد خطر مطلق نهائياً",
+        "تجاهل السؤال والتركيز فقط على بدء العلاج بسرعة كبيرة",
+        "تأجيل المناقشة حتى تاريخ لاحق بكثير جداً"
       ]
     },
     {
       en: [
         "Night sweats are a B symptom and must be reported",
-        "It is nothing",
-        "It is anxiety",
-        "It is the bed"
+        "Tell patient it is nothing of clinical concern",
+        "Tell patient it is psychological stress anxiety",
+        "Tell patient it is the bedroom mattress fabric"
       ],
       ar: [
         "التعرق الليلي هو أحد أعراض (بي) ويجب الإبلاغ عنه",
-        "إنه ليس شيئاً هاماً",
-        "إنه قلق",
-        "إنه السرير"
+        "أخبر المريض أنه ليس أمراً يثير القلق السريري",
+        "أخبر المريض أنه قلق ناتج عن الإجهاد النفسي",
+        "أخبر المريض أن السبب هو قماش مرتبة السرير"
       ]
     }
   ],
@@ -6811,36 +6811,36 @@ export default {
     {
       en: [
         "CD4 T lymphocytes",
-        "Red blood cells",
-        "Platelets",
-        "Neurons"
+        "Erythrocytes circulation",
+        "Thrombocytes elements",
+        "Neural tissue cells"
       ],
       ar: [
         "الخلايا الليمفاوية التائية CD4",
-        "كريات الدم الحمراء",
-        "الصفائح الدموية",
-        "الخلايا العصبية"
+        "كريات الدم الحمراء الدورية",
+        "عناصر الصفائح الدموية",
+        "خلايا الأنسجة العصبية"
       ]
     },
     {
       en: [
         "Sharing food or hugging",
-        "Unprotected sex",
-        "Needle sharing",
-        "Mother to child"
+        "Unprotected sexual intercourse",
+        "Sharing contaminated needles",
+        "Vertical transmission mother"
       ],
       ar: [
         "مشاركة الطعام أو العناق",
-        "الجنس غير الآمن",
-        "مشاركة الإبر",
-        "من الأم إلى الطفل"
+        "الجنس غير الآمن والاتصال",
+        "مشاركة الإبر الملوثة",
+        "الانتقال العمودي من الأم"
       ]
     },
     {
       en: [
         "CD4 count",
         "Haemoglobin",
-        "INR",
+        "International Normalised Ratio",
         "CRP only"
       ],
       ar: [
@@ -6853,127 +6853,127 @@ export default {
     {
       en: [
         "Pneumocystis pneumonia",
-        "Common cold",
-        "Strep throat",
-        "Athlete foot"
+        "Viral upper respiratory cold",
+        "Bacterial streptococcal throat",
+        "Fungal superficial foot skin"
       ],
       ar: [
         "الالتهاب الرئوي بالمتكيسة الرئوية",
-        "الزكام الشائع",
-        "التهاب الحلق العقدي",
-        "قدم الرياضي"
+        "نزلة البرد التنفسية العليا",
+        "تهاب الحلق البكتيري العقدي",
+        "الجلد الفطري السطحي للقدم"
       ]
     },
     {
       en: [
         "Prevents resistance and suppresses viral load",
-        "Cures instantly",
-        "Reduces cost",
-        "Avoids tests"
+        "Completely cures viral infection instantly",
+        "Reduces ongoing medication financial cost",
+        "Avoids regular laboratory health tests"
       ],
       ar: [
         "يمنع المقاومة ويقمع الحمل الفيروسي",
-        "يشفي فوراً",
-        "يقلل التكلفة",
-        "يتجنب الفحوصات"
+        "يشفي العدوى الفيروسية تماماً وبشكل فوري",
+        "يقلل التكلفة المالية للأدوية المستمرة",
+        "يتجنب الفحوصات الطبية المخبرية المنتظمة"
       ]
     },
     {
       en: [
         "Prophylaxis when CD4 is low",
-        "Painkiller",
-        "Antiviral",
-        "Vaccine"
+        "Systemic analgesic painkiller agent",
+        "Specific direct antiviral drug",
+        "Infectious prophylactic vaccine"
       ],
       ar: [
         "وقاية عندما يكون عداد CD4 منخفضاً",
-        "مسكن للألم",
-        "مضاد للفيروسات",
-        "لقاح"
+        "عوامل تسسكين الألم الجهازي",
+        "دواء مضاد للفيروسات مباشر ومحدد",
+        "لقاح وقائي ضد الأمراض المعدية"
       ]
     },
     {
       en: [
         "Sexual transmission risk is effectively zero",
-        "Cured",
-        "No need for treatment",
-        "No monitoring"
+        "Permanently cured from viral infection status",
+        "Absolute lack of need for medical treatment",
+        "Total absence of laboratory health monitoring"
       ],
       ar: [
         "خطر الانتقال الجنسي يقارب الصفر فعلياً",
-        "تم الشفاء",
-        "لا حاجة للعلاج",
-        "لا توجد مراقبة"
+        "الشفاء الدائم من حالة العدوى الفيروسية",
+        "الافتقار التام للحاجة إلى العلاج الطبي",
+        "الغياب التام للمراقبة الصحية المخبرية"
       ]
     },
     {
       en: [
         "Wash, report and start post-exposure prophylaxis assessment",
-        "Ignore",
-        "Squeeze and wait",
-        "Continue work"
+        "Completely ignore accidental injury incident",
+        "Squeeze puncture site and wait",
+        "Continue active clinical work shift"
       ],
       ar: [
         "الغسل، الإبلاغ، وبدء تقييم الوقاية بعد التعرض",
-        "التجاهل",
-        "العصر والانتظار",
-        "متابعة العمل"
+        "تجاهل حادث الإصابة العرضي تماماً",
+        "عصر موضع الوخز والانتظار",
+        "متابعة وردية العمل السريري النشطة"
       ]
     },
     {
       en: [
         "Standard precautions",
-        "Airborne only",
-        "Droplet only",
-        "None"
+        "Airborne isolation precautions only",
+        "Droplet transmission precautions only",
+        "No specific isolation precautions"
       ],
       ar: [
         "الاحتياطات القياسية",
-        "الاحتياطات المحمولة جواً فقط",
-        "احتياطات القطيرات فقط",
-        "لا شيء"
+        "الاحتياطات العازلة المحمولة جواً فقط",
+        "احتياطات انتقال القطيرات فقط",
+        "لا توجد احتياطات عزل محددة"
       ]
     },
     {
       en: [
         "Pneumocystis pneumonia",
-        "Asthma",
-        "Gout",
-        "Anxiety"
+        "Bronchial asthma condition",
+        "Articular gout disorder",
+        "Generalised anxiety state"
       ],
       ar: [
         "الالتهاب الرئوي بالمتكيسة الرئوية",
-        "الربو",
-        "النقرس",
-        "القلق"
+        "حالة الربو القصبي",
+        "اضطراب النقرس المفصلي",
+        "حالة القلق العامة"
       ]
     },
     {
       en: [
         "Continue lifelong to prevent resistance and progression",
-        "Stop when well",
-        "Take weekly",
-        "Share drugs"
+        "Completely stop taking medication when feeling well",
+        "Take prescribed antiretroviral drugs weekly",
+        "Share prescribed antiretroviral drugs with others"
       ],
       ar: [
         "المتابعة مدى الحياة لمنع المقاومة وتطور المرض",
-        "التوقف عند الشعور بالتحسن",
-        "التناول أسبوعياً",
-        "مشاركة الأدوية"
+        "التوقف تماماً عن تناول الدواء عند الشعور بالتحسن",
+        "تناول الأدوية المضادة للفيروسات أسبوعياً",
+        "مشاركة الأدوية المضادة للفيروسات مع الآخرين"
       ]
     },
     {
       en: [
         "Respect confidentiality and offer counselling",
-        "Tell family",
-        "Ignore",
-        "Refuse care"
+        "Disclose confidential diagnosis to family",
+        "Completely ignore patient emotional concern",
+        "Refuse to provide further nursing care"
       ],
       ar: [
         "احترام السرية وتقديم الاستشارة",
-        "إخبار العائلة",
-        "التجاهل",
-        "رفض الرعاية"
+        "إفشاء التشخيص السري للعائلة",
+        "تجاهل قلق المريض العاطفي تماماً",
+        "رفض تقديم المزيد من الرعاية التمريضية"
       ]
     }
   ],
@@ -6981,29 +6981,29 @@ export default {
     {
       en: [
         "Life-threatening organ dysfunction from infection",
-        "Simple infection",
-        "Fever only",
-        "Low blood pressure only"
+        "Localized simple infection",
+        "Fever only without symptoms",
+        "Low blood pressure only, with no other organ problems"
       ],
       ar: [
         "خلل وظيفي عضوي مهدد للحياة ناتج عن عدوى",
-        "عدوى بسيطة",
-        "حمى فقط",
-        "انخفاض ضغط الدم فقط"
+        "عدوى موضعية بسيطة",
+        "حمى فقط بدون أعراض",
+        "انخفاض ضغط الدم فقط دون أي مشاكل أخرى في الأعضاء"
       ]
     },
     {
       en: [
         "Before antibiotics",
         "After antibiotics",
-        "Next day",
-        "Never"
+        "Next day scheduled",
+        "Never drawn cultures"
       ],
       ar: [
         "قبل المضادات الحيوية",
         "بعد المضادات الحيوية",
-        "اليوم التالي",
-        "أبداً"
+        "اليوم التالي المجدول",
+        "لا تؤخذ أبداً"
       ]
     },
     {
@@ -7023,127 +7023,127 @@ export default {
     {
       en: [
         "30 mL/kg crystalloid",
-        "100 mL",
-        "5 L at once",
-        "No fluids"
+        "100 mL intravenous fluid volume",
+        "5 L intravenous fluid bolus",
+        "No intravenous fluid therapy"
       ],
       ar: [
         "30 مل/كغم من المحاليل البلورية",
-        "100 مل",
-        "5 لتر مرة واحدة",
-        "لا سوائل"
+        "حجم سوائل وريدية 100 مل",
+        "جرعة سوائل وريدية 5 لتر دفعة",
+        "عدم إعطاء علاج بالسائل الوريدي"
       ]
     },
     {
       en: [
         "Vasopressors for persistent hypotension",
-        "Only oral fluids",
-        "Sedation",
-        "Diuretics"
+        "Only oral fluids given by mouth",
+        "Sedation medication for patient calm",
+        "Diuretics medication for urine output"
       ],
       ar: [
         "مُقبضات الأوعية الدموية لاستمرار انخفاض ضغط الدم",
-        "السوائل الفموية فقط",
-        "التهدئة",
-        "مدرات البول"
+        "إعطاء السوائل الفموية عن طريق الفم فقط",
+        "أدوية التهدئة لتهدئة المريض تماماً",
+        "أدوية مدرات البول لإخراج البول"
       ]
     },
     {
       en: [
         "Mottled cool skin and low urine output",
-        "Warm dry skin",
-        "Good appetite",
-        "Normal urine"
+        "Warm dry skin condition",
+        "A good appetite with normal eating and drinking at meals",
+        "Normal urine output volume"
       ],
       ar: [
         "جلد بارد مُرخَّم وانخفاض إخراج البول",
-        "جلد دافئ جاف",
-        "شهية جيدة",
-        "بول طبيعي"
+        "حالة الجلد الدافئ الجاف",
+        "شهية جيدة مع أكل وشرب طبيعيين في وجبات الطعام",
+        "حجم إخراج البول الطبيعي"
       ]
     },
     {
       en: [
         "2 mmol/L",
-        "0.5",
-        "1",
-        "0.1"
+        "0.5 mmol/L blood level",
+        "1 mmol/L blood value",
+        "0.1 mmol/L serum level"
       ],
       ar: [
         "2 ملّيمول/لتر",
-        "0.5",
-        "1",
-        "0.1"
+        "مستوى الدم 0.5 ملّيمول/لتر",
+        "قيمة الدم 1 ملّيمول/لتر",
+        "مستوى المصل 0.1 ملّيمول/لتر"
       ]
     },
     {
       en: [
         "Catheter-related bloodstream infection",
-        "Sunburn",
-        "Gout",
-        "Asthma"
+        "Sunburn skin tissue damage",
+        "Gout joint inflammation flare",
+        "Asthma airway constriction attack"
       ],
       ar: [
         "عدوى مجرى الدم المرتبطة بالقسطرة",
-        "حروق الشمس",
-        "النقرس",
-        "الربو"
+        "تلف أسيجة الجلد بسبب الشمس",
+        "نوبة التهاب المفاصل النقري",
+        "نوبة تضيق مجرى الهواء للربو"
       ]
     },
     {
       en: [
         "Aseptic technique and removing unnecessary lines",
-        "Changing lines daily without need",
-        "Ignoring site",
-        "Leaving lines open"
+        "Changing every line daily even when there is no clinical need",
+        "Ignoring vascular access insertion site",
+        "Leaving central lines open to air"
       ],
       ar: [
         "تقنية التعقيم وإزالة القسطرة غير الضرورية",
-        "تغيير القسطرة يومياً دون حاجة",
-        "تجاهل الموقع",
-        "ترك القسطرة مفتوحة"
+        "تغيير كل قسطرة يومياً حتى دون أي حاجة سريرية لذلك",
+        "تجاهل موقع إدخال الوصول الوريدي تماماً",
+        "ترك الخطوط المركزية مفتوحة للهواء مباشرة"
       ]
     },
     {
       en: [
         "Activate sepsis pathway and start the sepsis six",
-        "Give oral fluids",
-        "Observe",
-        "Give sedative"
+        "Give oral fluids by mouth route",
+        "Observe patient condition without intervention",
+        "Give sedative medication for sleeping"
       ],
       ar: [
         "تفعيل مسار الإنتان وبدء حزم الإنتان الست",
-        "إعطاء سوائل فموية",
-        "المراقبة",
-        "إعطاء مهدئ"
+        "إعطاء السوائل الفموية عبر طريق الفم",
+        "مراقبة حالة المريض بدون أي تدخل",
+        "إعطاء أدوية مهدئة للمريض للنوم"
       ]
     },
     {
       en: [
         "Vasopressors and critical care referral",
-        "More oral fluids",
-        "Discharge",
-        "Diuretics"
+        "More oral fluids by drinking",
+        "Discharge home to family care",
+        "Diuretics medication administration"
       ],
       ar: [
         "مُقبضات الأوعية الدموية والإحالة إلى العناية المركزة",
-        "المزيد من السوائل الفموية",
-        "الخروج",
-        "مدرات البول"
+        "المزيد من السوائل الفموية بالشرب",
+        "الخروج إلى المنزل لرعاية العائلة",
+        "إعطاء أدوية مدرات البول للكلية"
       ]
     },
     {
       en: [
         "Neutropenic patient with new fever",
-        "Healthy adult with cold",
-        "Teenager with sprain",
-        "Child with rash"
+        "Healthy adult person with cold",
+        "A healthy teenager with a simple ankle sprain from sport",
+        "Child pediatric patient with rash"
       ],
       ar: [
         "مريض يعاني من نقص العدلات مع حمى جديدة",
-        "بالغ سليم مع زكام",
-        "مراهق مع التواء",
-        "طفل مع طفح جلدي"
+        "شخص بالغ سليم يعاني من زكام",
+        "مراهق سليم مصاب بالتواء بسيط في الكاحل من الرياضة",
+        "طفل مريض صغير مع طفح جلدي"
       ]
     }
   ],
@@ -7151,41 +7151,41 @@ export default {
     {
       en: [
         "Airway obstruction",
-        "Chronic pain",
-        "Discharge planning",
-        "Diet teaching"
+        "Persistent pain",
+        "Postdischarge planning",
+        "Nutritional teaching"
       ],
       ar: [
         "انسداد مجرى الهواء",
-        "الألم المزمن",
-        "تخطيط الخروج",
-        "تعليم النظام الغذائي"
+        "الألم المستمر",
+        "تخطيط ما بعد الخروج",
+        "تعليم التغذية الصحيحة"
       ]
     },
     {
       en: [
         "Structure escalation communication",
-        "Measure pain",
-        "Record intake",
-        "Calculate dose"
+        "Assess pain level via patient report",
+        "Record oral fluid intake hourly",
+        "Calculate medication dose accurately"
       ],
       ar: [
         "تنظيم التواصل التصاعدي",
-        "قياس الألم",
-        "تسجيل المدخول",
-        "حساب الجرعة"
+        "تقييم مستوى الألم عبر تقرير المريض",
+        "تسجيل كمية السوائل المتناولة فموياً بالساعة",
+        "حساب جرعة الدواء بشكل دقيق جداً"
       ]
     },
     {
       en: [
         "Insulin",
-        "Water",
+        "Drinking water",
         "Vitamin C",
         "Saline flush"
       ],
       ar: [
         "الأنسولين",
-        "الماء",
+        "شرب الماء النقي",
         "فيتامين C",
         "محلول ملحي للتنظيف"
       ]
@@ -7193,71 +7193,71 @@ export default {
     {
       en: [
         "Patient understanding",
-        "Blood pressure",
-        "Heart rate",
-        "Temperature"
+        "Arterial blood pressure",
+        "Resting ventricular heart rate",
+        "Core body temperature"
       ],
       ar: [
         "فهم المريض",
-        "ضغط الدم",
-        "معدل ضربات القلب",
-        "درجة الحرارة"
+        "ضغط الدم الشرياني",
+        "معدل ضربات القلب البطيني الراسخ",
+        "درجة حرارة الجسم الأساسية"
       ]
     },
     {
       en: [
         "Coagulopathy and low platelets",
-        "High platelets",
-        "High calcium",
-        "High insulin"
+        "Thrombocytosis and elevated platelet count",
+        "Hypercalcemia and elevated serum calcium",
+        "Hyperinsulinemia and elevated hormone level"
       ],
       ar: [
         "اعتلال التخثر وانخفاض الصفائح الدموية",
-        "ارتفاع الصفائح الدموية",
-        "ارتفاع الكالسيوم",
-        "ارتفاع الأنسولين"
+        "كثرة الصيداوات وارتفاع عدد الصفائح الدموية",
+        "فرط كالسيوم الدم وارتفاع كالسيوم المصل",
+        "فرط انسولين الدم وارتفاع مستوى الهرمون"
       ]
     },
     {
       en: [
         "Immobility",
-        "Fever",
-        "Rash",
-        "Diet"
+        "Elevated body fever",
+        "Cutaneous skin rash",
+        "Oral dietary intake"
       ],
       ar: [
         "عدم الحركة",
-        "الحمى",
-        "الطفح الجلدي",
-        "النظام الغذائي"
+        "الحمى الجسمية المرتفعة",
+        "الطفح الجلدي الجلدي",
+        "النظام الغذائي الفموي"
       ]
     },
     {
       en: [
         "Sepsis",
-        "Gout",
-        "Asthma",
+        "Articular joint gout",
+        "Bronchial asthma",
         "Eczema"
       ],
       ar: [
         "إنتان الدم",
-        "النقرس",
-        "الربو",
+        "نقرس المفاصل المفصلي",
+        "الربو القصبي الهوائي",
         "الإكزيما"
       ]
     },
     {
       en: [
         "New confusion and falling urine output",
-        "Stable vitals",
-        "Good appetite",
-        "Walking"
+        "Hemodynamically stable baseline vital signs",
+        "Normal baseline appetite and food intake",
+        "Independent unassisted patient walking"
       ],
       ar: [
         "ارتباك جديد وانخفاض إخراج البول",
-        "علامات حيوية مستقرة",
-        "شهية جيدة",
-        "المشي"
+        "العلامات الحيوية الأساسية المستقرة ديناميكياً",
+        "الشهية الطبيعية الأساسية وتناول الطعام",
+        "المشي المستقل للمريض دون مساعدة"
       ]
     },
     {
@@ -7277,43 +7277,43 @@ export default {
     {
       en: [
         "Resuscitate and escalate for possible bleeding and encephalopathy",
-        "Give oral iron",
-        "Observe",
-        "Discharge"
+        "Administer oral iron supplement pills for anemia treatment",
+        "Observe patient condition passively without active clinical intervention",
+        "Discharge patient home directly despite ongoing clinical instability"
       ],
       ar: [
         "الإنعاش والتصعيد لاحتمال حدوث نزيف اعتلال دماغي",
-        "إعطاء الحديد الفموي",
-        "الملاحظة",
-        "الخروج"
+        "إعطاء حبوب مكملات الحديد الفموية لعلاج فقر الدم",
+        "ملاحظة حالة المريض بشكل سلبي دون تدخل سريري نشط",
+        "خروج المريض إلى المنزل مباشرة رغم عدم الاستقرار السريري المستمر"
       ]
     },
     {
       en: [
         "Explore fear, give analgesia and explain benefits",
-        "Force",
-        "Ignore",
-        "Sedate"
+        "Force patient out of bed physically without obtaining consent",
+        "Ignore patient refusal behavior and avoid providing further care",
+        "Sedate patient completely with medication to eliminate resistance"
       ],
       ar: [
         "استكشاف الخوف وإعطاء المسكنات وشرح الفوائد",
-        "الاجبار",
-        "التجاهل",
-        "التخدير"
+        "إجبار المريض على النهوض من السرير جسدياً دون موافقة",
+        "تجاهل سلوك رفض المريض وتجنب تقديم المزيد من الرعاية",
+        "تخدير المريض تماماً بالأدوية للقضاء على المقاومة السلوكية"
       ]
     },
     {
       en: [
         "Reporting a near miss and reviewing practice",
-        "Hiding an error",
-        "Blaming a colleague",
-        "Ignoring protocol"
+        "Hiding a clinical medication error from nursing management staff",
+        "Blaming a clinical colleague openly for system safety failures",
+        "Ignoring established institutional clinical safety protocols entirely"
       ],
       ar: [
         "الإبلاغ عن وشك الوقوع في خطأ ومراجعة الممارسة",
-        "إخفاء الخطأ",
-        "إلقاء اللوم على الزميل",
-        "تجاهل البروتوكول"
+        "إخفاء خطأ دوائي سريري عن موظفي الإدارة التمريضية",
+        "إلقاء اللوم علناً على زميل سريري بسبب اخفاقات السلامة النظامية",
+        "تجاهل بروتوكولات السلامة السريرية المؤسسية المعمول بها تماماً"
       ]
     }
   ],
@@ -7336,84 +7336,84 @@ export default {
       en: [
         "Before chronic problems",
         "After chronic problems",
-        "Equally",
-        "Never"
+        "Ranked at same level",
+        "Never ranked at all"
       ],
       ar: [
         "قبل المشاكل المزمنة",
         "بعد المشاكل المزمنة",
-        "بشكل متساوٍ",
-        "أبداً"
+        "مصنفة في نفس المستوى",
+        "لا ترتب أبداً كليا"
       ]
     },
     {
       en: [
         "Assessment or immediate safety",
-        "Teaching",
-        "Discharge",
-        "Documentation"
+        "Dietary teaching program",
+        "Discharge planning process",
+        "Clinical record documentation"
       ],
       ar: [
         "التقييم أو الأمان الفوري",
-        "التعليم",
-        "الخروج",
-        "التوثيق"
+        "برنامج التعليم الغذائي",
+        "عملية تخطيط الخروج الطبي",
+        "توثيق السجل السريري"
       ]
     },
     {
       en: [
         "Anticoagulant",
         "Saline flush",
-        "Water",
-        "Vitamin"
+        "Plain sterile water liquid",
+        "Single vitamin tablet pill"
       ],
       ar: [
         "مضاد التخثر",
         "محلول ملحي للتنظيف",
-        "الماء",
-        "فيتامين"
+        "ماء معقم نقي سائل أساسي",
+        "حبة فيتامين مفردة دواء"
       ]
     },
     {
       en: [
         "Airway management",
-        "Diet teaching",
-        "Wound swab",
-        "Discharge"
+        "Dietary food teaching plan",
+        "Clinical wound swab culture",
+        "Discharge process planning"
       ],
       ar: [
         "إدارة مجرى الهواء",
-        "تعليم النظام الغذائي",
-        "مسحة الجرح",
-        "الخروج"
+        "خطة تعليم الأغذية والرجيم",
+        "مزرعة مسحة الجرح السريري",
+        "تخطيط عملية الخروج الطبي"
       ]
     },
     {
       en: [
         "Haematemesis and confusion",
-        "Mild fatigue",
-        "Dry skin",
-        "Itch"
+        "Mild tiredness and fatigue",
+        "Dry skin condition without fluid",
+        "Itchy skin sensation feeling"
       ],
       ar: [
         "قيء دموي وارتباك",
-        "إرهاق خفيف",
-        "جفاف الجلد",
-        "الحكة"
+        "إرهاق وتعب خفيف وبسيط",
+        "حالة جفاف الجلد بدون سوائل",
+        "شعور حكة الجلد الموضعي"
       ]
     },
     {
       en: [
         "Emergency",
-        "Routine",
-        "Minor",
-        "Expected"
+        "Routine care pathway task",
+        "Minor health problem issue",
+        "Expected normal clinical event"
       ],
       ar: [
         "حالة طارئة",
-        "روتينية",
-        "بسيطة",
-        "متوقعة"
+        "مسار الرعاية الروتينية العام",
+        "مشكلة صحية طفيفة وبسيطة",
+        "حدث سريري طبيعي ومتوقع"
       ]
     },
     {
@@ -7421,69 +7421,69 @@ export default {
         "Prescribing new medicines independently",
         "Assessing",
         "Teaching",
-        "Monitoring"
+        "Monitoring the patient and recording the vital signs regularly"
       ],
       ar: [
         "وصف أدوية جديدة بشكل مستقل",
         "التقييم",
         "التعليم",
-        "المراقبة"
+        "مراقبة المريض وتسجيل العلامات الحيوية بانتظام على مدار اليوم"
       ]
     },
     {
       en: [
         "Structured SBAR handover",
-        "Verbal only",
-        "No documentation",
-        "Rushed handover"
+        "Verbal communication only",
+        "No written documentation record",
+        "Rushed oral handover report"
       ],
       ar: [
         "تسليم منظم بطريقة SBAR",
-        "شفوي فقط",
-        "بدون توثيق",
-        "تسليم متسرع"
+        "اتصال شفوي لفظي فقط",
+        "بدون سجل توثيق كتابي متاح",
+        "تقرير تسليم شفوي متسرع"
       ]
     },
     {
       en: [
         "Attend to the airway first",
-        "Attend to pain first",
-        "Call both families",
-        "Document first"
+        "Attend to mild pain first",
+        "Call both patient families",
+        "Document nursing notes first"
       ],
       ar: [
         "الاهتمام بمجرى الهواء أولاً",
-        "الاهتمام بالألم أولاً",
-        "اتصال بالعائلتين",
-        "التوثيق أولاً"
+        "الاهتمام بالألم الخفيف أولاً",
+        "الاتصال بعائلات المريضين معاً",
+        "توثيق الملاحظات التمريضية أولاً"
       ]
     },
     {
       en: [
         "Check the prescription and references before answering",
-        "Guess",
-        "Ignore",
-        "Change the dose"
+        "Guess the correct answer",
+        "Ignore the patient questions",
+        "Change the medicine dose level"
       ],
       ar: [
         "التحقق من الوصفة والمرجع قبل الإجابة",
-        "التخمين",
-        "التجاهل",
-        "تغيير الجرعة"
+        "التخمين العشوائي للإجابة الصحيحة",
+        "تجاهل أسئلة المريض تماماً اليوم",
+        "تغيير مستوى جرعة الدواء الموصوف"
       ]
     },
     {
       en: [
         "Report, assess the patient and document honestly",
-        "Hide it",
-        "Blame others",
-        "Delay reporting"
+        "Hide the medication error event",
+        "Blame others for the mistakes",
+        "Delay reporting the safety event"
       ],
       ar: [
         "الإبلاغ وتقييم المريض والتوثيق بصدق",
-        "إخفائه",
-        "إلقاء اللوم على الآخرين",
-        "تأخير الإبلاغ"
+        "إخفاء حادثة الخطأ الدوائي الحاصل",
+        "إلقاء اللوم على الآخرين في الأخطاء",
+        "تأخير الإبلاغ عن الحدث العارضي"
       ]
     }
   ]

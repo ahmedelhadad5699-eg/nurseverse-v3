@@ -11,15 +11,15 @@ export default {
     {
       en: [
         "Fallopian tube",
-        "Uterus",
-        "Cervix",
-        "Vagina"
+        "Uterine cavity",
+        "Cervical canal",
+        "Vaginal opening"
       ],
       ar: [
         "قناة فالوب",
-        "الرحم",
-        "عنق الرحم",
-        "المهبل"
+        "تجويف الرحم",
+        "قناة عنق الرحم",
+        "فتحة المهبل"
       ]
     },
     {
@@ -67,29 +67,29 @@ export default {
     {
       en: [
         "Cardinal ligament",
-        "Inguinal ligament",
-        "Patellar ligament",
-        "Achilles tendon"
+        "Groin inguinal ligament",
+        "Patellar ligament of knee",
+        "Achilles tendon of heel"
       ],
       ar: [
         "الرباط الرئيسي (الكردني)",
-        "الرباط الإربي",
-        "رباط الرضفة",
-        "وتر أخيل"
+        "الرباط الإربي في منطقة الأربية",
+        "رباط الرضفة في مقدمة الركبة",
+        "وتر أخيل خلف الكاحل"
       ]
     },
     {
       en: [
         "Mucus for lubrication",
-        "Blood",
-        "Urine",
-        "Hormones"
+        "Blood from local vessels",
+        "Urine from the bladder",
+        "Hormones from endocrine glands"
       ],
       ar: [
         "مخاط للترطيب",
-        "الدم",
-        "البول",
-        "الهرمونات"
+        "دم من الأوعية المحلية",
+        "بول من المثانة البولية",
+        "هرمونات من الغدد الصماء"
       ]
     },
     {
@@ -123,57 +123,57 @@ export default {
     {
       en: [
         "Muscles supporting pelvic organs",
-        "Abdominal fat",
-        "Bone density",
-        "Cartilage"
+        "Abdominal fat stored beneath the skin",
+        "Bone density of the pelvis",
+        "Cartilage of the hip joints"
       ],
       ar: [
         "العضلات الداعمة لأعضاء الحوض",
-        "دهون البطن",
-        "كثافة العظام",
-        "الغضروف"
+        "دهون البطن المخزنة تحت الجلد",
+        "كثافة عظام الحوض والعمود الفقري",
+        "غضروف مفاصل الوركين والحوض"
       ]
     },
     {
       en: [
         "Bartholin gland",
-        "Thyroid",
-        "Adrenal",
-        "Pituitary"
+        "Thyroid gland in the neck",
+        "Adrenal gland above kidney",
+        "Pituitary gland in brain"
       ],
       ar: [
         "غدة بارثولين",
-        "الغدة الدرقية",
-        "الغدة الكظرية",
-        "الغدة النخامية"
+        "الغدة الدرقية في الرقبة",
+        "الغدة الكظرية فوق الكلية",
+        "الغدة النخامية في الدماغ"
       ]
     },
     {
       en: [
         "Explaining the procedure, privacy and a chaperone",
-        "No explanation",
-        "Open door",
-        "Rushed exam"
+        "Proceeding without explaining the examination first",
+        "Leaving the examination room door wide open",
+        "Rushing through the examination quickly"
       ],
       ar: [
         "شرح الإجراء، والخصوصية، ووجود مرافق",
-        "بدون شرح",
-        "باب مفتوح",
-        "فحص متسرع"
+        "البدء دون شرح الفحص للمريضة",
+        "ترك باب غرفة الفحص مفتوحاً أثناء الكشف",
+        "إجراء الفحص بسرعة وبتسرع دون تمهل"
       ]
     },
     {
       en: [
         "Extending perineal haematoma",
-        "Mild afterpains",
-        "Lochia",
-        "Breast fullness"
+        "Mild afterpains in the first days",
+        "Normal lochia after birth",
+        "Breast fullness before feeds"
       ],
       ar: [
         "ورم دموي في العجان في حالة امتداد",
-        "تقلصات خفيفة بعد الولادة",
-        "الهلابة",
-        "امتلاء الثدي"
+        "تقلصات رحمية خفيفة طبيعية بعد الولادة",
+        "هلابة طبيعية تنزل بعد الولادة",
+        "امتلاء الثدي قبل الرضعات المعتاد"
       ]
     }
   ],
@@ -181,29 +181,29 @@ export default {
     {
       en: [
         "Luteinizing hormone",
-        "FSH",
-        "Progesterone",
-        "Prolactin"
+        "FSH from pituitary gland",
+        "Progesterone from corpus luteum",
+        "Prolactin from pituitary"
       ],
       ar: [
         "هرمون الملوتن (LH)",
-        "الهرمون المنبه لـلجريب (FSH)",
-        "البروجسترون",
-        "البرولاكتين"
+        "الهرمون المنبه للجريب (FSH)",
+        "البروجسترون من الجسم الأصفر",
+        "البرولاكتين من الغدة النخامية"
       ]
     },
     {
       en: [
         "Progesterone",
-        "Insulin",
-        "Oxytocin",
-        "Thyroxine"
+        "Pancreatic insulin",
+        "Pituitary oxytocin",
+        "Thyroid thyroxine"
       ],
       ar: [
         "البروجسترون بشكل رئيسي",
-        "الأنسولين",
-        "الأكسيتوسين",
-        "الثيروكسين"
+        "الأنسولين من البنكرياس",
+        "الأكسيتوسين من الغدة النخامية",
+        "الثيروكسين من الغدة الدرقية"
       ]
     },
     {
@@ -285,9 +285,9 @@ export default {
       ],
       ar: [
         "الهرمون المطلق لموجهة الغدد التناسلية (GnRH)",
-        "الهرمون المنبه لجريب (FSH)",
-        "الهرمون الملوتن (LH)",
-        "الإستروجين"
+        "الهرمون المنبه لنمو جريبات المبيض (FSH)",
+        "الهرمون الملوتن المحفز للإباضة من الغدة النخامية (LH)",
+        "الإستروجين المفرز من جريبات المبيض الناضجة"
       ]
     },
     {
@@ -351,43 +351,43 @@ export default {
     {
       en: [
         "Prostaglandins",
-        "Infection",
-        "Tumour",
-        "Pregnancy"
+        "Pelvic infection",
+        "Uterine tumour",
+        "Early pregnancy"
       ],
       ar: [
         "البروستاجلاندين",
-        "عدوى",
-        "ورم",
-        "حمل"
+        "عدوى في الحوض",
+        "ورم في الرحم",
+        "حمل في مراحله الأولى"
       ]
     },
     {
       en: [
         "NSAID",
-        "Antibiotic",
-        "Antifungal",
-        "Steroid cream"
+        "Antibiotic medicine",
+        "Antifungal medicine",
+        "Steroid cream on skin"
       ],
       ar: [
         "مضاد التهاب غير ستيرويدي (NSAID)",
-        "مضاد حيوي",
-        "مضاد فطريات",
-        "مرهم ستيرويدي"
+        "مضاد حيوي لعلاج العدوى البكتيرية فقط",
+        "مضاد فطريات لعلاج العدوى الفطرية",
+        "مرهم ستيرويدي يوضع على الجلد"
       ]
     },
     {
       en: [
         "3 months in a regular cycle",
-        "1 day",
-        "1 week",
-        "10 years"
+        "1 day after a regular period",
+        "1 week after a regular period",
+        "10 years without any periods"
       ],
       ar: [
         "3 أشهر في دورة منتظمة",
-        "يوم واحد",
-        "أسبوع واحد",
-        "10 سنوات"
+        "يوم واحد بعد دورة منتظمة",
+        "أسبوع واحد بعد دورة منتظمة",
+        "10 سنوات دون أي دورات شهرية"
       ]
     },
     {
@@ -407,14 +407,14 @@ export default {
     {
       en: [
         "Progressive pain with deep dyspareunia",
-        "Pain only on day 1",
-        "Pain since teens",
-        "Pain relieved by NSAIDs"
+        "Pain only on day 1 of bleeding",
+        "Period pain since teenage years",
+        "Pain relieved completely by taking NSAIDs"
       ],
       ar: [
         "ألم متفاقم مع عسر جماع عميق",
-        "ألم في اليوم الأول فقط",
-        "ألم منذ سن المراهقة",
+        "ألم في اليوم الأول فقط من النزيف",
+        "ألم الدورة منذ سنوات المراهقة",
         "ألم يزول بمضادات الالتهاب غير الستيرويدية"
       ]
     },
@@ -449,15 +449,15 @@ export default {
     {
       en: [
         "Nausea and diarrhoea",
-        "Jaundice",
-        "Chest pain",
-        "Haematuria"
+        "Yellow jaundice of skin",
+        "Central chest pain",
+        "Blood in the urine"
       ],
       ar: [
         "غثيان وإسهال",
-        "يرقان",
-        "ألم في الصدر",
-        "بيلة دموية"
+        "يرقان واصفرار الجلد",
+        "ألم في منتصف الصدر",
+        "دم ظاهر في البول"
       ]
     },
     {
@@ -477,15 +477,15 @@ export default {
     {
       en: [
         "Bone density loss from low oestrogen",
-        "Fever",
-        "Infection",
-        "Constipation"
+        "Persistent high fever from chest infection",
+        "Urinary tract infection signs",
+        "Severe constipation and bloating"
       ],
       ar: [
         "فقدان كثافة العظام بسبب انخفاض الإستروجين",
-        "حمى",
-        "عدوى",
-        "إمساك"
+        "حمى مرتفعة مستمرة بسبب عدوى في الصدر",
+        "علامات عدوى شديدة في المسالك البولية",
+        "إمساك شديد مستمر مع انتفاخ وألم وغثيان في البطن"
       ]
     },
     {
@@ -505,15 +505,15 @@ export default {
     {
       en: [
         "Start at the first sign of bleeding",
-        "Start after pain peaks",
-        "Take once monthly",
-        "Take with alcohol"
+        "Start only after the pain peaks fully",
+        "Take once monthly with periods",
+        "Take together with alcohol drinks"
       ],
       ar: [
         "البدء عند ملاحظة أول علامة للنزيف",
-        "البدء بعد ذروة الألم",
-        "التناول مرة واحدة شهرياً",
-        "التناول مع الكحول"
+        "البدء فقط بعد وصول الألم إلى ذروته",
+        "التناول مرة واحدة فقط شهرياً مع الدورة",
+        "التناول في الوقت نفسه مع الكحول"
       ]
     }
   ],
@@ -521,29 +521,29 @@ export default {
     {
       en: [
         "Irregular periods and hirsutism",
-        "Regular ovulation",
-        "Weight loss",
-        "Low androgens"
+        "Regular ovulation in every cycle",
+        "Steady weight loss over time",
+        "Low androgen levels in blood"
       ],
       ar: [
         "دورات غير منتظمة وشعرانية",
-        "إباضة منتظمة",
-        "فقدان الوزن",
-        "أندروجينات منخفضة"
+        "إباضة منتظمة في كل دورة شهرية",
+        "فقدان مستمر للوزن مع مرور الوقت",
+        "انخفاض مستويات الأندروجينات في الدم"
       ]
     },
     {
       en: [
         "Two of three features",
-        "All five",
-        "One feature",
-        "No features"
+        "All five listed features",
+        "One feature on its own",
+        "No features at all present"
       ],
       ar: [
         "اثنتان من السمات الثلاث",
-        "جميع السمات الخمس",
-        "سمة واحدة",
-        "لا توجد سمات"
+        "جميع السمات الخمس المذكورة",
+        "سمة واحدة بمفردها فقط",
+        "عدم وجود أي سمات إطلاقاً"
       ]
     },
     {
@@ -563,15 +563,15 @@ export default {
     {
       en: [
         "Weight loss and exercise",
-        "Bed rest",
-        "Fasting",
-        "High sugar diet"
+        "Bed rest during the day",
+        "Fasting for long periods",
+        "High sugar diet every day"
       ],
       ar: [
         "فقدان الوزن وممارسة الرياضة",
-        "الراحة في الفراش",
-        "الصيام",
-        "نظام غذائي غني بالسكريات"
+        "الراحة في الفراش طوال اليوم",
+        "الصيام لفترات طويلة دون إشراف",
+        "نظام غذائي غني بالسكريات يومياً"
       ]
     },
     {
@@ -619,57 +619,57 @@ export default {
     {
       en: [
         "Hirsutism and acne",
-        "Pallor",
-        "Oedema",
-        "Bradycardia"
+        "Pallor of skin and lips",
+        "Oedema of ankles and feet",
+        "Slow bradycardia at rest"
       ],
       ar: [
         "الشعرانية وحب الشباب",
-        "شحب",
-        "وذمة",
-        "بطء القلب"
+        "شحوب الجلد والشفتين",
+        "وذمة في الكاحلين والقدمين",
+        "بطء ضربات القلب أثناء الراحة"
       ]
     },
     {
       en: [
         "Fasting glucose or HbA1c",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Chest X-ray of the lungs",
+        "ECG tracing of the heart",
+        "Spirometry lung function test"
       ],
       ar: [
         "الجلوكوز الصائم أو الهيموجلوبين السكري (HbA1c)",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب (ECG)",
-        "قياس التنفس (Spirometry)"
+        "تصوير الصدر بالأشعة السينية لفحص الرئتين والقلب معاً",
+        "تخطيط كهربائية القلب لفحص النظم القلبي (ECG)",
+        "قياس التنفس لفحص وظائف الرئة وحجم الهواء"
       ]
     },
     {
       en: [
         "Ensure endometrial protection is discussed",
-        "Reassure it is harmless",
-        "Ignore",
-        "Advise weight gain"
+        "Reassure her that it is completely harmless",
+        "Ignore the months without bleeding",
+        "Advise her to gain more body weight"
       ],
       ar: [
         "التأكد من مناقشة حماية بطانة الرحم",
-        "الطمأنة بأنه غير ضار",
-        "تجاهل",
-        "النصح بزيادة الوزن"
+        "طمأنتها بأن الأمر غير ضار ولا يحتاج إلى متابعة",
+        "تجاهل الأشهر دون حدوث نزيف",
+        "نصحها بزيادة وزن جسمها أكثر"
       ]
     },
     {
       en: [
         "Acknowledge distress and discuss treatment options",
-        "Say it does not matter",
-        "Ignore",
-        "Blame her"
+        "Tell her that it does not matter at all",
+        "Ignore her distress and change the subject completely",
+        "Blame her for her hygiene and daily habits"
       ],
       ar: [
         "الاعتراف بالضيق ومناقشة خيارات العلاج",
-        "القول بأنه لا يهم",
-        "تجاهل",
-        "لومها"
+        "القول لها بأن الأمر لا يهم إطلاقاً ولا يستحق العلاج",
+        "تجاهل ضيقها وتغيير موضوع الحديث",
+        "لومها على نظافتها وعاداتها اليومية"
       ]
     },
     {
@@ -733,15 +733,15 @@ export default {
     {
       en: [
         "Copper intrauterine device",
-        "Levonorgestrel",
-        "Condom",
-        "Withdrawal"
+        "Levonorgestrel emergency pill",
+        "Condom used after intercourse",
+        "Withdrawal before ejaculation"
       ],
       ar: [
         "اللولب النحاسي الرحمي",
-        "ليفونورجيستريل",
-        "الواقي",
-        "الانسحاب"
+        "حبة ليفونورجيستريل الطارئة",
+        "الواقي الذكري بعد الجماع",
+        "الانسحاب قبل حدوث القذف"
       ]
     },
     {
@@ -761,15 +761,15 @@ export default {
     {
       en: [
         "Taking it as soon as remembered and using condoms if late",
-        "Stopping the pack",
-        "Doubling all doses",
-        "Waiting a month"
+        "Stopping the rest of the pack completely and straight away",
+        "Doubling every remaining dose in the current pack",
+        "Waiting a full month before taking any more pills"
       ],
       ar: [
         "تناولها فور تذكرها واستخدام الواقي الذكري في حال التأخير",
-        "إيقاف العلبة",
-        "مضاعفة جميع الجرعات",
-        "الانتظار لمدة شهر"
+        "إيقاف بقية العلبة بالكامل على الفور وعدم تناول أي حبوب أخرى منها",
+        "مضاعفة جميع الجرعات المتبقية في العلبة الحالية",
+        "الانتظار شهراً كاملاً قبل تناول أي حبوب أخرى"
       ]
     },
     {
@@ -803,43 +803,43 @@ export default {
     {
       en: [
         "Smokers over 35",
-        "Teenagers",
-        "Athletes",
-        "Vegetarians"
+        "Teenagers under eighteen",
+        "Athletes who train daily",
+        "Vegetarians avoiding meat"
       ],
       ar: [
         "المدخنات فوق عمر 35 عاماً",
-        "المراهقات",
-        "الرياضيات",
-        "النباتيات"
+        "المراهقات دون سن الثامنة عشرة",
+        "الرياضيات اللواتي يتدربن يومياً",
+        "النباتيات اللواتي يتجنبن اللحوم"
       ]
     },
     {
       en: [
         "Escalate urgently for suspected DVT",
-        "Reassure",
-        "Advise exercise",
-        "Ignore"
+        "Reassure her and send her home",
+        "Advise exercise and brisk walking on the leg",
+        "Ignore the calf pain and swelling"
       ],
       ar: [
         "إحالة الحالة بشكل عاجل للاشتباه بالإصابة بالخثار الوريدي العميق",
-        "طمأنة المريضة",
-        "النصح بممارسة الرياضة",
-        "تجاهل الأمر"
+        "طمأنة المريضة وإرسالها إلى المنزل دون أي فحص أو تقييم إضافي",
+        "النصح بممارسة الرياضة والمشي السريع لتحريك الساق المصابة",
+        "تجاهل ألم الساق وتورمها تماماً وعدم إجراء أي تقييم أو إحالة طبية عاجلة"
       ]
     },
     {
       en: [
         "Respect confidentiality and provide counselling",
-        "Tell parents",
-        "Refuse",
-        "Delay"
+        "Tell her parents about her request before helping",
+        "Refuse to provide her any contraception",
+        "Delay any help until she is much older"
       ],
       ar: [
         "احترام سرية المريضة وتقديم الاستشارة",
-        "إخبار الوالدين",
-        "الرفض",
-        "التأجيل"
+        "إخبار والديها بطلبها قبل تقديم الخدمة",
+        "الرفض التام لتقديم أي وسيلة منع حمل",
+        "تأجيل أي مساعدة حتى تكبر في السن أكثر"
       ]
     },
     {
@@ -861,71 +861,71 @@ export default {
     {
       en: [
         "12 months of regular unprotected sex",
-        "1 month",
-        "5 years",
-        "1 week"
+        "1 month of regular unprotected sex",
+        "5 years of regular unprotected intercourse",
+        "1 week of regular unprotected sex"
       ],
       ar: [
         "12 شهراً من الجماع المنتظم دون استخدام موانع الحمل",
-        "شهر واحد",
-        "5 سنوات",
-        "أسبوع واحد"
+        "شهر واحد من الجماع المنتظم دون استخدام موانع الحمل",
+        "5 سنوات من الجماع المنتظم دون استخدام موانع الحمل إطلاقاً",
+        "أسبوع واحد من الجماع المنتظم دون استخدام موانع الحمل"
       ]
     },
     {
       en: [
         "Mid-luteal progesterone",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Chest X-ray of the lungs",
+        "ECG tracing of the heart",
+        "Spirometry lung function"
       ],
       ar: [
         "بروجسترون منتصف الأصفري",
         "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب الكهربائي",
-        "قياس التنفس"
+        "تخطيط القلب الكهربائي الكامل",
+        "قياس التنفس ووظائف الرئة"
       ]
     },
     {
       en: [
         "2 to 5 days of abstinence",
-        "No abstinence",
-        "Fasting",
-        "Exercise before"
+        "No abstinence before sample",
+        "Fasting overnight before test",
+        "Exercise immediately before"
       ],
       ar: [
         "الامتناع عن الجماع لمدة تتراوح بين 2 إلى 5 أيام",
-        "عدم الامتناع عن الجماع",
-        "الصيام",
-        "ممارسة الرياضة قبل التحليل"
+        "عدم الامتناع عن الجماع قبل تقديم العينة للتحليل المخبري",
+        "الصيام طوال الليل قبل إجراء تحليل السائل المنوي",
+        "ممارسة الرياضة مباشرة قبل تقديم عينة التحليل"
       ]
     },
     {
       en: [
         "Neural tube defects",
-        "Diabetes",
-        "Asthma",
-        "Gout"
+        "Diabetes in later life",
+        "Asthma in childhood years",
+        "Gout in the big toe joint"
       ],
       ar: [
         "عيوب الأنبوب العصبي",
-        "السكري",
-        "الربو",
-        "النقرس"
+        "السكري في مراحل لاحقة",
+        "الربو في سنوات الطفولة",
+        "النقرس في مفصل إصبع القدم"
       ]
     },
     {
       en: [
         "Hysterosalpingography",
-        "Bone scan",
-        "CT head",
-        "Urine culture"
+        "Bone scan of the skeleton",
+        "CT scan of the head",
+        "Urine culture for bacteria"
       ],
       ar: [
         "تصوير الرحم والأنابيب",
-        "مسح العظام",
-        "التصوير المقطعي للرأس",
-        "زرع البول"
+        "مسح عظام الهيكل العظمي",
+        "التصوير المقطعي للرأس والدماغ",
+        "زرع البول للكشف عن البكتيريا"
       ]
     },
     {
@@ -959,15 +959,15 @@ export default {
     {
       en: [
         "Stop smoking and limit alcohol",
-        "Increase alcohol",
-        "Avoid sleep",
-        "High caffeine only"
+        "Increase daily alcohol intake further",
+        "Avoid sleep late at night",
+        "High caffeine intake only"
       ],
       ar: [
         "الإقلاع عن التدخين وتقليل الكحول",
-        "زيادة استهلاك الكحول",
-        "تجنب النوم",
-        "تناول الكافيين بكثرة فقط"
+        "زيادة استهلاك الكحول والمشروبات الكحولية يومياً",
+        "تجنب النوم الكافي أثناء الليل",
+        "تناول الكافيين بكثرة فقط يومياً"
       ]
     },
     {
@@ -987,43 +987,43 @@ export default {
     {
       en: [
         "Explain options and emotional impact honestly",
-        "Promise success",
-        "Advise stopping all tests",
-        "Blame the woman"
+        "Promise them guaranteed success with the treatment",
+        "Advise stopping all fertility tests and scans",
+        "Blame the woman alone for infertility"
       ],
       ar: [
         "شرح الخيارات والتأثير العاطفي بكل أمانة",
-        "الوعد بالنجاح",
-        "النصح بوقف جميع الفحوصات",
-        "إلقاء اللوم على الزوجة"
+        "الوعد المؤكد بنجاح العلاج وتحقيق الحمل قريباً",
+        "النصح بوقف جميع فحوصات الخصوبة",
+        "إلقاء اللوم على الزوجة وحدها في العقم"
       ]
     },
     {
       en: [
         "Assess for ovarian hyperstimulation and report",
-        "Ignore",
-        "Double the dose",
-        "Advise fasting"
+        "Ignore her bloating and pelvic pain and reassure her",
+        "Double the next clomiphene dose she takes",
+        "Advise fasting until the symptoms settle down"
       ],
       ar: [
         "تقييم احتمالية الإصابة بمتلازمة فرط تحفيز المبيض والإبلاغ عن ذلك",
-        "تجاهل الأمر",
-        "مضاعفة الجرعة",
-        "النصح بالصيام"
+        "تجاهل انتفاخ بطنها وألم الحوض وطمأنتها دون أي تقييم أو إبلاغ الطبيب",
+        "مضاعفة جرعة الكلوميفين التالية التي تتناولها دون مراجعة طبية",
+        "النصح بالصيام حتى تهدأ الأعراض وتختفي من تلقاء نفسها تماماً"
       ]
     },
     {
       en: [
         "I will involve both partners in every discussion",
-        "I will talk only to the woman",
-        "I will promise a baby",
-        "I will avoid questions"
+        "I will talk only to the woman about treatment options",
+        "I will promise them a baby will come soon",
+        "I will avoid answering their questions"
       ],
       ar: [
         "سأشرك الشريكين في كل مناقشة",
-        "سأتحدث إلى الزوجة وحدها",
-        "سأعد بقدوم طفل",
-        "سأتجنب طرح الأسئلة"
+        "سأتحدث إلى الزوجة وحدها عن العلاج",
+        "سأعدهما بأن طفلاً سيأتي قريباً",
+        "سأتجنب الإجابة عن أسئلتهما"
       ]
     }
   ],
@@ -1045,29 +1045,29 @@ export default {
     {
       en: [
         "18 to 20 weeks",
-        "4 weeks",
-        "40 weeks",
-        "2 weeks"
+        "4 weeks of pregnancy",
+        "40 weeks of pregnancy",
+        "2 weeks of pregnancy"
       ],
       ar: [
         "18 إلى 20 أسبوعاً",
-        "4 أسابيع",
-        "40 أسبوعاً",
-        "أسبوعان"
+        "4 أسابيع من الحمل",
+        "40 أسبوعاً من الحمل",
+        "أسبوعان من الحمل فقط"
       ]
     },
     {
       en: [
         "40 to 50 per cent",
-        "5 per cent",
-        "100 per cent",
-        "2 per cent"
+        "5 per cent increase only",
+        "100 per cent increase total",
+        "2 per cent increase only"
       ],
       ar: [
         "40 إلى 50 بالمئة",
-        "5 بالمئة",
-        "100 بالمئة",
-        "2 بالمئة"
+        "زيادة بنسبة 5 بالمئة فقط",
+        "زيادة إجمالية بنسبة 100 بالمئة",
+        "زيادة بنسبة 2 بالمئة فقط"
       ]
     },
     {
@@ -1101,15 +1101,15 @@ export default {
     {
       en: [
         "Irregular practice contractions",
-        "True labour",
-        "Abruption",
-        "Infection"
+        "True labour with regular strong pains",
+        "Placental abruption bleeding",
+        "Uterine infection with fever"
       ],
       ar: [
         "تقلصات تدريبية غير منتظمة",
-        "مخاض حقيقي",
-        "انفكاك المشيمة",
-        "عدوى"
+        "مخاض حقيقي مع آلام منتظمة وقوية",
+        "انفكاك المشيمة مع نزيف",
+        "عدوى في الرحم مع حمى"
       ]
     },
     {
@@ -1171,29 +1171,29 @@ export default {
     {
       en: [
         "Arrange urgent assessment of fetal wellbeing",
-        "Reassure",
-        "Wait a week",
-        "Advise exercise"
+        "Reassure her without any assessment",
+        "Wait a full week and review her then",
+        "Advise vigorous exercise at home to wake baby"
       ],
       ar: [
         "ترتيب تقييم عاجل لسلامة الجنين",
-        "الطمأنة",
-        "الانتظار لمدة أسبوع",
-        "نصحها بممارسة الرياضة"
+        "طمأنتها دون إجراء أي تقييم",
+        "الانتظار أسبوعاً كاملاً ثم مراجعتها",
+        "نصحها بممارسة رياضة عنيفة لإيقاظ الجنين"
       ]
     },
     {
       en: [
         "Fibre, fluids and gentle activity",
-        "Laxatives daily",
-        "No fluids",
-        "Bed rest"
+        "Laxatives taken daily over long term",
+        "No fluids during the daytime",
+        "Bed rest in bed all day at home"
       ],
       ar: [
         "الألياف، السوائل، والنشاط الخفيف",
-        "الملينات يومياً",
-        "عدم تناول السوائل",
-        "الراحة في الفراش"
+        "الملينات يومياً على المدى الطويل",
+        "عدم تناول السوائل أثناء النهار",
+        "الراحة في الفراش طوال اليوم في المنزل"
       ]
     }
   ],
@@ -1201,15 +1201,15 @@ export default {
     {
       en: [
         "9 months and 7 days to the last period",
-        "3 months",
-        "1 year",
-        "40 days"
+        "3 months added to the date of last period",
+        "1 year added to the last period date",
+        "40 days added to the last period date"
       ],
       ar: [
         "إضافة 9 أشهر و7 أيام إلى آخر دورة شهرية",
-        "3 أشهر",
-        "سنة واحدة",
-        "40 يوماً"
+        "إضافة 3 أشهر إلى تاريخ آخر دورة شهرية",
+        "إضافة سنة واحدة إلى تاريخ آخر دورة شهرية لها",
+        "إضافة 40 يوماً إلى تاريخ آخر دورة شهرية"
       ]
     },
     {
@@ -1243,15 +1243,15 @@ export default {
     {
       en: [
         "Obstetric and medical history",
-        "Only weight",
-        "Only blood group",
-        "Only blood pressure"
+        "Only her weight at booking",
+        "Only her blood group result",
+        "Only her blood pressure reading"
       ],
       ar: [
         "التاريخ التوليدي والطبي",
-        "الوزن فقط",
-        "فصيلة الدم فقط",
-        "ضغط الدم فقط"
+        "الوزن فقط عند الحجز الأول",
+        "فصيلة الدم فقط عند الحجز",
+        "ضغط الدم فقط عند الحجز الأول"
       ]
     },
     {
@@ -1285,15 +1285,15 @@ export default {
     {
       en: [
         "Fetal bone development",
-        "Blood pressure",
-        "Vision",
-        "Hearing"
+        "Maternal blood pressure",
+        "Fetal vision development",
+        "Fetal hearing development"
       ],
       ar: [
         "تطور عظام الجنين",
-        "ضغط الدم",
-        "الرؤية",
-        "السمع"
+        "ضغط دم الأم الحامل",
+        "تطور رؤية الجنين وبصره",
+        "تطور سمع الجنين وأذنيه"
       ]
     },
     {
@@ -1313,57 +1313,57 @@ export default {
     {
       en: [
         "About 8 to 10 visits",
-        "1 visit",
-        "30 visits",
-        "None"
+        "1 visit in whole pregnancy",
+        "30 visits in whole pregnancy",
+        "No visits during pregnancy"
       ],
       ar: [
         "حوالي 8 إلى 10 زيارات",
-        "زيارة واحدة",
-        "30 زيارة",
-        "لا شيء"
+        "زيارة واحدة طوال الحمل",
+        "30 زيارة طوال فترة الحمل",
+        "لا زيارات أثناء فترة الحمل"
       ]
     },
     {
       en: [
         "Assess and arrange urgent review",
-        "Reassure",
-        "Advise booking later",
-        "Ignore"
+        "Reassure her without review",
+        "Advise booking much later on",
+        "Ignore the bleeding completely at home"
       ],
       ar: [
         "التقييم وترتيب مراجعة عاجلة",
-        "الطمأنة",
-        "نصحها بالحجز لاحقاً",
-        "التجاهل"
+        "طمأنتها دون أي مراجعة طبية",
+        "نصحها بالحجز في وقت لاحق جداً",
+        "تجاهل النزيف تماماً دون تقييم"
       ]
     },
     {
       en: [
         "Listen, ensure safety and offer specialist support confidentially",
-        "Tell her partner",
-        "Ignore",
-        "Record publicly"
+        "Tell her partner everything she has disclosed today",
+        "Ignore her disclosure completely and carry on with booking as usual",
+        "Record the details publicly in her handheld maternity notes"
       ],
       ar: [
         "الاستماع، ضمان السلامة، وتقديم دعم متخصص بسرية",
-        "إخبار شريك حياتها",
-        "التجاهل",
-        "التسجيل بشكل علني"
+        "إخبار شريك حياتها بكل ما كشفته اليوم دون موافقتها",
+        "تجاهل ما كشفته ومتابعة زيارة الحجز كالمعتاد دون أي دعم",
+        "التسجيل بشكل علني في ملاحظاتها التي تحملها معها إلى المنزل"
       ]
     },
     {
       en: [
         "Discuss risks and refer for specialist input",
-        "Say nothing",
-        "Advise fasting",
-        "Delay care"
+        "Say nothing at all about her weight or its risks",
+        "Advise fasting regularly to lose weight",
+        "Delay her antenatal care until much later"
       ],
       ar: [
         "مناقشة المخاطر والتحويل لتلقي استشارة متخصصة",
-        "عدم قول شيء",
-        "نصحها بالصيام",
-        "تأخير الرعاية"
+        "عدم قول أي شيء عن وزن جسمها إطلاقاً",
+        "نصحها بالصيام بانتظام لإنقاص وزنها",
+        "تأخير رعاية ما قبل الولادة حتى وقت لاحق جداً من الحمل"
       ]
     }
   ],
@@ -1371,15 +1371,15 @@ export default {
     {
       en: [
         "18 to 21 weeks",
-        "4 weeks",
-        "36 weeks",
-        "Birth"
+        "4 weeks of pregnancy",
+        "36 weeks of pregnancy",
+        "At birth after delivery"
       ],
       ar: [
         "18 إلى 21 أسبوعاً",
-        "4 أسابيع",
-        "36 أسبوعاً",
-        "الولادة"
+        "4 أسابيع من الحمل",
+        "36 أسبوعاً من الحمل",
+        "عند الولادة بعد خروج الطفل"
       ]
     },
     {
@@ -1427,15 +1427,15 @@ export default {
     {
       en: [
         "24 to 28 weeks",
-        "4 weeks",
-        "40 weeks",
-        "After birth"
+        "4 weeks of pregnancy",
+        "40 weeks of pregnancy",
+        "After birth of the baby"
       ],
       ar: [
         "24 إلى 28 أسبوعاً",
-        "4 أسابيع",
-        "40 أسبوعاً",
-        "بعد الولادة"
+        "4 أسابيع من الحمل",
+        "40 أسبوعاً من الحمل",
+        "بعد ولادة الطفل مباشرة"
       ]
     },
     {
@@ -1483,29 +1483,29 @@ export default {
     {
       en: [
         "Umbilical artery blood flow",
-        "Bone density",
-        "Heart valves",
-        "Kidney size"
+        "Bone density of the growing fetus",
+        "Heart valves of the mother",
+        "Kidney size of the mother"
       ],
       ar: [
         "تدفق الدم في الشريان السري",
-        "كثافة العظام",
-        "صمامات القلب",
-        "حجم الكلى"
+        "كثافة عظام الجنين النامية داخل الرحم",
+        "صمامات قلب الأم الحامل",
+        "حجم كليتي الأم الحامل"
       ]
     },
     {
       en: [
         "Explain it is a risk estimate and discuss options",
-        "Say the baby is affected",
-        "Advise termination",
-        "Ignore"
+        "Tell her the baby is definitely affected",
+        "Advise termination of the pregnancy straight away now",
+        "Ignore the high-risk screening result completely"
       ],
       ar: [
         "شرح أنه تقدير للخطر ومناقشة الخيارات",
-        "القول بأن الطفل مصاب",
-        "نصح بالإجهاض",
-        "التجاهل"
+        "القول لها بأن الطفل مصاب بالتأكيد",
+        "نصحها بإنهاء الحمل على الفور مباشرة",
+        "تجاهل نتيجة الفحص عالية الخطورة تماماً"
       ]
     },
     {
@@ -1555,15 +1555,15 @@ export default {
     {
       en: [
         "Neural tube defects",
-        "Diabetes",
-        "Asthma",
-        "Pre-eclampsia"
+        "Diabetes in later life",
+        "Asthma in childhood years",
+        "Pre-eclampsia in pregnancy"
       ],
       ar: [
         "عيوب الأنبوب العصبي",
-        "السكري",
-        "الربو",
-        "تسمم الحمل"
+        "السكري في مراحل لاحقة",
+        "الربو في سنوات الطفولة",
+        "تسمم الحمل أثناء الحمل"
       ]
     },
     {
@@ -1639,15 +1639,15 @@ export default {
     {
       en: [
         "150 minutes moderate weekly",
-        "No activity",
-        "Marathon training",
-        "Bed rest"
+        "No physical activity at all",
+        "Daily marathon training sessions",
+        "Bed rest throughout pregnancy"
       ],
       ar: [
         "150 دقيقة من النشاط المعتدل أسبوعياً",
-        "بلا نشاط",
-        "تدريب الماراثون",
-        "الراحة في الفراش"
+        "عدم ممارسة أي نشاط بدني إطلاقاً",
+        "تدريب الماراثون الشاق كل يوم أثناء الحمل",
+        "الراحة في الفراش طوال فترة الحمل"
       ]
     },
     {
@@ -1667,15 +1667,15 @@ export default {
     {
       en: [
         "5 mg daily before conception and until 12 weeks",
-        "400 micrograms only",
-        "No supplement",
-        "Start at 20 weeks"
+        "400 micrograms daily throughout, with no higher dose",
+        "No folic acid supplement before conception",
+        "Start taking it only at 20 weeks of pregnancy"
       ],
       ar: [
         "5 ملغ يومياً قبل الحمل وحتى 12 أسبوعاً",
-        "400 ميكروغرام فقط",
-        "بدون مكملات",
-        "البدء في الأسبوع 20"
+        "400 ميكروغرام يومياً فقط دون زيادة",
+        "عدم تناول مكمل حمض الفوليك قبل الحمل",
+        "البدء بتناوله فقط في الأسبوع 20 من الحمل"
       ]
     },
     {
@@ -1711,15 +1711,15 @@ export default {
     {
       en: [
         "140/90 mmHg or more",
-        "120/70",
-        "160/60 only",
-        "100/60"
+        "120/70 mmHg or more",
+        "160/60 mmHg only ever",
+        "100/60 mmHg or more"
       ],
       ar: [
         "140/90 ملم زئبق أو أكثر",
-        "120/70",
-        "160/60 فقط",
-        "100/60"
+        "120/70 ملم زئبق أو أكثر",
+        "160/60 ملم زئبق فقط دائماً",
+        "100/60 ملم زئبق أو أكثر"
       ]
     },
     {
@@ -1767,57 +1767,57 @@ export default {
     {
       en: [
         "Headache with visual disturbance",
-        "Increased appetite",
-        "Mild backache",
-        "Frequent urination"
+        "Increased appetite and weight gain",
+        "Mild lower backache at night",
+        "Frequent urination at night"
       ],
       ar: [
         "صداع مع اضطراب في الرؤية",
-        "زيادة الشهية",
-        "ألم خفيف في الظهر",
-        "تكرار التبول"
+        "زيادة الشهية لتناول الطعام",
+        "ألم خفيف في أسفل الظهر ليلاً",
+        "تكرار التبول أثناء الليل"
       ]
     },
     {
       en: [
         "Reduced placental perfusion",
-        "Diabetes",
-        "Infection",
-        "Anaemia"
+        "Gestational diabetes onset",
+        "Urinary tract infection risk",
+        "Iron deficiency anaemia"
       ],
       ar: [
         "انخفاض التروية المشيمية",
-        "السكري",
-        "العدوى",
-        "فقر الدم"
+        "ظهور سكري الحمل لاحقاً",
+        "خطر عدوى المسالك البولية",
+        "فقر الدم بسبب نقص الحديد"
       ]
     },
     {
       en: [
         "Within 12 weeks after birth",
-        "Never",
-        "During labour",
-        "In 1 day"
+        "Never resolves at any time after birth",
+        "During labour itself only",
+        "In 1 day after the birth"
       ],
       ar: [
         "خلال 12 أسبوعاً بعد الولادة",
-        "لا تتراجع أبداً",
-        "أثناء المخاض",
-        "خلال يوم واحد"
+        "لا تتراجع أبداً في أي وقت بعد الولادة",
+        "أثناء المخاض نفسه فقط",
+        "خلال يوم واحد بعد الولادة"
       ]
     },
     {
       en: [
         "Urine protein to creatinine ratio",
-        "Chest X-ray",
-        "ECG",
-        "Spirometry"
+        "Chest X-ray image of lungs and heart",
+        "ECG tracing of heart rhythm",
+        "Spirometry lung function test"
       ],
       ar: [
         "نسبة بروتين البول إلى الكرياتينين",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط كهربية القلب",
-        "قياس التنفس"
+        "تصوير الصدر بالأشعة السينية للرئتين",
+        "تخطيط كهربية القلب لفحص النظم",
+        "قياس التنفس لفحص وظائف الرئة"
       ]
     },
     {
@@ -1837,43 +1837,43 @@ export default {
     {
       en: [
         "Escalate urgently for severe hypertension",
-        "Reassure",
-        "Advise rest at home",
-        "Ignore"
+        "Reassure her and send her straight home",
+        "Advise complete rest at home in bed",
+        "Ignore headache and blood pressure readings"
       ],
       ar: [
         "التصعيد العاجل لحالة ارتفاع ضغط الدم الشديد",
-        "الطمأنة",
-        "النصح بالراحة في المنزل",
-        "التجاهل"
+        "طمأنتها وإرسالها إلى المنزل مباشرة دون تقييم",
+        "النصح بالراحة التامة في الفراش بالمنزل",
+        "تجاهل الصداع وارتفاع ضغط الدم تماماً"
       ]
     },
     {
       en: [
         "Advise continuing as prescribed and review with the team",
-        "Stop at once",
-        "Double the dose",
-        "Take only when unwell"
+        "Stop taking labetalol at once without telling her care team",
+        "Double the prescribed labetalol dose every day",
+        "Take labetalol only on days when she feels unwell"
       ],
       ar: [
         "النصح بالاستمرار كما وصف ومراجعة الفريق الطبي",
-        "التوقف فوراً",
-        "مضاعفة الجرعة",
-        "الأخذ بها فقط عند الشعور بالتعب"
+        "التوقف عن تناول اللابيتالول فوراً من اليوم",
+        "مضاعفة جرعة اللابيتالول الموصوفة كل يوم",
+        "تناول اللابيتالول فقط في الأيام التي تشعر فيها بالتعب"
       ]
     },
     {
       en: [
         "Lifelong cardiovascular risk is higher, so follow-up matters",
-        "No follow-up needed",
-        "Avoid all exercise",
-        "Stop all checks"
+        "No follow-up or blood pressure checks needed ever again",
+        "Avoid all forms of exercise for the rest of her life",
+        "Stop all blood pressure checks after the birth completely for good"
       ],
       ar: [
         "مخاطر أمراض القلب والأوعية الدموية مدى الحياة أعلى، لذا فإن المتابعة مهمة",
-        "لا حاجة للمتابعة",
-        "تجنب جميع التمارين",
-        "إيقاف جميع الفحوصات"
+        "لا حاجة لأي متابعة طبية أو فحوصات لضغط الدم أبداً في المستقبل إطلاقاً بعد الولادة",
+        "تجنب جميع أشكال التمارين الرياضية لبقية حياتها بالكامل دون استثناء",
+        "إيقاف جميع فحوصات ضغط الدم بعد الولادة بشكل كامل ونهائي دون مراجعة"
       ]
     }
   ],
@@ -1881,43 +1881,43 @@ export default {
     {
       en: [
         "20 weeks of pregnancy",
-        "4 weeks",
-        "Birth",
-        "Conception"
+        "4 weeks of pregnancy",
+        "Immediately after birth",
+        "At moment of conception"
       ],
       ar: [
         "20 أسبوعاً من الحمل",
-        "4 أسابيع",
-        "الولادة",
-        "الإخصاب"
+        "4 أسابيع من الحمل",
+        "مباشرة بعد الولادة فقط",
+        "في لحظة حدوث الإخصاب"
       ]
     },
     {
       en: [
         "160/110 or more",
-        "130/80",
-        "100/60",
-        "120/70"
+        "130/80 mmHg or more",
+        "100/60 mmHg or more",
+        "120/70 mmHg or more"
       ],
       ar: [
         "160/110 أو أكثر",
-        "130/80",
-        "100/60",
-        "120/70"
+        "130/80 ملم زئبق أو أكثر",
+        "100/60 ملم زئبق أو أكثر",
+        "120/70 ملم زئبق أو أكثر"
       ]
     },
     {
       en: [
         "Magnesium sulphate",
-        "Insulin",
-        "Paracetamol",
-        "Amoxicillin"
+        "Pancreatic insulin",
+        "Paracetamol pain relief",
+        "Amoxicillin antibiotic"
       ],
       ar: [
         "كبريتات المغنيسيوم",
-        "الأنسولين",
-        "باراسيتامول",
-        "أموكسيسيلين"
+        "الأنسولين البنكرياسي",
+        "باراسيتامول لتسكين الألم",
+        "أموكسيسيلين مضاد حيوي"
       ]
     },
     {
@@ -1937,29 +1937,29 @@ export default {
     {
       en: [
         "Respiratory rate and reflexes",
-        "Weight only",
-        "Hair growth",
-        "Appetite"
+        "Body weight measured on its own",
+        "Hair growth on the scalp",
+        "Appetite for food daily"
       ],
       ar: [
         "معدل التنفس والمنعكسات",
-        "الوزن فقط",
-        "نمو الشعر",
-        "الشهية"
+        "وزن الجسم المقاس فقط",
+        "نمو شعر فروة الرأس",
+        "الشهية لتناول الطعام يومياً"
       ]
     },
     {
       en: [
         "Calcium gluconate",
-        "Naloxone",
-        "Flumazenil",
-        "Atropine"
+        "Naloxone for opioid overdose",
+        "Flumazenil for benzodiazepines",
+        "Atropine for slow heart rate"
       ],
       ar: [
         "غلوكونات الكالسيوم",
-        "نالوكسون",
-        "فلومازينيل",
-        "أتروبين"
+        "نالوكسون لجرعة الأفيون الزائدة",
+        "فلومازينيل للبنزوديازيبينات",
+        "أتروبين لبطء ضربات القلب"
       ]
     },
     {
@@ -2007,29 +2007,29 @@ export default {
     {
       en: [
         "Stop infusion, call urgently and prepare calcium gluconate",
-        "Continue infusion",
-        "Give more magnesium",
-        "Observe"
+        "Continue the magnesium infusion at exactly the same rate unchanged",
+        "Give additional magnesium through the infusion line",
+        "Observe her closely without stopping the infusion"
       ],
       ar: [
         "إيقاف التسريب، والاتصال بشكل عاجل، وتحضير غلوكونات الكالسيوم",
-        "متابعة التسريب",
-        "إعطاء المزيد من المغنيسيوم",
-        "المراقبة"
+        "متابعة تسريب المغنيسيوم بالمعدل نفسه دون أي تغيير أو إيقاف نهائياً",
+        "إعطاء المزيد من المغنيسيوم عبر خط التسريب الوريدي",
+        "المراقبة عن قرب دون إيقاف التسريب أو استدعاء المساعدة"
       ]
     },
     {
       en: [
         "HELLP syndrome or hepatic involvement",
-        "Gastritis",
-        "Reflux",
-        "Anxiety"
+        "Inflammation of the stomach lining only",
+        "Acid reflux rising from the stomach",
+        "Anxiety and panic attack symptoms"
       ],
       ar: [
         "متلازمة هيلب أو إصابة الكبد",
-        "التهاب المعدة",
-        "ارتجاع مريئي",
-        "القلق"
+        "التهاب بطانة المعدة الداخلي",
+        "ارتجاع حمض المعدة إلى المريء",
+        "أعراض القلق ونوبات الهلع"
       ]
     },
     {
@@ -2051,15 +2051,15 @@ export default {
     {
       en: [
         "Seizures in pre-eclampsia",
-        "Hypertension alone",
-        "Proteinuria alone",
-        "Oedema only"
+        "Hypertension alone in pregnancy",
+        "Proteinuria alone in pregnancy",
+        "Oedema only in the ankles"
       ],
       ar: [
         "النوبات التشنجية في حالات تسمم الحمل",
-        "ارتفاع ضغط الدم وحده",
-        "بيلة بروتينية وحدها",
-        "وذمة فقط"
+        "ارتفاع ضغط الدم وحده أثناء الحمل دون نوبات",
+        "بيلة بروتينية وحدها أثناء الحمل",
+        "وذمة فقط في الكاحلين والقدمين"
       ]
     },
     {
@@ -2079,15 +2079,15 @@ export default {
     {
       en: [
         "Haemolysis, elevated liver enzymes, low platelets",
-        "Head, eyes, legs, lungs",
-        "Heart, lungs, liver, pancreas",
-        "High energy, low protein"
+        "Head, eyes, legs, lungs, liver and pancreas",
+        "Heart, lungs, liver, pancreas and spleen",
+        "High energy, low protein, low fat and low salt intake"
       ],
       ar: [
         "انحلال الدم، ارتفاع إنزيمات الكبد، انخفاض الصفائح الدموية",
-        "الرأس، العينين، الساقين، الرئتين",
-        "القلب، الرئتين، الكبد، البنكرياس",
-        "طاقة عالية، بروتين منخفض"
+        "الرأس، العينين، الساقين، الرئتين، الكبد والبنكرياس والطحال والكليتين",
+        "القلب، الرئتين، الكبد، البنكرياس والطحال والكليتين",
+        "طاقة عالية، بروتين منخفض، دهون منخفضة وملح منخفض"
       ]
     },
     {
@@ -2107,113 +2107,113 @@ export default {
     {
       en: [
         "Right upper quadrant pain with low platelets",
-        "Mild ankle swelling",
-        "Increased appetite",
-        "Dry cough"
+        "Mild swelling of both ankles in pregnancy",
+        "Increased appetite and steady weight gain throughout",
+        "Persistent dry cough without any fever"
       ],
       ar: [
         "ألم الربع العلوي الأيمن مع انخفاض الصفائح الدموية",
-        "تورم خفيف في الكاحل",
-        "زيادة الشهية",
-        "سعال جاف"
+        "تورم خفيف في كلا الكاحلين أثناء الحمل المتقدم",
+        "زيادة الشهية وزيادة ثابتة في الوزن أثناء فترة الحمل كاملة",
+        "سعال جاف مستمر دون أي حمى أو بلغم أو ضيق تنفس"
       ]
     },
     {
       en: [
         "Loss of deep tendon reflexes",
-        "Hypertension",
-        "Tachycardia",
-        "Fever"
+        "Raised blood pressure readings",
+        "Fast tachycardia heart rate",
+        "High fever with sweating"
       ],
       ar: [
         "فقدان منعكسات الأوتار العميقة",
-        "ارتفاع ضغط الدم",
-        "تسرع القلب",
-        "حمى"
+        "ارتفاع قراءات ضغط الدم الشرياني باستمرار",
+        "تسرع ضربات القلب السريع",
+        "حمى مرتفعة مع تعرق شديد"
       ]
     },
     {
       en: [
         "Liver rupture",
-        "Asthma",
-        "Gout",
-        "Cataract"
+        "Asthma attacks in childhood",
+        "Gout in big toe joint",
+        "Cataract of eye lens"
       ],
       ar: [
         "تمزق الكبد",
-        "الربو",
-        "النقرس",
-        "إعتام عدسة العين"
+        "نوبات الربو في الطفولة",
+        "النقرس في مفصل إصبع القدم",
+        "إعتام عدسة العين البلورية"
       ]
     },
     {
       en: [
         "Quiet dark room and minimal stimulation",
-        "Bright lights",
-        "Loud noise",
-        "Frequent movement"
+        "Bright overhead lights left on all day and night",
+        "Loud noise from alarms and visitors",
+        "Frequent movement and handling of her"
       ],
       ar: [
         "غرفة مظلمة هادئة وتحفيز أدنى",
-        "أضواء ساطعة",
-        "ضوضاء عالية",
-        "حركة متكررة"
+        "أضواء ساطعة علوية طوال اليوم",
+        "ضوضاء عالية من الإنذارات والزوار",
+        "حركة متكررة ولمس متكرر للمريضة"
       ]
     },
     {
       en: [
         "Detects renal involvement and magnesium toxicity risk",
-        "Measures fluid intake only",
-        "Assesses glucose",
-        "Checks infection"
+        "Measures total fluid intake only, nothing else at all each day",
+        "Assesses blood glucose levels in the urine sample",
+        "Checks only for signs of urinary tract infection"
       ],
       ar: [
         "يكشف الإصابة الكلوية وخطر تسمم المغنيسيوم",
-        "يقيس مدخول السوائل فقط",
-        "يقيم الجلوكوز",
-        "يفحص العدوى"
+        "يقيس مدخول السوائل الكلي فقط دون أي شيء آخر",
+        "يقيم مستويات جلوكوز الدم في عينة البول",
+        "يفحص فقط علامات عدوى المسالك البولية"
       ]
     },
     {
       en: [
         "Call for help, protect airway and give oxygen",
-        "Give oral fluids",
-        "Leave her alone",
-        "Record in notes first"
+        "Give oral fluids during the seizure itself",
+        "Leave her completely alone in the ward",
+        "Record everything in notes before calling help"
       ],
       ar: [
         "طلب المساعدة، حماية مجرى الهواء وإعطاء الأكسجين",
-        "إعطاء سوائل فموية",
-        "تركها وحدها",
-        "التسجيل في الملاحظات أولاً"
+        "إعطاء سوائل فموية أثناء النوبة نفسها مباشرة",
+        "تركها وحدها تماماً في الجناح دون مراقبة",
+        "التسجيل في الملاحظات أولاً قبل طلب المساعدة الطبية"
       ]
     },
     {
       en: [
         "Stop magnesium, call urgently, give calcium gluconate",
-        "Increase magnesium",
-        "Observe",
-        "Give oxygen only"
+        "Increase the magnesium infusion rate still further and faster",
+        "Observe her closely without stopping magnesium",
+        "Give oxygen only and wait for her to recover fully"
       ],
       ar: [
         "إيقاف المغنيسيوم، الطلب بشكل عاجل، إعطاء غلوكونات الكالسيوم",
-        "زيادة المغنيسيوم",
-        "المراقبة",
-        "إعطاء الأكسجين فقط"
+        "زيادة معدل تسريب المغنيسيوم أكثر من ذلك دون إيقافه أو مراجعة الطبيب",
+        "المراقبة عن قرب دون إيقاف المغنيسيوم أو طلب مساعدة",
+        "إعطاء الأكسجين فقط والانتظار حتى تتعافى تماماً بنفسها"
       ]
     },
     {
       en: [
         "Yes, up to about four weeks after birth",
-        "Never after birth",
-        "Only in labour",
-        "Only before 20 weeks"
+        "Never at any time after the birth has occurred",
+        "Only during labour and delivery itself",
+        "Only before 20 weeks of pregnancy gestation"
       ],
       ar: [
         "نعم، حتى حوالي أربعة أسابيع بعد الولادة",
-        "أبداً بعد الولادة",
-        "أثناء المخاض فقط",
-        "قبل 20 أسبوعاً فقط"
+        "أبداً في أي وقت بعد حدوث الولادة وانتهاء الحمل",
+        "أثناء المخاض والولادة نفسها فقط",
+        "قبل 20 أسبوعاً من الحمل فقط في البداية"
       ]
     }
   ],
@@ -2221,29 +2221,29 @@ export default {
     {
       en: [
         "24 to 28 weeks",
-        "4 weeks",
-        "40 weeks",
-        "After birth"
+        "4 weeks of pregnancy",
+        "40 weeks of pregnancy",
+        "After birth of the baby"
       ],
       ar: [
         "من 24 إلى 28 أسبوعاً",
-        "4 أسابيع",
-        "40 أسبوعاً",
-        "بعد الولادة"
+        "4 أسابيع من الحمل",
+        "40 أسبوعاً من الحمل",
+        "بعد ولادة الطفل مباشرة"
       ]
     },
     {
       en: [
         "75 g oral glucose tolerance test",
-        "Chest X-ray",
-        "ECG",
-        "Urine dipstick only"
+        "Chest X-ray image of lungs and heart",
+        "ECG tracing of heart rhythm",
+        "Urine dipstick testing only"
       ],
       ar: [
         "اختبار تحمل الجلوكوز الفموي 75 g",
-        "تصوير الصدر بالأشعة السينية",
-        "تخطيط القلب الكهربائي",
-        "فحص البول بالشريط فقط"
+        "تصوير الصدر بالأشعة السينية للرئتين",
+        "تخطيط القلب الكهربائي لفحص النظم",
+        "فحص البول بالشريط فقط دون غيره"
       ]
     },
     {
@@ -2277,15 +2277,15 @@ export default {
     {
       en: [
         "Diet and exercise",
-        "Insulin immediately",
-        "No treatment",
-        "Fasting"
+        "Insulin immediately at diagnosis",
+        "No treatment or monitoring",
+        "Fasting throughout the daytime"
       ],
       ar: [
         "النظام الغذائي والتمارين الرياضية",
-        "الإنسولين فوراً",
-        "بدون علاج",
-        "الصيام"
+        "الإنسولين فوراً عند التشخيص مباشرة دون تأخير",
+        "بدون أي علاج أو متابعة طبية",
+        "الصيام طوال ساعات النهار كاملة"
       ]
     },
     {
@@ -2319,15 +2319,15 @@ export default {
     {
       en: [
         "6 to 13 weeks",
-        "6 months",
-        "2 years",
-        "Never"
+        "6 months after the birth",
+        "2 years after the birth",
+        "Never at any time later"
       ],
       ar: [
         "من 6 إلى 13 أسبوعاً",
-        "6 أشهر",
-        "سنتين",
-        "أبداً"
+        "6 أشهر بعد الولادة مباشرة",
+        "سنتين بعد الولادة مباشرة",
+        "أبداً في أي وقت لاحقاً"
       ]
     },
     {
@@ -2347,43 +2347,43 @@ export default {
     {
       en: [
         "Check blood glucose and feed early",
-        "Give water",
-        "Ignore",
-        "Give insulin"
+        "Give water instead of milk feeds",
+        "Ignore the jitteriness completely at home",
+        "Give insulin to the newborn"
       ],
       ar: [
         "فحص سكر الدم والإرضاع المبكر",
-        "إعطاء الماء",
-        "التجاهل",
-        "إعطاء الإنسولين"
+        "إعطاء الماء بدلاً من الحليب",
+        "تجاهل الرعشة تماماً دون فحص",
+        "إعطاء الإنسولين للمولود الجديد"
       ]
     },
     {
       en: [
         "Treat hypoglycaemia with fast carbohydrate and recheck",
-        "Give more insulin",
-        "Ignore",
-        "Advise fasting"
+        "Give her more insulin immediately by injection without food",
+        "Ignore the sweating and the low glucose reading",
+        "Advise fasting and skipping her next meal entirely"
       ],
       ar: [
         "علاج نقص سكر الدم بكربوهيدرات سريعة وإعادة الفحص",
-        "إعطاء المزيد من الإنسولين",
-        "التجاهل",
-        "النصح بالصيام"
+        "إعطاء المزيد من الإنسولين فوراً بالحقن",
+        "تجاهل التعرق وقراءة الجلوكوز المنخفضة تماماً دون أي علاج",
+        "النصح بالصيام وتخطي وجبتها التالية بالكامل"
       ]
     },
     {
       en: [
         "Weight loss, activity and regular screening",
-        "No follow-up",
-        "High sugar diet",
-        "Smoking"
+        "No follow-up screening after pregnancy",
+        "High sugar diet and sweet drinks daily",
+        "Smoking cigarettes heavily every single day of the week"
       ],
       ar: [
         "فقدان الوزن، النشاط والفحص المنتظم",
-        "بدون متابعة",
-        "نظام غذائي عالي السكر",
-        "التدخين"
+        "بدون متابعة أو فحص بعد الحمل",
+        "نظام غذائي عالي السكر ومشروبات حلوة يومياً",
+        "تدخين السجائر بكثافة كل يوم"
       ]
     }
   ],
@@ -2405,15 +2405,15 @@ export default {
     {
       en: [
         "Placental abruption",
-        "Praevia",
-        "Fibroid",
-        "Cystitis"
+        "Placenta praevia low lying",
+        "Uterine fibroid tumour",
+        "Bladder cystitis infection"
       ],
       ar: [
         "انفكاك المشيمة",
-        "المشيمة المنزاحة",
-        "الورم الليفي",
-        "التهاب المثانة"
+        "المشيمة المنزاحة المنخفضة",
+        "الورم الليفي في الرحم",
+        "التهاب المثانة البولية"
       ]
     },
     {
@@ -2447,15 +2447,15 @@ export default {
     {
       en: [
         "Falling fibrinogen and platelets",
-        "Rising platelets",
-        "No change",
-        "Rising fibrinogen"
+        "Rising platelet count in the blood",
+        "No change in clotting factors at all",
+        "Rising fibrinogen level in the blood"
       ],
       ar: [
         "انخفاض الفيبرينوجين والصفائح الدموية",
-        "ارتفاع الصفائح الدموية",
-        "لا تغيير",
-        "ارتفاع الفيبرينوجين"
+        "ارتفاع عدد الصفائح الدموية في الدم باستمرار",
+        "لا تغيير في عوامل التجلط إطلاقاً",
+        "ارتفاع مستوى الفيبرينوجين في الدم"
       ]
     },
     {
@@ -2503,15 +2503,15 @@ export default {
     {
       en: [
         "Tachycardia, pallor and restlessness",
-        "Warm dry skin",
-        "Slow pulse",
-        "Hypertension only"
+        "Warm dry skin with a pink colour",
+        "Slow pulse with a strong volume",
+        "Hypertension only, with nothing else at all"
       ],
       ar: [
         "تسرع القلب، والشحوب، والتململ",
-        "جلد دافئ وجاف",
-        "نبض بطيء",
-        "ارتفاع ضغط الدم فقط"
+        "جلد دافئ وجاف بلون وردي طبيعي",
+        "نبض بطيء قوي الامتلاء ومنتظم",
+        "ارتفاع ضغط الدم فقط دون أي علامات أخرى"
       ]
     },
     {
@@ -2531,29 +2531,29 @@ export default {
     {
       en: [
         "Resuscitate and prepare for urgent delivery",
-        "Give oral fluids",
-        "Observe",
-        "Discharge"
+        "Give oral fluids by mouth and nothing else",
+        "Observe her closely without any resuscitation",
+        "Discharge her home from hospital today"
       ],
       ar: [
         "الإنعاش والتحضير للولادة العاجلة",
-        "إعطاء سوائل عن طريق الفم",
-        "المراقبة",
-        "الخروج من المستشفى"
+        "إعطاء سوائل عن طريق الفم فقط دون غيرها",
+        "المراقبة عن قرب دون أي إنعاش أو تدخل",
+        "الخروج من المستشفى إلى المنزل اليوم"
       ]
     },
     {
       en: [
         "Estimated blood loss, observations and fetal monitoring",
-        "Only the diagnosis",
-        "Only the treatment",
-        "Only the time"
+        "Only the diagnosis she was given on admission to hospital",
+        "Only the treatment she received during her hospital stay",
+        "Only the time the bleeding first started at home today"
       ],
       ar: [
         "تقدير فقدان الدم، والعلامات الحيوية، ومراقبة الجنين",
-        "التشخيص فقط",
-        "العلاج فقط",
-        "الوقت فقط"
+        "التشخيص فقط الذي أُعطي لها عند الدخول إلى المستشفى للعلاج",
+        "العلاج فقط الذي تلقته أثناء إقامتها في المستشفى للرعاية",
+        "الوقت فقط الذي بدأ فيه النزيف أول مرة في المنزل اليوم"
       ]
     }
   ],
@@ -2603,57 +2603,57 @@ export default {
     {
       en: [
         "A gush of blood and cord lengthening",
-        "Bradycardia",
-        "Fever",
-        "Vomiting"
+        "Slow maternal bradycardia pulse rate",
+        "High fever with heavy sweating and chills",
+        "Repeated vomiting and severe nausea"
       ],
       ar: [
         "تدفق الدم وطول الحبل السري",
-        "بطء القلب",
-        "حمى",
-        "التقيؤ"
+        "بطء نبض قلب الأم الحامل",
+        "حمى مرتفعة مع تعرق غزير",
+        "التقيؤ المتكرر مع الغثيان الشديد"
       ]
     },
     {
       en: [
         "Reduce postpartum haemorrhage",
-        "Induce sleep",
-        "Lower BP",
-        "Relieve pain"
+        "Induce deep sleep after birth",
+        "Lower maternal blood pressure",
+        "Relieve labour pain completely"
       ],
       ar: [
         "تقليل النزف التالي للوضع",
-        "تحفيز النوم",
-        "خفض ضغط الدم",
-        "تخفيف الألم"
+        "تحفيز النوم العميق بعد الولادة",
+        "خفض ضغط دم الأم الحامل",
+        "تخفيف ألم المخاض بشكل كامل"
       ]
     },
     {
       en: [
         "Every 5 minutes or after each contraction",
-        "Every hour",
-        "Once",
-        "Never"
+        "Every hour throughout the second stage of labour",
+        "Once only at the start of the second stage",
+        "Never at any point during the second stage"
       ],
       ar: [
         "كل 5 دقائق أو بعد كل انكماش",
-        "كل ساعة",
-        "مرة واحدة",
-        "أبداً"
+        "كل ساعة أثناء المرحلة الثانية من المخاض",
+        "مرة واحدة فقط عند بدء المرحلة الثانية",
+        "أبداً أثناء المرحلة الثانية من المخاض"
       ]
     },
     {
       en: [
         "Meconium-stained liquor",
-        "Mild backache",
-        "Frequent urination",
-        "Hunger"
+        "Mild lower backache in labour",
+        "Frequent urination during labour",
+        "Hunger and wanting to eat food"
       ],
       ar: [
         "السائل الأمنيوسي الملون بالعقدي",
-        "آلام الظهر الخفيفة",
-        "التبوّل المتكرر",
-        "الجوع"
+        "آلام أسفل الظهر الخفيفة أثناء المخاض",
+        "التبوّل المتكرر أثناء فترة المخاض",
+        "الجوع والرغبة في تناول الطعام"
       ]
     },
     {
@@ -2673,57 +2673,57 @@ export default {
     {
       en: [
         "Position change and warm compresses",
-        "Fasting strictly",
-        "Immobility",
-        "Bright lights"
+        "Fasting strictly throughout the whole labour",
+        "Complete immobility lying flat in bed",
+        "Bright overhead lights left on all the time"
       ],
       ar: [
         "تغيير الوضعية والكمادات الدافئة",
-        "الصيام بصرامة",
-        "عدم الحركة",
-        "الأضواء الساطعة"
+        "الصيام بصرامة طوال فترة المخاض",
+        "عدم الحركة تماماً والرقود في الفراش",
+        "الأضواء الساطعة العلوية طوال الوقت"
       ]
     },
     {
       en: [
         "Reposition, give oxygen and escalate urgently",
-        "Ignore",
-        "Give oral fluids",
-        "Wait an hour"
+        "Ignore the slow fetal heart rate completely",
+        "Give oral fluids by mouth only and wait",
+        "Wait a full hour and recheck the trace again then"
       ],
       ar: [
         "تغيير الوضعية، وإعطاء الأكسجين والتصعيد بشكل عاجل",
-        "التجاهل",
-        "إعطاء سوائل عن طريق الفم",
-        "الانتظار ساعة"
+        "تجاهل بطء معدل ضربات قلب الجنين تماماً دون أي تدخل أو تصعيد",
+        "إعطاء سوائل عن طريق الفم فقط لها والانتظار دون تصعيد الحالة",
+        "الانتظار ساعة كاملة ثم إعادة فحص التخطيط بعدها"
       ]
     },
     {
       en: [
         "Encourage breathing and avoid pushing until full dilatation",
-        "Tell her to push hard",
-        "Leave her",
-        "Give sedative"
+        "Tell her to push hard with every contraction she feels now today",
+        "Leave her alone without any support or guidance at all",
+        "Give a sedative medicine to stop her pushing urge"
       ],
       ar: [
         "تشجيع التنفس وتجنب الدفع حتى الامتداد الكامل",
-        "إخبارها بالدفع بقوة",
-        "تركها",
-        "إعطاء مهدئ"
+        "إخبارها بالدفع بقوة مع كل انقباضة تشعر بها الآن",
+        "تركها وحدها دون أي دعم أو توجيه على الإطلاق",
+        "إعطاء دواء مهدئ لوقف رغبتها في الدفع أثناء المخاض"
       ]
     },
     {
       en: [
         "Explaining procedures and protecting privacy",
-        "Many observers",
-        "Ignoring her wishes",
-        "Rushing decisions"
+        "Many observers watching her labour without consent",
+        "Ignoring her wishes and her written birth plan",
+        "Rushing decisions without explaining anything to her"
       ],
       ar: [
         "شرح الإجراءات وحماية الخصوصية",
-        "العديد من المراقبين",
-        "تجاهل رغباتها",
-        "الاستعجال في القرارات"
+        "العديد من المراقبين يشاهدون مخاضها",
+        "تجاهل رغباتها وخطة الولادة الخاصة بها",
+        "الاستعجال في القرارات دون أي شرح لها"
       ]
     }
   ],
@@ -2745,99 +2745,99 @@ export default {
     {
       en: [
         "Rapid self-controlled relief",
-        "Long deep sedation",
-        "Paralysis",
-        "Amnesia for days"
+        "Long deep sedation for hours",
+        "Complete muscle paralysis effect",
+        "Amnesia lasting for several days"
       ],
       ar: [
         "تسكين سريع ذاتي التحكم",
-        "تخدير عميق وطويل الأمد",
-        "شلل",
-        "فقدان الذاكرة لأيام"
+        "تخدير عميق وطويل الأمد لساعات",
+        "شلل كامل في عضلات الجسم",
+        "فقدان الذاكرة لعدة أيام متتالية"
       ]
     },
     {
       en: [
         "Blood pressure and block level",
-        "Hair growth",
-        "Weight",
-        "Vision only"
+        "Hair growth on the scalp only",
+        "Body weight measured daily",
+        "Vision and eyesight only checked"
       ],
       ar: [
         "ضغط الدم ومستوى الإحصار",
-        "نمو الشعر",
-        "الوزن",
-        "الرؤية فقط"
+        "نمو شعر فروة الرأس فقط",
+        "وزن الجسم المقاس يومياً",
+        "فحص الرؤية والإبصار فقط دون غيره"
       ]
     },
     {
       en: [
         "Respiratory depression",
-        "Rash",
-        "Constipation",
-        "Hiccups"
+        "Skin rash over the body",
+        "Constipation and hard stools",
+        "Persistent hiccups after feeds"
       ],
       ar: [
         "تثبيط التنفس",
-        "طفح جلدي",
-        "إمساك",
-        "فواق (زغطة)"
+        "طفح جلدي منتشر على الجسم",
+        "إمساك وبراز صلب القوام",
+        "فواق مستمر بعد الرضعات"
       ]
     },
     {
       en: [
         "Give a fluid bolus and check clotting if indicated",
-        "Encourage walking",
-        "Give oral fluids only",
-        "Skip consent"
+        "Encourage walking around the ward before the procedure starts",
+        "Give oral fluids only and nothing through a vein at all",
+        "Skip consent and proceed without explaining the procedure"
       ],
       ar: [
         "إعطاء جرعة محملة من السوائل وفحص التجلط إن كان مؤشراً",
-        "تشجيع المشي",
-        "إعطاء سوائل عن طريق الفم فقط",
-        "تخطي الموافقة المستنيرة"
+        "تشجيع المشي حول الجناح قبل بدء الإجراء الطبي",
+        "إعطاء سوائل عن طريق الفم فقط دون أي سوائل وريدية إطلاقاً",
+        "تخطي الموافقة المستنيرة والمضي دون شرح الإجراء لها"
       ]
     },
     {
       en: [
         "Difficulty breathing and hypotension",
-        "Hypertension",
-        "Fever",
-        "Diarrhoea"
+        "Raised blood pressure readings throughout",
+        "High fever with heavy sweating and chills",
+        "Frequent watery diarrhoea stools daily"
       ],
       ar: [
         "صعوبة في التنفس وانخفاض ضغط الدم",
-        "ارتفاع ضغط الدم",
-        "حمى",
-        "إسهال"
+        "ارتفاع قراءات ضغط الدم الشرياني باستمرار",
+        "حمى مرتفعة مع تعرق غزير شديد",
+        "إسهال مائي متكرر عدة مرات"
       ]
     },
     {
       en: [
         "Severe, worse on sitting upright",
-        "Mild and constant",
-        "Only at night",
-        "Always from dehydration"
+        "Mild and constant all day long without change",
+        "Only present during the night time while sleeping",
+        "Always caused by dehydration alone and nothing else"
       ],
       ar: [
         "شديد، ويزداد سوءاً عند الجلوس بوضع مستقيم",
-        "خفيف وثابت",
-        "في الليل فقط",
-        "دائماً بسبب الجفاف"
+        "خفيف وثابت طوال اليوم دون أي تغيير في شدته إطلاقاً",
+        "موجود في الليل فقط أثناء النوم دون النهار",
+        "دائماً بسبب الجفاف وحده فقط دون أي سبب آخر"
       ]
     },
     {
       en: [
         "Warm compress and massage",
-        "Cold room",
-        "Fasting",
-        "Lying still"
+        "Cold room with no covering blanket",
+        "Fasting throughout the whole labour",
+        "Lying completely still without moving"
       ],
       ar: [
         "الكمادات الدافئة والتدليك",
-        "غرفة باردة",
-        "الصيام",
-        "الاستلقاء بثبات"
+        "غرفة باردة دون غطاء أو بطانية",
+        "الصيام طوال فترة المخاض كاملة",
+        "الاستلقاء بثبات تام دون أي حركة"
       ]
     },
     {
@@ -2857,15 +2857,15 @@ export default {
     {
       en: [
         "Reposition left lateral, give fluids and escalate",
-        "Sit her up",
-        "Give more epidural",
-        "Ignore"
+        "Sit her upright in bed and wait for recovery",
+        "Give more epidural medicine through the catheter line",
+        "Ignore the low blood pressure and fetal heart rate"
       ],
       ar: [
         "تغيير الوضعية إلى الجانب الأيسر، وإعطاء السوائل والتصعيد",
-        "إجلاسها",
-        "إعطاء المزيد من الإبيدورال",
-        "التجاهل"
+        "إجلاسها منتصبة في الفراش والانتظار حتى تتعافى بنفسها دون تدخل",
+        "إعطاء المزيد من دواء الإبيدورال عبر خط القسطرة الموجود",
+        "تجاهل انخفاض ضغط الدم وبطء ضربات قلب الجنين تماماً"
       ]
     },
     {
@@ -2885,15 +2885,15 @@ export default {
     {
       en: [
         "Late doses can affect the newborn's breathing",
-        "Opioids never affect the baby",
-        "Opioids are always safe",
-        "Opioids are given hourly"
+        "Opioids never affect the baby at any stage of labour",
+        "Opioids are always completely safe for the newborn baby",
+        "Opioids are given every hour throughout labour routinely"
       ],
       ar: [
         "الجرعات المتأخرة يمكن أن تؤثر على تنفس المولود الجديد",
-        "المواد الأفيونية لا تؤثر أبداً على الطفل",
-        "المواد الأفيونية آمنة دائماً",
-        "تُعطى المواد الأفيونية كل ساعة"
+        "المواد الأفيونية لا تؤثر أبداً على الطفل في أي مرحلة من المخاض",
+        "المواد الأفيونية آمنة دائماً بشكل كامل للمولود الجديد",
+        "تُعطى المواد الأفيونية كل ساعة طوال المخاض بشكل روتيني"
       ]
     }
   ],
@@ -2901,15 +2901,15 @@ export default {
     {
       en: [
         "110 to 160 beats per minute",
-        "60 to 90",
-        "200 to 220",
-        "30 to 60"
+        "60 to 90 beats per minute at rest",
+        "200 to 220 beats per minute at rest",
+        "30 to 60 beats per minute at rest"
       ],
       ar: [
         "110 إلى 160 نبضة في الدقيقة",
-        "60 إلى 90",
-        "200 إلى 220",
-        "30 إلى 60"
+        "60 إلى 90 نبضة في الدقيقة أثناء الراحة",
+        "200 إلى 220 نبضة في الدقيقة أثناء الراحة",
+        "30 إلى 60 نبضة في الدقيقة أثناء الراحة"
       ]
     },
     {
@@ -2957,15 +2957,15 @@ export default {
     {
       en: [
         "Stop oxytocin and reposition",
-        "Increase oxytocin",
-        "Give oral fluids",
-        "Leave the room"
+        "Increase the oxytocin infusion rate further",
+        "Give oral fluids by mouth and continue as before",
+        "Leave the room and return much later on"
       ],
       ar: [
         "إيقاف الأوكسيتوسين وتغيير الوضعية",
-        "زيادة الأوكسيتوسين",
-        "إعطاء سوائل عن طريق الفم",
-        "مغادرة الغرفة"
+        "زيادة معدل تسريب الأوكسيتوسين أكثر من ذلك",
+        "إعطاء سوائل عن طريق الفم والمتابعة كما قبل",
+        "مغادرة الغرفة والعودة بعد وقت طويل لاحقاً"
       ]
     },
     {
@@ -2999,15 +2999,15 @@ export default {
     {
       en: [
         "Severe fetal anaemia or hypoxia",
-        "Normal sleep",
-        "Mild variability",
-        "Contractions"
+        "Normal fetal sleep with healthy variability",
+        "Mild variability within normal limits only",
+        "Regular uterine contractions of labour"
       ],
       ar: [
         "فقر الدم الشديد أو نقص الأكسجين للجنين",
-        "النوم الطبيعي",
-        "تقلب طفيف",
-        "الانقباضات"
+        "النوم الطبيعي للجنين مع تقلب صحي طبيعي تماماً",
+        "تقلب طفيف ضمن الحدود الطبيعية فقط",
+        "انقباضات الرحم المنتظمة أثناء المخاض"
       ]
     },
     {
@@ -3027,43 +3027,43 @@ export default {
     {
       en: [
         "Escalate urgently and prepare for expedited birth",
-        "Continue monitoring only",
-        "Give oxytocin",
-        "Reassure"
+        "Continue monitoring only without any escalation at all",
+        "Give oxytocin to strengthen contractions further still",
+        "Reassure her that the trace is completely normal"
       ],
       ar: [
         "التصعيد بشكل عاجل والتحضير لولادة عاجلة",
-        "متابعة المراقبة فقط",
-        "إعطاء الأوكسيتوسين",
-        "الطمأنة"
+        "متابعة المراقبة فقط دون أي تصعيد على الإطلاق للحالة",
+        "إعطاء الأوكسيتوسين لتقوية الانقباضات أكثر من ذلك",
+        "الطمأنة بأن التخطيط طبيعي تماماً ولا يدعو للقلق"
       ]
     },
     {
       en: [
         "It shows how the baby responds to labour but may increase caesarean rates",
-        "It guarantees a healthy baby",
-        "It replaces examinations",
-        "It is required for everyone"
+        "It guarantees a completely healthy baby will be born safely every single time",
+        "It replaces all examinations and clinical assessment of labour completely",
+        "It is required for every woman in labour without exception"
       ],
       ar: [
         "يُظهر كيف يستجيب الجنين للمخاض ولكنه قد يزيد من معدلات الولادة القيصرية",
-        "يضمن ولادة طفل سليم",
-        "يستبدل الفحوصات",
-        "مطلوب للجميع"
+        "يضمن ولادة طفل سليم تماماً بشكل آمن دون أي مضاعفات في كل مرة على الإطلاق",
+        "يستبدل جميع الفحوصات والتقييم السريري أثناء المخاض بالكامل",
+        "مطلوب لكل امرأة في المخاض دون أي استثناء على الإطلاق في جميع الحالات"
       ]
     },
     {
       en: [
         "Interventions, timings and response",
-        "Only the final outcome",
-        "Only staff names",
-        "Nothing"
+        "Only the final outcome of the birth itself",
+        "Only the names of staff who were present",
+        "Nothing at all needs to be recorded"
       ],
       ar: [
         "التدخلات، والأوقات، والاستجابة",
-        "النتيجة النهائية فقط",
-        "أسماء الطاقم فقط",
-        "لا شيء"
+        "النتيجة النهائية فقط لعملية الولادة نفسها",
+        "أسماء الطاقم فقط الذين كانوا حاضرين",
+        "لا شيء إطلاقاً يحتاج إلى تسجيله"
       ]
     }
   ],
@@ -3127,43 +3127,43 @@ export default {
     {
       en: [
         "Warm compress and controlled birth of the head",
-        "Rapid pulling",
-        "Fundal pressure",
-        "Episiotomy for all"
+        "Rapid pulling of the head during birth of the baby",
+        "Fundal pressure applied to the uterus",
+        "Episiotomy performed for every woman"
       ],
       ar: [
         "كمادة دافئة وولادة متحكم بها للرأس",
-        "سحب سريع",
-        "ضغط القاع",
-        "بضع العجان للجميع"
+        "سحب سريع لرأس الجنين أثناء ولادة الطفل",
+        "ضغط القاع المطبق على رحم الأم",
+        "بضع العجان الذي يُجرى لكل امرأة"
       ]
     },
     {
       en: [
         "Abnormal fetal heart rate",
-        "Crowning",
-        "Urge to push",
-        "Sweating"
+        "Crowning of the fetal head at outlet",
+        "Strong urge to push with contractions",
+        "Sweating and feeling hot in labour"
       ],
       ar: [
         "معدل ضربات قلب الجنين غير الطبيعي",
-        "ظهور رأس الجنين",
-        "الرغبة في الدفع",
-        "التعرق"
+        "ظهور رأس الجنين عند مخرج الولادة",
+        "الرغبة القوية في الدفع مع الانقباضات",
+        "التعرق والشعور بالحرارة أثناء المخاض"
       ]
     },
     {
       en: [
         "Thermoregulation and bonding",
-        "Weight gain only",
-        "Sleep only",
-        "Feeding only"
+        "Weight gain only in the first days",
+        "Sleep only, with no other benefit",
+        "Feeding only, with no other benefit"
       ],
       ar: [
         "تنظيم الحرارة والترابط العاطفي",
-        "زيادة الوزن فقط",
-        "النوم فقط",
-        "الرضاعة فقط"
+        "زيادة الوزن فقط في الأيام الأولى",
+        "النوم فقط دون أي فائدة أخرى",
+        "الرضاعة فقط دون أي فائدة أخرى"
       ]
     },
     {
@@ -3183,57 +3183,57 @@ export default {
     {
       en: [
         "Every 15 minutes initially",
-        "Once daily",
-        "Weekly",
-        "Never"
+        "Once daily during the postnatal stay",
+        "Weekly at the community clinic visit",
+        "Never checked after the birth at all"
       ],
       ar: [
         "كل 15 دقيقة في البداية",
-        "مرة واحدة يومياً",
-        "أسبوعياً",
-        "أبداً"
+        "مرة واحدة يومياً أثناء الإقامة",
+        "أسبوعياً عند زيارة العيادة المجتمعية",
+        "لا تُفحص أبداً بعد الولادة إطلاقاً"
       ]
     },
     {
       en: [
         "Start newborn resuscitation steps and call for help",
-        "Wrap and observe",
-        "Give vitamin K first",
-        "Weigh the baby"
+        "Wrap the baby warmly and observe only without resuscitation",
+        "Give vitamin K injection before anything else",
+        "Weigh the baby on scales before resuscitation"
       ],
       ar: [
         "البدء بخطوات إنعاش حديثي الولادة وطلب المساعدة",
-        "لفّه ومراقبته",
-        "إعطاء فيتامين K أولاً",
-        "وزن الطفل"
+        "لفّ الطفل بإحكام دافئ ومراقبته فقط دون إنعاش أو طلب مساعدة",
+        "إعطاء حقنة فيتامين K قبل أي شيء آخر تماماً",
+        "وزن الطفل على الميزان قبل بدء الإنعاش"
       ]
     },
     {
       en: [
         "Ensure specialist repair and follow-up",
-        "Ignore",
-        "Apply cream only",
-        "Discharge without review"
+        "Ignore the tear and leave it unrepaired",
+        "Apply antiseptic cream only to the tear",
+        "Discharge her home without any review"
       ],
       ar: [
         "ضمان الإصلاح بواسطة أخصائي والمتابعة",
-        "التجاهل",
-        "وضع مرهم فقط",
-        "الخروج دون مراجعة"
+        "تجاهل التمزق وتركه دون إصلاح جراحي أو متابعة",
+        "وضع مرهم مطهر فقط على مكان التمزق",
+        "الخروج إلى المنزل دون أي مراجعة طبية"
       ]
     },
     {
       en: [
         "Dry, warm and skin to skin come first",
-        "Weigh before drying",
-        "Bath immediately",
-        "Delay feeding for a day"
+        "Weigh the baby before drying the skin",
+        "Bath the baby immediately after birth",
+        "Delay feeding for a full day after birth"
       ],
       ar: [
         "التجفيف والتدفئة والملامسة الجلدية تأتي أولاً",
-        "الوزن قبل التجفيف",
-        "الاستحمام فوراً",
-        "تأخير الرضاعة لمدة يوم"
+        "الوزن قبل تجفيف جلد الطفل المبلل وتدفئته جيداً",
+        "الاستحمام فوراً بعد الولادة مباشرة",
+        "تأخير الرضاعة لمدة يوم كامل بعد الولادة"
       ]
     }
   ],
@@ -3283,15 +3283,15 @@ export default {
     {
       en: [
         "Thrombosis and ileus",
-        "Wound healing",
-        "Breast milk",
-        "Pain"
+        "Speed of wound healing after surgery",
+        "Volume of breast milk produced daily",
+        "Severity of postoperative wound pain"
       ],
       ar: [
         "الجلطة الدموية وعلوص الأمعاء",
-        "التئام الجروح",
-        "حليب الثدي",
-        "الألم"
+        "سرعة التئام الجروح بعد العملية الجراحية",
+        "حجم حليب الثدي المنتج يومياً",
+        "شدة ألم الجرح بعد العملية الجراحية"
       ]
     },
     {
@@ -3311,99 +3311,99 @@ export default {
     {
       en: [
         "Wound discharge with fever",
-        "Mild itch",
-        "Tiredness",
-        "Hunger"
+        "Mild itching around the wound edges",
+        "Tiredness after major abdominal surgery",
+        "Hunger after fasting before surgery"
       ],
       ar: [
         "إفرازات الجرح مع حمى",
-        "حكة خفيفة",
-        "التعب",
-        "الجوع"
+        "حكة خفيفة حول حواف الجرح الجراحي",
+        "التعب بعد عملية جراحية كبرى بالبطن",
+        "الجوع بعد الصيام قبل العملية الجراحية"
       ]
     },
     {
       en: [
         "Venous thromboembolism",
-        "Infection",
-        "Anaemia",
-        "Ileus"
+        "Wound infection after the operation",
+        "Iron deficiency anaemia after birth",
+        "Paralytic ileus of the bowel loops"
       ],
       ar: [
         "الانصمام الخثاري الوريدي",
-        "العدوى",
-        "فقر الدم",
-        "علوص الأمعاء"
+        "عدوى الجرح بعد العملية الجراحية",
+        "فقر الدم بسبب نقص الحديد بعد الولادة",
+        "علوص الأمعاء الشللي في حلقات الأمعاء"
       ]
     },
     {
       en: [
         "To support the newborn at birth",
-        "To assist the surgeon",
-        "To document",
-        "To manage the ward"
+        "To assist the surgeon with the operation",
+        "To document the operation in the notes",
+        "To manage the ward and its staffing"
       ],
       ar: [
         "دعم المولود الجديد عند الولادة",
-        "مساعدة الجراح",
-        "التوثيق",
-        "إدارة الجناح"
+        "مساعدة الجراح في إجراء العملية الجراحية",
+        "التوثيق في ملاحظات العملية الجراحية",
+        "إدارة الجناح وطاقم التمريض العامل فيه"
       ]
     },
     {
       en: [
         "Low urine output with a full bladder",
-        "High output",
-        "Thirst",
-        "Sweating"
+        "High urine output with empty bladder",
+        "Strong thirst and dry mouth feeling",
+        "Sweating heavily with raised temperature"
       ],
       ar: [
         "انخفاض إخراج البول مع مثانة ممتلئة",
-        "إخراج عالٍ",
-        "العطش",
-        "التعرق"
+        "إخراج بول عالٍ مع مثانة فارغة",
+        "العطش الشديد والشعور بجفاف الفم",
+        "التعرق الغزير مع ارتفاع درجة الحرارة"
       ]
     },
     {
       en: [
         "Assess and escalate for possible infection",
-        "Give analgesia only",
-        "Discharge",
-        "Ignore"
+        "Give analgesia only and reassess her again tomorrow morning",
+        "Discharge her home from hospital today without review",
+        "Ignore the fever and abdominal pain signs completely"
       ],
       ar: [
         "التقييم والتصعيد لاحتمال وجود عدوى",
-        "إعطاء المسكنات فقط",
-        "الخروج من المستشفى",
-        "التجاهل"
+        "إعطاء المسكنات فقط وإعادة التقييم غداً",
+        "الخروج من المستشفى إلى المنزل اليوم",
+        "تجاهل علامات الحمى وألم البطن تماماً"
       ]
     },
     {
       en: [
         "Listen, explain what happened and offer support",
-        "Dismiss feelings",
-        "Avoid discussion",
-        "Blame her"
+        "Dismiss her feelings as unimportant and move on quickly",
+        "Avoid any discussion of what happened during birth",
+        "Blame her for needing the emergency caesarean birth"
       ],
       ar: [
         "الاستماع، وشرح ما حدث وتقديم الدعم",
-        "رفض المشاعر",
-        "تجنب النقاش",
-        "لومها"
+        "رفض مشاعرها باعتبارها غير مهمة الآن",
+        "تجنب أي نقاش حول ما حدث لها",
+        "لومها على احتياجها للولادة القيصرية"
       ]
     },
     {
       en: [
         "Options should be discussed individually with the team",
-        "Caesarean is mandatory",
-        "Vaginal birth is impossible",
-        "No discussion needed"
+        "Caesarean birth is mandatory in every future pregnancy",
+        "Vaginal birth is impossible after a previous caesarean",
+        "No discussion is needed about any future births at all ever"
       ],
       ar: [
         "يجب مناقشة الخيارات بشكل فردي مع الفريق",
-        "الولادة القيصرية إلزامية",
-        "الولادة المهبلية مستحيلة",
-        "لا حاجة للنقاش"
+        "الولادة القيصرية إلزامية في كل مرة قادمة",
+        "الولادة المهبلية مستحيلة بعد القيصرية",
+        "لا حاجة للنقاش حول الولادات المستقبلية"
       ]
     }
   ],
@@ -3439,141 +3439,141 @@ export default {
     {
       en: [
         "Heavy bleeding with a soft fundus",
-        "Mild afterpains",
-        "Lochia",
-        "Breast fullness"
+        "Mild afterpains in the first days",
+        "Normal lochia discharge after birth",
+        "Breast fullness before feeding baby"
       ],
       ar: [
         "نزيف غزير مع قاع رحم رخو",
-        "آلام ارتدادية خفيفة",
-        "الهلابة",
-        "امتلاء الثدي"
+        "آلام ارتدادية خفيفة في الأيام الأولى",
+        "إفرازات الهلابة الطبيعية بعد الولادة",
+        "امتلاء الثدي قبل إرضاع الطفل"
       ]
     },
     {
       en: [
         "Epidural or instrumental birth",
-        "Normal walking",
-        "Eating",
-        "Sleeping"
+        "Normal walking around the postnatal ward after birth",
+        "Eating a normal meal after the birth of her baby",
+        "Sleeping through the night after birth of her baby"
       ],
       ar: [
         "التخدير فوق الجافي (الإبيدورال) أو الولادة الآلية",
-        "المشي العادي",
-        "تناول الطعام",
-        "النوم"
+        "المشي العادي حول جناح ما بعد الولادة في المستشفى بعد حدوث الولادة",
+        "تناول وجبة عادية بعد حدوث الولادة وولادة طفلها الجديد",
+        "النوم طوال الليل بعد حدوث الولادة وولادة طفلها الجديد"
       ]
     },
     {
       en: [
         "3 to 5",
-        "1",
-        "14",
-        "30"
+        "Day 1 after the birth",
+        "Day 14 after the birth",
+        "Day 30 after the birth"
       ],
       ar: [
         "3 إلى 5",
-        "1",
-        "14",
-        "30"
+        "اليوم 1 بعد الولادة",
+        "اليوم 14 بعد الولادة",
+        "اليوم 30 بعد الولادة"
       ]
     },
     {
       en: [
         "Fluids, fibre and early walking",
-        "Bed rest",
-        "Low fibre",
-        "Withholding fluids"
+        "Bed rest lying still all day long",
+        "Low fibre diet with little roughage",
+        "Withholding fluids throughout the day"
       ],
       ar: [
         "السوائل، الألياف، والمشي المبكر",
-        "الراحة في السرير",
-        "ألياف منخفضة",
-        "الامتناع عن السوائل"
+        "الراحة في السرير دون حركة طوال اليوم",
+        "نظام غذائي منخفض الألياف وقليل الخشونة",
+        "الامتناع عن السوائل طوال ساعات النهار"
       ]
     },
     {
       en: [
         "Breastfeed",
-        "Sleep a lot",
-        "Walk",
-        "Fast"
+        "Sleep a lot during the day",
+        "Walk around the ward often",
+        "Fast all day"
       ],
       ar: [
         "يرضعن أطفالهن طبيعياً",
-        "ينمن كثيراً",
-        "يمشين",
-        "يصمن"
+        "ينمن كثيراً أثناء النهار",
+        "يمشين حول الجناح كثيراً",
+        "يصمن طوال ساعات النهار"
       ]
     },
     {
       en: [
         "Fever with offensive lochia",
-        "Mild tiredness",
-        "Hunger",
-        "Lochia rubra"
+        "Mild tiredness after the birth",
+        "Hunger and wanting to eat food",
+        "Lochia rubra in first days"
       ],
       ar: [
         "حمى مع هلابة ذات رائحة كريهة",
-        "تعب خفيف",
-        "جوع",
-        "هلابة حمراء"
+        "تعب خفيف بعد حدوث الولادة",
+        "الجوع والرغبة في تناول الطعام",
+        "الهلابة الحمراء في الأيام الأولى"
       ]
     },
     {
       en: [
         "Unilateral calf pain and swelling",
-        "Bilateral mild ache",
-        "Itching",
-        "Dry skin"
+        "Bilateral mild ache in both of her legs",
+        "Itching of the skin on both of her legs",
+        "Dry skin over the lower part of both legs"
       ],
       ar: [
         "ألم وتورم في ربلة الساق أحادية الجانب",
-        "ألم خفيف ثنائي الجانب",
-        "حكة",
-        "جفاف الجلد"
+        "ألم خفيف ثنائي الجانب في كلتا ساقيها معاً",
+        "حكة في جلد كلتا الساقين دون ألم أو تورم",
+        "جفاف الجلد فوق الجزء الأسفل من كلتا الساقين"
       ]
     },
     {
       en: [
         "Massage the fundus, give uterotonic and escalate",
-        "Give oral iron",
-        "Observe",
-        "Discharge"
+        "Give oral iron tablets and observe her closely only",
+        "Observe the heavy bleeding without intervening at all",
+        "Discharge her home from hospital today without review"
       ],
       ar: [
         "تدليك قاع الرحم، إعطاء مقبض رحمي، والتصعيد",
-        "إعطاء حديد فموي",
-        "الملاحظة",
-        "الخروج من المستشفى"
+        "إعطاء أقراص حديد فموية وملاحظتها فقط دون تدخل",
+        "الملاحظة دون التدخل لوقف النزيف الغزير إطلاقاً",
+        "الخروج من المستشفى إلى المنزل اليوم"
       ]
     },
     {
       en: [
         "Ask sensitively about mood and safety, and refer for support",
-        "Say it is normal",
-        "Ignore",
-        "Advise sleep only"
+        "Say it is completely normal and dismiss all of her concerns",
+        "Ignore her hopeless feelings completely and change the subject",
+        "Advise sleep only and nothing further at all for her mood"
       ],
       ar: [
         "السؤال بحساسية عن المزاج والسلامة، والتحويل للدعم",
-        "القول بأن ذلك طبيعي",
-        "التجاهل",
-        "النصح بالنوم فقط"
+        "القول بأن ذلك طبيعي ورفض مخاوفها تماماً دون أي دعم",
+        "تجاهل مشاعر اليأس لديها تماماً وتغيير موضوع الحديث معها",
+        "النصح بالنوم فقط دون أي شيء آخر إطلاقاً لمزاجها"
       ]
     },
     {
       en: [
         "Regular pelvic floor exercises",
-        "Heavy lifting early",
-        "Long standing",
-        "Straining"
+        "Heavy lifting early after the birth",
+        "Long standing without rest breaks daily",
+        "Straining hard during bowel movements"
       ],
       ar: [
         "تمارين قاع الحوض المنتظمة",
-        "حمل الأجسام الثقيلة مبكراً",
-        "الوقوف لفترات طويلة",
-        "الضغط أو الحذق"
+        "حمل الأجسام الثقيلة مبكراً بعد الولادة",
+        "الوقوف لفترات طويلة دون فترات راحة",
+        "الضغط أو الحذق بشدة أثناء التبرز"
       ]
     }
   ],
@@ -3595,15 +3595,15 @@ export default {
     {
       en: [
         "500 mL or more",
-        "100 mL",
-        "5000 mL",
-        "50 mL"
+        "100 mL of blood loss total",
+        "5000 mL of blood loss total",
+        "50 mL of blood loss total"
       ],
       ar: [
         "500 مل أو أكثر",
-        "100 مل",
-        "5000 مل",
-        "50 مل"
+        "100 مل من فقدان الدم إجمالاً",
+        "5000 مل من فقدان الدم إجمالاً",
+        "50 مل من فقدان الدم إجمالاً"
       ]
     },
     {
@@ -3665,85 +3665,85 @@ export default {
     {
       en: [
         "Concealed bleeding in the uterus",
-        "Normal involution",
-        "Infection",
-        "Retention of urine only"
+        "Normal involution of the uterus",
+        "Uterine infection with high fever",
+        "Retention of urine only, nothing else"
       ],
       ar: [
         "ارتفاع قاع الرحم مع رحم رخو",
-        "التقهقر الطبيعي",
-        "عدوى",
-        "احتباس البول فقط"
+        "التقهقر الطبيعي لرحم الأم بعد الولادة",
+        "عدوى في الرحم مع حمى مرتفعة",
+        "احتباس البول فقط دون أي شيء آخر"
       ]
     },
     {
       en: [
         "Tachycardia and restlessness",
-        "Warm dry skin",
-        "Bradycardia",
-        "Hypertension"
+        "Warm dry skin with pink colour",
+        "Slow bradycardia pulse at rest",
+        "Raised blood pressure readings"
       ],
       ar: [
         "تسرع القلب والتململ",
-        "جلد دافئ وجاف",
-        "بطء القلب",
-        "ارتفاع ضغط الدم"
+        "جلد دافئ وجاف بلون وردي",
+        "بطء ضربات القلب أثناء الراحة",
+        "ارتفاع قراءات ضغط الدم"
       ]
     },
     {
       en: [
         "A full bladder prevents contraction",
-        "It reduces pain",
-        "It prevents infection",
-        "It increases milk"
+        "It reduces her pain after the birth of her baby",
+        "It prevents urinary tract infection",
+        "It increases her breast milk supply"
       ],
       ar: [
         "المثانة الممتلئة تمنع الانقباض",
-        "يقلل الألم",
-        "يمنع العدوى",
-        "يزيد الحليب"
+        "يقلل ألمها بعد حدوث الولادة وولادة طفلها",
+        "يمنع عدوى المسالك البولية",
+        "يزيد إمداد حليب الثدي لديها"
       ]
     },
     {
       en: [
         "Start resuscitation, massage uterus and escalate",
-        "Give oral iron",
-        "Observe",
-        "Weigh her"
+        "Give oral iron tablets and observe her closely only",
+        "Observe the heavy bleeding without intervening",
+        "Weigh her on the scales before any treatment"
       ],
       ar: [
         "بدء الإنعاش، تدليك الرحم، والتصعيد",
-        "إعطاء حديد فموي",
-        "الملاحظة",
-        "وزنها"
+        "إعطاء أقراص حديد فموية وملاحظتها عن قرب",
+        "الملاحظة دون التدخل لوقف النزيف الغزير",
+        "وزنها على الميزان قبل أي علاج آخر"
       ]
     },
     {
       en: [
         "Balloon tamponade or surgery",
-        "More oral fluids",
-        "Discharge",
-        "Observation only"
+        "More oral fluids by mouth only",
+        "Discharge her home from hospital",
+        "Observation only without any intervention"
       ],
       ar: [
         "بالون الاستمطاء أو الجراحة",
-        "المزيد من السوائل الفموية",
-        "الخروج من المستشفى",
-        "الملاحظة فقط"
+        "المزيد من السوائل الفموية عن طريق الفم",
+        "الخروج من المستشفى إلى المنزل",
+        "الملاحظة فقط دون أي تدخل طبي"
       ]
     },
     {
       en: [
         "Explain events and offer debriefing",
-        "Avoid discussion",
-        "Dismiss fear",
-        "Rush discharge"
+        "Avoid any discussion of what happened",
+        "Dismiss her fear as unimportant now",
+        "Rush her discharge home from hospital"
       ],
       ar: [
         "شرح الأحداث وتقديم جلسة استخلاص معلومات",
-        "تجنب النقاش",
-        "التقليل من شأن الخوف",
-        "الاستعجال في الخروج"
+        "تجنب أي نقاش حول ما حدث لها أثناء الولادة",
+        "التقليل من شأن خوفها باعتباره غير مهم",
+        "الاستعجال في خروجها من المستشفى للمنزل"
       ]
     }
   ],
@@ -3765,15 +3765,15 @@ export default {
     {
       en: [
         "Wide mouth and slow deep sucks",
-        "Clicking sounds",
-        "Painful nipples",
-        "Shallow fast sucking"
+        "Clicking sounds during the feed",
+        "Painful cracked nipples after feeds",
+        "Shallow fast sucking at the breast"
       ],
       ar: [
         "فم واسع ومص بطيء وعميق",
-        "أصوات نقر",
-        "حلمات مؤلمة",
-        "مص سطحي وسريع"
+        "أصوات نقر أثناء رضعة الطفل",
+        "حلمات مؤلمة متشققة بعد الرضعات",
+        "مص سطحي وسريع على الثدي"
       ]
     },
     {
@@ -3793,15 +3793,15 @@ export default {
     {
       en: [
         "Frequent feeding and cold packs",
-        "Stopping feeding",
-        "Hot baths only",
-        "Binding tightly"
+        "Stopping feeding from the breast completely",
+        "Hot baths only, with no feeding at all",
+        "Binding the breasts tightly with cloth"
       ],
       ar: [
         "الرضاعة المتكررة والكمادات الباردة",
-        "التوقف عن الرضاعة",
-        "حمامات ساخنة فقط",
-        "الربط بإحكام"
+        "التوقف عن الرضاعة من الثدي بشكل كامل",
+        "حمامات ساخنة فقط دون أي رضاعة إطلاقاً",
+        "الربط بإحكام للثديين بقطعة قماش"
       ]
     },
     {
@@ -3821,15 +3821,15 @@ export default {
     {
       en: [
         "Continued feeding and medical review",
-        "Stopping feeding",
-        "Antibiotics only",
-        "Cold avoidance"
+        "Stopping feeding from the affected breast",
+        "Antibiotics only, without draining the breast",
+        "Cold avoidance and keeping breast covered"
       ],
       ar: [
         "الاستمرار في الرضاعة والفحص الطبي",
-        "التوقف عن الرضاعة",
-        "المضادات الحيوية فقط",
-        "تجنب البرد"
+        "التوقف عن الرضاعة من الثدي المصاب",
+        "المضادات الحيوية فقط دون تفريغ الثدي",
+        "تجنب البرد وإبقاء الثدي مغطى دائماً"
       ]
     },
     {
@@ -3863,57 +3863,57 @@ export default {
     {
       en: [
         "Allowing feeding on demand",
-        "Reducing contact",
-        "Separating them",
-        "Limiting feeds"
+        "Reducing contact between mother and baby",
+        "Separating them into different rooms",
+        "Limiting feeds to fixed times only"
       ],
       ar: [
         "السماح بالرضاعة عند الطلب",
-        "تقليل التواصل",
-        "فصلهما",
-        "تقييد الرضعات"
+        "تقليل التواصل بين الأم وطفلها",
+        "فصلهما في غرف مختلفة بالمستشفى",
+        "تقييد الرضعات بأوقات ثابتة فقط"
       ]
     },
     {
       en: [
         "Advise continued feeding and arrange medical review",
-        "Stop feeding",
-        "Apply ice only",
-        "Ignore"
+        "Stop feeding from the painful red breast completely at once",
+        "Apply ice packs only and wait without any review",
+        "Ignore the fever and breast pain completely today"
       ],
       ar: [
         "النصح بالاستمرار في الرضاعة وترتيب مراجعة طبية",
-        "إيقاف الرضاعة",
-        "وضع الثلج فقط",
-        "التجاهل"
+        "إيقاف الرضاعة من الثدي الأحمر المؤلم بشكل كامل فوراً",
+        "وضع كمادات الثلج فقط والانتظار دون أي مراجعة",
+        "تجاهل الحمى وألم الثدي تماماً اليوم دون تقييم"
       ]
     },
     {
       en: [
         "Explain colostrum volumes are small and support frequent feeding",
-        "Advise formula only",
-        "Say supply failed",
-        "Stop feeding"
+        "Advise formula milk only instead of breastfeeding her baby",
+        "Tell her that her milk supply has failed completely already",
+        "Stop feeding the baby at the breast altogether from now on today please"
       ],
       ar: [
         "شرح أن كميات اللبأ صغيرة ودعم الرضاعة المتكررة",
-        "النصح بالحليب الصناعي فقط",
-        "القول إن الإمداد فشل",
-        "إيقاف الرضاعة"
+        "النصح بالحليب الصناعي فقط بدلاً من إرضاع طفلها طبيعياً",
+        "القول إن إمداد الحليب لديها قد فشل تماماً بالفعل",
+        "إيقاف إرضاع الطفل من الثدي تماماً من الآن فصاعداً"
       ]
     },
     {
       en: [
         "Discuss benefits and support her decision",
-        "Pressure her to breastfeed",
-        "Refuse help",
-        "Judge her"
+        "Pressure her strongly to breastfeed her baby",
+        "Refuse any help with her feeding choice",
+        "Judge her harshly for her feeding decision"
       ],
       ar: [
         "مناقشة الفوائد ودعم قرارها",
-        "الضغط عليها للرضاعة الطبيعية",
-        "رفض المساعدة",
-        "إصدار الأحكام عليها"
+        "الضغط عليها بشدة للرضاعة الطبيعية لطفلها",
+        "رفض أي مساعدة في اختيارها لطريقة الرضاعة",
+        "إصدار الأحكام القاسية عليها لقرار الرضاعة"
       ]
     }
   ],
@@ -3921,15 +3921,15 @@ export default {
     {
       en: [
         "Resolve within days without treatment",
-        "Need admission",
-        "Last a year",
-        "Require antipsychotics"
+        "Need admission to a psychiatric ward",
+        "Last for a whole year after birth",
+        "Require antipsychotic medicines taken daily"
       ],
       ar: [
         "تزول خلال أيام بدون علاج",
-        "تحتاج إلى تنويم",
-        "تستمر لمدة عام",
-        "تتطلب مضادات الذهان"
+        "تحتاج إلى تنويم في جناح نفسي",
+        "تستمر لمدة عام كامل بعد الولادة",
+        "تتطلب أدوية مضادة للذهان يومياً"
       ]
     },
     {
@@ -3949,15 +3949,15 @@ export default {
     {
       en: [
         "Edinburgh Postnatal Depression Scale",
-        "Glasgow Coma Scale",
-        "Braden scale",
-        "APGAR"
+        "Glasgow Coma Scale for level of consciousness",
+        "Braden scale for pressure ulcer risk",
+        "APGAR score of the newborn baby"
       ],
       ar: [
         "مقياس إدنبرة للاكتئاب ما بعد الولادة",
-        "مقياس غلاسكو للغيبوبة",
-        "مقياس برادين",
-        "أبجار"
+        "مقياس غلاسكو لغيبوبة الوعي ومستوى الاستجابة",
+        "مقياس برادين لخطر قرح الفراش",
+        "درجة أبجار لتقييم المولود الجديد"
       ]
     },
     {
@@ -3977,113 +3977,113 @@ export default {
     {
       en: [
         "Persistent guilt and loss of interest for weeks",
-        "Tearfulness on day 3",
-        "Mild worry",
-        "Tiredness"
+        "Tearfulness on day 3 after the birth of her baby",
+        "Mild worry about coping with the new baby",
+        "Tiredness from broken sleep with newborn baby"
       ],
       ar: [
         "الشعور المستمر بالذنب وفقدان الاهتمام لأسابيع",
-        "البكاء في اليوم الثالث",
-        "قلق خفيف",
-        "التعب"
+        "البكاء في اليوم الثالث بعد ولادة طفلها الجديد مباشرة",
+        "قلق خفيف حول التأقلم مع الطفل الجديد",
+        "التعب من النوم المتقطع مع المولود الجديد"
       ]
     },
     {
       en: [
         "Urgent psychiatric assessment",
-        "Reassurance only",
-        "Sleep advice",
-        "No action"
+        "Reassurance only, without any assessment",
+        "Sleep advice and rest at home only",
+        "No action needed at all for her"
       ],
       ar: [
         "تقييم نفسي عاجل",
-        "طمأنة فقط",
-        "نصائح النوم",
-        "لا شيء"
+        "طمأنة فقط دون أي تقييم طبي",
+        "نصائح النوم والراحة في المنزل فقط",
+        "لا شيء يلزم القيام به إطلاقاً لها"
       ]
     },
     {
       en: [
         "Lack of support and sleep deprivation",
-        "Family history",
-        "Age",
-        "Genetics"
+        "Family history of postnatal depression",
+        "Her age at the time of giving birth",
+        "Genetic inheritance from her parents"
       ],
       ar: [
         "نقص الدعم والحرمان من النوم",
-        "التاريخ العائلي",
-        "العمر",
-        "الوراثة"
+        "التاريخ العائلي لاكتئاب ما بعد الولادة",
+        "عمرها وقت حدوث الولادة للطفل",
+        "الوراثة الجينية من والديها بالولادة"
       ]
     },
     {
       en: [
         "Essential and safe",
-        "Harmful",
-        "Unnecessary",
-        "Rude"
+        "Harmful and likely to cause ideas",
+        "Unnecessary in postnatal assessment",
+        "Rude and offensive to ask about"
       ],
       ar: [
         "ضروري وآمن",
-        "ضار",
-        "غير ضروري",
-        "وقح"
+        "ضار ويرجح أن يسبب أفكاراً",
+        "غير ضروري في تقييم ما بعد الولادة",
+        "وقح ومهين أن يُسأل عنه"
       ]
     },
     {
       en: [
         "Cognitive behavioural therapy",
-        "Antibiotics",
-        "Physiotherapy",
-        "Diet only"
+        "Antibiotic medicines for infection",
+        "Physiotherapy exercises for mobility",
+        "Diet only, with no other treatment"
       ],
       ar: [
         "العلاج المعرفي السلوكي",
-        "المضادات الحيوية",
-        "العلاج الطبيعي",
-        "النظام الغذائي فقط"
+        "المضادات الحيوية لعلاج العدوى",
+        "العلاج الطبيعي وتمارين الحركة",
+        "النظام الغذائي فقط دون علاج آخر"
       ]
     },
     {
       en: [
         "Assess risk directly and escalate the same day",
-        "Reassure and delay",
-        "Ignore",
-        "Advise a holiday"
+        "Reassure her and delay any assessment until next week",
+        "Ignore her statement and change the subject completely",
+        "Advise her to take a holiday away from her baby"
       ],
       ar: [
         "تقييم الخطر مباشرة وتصعيد الحالة في نفس اليوم",
-        "الطَمأنة والتأجيل",
-        "التجاهل",
-        "النصح بأخذ إجازة"
+        "الطَمأنة والتأجيل لأي تقييم حتى الأسبوع القادم",
+        "تجاهل تصريحها وتغيير موضوع الحديث بشكل كامل",
+        "النصح بأخذ إجازة بعيداً عن طفلها الصغير"
       ]
     },
     {
       en: [
         "Discuss risks and benefits and involve the specialist",
-        "Insist",
-        "Refuse care",
-        "Stop breastfeeding"
+        "Insist she takes the antidepressant medicine regardless",
+        "Refuse any further care until she agrees to take it",
+        "Stop breastfeeding her baby immediately and completely"
       ],
       ar: [
         "مناقشة المخاطر والفوائد وإشراك الأخصائي",
-        "الإصرار",
-        "رفض الرعاية",
-        "إيقاف الرضاعة الطبيعية"
+        "الإصرار على تناولها دواء مضاد الاكتئاب بغض النظر",
+        "رفض الرعاية حتى توافق على تناوله",
+        "إيقاف الرضاعة الطبيعية لطفلها فوراً وبشكل كامل"
       ]
     },
     {
       en: [
         "Practical help, sleep and follow-up",
-        "Isolation",
-        "Minimising symptoms",
-        "Avoiding questions"
+        "Isolation from family and friends at home",
+        "Minimising her symptoms as unimportant now",
+        "Avoiding questions about how she is feeling"
       ],
       ar: [
         "المساعدة العملية، النوم والمتابعة",
-        "العزلة",
-        "تقليل شأن الأعراض",
-        "تجنب طرح الأسئلة"
+        "العزلة عن العائلة والأصدقاء في المنزل",
+        "تقليل شأن أعراضها باعتبارها غير مهمة",
+        "تجنب طرح الأسئلة حول شعورها الحالي"
       ]
     }
   ],
@@ -4105,15 +4105,15 @@ export default {
     {
       en: [
         "Surfactant",
-        "Mucus",
-        "Bilirubin",
-        "Insulin"
+        "Airway mucus",
+        "Bilirubin pigment",
+        "Pancreatic insulin"
       ],
       ar: [
         "المركب خافض التوتر السطحي (السورفاكتانت)",
-        "المخاط",
-        "البيليروبين",
-        "الإنسولين"
+        "المخاط المفرز من الغدد المخاطية في الجهاز التنفسي للمولود",
+        "البيليروبين الناتج عن تكسير خلايا الدم الحمراء القديمة",
+        "الإنسولين المفرز من خلايا البنكرياس لتنظيم جلوكوز الدم"
       ]
     },
     {
@@ -4147,113 +4147,113 @@ export default {
     {
       en: [
         "24 to 48 hours",
-        "7 days",
-        "1 hour",
-        "2 weeks"
+        "Within 7 days after birth",
+        "Within 1 hour after birth",
+        "Within 2 weeks after birth"
       ],
       ar: [
         "24 إلى 48 ساعة",
-        "7 أيام",
-        "ساعة واحدة",
-        "أسبوعان"
+        "خلال 7 أيام بعد الولادة",
+        "خلال ساعة واحدة بعد الولادة",
+        "خلال أسبوعين بعد الولادة"
       ]
     },
     {
       en: [
         "Limited glycogen stores and high metabolic rate",
-        "High insulin resistance",
-        "Large liver",
-        "Low metabolism"
+        "High insulin resistance in the newborn baby tissues",
+        "Large liver with abundant glycogen stores available",
+        "Low metabolic rate and very low energy needs"
       ],
       ar: [
         "مخازن جليكوجين محدودة ومعدل أُيضي مرتفع",
-        "مقاومة عالية للإنسولين",
-        "كبد كبير",
-        "أُيض منخفض"
+        "مقاومة عالية للإنسولين في أنسجة المولود الجديد",
+        "كبد كبير مع مخازن جليكوجين وفيرة متاحة",
+        "أُيض منخفض واحتياجات طاقة منخفضة جداً"
       ]
     },
     {
       en: [
         "Immature liver conjugation",
-        "Liver failure",
-        "Biliary atresia",
-        "Sepsis always"
+        "Complete liver failure in newborn",
+        "Biliary atresia of the bile ducts",
+        "Sepsis always, in every newborn baby"
       ],
       ar: [
         "عدم نضج عملية الاقتران في الكبد",
-        "فشل كبدي",
-        "رتق القنوات الصفراوية",
-        "تعفن الدم دائماً"
+        "فشل كبدي كامل عند المولود الجديد",
+        "رتق القنوات الصفراوية في الكبد",
+        "تعفن الدم دائماً في كل مولود جديد"
       ]
     },
     {
       en: [
         "Grunting and chest recession",
-        "Pink skin",
-        "Quiet sleep",
-        "Feeding well"
+        "Pink skin colour with good perfusion",
+        "Quiet sleep with regular breathing",
+        "Feeding well at the breast each time"
       ],
       ar: [
         "الأنين وانكماش عضلات الصدر",
-        "جلد وردي",
-        "نوم هادئ",
-        "رضاعة جيدة"
+        "جلد وردي اللون مع تروية جيدة",
+        "نوم هادئ مع تنفس منتظم طبيعي",
+        "رضاعة جيدة من الثدي في كل مرة"
       ]
     },
     {
       en: [
         "Rising oxygen and falling prostaglandins",
-        "Falling oxygen",
-        "Hypothermia",
-        "Feeding"
+        "Falling oxygen levels after the birth of the baby",
+        "Hypothermia with low body temperature in newborn",
+        "Feeding at the breast in the first hours of life"
       ],
       ar: [
         "ارتفاع الأكسجين وانخفاض البروستاجلاندين",
-        "انخفاض الأكسجين",
-        "انخفاض حرارة الجسم",
-        "الرضاعة"
+        "انخفاض مستويات الأكسجين بعد ولادة الطفل مباشرة",
+        "انخفاض حرارة جسم المولود الجديد عن المعدل الطبيعي",
+        "الرضاعة من الثدي في الساعات الأولى من الحياة"
       ]
     },
     {
       en: [
         "Start newborn resuscitation support and call for help",
-        "Wrap and observe",
-        "Give vitamin K first",
-        "Weigh"
+        "Wrap the baby warmly and observe only without any support",
+        "Give vitamin K injection before anything else at all",
+        "Weigh the baby on scales before starting any support"
       ],
       ar: [
         "بدء دعم إنعاش حديثي الولادة وطلب المساعدة",
-        "التدفئة والمراقبة",
-        "إعطاء فيتامين K أولاً",
-        "الوزن"
+        "التدفئة والمراقبة فقط دون أي دعم للتنفس أو مساعدة",
+        "إعطاء حقنة فيتامين K أولاً قبل أي شيء آخر إطلاقاً",
+        "الوزن على الميزان قبل بدء أي دعم للتنفس"
       ]
     },
     {
       en: [
         "Report for assessment of obstruction",
-        "Reassure",
-        "Give water",
-        "Ignore"
+        "Reassure parents and wait another few days",
+        "Give water to drink between breastfeeds",
+        "Ignore it and record nothing in notes"
       ],
       ar: [
         "الإبلاغ لتقييم وجود انسداد",
-        "الطمأنة",
-        "إعطاء الماء",
-        "التجاهل"
+        "الطمأنة والانتظار بضعة أيام أخرى",
+        "إعطاء الماء للشرب بين الرضعات",
+        "التجاهل وعدم تسجيل أي شيء بالملاحظات"
       ]
     },
     {
       en: [
         "Dry and skin to skin with a warm cover",
-        "Bath immediately",
-        "Cold room",
-        "Open cot"
+        "Bath the baby immediately in warm water after birth",
+        "Cold room with draughts from open windows nearby",
+        "Open cot away from the mother in the nursery room"
       ],
       ar: [
         "التجفيف والتلامس الجلد للجلد مع غطاء دافئ",
-        "الاستحمام فوراً",
-        "غرفة باردة",
-        "سرير مكشوف"
+        "الاستحمام فوراً في ماء دافئ بعد الولادة مباشرة",
+        "غرفة باردة مع تيارات هواء من النوافذ المفتوحة",
+        "سرير مكشوف بعيداً عن الأم في غرفة الحضانة"
       ]
     }
   ],
@@ -4317,15 +4317,15 @@ export default {
     {
       en: [
         "Severe depression needing resuscitation",
-        "Normal",
-        "Mild depression",
-        "Excellent"
+        "Completely normal newborn transition at birth",
+        "Mild depression needing only observation",
+        "Excellent condition with vigorous crying"
       ],
       ar: [
         "اكتئاب حاد يستوجب الإنعاش",
-        "طبيعي",
-        "اكتئاب خفيف",
-        "ممتاز"
+        "طبيعي تماماً في انتقال المولود عند الولادة",
+        "اكتئاب خفيف يحتاج للمراقبة فقط",
+        "ممتاز مع بكاء قوي ونشاط واضح"
       ]
     },
     {
@@ -4373,43 +4373,43 @@ export default {
     {
       en: [
         "It shows response to resuscitation",
-        "It predicts IQ",
-        "It diagnoses sepsis",
-        "It measures weight"
+        "It predicts the child's future IQ level",
+        "It diagnoses sepsis infection in newborn",
+        "It measures the baby's birth weight"
       ],
       ar: [
         "إنه يظهر الاستجابة للإنعاش",
-        "إنه يتنبأ بمستوى الذكاء",
-        "إنه يشخص تعفن الدم",
-        "إنه يقيس الوزن"
+        "إنه يتنبأ بمستوى ذكاء الطفل مستقبلاً",
+        "إنه يشخص تعفن الدم عند المولود",
+        "إنه يقيس وزن الطفل عند الولادة"
       ]
     },
     {
       en: [
         "Dry, stimulate, support breathing and rescore",
-        "Wait until 5 minutes",
-        "Weigh first",
-        "Give a bath"
+        "Wait until 5 minutes without giving any breathing support",
+        "Weigh the baby first on the scales before any support",
+        "Give the baby a warm bath immediately after the birth"
       ],
       ar: [
         "التجفيف، التحفيز، دعم التنفس، وإعادة التقييم",
-        "الانتظار حتى 5 دقائق",
-        "قياس الوزن أولاً",
-        "إعطاء حمام"
+        "الانتظار حتى 5 دقائق دون إعطاء أي دعم للتنفس إطلاقاً",
+        "قياس وزن الطفل أولاً على الميزان قبل أي دعم للتنفس",
+        "إعطاء حمام دافئ للطفل فوراً بعد حدوث الولادة مباشرة"
       ]
     },
     {
       en: [
         "Explain 8 is reassuring and acrocyanosis is common",
-        "Say it is dangerous",
-        "Avoid explaining",
-        "Promise perfection"
+        "Tell them the score is dangerous and very alarming indeed",
+        "Avoid explaining the score to the worried parents at all",
+        "Promise absolute perfection in every single score obtained"
       ],
       ar: [
         "شرح أن النتيجة 8 مطمئنة وأن ازرقاق الأطراف أمر شائع",
-        "القول إنه خطير",
-        "تجنب الشرح",
-        "الوعد بكمال مطلق"
+        "القول إنه خطير ومقلق جداً لهم ويستدعي القلق الشديد",
+        "تجنب الشرح للوالدين القلقين حول النتيجة إطلاقاً تماماً",
+        "الوعد بكمال مطلق في كل نتيجة يتم الحصول عليها دائماً"
       ]
     },
     {
@@ -4431,15 +4431,15 @@ export default {
     {
       en: [
         "2.5 to 4 kg",
-        "1 kg",
-        "6 kg",
-        "500 g"
+        "About 1 kg at birth",
+        "About 6 kg at birth",
+        "About 500 g at birth"
       ],
       ar: [
         "2.5 إلى 4 كغم",
-        "1 كغم",
-        "6 كغم",
-        "500 غرام"
+        "حوالي 1 كغم عند الولادة",
+        "حوالي 6 كغم عند الولادة",
+        "حوالي 500 غرام عند الولادة"
       ]
     },
     {
@@ -4487,113 +4487,113 @@ export default {
     {
       en: [
         "Bleeding under the periosteum limited by sutures",
-        "General swelling across sutures",
-        "A skin rash",
-        "A fracture"
+        "General scalp swelling spreading across the suture lines",
+        "A skin rash covering the scalp and face of baby",
+        "A fracture of the skull bone beneath the swelling"
       ],
       ar: [
         "نزيف تحت السمحاق محصور بالدروز",
-        "تورم عام عبر الدروز",
-        "طفح جلدي",
-        "كسر"
+        "تورم عام عبر دروز فروة الرأس",
+        "طفح جلدي يغطي فروة رأس الطفل ووجهه",
+        "كسر في عظم الجمجمة أسفل منطقة التورم"
       ]
     },
     {
       en: [
         "Coarctation of the aorta",
-        "Normal finding",
-        "Sepsis",
-        "Jaundice"
+        "Normal finding in a healthy newborn baby",
+        "Severe sepsis infection in the newborn",
+        "Physiological jaundice of the newborn"
       ],
       ar: [
         "تضيق الأبهر",
-        "نتيجة طبيعية",
-        "إنتان",
-        "يرقان"
+        "نتيجة طبيعية عند مولود جديد سليم",
+        "إنتان شديد عند المولود الجديد",
+        "يرقان فسيولوجي عند المولود الجديد"
       ]
     },
     {
       en: [
         "Intestinal obstruction",
-        "Overfeeding",
-        "Reflux",
-        "Normal"
+        "Overfeeding with too much milk at feeds",
+        "Gastro-oesophageal reflux after feeding",
+        "Normal finding in a healthy newborn"
       ],
       ar: [
         "انسداد الأمعاء",
-        "فرط التغذية",
-        "ارتجاع",
-        "طبيعي"
+        "فرط التغذية بكمية حليب كبيرة",
+        "ارتجاع معدي مريئي بعد الرضاعة",
+        "طبيعي عند مولود جديد سليم تماماً"
       ]
     },
     {
       en: [
         "Developmental dysplasia",
-        "Fracture only",
-        "Infection",
-        "Jaundice"
+        "Fracture of the femur only, nothing else",
+        "Hip joint infection with fever present",
+        "Jaundice affecting the skin and eyes"
       ],
       ar: [
         "خلل التنسج الوركي التنموي",
-        "كسر فقط",
-        "عدوى",
-        "يرقان"
+        "كسر فقط في عظم الفخذ دون غيره",
+        "عدوى في مفصل الورك مع حمى",
+        "يرقان يؤثر على الجلد والعينين"
       ]
     },
     {
       en: [
         "Dimple with hair tuft on the spine",
-        "Milia on the nose",
-        "Mild acrocyanosis",
-        "Erythema toxicum"
+        "Milia spots on the nose and cheeks of baby",
+        "Mild acrocyanosis of hands and feet only",
+        "Erythema toxicum rash over the trunk skin"
       ],
       ar: [
         "نقرة مع خصلة شعر على العمود الفقري",
-        "دخينات على الأنف",
-        "ازرقاق أطراف خفيف",
-        "حمامى سُميّة"
+        "دخينات على أنف الطفل وخديه الصغيرين",
+        "ازرقاق أطراف خفيف في اليدين والقدمين",
+        "حمامى سُميّة طفح على جلد الجذع"
       ]
     },
     {
       en: [
         "Report urgently for bilirubin and sepsis assessment",
-        "Reassure",
-        "Advise sunlight only",
-        "Ignore"
+        "Reassure the parents and wait until tomorrow morning",
+        "Advise sunlight exposure only, with no blood tests",
+        "Ignore the jaundice and poor feeding completely"
       ],
       ar: [
         "إبلاغ عاجل لتقييم البيليروبين والإنتان",
-        "طمأنة",
-        "نصح بأشعة الشمس فقط",
-        "تجاهل"
+        "طمأنة الوالدين والانتظار حتى صباح الغد دون فحوصات",
+        "نصح بأشعة الشمس فقط دون أي فحوصات دم",
+        "تجاهل اليرقان وسوء الرضاعة بشكل كامل"
       ]
     },
     {
       en: [
         "Escalate for cardiac assessment",
-        "Ignore",
-        "Give a bath",
-        "Feed more"
+        "Ignore the murmur and fast breathing completely",
+        "Give the baby a warm bath straight away now",
+        "Feed the baby more milk at every feed time"
       ],
       ar: [
         "التصعيد لتقييم القلب",
-        "تجاهل",
-        "إعطاء حمام",
-        "إطعام أكثر"
+        "تجاهل النفخة وسرعة التنفس بشكل كامل",
+        "إعطاء حمام دافئ للطفل فوراً الآن",
+        "إطعام الطفل حليباً أكثر في كل رضعة"
       ]
     },
     {
       en: [
         "Warm environment, gentle handling and clustering care",
-        "Frequent handling",
-        "Cold room",
-        "Loud noise"
+        "Frequent handling by many different staff members throughout",
+        "Cold room temperature during the whole examination",
+        "Loud noise from alarms and people talking nearby"
       ],
       ar: [
         "بيئة دافئة، تعامل لطيف، وجمع إجراءات الرعاية",
-        "تعامل متكرر",
-        "غرفة باردة",
-        "ضوضاء عالية"
+        "تعامل متكرر من العديد من أعضاء الطاقم المختلفين",
+        "غرفة باردة الحرارة طوال فترة الفحص الكاملة",
+        "ضوضاء عالية من الإنذارات وأحاديث الناس القريبة"
       ]
     }
   ],
@@ -4629,29 +4629,29 @@ export default {
     {
       en: [
         "Non-shivering thermogenesis",
-        "Shivering",
-        "Sweating",
-        "Insulation only"
+        "Shivering of skeletal muscles in the cold",
+        "Sweating from the skin glands when hot",
+        "Insulation only, like a layer of clothing"
       ],
       ar: [
         "توليد الحرارة بدون ارتجاف",
-        "الارتجاف",
-        "التعرق",
-        "العزل فقط"
+        "الارتجاف في العضلات الهيكلية عند البرد",
+        "التعرق من غدد الجلد عند الحرارة",
+        "العزل فقط مثل طبقة من الملابس"
       ]
     },
     {
       en: [
         "25 to 28 degrees Celsius",
-        "15 degrees",
-        "35 degrees",
-        "10 degrees"
+        "About 15 degrees Celsius in the room",
+        "About 35 degrees Celsius in the room",
+        "About 10 degrees Celsius in the room"
       ],
       ar: [
         "25 إلى 28 درجة مئوية",
-        "15 درجة",
-        "35 درجة",
-        "10 درجات"
+        "حوالي 15 درجة مئوية في الغرفة",
+        "حوالي 35 درجة مئوية في الغرفة",
+        "حوالي 10 درجات مئوية في الغرفة"
       ]
     },
     {
@@ -4671,99 +4671,99 @@ export default {
     {
       en: [
         "Preterm low birth weight baby",
-        "Term healthy baby",
-        "Large baby",
-        "Older child"
+        "Term healthy baby of normal birth weight",
+        "Large baby born at full term gestation",
+        "Older child beyond the newborn period"
       ],
       ar: [
         "الوليد الخديج منخفض الوزن عند الولادة",
-        "الوليد السليم بتمام الحمل",
-        "الوليد كبير الحجم",
-        "الطفل الأكبر سنّاً"
+        "الوليد السليم بتمام الحمل ووزن طبيعي",
+        "الوليد كبير الحجم المولود بتمام الحمل",
+        "الطفل الأكبر سنّاً بعد فترة حديثي الولادة"
       ]
     },
     {
       en: [
         "Avoiding draughts",
-        "Warming the scale",
-        "Drying the skin",
-        "Covering the head"
+        "Warming the weighing scale before use",
+        "Drying the baby skin thoroughly first",
+        "Covering the baby head with a hat"
       ],
       ar: [
         "تجنب التيارات الهوائية",
-        "تدفئة الميزان",
-        "تجفيف الجلد",
-        "تغطية الرأس"
+        "تدفئة الميزان قبل استخدامه للوزن",
+        "تجفيف جلد الوليد جيداً أولاً",
+        "تغطية رأس الوليد بقبعة دافئة"
       ]
     },
     {
       en: [
         "Keeping the cot away from cold walls",
-        "Drying the baby",
-        "Warming the stethoscope",
-        "Bathing quickly"
+        "Drying the baby skin thoroughly after birth",
+        "Warming the stethoscope before examination",
+        "Bathing the baby quickly in warm water"
       ],
       ar: [
         "إبقاء السرير بعيداً عن الجدران الباردة",
-        "تجفيف الوليد",
-        "تدفئة السماعة الطبية",
-        "الاستحمام بسرعة"
+        "تجفيف جلد الوليد جيداً بعد الولادة مباشرة تماماً",
+        "تدفئة السماعة الطبية قبل إجراء الفحص",
+        "الاستحمام بسرعة في ماء دافئ للوليد"
       ]
     },
     {
       en: [
         "Lethargy and poor feeding",
-        "Sweating",
-        "Fever",
-        "Hypertension"
+        "Sweating heavily with warm flushed skin",
+        "High fever with a raised temperature",
+        "Hypertension with raised blood pressure"
       ],
       ar: [
         "الخمول وسوء الرضاعة",
-        "التعرق",
-        "الحمى",
-        "ارتفاع ضغط الدم"
+        "التعرق الغزير مع جلد دافئ محمر",
+        "الحمى المرتفعة مع ارتفاع الحرارة",
+        "ارتفاع ضغط الدم الشرياني باستمرار"
       ]
     },
     {
       en: [
         "Rewarm gradually, check glucose and escalate",
-        "Bath in warm water",
-        "Overheat quickly",
-        "Ignore"
+        "Bath the baby in warm water straight away now",
+        "Overheat the baby quickly with high incubator heat",
+        "Ignore the low temperature and do nothing at all"
       ],
       ar: [
         "إعادة التدفئة تدريجياً، فحص السكر والتصعيد",
-        "الاستحمام بماء دافئ",
-        "الفرط السريع في التدفئة",
-        "تجاهل"
+        "الاستحمام بماء دافئ فوراً الآن للوليد الخديج",
+        "الفرط السريع في التدفئة بحرارة حضانة عالية",
+        "تجاهل انخفاض الحرارة وعدم فعل أي شيء إطلاقاً"
       ]
     },
     {
       en: [
         "It reduces heat loss and stress",
-        "It prevents infection only",
-        "It improves feeding",
-        "It is required by law"
+        "It prevents skin infection only, nothing else",
+        "It improves breastfeeding in the first days",
+        "It is required by law in every hospital"
       ],
       ar: [
         "يقلل فقد الحرارة والإجهاد",
-        "يمنع العدوى فقط",
-        "يحسن الرضاعة",
-        "مطلوب قانوناً"
+        "يمنع عدوى الجلد فقط دون أي شيء آخر",
+        "يحسن الرضاعة الطبيعية في الأيام الأولى",
+        "مطلوب قانوناً في كل مستشفى للولادة"
       ]
     },
     {
       en: [
         "Clustering care and using a warm surface",
-        "Frequent handling",
-        "Open doors",
-        "Cold hands"
+        "Frequent handling by different staff members",
+        "Open doors letting cold draughts into room",
+        "Cold hands during every examination procedure"
       ],
       ar: [
         "جمع إجراءات الرعاية واستخدام سطح دافئ",
-        "التعامل المتكرر",
-        "الأبواب المفتوحة",
-        "الأيدي الباردة"
+        "التعامل المتكرر من أعضاء طاقم مختلفين",
+        "الأبواب المفتوحة التي تدخل تيارات باردة",
+        "الأيدي الباردة أثناء كل إجراء فحص"
       ]
     }
   ],
@@ -4799,29 +4799,29 @@ export default {
     {
       en: [
         "Converting bilirubin to water-soluble forms",
-        "Cooling the baby",
-        "Increasing red cells",
-        "Blocking feeding"
+        "Cooling the baby skin down with light exposure",
+        "Increasing red blood cell production in marrow",
+        "Blocking feeding so bilirubin falls faster"
       ],
       ar: [
         "تحويل البيليروبين إلى أشكال قابلة للذوبان في الماء",
-        "تبريد الرضيع",
-        "زيادة خلايا الدم الحمراء",
-        "منع الرضاعة"
+        "تبريد جلد الرضيع بالتعرض للضوء العلاجي",
+        "زيادة خلايا الدم الحمراء المنتجة في نخاع العظم لدى الرضيع",
+        "منع الرضاعة حتى ينخفض البيليروبين أسرع"
       ]
     },
     {
       en: [
         "Pale stools and dark urine",
-        "Acrocyanosis",
-        "Milia",
-        "Hiccups"
+        "Acrocyanosis of hands and feet",
+        "Milia spots on the nose and cheeks",
+        "Hiccups after feeding at the breast"
       ],
       ar: [
         "براز شاحب وبول داكن",
-        "ازرقاق الأطراف",
-        "الدخنيات",
-        "الفواق"
+        "ازرقاق الأطراف في اليدين والقدمين",
+        "الدخنيات على الأنف والخدين الصغيرين",
+        "الفواق بعد الرضاعة من الثدي"
       ]
     },
     {
@@ -4841,15 +4841,15 @@ export default {
     {
       en: [
         "High-pitched cry and hypotonia",
-        "Normal cry",
-        "Good feeding",
-        "Pink skin"
+        "Normal cry with good muscle tone",
+        "Good feeding at the breast each time",
+        "Pink skin colour with warm extremities"
       ],
       ar: [
         "صراخ حاد النبرة ونقص التوتر العضلي",
-        "صراخ طبيعي",
-        "رضاعة جيدة",
-        "جلد وردي"
+        "صراخ طبيعي مع توتر عضلي جيد ونشاط واضح",
+        "رضاعة جيدة من الثدي في كل مرة",
+        "جلد وردي اللون مع أطراف دافئة"
       ]
     },
     {
@@ -4869,15 +4869,15 @@ export default {
     {
       en: [
         "Temperature, weight and hydration",
-        "Hair growth",
-        "Vision only",
-        "Blood pressure only"
+        "Hair growth on the scalp of the baby",
+        "Vision and eyesight only, nothing else",
+        "Blood pressure only, measured once daily"
       ],
       ar: [
         "درجة الحرارة، والوزن، والتروية",
-        "نمو الشعر",
-        "الرؤية فقط",
-        "ضغط الدم فقط"
+        "نمو شعر فروة رأس الطفل الصغير وطوله",
+        "الرؤية فقط دون أي شيء آخر",
+        "ضغط الدم فقط المقاس مرة يومياً"
       ]
     },
     {
@@ -4897,43 +4897,43 @@ export default {
     {
       en: [
         "Start phototherapy as prescribed, support feeding and escalate",
-        "Reassure only",
-        "Stop feeding",
-        "Discharge"
+        "Reassure the parents only and wait until tomorrow without treatment",
+        "Stop feeding the baby completely until the jaundice settles down",
+        "Discharge the baby home from hospital without any follow-up plan"
       ],
       ar: [
         "بدء العلاج الضوئي حسب الوصفة الطبية، ودعم الرضاعة، وتصعيد الإجراءات",
-        "الطمأنة فقط",
-        "إيقاف الرضاعة",
-        "الخروج من المستشفى"
+        "الطمأنة فقط والانتظار حتى الغد دون أي علاج ضوئي أو متابعة للبيليروبين",
+        "إيقاف الرضاعة تماماً حتى يهدأ اليرقان ويختفي من تلقاء نفسه",
+        "الخروج من المستشفى إلى المنزل دون أي خطة متابعة أو مراجعة"
       ]
     },
     {
       en: [
         "Explain short breaks are allowed with monitoring and continue treatment",
-        "Stop completely",
-        "Refuse all contact",
-        "Ignore the question"
+        "Stop the phototherapy completely for the rest of the day and night today",
+        "Refuse all contact between parents and baby during treatment",
+        "Ignore the question and walk away without answering parents"
       ],
       ar: [
         "شرح أن فترات الاستراحة القصيرة مسموحة مع المراقبة ومواصلة العلاج",
-        "التوقف تماماً",
-        "رفض كل تواصل",
-        "تجاهل السؤال"
+        "التوقف تماماً عن العلاج الضوئي لبقية اليوم والليلة الحالية بأكملها",
+        "رفض كل تواصل بين الوالدين والطفل أثناء فترة العلاج",
+        "تجاهل السؤال والمغادرة دون إجابة الوالدين عن استفسارهم"
       ]
     },
     {
       en: [
         "I will feed frequently and attend follow-up",
-        "I will stop feeding",
-        "I will avoid sunlight checks",
-        "I will ignore pale stools"
+        "I will stop feeding my baby until jaundice clears",
+        "I will avoid all sunlight checks on my baby skin",
+        "I will ignore pale stools if they appear later"
       ],
       ar: [
         "سأرضع بشكل متكرر وأحضر المواعيد المتابعة",
-        "سأوقف الرضاعة",
-        "سأتجنب فحص ضوء الشمس",
-        "سأتجاهل البراز الشاحب"
+        "سأوقف الرضاعة لطفلي حتى يختفي اليرقان تماماً",
+        "سأتجنب فحص ضوء الشمس على جلد طفلي الصغير",
+        "سأتجاهل البراز الشاحب إذا ظهر في وقت لاحق"
       ]
     }
   ],
@@ -4941,15 +4941,15 @@ export default {
     {
       en: [
         "Dry, warm and stimulate",
-        "Give adrenaline",
-        "Intubate",
-        "Chest compressions"
+        "Give adrenaline injection immediately at birth",
+        "Intubate the trachea before drying the baby",
+        "Chest compressions before assessing breathing"
       ],
       ar: [
         "التجفيف، والتدفئة، والتحفيز",
-        "إعطاء الأدرينالين",
-        "تنبيب الرغامى",
-        "ضغط الصدر"
+        "إعطاء الأدرينالين بالحقن فوراً عند الولادة",
+        "تنبيب الرغامى قبل تجفيف جسم الطفل",
+        "ضغط الصدر قبل تقييم تنفس الطفل"
       ]
     },
     {
@@ -5025,71 +5025,71 @@ export default {
     {
       en: [
         "Warm resuscitaire, bag-mask and suction",
-        "Only a stethoscope",
-        "Only a scale",
-        "Only a bottle"
+        "Only a stethoscope for listening to the heart",
+        "Only a weighing scale for the newborn baby",
+        "Only a feeding bottle with formula milk inside"
       ],
       ar: [
         "سرير إنعاش دافئ، وجهاز القناع والبالون، وشفاط",
-        "سماعة طبية فقط",
-        "ميزان فقط",
-        "زجاجة رضاعة فقط"
+        "سماعة طبية فقط للاستماع إلى نبض قلب الطفل الصغير",
+        "ميزان فقط لوزن المولود الجديد الصغير",
+        "زجاجة رضاعة فقط بها حليب صناعي بداخلها"
       ]
     },
     {
       en: [
         "To record times of each intervention",
-        "To measure weight",
-        "To time feeding",
-        "To measure crying"
+        "To measure the baby birth weight accurately",
+        "To time the first breastfeed after birth",
+        "To measure how long the baby cries loudly"
       ],
       ar: [
         "لتسجيل أوقات كل تدخل",
-        "لقياس الوزن",
-        "لتوقيت الرضاعة",
-        "لقياس البكاء"
+        "لقياس الوزن عند الولادة بدقة عالية",
+        "لتوقيت الرضاعة الأولى بعد حدوث الولادة",
+        "لقياس مدة بكاء الطفل بصوت عالٍ"
       ]
     },
     {
       en: [
         "Breathing, heart rate and tone",
-        "Weight",
-        "Length",
-        "Head circumference"
+        "Body weight measured on the weighing scales",
+        "Body length measured from head to heel",
+        "Head circumference measured with a tape"
       ],
       ar: [
         "التنفس، ومعدل ضربات القلب، والتوتر العضلي",
-        "الوزن",
-        "الطول",
-        "محيط الرأس"
+        "الوزن المقاس على ميزان وزن الأطفال حديثي الولادة",
+        "الطول المقاس من الرأس حتى الكعب",
+        "محيط الرأس المقاس بشريط قياس مرن"
       ]
     },
     {
       en: [
         "Start positive pressure ventilation with a good seal",
-        "Start compressions",
-        "Give glucose",
-        "Weigh the baby"
+        "Start chest compressions before any ventilation breaths",
+        "Give glucose solution to the newborn baby immediately",
+        "Weigh the baby on scales before starting support"
       ],
       ar: [
         "بدء التهوية بالضغط الإيجابي مع إحكام الإغلاق",
-        "بدء الضغطات الصدرية",
-        "إعطاء الجلوكوز",
-        "وزن الرضيع"
+        "بدء الضغطات الصدرية قبل أي أنفاس تهوية للطفل الصغير",
+        "إعطاء الجلوكوز للمولود الجديد فوراً بالفم",
+        "وزن الرضيع على الميزان قبل بدء الدعم"
       ]
     },
     {
       en: [
         "Ensure effective ventilation and start compressions",
-        "Continue only ventilation",
-        "Stop resuscitation",
-        "Give a bath"
+        "Continue only ventilation without any chest compressions",
+        "Stop resuscitation completely and give up efforts",
+        "Give the baby a warm bath to stimulate breathing"
       ],
       ar: [
         "التأكد من فعالية التهوية وبدء ضغطات الصدر",
-        "مواصلة التهوية فقط",
-        "إيقاف الإنعاش",
-        "إعطاء حمام"
+        "مواصلة التهوية فقط دون أي ضغطات صدرية للطفل",
+        "إيقاف الإنعاش تماماً والتخلي عن الجهود",
+        "إعطاء حمام دافئ للطفل لتحفيز التنفس"
       ]
     },
     {
@@ -5167,113 +5167,113 @@ export default {
     {
       en: [
         "Suck-swallow coordination develops",
-        "The baby weighs 5 kg",
-        "Discharge always",
-        "One month"
+        "The baby weighs 5 kg on the scales",
+        "Discharge home always, whatever the feeding",
+        "One month of age has been reached"
       ],
       ar: [
         "تطور تناسق المص والبلع",
-        "وزن الطفل 5 كغم",
-        "الخروج دائماً",
-        "شهر واحد"
+        "وزن الطفل 5 كغم على الميزان",
+        "الخروج دائماً مهما كانت حالة الرضاعة",
+        "شهر واحد من العمر قد اكتمل"
       ]
     },
     {
       en: [
         "Gentle handling and clustered care",
-        "Frequent loud handling",
-        "Rapid position changes",
-        "Cold environment"
+        "Frequent loud handling by many staff members",
+        "Rapid position changes during nursing care",
+        "Cold environment around the incubator cot"
       ],
       ar: [
         "التعامل اللطيف والرعاية المجمعة",
-        "التعامل الصاخب المتكرر",
-        "تغييرات الوضعيات السريعة",
-        "البيئة الباردة"
+        "التعامل الصاخب المتكرر من طاقم كثير",
+        "تغييرات الوضعيات السريعة أثناء الرعاية",
+        "البيئة الباردة حول سرير الحضانة"
       ]
     },
     {
       en: [
         "Insensible water loss",
-        "Feeding",
-        "Sleep",
-        "Growth"
+        "Feeding tolerance of milk feeds given",
+        "Sleep duration during day and night",
+        "Growth rate of weight and length"
       ],
       ar: [
         "فقدان السوائل غير المحسوس",
-        "التغذية",
-        "النوم",
-        "النمو"
+        "التغذية وتحمل رضعات الحليب المعطاة",
+        "النوم ومدته أثناء النهار والليل",
+        "النمو ومعدل زيادة الوزن والطول"
       ]
     },
     {
       en: [
         "Desaturation and grimacing",
-        "Pink colour",
-        "Quiet sleep",
-        "Good weight gain"
+        "Pink colour of skin with good perfusion",
+        "Quiet sleep with regular calm breathing",
+        "Good weight gain over recent days"
       ],
       ar: [
         "انخفاض التشبع والتقطيب",
-        "اللون الوردي",
-        "النوم الهادئ",
-        "زيادة الوزن الجيدة"
+        "اللون الوردي للجلد مع تروية جيدة",
+        "النوم الهادئ مع تنفس هادئ منتظم",
+        "زيادة الوزن الجيدة خلال الأيام الأخيرة"
       ]
     },
     {
       en: [
         "Retinopathy of prematurity",
-        "Jaundice",
-        "Hypothermia",
-        "Infection"
+        "Physiological jaundice of the newborn baby",
+        "Hypothermia with low body temperature",
+        "Hospital infection acquired during admission"
       ],
       ar: [
         "اعتلال شبكية الخدج",
-        "اليرقان",
-        "انخفاض حرارة الجسم",
-        "العدوى"
+        "اليرقان الفسيولوجي عند المولود الجديد",
+        "انخفاض حرارة جسم الوليد الخديج",
+        "العدوى المكتسبة أثناء الإقامة بالمستشفى"
       ]
     },
     {
       en: [
         "Stop, give comfort and allow recovery before continuing",
-        "Continue quickly",
-        "Increase handling",
-        "Ignore"
+        "Continue the handling quickly to finish the procedure sooner",
+        "Increase handling and stimulation to wake the baby up fully",
+        "Ignore the desaturation and carry on regardless of readings"
       ],
       ar: [
         "التوقف، وتوفير الراحة، والسماح بالتعافي قبل المتابعة",
-        "المتابعة بسرعة",
-        "زيادة التعامل",
-        "التجاهل"
+        "المتابعة بسرعة لإنهاء الإجراء في وقت أقرب دون أي توقف",
+        "زيادة التعامل والتحفيز لإيقاظ الطفل بشكل كامل الآن",
+        "تجاهل انخفاض التشبع والمتابعة بغض النظر عن القراءات"
       ]
     },
     {
       en: [
         "Support gradual involvement and kangaroo care",
-        "Discourage contact",
-        "Limit visits",
-        "Say touch is harmful"
+        "Discourage any contact with her fragile baby at all",
+        "Limit her visits to very short times each day",
+        "Tell her that touching her baby is harmful to him"
       ],
       ar: [
         "دعم المشاركة التدريجية ورعاية الكنغر",
-        "تثبيط التلامس",
-        "تقييد الزيارات",
-        "القول بأن اللمس ضار"
+        "تثبيط التلامس مع طفلها الهش على الإطلاق تماماً",
+        "تقييد الزيارات لأوقات قصيرة جداً كل يوم",
+        "القول بأن اللمس ضار لطفلها الصغير الهش"
       ]
     },
     {
       en: [
         "New apnoea with bradycardia",
-        "Mild weight loss",
-        "Loose stool once",
-        "Hiccups"
+        "Mild weight loss in the first days of life",
+        "Loose stool passed once during the day today",
+        "Hiccups after feeding at the breast each time"
       ],
       ar: [
         "انقطاع تنفس جديد مع بطء القلب",
-        "فقدان وزن خفيف",
-        "براز رخو لمرة واحدة",
-        "الفواق"
+        "فقدان وزن خفيف في الأيام الأولى من الحياة",
+        "براز رخو لمرة واحدة خلال اليوم الحالي",
+        "الفواق بعد الرضاعة من الثدي في كل مرة"
       ]
     }
   ],
@@ -5337,113 +5337,113 @@ export default {
     {
       en: [
         "2 to 4 hours after birth and before feeds",
-        "At 24 hours only",
-        "After one week",
-        "Only if symptomatic"
+        "At 24 hours only, once in the first day",
+        "After one week of age, at the clinic visit",
+        "Only if symptomatic with obvious signs present"
       ],
       ar: [
         "من ساعتين إلى 4 ساعات بعد الولادة وقبل الرضعات",
-        "في غضون 24 ساعة فقط",
-        "بعد أسبوع واحد",
-        "فقط في حال ظهور أعراض"
+        "في غضون 24 ساعة فقط مرة واحدة في اليوم الأول بعد الولادة",
+        "بعد أسبوع واحد من العمر عند زيارة العيادة",
+        "فقط في حال ظهور أعراض واضحة على الطفل"
       ]
     },
     {
       en: [
         "Intravenous glucose",
-        "Oral water",
-        "No treatment",
-        "Discharge"
+        "Oral water given by mouth between feeds",
+        "No treatment needed at all for baby",
+        "Discharge home from hospital today"
       ],
       ar: [
         "جلوكوز في الوريد",
-        "ماء عن طريق الفم",
-        "بدون علاج",
-        "الخروج"
+        "ماء عن طريق الفم بين الرضعات",
+        "بدون علاج على الإطلاق للطفل",
+        "الخروج من المستشفى إلى المنزل"
       ]
     },
     {
       en: [
         "It gives brief rise without sustained nutrition",
-        "It causes fever",
-        "It causes rash",
-        "It lowers glucose"
+        "It causes a high fever in the newborn baby after feeding",
+        "It causes a skin rash over the baby body and face",
+        "It lowers blood glucose further below the safe level"
       ],
       ar: [
         "لأنه يمنح ارتفاعاً لفترة قصيرة دون تغذية مستدامة",
-        "لأنه يسبب الحمى",
-        "لأنه يسبب طفحاً جلدياً",
-        "لأنه يخفض الجلوكوز"
+        "لأنه يسبب الحمى المرتفعة عند المولود الجديد بعد الرضاعة",
+        "لأنه يسبب طفحاً جلدياً على جسم الطفل ووجهه الصغير",
+        "لأنه يخفض الجلوكوز أكثر دون المستوى الآمن للطفل"
       ]
     },
     {
       en: [
         "Early frequent feeding and warmth",
-        "Fasting",
-        "Cold environment",
-        "Delayed feeding"
+        "Fasting the baby between feeds for long periods",
+        "Cold environment around the cot in the nursery",
+        "Delayed feeding until several hours after birth"
       ],
       ar: [
         "التغذية المبكرة المتكررة والدفء",
-        "الصيام",
-        "البيئة الباردة",
-        "تأخير التغذية"
+        "الصيام للطفل بين الرضعات لفترات طويلة",
+        "البيئة الباردة حول السرير في غرفة الحضانة",
+        "تأخير التغذية حتى ساعات عديدة بعد الولادة"
       ]
     },
     {
       en: [
         "Investigation for metabolic or endocrine causes",
-        "No action",
-        "More fasting",
-        "Formula only"
+        "No action or investigation needed at all for baby",
+        "More fasting between feeds to rest the gut fully",
+        "Formula milk only, with no other investigation"
       ],
       ar: [
         "التحري عن أسباب استقلابية أو صماء",
-        "بدون إجراء",
-        "المزيد من الصيام",
-        "الحليب الاصطناعي فقط"
+        "بدون إجراء أو تحرٍّ على الإطلاق للطفل",
+        "المزيد من الصيام بين الرضعات لإراحة الأمعاء",
+        "الحليب الاصطناعي فقط دون أي تحرٍّ آخر"
       ]
     },
     {
       en: [
         "Give IV glucose as prescribed and escalate urgently",
-        "Feed orally",
-        "Observe",
-        "Give water"
+        "Feed the baby orally at the breast during the seizure episode",
+        "Observe the seizure without giving any treatment",
+        "Give water to drink by mouth during the seizure"
       ],
       ar: [
         "إعطاء الجلوكوز الوريدي حسب الوصفة والتصعيد بشكل عاجل",
-        "الإطعام عن طريق الفم",
-        "الملاحظة",
-        "إعطاء الماء"
+        "الإطعام عن طريق الفم من الثدي أثناء حدوث نوبة التشنج للطفل",
+        "الملاحظة للنوبة دون إعطاء أي علاج للطفل",
+        "إعطاء الماء للشرب بالفم أثناء حدوث النوبة"
       ]
     },
     {
       en: [
         "Many babies have no symptoms, so screening detects low glucose early",
-        "Testing is unnecessary",
-        "It is for research",
-        "It replaces feeding"
+        "Testing is unnecessary and should not really be done on well babies at all",
+        "It is done only for research purposes and not for your baby care",
+        "It replaces feeding your baby, so feeds can safely be skipped now"
       ],
       ar: [
         "العديد من الأطفال ليس لديهم أعراض، لذا يكشف الفحص عن انخفاض الجلوكوز مبكراً",
-        "الاختبار غير ضروري",
-        "إنه لأغراض البحث",
-        "إنه يحل محل التغذية"
+        "الاختبار غير ضروري ولا ينبغي إجراؤه حقاً على الأطفال الأصحاء ظاهرياً إطلاقاً",
+        "إنه لأغراض البحث فقط وليس من أجل رعاية طفلك الصحية المباشرة",
+        "إنه يحل محل التغذية لطفلك لذا يمكن تخطي الرضعات بأمان الآن"
       ]
     },
     {
       en: [
         "Glucose value, time, feeding and symptoms",
-        "Only the lowest value",
-        "Only the treatment",
-        "Only the weight"
+        "Only the lowest glucose value recorded in the notes",
+        "Only the treatment that was given to the baby",
+        "Only the baby weight measured on the scales"
       ],
       ar: [
         "قيمة الجلوكوز، الوقت، التغذية والأعراض",
-        "أقل قيمة فقط",
-        "العلاج فقط",
-        "الوزن فقط"
+        "أقل قيمة فقط للجلوكوز المسجلة في الملاحظات",
+        "العلاج فقط الذي أُعطي للطفل الصغير",
+        "الوزن فقط المقاس للطفل على الميزان"
       ]
     }
   ],
@@ -5465,29 +5465,29 @@ export default {
     {
       en: [
         "Group B streptococcus",
-        "Candida",
-        "Varicella",
-        "Mumps"
+        "Candida fungal infection of the newborn",
+        "Varicella chickenpox viral infection",
+        "Mumps viral infection of salivary glands"
       ],
       ar: [
         "العقدية من المجموعة ب",
-        "المبيضات",
-        "الجدري المائي",
-        "النكاف"
+        "المبيضات عدوى فطرية عند المولود",
+        "الجدري المائي عدوى فيروسية معدية",
+        "النكاف عدوى فيروسية في الغدد اللعابية"
       ]
     },
     {
       en: [
         "Temperature instability and poor feeding",
-        "Good feeding",
-        "Weight gain",
-        "Loud cry"
+        "Good feeding at the breast with steady weight gain",
+        "Weight gain steadily over the first days of life",
+        "Loud cry with vigorous activity and pink colour"
       ],
       ar: [
         "عدم استقرار درجة الحرارة وسوء الرضاعة",
-        "رضاعة جيدة",
-        "زيادة الوزن",
-        "بكاء بصوت عالٍ"
+        "رضاعة جيدة من الثدي مع زيادة وزن ثابتة",
+        "زيادة الوزن بثبات خلال الأيام الأولى للحياة",
+        "بكاء بصوت عالٍ مع نشاط قوي ولون وردي"
       ]
     },
     {
@@ -5507,57 +5507,57 @@ export default {
     {
       en: [
         "Before antibiotics when possible",
-        "After a week",
-        "Never",
-        "Only if febrile"
+        "After a week of antibiotic treatment has finished",
+        "Never taken, because they are not useful at all",
+        "Only if febrile with a high temperature reading"
       ],
       ar: [
         "قبل بدء المضادات الحيوية إن أمكن",
-        "بعد أسبوع",
-        "أبداً",
-        "فقط في حال وجود حمى"
+        "بعد أسبوع من انتهاء العلاج بالمضادات الحيوية",
+        "أبداً لا تؤخذ لأنها غير مفيدة على الإطلاق",
+        "فقط في حال وجود حمى مع قراءة حرارة مرتفعة"
       ]
     },
     {
       en: [
         "Prolonged rupture of membranes",
-        "Normal delivery",
-        "Short labour",
-        "Breastfeeding"
+        "Normal vaginal delivery at full term gestation",
+        "Short labour with rapid progress to delivery",
+        "Breastfeeding the baby in the first hours"
       ],
       ar: [
         "تمزق الأغشية المبكر لفترة طويلة",
-        "ولادة طبيعية",
-        "مخاض قصير",
-        "الرضاعة الطبيعية"
+        "ولادة طبيعية مهبلية عند تمام فترة الحمل",
+        "مخاض قصير مع تقدم سريع نحو الولادة",
+        "الرضاعة الطبيعية للطفل في الساعات الأولى"
       ]
     },
     {
       en: [
         "Central lines and skin sources",
-        "Birth canal only",
-        "Genetics",
-        "Feeding"
+        "Birth canal organisms only, from delivery itself",
+        "Genetic inheritance passed from both parents",
+        "Feeding method used for the newborn baby"
       ],
       ar: [
         "القسطرة المركزية ومصادر الجلد",
-        "قناة الولادة فقط",
-        "الوراثة",
-        "الرضاعة"
+        "قناة الولادة فقط من عملية الولادة نفسها",
+        "الوراثة الجينية المنتقلة من كلا الوالدين",
+        "الرضاعة وطريقتها المستخدمة للمولود الجديد"
       ]
     },
     {
       en: [
         "Perfusion, glucose and temperature",
-        "Hair growth",
-        "Vision",
-        "Hearing"
+        "Hair growth on the scalp of the newborn baby",
+        "Vision and eyesight development of the baby",
+        "Hearing responses to sounds around the cot"
       ],
       ar: [
         "التروية، الجلوكوز ودرجة الحرارة",
-        "نمو الشعر",
-        "الرؤية",
-        "السمع"
+        "نمو الشعر على فروة رأس المولود الجديد",
+        "الرؤية وتطور إبصار الطفل الصغير الجديد",
+        "السمع والاستجابة للأصوات حول سرير الطفل"
       ]
     },
     {
@@ -5577,43 +5577,43 @@ export default {
     {
       en: [
         "Screen for sepsis and escalate urgently",
-        "Reassure",
-        "Give a bath",
-        "Delay review"
+        "Reassure the parents and wait until tomorrow",
+        "Give the baby a warm bath to wake him up",
+        "Delay review until the next routine ward round"
       ],
       ar: [
         "فحص التحري عن الإنتان والتصعيد العاجل",
-        "الطمأنة",
-        "إعطاء حمام",
-        "تأخير التقييم"
+        "الطمأنة للوالدين والانتظار حتى يوم الغد",
+        "إعطاء حمام دافئ للطفل لإيقاظه من الخمول",
+        "تأخير التقييم حتى جولة الجناح الروتينية"
       ]
     },
     {
       en: [
         "It identifies infection in the fluid around the brain to guide treatment",
-        "It is routine for all",
-        "It treats sepsis",
-        "It is for research"
+        "It is a routine procedure done for every single newborn baby admitted here",
+        "It treats the sepsis infection directly by removing infected fluid from body",
+        "It is done only for research purposes and not for your baby treatment"
       ],
       ar: [
         "يحدد العدوى في السائل المحيط بالدماغ لتوجيه العلاج",
-        "إجراء روتيني للجميع",
-        "يعالج الإنتان",
-        "لأغراض البحث العلمي"
+        "إجراء روتيني للجميع يُجرى لكل مولود جديد يتم إدخاله هنا",
+        "يعالج الإنتان مباشرة بإزالة السائل المصاب بالعدوى من الجسم",
+        "لأغراض البحث العلمي فقط وليس من أجل علاج طفلك المباشر"
       ]
     },
     {
       en: [
         "Clustering procedures and minimal handling",
-        "Frequent handling",
-        "Loud environment",
-        "Cold room"
+        "Frequent handling by many different staff members",
+        "Loud environment with alarms and talking nearby",
+        "Cold room temperature during all procedures"
       ],
       ar: [
         "تجميع الإجراءات والتعامل الأدنى",
-        "التعامل المتكرر",
-        "بيئة صاخبة",
-        "غرفة باردة"
+        "التعامل المتكرر من أعضاء طاقم مختلفين كثيرين",
+        "بيئة صاخبة مع إنذارات وأحاديث قريبة",
+        "غرفة باردة الحرارة أثناء جميع الإجراءات"
       ]
     }
   ],
@@ -5635,15 +5635,15 @@ export default {
     {
       en: [
         "Water intoxication and hyponatraemia",
-        "Dehydration",
-        "Hypernatraemia",
-        "Constipation"
+        "Dehydration with dry mucous membranes and thirst",
+        "Hypernatraemia with high serum sodium levels",
+        "Constipation with hard infrequent stools passed"
       ],
       ar: [
         "تسمم الماء ونقص صوديوم الدم",
-        "الجفاف",
-        "فرط صوديوم الدم",
-        "الإمساك"
+        "الجفاف مع جفاف الأغشية المخاطية والعطش",
+        "فرط صوديوم الدم مع مستويات صوديوم عالية",
+        "الإمساك مع براز صلب قليل التكرار"
       ]
     },
     {
@@ -5677,113 +5677,113 @@ export default {
     {
       en: [
         "Dehydration and renal overload",
-        "Water intoxication",
-        "Hyponatraemia",
-        "Overhydration"
+        "Water intoxication from excess free water",
+        "Hyponatraemia with low serum sodium levels",
+        "Overhydration of body tissues with oedema"
       ],
       ar: [
         "الجفاف والعبء الكلوي",
-        "تسمم الماء",
-        "نقص صوديوم الدم",
-        "فرط ترطيب الجسم"
+        "تسمم الماء من فرط الماء الحر",
+        "نقص صوديوم الدم مع مستويات منخفضة",
+        "فرط ترطيب الجسم مع وذمة الأنسجة"
       ]
     },
     {
       en: [
         "Iron deficiency and electrolyte imbalance",
-        "Obesity only",
-        "Allergy only",
-        "Vitamin D excess"
+        "Obesity only, with no other nutritional risks",
+        "Allergy only, with no other nutritional risks",
+        "Vitamin D excess from too much cow milk"
       ],
       ar: [
         "نقص الحديد واختلال الكهارل",
-        "السمنة فقط",
-        "الحساسية فقط",
-        "فائض فيتامين د"
+        "السمنة فقط دون أي مخاطر غذائية أخرى",
+        "الحساسية فقط دون أي مخاطر غذائية أخرى",
+        "فائض فيتامين د من كثرة حليب البقر"
       ]
     },
     {
       en: [
         "Extensively hydrolysed formula",
-        "Standard formula",
-        "Soy only always",
-        "Cow's milk"
+        "Standard cow milk based formula for infants",
+        "Soy formula only always, for every baby",
+        "Whole cow milk given directly to the baby"
       ],
       ar: [
         "حليب مكيف مهدرج بشكل مكثف",
-        "حليب قياسي",
-        "فول الصويا فقط دائماً",
-        "حليب البقر"
+        "حليب قياسي أساسه حليب البقر للرضع",
+        "فول الصويا فقط دائماً لكل طفل رضيع",
+        "حليب البقر الكامل المعطى مباشرة للطفل"
       ]
     },
     {
       en: [
         "Sterilise or clean thoroughly",
-        "Rinse with water only",
-        "Wipe with cloth",
-        "No cleaning"
+        "Rinse with plain water only after each feed",
+        "Wipe inside with a cloth and reuse bottle",
+        "No cleaning needed between feeds at all"
       ],
       ar: [
         "التعقيم أو التنظيف الشامل",
-        "الشطف بالماء فقط",
-        "المسح بقطعة قماش",
-        "بدون تنظيف"
+        "الشطف بالماء فقط بعد كل رضعة للطفل",
+        "المسح بقطعة قماش وإعادة استخدام الزجاجة",
+        "بدون تنظيف بين الرضعات على الإطلاق"
       ]
     },
     {
       en: [
         "Bacteria multiply in leftover milk",
-        "It is expensive",
-        "It loses colour",
-        "It becomes cold"
+        "It is expensive to waste prepared formula milk",
+        "It loses its colour standing in the bottle",
+        "It becomes cold and less pleasant to drink"
       ],
       ar: [
         "تتكاثر البكتيريا في الحليب المتبقي",
-        "إنه مكلف",
-        "يفقد لونه",
-        "يصبح بارداً"
+        "إنه مكلف إهدار الحليب الصناعي المحضر",
+        "يفقد لونه عند بقائه في الزجاجة",
+        "يصبح بارداً وأقل قبولاً للشرب للطفل"
       ]
     },
     {
       en: [
         "Explain the risks of over-concentration and correct technique",
-        "Agree",
-        "Ignore",
-        "Advise water only"
+        "Agree with her that extra scoops help the baby grow faster and stronger",
+        "Ignore what she is doing and say nothing about preparation technique",
+        "Advise giving water only instead of formula milk feeds to the baby"
       ],
       ar: [
         "شرح مخاطر التركيز الزائد وتقويم التقنية الصحيحة",
-        "الموافقة",
-        "التجاهل",
-        "النصح بالماء فقط"
+        "الموافقة على أن الملاعق الإضافية تساعد الطفل على النمو أسرع وأقوى",
+        "التجاهل لما تفعله وعدم قول أي شيء عن تقنية التحضير الصحيحة",
+        "النصح بالماء فقط بدلاً من رضعات الحليب الصناعي للطفل الصغير"
       ]
     },
     {
       en: [
         "Assess hydration and review preparation and hygiene",
-        "Increase concentration",
-        "Stop all fluids",
-        "Ignore"
+        "Increase the concentration of formula in every bottle feed given",
+        "Stop all fluids completely until the diarrhoea settles down",
+        "Ignore the diarrhoea and dehydration signs completely today"
       ],
       ar: [
         "تقييم حالة التروية ومراجعة طريقة التحضير والنظافة",
-        "زيادة التركيز",
-        "إيقاف جميع السوائل",
-        "التجاهل"
+        "زيادة التركيز للحليب الصناعي في كل زجاجة رضعة معطاة",
+        "إيقاف جميع السوائل تماماً حتى يهدأ الإسهال ويتوقف",
+        "تجاهل الإسهال وعلامات الجفاف بشكل كامل اليوم"
       ]
     },
     {
       en: [
         "Provide unbiased information and support the decision",
-        "Pressure to breastfeed",
-        "Refuse help",
-        "Judge"
+        "Pressure her strongly to breastfeed her baby instead of formula",
+        "Refuse any help with her chosen feeding method",
+        "Judge her harshly for not breastfeeding her baby"
       ],
       ar: [
         "توفير معلومات حيادية ودعم القرار",
-        "الضغط للرضاعة الطبيعية",
-        "رفض المساعدة",
-        "إصدار الأحكام"
+        "الضغط للرضاعة الطبيعية بشدة على الأم بدلاً من ذلك",
+        "رفض المساعدة في طريقة الرضاعة التي اختارتها الأم",
+        "إصدار الأحكام القاسية عليها لعدم إرضاع طفلها"
       ]
     }
   ],
@@ -5805,15 +5805,15 @@ export default {
     {
       en: [
         "Haemorrhagic disease of the newborn",
-        "Jaundice",
-        "Sepsis",
-        "Hypoglycaemia"
+        "Physiological jaundice of the newborn baby",
+        "Neonatal sepsis infection in first days",
+        "Hypoglycaemia with low blood glucose levels"
       ],
       ar: [
         "المرض النزفي لدى حديثي الولادة",
-        "اليرقان",
-        "الإنتان",
-        "نقص سكر الدم"
+        "اليرقان الفسيولوجي لدى حديثي الولادة",
+        "الإنتان عند حديثي الولادة في الأيام الأولى",
+        "نقص سكر الدم مع مستويات جلوكوز منخفضة"
       ]
     },
     {
@@ -5847,15 +5847,15 @@ export default {
     {
       en: [
         "Congenital hypothyroidism",
-        "Asthma",
-        "Gout",
-        "Eczema"
+        "Childhood asthma with wheezing episodes",
+        "Gout affecting the big toe joint",
+        "Eczema rash on the skin of the baby"
       ],
       ar: [
         "قصور الغدة الدرقية الخلقي",
-        "الربو",
-        "النقرس",
-        "الأكزيما"
+        "الربو في الطفولة مع نوبات صفير",
+        "النقرس الذي يؤثر على مفصل إصبع القدم",
+        "الأكزيما طفح على جلد الطفل الصغير"
       ]
     },
     {
@@ -5889,15 +5889,15 @@ export default {
     {
       en: [
         "For traceability and safety",
-        "For billing",
-        "For research",
-        "For statistics"
+        "For billing the parents for the vaccine given",
+        "For research studies on vaccine effectiveness",
+        "For statistics collected by the health service"
       ],
       ar: [
         "لإمكانية التتبع والتوثيق الآمن",
-        "للفوترة",
-        "للبحث العلمي",
-        "للإحصاءات"
+        "للفوترة للوالدين عن اللقاح المعطى",
+        "للبحث العلمي حول فعالية اللقاحات المعطاة",
+        "للإحصاءات التي تجمعها الخدمة الصحية"
       ]
     },
     {
@@ -5917,43 +5917,43 @@ export default {
     {
       en: [
         "Explore concerns, give information and document the decision",
-        "Force the test",
-        "Ignore them",
-        "Discharge without discussion"
+        "Force the test on the baby despite parental refusal of screening",
+        "Ignore them completely and record nothing about the refusal",
+        "Discharge them home without any discussion of the risks"
       ],
       ar: [
         "استكشاف المخاوف، وتقديم المعلومات، وتوثيق القرار",
-        "إجبار الوالدين على إجراء الاختبار",
-        "تجاهلهما",
-        "الخروج من المستشفى دون مناقشة"
+        "إجبار الوالدين على إجراء الاختبار رغم رفضهما للفحص",
+        "تجاهلهما تماماً وعدم تسجيل أي شيء عن الرفض",
+        "الخروج من المستشفى دون مناقشة المخاطر المترتبة"
       ]
     },
     {
       en: [
         "Ensure urgent specialist review and treatment start",
-        "Wait a year",
-        "Repeat at school",
-        "Ignore"
+        "Wait a whole year before starting any treatment for baby",
+        "Repeat the test at school age in several years time",
+        "Ignore the positive screening result completely today"
       ],
       ar: [
         "ضمان مراجعة أخصائي عاجلة وبدء العلاج",
-        "الانتظار لمدة عام",
-        "الإعادة في المدرسة",
-        "التجاهل"
+        "الانتظار لمدة عام كامل قبل بدء أي علاج للطفل",
+        "الإعادة في المدرسة بعد عدة سنوات من العمر",
+        "تجاهل نتيجة الفحص الإيجابية بشكل كامل اليوم"
       ]
     },
     {
       en: [
         "Feeding or skin to skin during the procedure",
-        "No comfort",
-        "Cold hands",
-        "Loud noise"
+        "No comfort measures offered during the heel prick",
+        "Cold hands handling the baby during procedure",
+        "Loud noise from alarms during the procedure"
       ],
       ar: [
         "الرضاعة أو التلامس الجلدي أثناء الإجراء",
-        "بدون وسائل راحة",
-        "أيدي باردة",
-        "صوت عالٍ"
+        "بدون وسائل راحة مقدمة أثناء وخز الكعب",
+        "أيدي باردة تتعامل مع الطفل أثناء الإجراء",
+        "صوت عالٍ من الإنذارات أثناء إجراء الفحص"
       ]
     }
   ],
@@ -5975,57 +5975,57 @@ export default {
     {
       en: [
         "Keep the ductus arteriosus open",
-        "Close the ductus",
-        "Lower blood pressure",
-        "Treat infection"
+        "Close the ductus arteriosus after birth",
+        "Lower the baby blood pressure readings",
+        "Treat infection in the newborn baby"
       ],
       ar: [
         "إبقاء القناة الشريانية مفتوحة",
-        "إغلاق القناة الشريانية",
-        "خفض ضغط الدم",
-        "علاج العدوى"
+        "إغلاق القناة الشريانية بعد الولادة",
+        "خفض ضغط الدم عند الطفل الصغير",
+        "علاج العدوى عند المولود الجديد"
       ]
     },
     {
       en: [
         "Oesophageal atresia",
-        "Cleft palate",
+        "Cleft palate defect",
         "Pyloric stenosis",
         "Hirschsprung disease"
       ],
       ar: [
         "رغوة وإفرازات والاختناق أثناء الرضاعة",
-        "الحنك المشقوق",
-        "تضيق البواب",
-        "مرض هيرشسبرونغ"
+        "الحنك المشقوق في سقف فم المولود الجديد الصغير",
+        "تضيق البواب في مخرج معدة المولود الجديد الصغير",
+        "مرض هيرشسبرونغ في أمعاء المولود الجديد الصغير"
       ]
     },
     {
       en: [
         "Gastroschisis",
         "Cleft lip",
-        "Talipes",
-        "Milia"
+        "Talipes foot deformity",
+        "Milia spots"
       ],
       ar: [
         "عيوب جدار البطن (انشقاق البطن الخلقي)",
-        "الشفة المشقوقة",
-        "الحُدَب أو القدم الحنفاء",
-        "الدخينات"
+        "الشفة المشقوقة في شفة المولود الجديد العلوية",
+        "الحُدَب أو القدم الحنفاء عند المولود الجديد",
+        "الدخينات بقع صغيرة على أنف المولود الجديد"
       ]
     },
     {
       en: [
         "Intestinal obstruction",
-        "Overfeeding",
-        "Reflux",
-        "Normal"
+        "Overfeeding with too much milk",
+        "Gastro-oesophageal reflux disease",
+        "Normal finding in healthy newborn"
       ],
       ar: [
         "انسداد معوي",
-        "فرط الرضاعة",
-        "الارتجاع المريئي",
-        "حالة طبيعية"
+        "فرط الرضاعة بكمية حليب كبيرة",
+        "الارتجاع المريئي المعدي عند الطفل",
+        "حالة طبيعية عند مولود سليم"
       ]
     },
     {
@@ -6045,15 +6045,15 @@ export default {
     {
       en: [
         "Prone position and sterile cover",
-        "Supine with no cover",
-        "Bathing the sac",
-        "Massage"
+        "Supine position with no cover over sac",
+        "Bathing the sac in warm water daily",
+        "Massaging the sac gently with hands"
       ],
       ar: [
         "الوضع على البطن وغطاء معقم",
-        "الوضع على الظهر بدون غطاء",
-        "غسيل الكيس",
-        "التدليك"
+        "الوضع على الظهر بدون غطاء فوق الكيس",
+        "غسيل الكيس في ماء دافئ يومياً",
+        "التدليك للكيس بلطف باستخدام اليدين"
       ]
     },
     {
@@ -6087,43 +6087,43 @@ export default {
     {
       en: [
         "Escalate urgently for cardiac assessment",
-        "Reassure",
-        "Give more feeds",
-        "Discharge"
+        "Reassure the parents and wait until tomorrow",
+        "Give more milk feeds to settle the baby down",
+        "Discharge the baby home from hospital today"
       ],
       ar: [
         "التصعيد العاجل للتقييم القلبي",
-        "طمأنة الوالدين",
-        "تقديم المزيد من الرضعات",
-        "الخروج من المستشفى"
+        "طمأنة الوالدين والانتظار حتى يوم الغد",
+        "تقديم المزيد من الرضعات لتهدئة الطفل",
+        "الخروج من المستشفى إلى المنزل اليوم"
       ]
     },
     {
       en: [
         "Place prone, cover with sterile saline dressing and escalate",
-        "Lay supine",
-        "Press the sac",
-        "Bath it"
+        "Lay the baby supine directly on the open sac on his back in the cot",
+        "Press the sac firmly with hands to push it back inside",
+        "Bath the open sac in warm water to clean it thoroughly"
       ],
       ar: [
         "الوضع على البطن، والتغطية بضمادة ملحية معقمة، والتصعيد الطبي",
-        "الاستلقاء على الظهر",
-        "الضغط على الكيس",
-        "تحميمه"
+        "الاستلقاء على الظهر مباشرة فوق الكيس المفتوح في ظهره داخل السرير",
+        "الضغط على الكيس بقوة باليدين لدفعه إلى الداخل مجدداً",
+        "تحميم الكيس المفتوح في ماء دافئ لتنظيفه بشكل شامل"
       ]
     },
     {
       en: [
         "Honest, sensitive information with support and hope for treatment",
-        "Avoid information",
-        "Blame them",
-        "Promise full recovery"
+        "Avoid giving parents any information about the anomaly found",
+        "Blame them for causing the baby congenital anomaly themselves",
+        "Promise full recovery with no treatment needed at all ever for baby"
       ],
       ar: [
         "معلومات صادقة وحساسة مع الدعم والأمل بالعلاج",
-        "تجنب إعطاء المعلومات",
-        "إلقاء اللوم عليهم",
-        "الوعد بالتعافي التام"
+        "تجنب إعطاء المعلومات للوالدين حول التشوه المكتشف",
+        "إلقاء اللوم عليهم لتسببهم في تشوه الطفل الخلقي",
+        "الوعد بالتعافي التام دون أي علاج مطلوب إطلاقاً"
       ]
     }
   ],
@@ -6173,15 +6173,15 @@ export default {
     {
       en: [
         "Skin to skin and a hat",
-        "Cold cot",
-        "Open window",
-        "Wet towel"
+        "Cold cot away from the mother in nursery",
+        "Open window with cold draughts blowing in",
+        "Wet towel wrapped around the baby body"
       ],
       ar: [
         "التلامس الجلد للجلد وقبعة",
-        "سرير بارد",
-        "نافذة مفتوحة",
-        "منشفة مبللة"
+        "سرير بارد بعيداً عن الأم في الحضانة",
+        "نافذة مفتوحة مع تيارات هواء باردة",
+        "منشفة مبللة ملفوفة حول جسم الطفل"
       ]
     },
     {
@@ -6215,71 +6215,71 @@ export default {
     {
       en: [
         "Daily weight and glucose",
-        "Hair colour",
-        "Vision",
-        "Hearing only"
+        "Hair colour of the small baby at birth",
+        "Vision development of the small baby",
+        "Hearing only, tested once at discharge"
       ],
       ar: [
         "الوزن اليومي ومستوى الجلوكوز",
-        "لون الشعر",
-        "الرؤية",
-        "السمع فقط"
+        "لون الشعر للطفل الصغير عند الولادة",
+        "الرؤية وتطور إبصار الطفل الصغير",
+        "السمع فقط المفحوص مرة عند الخروج"
       ]
     },
     {
       en: [
         "Growth and development",
-        "Only weight",
-        "Only feeding",
-        "Only sleep"
+        "Only weight gain measured at clinic visits",
+        "Only feeding method used by the parents",
+        "Only sleep pattern during day and night"
       ],
       ar: [
         "النمو والتطور",
-        "الوزن فقط",
-        "التغذية فقط",
-        "النوم فقط"
+        "الوزن فقط المقاس عند زيارات العيادة",
+        "التغذية فقط وطريقتها المستخدمة من الوالدين",
+        "النوم فقط ونمطه أثناء النهار والليل"
       ]
     },
     {
       en: [
         "Growth restriction was severe",
-        "The baby is large",
-        "Labour is short",
-        "Mother is well"
+        "The baby is large for gestational age",
+        "Labour is short with rapid delivery",
+        "Mother is well with no complications"
       ],
       ar: [
         "كان تقييد النمو حاداً",
-        "الطفل كبير الحجم",
-        "المخاض قصير",
-        "الأم بصحة جيدة"
+        "الطفل كبير الحجم بالنسبة لعمر الحمل",
+        "المخاض قصير مع ولادة سريعة جداً",
+        "الأم بصحة جيدة دون أي مضاعفات"
       ]
     },
     {
       en: [
         "Feed and recheck, escalate if still low",
-        "Give water",
-        "Ignore",
-        "Delay feeding"
+        "Give water to drink instead of a milk feed now",
+        "Ignore the jitteriness and low glucose reading completely",
+        "Delay feeding the baby until the next routine feed time"
       ],
       ar: [
         "إطعام الطفل وإعادة فحص مستوى الجلوكوز، والتصعيد إذا ظل منخفضاً",
-        "إعطاء الماء",
-        "التجاهل",
-        "تأخير التغذية"
+        "إعطاء الماء للشرب بدلاً من رضعة حليب الآن للطفل الصغير",
+        "تجاهل الرعشة وقراءة الجلوكوز المنخفضة بشكل كامل تماماً دون أي تدخل",
+        "تأخير التغذية للطفل حتى موعد الرضعة الروتينية التالية"
       ]
     },
     {
       en: [
         "Acknowledge concern, explain monitoring and support feeding",
-        "Say it does not matter",
-        "Avoid the topic",
-        "Blame her diet"
+        "Tell her that the baby size does not matter at all to anyone here",
+        "Avoid the topic and change subject when she asks",
+        "Blame her diet during pregnancy for the small size of her baby"
       ],
       ar: [
         "الاعتراف بالقلق، وشرح آلية المتابعة ودعم التغذية",
-        "القول بأن الأمر لا يهم",
-        "تجنب الموضوع",
-        "لوم نظامها الغذائي"
+        "القول بأن الأمر لا يهم إطلاقاً حجم طفلها الصغير لأي شخص هنا",
+        "تجنب الموضوع وتغيير الحديث عندما تسأل عنه",
+        "لوم نظامها الغذائي أثناء الحمل لحجم الطفل"
       ]
     },
     {
@@ -6301,99 +6301,99 @@ export default {
     {
       en: [
         "Skin to skin contact with a parent",
-        "Incubator care only",
-        "Tube feeding",
-        "Isolation"
+        "Incubator care only, without parental contact",
+        "Tube feeding through a nasogastric tube",
+        "Isolation of baby away from both parents"
       ],
       ar: [
         "التلامس الجلد للجلد مع أحد الوالدين",
-        "العناية داخل الحاضنة فقط",
-        "التغذية أنبوبية",
-        "العزل"
+        "العناية داخل الحاضنة فقط دون تواصل والدين",
+        "التغذية أنبوبية عبر أنبوب أنفي معدي",
+        "العزل للطفل بعيداً عن كلا الوالدين"
       ]
     },
     {
       en: [
         "Stable preterm low birth weight infant",
-        "Healthy term toddler",
-        "Older child",
-        "Mother"
+        "Healthy term toddler walking independently now",
+        "Older child attending primary school classes",
+        "Mother herself after delivery of her baby"
       ],
       ar: [
         "الرضيع الخديج المستقر منخفض الوزن عند الولادة",
-        "طفل دارج سليم مكتمل النمو",
-        "طفل أكبر سنّاً",
-        "الأم"
+        "طفل دارج سليم مكتمل النمو يمشي مستقلاً بنفسه في المنزل",
+        "طفل أكبر سنّاً يحضر دروس المدرسة الابتدائية",
+        "الأم نفسها بعد ولادة طفلها الصغير في المستشفى"
       ]
     },
     {
       en: [
         "Temperature and breathing",
-        "Blood glucose only",
-        "Weight only",
-        "Vision"
+        "Blood glucose level only, nothing else",
+        "Body weight only, measured daily here",
+        "Vision development of the preterm baby"
       ],
       ar: [
         "درجة الحرارة والتنفس",
-        "سكر الدم فقط",
-        "الوزن فقط",
-        "الرؤية"
+        "سكر الدم فقط دون أي شيء آخر",
+        "الوزن فقط المقاس يومياً في الحضانة",
+        "الرؤية وتطور إبصار الطفل الخديج"
       ]
     },
     {
       en: [
         "Upright between the breasts, head turned",
-        "Flat on the back",
-        "Face down on a pillow",
-        "Standing"
+        "Flat on the back in a cot away from mother",
+        "Face down on a soft pillow in the cot",
+        "Standing upright supported by nurse hands"
       ],
       ar: [
         "وضع مستقيم بين الثديين، مع إدارة الرأس للجانب",
-        "مسطح على الظهر",
-        "الوجه لأسفل على وسادة",
-        "واقف"
+        "مسطح على الظهر في سرير بعيد عن الأم تماماً",
+        "الوجه لأسفل على وسادة ناعمة في سرير الطفل الصغير",
+        "واقف منتصب مدعوم بيدي الممرضة طوال الوقت"
       ]
     },
     {
       en: [
         "Improved breastfeeding rates",
-        "Faster hair growth",
-        "Higher birth weight",
-        "Longer labour"
+        "Faster hair growth on the baby scalp",
+        "Higher birth weight recorded at delivery",
+        "Longer labour duration for the mother"
       ],
       ar: [
         "تحسن معدلات الرضاعة الطبيعية",
-        "نمو أسرع للشعر",
-        "وزن ولادة أعلى",
-        "مخاض أطول"
+        "نمو أسرع للشعر على فروة رأس الطفل",
+        "وزن ولادة أعلى مسجل عند حدوث الولادة",
+        "مخاض أطول مدة للأم أثناء الولادة"
       ]
     },
     {
       en: [
         "Temperature, breathing and colour",
-        "Hair",
-        "Nails",
-        "Length"
+        "Hair growth on the scalp of the baby",
+        "Nails on fingers and toes of baby",
+        "Length measured from head to heel"
       ],
       ar: [
         "درجة الحرارة والتنفس واللون",
-        "الشعر",
-        "الأظافر",
-        "الطول"
+        "الشعر ونموه على فروة رأس الطفل",
+        "الأظافر في أصابع يدي وقدمي الطفل",
+        "الطول المقاس من الرأس حتى الكعب"
       ]
     },
     {
       en: [
         "Comfortable chair, privacy and breaks",
-        "Long unsupported sessions",
-        "No food or drink",
-        "No explanation"
+        "Long unsupported sessions without any breaks",
+        "No food or drink allowed during sessions",
+        "No explanation given to parents beforehand"
       ],
       ar: [
         "كرسي مريح، والخصوصية، وفترات الراحة",
-        "جلسات طويلة دون دعم",
-        "بدون طعام أو شراب",
-        "بدون شرح"
+        "جلسات طويلة دون دعم أو فترات راحة",
+        "بدون طعام أو شراب أثناء الجلسات",
+        "بدون شرح مقدم للوالدين مسبقاً إطلاقاً"
       ]
     },
     {
@@ -6413,57 +6413,57 @@ export default {
     {
       en: [
         "Bonding and shared confidence",
-        "To reduce staff",
-        "To save money",
-        "To shorten shifts"
+        "To reduce the number of nursing staff needed",
+        "To save money on hospital care costs daily",
+        "To shorten nursing shifts on the neonatal unit"
       ],
       ar: [
         "الترابط وتعزيز الثقة المشتركة",
-        "لتقليل عدد الموظفين",
-        "لتوفير المال",
-        "لتقصير نوبات العمل"
+        "لتقليل عدد الموظفين التمريضيين المطلوبين",
+        "لتوفير المال في تكاليف رعاية المستشفى",
+        "لتقصير نوبات العمل التمريضية في الوحدة"
       ]
     },
     {
       en: [
         "Reposition, support breathing and return to the incubator if needed",
-        "Continue regardless",
-        "Stop all future sessions",
-        "Ignore"
+        "Continue kangaroo care regardless of the desaturation readings shown",
+        "Stop all future kangaroo care sessions permanently for this baby",
+        "Ignore the desaturation and carry on without checking the baby"
       ],
       ar: [
         "تعديل الوضعية، ودعم التنفس، والعودة إلى الحاضنة إذا لزم الأمر",
-        "المتابعة بغض النظر عن ذلك",
-        "إيقاف جميع الجلسات المستقبلية",
-        "التجاهل"
+        "المتابعة بغض النظر عن ذلك رغم قراءات انخفاض تشبع الأكسجين الظاهرة",
+        "إيقاف جميع الجلسات المستقبلية لرعاية الكنغر نهائياً لهذا الطفل",
+        "تجاهل انخفاض التشبع والمتابعة دون فحص حالة الطفل الصغير"
       ]
     },
     {
       en: [
         "Explain that gentle holding and skin to skin are safe and beneficial",
-        "Agree",
-        "Discourage contact",
-        "Limit visits"
+        "Agree with him that holding the baby will hurt him and should be avoided",
+        "Discourage any contact between parent and baby until discharge home",
+        "Limit visits from parents to very short times each day only"
       ],
       ar: [
         "شرح أن الحمل برفق والتلامس الجلد للجلد آمن ومفيد",
-        "الموافقة",
-        "التحذير من التواصل",
-        "تقييد الزيارات"
+        "الموافقة على أن حمل الطفل سيؤذيه ويجب تجنبه تماماً دائماً",
+        "التحذير من التواصل بين الوالد والطفل حتى الخروج للمنزل",
+        "تقييد الزيارات من الوالدين لأوقات قصيرة جداً كل يوم"
       ]
     },
     {
       en: [
         "Kangaroo care is part of treatment for stable preterm babies",
-        "It is only for comfort",
-        "It delays discharge",
-        "It replaces feeding"
+        "It is only for comfort of parents, with no treatment benefit at all",
+        "It delays discharge home from hospital for preterm babies",
+        "It replaces feeding the baby by breast or by tube"
       ],
       ar: [
         "رعاية الكنغر هي جزء من علاج الأطفال الخدج المستقرين",
-        "إنها للراحة فقط",
-        "إنها تؤخر الخروج من المستشفى",
-        "إنها تحل محل التغذية"
+        "إنها للراحة فقط للوالدين دون أي فائدة علاجية للطفل الصغير",
+        "إنها تؤخر الخروج من المستشفى للأطفال الخدج الصغار",
+        "إنها تحل محل التغذية للطفل بالثدي أو الأنبوب"
       ]
     }
   ],
@@ -6471,15 +6471,15 @@ export default {
     {
       en: [
         "Stable temperature in an open cot",
-        "One feed taken",
-        "Weight loss",
-        "Apnoea yesterday"
+        "One feed taken successfully at the breast today",
+        "Weight loss continuing over recent days at home",
+        "Apnoea episodes occurring yesterday during sleep"
       ],
       ar: [
         "درجة حرارة مستقرة في سرير مفتوح",
-        "تناول رضعة واحدة",
-        "فقدان الوزن",
-        "نوبات انقطاع التنفس البارحة"
+        "تناول رضعة واحدة ناجحة من الثدي اليوم",
+        "فقدان الوزن المستمر خلال الأيام الأخيرة",
+        "نوبات انقطاع التنفس البارحة أثناء النوم"
       ]
     },
     {
@@ -6487,27 +6487,27 @@ export default {
         "Teach-back",
         "Giving a leaflet only",
         "Silence",
-        "Rushing"
+        "Rushing through"
       ],
       ar: [
         "أسلوب الاسترجاع والتلخيص (Teach-back)",
-        "إعطاء مطوية فقط",
-        "الصمت",
-        "الاستعجال"
+        "إعطاء مطوية فقط للوالدين دون أي شرح أو مناقشة معهما إطلاقاً",
+        "الصمت التام دون طرح أي أسئلة على الوالدين حول فهمهما",
+        "الاستعجال في الشرح دون التأكد من فهم الوالدين للمعلومات"
       ]
     },
     {
       en: [
         "Bilious vomiting",
-        "Hiccups",
-        "Sneezing",
-        "Mild rash"
+        "Hiccups after feeding at the breast",
+        "Sneezing occasionally during the daytime",
+        "Mild rash on the cheeks and trunk"
       ],
       ar: [
         "قيء صفراوي",
-        "الفواق (الحازوقة)",
-        "العطس",
-        "طفح جلدي خفيف"
+        "الفواق (الحازوقة) بعد الرضاعة من الثدي",
+        "العطس أحياناً أثناء ساعات النهار",
+        "طفح جلدي خفيف على الخدين والجذع"
       ]
     },
     {
@@ -6555,57 +6555,57 @@ export default {
     {
       en: [
         "Domestic violence in the home",
-        "Breastfeeding",
-        "Vaccination",
-        "Early discharge"
+        "Breastfeeding the baby on demand each day",
+        "Vaccination given according to the schedule",
+        "Early discharge home with follow-up arranged"
       ],
       ar: [
         "العنف الأسري في المنزل",
-        "الرضاعة الطبيعية",
-        "التطعيم",
-        "الخروج المبكر من المستشفى"
+        "الرضاعة الطبيعية للطفل عند الطلب يومياً",
+        "التطعيم المعطى وفق الجدول المحدد رسمياً",
+        "الخروج المبكر من المستشفى مع متابعة مرتبة"
       ]
     },
     {
       en: [
         "Newborn screening and immunisation follow-up",
-        "Haircut",
-        "Photography",
-        "Nursery tour"
+        "Haircut appointment for the newborn baby",
+        "Photography session for baby pictures taken in hospital",
+        "Nursery tour visit for the parents to see"
       ],
       ar: [
         "فحص حديثي الولادة ومتابعة التطعيمات",
-        "قص الشعر",
-        "التصوير الفوتوغرافي",
-        "جولة فيضان الحضانة"
+        "قص الشعر موعد للمولود الجديد الصغير",
+        "التصوير الفوتوغرافي جلسة لصور الطفل",
+        "جولة فيضان الحضانة زيارة للوالدين لرؤيتها"
       ]
     },
     {
       en: [
         "Cluster feeding and crying",
-        "No crying ever",
-        "Constant sleep",
-        "Refusing all feeds"
+        "No crying ever, day or night at home",
+        "Constant sleep without waking for feeds",
+        "Refusing all feeds offered at the breast"
       ],
       ar: [
         "الرضاعة العنقودية والبكاء",
-        "عدم البكاء أبداً",
-        "النوم المستمر",
-        "رفض جميع الرضعات"
+        "عدم البكاء أبداً ليلاً أو نهاراً",
+        "النوم المستمر دون الاستيقاظ للرضعات",
+        "رفض جميع الرضعات المقدمة من الثدي"
       ]
     },
     {
       en: [
         "Provide more teaching and support, and delay discharge if needed",
-        "Discharge anyway",
-        "Ignore",
-        "Blame the parent"
+        "Discharge the baby home anyway without safe feeding demonstrated at all",
+        "Ignore the feeding difficulty and record nothing in the notes",
+        "Blame the parent for not learning feeding technique properly"
       ],
       ar: [
         "تقديم المزيد من التعليم والدعم، وتأخير الخروج إذا لزم الأمر",
-        "الخروج على أي حال",
-        "التجاهل",
-        "لوم الوالدين"
+        "الخروج على أي حال دون إثبات رضاعة آمنة للطفل الصغير في المنزل",
+        "تجاهل صعوبة الرضاعة وعدم تسجيل أي شيء في الملاحظات",
+        "لوم الوالدين لعدم تعلم تقنية الرضاعة بشكل صحيح"
       ]
     },
     {
@@ -6625,15 +6625,15 @@ export default {
     {
       en: [
         "I will place my baby on the back in a clear cot",
-        "I will use a pillow",
-        "I will cover the head",
-        "I will sleep on the sofa with my baby"
+        "I will use a pillow under my baby head in cot",
+        "I will cover the head with a blanket for warmth",
+        "I will sleep on the sofa with my baby beside me all night"
       ],
       ar: [
         "سأضع طفلي على ظهره في سرير خالٍ من المشتتات",
-        "سأستخدم وسادة",
-        "سأقوم بتغطية الرأس",
-        "سأنام على الأريكة مع طفلي"
+        "سأستخدم وسادة تحت رأس طفلي في السرير",
+        "سأقوم بتغطية الرأس ببطانية من أجل الدفء",
+        "سأنام على الأريكة مع طفلي بجانبي طوال الليل كله"
       ]
     }
   ],
@@ -6655,15 +6655,15 @@ export default {
     {
       en: [
         "A firm mattress and fitted sheet",
-        "Pillows",
-        "Bumpers",
-        "Soft toys"
+        "Pillows placed around the baby head in cot",
+        "Bumpers padded around the inside of the cot",
+        "Soft toys placed beside the sleeping baby"
       ],
       ar: [
         "مرتبة ثابتة وشرشف مبيت محكم",
-        "وسائد",
-        "حواجز حماية مبطنة",
-        "ألعاب لينة"
+        "وسائد موضوعة حول رأس الطفل في السرير",
+        "حواجز حماية مبطنة حول داخل سرير الطفل",
+        "ألعاب لينة موضوعة بجانب الطفل النائم"
       ]
     },
     {
@@ -6697,29 +6697,29 @@ export default {
     {
       en: [
         "Someone has taken alcohol or sedatives",
-        "The baby is breastfed",
-        "The room is warm",
-        "The baby is term"
+        "The baby is breastfed during the night feeds",
+        "The room is warm with heating turned on",
+        "The baby is term and healthy at birth"
       ],
       ar: [
         "تناول شخص ما للكحولات أو المهدئات",
-        "رضاعة الطفل طبيعياً",
-        "كون الغرفة دافئة",
-        "كون الطفل مولوداً بتمام الحمل"
+        "رضاعة الطفل طبيعياً أثناء رضعات الليل",
+        "كون الغرفة دافئة مع تشغيل التدفئة",
+        "كون الطفل مولوداً بتمام الحمل وسليماً"
       ]
     },
     {
       en: [
         "Light bedding and uncovered head",
-        "Thick duvets",
-        "Hats indoors always",
-        "Hot rooms"
+        "Thick duvets covering the baby up to chin",
+        "Hats worn indoors always during sleep time",
+        "Hot rooms with heating turned up high"
       ],
       ar: [
         "أغطية خفيفة ورأس مكشوف",
-        "ألحفة سميكة",
-        "ارتداء القبعات داخل المنزل دائماً",
-        "الغرف الحارة"
+        "ألحفة سميكة تغطي الطفل حتى الذقن",
+        "ارتداء القبعات داخل المنزل دائماً أثناء النوم",
+        "الغرف الحارة مع تدفئة مرتفعة جداً"
       ]
     },
     {
@@ -6739,15 +6739,15 @@ export default {
     {
       en: [
         "Use layers and a lightweight blanket up to the shoulders",
-        "Use a thick duvet",
-        "Cover the head",
-        "Use a hot water bottle"
+        "Use a thick heavy duvet over the baby in the cot at night",
+        "Cover the baby head with blanket to keep warm",
+        "Use a hot water bottle inside the baby cot beside him"
       ],
       ar: [
         "استخدام طبقات متعددة بطانية خفيفة تصل إلى الكتفين",
-        "استخدام لحاف سميك",
-        "تغطية الرأس",
-        "استخدام زجاجة ماء ساخن"
+        "استخدام لحاف سميك ثقيل فوق الطفل في سريره أثناء الليل",
+        "تغطية الرأس ببطانية للحفاظ على دفء الطفل",
+        "استخدام زجاجة ماء ساخن داخل سرير الطفل"
       ]
     },
     {
@@ -6767,43 +6767,43 @@ export default {
     {
       en: [
         "Explain current evidence respectfully and offer to discuss with family",
-        "Ignore",
-        "Blame grandparents",
-        "Say it does not matter"
+        "Ignore the comment and say nothing about safe sleep position",
+        "Blame grandparents for outdated and dangerous baby care practices they used",
+        "Say it does not matter which position the baby sleeps in"
       ],
       ar: [
         "شرح الأدلة الحالية باحترام وعرض مناقشة الأمر مع العائلة",
-        "التجاهل",
-        "لوم الأجداد",
-        "القول بأن الأمر لا يهم"
+        "التجاهل للتعليق وعدم قول أي شيء عن وضعية النوم الآمنة",
+        "لوم الأجداد على ممارسات رعاية طفل قديمة وخطيرة جداً استخدموها",
+        "القول بأن الأمر لا يهم أي وضعية ينام فيها الطفل"
       ]
     },
     {
       en: [
         "Discuss practical safer options such as a cot beside the bed",
-        "Insist on separate rooms",
-        "Refuse advice",
-        "Ignore"
+        "Insist on separate rooms for mother and baby at home whatever their circumstances",
+        "Refuse to give any advice about safer sleep arrangements for the family",
+        "Ignore the cold home and overcrowding completely without discussion"
       ],
       ar: [
         "مناقشة خيارات عملية وأكثر أماناً مثل وضع سرير الأطفال بجانب السرير",
-        "الإصرار على غرف منفصلة",
-        "رفض تقديم المشورة",
-        "التجاهل"
+        "الإصرار على غرف منفصلة للأم والطفل في المنزل مهما كانت ظروفهما المعيشية",
+        "رفض تقديم المشورة حول ترتيبات نوم أكثر أماناً للعائلة الصغيرة",
+        "التجاهل للمنزل البارد والازدحام بشكل كامل دون أي مناقشة"
       ]
     },
     {
       en: [
         "I will keep the cot clear and put my baby on the back",
-        "I will use a pillow for comfort",
-        "I will let my baby sleep on the sofa",
-        "I will cover the head"
+        "I will use a pillow for comfort under my baby head in the cot",
+        "I will let my baby sleep on the sofa beside me at night",
+        "I will cover the head with a blanket to keep baby warm"
       ],
       ar: [
         "سأبقي سرير الأطفال خالياً وأضع طفلي على ظهره",
-        "سأستخدم وسادة من أجل الراحة",
-        "سأترك طفلي ينام على الأريكة",
-        "سأقوم بتغطية الرأس"
+        "سأستخدم وسادة من أجل الراحة تحت رأس طفلي في السرير",
+        "سأترك طفلي ينام على الأريكة بجانبي أثناء الليل",
+        "سأقوم بتغطية الرأس ببطانية للحفاظ على دفء الطفل"
       ]
     }
   ],
@@ -6867,15 +6867,15 @@ export default {
     {
       en: [
         "Call for help and massage the uterus",
-        "Wait for the next shift",
-        "Give oral iron",
-        "Send her to the ward"
+        "Wait for the next nursing shift to take over care",
+        "Give oral iron tablets and observe her closely",
+        "Send her to the postnatal ward without treatment"
       ],
       ar: [
         "طلب المساعدة وتدليك الرحم",
-        "انتظار المناوبة التالية",
-        "إعطاء حديد فموي",
-        "إرسالها إلى الجناح"
+        "انتظار المناوبة التالية لتولي رعاية المريضة",
+        "إعطاء حديد فموي وملاحظتها عن قرب شديد",
+        "إرسالها إلى الجناح دون أي علاج للنزيف"
       ]
     },
     {
@@ -6895,85 +6895,85 @@ export default {
     {
       en: [
         "Kept warm, monitored for respiratory distress and hypoglycaemia",
-        "Given oral water only",
-        "Left unwrapped to cool",
-        "Fed solid food"
+        "Given oral water only instead of milk feeds in the first hours after birth",
+        "Left unwrapped in a cold cot to cool down slowly without any monitoring",
+        "Fed solid food from a spoon in the first hours of life after delivery"
       ],
       ar: [
         "الحفاظ على دفئه، ومراقبة الضائقة التنفسية ونقص سكر الدم",
-        "إعطاء ماء فموي فقط",
-        "تركه مكشوفاً ليبرد",
-        "إطعامه طعاماً صلباً"
+        "إعطاء ماء فموي فقط بدلاً من رضعات الحليب في الساعات الأولى بعد الولادة",
+        "تركه مكشوفاً ليبرد في سرير بارد ببطء شديد دون أي مراقبة لحالته",
+        "إطعامه طعاماً صلباً بالملعقة في الساعات الأولى من الحياة بعد الولادة"
       ]
     },
     {
       en: [
         "Pre-eclampsia can worsen or appear in the first days after birth",
-        "It is only routine paperwork",
-        "Her pressure cannot change now",
-        "It checks the baby's pressure"
+        "It is only routine paperwork with no clinical purpose at all for her care",
+        "Her blood pressure cannot change now that her baby has been born safely",
+        "It checks the baby blood pressure through the mother arm during feeding"
       ],
       ar: [
         "يمكن أن يتفاقم تسمم الحمل أو يظهر في الأيام الأولى بعد الولادة",
-        "أنه مجرد عمل روتيني ورقي",
-        "لا يمكن لضغطها أن يتغير الآن",
-        "إنه يتحقق من ضغط الطفل"
+        "أنه مجرد عمل روتيني ورقي دون أي غرض سريري إطلاقاً لرعايتها الصحية",
+        "لا يمكن لضغطها أن يتغير الآن بعد ولادة طفلها بأمان وسلامة",
+        "إنه يتحقق من ضغط الطفل عبر ذراع الأم نفسها أثناء الرضاعة"
       ]
     },
     {
       en: [
         "Temperature 36.2 with poor feeding and lethargy",
-        "A wet nappy",
-        "Hiccups after feeds",
-        "A startle reflex"
+        "A wet nappy changed after a good breastfeed today",
+        "Hiccups after feeds at the breast each time",
+        "A startle reflex when a loud noise occurs nearby"
       ],
       ar: [
         "درجة الحرارة 36.2 مع ضعف الرضاعة والخمول",
-        "حفاضة مبللة",
-        "الفواق (الزغطة) بعد الرضعات",
-        "منعكس الجففل"
+        "حفاضة مبللة تم تغييرها بعد رضعة جيدة اليوم",
+        "الفواق (الزغطة) بعد الرضعات من الثدي كل مرة",
+        "منعكس الجففل عند حدوث صوت عالٍ بالقرب منه"
       ]
     },
     {
       en: [
         "Correct maternal blood pressure and position, then reassess the fetal heart rate",
-        "Ignore the fetal trace",
-        "Deliver by any means at once without treating the mother",
-        "Give the mother oral fluids"
+        "Ignore the fetal heart trace completely and do nothing for mother or baby at all",
+        "Deliver by any means at once without treating the mother hypotension first at all",
+        "Give the mother oral fluids to drink and wait for spontaneous improvement"
       ],
       ar: [
         "تصحيح ضغط الدم الأمومي ووضعيتها، ثم إعادة تقييم معدل ضربات قلب الجنين",
-        "تجاهل التخطيط الجنيني",
-        "التوليد بأي وسيلة فوراً دون علاج الأم",
-        "إعطاء الأم سوائل فموية"
+        "تجاهل التخطيط الجنيني تماماً وعدم فعل أي شيء للأم أو الطفل إطلاقاً",
+        "التوليد بأي وسيلة فوراً دون علاج الأم من انخفاض ضغط الدم أولاً إطلاقاً",
+        "إعطاء الأم سوائل فموية للشرب والانتظار حتى يحدث تحسن تلقائي"
       ]
     },
     {
       en: [
         "Escalate for manual removal with analgesia, IV access and blood available",
-        "Pull the cord hard",
-        "Give oxytocin and send her home",
-        "Wait 6 hours before acting"
+        "Pull the umbilical cord hard to drag the retained placenta out by force today",
+        "Give oxytocin and send her home without removing the retained placenta",
+        "Wait 6 hours before acting, whatever the amount of bleeding she has"
       ],
       ar: [
         "التصعيد للإزالة اليدوية مع المسكنات، وتوفير الوريد والدم",
-        "سحب الحبل السري بقوة",
-        "إعطاء الأوكسيتوسين وإرسالها إلى المنزل",
-        "انتظار 6 ساعات قبل التصرف"
+        "سحب الحبل السري بقوة لجر المشيمة المحتجزة إلى الخارج بالقوة",
+        "إعطاء الأوكسيتوسين وإرسالها إلى المنزل دون إزالة المشيمة المحتجزة",
+        "انتظار 6 ساعات قبل التصرف مهما كانت كمية النزيف لديها"
       ]
     },
     {
       en: [
         "Listen, explain what happened simply and reassure her that care was appropriate",
-        "Tell her not to think about it",
-        "Change the subject to feeding",
-        "Say haemorrhage is her fault"
+        "Tell her not to think about it and to forget the whole experience completely now",
+        "Change the subject to feeding her baby whenever she mentions the haemorrhage",
+        "Say the haemorrhage was her fault because of something she did wrong herself"
       ],
       ar: [
         "الاستماع، وشرح ما حدث ببساطة وطمأنتها بأن الرعاية كانت مناسبة",
-        "إخبارها ألا تفكر في الأمر",
-        "تغيير الموضوع إلى الرضاعة",
-        "القول بأن النزيف خطؤها"
+        "إخبارها ألا تفكر في الأمر وأن تنسى التجربة بأكملها تماماً الآن",
+        "تغيير الموضوع إلى الرضاعة كلما ذكرت حدوث النزيف لها أثناء الحديث",
+        "القول بأن النزيف خطؤها بسبب شيء فعلته بشكل خاطئ بنفسها"
       ]
     }
   ],
@@ -6981,15 +6981,15 @@ export default {
     {
       en: [
         "Blood pressure and urine protein",
-        "Chest X-ray",
-        "Bone density scan",
-        "Vision test only"
+        "Chest X-ray image of lungs and heart together",
+        "Bone density scan of hips and spine together",
+        "Vision test only, checked at booking visit"
       ],
       ar: [
         "ضغط الدم وبروتين البول",
-        "تصوير الصدر بالأشعة السينية",
-        "فحص كثافة العظام",
-        "فحص النظر فقط"
+        "تصوير الصدر بالأشعة السينية للرئتين والقلب",
+        "فحص كثافة العظام للوركين والعمود الفقري",
+        "فحص النظر فقط المفحوص عند زيارة الحجز"
       ]
     },
     {
@@ -7023,127 +7023,127 @@ export default {
     {
       en: [
         "Fetal heart rate pattern",
-        "Maternal hair loss",
-        "Fundal height",
-        "Nipple colour"
+        "Maternal hair loss during pregnancy months",
+        "Fundal height measured with tape measure",
+        "Nipple colour change in pregnancy time"
       ],
       ar: [
         "نمط معدل ضربات قلب الجنين",
-        "تساقط شعر الأم",
-        "ارتفاع قاع الرحم",
-        "لون الحلمة"
+        "تساقط شعر الأم أثناء أشهر الحمل",
+        "ارتفاع قاع الرحم المقاس بشريط القياس",
+        "لون الحلمة وتغيره أثناء فترة الحمل"
       ]
     },
     {
       en: [
         "Urgent antihypertensive treatment and magnesium sulfate assessment",
-        "Rest and review tomorrow",
-        "Oral iron",
-        "Discharge home"
+        "Rest at home and review tomorrow morning in clinic as a routine appointment",
+        "Oral iron tablets given for presumed anaemia symptoms without assessment",
+        "Discharge home from hospital without any treatment or follow-up today"
       ],
       ar: [
         "علاج طارئ خافض للضغط وتقييم كبريتات المغنيسيوم",
-        "الراحة والمراجعة غداً",
-        "حديد فموي",
-        "الخروج إلى المنزل"
+        "الراحة والمراجعة غداً صباحاً في العيادة كموعد روتيني عادي",
+        "حديد فموي معطى لأعراض فقر دم مفترضة لديها دون تقييم",
+        "الخروج إلى المنزل دون أي علاج أو متابعة اليوم إطلاقاً"
       ]
     },
     {
       en: [
         "The specific observation to escalate",
-        "The number of visitors",
-        "The room number only",
-        "The baby's clothing"
+        "The number of visitors she had during the day",
+        "The room number only, with no clinical details",
+        "The baby clothing colour and size worn today"
       ],
       ar: [
         "الملاحظة المحددة الواجب تصعيدها",
-        "عدد الزوار",
-        "رقم الغرفة فقط",
-        "ملابس الطفل"
+        "عدد الزوار الذين زاروها أثناء اليوم",
+        "رقم الغرفة فقط دون أي تفاصيل سريرية",
+        "ملابس الطفل لونها ومقاسها الملبوس اليوم"
       ]
     },
     {
       en: [
         "Assess for haemorrhage and retained products, and escalate",
-        "Reassure and document only",
-        "Advise more walking",
-        "Give a laxative"
+        "Reassure her and document only, without any assessment or escalation",
+        "Advise more walking around to help the lochia drain away",
+        "Give a laxative medicine to treat presumed constipation first"
       ],
       ar: [
         "التقييم للبحث عن نزيف ومواد محتجزة، والتصعيد",
-        "الطمأنة والتوثيق فقط",
-        "النصح بالمزيد من المشي",
-        "إعطاء ملين"
+        "الطمأنة والتوثيق فقط دون أي تقييم أو تصعيد للحالة",
+        "النصح بالمزيد من المشي للمساعدة في تصريف الهلابة",
+        "إعطاء ملين لعلاج إمساك مفترض أولاً قبل التقييم"
       ]
     },
     {
       en: [
         "Dry, cover the head and use skin-to-skin or a warm cot",
-        "Bath immediately after birth",
-        "Leave unwrapped for observation",
-        "Use a cold compress"
+        "Bath the baby immediately after birth in warm water in a cold room",
+        "Leave the baby unwrapped for observation in a cold room near window",
+        "Use a cold compress on the baby skin to cool him down quickly"
       ],
       ar: [
         "التجفيف، وتغطية الرأس، واستخدام التلامس الجلد للجلد أو سرير دافئ",
-        "الاستحمام فوراً بعد الولادة",
-        "الترك مكشوفاً للمراقبة",
-        "استخدام كمادة باردة"
+        "الاستحمام فوراً بعد الولادة في ماء دافئ للطفل في غرفة باردة الحرارة",
+        "الترك مكشوفاً للمراقبة في غرفة باردة الحرارة قرب النافذة",
+        "استخدام كمادة باردة على جلد الطفل لتبريده بسرعة كبيرة"
       ]
     },
     {
       en: [
         "Start the newborn resuscitation algorithm with warmth, drying and airway positioning",
-        "Weigh the baby",
-        "Give an oral feed",
-        "Call the parents first"
+        "Weigh the baby on the scales before starting any resuscitation steps at all today now",
+        "Give an oral feed of milk to stimulate the baby to breathe by himself now",
+        "Call the parents first to come and see the baby before starting resuscitation"
       ],
       ar: [
         "بدء خوارزمية إنعاش الوليد بالدفء، والتجفيف، وتعديل وضعية مجرى الهواء",
-        "وزن الطفل",
-        "إعطاء رضاعة فموية",
-        "الاتصال بالوالدين أولاً"
+        "وزن الطفل على الميزان قبل بدء أي خطوات إنعاش على الإطلاق اليوم تماماً",
+        "إعطاء رضاعة فموية من الحليب لتحفيز الطفل على التنفس بنفسه الآن",
+        "الاتصال بالوالدين أولاً للحضور ورؤية الطفل قبل بدء الإنعاش"
       ]
     },
     {
       en: [
         "Treat as possible chorioamnionitis: cultures, antibiotics, fluids and fetal monitoring with escalation",
-        "Give paracetamol and wait",
-        "Send home",
-        "Stop monitoring to let her rest"
+        "Give paracetamol for the fever and wait several hours without any monitoring or escalation at all today",
+        "Send her home to rest in bed and return only if she feels much worse tomorrow morning",
+        "Stop fetal monitoring completely to let her rest undisturbed in a quiet dark room alone"
       ],
       ar: [
         "التعامل معها كاحتمال التهاب المشيماء والسلوس: مزارع، مضادات حيوية، سوائل ومراقبة الجنين مع التصعيد",
-        "إعطاء باراسيتامول والانتظار",
-        "الإرسال إلى المنزل",
-        "إيقاف المراقبة لتركها ترتاح"
+        "إعطاء باراسيتامول والانتظار عدة ساعات دون مراقبة أو تصعيد للحالة إطلاقاً على الإطلاق اليوم كاملاً دون متابعة",
+        "الإرسال إلى المنزل للراحة في الفراش والعودة فقط إذا شعرت بسوء أكبر غداً صباحاً",
+        "إيقاف المراقبة لتركها ترتاح دون إزعاج في غرفة هادئة مظلمة وحدها تماماً دون أي متابعة"
       ]
     },
     {
       en: [
         "They reveal system gaps before a patient is harmed",
-        "They are only for legal records",
-        "They punish individuals",
-        "They replace incident reviews"
+        "They are only for legal records kept by hospital management",
+        "They punish individuals who made mistakes during clinical care",
+        "They replace incident reviews and learning from adverse events"
       ],
       ar: [
         "إنها تكشف الثغرات النظامية قبل أن يتعرض المريض للضرر",
-        "هي فقط للسجلات القانونية",
-        "إنها تعاقب الأفراد",
-        "إنها تحل محل مراجعات الحوادث"
+        "هي فقط للسجلات القانونية التي تحتفظ بها إدارة المستشفى",
+        "إنها تعاقب الأفراد الذين ارتكبوا أخطاء أثناء الرعاية",
+        "إنها تحل محل مراجعات الحوادث والتعلم من الأحداث"
       ]
     },
     {
       en: [
         "Assess both, treat the mother's physiology first, escalate early and communicate clearly",
-        "Treat the baby first in every situation",
-        "Wait for the doctor before any assessment",
-        "Document after the shift ends"
+        "Treat the baby first in every situation, whatever the mother condition may be at the time",
+        "Wait for the doctor to arrive before doing any assessment of mother or baby at all",
+        "Document everything only after the nursing shift ends and handover is complete"
       ],
       ar: [
         "تقييم كتلتهما، معالجة فسيولوجيا الأم أولاً، التصعيد المبكر والتواصل بوضوح",
-        "معالجة الطفل أولاً في كل موقف",
-        "انتظار الطبيب قبل أي تقييم",
-        "التوثيق بعد انتهاء المناوبة"
+        "معالجة الطفل أولاً في كل موقف مهما كانت حالة الأم في ذلك الوقت الحرج جداً للغاية",
+        "انتظار الطبيب قبل أي تقييم للأم أو الطفل على الإطلاق تماماً",
+        "التوثيق بعد انتهاء المناوبة واكتمال تسليم الرعاية للطاقم التالي"
       ]
     }
   ]

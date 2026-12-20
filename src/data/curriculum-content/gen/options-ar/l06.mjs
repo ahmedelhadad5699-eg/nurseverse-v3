@@ -37,15 +37,15 @@ export default {
     {
       en: [
         "binding to a receptor, enzyme, transporter or channel",
-        "changing the patient’s diet",
-        "altering body temperature only",
-        "replacing blood"
+        "changing the patient's diet to low-sodium meals only during mealtimes in the clinical setting",
+        "altering body temperature only with scheduled antipyretics and not other interventions",
+        "replacing blood products in the operating room for surgical prophylaxis before the incision time"
       ],
       ar: [
         "الارتباط بمستقبل أو إنزيم أو ناقل أو قناة",
-        "تغيير النظام الغذائي للمريض",
-        "تغيير درجة حرارة الجسم فقط",
-        "استبدال الدم"
+        "تغيير النظام الغذائي للمريض إلى وجبات منخفضة الصوديوم فقط خلال أوقات الوجبات في البيئة السريرية",
+        "تعديل درجة حرارة الجسم باستخدام خافضات الحرارة المحددة في الجدول الزمني فقط، دون اللجوء إلى تدخلات أخرى",
+        "استبدال مستحضرات الدم في غرفة العمليات لأغراض الوقاية الجراحية قبل إجراء الشق الجراحي"
       ]
     },
     {
@@ -65,15 +65,15 @@ export default {
     {
       en: [
         "stop and clarify with the prescriber before giving",
-        "give it as prescribed",
-        "give half the dose",
-        "ask a colleague to give it"
+        "administer the full prescribed quantity immediately",
+        "give exactly half the prescribed amount",
+        "ask a colleague to give it on the surgical floor"
       ],
       ar: [
         "التوقف والتوضيح مع الطبيب الوامف قبل الإعطاء",
-        "إعطاؤه كما وُصف",
-        "إعطاء نصف الجرعة",
-        "الطلب من زميل إعطاءه"
+        "قم بإعطاء الكمية الكاملة الموصوفة على الفور",
+        "إعطاء نصف الكمية الموصوفة بالضبط",
+        "اطلب من أحد الزملاء أن يقدمها في جناح الجراحة"
       ]
     },
     {
@@ -93,29 +93,29 @@ export default {
     {
       en: [
         "Why is this prescribed, and what must I monitor?",
-        "What colour is the tablet?",
-        "Who else is on this drug?",
-        "How much does it cost?"
+        "ask the tablet's manufacturer name for the packaging details",
+        "check which other patients are receiving this drug",
+        "How much does it cost per prescription?"
       ],
       ar: [
         "لماذا وُصف هذا، وما الذي يجب أن أراقب؟",
-        "ما لون القرص؟",
-        "من غيره يتناول هذا الدواء؟",
-        "كم يبلغ سعره؟"
+        "اسأل الشركة المصنعة للجهاز اللوحي عن تفاصيل العبوة",
+        "تحقق من المرضى الآخرين الذين يتلقون هذا الدواء",
+        "كم تبلغ تكلفة كل وصفة طبية؟"
       ]
     },
     {
       en: [
         "can occur at any dose and is often unpredictable",
-        "only happens with overdoses",
-        "is always mild",
-        "only occurs with injections"
+        "only happens with intentional overdoses and is therefore dose-dependent",
+        "is always mild and easily reversible",
+        "only occurs with injections and never with oral medications"
       ],
       ar: [
         "يمكن أن يحدث بأي جرعة وغالباً ما يكون غير متوقع",
-        "يحدث فقط مع الجرعات الزائدة",
-        "يكون خفيفاً دائماً",
-        "يحدث فقط مع الحقن"
+        "ولا يحدث ذلك إلا في حالات الجرعات الزائدة المتعمدة، ولذلك فهو يعتمد على الجرعة",
+        "تكون دائمًا خفيفة ويمكن عكسها بسهولة",
+        "يحدث ذلك فقط عند الحقن، ولا يحدث أبدًا عند تناول الأدوية عن طريق الفم"
       ]
     },
     {
@@ -135,43 +135,43 @@ export default {
     {
       en: [
         "record it as an unverified allergy, investigate the drug history and avoid giving a similar agent",
-        "ignore it as unconfirmed",
-        "give the drug and observe",
-        "record a specific drug allergy without evidence"
+        "ignore it as unconfirmed and skip assessment during the busiest part of the morning medication pass",
+        "give the drug and carefully observe for any mild rash or itching on the skin while continuing the scheduled dose",
+        "record a specific drug allergy in the chart without any documented prior reaction evidence from the patient chart"
       ],
       ar: [
         "تسجيله كحساسية غير مؤكدة، والتحقق من التاريخ الدوائي وتجنب إعطاء عامل مشابه",
-        "تجاهله لكونه غير مؤكد",
-        "إعطاء الدواء والمراقبة",
-        "تسجيل حساسية دوائية محددة بدون دليل"
+        "تجاهل الأمر باعتباره غير مؤكد وتخطي عملية التقييم خلال أكثر أوقات توزيع الأدوية ازدحامًا في الصباح",
+        "أعطِ الدواء وراقب بعناية ظهور أي طفح جلدي خفيف أو حكة في الجلد مع الاستمرار في إعطاء الجرعة المقررة",
+        "تسجيل حساسية دوائية محددة في الملف الطبي دون وجود أي دليل موثق على حدوث رد فعل سابق في ملف المريض"
       ]
     },
     {
       en: [
         "explain the different mechanisms if known, and check with the team if unsure",
-        "say it is the doctor’s decision",
-        "tell them to take only one",
-        "change the subject"
+        "say it is solely the doctor’s decision and not the nurse’s responsibility",
+        "tell them to take only one of the prescribed medications and discard the other immediately",
+        "the nurse changes the subject to avoid discussing medication details with the patient"
       ],
       ar: [
         "شرح الميكانيزمات المختلفة إن وُجدت، والتحقق مع الفريق إن لم تكن متأكداً",
-        "القول إنه قرار الطبيب",
-        "إخبارهم بتناول واحد فقط",
-        "تغيير الموضوع"
+        "يقولون إن الأمر يعود إلى قرار الطبيب وحده، ولا يقع على عاتق الممرضة",
+        "أخبرهم بأن يتناولوا دواءً واحدًا فقط من الأدوية الموصوفة وأن يتخلصوا من الآخر على الفور",
+        "تغير الممرضة موضوع الحديث لتجنب مناقشة تفاصيل الأدوية مع المريض"
       ]
     },
     {
       en: [
         "Using generic names, tall-man lettering and reading the indication, not just the name",
-        "Relying on the label colour",
-        "Using brand names consistently",
-        "Asking the patient to confirm the name"
+        "Relying solely on the outer label colour to identify the drug on the medication chart",
+        "Using brand names consistently throughout the medication chart to match the prescription",
+        "Asking the patient to repeat the exact drug name aloud at the bedside before administration"
       ],
       ar: [
         "استخدام الأسماء العامة، والحروف المميزة، وقراءة الاستطباب وليس الاسم فقط",
-        "الاعتماد على لون الملصق",
-        "استخدام أسماء العلامات التجارية باستمرار",
-        "طلب تأكيد الاسم من المريض"
+        "الاعتماد حصريًّا على لون الملصق الخارجي لتحديد الدواء في جدول الأدوية",
+        "استخدام الأسماء التجارية بشكل متسق في جميع أجزاء جدول الأدوية لتتوافق مع الوصفة الطبية",
+        "مطالبة المريض بتكرار اسم الدواء بالضبط بصوت عالٍ بجانب السرير قبل إعطائه"
       ]
     }
   ],
@@ -179,15 +179,15 @@ export default {
     {
       en: [
         "the site of administration into the bloodstream",
-        "the blood into the tissues",
-        "the liver into the bile",
-        "the kidney into the urine"
+        "the blood into the interstitial tissues throughout the body",
+        "the liver into the bile ducts for excretion",
+        "the renal cortex into the collecting system of the urine"
       ],
       ar: [
         "موقع الإعطاء إلى مجرى الدم",
-        "الدم إلى الأنسجة",
-        "الكبد إلى الصفراء",
-        "الكلى إلى البول"
+        "الدم إلى الأنسجة الخلالية في جميع أنحاء الجسم",
+        "من الكبد إلى القنوات الصفراوية لإفرازها",
+        "من قشرة الكلى إلى الجهاز المجمع للبول"
       ]
     },
     {
@@ -207,43 +207,43 @@ export default {
     {
       en: [
         "small intestine",
-        "stomach",
-        "colon",
-        "mouth"
+        "the stomach wall",
+        "the colon lining",
+        "the mouth mucosa"
       ],
       ar: [
         "الأمعاء الدقيقة",
-        "المعدة",
-        "القولون",
-        "الفم"
+        "جدار المعدة",
+        "بطانة القولون",
+        "الغشاء المخاطي للفم"
       ]
     },
     {
       en: [
         "avoid the gut and first-pass liver metabolism and act quickly",
-        "improve the taste",
-        "reduce the dose only",
-        "prevent addiction"
+        "improve the tablet's bitter flavor while orally swallowing in a hospital nursing unit setting",
+        "reduce the prescribed dose only without ever checking serum blood levels in the outpatient clinic",
+        "prevent substance dependence in chronic pain management across long-term therapy rehabilitation"
       ],
       ar: [
         "تجنب القناة الهضمية والتمثيل الغذائي الأولي في الكبد والعمل بسرعة",
-        "تحسين الطعم",
-        "تقليل الجرعة فقط",
-        "منع الإدمان"
+        "تحسين المذاق المر للقرص عند تناوله عن طريق الفم في وحدة التمريض بالمستشفى",
+        "تخفيض الجرعة الموصوفة فقط دون إجراء أي فحص لمستويات الدواء في مصل الدم في العيادة الخارجية",
+        "الوقاية من الإدمان على المواد المخدرة في إدارة الألم المزمن خلال مراحل العلاج وإعادة التأهيل على المدى الطويل"
       ]
     },
     {
       en: [
         "ask for an alternative route rather than deciding alone",
-        "crush the tablets in water",
-        "give them anyway",
-        "stop all medicines"
+        "administer the oral dosage forms crushed into fluid after confirming the prescription",
+        "give the scheduled medication doses through the gastrointestinal tract despite the emesis",
+        "stop all medicines indefinitely without consulting the prescriber or documenting the reason"
       ],
       ar: [
         "طلب طريق بديل بدلاً من اتخاذ القرار بمفردك",
-        "طحن الأقراص في الماء",
-        "إعطاؤها على أي حال",
-        "إيقاف جميع الأدوية"
+        "يُعطى الدواء في صيغ الجرعات الفموية بعد سحقها وخلطها مع سائل، وذلك بعد التأكد من صحة الوصفة الطبية",
+        "إعطاء الجرعات المقررة من الدواء عبر الجهاز الهضمي رغم حدوث القيء",
+        "التوقف عن تناول جميع الأدوية إلى أجل غير مسمى دون استشارة الطبيب الذي وصفها أو توثيق السبب"
       ]
     },
     {
@@ -277,43 +277,43 @@ export default {
     {
       en: [
         "check the correct formulation, give it separately and flush the tube",
-        "mix it into the feed",
-        "give the intravenous form by tube",
-        "skip the dose"
+        "Blend the tablets directly into the continuous enteral feeding solution without verification",
+        "Administer the parenteral formulation via the nasogastric tube as a substitute",
+        "Omit the scheduled dose from the medication administration record"
       ],
       ar: [
         "التحقق من الصياغة الصحيحة، وإعطاؤه بشكل منفصل وغسل الأنبوب",
-        "خلطه في التغذية",
-        "إعطاء الشكل الوريدي عبر الأنبوب",
-        "تخطي الجرعة"
+        "قم بخلط الأقراص مباشرةً في محلول التغذية المعوية المستمرة دون التحقق من ذلك",
+        "يُعطى المستحضر الحقني عبر الأنبوب الأنفي-المعدي كبديل",
+        "احذف الجرعة المقررة من سجل إعطاء الأدوية"
       ]
     },
     {
       en: [
         "The amount reaching the circulation differs",
-        "The drug changes colour",
-        "The packaging differs",
-        "Patients prefer it"
+        "The drug tablet changes colour if stored at room temperature",
+        "The packaging differs depending on the storage method",
+        "Patients prefer it due to faster absorption rates"
       ],
       ar: [
         "الكمية التي تصل إلى الدوران مختلفة",
-        "الدواء يتغير لونه",
-        "التغليف مختلف",
-        "المرضى يفضلونه"
+        "يتغير لون قرص الدواء إذا تم تخزينه في درجة حرارة الغرفة",
+        "تختلف العبوة باختلاف طريقة التخزين",
+        "يفضلها المرضى بسبب معدلات امتصاصها الأسرع"
       ]
     },
     {
       en: [
         "separate the drug from the feed by pausing and flushing, as advised",
-        "mix it in the feed",
-        "give a double dose",
-        "stop the feed permanently"
+        "mix the tablet or capsule directly into the enteral feed",
+        "give a double dose to overcome the binding effect and absorption issues",
+        "stop the feed permanently and administer the drug through a separate line"
       ],
       ar: [
         "فصل الدواء عن التغذية بالإيقاف والغسل، حسب التوجيهات",
-        "خلطه في التغذية",
-        "إعطاء جرعة مزدوجة",
-        "إيقاف التغذية بشكل دائم"
+        "قم بخلط القرص أو الكبسولة مباشرةً في التغذية المعوية",
+        "إعطاء جرعة مضاعفة للتغلب على تأثير الارتباط ومشاكل الامتصاص",
+        "إيقاف التغذية بشكل دائم وإعطاء الدواء عبر خط منفصل"
       ]
     },
     {
@@ -333,15 +333,15 @@ export default {
     {
       en: [
         "Use the route the patient can tolerate and the order specifies, and never substitute alone",
-        "Choose the easiest route",
-        "Prefer oral whenever possible regardless",
-        "Ask the family to choose"
+        "Choose the easiest route for nursing convenience regardless of the prescribed order",
+        "Prefer the oral route whenever possible regardless of the patient's condition or the order",
+        "Ask the family to choose whichever route they prefer for the patient"
       ],
       ar: [
         "استخدام الطريق الذي يطاق المريض ويحدده الأمر، وعدم الاستبدال بمفردك أبداً",
-        "اختيار الطريق الأسهل",
-        "تفضيل الفموي كلما أمكن بغض النظر",
-        "طلب اختيار العائلة"
+        "اختر الطريقة الأسهل لتسهيل الرضاعة بغض النظر عن الترتيب المحدد",
+        "يُفضل استخدام الطريق الفموي كلما أمكن ذلك، بغض النظر عن حالة المريض أو الوصفة الطبية",
+        "اطلب من الأسرة اختيار المسار الذي تفضله لنقل المريض"
       ]
     }
   ],
@@ -349,15 +349,15 @@ export default {
     {
       en: [
         "blood flow, tissue access and protein binding",
-        "the tablet colour",
-        "the patient’s height only",
-        "the time of day only"
+        "the specific printed label code on the tablet packaging",
+        "the patient’s seated stature measurement alone",
+        "the exact clock time when the medication was originally dispensed"
       ],
       ar: [
         "تدفق الدم، والوصول إلى الأنسجة، والارتباط بالبروتين",
-        "لون القرص",
-        "طول المريض فقط",
-        "وقت اليوم فقط"
+        "رمز الملصق المطبوع المحدد على عبوة الأقراص",
+        "قياس طول المريض وهو جالس فقط",
+        "الوقت المحدد بالساعة الذي تم فيه صرف الدواء لأول مرة"
       ]
     },
     {
@@ -377,15 +377,15 @@ export default {
     {
       en: [
         "some drugs cannot reach the central nervous system",
-        "all drugs enter the brain",
-        "no drug enters the brain",
+        "all medications freely cross into the brain parenchyma regardless of formulation",
+        "no drug enters the brain under any circumstances",
         "drugs enter only by injection"
       ],
       ar: [
         "بعض الأدوية لا تستطيع الوصول إلى الجهاز العصبي المركزي",
-        "جميع الأدوية تدخل الدماغ",
-        "لا يوجد دواء يدخل الدماغ",
-        "الأدوية تدخل عن طريق الحقن فقط"
+        "تنتقل جميع الأدوية بحرية إلى حمة الدماغ بغض النظر عن تركيبتها",
+        "لا يدخل أي عقار إلى الدماغ تحت أي ظرف من الظروف",
+        "لا يتم تعاطي المخدرات إلا عن طريق الحقن"
       ]
     },
     {
@@ -405,29 +405,29 @@ export default {
     {
       en: [
         "monitor closely for toxicity at a standard dose and report unusual effects",
-        "increase the dose",
-        "give it faster",
-        "assume it will be less effective"
+        "increase the prescribed dose without reassessment or pharmacy approval",
+        "give it faster through the intravenous line regardless of rate limits",
+        "assume the drug will have no therapeutic effect despite the prescribed indication"
       ],
       ar: [
         "المراقبة بحذر لحدوث سمية بجرعة عادية والإبلاغ عن الآثار غير العادية",
-        "زيادة الجرعة",
-        "إعطاؤه بشكل أسرع",
-        "افتراض أنه سيكون أقل فعالية"
+        "زيادة الجرعة الموصوفة دون إعادة تقييم أو موافقة الصيدلية",
+        "أعطه بسرعة أكبر عبر القسطرة الوريدية بغض النظر عن حدود السرعة المحددة",
+        "نفترض أن الدواء لن يكون له أي تأثير علاجي على الرغم من الاستطباب الموصوف"
       ]
     },
     {
       en: [
         "To reach a therapeutic level quickly in a large volume of distribution",
-        "To reduce the cost",
-        "To avoid monitoring",
-        "To replace the maintenance dose"
+        "To reduce the pharmacy dispensing budget expenses for outpatient prescriptions",
+        "To avoid necessary therapeutic drug monitoring checks in the intensive care unit",
+        "To replace the scheduled maintenance infusion entirely on the post-operative ward"
       ],
       ar: [
         "للوصول إلى مستوى علاجي بسرعة في حجم توزيع كبير",
-        "لتقليل التكلفة",
-        "لتجنب المراقبة",
-        "لاستبدال جرعة الصيانة"
+        "لتقليل نفقات ميزانية صرف الأدوية الخاصة بالوصفات الطبية للمرضى الخارجيين",
+        "لتجنب إجراء الفحوصات اللازمة لمراقبة الأدوية العلاجية في وحدة العناية المركزة",
+        "استبدال التسريب الخاص بالصيانة الدورية بالكامل في جناح ما بعد الجراحة"
       ]
     },
     {
@@ -461,29 +461,29 @@ export default {
     {
       en: [
         "less muscle and water, so a higher concentration",
-        "faster metabolism",
-        "greater protein binding",
-        "larger blood volume"
+        "faster metabolism due to increased hepatic enzyme activity",
+        "increased plasma protein binding extends half-life",
+        "decreased total body fluid volume"
       ],
       ar: [
         "كمية أقل من العضلات والماء، لذا تركيز أعلى",
-        "أيض أسرع",
-        "ارتباط أكبر بالبروتين",
-        "حجم دم أكبر"
+        "تسارع عملية التمثيل الغذائي نتيجة لزيادة نشاط الإنزيمات الكبدية",
+        "يزيد ارتباط البروتينات في البلازما من عمر النصف",
+        "انخفاض إجمالي حجم السوائل في الجسم"
       ]
     },
     {
       en: [
         "displacement increasing the free fraction",
-        "reduced absorption",
-        "faster excretion",
-        "an allergic reaction"
+        "reduced absorption, affecting drug bioavailability in the gut",
+        "faster excretion, increasing renal clearance of active metabolites",
+        "an allergic reaction, presenting as urticaria post-administration"
       ],
       ar: [
         "الإزاحة تزيد من الكسر الحر",
-        "انخفاض الامتصاص",
-        "إطراح أسرع",
-        "تفاعل تحسسي"
+        "انخفاض الامتصاص، مما يؤثر على التوافر البيولوجي للدواء في الأمعاء",
+        "إفراز أسرع، وزيادة التصفية الكلوية للمستقلبات النشطة",
+        "رد فعل تحسسي، يتجلى في شكل شرى بعد تناول الدواء"
       ]
     },
     {
@@ -503,15 +503,15 @@ export default {
     {
       en: [
         "The same dose can produce different concentrations in different patients",
-        "Distribution does not affect dosing",
-        "Only the liver matters",
-        "Binding has no clinical effect"
+        "Distribution does not affect dosing decisions in clinical practice",
+        "Only the liver matters for drug distribution, rendering other factors irrelevant",
+        "Plasma protein interaction displacement has no measurable impact on drug availability or effect"
       ],
       ar: [
         "الجرعة نفسها يمكن أن تنتج تراكيز مختلفة في مرضى مختلفين",
-        "التوزيع لا يؤثر على الجرعات",
-        "الكبد مهم فقط",
-        "الارتباط ليس له تأثير سريري"
+        "لا يؤثر التوزيع على قرارات تحديد الجرعة في الممارسة السريرية",
+        "لا يهم سوى الكبد في توزيع الدواء، مما يجعل العوامل الأخرى غير ذات صلة",
+        "لا يؤثر إزاحة تفاعل البروتينات البلازمية بشكل ملموس على توافر الدواء أو تأثيره"
       ]
     }
   ],
@@ -519,29 +519,29 @@ export default {
     {
       en: [
         "less active and more water-soluble for excretion",
-        "more active and fat-soluble",
-        "larger in molecular size",
-        "unable to leave the liver"
+        "more active and fat-soluble so it accumulates in tissues",
+        "larger in molecular size so it stays in the bloodstream",
+        "unable to leave the liver due to enzyme saturation"
       ],
       ar: [
         "أقل نشاطاً وأكثر ذوباناً في الماء للإطراح",
-        "أنشط وأكثر ذوباناً في الدهون",
-        "أكبر في الحجم الجزيئي",
-        "غير قادر على مغادرة الكبد"
+        "أكثر نشاطًا وقابلية للذوبان في الدهون، لذا يتراكم في الأنسجة",
+        "أكبر من حيث الحجم الجزيئي، لذا فإنه يبقى في مجرى الدم",
+        "غير قادر على مغادرة الكبد بسبب تشبع الإنزيمات"
       ]
     },
     {
       en: [
         "an oral dose may be much larger than an intravenous dose",
-        "oral drugs act faster",
-        "liver disease has no effect",
-        "all drugs are prodrugs"
+        "oral administration results in quicker peak plasma levels",
+        "liver disease has no effect on drug metabolism processes",
+        "all drugs are prodrugs and require activation in the gut"
       ],
       ar: [
         "الجرعة الفموية قد تكون أكبر بكثير من الجرعة الوريدية",
-        "الأدوية الفموية تعمل بشكل أسرع",
-        "مرض الكبد ليس له تأثير",
-        "جميع الأدوية طلائع أدويّة"
+        "يؤدي تناول الدواء عن طريق الفم إلى بلوغ مستويات الذروة في البلازما بشكل أسرع",
+        "لا تؤثر أمراض الكبد على عمليات استقلاب الأدوية",
+        "جميع الأدوية هي أدوية أولية وتحتاج إلى تنشيط في الأمعاء"
       ]
     },
     {
@@ -603,85 +603,85 @@ export default {
     {
       en: [
         "add up the total daily paracetamol and prevent overdose",
-        "ignore the combination product",
-        "give an extra dose for pain",
-        "stop all analgesia"
+        "overlook the combination product's paracetamol content entirely",
+        "administer an additional dose for breakthrough pain",
+        "cease all analgesia immediately and contact the pharmacy for alternative options"
       ],
       ar: [
         "جمع إجمالي الباراسيتامول اليومي ومنع الجرعة الزائدة",
-        "تجاهل المنتج المركب",
-        "إعطاء جرعة إضافية للألم",
-        "إيقاف جميع المسكنات"
+        "تجاهل محتوى الباراسيتامول في المنتج المركب تمامًا",
+        "إعطاء جرعة إضافية لعلاج الألم المفاجئ",
+        "أوقف استخدام جميع المسكنات على الفور واتصل بالصيدلية للاستفسار عن الخيارات البديلة"
       ]
     },
     {
       en: [
         "A rising international normalised ratio and low albumin",
-        "A high platelet count",
-        "A low white cell count",
-        "A raised potassium"
+        "A high platelet count observed in a routine metabolic panel",
+        "A low white cell count detected in the differential",
+        "A raised potassium measured on the arterial blood gas"
       ],
       ar: [
         "ارتفاع النسبة المعيارية الدولية (INR) وألبومين منخفض",
-        "ارتفاع تعداد الصفائح",
-        "انخفاض تعداد خلايا الدم البيضاء",
-        "بوتاسيوم مرتفع"
+        "لوحظ ارتفاع في عدد الصفائح الدموية خلال فحص الأيض الروتيني",
+        "تم الكشف عن انخفاض في عدد خلايا الدم البيضاء في الفحص التفاضلي",
+        "ارتفاع مستوى البوتاسيوم المقاس في تحليل غازات الدم الشرياني"
       ]
     },
     {
       en: [
         "Enzyme induction and inhibition take days to develop",
-        "The drug was not absorbed",
-        "The patient forgot doses",
+        "The drug was not absorbed because it was taken with food",
+        "The patient forgot doses so the blood levels did not peak until day five",
         "Interactions are always immediate"
       ],
       ar: [
         "التحريض والتبييض الإنزيمي يستغرقان أيامهما للتطور",
-        "الدواء لم يُمتص",
-        "المريض نسي الجرعات",
-        "التفاعلات فورية دائماً"
+        "لم يتم امتصاص الدواء لأنه تم تناوله مع الطعام",
+        "نسي المريض تناول بعض الجرعات، لذا لم تصل مستويات الدواء في الدم إلى ذروتها إلا في اليوم الخامس",
+        "التفاعلات تكون دائمًا فورية"
       ]
     },
     {
       en: [
         "consider accumulation from reduced metabolism and escalate",
-        "increase the dose for pain",
-        "assume it is dementia",
-        "give a stimulant"
+        "increase the dose for pain management in an elderly patient with renal impairment",
+        "assume it is dementia and discontinue all analgesics",
+        "give a stimulant to counteract the opioid-induced sedation"
       ],
       ar: [
         "اعتبار التراكم الناتج عن انخفاض الأيض والتصعيد",
-        "زيادة الجرعة للألم",
-        "افتراض أنه خرف",
-        "إعطاء منبه"
+        "زيادة الجرعة لتخفيف الألم لدى مريض مسن يعاني من قصور كلوي",
+        "افترض أنه خرف وأوقف جميع المسكنات",
+        "إعطاء منبه لمواجهة التخدير الناجم عن الأفيونيات"
       ]
     },
     {
       en: [
         "A patient with cirrhosis on a narrow-therapeutic-index drug",
-        "A patient with a healed fracture",
-        "A patient on a vitamin",
-        "A patient with mild eczema"
+        "A patient with a healed tibial fracture requires routine observation",
+        "A patient on a multivitamin supplement requires standard monitoring",
+        "A patient with mild eczema requires topical treatment only"
       ],
       ar: [
         "مريض يعاني من تشمع كبد على دواء ذي نافذة علاجية ضيقة",
-        "مريض لديه كسراً ملتئماً",
-        "مريض يتناول فيتامينات",
-        "مريض يعاني من إكزيما خفيفة"
+        "يحتاج المريض الذي تعافى من كسر في عظم الساق إلى مراقبة روتينية",
+        "يحتاج المريض الذي يتناول مكملًا متعدد الفيتامينات إلى مراقبة منتظمة",
+        "يحتاج المريض المصاب بالإكزيما الخفيفة إلى العلاج الموضعي فقط"
       ]
     },
     {
       en: [
         "Start low, go slow, review the effect and avoid duplicate paracetamol",
-        "Use standard adult doses",
-        "Avoid all drugs",
-        "Double the dose to compensate"
+        "prescribe regular full standard adult dosing amounts without adjusting for renal function",
+        "Avoid all drugs including those absolutely necessary for symptom control",
+        "increase the dose quantity to twice the usual amount for faster relief"
       ],
       ar: [
         "ابدأ منخفضاً، وتط ببطء، وراجع التأثير وتجنب تكرار الباراسيتامول",
-        "استخدم جرعات البالغين العادية",
-        "تجنب جميع الأدوية",
-        "مضاعفة الجرعة للتعويض"
+        "وصف الجرعات القياسية الكاملة المعتادة للبالغين دون تعديلها وفقًا لوظيفة الكلى",
+        "تجنب جميع الأدوية، بما في ذلك تلك الضرورية للغاية للسيطرة على الأعراض",
+        "زيادة كمية الجرعة إلى ضعف الكمية المعتادة للحصول على راحة أسرع"
       ]
     }
   ],
@@ -745,15 +745,15 @@ export default {
     {
       en: [
         "check creatinine and eGFR and confirm the dose is adjusted",
-        "give the standard dose",
-        "give it more often",
-        "stop all drugs"
+        "give the fixed commercial dose regardless of kidney function",
+        "give it at the regular schedule without any dose recalculation",
+        "stop all renally cleared medications immediately without consulting the prescriber"
       ],
       ar: [
         "فحص الكرياتينين ومعدل الترشيح الكبيري eGFR والتأكد من تعديل الجرعة",
-        "إعطاء الجرعة القياسية",
-        "إعطاؤه بتكرار أكبر",
-        "إيقاف جميع الأدوية"
+        "يجب إعطاء الجرعة التجارية المحددة بغض النظر عن وظائف الكلى",
+        "اعطها وفقًا للجدول الزمني المعتاد دون إعادة حساب الجرعة",
+        "التوقف فورًا عن تناول جميع الأدوية التي يتم إفرازها عن طريق الكلى دون استشارة الطبيب الذي وصفها"
       ]
     },
     {
@@ -787,71 +787,71 @@ export default {
     {
       en: [
         "Falling urine output with rising creatinine",
-        "A normal urine output",
-        "A stable weight",
-        "A mild headache"
+        "A normal urine output with stable kidney function throughout the admission",
+        "A stable weight without fluid changes",
+        "A mild headache as the primary concern"
       ],
       ar: [
         "انخفاض إخراج البول مع ارتفاع الكرياتينين",
-        "إخراج بول طبيعي",
-        "وزن مستقر",
-        "صداع خفيف"
+        "كمية بول طبيعية مع وظيفة كلوية مستقرة طوال فترة الإقامة في المستشفى",
+        "وزن ثابت دون تغيرات في كمية السوائل",
+        "صداع خفيف باعتباره المشكلة الرئيسية"
       ]
     },
     {
       en: [
         "check how many half-lives have passed and confirm the plan with the team",
-        "assume it is fully gone",
-        "give an extra dose",
-        "restart it immediately"
+        "assume complete elimination after one half-life and proceed with surgery without further assessment",
+        "administer an additional loading dose before surgery to ensure therapeutic levels are maintained",
+        "restart the medication regimen without delay despite the preoperative hold"
       ],
       ar: [
         "فحص عدد أعمار النصف التي مضت وتأكيد الخطة مع الفريق",
-        "افتراض أنه زال تماماً",
-        "إعطاء جرعة إضافية",
-        "إعادة البدء به فوراً"
+        "نفترض التخلص التام من المادة بعد مرور نصف عمرها، ونشرع في إجراء الجراحة دون إجراء مزيد من التقييم",
+        "إعطاء جرعة تحميلية إضافية قبل الجراحة لضمان الحفاظ على المستويات العلاجية",
+        "استئناف نظام العلاج دون تأخير على الرغم من التوقف المؤقت قبل الجراحة"
       ]
     },
     {
       en: [
         "report it and request a dose review before the next dose",
-        "continue the same dose",
-        "increase the dose",
-        "give the next dose early"
+        "continue the same intravenous antibiotic dose without assessing renal function trends",
+        "increase the maintenance dose of the renally cleared antibiotic to maintain therapeutic levels",
+        "administer the subsequent dose ahead of the prescribed interval"
       ],
       ar: [
         "الإبلاغ عنه وطلب مراجعة الجرعة قبل الجرعة التالية",
-        "الاستمرار بنفس الجرعة",
-        "زيادة الجرعة",
-        "إعطاء الجرعة التالية مبكراً"
+        "مواصلة إعطاء نفس جرعة المضاد الحيوي عن طريق الوريد دون تقييم اتجاهات وظائف الكلى",
+        "زيادة الجرعة الوقائية للمضاد الحيوي الذي يتم إفرازه عن طريق الكلى للحفاظ على المستويات العلاجية",
+        "تناول الجرعة التالية قبل انقضاء الفترة الزمنية المحددة"
       ]
     },
     {
       en: [
         "Absorption, distribution, metabolism and excretion all vary",
-        "Only the drug brand matters",
-        "Only body weight matters",
-        "Only the route matters"
+        "Only the drug brand matters when calculating individual requirements",
+        "the patient's body mass index is the exclusive variable",
+        "the method of administration is the only influencing factor"
       ],
       ar: [
         "الامتصاص والتوزيع والايض والإخراج كلها تختلف",
-        "العلامة التجارية للدواء وحدها المهمة",
-        "وزن الجسم وحده المهم",
-        "طريق الإعطاء وحده المهم"
+        "لا يُؤخذ في الاعتبار سوى العلامة التجارية للدواء عند حساب الاحتياجات الفردية",
+        "مؤشر كتلة الجسم للمريض هو المتغير الوحيد",
+        "طريقة الإعطاء هي العامل الوحيد المؤثر"
       ]
     },
     {
       en: [
         "at steady state the amount in equals the amount leaving each day",
-        "it does not build up at all",
-        "the dose is increased weekly",
-        "the drug is not absorbed"
+        "it does not build up at all because the drug is rapidly eliminated unchanged in the urine",
+        "the prescribing physician adjusts the dose incrementally each week",
+        "the drug is not absorbed and therefore cannot accumulate"
       ],
       ar: [
         "عند المستوى الثابت، الكمية الداخلة تساوي الكمية الخارجة كل يوم",
-        "لا يتراكم على الإطلاق",
-        "تُزاد الجرعة أسبوعياً",
-        "الدواء لا يُمتص"
+        "لا يتراكم في الجسم على الإطلاق لأن الدواء يُطرد بسرعة دون أن يتغير عبر البول",
+        "يقوم الطبيب المعالج بتعديل الجرعة تدريجيًا كل أسبوع",
+        "لا يتم امتصاص الدواء، وبالتالي لا يمكن أن يتراكم"
       ]
     }
   ],
@@ -873,15 +873,15 @@ export default {
     {
       en: [
         "binds without producing a response and prevents the messenger binding",
-        "produces a stronger response",
-        "increases receptor numbers",
-        "acts only on enzymes"
+        "induces a maximal response when the agonist binds to the receptor site",
+        "increases receptor numbers on the target cell surface",
+        "acts only on hepatic enzymes involved in drug metabolism"
       ],
       ar: [
         "يرتبط دون إحداث استجابة ويمنع ارتباط الناقل",
-        "يُحدث استجابة أقوى",
-        "يزيد عدد المستقبلات",
-        "يعمل على الأنزيمات فقط"
+        "يؤدي إلى استجابة قصوى عندما يرتبط المنشط بموقع المستقبل",
+        "يزيد من عدد المستقبلات على سطح الخلية المستهدفة",
+        "لا يؤثر إلا على الإنزيمات الكبدية المشاركة في استقلاب الأدوية"
       ]
     },
     {
@@ -901,29 +901,29 @@ export default {
     {
       en: [
         "more drug adds side effects without more benefit",
-        "the drug becomes an antagonist",
-        "the drug is not absorbed",
-        "the effect doubles"
+        "the drug reverses its action at higher doses",
+        "the drug is not absorbed systemically regardless of the administered dose",
+        "the effect doubles with each additional dose administered"
       ],
       ar: [
         "المزيد من الدواء يضيف آثاراً جانبية دون فائدة إضافية",
-        "يصبح الدواء مضاداً",
-        "الدواء لا يُمتص",
-        "يتضاعف الأثر"
+        "يعكس الدواء تأثيره عند تناول جرعات أعلى",
+        "لا يتم امتصاص الدواء في الجسم بشكل عام بغض النظر عن الجرعة المُعطاة",
+        "يتضاعف التأثير مع كل جرعة إضافية تُعطى"
       ]
     },
     {
       en: [
         "explain the ceiling effect and escalate if the prescribed dose is not controlling symptoms",
-        "give as many puffs as requested",
-        "refuse and say nothing",
-        "double the dose permanently"
+        "administer every puff requested without limit regardless of time intervals or symptom control",
+        "refuse and say nothing and leave the patient without access to their inhaler",
+        "increase the dose indefinitely without review or consideration of the patient's asthma control"
       ],
       ar: [
         "شرح أثر السقف والتصعيد إذا كانت الجرعة الموصوفة لا تسيطر على الأعراض",
-        "إعطاء أي عدد من البخات يُطلب",
-        "الرفض وعدم قول شيء",
-        "مضاعفة الجرعة بشكل دائم"
+        "تقديم كل نفخة مطلوبة دون قيود، بغض النظر عن الفترات الزمنية أو مدى السيطرة على الأعراض",
+        "رفض الأمر وعدم الإدلاء بأي تعليق، وترك المريض دون أن يتمكن من استخدام جهاز الاستنشاق الخاص به",
+        "زيادة الجرعة إلى ما لا نهاية دون مراجعة أو مراعاة مدى السيطرة على حالة الربو لدى المريض"
       ]
     },
     {
@@ -985,43 +985,43 @@ export default {
     {
       en: [
         "blockade of beta-2 receptors in the airway as well",
-        "an allergic reaction only",
-        "a dosing error",
-        "an interaction with food"
+        "an isolated allergic response to the beta-blocker excipients only",
+        "an error in calculating the prescribed dosage amount",
+        "an unintended pharmacological interaction with a dietary item"
       ],
       ar: [
         "حصار مستقبلات بيتا-2 في المجرى الهوائي أيضاً",
-        "تفاعل تحسسي فقط",
-        "خطأ في الجرعة",
-        "تفاعل مع الطعام"
+        "رد فعل تحسسي منفرد تجاه السواغات الخاصة بمثبطات بيتا فقط",
+        "خطأ في حساب كمية الجرعة الموصوفة",
+        "تفاعل دوائي غير مقصود مع أحد مكونات النظام الغذائي"
       ]
     },
     {
       en: [
         "Has the target effect changed, such as heart rate or peak flow?",
-        "Did the patient take it?",
-        "Is the box empty?",
-        "Was it charted?"
+        "Did the patient forget to place the tablet beneath the tongue as instructed?",
+        "Is the medication storage box currently empty of all prescribed doses? at the bedside locker",
+        "Was the drug administration documented on the chart?"
       ],
       ar: [
         "هل تغير الأثر المستهدف، مثل معدل ضربات القلب أو التدفق الذروي؟",
-        "هل أخذ المريض الدواء؟",
-        "هل العلبة فارغة؟",
-        "هل تم تخطيطه؟"
+        "هل نسي المريض وضع القرص تحت اللسان وفقًا للتعليمات؟",
+        "هل صندوق تخزين الأدوية بجانب السرير خالٍ حالياً من جميع الجرعات الموصوفة؟",
+        "هل تم توثيق إعطاء الدواء في الملف الطبي؟"
       ]
     },
     {
       en: [
         "Assess adherence, absorption, interactions and the dose before concluding it does not work",
-        "Double the dose",
-        "Change the drug yourself",
-        "Assume the patient is non-compliant"
+        "Double the dose without assessing the patient's response to therapy",
+        "Change the prescribed drug to an alternative yourself and inform the team immediately regarding the switch",
+        "Assume the patient is non-compliant and restart the drug with no further checks"
       ],
       ar: [
         "تقييم الالتزام والامتصاص والتفاعلات والجرعة قبل الاستنتاج أنه غير فعال",
-        "مضاعفة الجرعة",
-        "تغيير الدواء بنفسك",
-        "افتراض أن المريض غير ملتزم"
+        "مضاعفة الجرعة دون تقييم استجابة المريض للعلاج",
+        "قم بنفسك بتغيير الدواء الموصوف إلى دواء بديل، وأبلغ الفريق على الفور بهذا التغيير",
+        "افترض أن المريض لا يلتزم بالعلاج، وأعد بدء العلاج بالعقار دون إجراء أي فحوصات إضافية"
       ]
     }
   ],
@@ -1057,15 +1057,15 @@ export default {
     {
       en: [
         "The international normalised ratio",
-        "Blood glucose",
-        "Serum lithium",
-        "Peak flow"
+        "The blood glucose measurement",
+        "The serum lithium concentration measured after the morning dose",
+        "The peak flow rate reading"
       ],
       ar: [
         "نسبة التطبيع الدولية",
-        "جلوكوز الدم",
-        "ليثيوم السيروم",
-        "معدل التدفق القسري"
+        "قياس مستوى السكر في الدم",
+        "تركيز الليثيوم في مصل الدم الذي تم قياسه بعد تناول الجرعة الصباحية",
+        "قراءة معدل التدفق الأقصى"
       ]
     },
     {
@@ -1085,29 +1085,29 @@ export default {
     {
       en: [
         "hold the next dose, report and arrange a level as ordered",
-        "give the next dose early",
-        "increase fluids only",
-        "ignore it as mild"
+        "administer the subsequent dose ahead of schedule",
+        "consume additional fluids exclusively and withhold all other medications",
+        "ignore it as mild and continue the regular dosing regimen"
       ],
       ar: [
         "حجز الجرعة القادمة، الإبلاغ عنها وترتيب فحص للمستوى حسب الطلب",
-        "إعطاء الجرعة القادمة مبكراً",
-        "زيادة السوائل فقط",
-        "تجاهلها كأمر بسيط"
+        "تناول الجرعة التالية قبل الموعد المحدد",
+        "تناول السوائل الإضافية حصريًّا وتوقف عن تناول جميع الأدوية الأخرى",
+        "تجاهل الأمر باعتباره حالة خفيفة واستمر في اتباع نظام الجرعات المعتاد"
       ]
     },
     {
       en: [
         "A level taken at the wrong point in the interval is uninterpretable",
-        "It changes the cost",
-        "It affects the tube colour",
-        "It only matters for oral drugs"
+        "the financial cost of the laboratory testing varies significantly between different hospital wards",
+        "the specific tube color used for sample collection is altered based on the patient's age and weight",
+        "it only matters for oral drugs administered via a nasogastric tube"
       ],
       ar: [
         "المستوى المأخوذ في نقطة خاطئة من الفاصل الزمني غير قابل للتفسير",
-        "يغير التكلفة",
-        "يؤثر على لون الأنبوب",
-        "يهم الأدوية الفموية فقط"
+        "تختلف التكلفة المالية للفحوصات المخبرية بشكل كبير بين أقسام المستشفى المختلفة",
+        "يتم تغيير لون الأنبوب المحدد المستخدم في جمع العينات وفقًا لعمر المريض ووزنه",
+        "وهذا الأمر لا يهم إلا في حالة الأدوية الفموية التي تُعطى عبر أنبوب أنفي-معوي"
       ]
     },
     {
@@ -1141,29 +1141,29 @@ export default {
     {
       en: [
         "report the signs as possible toxicity and check the level",
-        "increase the dose",
-        "assume it is alcohol",
-        "document and continue"
+        "increase the phenytoin dose to control the neurological symptoms",
+        "assume it is alcohol intoxication and reduce other medications",
+        "document the findings and continue current medication unchanged"
       ],
       ar: [
         "الإبلاغ عن العلامات كسمية محتملة وفحص المستوى",
-        "زيادة الجرعة",
-        "افتراض أنه كحول",
-        "التوثيق والاستمرار"
+        "زيادة جرعة الفينيتوين للسيطرة على الأعراض العصبية",
+        "افترض أنه تسمم كحولي وقم بتخفيض جرعات الأدوية الأخرى",
+        "توثيق النتائج ومواصلة العلاج الحالي دون تغيير"
       ]
     },
     {
       en: [
         "assess for bleeding, check the INR and escalate before the next dose",
-        "give the next dose",
-        "apply pressure only",
-        "ignore it as minor"
+        "give the prescribed warfarin dose at home without any INR testing before the next scheduled tablet",
+        "apply firm pressure to the nose continuously for exactly five minutes then immediately stop and assess",
+        "ignore the bleeding and bruising as a minor issue that requires no clinical assessment or intervention"
       ],
       ar: [
         "التقييم بحثاً عن النزيف، فحص INR والتصعيد قبل الجرعة القادمة",
-        "إعطاء الجرعة القادمة",
-        "الضغط فقط",
-        "تجاهله كأمر طفيف"
+        "إعطاء الجرعة الموصوفة من الوارفارين في المنزل دون إجراء أي فحص لمؤشر INR قبل موعد تناول القرص التالي المقرر",
+        "اضغط بقوة على الأنف بشكل مستمر لمدة خمس دقائق بالضبط، ثم توقف فورًا وقم بتقييم الحالة",
+        "تجاهل النزيف والكدمات باعتبارهما مشكلة بسيطة لا تتطلب أي تقييم أو تدخل طبي"
       ]
     },
     {
@@ -1183,15 +1183,15 @@ export default {
     {
       en: [
         "report it and act on the order, while continuing to observe for toxicity signs",
-        "ignore it because there are no symptoms",
-        "give the next dose as usual",
-        "repeat the test in a week"
+        "ignore it because there are no symptoms present and the patient feels well",
+        "give the next dose as usual without checking the laboratory result or the patient's status",
+        "repeat the test in a week to confirm the result while withholding the prescribed dose"
       ],
       ar: [
         "الإبلاغ عنه والعمل بالطلب، مع الاستمرار في مراقبة علامات السمية",
-        "تجاهله لعدم وجود أعراض",
-        "إعطاء الجرعة القادمة كالمعتاد",
-        "إعادة الاختبار خلال أسبوع"
+        "تجاهل الأمر لعدم وجود أي أعراض ولأن المريض يشعر بصحة جيدة",
+        "أعطِ الجرعة التالية كالمعتاد دون التحقق من نتيجة الفحص المختبري أو حالة المريض",
+        "كرر الاختبار بعد أسبوع للتأكد من النتيجة مع الاستمرار في تناول الجرعة الموصوفة"
       ]
     }
   ],
@@ -1199,15 +1199,15 @@ export default {
     {
       en: [
         "the absorption, distribution, metabolism or excretion of a drug",
-        "the patient’s diagnosis",
-        "the tablet shape",
-        "the prescription form"
+        "the patient’s underlying clinical diagnosis is revised based on the results",
+        "the physical shape or size of the tablet is modified",
+        "the method of prescription renewal is changed to a repeat dispensing arrangement"
       ],
       ar: [
         "امتصاص الدواء، توزيعه، استقلابه أو إراجه",
-        "تشخيص المريض",
-        "شكل القرص",
-        "نموذج الوصفة الطبية"
+        "يتم تعديل التشخيص السريري الأساسي للمريض بناءً على النتائج",
+        "يتم تعديل الشكل المادي أو الحجم للقرص",
+        "تم تغيير طريقة تجديد الوصفات الطبية لتصبح نظام صرف الأدوية المتكرر"
       ]
     },
     {
@@ -1269,85 +1269,85 @@ export default {
     {
       en: [
         "A falling potassium level, which increases digoxin toxicity",
-        "A rising sodium only",
-        "A falling calcium",
-        "A change in urine colour"
+        "only a slight elevation of the sodium serum value within the normal reference range",
+        "a decrease in the calcium concentration in the blood sample obtained before the morning dose",
+        "a visible alteration in the urine pigmentation to a dark amber colour after the first dose"
       ],
       ar: [
         "انخفاض مستوى البوتاسيوم، مما يزيد سمية الديجوكسين",
-        "ارتفاع الصوديوم فقط",
-        "انخفاض الكالسيوم",
-        "تغير لون البول"
+        "ارتفاع طفيف فقط في مستوى الصوديوم في مصل الدم ضمن النطاق المرجعي الطبيعي",
+        "انخفاض في تركيز الكالسيوم في عينة الدم التي تم أخذها قبل الجرعة الصباحية",
+        "تغير ملحوظ في لون البول إلى اللون الكهرماني الداكن بعد الجرعة الأولى"
       ]
     },
     {
       en: [
         "Patients do not consider them drugs and they can interact",
-        "They are always safe",
-        "They are not absorbed",
-        "They only affect taste"
+        "they are always safe because they are natural products",
+        "they are not absorbed into the bloodstream so they cannot cause effects",
+        "they only affect taste and have no systemic interaction potential"
       ],
       ar: [
         "المرضى لا يعتبرونها أدوية ويمكن أن تتفاعل",
-        "هي آمنة دائماً",
-        "لا تُمتص",
-        "تؤثر على الطعم فقط"
+        "فهي آمنة دائمًا لأنها منتجات طبيعية",
+        "فهي لا تُمتص في مجرى الدم، ولذلك لا يمكن أن تسبب أي آثار",
+        "فهي تؤثر فقط على المذاق ولا تنطوي على أي احتمال للتفاعل الجهازي"
       ]
     },
     {
       en: [
         "An older patient with several prescribers and falls",
-        "A young adult on one drug",
-        "A patient on a vitamin",
-        "A patient with a sprain"
+        "A young adult on one drug taken at bedtime only",
+        "An adult receiving a single vitamin supplement daily",
+        "a teenager with a minor laceration requiring one course of antibiotics"
       ],
       ar: [
         "مريض مسن له عدة أطباء ومصاب بحقن أو سقطات",
-        "بالغ شاب يتناول دواءً واحداً",
-        "مريض يتناول فيتاميناً",
-        "مريض مصاب بالتواء"
+        "شاب بالغ يتناول دواءً واحدًا قبل النوم فقط",
+        "شخص بالغ يتناول مكملًا فيتامينيًّا واحدًا يوميًّا",
+        "مراهق يعاني من جرح سطحي يتطلب دورة واحدة من المضادات الحيوية"
       ]
     },
     {
       en: [
         "hold the dose, inform the prescriber and document",
-        "give it and observe",
-        "give half the dose",
-        "ask the patient to decide"
+        "give it and observe the patient for adverse reactions on the ward",
+        "administer exactly fifty percent of the prescribed dose",
+        "delegate the decision to administer to the patient themselves"
       ],
       ar: [
         "حجز الجرعة، إبلاغ الطبيب الوصف والتوثيق",
-        "إعطاؤها والمراقبة",
-        "إعطاء نصف الجرعة",
-        "طلب من المريض أن يقرر"
+        "أعطه الدواء وراقب المريض في الجناح للتأكد من عدم ظهور أي آثار جانبية",
+        "اعطِ بالضبط خمسين بالمائة من الجرعة الموصوفة",
+        "تفويض المريض نفسه باتخاذ قرار العلاج"
       ]
     },
     {
       en: [
         "request a medication review, as the combination is a likely cause of delirium",
-        "add a drug for confusion",
-        "assume dementia",
-        "increase the diuretic"
+        "initiate a new pharmacotherapy regimen designed exclusively to target the symptom of confusion",
+        "assume the patient has underlying undiagnosed dementia present from birth",
+        "escalate the diuretic dosage to address perceived volume excess based on symptom alone"
       ],
       ar: [
         "طلب مراجعة الأدوية، لأن المزيج سبب محتمل للهذيان",
-        "إضافة دواء للتشوش",
-        "افتراض الإصابة بالخرف",
-        "زيادة مدر البول"
+        "البدء في نظام علاجي دوائي جديد مصمم خصيصًا لاستهداف أعراض الارتباك",
+        "لنفترض أن المريض يعاني من خرف كامن لم يتم تشخيصه منذ الولادة",
+        "زيادة جرعة مدرات البول لمعالجة ما يُعتقد أنه زيادة في حجم السوائل استنادًا إلى الأعراض وحدها"
       ]
     },
     {
       en: [
         "A full medicines history, interaction checking and monitoring for the expected effect",
-        "Relying on the pharmacy label",
-        "Avoiding all new drugs",
-        "Reviewing medicines annually only"
+        "depending solely on the printed pharmacy label affixed to the original dispensing container",
+        "Avoiding all new drugs indefinitely regardless of clinical indication",
+        "conducting a medicines review just once per year at the time of discharge planning"
       ],
       ar: [
         "تاريخ كامل للأدوية، فحص التفاعلات ومراقبة التأثير المتوقع",
-        "الاعتماد على ملصق الصيدلية",
-        "تجنب جميع الأدوية الجديدة",
-        "مراجعة الأدوية سنوياً فقط"
+        "بالاعتماد حصريًّا على الملصق المطبوع الخاص بالصيدلية والمُلصق على عبوة الدواء الأصلية",
+        "تجنب جميع الأدوية الجديدة إلى أجل غير مسمى بغض النظر عن المؤشرات السريرية",
+        "إجراء مراجعة للأدوية مرة واحدة فقط في السنة عند التخطيط للخروج من المستشفى"
       ]
     },
     {
@@ -1397,15 +1397,15 @@ export default {
     {
       en: [
         "selects resistant organisms and risks C. difficile",
-        "costs less",
-        "works faster always",
-        "has no side effects"
+        "costs significantly more than narrow-spectrum alternatives",
+        "works faster always regardless of the infection type",
+        "has no side effects in any patient population"
       ],
       ar: [
         "يحدد كائنات مقاومة ويخاطر بـ C. difficile",
-        "أقل تكلفة",
-        "يعمل بشكل أسرع دائماً",
-        "ليس له آثار جانبية"
+        "تكلف أكثر بكثير من البدائل ذات الطيف الضيق",
+        "يعمل بشكل أسرع دائمًا بغض النظر عن نوع العدوى",
+        "لا توجد له آثار جانبية لدى أي فئة من المرضى"
       ]
     },
     {
@@ -1425,29 +1425,29 @@ export default {
     {
       en: [
         "report it and request a dose review and level check",
-        "continue the same dose",
-        "increase the dose",
-        "give it faster"
+        "continue the same dose and monitor the creatinine next shift",
+        "increase the dose to maintain therapeutic levels",
+        "give it faster to complete the infusion sooner"
       ],
       ar: [
         "الإبلاغ عن ذلك وطلب مراجعة الجرعة وفحص المستوى",
-        "الاستمرار على نفس الجرعة",
-        "زيادة الجرعة",
-        "إعطاؤه بشكل أسرع"
+        "استمر في إعطاء نفس الجرعة وراقب مستوى الكرياتينين في النوبة القادمة",
+        "زيادة الجرعة للحفاظ على المستويات العلاجية",
+        "أعطه بسرعة أكبر لإنهاء التسريب في أقرب وقت"
       ]
     },
     {
       en: [
         "Levels must stay above the effective concentration to work and avoid resistance",
-        "It only affects cost",
-        "It changes the colour of the urine",
-        "It has no clinical effect"
+        "It exclusively governs the dispensing cost within the hospital pharmacy inventory system",
+        "It intentionally modifies urine pigmentation to a vivid fluorescent yellow hue following metabolism",
+        "It carries absolutely no bearing on the clinical resolution of the underlying infection"
       ],
       ar: [
         "يجب أن تبقى المستويات أعلى من التركيز الفعال للعمل وتجنب المقاومة",
-        "يؤثر فقط على التكلفة",
-        "يغير لون البول",
-        "ليس له تأثير سريري"
+        "وهي تنظم حصريًّا تكلفة صرف الأدوية ضمن نظام جرد صيدلية المستشفى",
+        "وهي تعمل عن قصد على تغيير لون البول إلى لون أصفر فلوري زاهي بعد عملية التمثيل الغذائي",
+        "ولا يؤثر ذلك بأي شكل من الأشكال على الشفاء السريري من العدوى الأساسية"
       ]
     },
     {
@@ -1467,15 +1467,15 @@ export default {
     {
       en: [
         "report it for review of the drug, the source and the diagnosis",
-        "continue and wait a week",
-        "double the dose",
-        "stop all antibiotics"
+        "continue the current regimen and wait a full week before taking any action",
+        "double the dose to try to achieve a therapeutic effect sooner",
+        "stop all antibiotics immediately and switch to over-the-counter alternatives"
       ],
       ar: [
         "الإبلاغ عن ذلك لمراجعة الدواء والمصدر والتشخيص",
-        "الاستمرار والانتظار لأسبوع",
-        "مضاعفة الجرعة",
-        "إيقاف جميع المضادات الحيوية"
+        "استمر في اتباع النظام الحالي وانتظر أسبوعًا كاملاً قبل اتخاذ أي إجراء",
+        "مضاعفة الجرعة في محاولة لتحقيق التأثير العلاجي في وقت أقرب",
+        "توقف عن تناول جميع المضادات الحيوية على الفور وانتقل إلى البدائل المتاحة دون وصفة طبية"
       ]
     },
     {
@@ -1495,43 +1495,43 @@ export default {
     {
       en: [
         "suspect C. difficile, collect a stool specimen and escalate with contact precautions",
-        "give an antidiarrhoeal and continue",
-        "ignore it as a side effect",
-        "stop fluids"
+        "give an antidiarrhoeal agent and continue the antibiotic course unchanged in the acute medical ward",
+        "ignore it as a common and expected side effect of broad-spectrum antibiotics in community care",
+        "stop all oral fluids and monitor intake only with strict bedrest on the general ward"
       ],
       ar: [
         "الاشتباه في الإصابة بـ C. difficile، وجمع عينة براز، والتصعيد باحتياطات التلامس",
-        "إعطاء مضاد للإسهال والاستمرار",
-        "تجاهله كأثر جانبي",
-        "إيقاف السوائل"
+        "أعطِ المريض دواءً مضادًا للإسهال واستمر في إعطاء المضاد الحيوي بنفس الجرعة في جناح الطب الحاد",
+        "تجاهل ذلك باعتباره أحد الآثار الجانبية الشائعة والمتوقعة للمضادات الحيوية واسعة النطاق في الرعاية المجتمعية",
+        "التوقف عن تناول جميع السوائل عن طريق الفم ومراقبة كمية السوائل المتناولة فقط مع الالتزام بالراحة التامة في السرير في الجناح العام"
       ]
     },
     {
       en: [
         "The narrowest effective agent, correct dose timing and the right duration",
-        "Broad-spectrum cover for every infection",
-        "Longer courses to be safe",
-        "Saving leftovers for next time"
+        "broad-spectrum antibiotics prescribed for every infection regardless of cause",
+        "extended therapy courses beyond what is necessary for the infection type",
+        "preserved leftover medications used for future self-treatment without professional guidance"
       ],
       ar: [
         "العوامل الأضيق نطاقاً والفعالة، وتوقيت الجرعة الصحيح والمدة المناسبة",
-        "تغطية واسعة النطاق لكل عدوى",
-        "دورات أطول للأمان",
-        "الاحتفاظ بالبقايا للمرة القادمة"
+        "المضادات الحيوية واسعة النطاق التي توصف لعلاج كل أنواع العدوى بغض النظر عن سببها",
+        "دورات علاجية مطولة تتجاوز ما هو ضروري لنوع العدوى",
+        "الأدوية المتبقية التي تم الاحتفاظ بها لاستخدامها في العلاج الذاتي في المستقبل دون إشراف متخصص"
       ]
     },
     {
       en: [
         "a disulfiram-like reaction",
         "an allergic reaction",
-        "a dosing error",
-        "resistance"
+        "a dosing error due to miscalculated milligrams",
+        "resistance developed from incomplete treatment course"
       ],
       ar: [
         "تفاعل شبيه بالديسولفيرام",
-        "تفاعل تحسسي",
-        "خطأ في الجرعة",
-        "مقاومة"
+        "رد فعل تحسسي",
+        "خطأ في الجرعة ناتج عن خطأ في حساب الميليغرامات",
+        "تطور المقاومة نتيجة عدم إكمال دورة العلاج"
       ]
     }
   ],
@@ -1539,15 +1539,15 @@ export default {
     {
       en: [
         "enzymes, changed targets, efflux and reduced permeability",
-        "changing their colour",
-        "becoming larger",
-        "producing antibodies"
+        "altering the composition of their cell wall pigments",
+        "becoming larger in size to reduce drug concentration exposure",
+        "producing antibodies against the administered antibiotic agent in the bloodstream during treatment"
       ],
       ar: [
         "الإنزيمات، والأهداف المتغيرة، والتدفق الخارج، وانخفاض النفاذية",
-        "تغيير لونها",
-        "أن تصبح أكبر حجماً",
-        "إنتاج أجسام مضادة"
+        "تغيير تركيبة أصباغ جدار خلاياهم",
+        "زيادة الحجم لتقليل التعرض لتركيز الدواء",
+        "إنتاج أجسام مضادة ضد المضاد الحيوي الذي تم إعطاؤه في مجرى الدم أثناء العلاج"
       ]
     },
     {
@@ -1595,15 +1595,15 @@ export default {
     {
       en: [
         "report the missed doses and give the next dose as advised rather than doubling",
-        "double the next dose",
-        "skip the rest of the course",
-        "give three doses at once"
+        "double the amount scheduled for the next intravenous administration time without reassessment",
+        "omit all remaining doses and terminate the antibiotic course prematurely without informing the prescriber",
+        "administer three individual doses consecutively without delay across the prescribed regimen"
       ],
       ar: [
         "الإبلاغ عن الجرعات الفائتة وإعطاء الجرعة التالية حسب التوجيهات بدلاً من مضاعفتها",
-        "مضاعفة الجرعة التالية",
-        "تخطي ما تبقى من الدورة",
-        "إعطاء ثلاث جرعات دفعة واحدة"
+        "مضاعفة الكمية المقررة لوقت الإعطاء الوريدي التالي دون إعادة تقييم",
+        "تجاهل جميع الجرعات المتبقية وإنهاء دورة المضاد الحيوي قبل الأوان دون إخطار الطبيب الذي وصف الدواء",
+        "تناول ثلاث جرعات منفردة متتالية دون تأخير وفقًا للنظام العلاجي الموصوف"
       ]
     },
     {
@@ -1623,85 +1623,85 @@ export default {
     {
       en: [
         "The drug can sterilise the sample and lose the diagnosis",
-        "It reduces the cost",
-        "It is required for the label",
-        "It makes the drug work faster"
+        "It reduces the overall laboratory processing fee for the ward budget allocation",
+        "It is required for the prescription label documentation and pharmacy dispensing records",
+        "It makes the antibiotic work faster in the bloodstream to achieve therapeutic levels"
       ],
       ar: [
         "يمكن للدواء تعقيم العينة وفقدان التشخيص",
-        "يقلل التكلفة",
-        "مطلوب للملصق",
-        "يجعل الدواء يعمل بشكل أسرع"
+        "وهو يقلل من إجمالي رسوم المعالجة المختبرية المخصصة لميزانية القسم",
+        "وهذا مطلوب من أجل وثائق ملصقات الوصفات الطبية وسجلات صرف الأدوية في الصيدلية",
+        "وهو يجعل المضاد الحيوي يعمل بشكل أسرع في مجرى الدم للوصول إلى المستويات العلاجية"
       ]
     },
     {
       en: [
         "explain that colds are viral, what to watch for and when to return",
-        "give a short course to satisfy them",
-        "refuse and end the conversation",
-        "say the doctor decides"
+        "prescribe a seven-day course of azithromycin to prevent complications",
+        "refuse to discuss the request and leave the patient's room",
+        "say the doctor decides and close the conversation without providing any information to the patient"
       ],
       ar: [
         "شرح أن نزلات البرد فيروسية، وما يجب مراقبته ومتى يجب العودة",
-        "إعطاء دورة قصيرة لإرضائهم",
-        "الرفض وإنهاء المحادثة",
-        "قول إن الطبيب هو من يقرر"
+        "وصف دورة علاجية من الأزيثروميسين لمدة سبعة أيام للوقاية من المضاعفات",
+        "يرفضون مناقشة الطلب ويغادرون غرفة المريض",
+        "لنفترض أن الطبيب اتخذ قراره وأنهى المحادثة دون تقديم أي معلومات للمريض"
       ]
     },
     {
       en: [
         "Giving doses on time and reporting missed ones",
-        "Choosing the antibiotic",
-        "Writing the prescription",
-        "Ordering cultures alone"
+        "Choosing the antibiotic for the suspected culture result",
+        "Writing the prescription without checking the formulary",
+        "Ordering cultures alone without reviewing the clinical indication"
       ],
       ar: [
         "إعطاء الجرعات في وقتها والإبلاغ عن الجرعات الفائتة",
-        "اختيار المضاد الحيوي",
-        "كتابة الوصفة الطبية",
-        "طلب المزارع وحدها"
+        "اختيار المضاد الحيوي بناءً على نتيجة المزرعة المشتبه فيها",
+        "كتابة الوصفة الطبية دون مراجعة قائمة الأدوية المعتمدة",
+        "طلب إجراء فحوصات المزرعة وحدها دون مراجعة المؤشرات السريرية"
       ]
     },
     {
       en: [
         "ask for a review of the indication, the source and the duration",
-        "continue as ordered",
-        "stop it without telling anyone",
-        "add a second antibiotic"
+        "Continue the infusion as originally ordered without asking for another look at it",
+        "Stop it completely without telling the prescriber or documenting the change",
+        "Add a second antibiotic to the regimen without medical direction or order"
       ],
       ar: [
         "طلب مراجعة دواعي الاستعمال والمصدر والمدة",
-        "الاستمرار كما هو مصفوْف",
-        "إيقافه دون إخبار أحد",
-        "إضافة مضاد حيوي ثانٍ"
+        "استمر في إعطاء المحلول الوريدي وفقًا للتعليمات الأصلية دون طلب مراجعة الوصفة مرة أخرى",
+        "إيقافه تمامًا دون إخطار الطبيب الذي وصفه أو توثيق هذا التغيير",
+        "إضافة مضاد حيوي ثانٍ إلى نظام العلاج دون توجيه أو وصفة طبية"
       ]
     },
     {
       en: [
         "A patient with repeated hospital admissions and recent broad-spectrum antibiotics",
-        "A patient on a first course of a narrow agent",
-        "A patient with a healed wound",
-        "A patient with a cold"
+        "A patient on a first course of a narrow-spectrum agent for acne vulgaris",
+        "A patient with a healed surgical wound from two years ago without current infection",
+        "A patient with a recent upper respiratory cold treated as an outpatient in the community"
       ],
       ar: [
         "مريض لديه تنويم متكرر بالمستشفى ومضادات حيوية واسعة النطاق حديثة",
-        "مريض على الدورة الأولى من عامل ضيق",
-        "مريض لديه جرح ملتئم",
-        "مريض لديه نزلة برد"
+        "مريض يخضع لدورة علاجية أولى بعقار ذي نطاق ضيق لعلاج حب الشباب الشائع",
+        "مريض يعاني من جرح جراحي قد شُفي منذ عامين ولا يعاني حاليًا من أي عدوى",
+        "مريض يعاني من نزلة برد حديثة في الجهاز التنفسي العلوي، وقد تلقى العلاج كمرضى خارجيين في المجتمع المحلي"
       ]
     },
     {
       en: [
         "Cultures first, on-time doses, 48-hour review, early oral switch and stopping when infection is excluded",
-        "Broad cover for all fevers",
-        "Longer courses for safety",
-        "Treating every positive culture"
+        "Empiric cover for all fevers without awaiting culture results or clinical assessment on the ward",
+        "Longer courses for safety even after clinical stability has been confirmed by the team and normalising temperature",
+        "Initiating antibiotics on every positive blood culture result without further clinical review or time check"
       ],
       ar: [
         "المزارع أولاً، الجرعات في وقتها، مراجعة بعد 48 ساعة، التحول المبكر للفموي والإيقاف عند استبعاد العدوى",
-        "تغطية واسعة لكل الحميات",
-        "دورات أطول للأمان",
-        "علاج كل مزرعة إيجابية"
+        "العلاج التجريبي لجميع حالات الحمى دون انتظار نتائج المزرعة أو التقييم السريري في الجناح",
+        "دورات علاجية أطول لضمان السلامة حتى بعد تأكيد الفريق للاستقرار السريري وعودة درجة الحرارة إلى مستواها الطبيعي",
+        "البدء في إعطاء المضادات الحيوية عند كل نتيجة إيجابية لزراعة الدم دون إجراء مراجعة سريرية إضافية أو الانتظار لفترة زمنية"
       ]
     }
   ],
@@ -1709,29 +1709,29 @@ export default {
     {
       en: [
         "4 grams, lower in liver disease and low body weight",
-        "8 grams",
-        "10 grams",
-        "unlimited if needed for pain"
+        "Eight grams taken without regard to hepatic function tests",
+        "Ten grams distributed across four dosing intervals",
+        "Consuming unlimited paracetamol solution for breakthrough discomfort"
       ],
       ar: [
         "4 جرام، أقل في أمراض الكبد وانخفاض وزن الجسم",
-        "8 جرام",
-        "10 جرام",
-        "غير محدود إذا لزم الأمر للألم"
+        "ثمانية جرامات تُؤخذ دون مراعاة نتائج اختبارات وظائف الكبد",
+        "عشرة جرامات موزعة على أربع فترات تناول",
+        "تناول كمية غير محدودة من محلول الباراسيتامول لتخفيف الألم المفاجئ"
       ]
     },
     {
       en: [
         "nausea, right upper abdominal pain and a rising INR",
-        "immediate rash",
-        "hearing loss",
-        "tendon rupture"
+        "immediate generalised urticarial rash with mucosal involvement",
+        "sensorineural hearing loss and tinnitus shortly after ingestion",
+        "acute tendon inflammation and rupture of the Achilles tendon"
       ],
       ar: [
         "غثيان، ألم في أعلى البطن الأيمن وارتفاع في INR",
-        "طفح جلدي فوري",
-        "فقدان السمع",
-        "تمزق الأوتار"
+        "طفح جلدي شبيه بالشرى، عام وفوري، مصحوب بتأثر الأغشية المخاطية",
+        "فقدان السمع العصبي الحسي وطنين الأذن بعد فترة وجيزة من تناول الدواء",
+        "التهاب حاد في الأوتار وتمزق وتر أخيل"
       ]
     },
     {
@@ -1765,71 +1765,71 @@ export default {
     {
       en: [
         "check the total daily paracetamol before giving more",
-        "give the usual dose anyway",
-        "give a double dose",
-        "stop all analgesia"
+        "give the usual dose anyway without checking interactions",
+        "give a double dose of the combination remedy",
+        "stop all analgesia and contact the prescriber immediately"
       ],
       ar: [
         "التحقق من إجمالي الباراسيتامول اليومي قبل إعطاء المزيد",
-        "إعطاء الجرعة المعتادة على أي حال",
-        "إعطاء جرعة مضاعفة",
-        "إيقاف جميع المسكنات"
+        "إعطاء الجرعة المعتادة على أي حال دون التحقق من التفاعلات الدوائية",
+        "إعطاء جرعة مضاعفة من العلاج المركب",
+        "أوقف جميع المسكنات واتصل بالطبيب الذي وصفها على الفور"
       ]
     },
     {
       en: [
         "stop and escalate as possible gastrointestinal bleeding",
-        "continue and observe",
-        "give another NSAID",
-        "increase the dose"
+        "continue and closely monitor for further changes without reporting",
+        "give another NSAID tablet immediately after the current dose",
+        "increase the scheduled dose to manage the underlying inflammation more effectively"
       ],
       ar: [
         "الإيقاف والتصعيد كاحتمال نزيف الجهاز الهضمي",
-        "الاستمرار والمراقبة",
-        "إعطاء مضاد التهاب آخر",
-        "زيادة الجرعة"
+        "مواصلة المتابعة ومراقبة أي تغييرات أخرى عن كثب دون الإبلاغ عنها",
+        "أعطِ حبة أخرى من مضادات الالتهاب غير الستيرويدية فور تناول الجرعة الحالية",
+        "زيادة الجرعة المقررة للتحكم في الالتهاب الأساسي بشكل أكثر فعالية"
       ]
     },
     {
       en: [
         "Reduced renal blood flow can precipitate kidney injury",
-        "It causes constipation",
-        "It raises blood sugar",
-        "It causes hearing loss"
+        "NSAID therapy commonly leads to severe constipation requiring laxatives for patient comfort",
+        "It raises blood glucose levels significantly in patients with pre-existing diabetes mellitus",
+        "ototoxicity from loop diuretics can masquerade as hearing loss in elderly patients"
       ],
       ar: [
         "انخفاض تدفق الدم الكلوي يمكن أن يسبب إصابة الكلى",
-        "يسبب الإمساك",
-        "يرفع سكر الدم",
-        "يسبب فقدان السمع"
+        "غالبًا ما يؤدي العلاج بمضادات الالتهاب غير الستيرويدية إلى إمساك شديد يستلزم استخدام الملينات لتخفيف معاناة المريض",
+        "إنه يرفع مستويات الجلوكوز في الدم بشكل ملحوظ لدى المرضى الذين يعانون من داء السكري مسبقًا",
+        "قد تتخفى السمية السمعية الناتجة عن مدرات البول من فئة «اللوب» في صورة فقدان السمع لدى المرضى المسنين"
       ]
     },
     {
       en: [
         "Ankle swelling and a rising blood pressure",
-        "A lower pain score",
-        "A dry mouth",
-        "A healed scar"
+        "report a significant reduction in the patient's reported pain intensity",
+        "a dry mouth occurring shortly after medication administration",
+        "document the complete closure and healing of a surgical scar"
       ],
       ar: [
         "تورم الكاحل وارتفاع ضغط الدم",
-        "انخفاض درجة الألم",
-        "جفاف الفم",
-        "ندبة ملتئمة"
+        "تشير إلى انخفاض ملحوظ في شدة الألم التي أبلغ عنها المريض",
+        "جفاف الفم الذي يحدث بعد فترة وجيزة من تناول الدواء",
+        "توثيق الإغلاق التام والشفاء التام لندبة جراحية"
       ]
     },
     {
       en: [
         "prefer paracetamol and question any NSAID order",
-        "give an NSAID freely",
-        "give two NSAIDs",
-        "give no analgesia"
+        "give an NSAID freely with the anticoagulant",
+        "give two different NSAIDs simultaneously",
+        "give no analgesia at all due to perceived safety concerns"
       ],
       ar: [
         "تفضيل الباراسيتامول والتشكيك في أي أمر لمضاد الالتهاب",
-        "إعطاء مضاد الالتهاب بحرية",
-        "إعطاء مضادي التهاب",
-        "عدم إعطاء أي مسكن"
+        "يمكن إعطاء أحد مضادات الالتهاب غير الستيرويدية (NSAID) دون قيود مع مضاد التخثر",
+        "تناول نوعين مختلفين من مضادات الالتهاب غير الستيرويدية في آن واحد",
+        "عدم إعطاء أي مسكنات على الإطلاق بسبب مخاوف متصورة تتعلق بالسلامة"
       ]
     },
     {
@@ -1849,29 +1849,29 @@ export default {
     {
       en: [
         "report it and look for the cause rather than escalating doses indefinitely",
-        "keep increasing the dose",
-        "add a third analgesic",
-        "stop all analgesia"
+        "keep increasing the dose without interruption of the existing drugs",
+        "introduce a third scheduled analgesic medication to the current regimen without interruption of the existing drugs",
+        "stop all analgesia immediately and discontinue all scheduled medications"
       ],
       ar: [
         "الإبلاغ والبحث عن السبب بدلاً من زيادة الجرعات إلى ما لا نهاية",
-        "الاستمرار في زيادة الجرعة",
-        "إضافة مسكن ثالث",
-        "إيقاف جميع المسكنات"
+        "استمر في زيادة الجرعة دون التوقف عن تناول الأدوية الحالية",
+        "إضافة دواء مسكن ثالث إلى النظام العلاجي الحالي دون وقف الأدوية الحالية",
+        "أوقف جميع المسكنات على الفور وتوقف عن تناول جميع الأدوية المقررة"
       ]
     },
     {
       en: [
         "The lowest effective NSAID dose for the shortest time with stomach, kidney and pressure checks",
-        "A regular high dose for weeks",
-        "Two NSAIDs for better cover",
-        "An NSAID without review"
+        "A regular high dose prescribed for several consecutive weeks without any planned pause or reassessment",
+        "Two distinct NSAID agents co-administered simultaneously at once to augment analgesic coverage",
+        "An NSAID initiated with no scheduled follow-up assessment planned at any point"
       ],
       ar: [
         "أقل جرعة فعالة من مضاد الالتهاب لأقصر وقت مع فحوصات المعدة والكلى والضغط",
-        "جرعة عالية منتظمة لأسابيع",
-        "مضادي التهاب لتغطية أفضل",
-        "مضاد التهاب دون مراجعة"
+        "جرعة عالية منتظمة توصف لعدة أسابيع متتالية دون أي توقف مخطط له أو إعادة تقييم",
+        "عقاران مختلفان من مضادات الالتهاب غير الستيرويدية (NSAID) يُعطيان معًا في وقت واحد لتعزيز التأثير المسكن",
+        "مضاد للالتهاب غير الستيروئيدي بدأ تناوله دون التخطيط لإجراء تقييم متابعة مجدول في أي مرحلة"
       ]
     }
   ],
@@ -1907,43 +1907,43 @@ export default {
     {
       en: [
         "the lowest dose that relieves pain enough to breathe, move and sleep",
-        "the lowest dose that stops complaints",
-        "the highest tolerated dose",
-        "a fixed dose for all patients"
+        "the lowest dose that completely stops patient verbal complaints about pain intensity",
+        "the highest tolerated dose for continuous use without monitoring for adverse effects",
+        "a fixed dose for every patient regardless of pain type, surgical site or age group"
       ],
       ar: [
         "أقل جرعة تسكن الألم بما يكفي للتنفس والحركة والنوم",
-        "أقل جرعة توقف الشكاوى",
-        "أعلى جرعة محتملة",
-        "جرعة ثابتة لجميع المرضى"
+        "أدنى جرعة تؤدي إلى التوقف التام لشكاوى المريض اللفظية بشأن شدة الألم",
+        "أعلى جرعة يمكن تحملها للاستخدام المستمر دون مراقبة الآثار الجانبية",
+        "جرعة ثابتة لكل مريض بغض النظر عن نوع الألم أو موقع الجراحة أو الفئة العمرية"
       ]
     },
     {
       en: [
         "reverse opioid effects such as respiratory depression",
-        "increase opioid effect",
-        "treat constipation",
-        "prevent tolerance"
+        "Antagonizing opioid receptors to blunt the analgesic effect",
+        "Administering a laxative to counteract opioid-induced constipation",
+        "Using the agent to dampen the development of tolerance over time"
       ],
       ar: [
         "عكس تأثيرات الأفيون مثل تثبيط التنفس",
-        "زيادة تأثير الأفيون",
-        "علاج الإمساك",
-        "منع التحمل"
+        "تثبيط مستقبلات الأفيونيات لتخفيف التأثير المسكن",
+        "إعطاء ملين لمعالجة الإمساك الناجم عن استخدام المواد الأفيونية",
+        "استخدام العامل لتقليل تطور التسامح بمرور الوقت"
       ]
     },
     {
       en: [
         "reassess sedation, respiratory rate and saturation and report before giving",
-        "give the dose as scheduled",
-        "give a double dose",
-        "wake the patient and give it"
+        "administer the ordered opioid dose exactly as scheduled despite the patient's current level of sedation",
+        "provide a doubled quantity of the opioid medication beyond the prescribed amount",
+        "rouse the patient from sleep and then administer the scheduled opioid dose"
       ],
       ar: [
         "إعادة تقييم التخدير ومعدل التنفس والتشبع والإبلاغ قبل الإعطاء",
-        "إعطاء الجرعة في موعدها",
-        "إعطاء جرعة مضاعفة",
-        "إيقاظ المريض وإعطاؤها"
+        "إعطاء جرعة الأفيونيات الموصوفة بالضبط وفقًا للجدول الزمني المحدد، بغض النظر عن مستوى التخدير الحالي للمريض",
+        "تقديم كمية مضاعفة من الدواء الأفيوني تتجاوز الكمية الموصوفة",
+        "إيقاظ المريض من النوم ثم إعطاؤه الجرعة المقررة من الأفيونيات"
       ]
     },
     {
@@ -1977,71 +1977,71 @@ export default {
     {
       en: [
         "Falling saturation shows the effect on oxygenation",
-        "It measures pain",
-        "It replaces the sedation score",
-        "It shows constipation"
+        "It measures the patient's pain level numerically",
+        "It replaces the need for a sedation scoring system",
+        "It shows the presence of constipation in the patient"
       ],
       ar: [
         "انخفاض التشبع يوضح التأثير على الأكسجة",
-        "يقيس الألم",
-        "يحل محل درجة التخدير",
-        "يظهر الإمساك"
+        "وهو يقيس مستوى الألم الذي يشعر به المريض رقمياً",
+        "وهو يلغي الحاجة إلى نظام تقييم التخدير",
+        "وهذا يدل على إصابة المريض بالإمساك"
       ]
     },
     {
       en: [
         "start the prescribed bowel regimen and encourage fluids and mobility",
-        "wait for a week",
-        "stop the opioid",
-        "give an enema daily"
+        "wait for a full week before taking any action regarding bowel movements",
+        "stop the opioid medication entirely immediately due to concerns about constipation",
+        "administer a Fleet enema every shift regardless of stool consistency"
       ],
       ar: [
         "بدء برنامج الأمعاء الموصوف وتشجيع السوائل والحركة",
-        "الانتظار لمدة أسبوع",
-        "إيقاف الأفيون",
-        "إعطاء حقنة شرجية يومياً"
+        "انتظر أسبوعًا كاملاً قبل اتخاذ أي إجراء بخصوص التبرز",
+        "التوقف عن تناول الأدوية الأفيونية تمامًا وعلى الفور بسبب مخاوف من الإصابة بالإمساك",
+        "إعطاء حقنة شرجية من نوع «فليت» في كل نوبة عمل بغض النظر عن قوام البراز"
       ]
     },
     {
       en: [
         "support the airway, give oxygen, call for help and give naloxone as ordered",
-        "give the next opioid dose",
-        "document and observe",
-        "sit them up and leave"
+        "administer the prescribed next opioid dose to manage pain while observing respiratory status",
+        "record the respiratory observation and continue routine monitoring on the ward",
+        "high Fowler's position and leave the bedside unattended until the next shift"
       ],
       ar: [
         "دعم مجرى الهواء، إعطاء الأكسجين، طلب المساعدة وإعطاء النالوكسون كما هو موصوف",
-        "إعطاء جرعة الأفيون التالية",
-        "التوثيق والملاحظة",
-        "إجلساهم ومغادرة المكان"
+        "إعطاء الجرعة التالية الموصوفة من الأفيونيات لتخفيف الألم مع مراقبة حالة التنفس",
+        "تسجيل الملاحظات المتعلقة بالتنفس ومواصلة المراقبة الروتينية في الجناح",
+        "اتخاذ وضعية فاولر المرتفعة وترك المريض دون رعاية حتى النوبة التالية"
       ]
     },
     {
       en: [
         "Sedation scoring, respiratory monitoring, bowel prophylaxis and naloxone availability",
-        "Fixed doses for all patients",
-        "Avoiding opioids entirely",
-        "Giving doses only when the patient asks"
+        "Fixed doses for all patients regardless of pain level or surgical site and without individual assessment",
+        "Avoiding opioids entirely even when clinically indicated for severe postoperative pain",
+        "Giving doses only when the patient asks without nursing assessment of respiratory status"
       ],
       ar: [
         "تقييم التخدير، مراقبة التنفس، الوقاية للأمعاء وتوفر النالوكسون",
-        "جرعات ثابتة لجميع المرضى",
-        "تجنب الأفيونيات تماماً",
-        "إعطاء الجرعات فقط عندما يطلب المريض"
+        "جرعات ثابتة لجميع المرضى بغض النظر عن شدة الألم أو موقع الجراحة ودون إجراء تقييم فردي",
+        "تجنب استخدام المواد الأفيونية تمامًا حتى في الحالات التي تستدعي ذلك سريريًّا لعلاج الألم الشديد بعد الجراحة",
+        "إعطاء الجرعات فقط عندما يطلب المريض ذلك دون إجراء تقييم تمريضي لحالة التنفس"
       ]
     },
     {
       en: [
         "Withdrawal symptoms from physical dependence",
-        "Addiction",
-        "No effect at all",
-        "Immediate tolerance"
+        "Addiction characterized by compulsive drug-seeking behavior and loss of control",
+        "No effect at all due to rapid metabolism and complete cross-tolerance",
+        "Immediate tolerance requiring dose escalation within the first twenty-four hours"
       ],
       ar: [
         "أعراض الانسحاب من الاعتماد الجسدي",
-        "الإدمان",
-        "لا تأثير على الإطلاق",
-        "تحمل فوري"
+        "الإدمان الذي يتسم بسلوك قهري للبحث عن المخدرات وفقدان السيطرة",
+        "لا يوجد أي تأثير على الإطلاق بسبب سرعة عملية التمثيل الغذائي والتسامح التبادلي الكامل",
+        "تحمل فوري يتطلب زيادة الجرعة خلال الأربع والعشرين ساعة الأولى"
       ]
     }
   ],
@@ -2049,15 +2049,15 @@ export default {
     {
       en: [
         "a recognised side effect that may need a drug change",
-        "a sign of an overdose",
-        "an allergic emergency",
-        "a sign of resistance"
+        "indicate an acute overdose requiring immediate intervention",
+        "represent an allergic emergency needing epinephrine",
+        "suggest the development of drug resistance"
       ],
       ar: [
         "أثر جانبي معروف قد يتطلب تغييراً في الدواء",
-        "علامة على جرعة زائدة",
-        "حالة تحسسية طارئة",
-        "علامة على المقاومة"
+        "تشير إلى جرعة زائدة حادة تتطلب تدخلاً فورياً",
+        "تمثل حالة طوارئ تحسسية تتطلب استخدام الإبينفرين",
+        "تشير إلى تطور مقاومة الأدوية"
       ]
     },
     {
@@ -2105,57 +2105,57 @@ export default {
     {
       en: [
         "check lying and standing pressure, lay them down and report",
-        "tell them to walk it off",
-        "increase the dose",
-        "give the next dose early"
+        "tell them to walk it off and continue standing",
+        "increase the dose to prevent further episodes",
+        "administer the subsequent scheduled dose ahead of the prescribed timing interval to maintain blood pressure control"
       ],
       ar: [
         "فحص الضغط في وضعيتي الاستلقاء والوقوف، إلقاؤه وإبلاغ الطبيب",
-        "إخباره بأن يمشي ليزيل الدوار",
-        "زيادة الجرعة",
-        "إعطاء الجرعة التالية مبكراً"
+        "أخبرهم أن يتحركوا قليلاً ويستمروا في الوقوف",
+        "زيادة الجرعة لمنع حدوث نوبات أخرى",
+        "قم بإعطاء الجرعة المقررة التالية قبل الموعد المحدد للحفاظ على استقرار ضغط الدم"
       ]
     },
     {
       en: [
         "treat it as angio-oedema and escalate immediately",
-        "document and continue",
-        "give the next dose",
-        "apply a cold compress only"
+        "document the reaction and continue the current medication schedule",
+        "give the next dose of the angiotensin-converting enzyme inhibitor as prescribed",
+        "apply a cold compress only to the affected facial areas"
       ],
       ar: [
         "التعامل معها كوذمة وعائية والتصعيد فوراً",
-        "توثيقها والاستمرار",
-        "إعطاء الجرعة التالية",
-        "وضع كمادة باردة فقط"
+        "توثيق رد الفعل ومواصلة جدول العلاج الحالي",
+        "أعطِ الجرعة التالية من مثبط إنزيم تحويل الأنجيوتنسين وفقًا للوصفة الطبية",
+        "استخدمي الكمادات الباردة على المناطق المصابة من الوجه فقط"
       ]
     },
     {
       en: [
         "To reduce the impact of first-dose hypotension while the patient is lying down",
-        "To improve absorption",
-        "To avoid nausea",
-        "To reduce cost"
+        "enhance the drug's absorption through nocturnal dosing and increase daytime bioavailability",
+        "prevent nausea associated with daytime dosing and improve patient tolerance",
+        "lower the overall medication cost for the patient and reduce daytime pharmacy expenses"
       ],
       ar: [
         "لتقليل تأثير هبوط الضغط مع الجرعة الأولى بينما يكون المريض مستلقياً",
-        "لتحسين الامتصاص",
-        "لتجنب الغثيان",
-        "لتقليل التكلفة"
+        "تعزيز امتصاص الدواء من خلال تناوله ليلاً وزيادة التوافر البيولوجي خلال النهار",
+        "الحد من الغثيان المرتبط بتناول الجرعة خلال النهار وتحسين تحمل المريض لها",
+        "خفض التكلفة الإجمالية للأدوية التي يتحملها المريض وتقليل نفقات الصيدلية خلال النهار"
       ]
     },
     {
       en: [
         "explain that the drug prevents complications rather than relieving symptoms",
-        "agree that it can be stopped",
-        "increase the dose",
-        "stop monitoring"
+        "agree that it can be stopped without medical consultation when the patient reports feeling well",
+        "increase the dose to compensate for the lack of symptoms during routine vital sign checks",
+        "stop monitoring blood pressure entirely during the medication transition period"
       ],
       ar: [
         "شرح أن الدواء يمنع المضاعفات بدلاً من تخفيف الأعراض فقط",
-        "الموافقة على إمكانية إيقافه",
-        "زيادة الجرعة",
-        "إيقاف المراقبة"
+        "نوافق على أنه يمكن إيقاف العلاج دون استشارة طبية عندما يفيد المريض بأنه يشعر بصحة جيدة",
+        "زيادة الجرعة لتعويض غياب الأعراض أثناء الفحوصات الروتينية للعلامات الحيوية",
+        "التوقف تمامًا عن مراقبة ضغط الدم خلال فترة الانتقال بين الأدوية"
       ]
     },
     {
@@ -2189,29 +2189,29 @@ export default {
     {
       en: [
         "Lying and standing pressures, electrolytes, renal function and symptom review",
-        "A single clinic reading",
-        "The patient’s own report only",
-        "Annual blood tests only"
+        "A single automated office reading taken once daily without additional assessment",
+        "The patient’s own report solely without objective measurement or verification",
+        "Annual blood pressure screening only without follow-up assessment or intervention"
       ],
       ar: [
         "ضغوط الاستلقاء والوقوف، الشوارد، وظيفة الكلى ومراجعة الأعراض",
-        "قراءة عيادية واحدة",
-        "تقرير المريض وحده فقط",
-        "تحاليل دم سنوية فقط"
+        "قياس واحد آلي في العيادة يتم إجراؤه مرة واحدة يوميًا دون إجراء تقييم إضافي",
+        "تقرير المريض نفسه فقط، دون أي قياس موضوعي أو تحقق",
+        "الفحص السنوي لضغط الدم فقط دون إجراء تقييم متابعة أو تدخل علاجي"
       ]
     },
     {
       en: [
         "recheck, review the dose with the team and watch for symptoms",
-        "give an extra dose",
-        "ignore it",
-        "stop the drug permanently"
+        "give an extra dose immediately without further assessment",
+        "ignore the reading and continue with the scheduled dose",
+        "stop the drug permanently and notify the prescriber right away"
       ],
       ar: [
         "إعادة الفحص، مراجعة الجرعة مع الفريق ومراقبة الأعراض",
-        "إعطاء جرعة إضافية",
-        "تجاهله",
-        "إيقاف الدواء نهائياً"
+        "إعطاء جرعة إضافية على الفور دون إجراء تقييم إضافي",
+        "تجاهل القراءة واستمر في تناول الجرعة المقررة",
+        "التوقف عن تناول الدواء نهائيًا وإبلاغ الطبيب الذي وصفه على الفور"
       ]
     }
   ],
@@ -2219,15 +2219,15 @@ export default {
     {
       en: [
         "A loop diuretic such as furosemide",
-        "A thiazide",
-        "Spironolactone",
-        "Acetazolamide"
+        "A thiazide diuretic such as hydrochlorothiazide",
+        "Spironolactone as a potassium-sparing option",
+        "Acetazolamide used primarily for altitude sickness"
       ],
       ar: [
         "مدر عروي مثل الفوروسيميد",
-        "مدر ثيازيد",
-        "السبيرونولاكتون",
-        "أسيتازولاميد"
+        "مدر للبول من فئة الثيازيدات مثل هيدروكلوروثيازيد",
+        "السبيرونولاكتون كخيار موفر للبوتاسيوم",
+        "يُستخدم الأسيتازولاميد في المقام الأول لعلاج داء المرتفعات"
       ]
     },
     {
@@ -2275,29 +2275,29 @@ export default {
     {
       en: [
         "report it and follow the replacement plan while watching for arrhythmia",
-        "ignore it",
-        "give an extra dose of diuretic",
-        "restrict fluids"
+        "ignore the low result and continue the current ward routine without comment",
+        "give an extra dose of furosemide without notifying the provider or monitoring labs",
+        "restrict all oral intake for the remainder of the shift"
       ],
       ar: [
         "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
-        "تجاهله",
-        "إعطاء جرعة إضافية من المدر",
-        "تقييد السوائل"
+        "تجاهل النتيجة المنخفضة واستمر في الروتين الحالي للقسم دون إبداء أي تعليق",
+        "إعطاء جرعة إضافية من الفوروسيميد دون إخطار الطبيب أو إجراء فحوصات مخبرية",
+        "تقييد تناول أي شيء عن طريق الفم طوال الفترة المتبقية من نوبة العمل"
       ]
     },
     {
       en: [
         "A two kilogram weight loss in two days with dizziness",
-        "A stable weight",
-        "Improved breathlessness",
-        "A normal blood pressure"
+        "A stable weight without fluctuation over the measurement period",
+        "reported decrease in breathlessness on exertion during activity",
+        "blood pressure reading within normal limits while sitting"
       ],
       ar: [
         "فقدان كيلوغرامين من الوزن في يومين مع دوار",
-        "وزن مستقر",
-        "تحسن ضيق النفس",
-        "ضغط دم طبيعي"
+        "وزن ثابت دون تقلبات خلال فترة القياس",
+        "أفاد المريض بانخفاض في الشعور بضيق التنفس عند بذل مجهود أثناء ممارسة النشاط",
+        "قراءة ضغط الدم ضمن الحدود الطبيعية أثناء الجلوس"
       ]
     },
     {
@@ -2317,29 +2317,29 @@ export default {
     {
       en: [
         "The response is the evidence the diuretic is working",
-        "It replaces weighing",
-        "It is only for the doctor",
-        "It reduces documentation"
+        "The patient is weighed and recorded on the observation chart",
+        "It is only for the doctor to view in the medical notes",
+        "Weight measurements are documented prior to medication administration"
       ],
       ar: [
         "الاستجابة هي الدليل على أن المدر يعمل",
-        "يغني عن الوزن",
-        "هو للطبيب فقط",
-        "يقلل التوثيق"
+        "يتم وزن المريض وتسجيل الوزن في سجل المراقبة",
+        "هذه المعلومات مخصصة للطبيب فقط للاطلاع عليها في السجلات الطبية",
+        "يتم تسجيل قياسات الوزن قبل إعطاء الدواء"
       ]
     },
     {
       en: [
         "help promptly and keep the route safe, offering a commode if mobility is limited",
-        "ask them to wait",
-        "restrict fluids",
-        "apply a pad and leave them"
+        "ask them to remain in bed until the next scheduled void regardless of urgency or mobility status",
+        "restrict oral intake to minimal sips only regardless of the patient's usual dietary intake or thirst levels",
+        "Applying an incontinence pad and leaving the bedside immediately without re-assessing safety"
       ],
       ar: [
         "المساعدة فوراً والحفاظ على مسار آمن مع توفير كرسي مرحاض إذا كان التنقل محدوداً",
-        "الطلب منه الانتظار",
-        "تقييد السوائل",
-        "وضع حفاض وتركه"
+        "اطلب منهم البقاء في السرير حتى موعد التبول التالي المحدد، بغض النظر عن مدى إلحاح الحاجة أو قدرتهم على الحركة",
+        "يجب قصر تناول السوائل عن طريق الفم على رشفات قليلة جدًّا فقط، بغض النظر عن النظام الغذائي المعتاد للمريض أو درجة عطشه",
+        "وضع فوطة للسلس البولي ومغادرة جانب السرير على الفور دون إعادة تقييم مستوى الأمان"
       ]
     },
     {
@@ -2359,29 +2359,29 @@ export default {
     {
       en: [
         "Daily weight, fluid balance, electrolytes, blood pressure and renal function",
-        "Weight weekly",
-        "Urine colour only",
-        "The patient’s thirst only"
+        "Recording weight once per seven-day period only and skipping daily fluid balance checks",
+        "Observing urine colour as the sole assessment parameter and ignoring other monitoring parameters",
+        "Monitoring only the patient's self-reported thirst levels and excluding all other parameters"
       ],
       ar: [
         "الوزن اليومي، توازن السوائل، الشوارد، ضغط الدم ووظائف الكلى",
-        "الوزن أسبوعياً",
-        "لون البول فقط",
-        "عطش المريض فقط"
+        "تسجيل الوزن مرة واحدة فقط كل سبعة أيام، وتجاهل الفحوصات اليومية لميزان السوائل",
+        "الاعتماد على لون البول كمعيار تقييم وحيد وتجاهل معايير المراقبة الأخرى",
+        "الاقتصار على مراقبة مستويات العطش التي يبلغ عنها المريض بنفسه، مع استبعاد جميع المعايير الأخرى"
       ]
     },
     {
       en: [
         "report it as possible inadequate diuresis rather than increasing the dose alone",
-        "double the dose without telling anyone",
-        "restrict fluids only",
-        "stop the diuretic"
+        "double the dose without notifying the healthcare team and proceed with aggressive fluid removal",
+        "restrict oral fluid intake exclusively and monitor for signs of dehydration",
+        "discontinue the prescribed diuretic entirely and notify the prescriber of adverse effects"
       ],
       ar: [
         "إبلاغه كاحتمال عدم كفاية الإدرار بدلاً من زيادة الجرعة وحدها",
-        "مضاعفة الجرعة دون إخبار أحد",
-        "تقييد السوائل فقط",
-        "إيقاف المدر"
+        "مضاعفة الجرعة دون إخطار فريق الرعاية الصحية والمضي قدمًا في إزالة السوائل بشكل مكثف",
+        "الاقتصار حصريًّا على تناول السوائل عن طريق الفم ومراقبة ظهور أي علامات للجفاف",
+        "التوقف تمامًا عن تناول مدرات البول الموصوفة وإبلاغ الطبيب الذي وصفها بأي آثار جانبية"
       ]
     }
   ],
@@ -2389,15 +2389,15 @@ export default {
     {
       en: [
         "the international normalised ratio",
-        "blood glucose",
-        "peak flow",
-        "serum lithium"
+        "The random blood glucose measurement recorded on the admission notes",
+        "The peak flow rate reading documented on the respiratory chart",
+        "The serum lithium concentration measured at the trough level"
       ],
       ar: [
         "النسبة المعيارية الدولية",
-        "سكر الدم",
-        "معدل التدفق الذروي",
-        "ليثيوم المصل"
+        "قياس مستوى السكر في الدم العشوائي المسجل في ملاحظات الدخول",
+        "قراءة معدل التدفق الأقصى المسجلة في مخطط التنفس",
+        "تركيز الليثيوم في مصل الدم المقاس عند أدنى مستوى له"
       ]
     },
     {
@@ -2417,15 +2417,15 @@ export default {
     {
       en: [
         "The activated partial thromboplastin time",
-        "The INR",
-        "Blood glucose",
-        "Serum creatinine only"
+        "the INR test measures oral anticoagulant effect",
+        "blood glucose readings monitor insulin therapy",
+        "serum creatinine only assesses kidney function"
       ],
       ar: [
         "زمن البروسترومين الجزئي المنشط",
-        "النسبة المعيارية الدولية",
-        "سكر الدم",
-        "كرياتينين المصل فقط"
+        "يقيس اختبار INR فعالية مضادات التخثر الفموية",
+        "تساعد قراءات نسبة السكر في الدم على مراقبة العلاج بالأنسولين",
+        "يقيس الكرياتينين في مصل الدم وظيفة الكلى فقط"
       ]
     },
     {
@@ -2445,85 +2445,85 @@ export default {
     {
       en: [
         "escalate as possible gastrointestinal bleeding and check the INR",
-        "give the next dose",
-        "ignore it",
-        "give an antacid only"
+        "administer the subsequent prescribed oral medication dose at the scheduled interval",
+        "ignore the finding entirely and continue with routine vital sign observations only",
+        "provide an antacid agent solely without any additional clinical intervention"
       ],
       ar: [
         "التصعيد كاحتمال نزف معوي معدي وفحص النسبة المعيارية الدولية",
-        "إعطاء الجرعة التالية",
-        "تجاهله",
-        "إعطاء مضاد حموضة فقط"
+        "قم بإعطاء الجرعة التالية الموصوفة من الدواء الفموي في الموعد المحدد",
+        "تجاهل النتيجة تمامًا والاستمرار في مراقبة العلامات الحيوية الروتينية فقط",
+        "تقديم عامل مضاد للحموضة فقط دون أي تدخل طبي إضافي"
       ]
     },
     {
       en: [
         "advise keeping intake steady rather than avoiding them",
-        "tell them to avoid all greens",
-        "tell them to eat more greens",
-        "say diet does not matter"
+        "tell them to exclude all leafy greens permanently",
+        "tell them to increase green vegetable intake significantly",
+        "say that dietary changes have no effect on INR monitoring results"
       ],
       ar: [
         "النصيحة بالحفاظ على تناول كمية ثابتة بدلاً من تجنبها",
-        "إخباره بتجنب كل الخضروات الورقية",
-        "إخباره بتناول المزيد من الخضروات الورقية",
-        "القول بأن النظام الغذائي لا يهم"
+        "اطلب منهم استبعاد جميع الخضروات الورقية بشكل دائم",
+        "اطلب منهم زيادة تناول الخضروات الخضراء بشكل كبير",
+        "يقولون إن التغييرات في النظام الغذائي لا تؤثر على نتائج مراقبة مؤشر INR"
       ]
     },
     {
       en: [
         "hold the dose, report and request review for heparin-induced thrombocytopenia",
-        "give the dose as ordered",
-        "give a double dose",
-        "change to an antiplatelet alone"
+        "administer the ordered heparin injection promptly as the count fluctuation is likely benign",
+        "administer a double heparin injection to rapidly correct the platelet drop",
+        "discontinue heparin and switch to an oral antiplatelet agent immediately"
       ],
       ar: [
         "إيقاف الجرعة، الإبلاغ وطلب مراجعة لاحتمال نقص الصفيحات الناجم عن الهيبارين",
-        "إعطاء الجرعة كما وُصفت",
-        "إعطاء جرعة مضاعفة",
-        "التحول إلى مضاد صفيحات وحده"
+        "قم بإعطاء حقنة الهيبارين الموصوفة على الفور، حيث إن تقلب عدد الخلايا يُرجح أن يكون حميدًا",
+        "إعطاء حقنة مزدوجة من الهيبارين لتصحيح انخفاض عدد الصفائح الدموية بسرعة",
+        "إيقاف استخدام الهيبارين والتحول فوراً إلى أحد الأدوية المضادة للصفيحات التي تُؤخذ عن طريق الفم"
       ]
     },
     {
       en: [
         "The risk of a large haematoma is high",
-        "The drug is not absorbed",
-        "It causes infection",
-        "It is painful only"
+        "absorbed systemically without issue",
+        "triggered a bacterial infection at the injection site",
+        "It is painful only and poses no other safety concerns"
       ],
       ar: [
         "خطر حدوث ورم دموي كبير مرتفع",
-        "الدواء لا يُمتص",
-        "يتسبب في عدوى",
-        "مؤلم فقط"
+        "يتم امتصاصه عبر الجسم دون أي مشكلة",
+        "تسبب في حدوث عدوى بكتيرية في موقع الحقن",
+        "إنه أمر مؤلم فحسب ولا ينطوي على أي مخاوف أخرى تتعلق بالسلامة"
       ]
     },
     {
       en: [
         "report it and follow advice rather than doubling the next dose",
-        "double the next dose",
-        "skip the next two doses",
-        "stop the drug"
+        "double the next dose to restore the original dosing interval",
+        "skip the next two doses and resume the drug without consulting the chart",
+        "stop the drug completely and notify the prescriber without delay"
       ],
       ar: [
         "الإبلاغ واتباع المشورة بدلاً من مضاعفة الجرعة التالية",
-        "مضاعفة الجرعة التالية",
-        "تخطي الجرعتين التاليتين",
-        "إيقاف الدواء"
+        "ضاعف الجرعة التالية لاستعادة الفاصل الزمني الأصلي بين الجرعات",
+        "تخطي الجرعتين التاليتين واستأنف تناول الدواء دون الرجوع إلى الجدول",
+        "التوقف عن تناول الدواء تمامًا وإبلاغ الطبيب الذي وصفه دون تأخير"
       ]
     },
     {
       en: [
         "report it so the team can plan the timing and any reversal",
-        "give the next dose",
-        "assume it does not matter",
-        "double the dose"
+        "administer the subsequent scheduled dose without consulting the prescriber or checking protocols",
+        "assume it does not matter and document the omission after surgery completion",
+        "increase the prescribed amount of medication twofold beyond the ordered dose"
       ],
       ar: [
         "إبلاغه لكي يتمكن الفريق من التخطيط للتوقيت وأي علاج مضاد",
-        "إعطاء الجرعة التالية",
-        "افتراض أنه لا يهم",
-        "مضاعفة الجرعة"
+        "إعطاء الجرعة المقررة التالية دون استشارة الطبيب الذي وصف الدواء أو مراجعة البروتوكولات",
+        "افترض أن الأمر لا يهم وقم بتوثيق هذا الإغفال بعد الانتهاء من الجراحة",
+        "زيادة الكمية الموصوفة من الدواء إلى ضعف الجرعة الموصوفة"
       ]
     },
     {
@@ -2543,15 +2543,15 @@ export default {
     {
       en: [
         "Independent double checks, correct monitoring, bleeding education and a plan for procedures",
-        "Giving all doses at the same time of day",
-        "Avoiding monitoring to reduce cost",
-        "Using antiplatelets instead"
+        "Giving all doses at the same time of day, correct monitoring, bleeding education and a plan for procedures",
+        "Skip monitoring to reduce cost, correct monitoring, bleeding education and a plan for procedures",
+        "Substitute antiplatelets instead, correct monitoring, bleeding education and a plan for procedures"
       ],
       ar: [
         "المراجعات المزدوجة المستقلة، المراقبة الصحيحة، التثقيف حول النزف وخطة للإجراءات",
-        "إعطاء كل الجرعات في نفس الوقت من اليوم",
-        "تجنب المراقبة لتقليل التكلفة",
-        "استخدام مضادات الصفيحات بدلاً من ذلك"
+        "إعطاء جميع الجرعات في نفس الوقت من اليوم، والمراقبة الصحيحة، والتثقيف بشأن النزيف، ووضع خطة للإجراءات",
+        "تجاهل المراقبة لتقليل التكلفة، والمراقبة الصحيحة، والتثقيف بشأن إخراج الدم، ووضع خطة للإجراءات",
+        "استخدام مضادات الصفيحات البديلة بدلاً من ذلك، والمراقبة الدقيقة، والتثقيف بشأن النزيف، ووضع خطة للإجراءات"
       ]
     }
   ],
@@ -2601,57 +2601,57 @@ export default {
     {
       en: [
         "intravenous glucose or intramuscular glucagon as ordered",
-        "a sweet drink",
-        "oral glucose gel",
-        "a meal"
+        "a fruit juice drink containing simple sugars",
+        "a glucose gel squeezed orally with the aid of a tongue depressor",
+        "a full carbohydrate meal served on a tray"
       ],
       ar: [
         "الجلوكوز الوريدي أو الجلوكاجون العضلي كما وُصف",
-        "مشروب حلو",
-        "جل جلوكوز فموي",
-        "وجبة"
+        "مشروب عصير فواكه يحتوي على سكريات بسيطة",
+        "جل الجلوكوز الذي يتم ضغطه في الفم بمساعدة مضغطة اللسان",
+        "وجبة غنية بالكربوهيدرات تُقدَّم على صينية"
       ]
     },
     {
       en: [
         "give fast carbohydrate, recheck in fifteen minutes and follow with longer-acting carbohydrate",
-        "give the next insulin dose",
-        "give water only",
-        "wait an hour"
+        "adminit the scheduled sliding-scale insulin now despite low glucose",
+        "provide only sips of water without offering any oral carbohydrate source",
+        "wait exactly one full hour before taking any further action regarding the low glucose while monitoring the patient's level of consciousness"
       ],
       ar: [
         "إعطاء كربوهيدرات سريعة، إعادة الفحص خلال خمس عشرة دقيقة ومتابعتها بكربوهيدرات أطول مفعولاً",
-        "إعطاء جرعة الأنسولين التالية",
-        "إعطاء الماء فقط",
-        "الانتظار لساعة"
+        "قم بإعطاء جرعة الأنسولين المجدولة وفقًا لنظام التدرج الآن على الرغم من انخفاض مستوى الجلوكوز",
+        "تقديم رشفات قليلة من الماء فقط دون تقديم أي مصدر للكربوهيدرات عن طريق الفم",
+        "انتظر ساعة كاملة بالضبط قبل اتخاذ أي إجراء آخر بشأن انخفاض مستوى الجلوكوز، مع مراقبة مستوى وعي المريض"
       ]
     },
     {
       en: [
         "continue basal insulin as prescribed and monitor glucose and ketones",
-        "stop all insulin",
+        "discontinue all basal and rapid insulin and withhold all scheduled injections indefinitely",
         "give extra rapid insulin without advice",
-        "stop monitoring"
+        "cease all bedside glucose testing and ketone strip monitoring for the next shift"
       ],
       ar: [
         "الاستمرار في الأنسولين القاعدي كما وصف ومراقبة الجلوكوز والأجسام الكيتونية",
-        "إيقاف كل الأنسولين",
-        "إعطاء أنسولين سريع إضافي بدون استشارة",
-        "إيقاف المراقبة"
+        "إيقاف جميع جرعات الأنسولين الأساسي والسريع، ووقف جميع الحقن المقررة إلى أجل غير مسمى",
+        "إعطاء جرعة إضافية من الأنسولين سريع المفعول دون استشارة الطبيب",
+        "التوقف عن إجراء جميع اختبارات الجلوكوز بجانب السرير ومراقبة الكيتونات باستخدام الشرائط خلال النوبة القادمة"
       ]
     },
     {
       en: [
         "Repeated use of one spot causes lipohypertrophy and erratic absorption",
-        "It reduces cost",
-        "It prevents infection only",
-        "It makes injections painless"
+        "Repeated use of one spot increases the total monthly cost of diabetes supplies",
+        "It prevents skin breakdown at the unchanged rotation site only",
+        "It makes subcutaneous injections completely painless for the patient"
       ],
       ar: [
         "الاستخدام المتكرر لموضع واحد يسبب تضخم شحمي وانحراف الامتصاص",
-        "يقلل التكلفة",
-        "يمنع العدوى فقط",
-        "يجعل الحقن غير مؤلمة"
+        "يؤدي الاستخدام المتكرر لنفس المكان إلى زيادة التكلفة الشهرية الإجمالية لمستلزمات مرض السكري",
+        "وهو يمنع تلف الجلد في موقع الدوران الذي لم يتغير فقط",
+        "وهذا يجعل الحقن تحت الجلد خالية تمامًا من الألم بالنسبة للمريض"
       ]
     },
     {
@@ -2685,43 +2685,43 @@ export default {
     {
       en: [
         "treat as hypoglycaemia immediately, then recheck and document",
-        "give the next insulin dose",
-        "assume it is dementia",
-        "give a sedative"
+        "administer the scheduled subcutaneous insulin injection",
+        "assume the patient's confusion is a baseline chronic cognitive impairment",
+        "administer an as-needed sedative to calm the patient prior to repositioning"
       ],
       ar: [
         "التعامل معها كنقص سكر فوراً، ثم إعادة الفحص والتوثيق",
-        "إعطاء جرعة الأنسولين التالية",
-        "افتراض أنه خرف",
-        "إعطاء مهدئ"
+        "إعطاء حقنة الأنسولين المجدولة تحت الجلد",
+        "نفترض أن الارتباك الذي يعاني منه المريض هو اضطراب إدراكي مزمن أساسي",
+        "إعطاء مهدئ حسب الحاجة لتهدئة المريض قبل تغيير وضعيته"
       ]
     },
     {
       en: [
         "Independent double checks, correct device and concentration, and meal timing coordination",
-        "Single checking by the same nurse",
-        "Giving all insulin at one time of day",
-        "Using one pen for the bay"
+        "Independent single verification by the assigned nurse on each shift with no second clinician available",
+        "Giving all rapid-acting insulin immediately before the resident's morning meal service",
+        "Using one dedicated insulin pen per resident bay with separate labels for each patient"
       ],
       ar: [
         "المراجعات المزدوجة المستقلة، الجهاز والتركيز الصحيحان، وتنسيق توقيت الوجبات",
-        "الفحص الفردي بواسطة نفس الممرض/الممرضة",
-        "إعطاء كل الأنسولين في وقت واحد من اليوم",
-        "استخدام قلم واحد للقسم"
+        "تدقيق مستقل يُجريه الممرض المكلف في كل نوبة عمل في حالة عدم توفر أخصائي طبي آخر",
+        "إعطاء كامل جرعة الأنسولين سريع المفعول مباشرة قبل تقديم وجبة الإفطار للمقيم",
+        "استخدام قلم إنسولين مخصص لكل حجرة إقامة مع ملصقات منفصلة لكل مريض"
       ]
     },
     {
       en: [
         "escalate immediately and prepare for fluids and insulin as ordered",
-        "give oral fluids only",
-        "give a laxative",
-        "wait for the next glucose reading"
+        "administer sips of water by mouth only and withhold all intravenous or tube feeding orders",
+        "give a stimulant laxative preparation to promote bowel motility and cleansing",
+        "delay clinical escalation and await the next routine point-of-care glucose measurement"
       ],
       ar: [
         "التصعيد فوراً والاستعداد للسوائل والأنسولين كما وُصف",
-        "إعطاء سوائل فموية فقط",
-        "إعطاء ملين",
-        "انتظار قراءة الجلوكوز التالية"
+        "إعطاء رشفات من الماء عن طريق الفم فقط، ووقف تنفيذ جميع أوامر التغذية عن طريق الوريد أو الأنبوب",
+        "إعطاء مستحضر ملين منبه لتعزيز حركة الأمعاء وتطهيرها",
+        "تأجيل اللجوء إلى المستوى العلاجي الأعلى وانتظار قياس الجلوكوز الروتيني التالي في موقع الرعاية"
       ]
     }
   ],
@@ -2771,99 +2771,99 @@ export default {
     {
       en: [
         "Severe kidney impairment or sepsis",
-        "A healed fracture",
-        "Mild eczema",
-        "A common cold"
+        "a healed fracture requiring no further intervention or monitoring",
+        "topical management of mild inflammatory skin eczema",
+        "a common cold managed with supportive care and symptomatic relief"
       ],
       ar: [
         "قصور الكلى الشديد أو الإنتان",
-        "كسر ملتئم",
-        "إكزيما خفيفة",
-        "زكام شایع"
+        "كسر قد شُفي ولا يتطلب أي تدخل أو مراقبة إضافية",
+        "العلاج الموضعي للإكزيما الجلدية الالتهابية الخفيفة",
+        "نزلات البرد التي تُعالج بالرعاية الداعمة وتخفيف الأعراض"
       ]
     },
     {
       en: [
         "check the glucose and ensure food is provided or the dose reviewed",
-        "give the tablet anyway",
-        "give a double dose",
-        "ignore it"
+        "Administer the sulfonylurea tablet immediately regardless of missed meal timing",
+        "Provide a double dose of the antidiabetic medication to compensate",
+        "ignore it and document the missed meal in the shift notes without further action"
       ],
       ar: [
         "فحص السكر والتأكد من توفير الطعام أو مراجعة الجرعة",
-        "إعطاء القرص على أي حال",
-        "إعطاء جرعة مضاعفة",
-        "تجاهله"
+        "تناول قرص السلفونيل يوريا على الفور بغض النظر عن توقيت الوجبة التي فاتتك",
+        "اعطِ جرعة مضاعفة من دواء السكري للتعويض",
+        "تجاهل الأمر وقم بتدوين الوجبة التي فاتت في ملاحظات النوبة دون اتخاذ أي إجراء آخر"
       ]
     },
     {
       en: [
         "check the instruction about pausing metformin and follow it",
-        "give the next dose early",
-        "double the dose",
-        "stop all diabetes treatment"
+        "give the next dose at the scheduled time without checking instructions first",
+        "double the dose at the next routine administration time without medical orders",
+        "stop all diabetes treatment immediately without consulting the prescriber"
       ],
       ar: [
         "التحقق من التعليمات بشأن إيقاف الميتفورمين مؤقتاً واتباعها",
-        "إعطاء الجرعة التالية مبكراً",
-        "مضاعفة الجرعة",
-        "إيقاف جميع أدوية السكري"
+        "تناول الجرعة التالية في الموعد المحدد دون مراجعة التعليمات أولاً",
+        "مضاعفة الجرعة في موعد الجرعة الروتينية التالية دون أوامر طبية",
+        "التوقف فورًا عن جميع علاجات مرض السكري دون استشارة الطبيب الذي وصفها"
       ]
     },
     {
       en: [
         "escalate as possible lactic acidosis",
-        "give another dose",
-        "treat as indigestion",
-        "wait for the next round"
+        "administer another metformin tablet now",
+        "treat the symptoms as simple indigestion and reassure the patient and send them back to bed",
+        "wait until the next scheduled dose round"
       ],
       ar: [
         "التصعيد لاحتمال الإصابة بالحُماض اللبني",
-        "إعطاء جرعة أخرى",
-        "التعامل معه كعسر هضم",
-        "انتظار الجولة التالية"
+        "تناول حبة أخرى من الميتفورمين الآن",
+        "تعامل مع الأعراض على أنها مجرد عسر هضم، وطمأن المريض وأعده إلى الفراش",
+        "انتظر حتى موعد الجرعة التالية المقررة"
       ]
     },
     {
       en: [
         "Hypoglycaemia can occur away from home",
-        "It improves absorption",
-        "It replaces the tablet",
-        "It prevents weight gain"
+        "It improves absorption of the sulfonylurea tablet with food",
+        "It replaces the prescribed sulfonylurea tablet with an herbal supplement",
+        "It prevents weight gain associated with sulfonylurea therapy"
       ],
       ar: [
         "قد يحدث نقص سكر بعيداً عن المنزل",
-        "يحسن الامتصاص",
-        "يحل محل القرص",
-        "يمنع زيادة الوزن"
+        "وهو يحسّن امتصاص أقراص السلفونيل يوريا عند تناولها مع الطعام",
+        "وهو يستبدل أقراص السلفونيل يوريا الموصوفة بمكمل عشبي",
+        "يمنع زيادة الوزن المرتبطة بالعلاج بالسولفونيل يوريا"
       ]
     },
     {
       en: [
         "Follow the specific advice given for that drug rather than doubling",
-        "Double the next dose",
-        "Stop the drug for a week",
-        "Take two at the next meal"
+        "Double the next dose regardless of the drug type and administration route",
+        "Stop the drug for a week and then restart at the usual dose without guidance",
+        "Take two at the next scheduled meal time as a routine practice"
       ],
       ar: [
         "اتباع النصيحة المحددة المعطاة لذلك الدواء بدلاً من المضاعفة",
-        "مضاعفة الجرعة التالية",
-        "إيقاف الدواء لمدة أسبوع",
-        "تناول قرصين في الوجبة التالية"
+        "ضاعف الجرعة التالية بغض النظر عن نوع الدواء وطريقة تناوله",
+        "أوقف تناول الدواء لمدة أسبوع، ثم استأنف تناوله بالجرعة المعتادة دون الحاجة إلى استشارة الطبيب",
+        "تناول جرعتين في موعد الوجبة التالية كإجراء روتيني"
       ]
     },
     {
       en: [
         "report the pattern for a review of the drug choice and dose",
-        "increase the dose",
-        "ignore it",
-        "add a second sulfonylurea"
+        "increase the sulfonylurea dosage to achieve better glycaemic control",
+        "ignore it and continue the current medication regimen without reporting the pattern to the healthcare team",
+        "prescribe an additional sulfonylurea agent to the existing regimen"
       ],
       ar: [
         "الإبلاغ عن النمط لمراجعة اختيار الدواء والجرعة",
-        "زيادة الجرعة",
-        "تجاهله",
-        "إضافة سلفونيل يوريا ثانٍ"
+        "زيادة جرعة السلفونيل يوريا لتحقيق تحكم أفضل في مستوى السكر في الدم",
+        "تجاهل الأمر ومواصلة نظام العلاج الحالي دون إبلاغ فريق الرعاية الصحية بهذا النمط",
+        "وصف دواءً إضافياً من فئة السلفونيل يوريا إلى النظام العلاجي الحالي"
       ]
     },
     {
@@ -2913,15 +2913,15 @@ export default {
     {
       en: [
         "reducing airway inflammation over days to weeks",
-        "relaxing muscle in minutes",
-        "killing bacteria",
-        "thinning secretions"
+        "Providing immediate bronchodilation by relaxing smooth muscle",
+        "Eradicating bacterial pathogens within the respiratory tract",
+        "Thinning secretions in the cystic fibrosis management ward to aid airway clearance"
       ],
       ar: [
         "تقليل التهاب المجاري الهوائية على مدى أيام إلى أسابيع",
-        "إرخاء العضلات في دقائق",
-        "قتل البكتيريا",
-        "تخفيف الإفرازات"
+        "تحقيق توسع فوري في القصبات الهوائية عن طريق إرخاء العضلات الملساء",
+        "القضاء على مسببات الأمراض البكتيرية داخل الجهاز التنفسي",
+        "تخفيف الإفرازات في جناح علاج التليف الكيسي للمساعدة في تنظيف المسالك الهوائية"
       ]
     },
     {
@@ -2941,29 +2941,29 @@ export default {
     {
       en: [
         "improves drug delivery and reduces mouth deposition",
-        "increases the dose",
-        "replaces the inhaler",
-        "is only for adults"
+        "increases the total prescribed dose of the medication",
+        "replaces the need for a pressurized metered-dose inhaler entirely",
+        "is only appropriate for pediatric patients under five years old"
       ],
       ar: [
         "يتحسن توصيل الدواء ويقل ترسبه في الفم",
-        "يزيد الجرعة",
-        "يحل محل البخاخ",
-        "للبالغين فقط"
+        "يزيد من إجمالي الجرعة الموصوفة من الدواء",
+        "يستبدل تمامًا الحاجة إلى جهاز الاستنشاق المضغوط ذي الجرعات المحددة",
+        "وهو مناسب فقط للمرضى الأطفال الذين تقل أعمارهم عن خمس سنوات"
       ]
     },
     {
       en: [
         "report poor control for a review of the preventer",
-        "give more reliever",
-        "stop the preventer",
-        "do nothing"
+        "give more reliever inhaler to manage each episode",
+        "stop the preventer medication immediately",
+        "do nothing and document the symptom without further action"
       ],
       ar: [
         "الإبلاغ عن ضعف السيطرة لمراجعة الواقي",
-        "إعطاء المزيد من الموسع",
-        "إيقاف الواقي",
-        "عدم فعل شيء"
+        "إعطاء جرعة أكبر من البخاخات المُخفِّفة للتحكم في كل نوبة",
+        "توقف عن تناول الدواء الوقائي على الفور",
+        "عدم اتخاذ أي إجراء وتوثيق الأعراض دون اتخاذ أي خطوات أخرى"
       ]
     },
     {
@@ -2997,29 +2997,29 @@ export default {
     {
       en: [
         "Tremor and a fast heart rate",
-        "Bradycardia",
-        "Constipation",
-        "Hearing loss"
+        "Bradycardia requiring cardiac monitoring",
+        "Constipation occurring after meals",
+        "Hearing loss in one ear only"
       ],
       ar: [
         "الرعاش وسرعة ضربات القلب",
-        "بطء القلب",
-        "الإمساك",
-        "فقدان السمع"
+        "بطء القلب الذي يتطلب مراقبة القلب",
+        "الإمساك الذي يحدث بعد الوجبات",
+        "فقدان السمع في أذن واحدة فقط"
       ]
     },
     {
       en: [
         "report it as possible oral thrush and reinforce mouth rinsing",
-        "increase the dose",
-        "stop all inhalers",
-        "ignore it"
+        "increase the frequency of inhaled corticosteroid administration",
+        "discontinue all prescribed inhaled bronchodilator therapy immediately",
+        "ignore the symptoms and continue the current inhalation technique"
       ],
       ar: [
         "الإبلاغ عنه كاحتمال الإصابة بالقلاع الفموي وتعزيز غسل الفم",
-        "زيادة الجرعة",
-        "إيقاف جميع البخاخات",
-        "تجاهله"
+        "زيادة وتيرة إعطاء الكورتيكوستيرويدات المستنشقة",
+        "التوقف فورًا عن جميع علاجات موسعات القصبات المستنشقة الموصوفة",
+        "تجاهل الأعراض واستمر في اتباع أسلوب الاستنشاق الحالي"
       ]
     },
     {
@@ -3039,29 +3039,29 @@ export default {
     {
       en: [
         "Demonstrating technique, checking the patient’s own technique and explaining reliever versus preventer",
-        "Giving a leaflet only",
-        "Increasing the dose",
-        "Using two inhalers at once"
+        "Giving a leaflet only without any verbal instruction at the patient's bedside",
+        "Increasing the dose without assessing symptom control or peak flow readings in the home setting",
+        "operate two inhalation devices simultaneously during the same treatment session in the outpatient clinic"
       ],
       ar: [
         "إظهار التقنية، وفحص تقنية المريض الخاصة وشرح الفرق بين الموسع والواقي",
-        "إعطاء نشرة فقط",
-        "زيادة الجرعة",
-        "استخدام بخاخين في نفس الوقت"
+        "توزيع نشرة إرشادية فقط دون تقديم أي توجيهات شفوية بجانب سرير المريض",
+        "زيادة الجرعة دون تقييم مدى السيطرة على الأعراض أو قراءات ذروة التدفق في المنزل",
+        "تشغيل جهازي استنشاق في آن واحد خلال نفس جلسة العلاج في العيادة الخارجية"
       ]
     },
     {
       en: [
         "titrate oxygen to that range and monitor for drowsiness",
-        "give high-flow oxygen",
-        "withhold oxygen entirely",
-        "aim for 100 per cent"
+        "give high-flow oxygen via non-rebreather mask immediately",
+        "withhold oxygen entirely from the patient with respiratory distress",
+        "aim for 100 per cent saturation on the pulse oximeter"
       ],
       ar: [
         "معايرة الأكسجين لتلك النطاق ومراقبة النعاس",
-        "إعطاء أكسجين عالي التدفق",
-        "حجب الأكسجين تماماً",
-        "استهداف 100 بالمائة"
+        "قم على الفور بإعطاء الأكسجين بكميات كبيرة عبر قناع غير قابل لإعادة التنفس",
+        "منع وصول الأكسجين تمامًا إلى المريض الذي يعاني من ضائقة تنفسية",
+        "استهدف الوصول إلى نسبة تشبع تبلغ 100 في المائة على جهاز قياس التأكسج النبضي"
       ]
     }
   ],
@@ -3069,15 +3069,15 @@ export default {
     {
       en: [
         "before a meal, usually in the morning",
-        "at bedtime only",
-        "with antacids only",
-        "every other day"
+        "at bedtime only, prescribed for nighttime acid suppression",
+        "with antacids only, to neutralize gastric pH after administration",
+        "every other day, alternating with a histamine antagonist"
       ],
       ar: [
         "قبل الوجبة، عادة في الصباح",
-        "عند النوم فقط",
-        "مع مضادات الحموضة فقط",
-        "يوماً بعد يوم"
+        "عند النوم فقط، يوصف لتثبيط إفراز الحمض أثناء الليل",
+        "مع مضادات الحموضة فقط، لتحييد درجة الحموضة في المعدة بعد تناول الدواء",
+        "كل يومين، بالتناوب مع أحد مضادات الهيستامين"
       ]
     },
     {
@@ -3125,57 +3125,57 @@ export default {
     {
       en: [
         "vitamin B12 and magnesium deficiency",
-        "iron overload",
-        "hypercalcaemia only",
-        "deafness"
+        "iron overload causing chronic liver damage",
+        "hypercalcaemia only seen in metastatic bone disease",
+        "deafness due to aminoglycoside toxicity"
       ],
       ar: [
         "نقص فيتامين B12 والمغنيسيوم",
-        "زيادة الحديد",
-        "فرط كالسيوم الدم فقط",
-        "صمم"
+        "فرط الحديد الذي يتسبب في تلف الكبد المزمن",
+        "فرط كالسيوم الدم الذي يظهر فقط في حالات مرض العظام النقيلي",
+        "الصمم الناتج عن سمية الأمينوغليكوزيدات"
       ]
     },
     {
       en: [
         "avoid antidiarrhoeals and report for assessment",
-        "give loperamide",
-        "give a stimulant laxative",
-        "restrict all fluids"
+        "give loperamide to slow gastrointestinal transit and cramping",
+        "give a stimulant laxative to promote colonic evacuation and bowel movements",
+        "impose strict fluid restriction and monitor for signs of dehydration and oliguria"
       ],
       ar: [
         "تجنب مضادات الإسهال والإبلاغ للتقييم",
-        "إعطاء لوبيراميد",
-        "إعطاء ملين محفز",
-        "تقييد السوائل كافة"
+        "إعطاء اللوبيراميد لإبطاء حركة الأمعاء وتخفيف التشنجات",
+        "إعطاء ملين منبه لتسهيل إفراغ القولون والتبرز",
+        "فرض قيود صارمة على تناول السوائل ومراقبة ظهور أي علامات للجفاف وقلة التبول"
       ]
     },
     {
       en: [
         "bowel sounds and whether obstruction is possible",
-        "the patient’s hair colour",
-        "the room temperature",
-        "the visiting hours"
+        "the patient’s hair colour and any known allergies to hair products",
+        "the ambient temperature of the environment",
+        "the visiting hours scheduled for today's shift"
       ],
       ar: [
         "أصوات الأمعاء وما إذا كان الانسداد محتملاً",
-        "لون شعر المريض",
-        "درجة حرارة الغرفة",
-        "ساعات الزيارة"
+        "لون شعر المريض وأي حساسية معروفة تجاه منتجات العناية بالشعر",
+        "درجة الحرارة المحيطة للبيئة",
+        "ساعات الزيارة المقررة لنوبة اليوم"
       ]
     },
     {
       en: [
         "an osmotic laxative such as lactulose",
-        "a bulk former only",
-        "an antidiarrhoeal",
-        "an antacid alone"
+        "a bulk former only, used for constipation management in palliative care",
+        "an antidiarrhoeal, prescribed to reduce stool frequency in IBS",
+        "an antacid alone, given to buffer gastric acidity in renal failure"
       ],
       ar: [
         "ملين تناضحي مثل اللاكتولوز",
-        "مكون للكتلة فقط",
-        "مضاد للإسهال",
-        "مضاد حموضة وحده"
+        "مُثخن للبراز فقط، يُستخدم لعلاج الإمساك في إطار الرعاية التلطيفية",
+        "دواء مضاد للإسهال، يُوصف لتقليل تواتر التبرز في حالات متلازمة القولون المتهيج",
+        "مضاد للحموضة بمفرده، يُعطى لتخفيف حموضة المعدة في حالات الفشل الكلوي"
       ]
     },
     {
@@ -3195,43 +3195,43 @@ export default {
     {
       en: [
         "a bowel regimen with fluids, fibre and an appropriate laxative, plus review of the opioid",
-        "laxatives only as needed",
-        "an antidiarrhoeal",
-        "no intervention"
+        "use laxatives strictly on an as-needed basis without any scheduled dosing regimen without regular review",
+        "prescribe an antidiarrhoeal medication to suppress symptoms in the palliative care setting",
+        "no intervention for the constipation in a hospice environment"
       ],
       ar: [
         "نظام معوي مع السوائل والألياف وملين مناسب، بالإضافة إلى مراجعة الأفيون",
-        "الملينات عند الحاجة فقط",
-        "مضاد للإسهال",
-        "لا يوجد تدخل"
+        "لا تستخدم الملينات إلا عند الضرورة فقط، دون اتباع أي نظام جرعات محدد، ودون مراجعة دورية",
+        "وصف دواء مضاد للإسهال لتخفيف الأعراض في سياق الرعاية التلطيفية",
+        "عدم التدخل لعلاج الإمساك في بيئة رعاية المرضى في مرحلة الاحتضار"
       ]
     },
     {
       en: [
         "assess electrolytes and fluid balance and escalate",
-        "give another antiemetic only",
-        "give oral fluids",
-        "ignore it"
+        "administer an intravenous antiemetic and monitor vital signs only",
+        "give oral fluids to a drowsy patient at risk of aspiration in the ward setting",
+        "ignore it and continue routine observations in the clinical area"
       ],
       ar: [
         "تقييم الكهارل وتوازن السوائل والتصعيد",
-        "إعطاء مضاد قيء آخر فقط",
-        "إعطاء سوائل فموية",
-        "تجاهل الأمر"
+        "إعطاء دواء مضاد للقيء عن طريق الوريد ومراقبة العلامات الحيوية فقط",
+        "إعطاء السوائل عن طريق الفم لمريض يعاني من النعاس ويكون معرضًا لخطر الاستنشاق في بيئة الجناح",
+        "تجاهل الأمر واستمر في إجراء الملاحظات الروتينية في القسم السريري"
       ]
     },
     {
       en: [
         "Separate the antacid from other drugs by the interval advised",
-        "Take everything together for convenience",
-        "Stop the other drugs",
-        "Double the antacid"
+        "Take everything together for convenience without timing",
+        "Stop the other drugs to avoid interactions",
+        "increase the antacid dosage frequency beyond the manufacturer's recommended limits"
       ],
       ar: [
         "فصل مضاد الحموضة عن الأدوية الأخرى بالفاصل الزمني الموصى به",
-        "تناول كل شيء معاً للراحة",
-        "إيقاف الأدوية الأخرى",
-        "مضاعفة جرعة مضاد الحموضة"
+        "اجمع كل شيء معًا لتسهيل الأمر دون الحاجة إلى تحديد توقيت",
+        "توقف عن تناول الأدوية الأخرى لتجنب التفاعلات الدوائية",
+        "زيادة تواتر تناول مضادات الحموضة بما يتجاوز الحدود الموصى بها من قبل الشركة المصنعة"
       ]
     }
   ],
@@ -3239,15 +3239,15 @@ export default {
     {
       en: [
         "carries a heightened risk of significant harm when used in error",
-        "is always toxic",
-        "is never used in hospital",
-        "is only for children"
+        "is always toxic and causes immediate organ failure",
+        "is never used in hospital because it is too dangerous to stock",
+        "is only for children and requires pediatric dosing"
       ],
       ar: [
         "يحمل خطراً متزايداً لحدوث ضرر جسيم عند استخدامه بشكل خاطئ",
-        "ساحم دائماً",
-        "لا يُستخدم أبداً في المستشفى",
-        "مخصص للأطفال فقط"
+        "وهو دائمًا سام ويؤدي إلى فشل فوري في الأعضاء",
+        "لا يُستخدم أبدًا في المستشفى لأن تخزينه ينطوي على مخاطر كبيرة",
+        "وهو مخصص للأطفال فقط ويتطلب جرعات مخصصة للأطفال"
       ]
     },
     {
@@ -3295,15 +3295,15 @@ export default {
     {
       en: [
         "stop and resolve the discrepancy before giving",
-        "give it as calculated",
-        "give half the dose",
-        "ask the patient"
+        "give it as calculated without questioning the initial computation",
+        "administer precisely one-half of the prescribed amount",
+        "directly query the patient regarding the dosage error"
       ],
       ar: [
         "يتوقف ويحل الخلاف قبل الإعطاء",
-        "يعطيها كما حُسبت",
-        "يعطي نصف الجرعة",
-        "يسأل المريض"
+        "اعطِ النتيجة كما تم حسابها دون التشكيك في الحساب الأولي",
+        "تناول نصف الكمية الموصوفة بالضبط",
+        "الاستفسار مباشرةً من المريض بشأن الخطأ في الجرعة"
       ]
     },
     {
@@ -3324,28 +3324,28 @@ export default {
       en: [
         "warn about doses and rates outside limits",
         "replace the need for checks",
-        "calculate the diagnosis",
-        "reduce staffing needs"
+        "calculate the diagnosis from the prescription",
+        "Reduce the overall staffing needs for the nursing unit by automating all checks"
       ],
       ar: [
         "تحذر من الجرعات والمعدلات التي تتجاوز الحدود",
-        "تستبدل الحاجة للتحقق",
-        "تحسب التشخيص",
-        "تقلل احتياجات التوظيف"
+        "يستغني عن الحاجة إلى الشيكات",
+        "استخلاص التشخيص من الوصفة الطبية",
+        "تقليل الاحتياجات الإجمالية من الموظفين في وحدة التمريض من خلال أتمتة جميع عمليات الفحص"
       ]
     },
     {
       en: [
         "stop or reduce the infusion, support breathing and escalate for reversal as ordered",
-        "increase the rate",
-        "give a stimulant",
-        "document and wait"
+        "increase the infusion rate immediately and continue monitoring for respiratory status",
+        "administer an oral stimulant to counteract drowsiness and prevent further sedation",
+        "document the drowsiness and apnea in the nursing notes and wait for the next scheduled assessment"
       ],
       ar: [
         "يوقف أو يخفض التسريب، ويدعم التنفس ويصعد الأمر للعكس حسب الوصفة",
-        "يزيد المعدل",
-        "يعطي منشطاً",
-        "يسجل وينتظر"
+        "زيادة معدل التسريب على الفور ومواصلة مراقبة الحالة التنفسية",
+        "إعطاء منبه عن طريق الفم لمقاومة النعاس ومنع حدوث مزيد من التخدير",
+        "توثيق حالات النعاس وانقطاع التنفس في ملاحظات التمريض والانتظار حتى موعد التقييم المقرر التالي"
       ]
     },
     {
@@ -3379,29 +3379,29 @@ export default {
     {
       en: [
         "Non-punitive reporting, standard concentrations and consistent double checks",
-        "Punishing the nurse who reports",
-        "Relying on memory",
-        "Removing double checks to save time"
+        "Punishing the nurse who reports the error openly during shift handover",
+        "Relying on memory alone to prevent mistakes without using any systematic checklists",
+        "Removing double checks to save time during busy shifts and high patient volume periods"
       ],
       ar: [
         "الإبلاغ غير العقابي، والتراكيز القياسية، والتحقق المزدوج المتسق",
-        "معاقبة الممرض الذي يُبلغ",
-        "الاعتماد على الذاكرة",
-        "إزالة التحقق المزدوج لتوفير الوقت"
+        "معاقبة الممرضة التي تبلغ عن الخطأ صراحةً أثناء تسليم المناوبة",
+        "الاعتماد على الذاكرة وحدها لتجنب الأخطاء دون استخدام أي قوائم مراجعة منهجية",
+        "إلغاء عمليات الفحص المزدوجة لتوفير الوقت خلال نوبات العمل المزدحمة وفترات ارتفاع أعداد المرضى"
       ]
     },
     {
       en: [
         "Because a small insulin error can cause serious harm, so we check together",
-        "Because we do not trust each other",
-        "Because the law requires paperwork",
-        "Because it is faster"
+        "Because we do not trust each other's clinical judgment and need to assign blame",
+        "Because the law requires paperwork for every medication administration",
+        "Because it is faster to complete two signatures than one and reduce administrative burden"
       ],
       ar: [
         "لأن خطأً صغيراً في الأنسولين قد يسبب ضرراً خطيرًا، لذا نتحقق معاً",
-        "لأننا لا نثق ببعضنا البعض",
-        "لان القانون يتطلب أعمالاً ورقية",
-        "لأنه أسرع"
+        "لأننا لا نثق في التقدير السريري لبعضنا البعض ونحتاج إلى إلقاء اللوم",
+        "لأن القانون ينص على إتمام الإجراءات الورقية لكل عملية إعطاء دواء",
+        "لأن إنجاز توقيعين أسرع من إنجاز توقيع واحد، كما أنه يقلل من العبء الإداري"
       ]
     }
   ],
@@ -3423,71 +3423,71 @@ export default {
     {
       en: [
         "removal, preparation and the bedside",
-        "the bedside only",
-        "the pharmacy only",
-        "the end of the shift"
+        "the bedside only and the removal site in the treatment room",
+        "the pharmacy only and the medication storage",
+        "the end of the shift and the documentation review"
       ],
       ar: [
         "عند الإزالة، التحضير وعند السرير",
-        "عند السرير فقط",
-        "في الصيدلية فقط",
-        "في نهاية المناوبة"
+        "بجانب السرير فقط وموقع الاستئصال في غرفة العلاج",
+        "الصيدلية فقط ومخزن الأدوية",
+        "نهاية الوردية ومراجعة الوثائق"
       ]
     },
     {
       en: [
         "swallowed whole as instructed, not crushed",
-        "crushed with food",
-        "dissolved in water",
-        "chewed"
+        "crushed into a fine powder and mixed with orange juice for administration",
+        "dissolved completely within gastric juice before oral ingestion",
+        "chewed thoroughly into a paste before swallowing the particles"
       ],
       ar: [
         "يُبلع كاملاً كما وُجه، ولا يُطحن",
-        "يُطحن مع الطعام",
-        "يُذاب في الماء",
-        "يُضغَغ"
+        "يُطحن إلى مسحوق ناعم ويُخلط مع عصير البرتقال لتناوله",
+        "يذوب تمامًا في عصارة المعدة قبل تناوله عن طريق الفم",
+        "يُطحن جيدًا حتى يتحول إلى عجينة قبل ابتلاع الجزيئات"
       ]
     },
     {
       en: [
         "explain, document and inform the prescriber",
-        "give it anyway",
-        "hide it in food",
-        "threaten the patient"
+        "give it anyway regardless of the patient's choice",
+        "hide it in food without telling the patient",
+        "threaten the patient with consequences if they refuse"
       ],
       ar: [
         "اشرح، وثّق، وأبلغ الطبيب المعالج",
-        "أعطه على أي حال",
-        "أخفه في الطعام",
-        "هدد المريض"
+        "اعطه على أي حال بغض النظر عن اختيار المريض",
+        "إخفاءه في الطعام دون إخبار المريض",
+        "تهديد المريض بالعواقب في حال رفضه"
       ]
     },
     {
       en: [
         "clarify it with the prescriber before giving",
-        "guess the likely drug",
-        "give the usual dose",
-        "ask another patient"
+        "guess the likely drug name and strength from the handwriting",
+        "clarify the dose with the pharmacist after the shift",
+        "ask another patient about their home medication list"
       ],
       ar: [
         "وضّحه مع الطبيب المعالج قبل الإعطاء",
-        "خمّن الدواء المحتمل",
-        "أعطِ الجرعة المعتادة",
-        "اسأل مريضاً آخر"
+        "تخمين اسم الدواء المحتمل وتركيزه من خط اليد",
+        "تأكد من الجرعة مع الصيدلي بعد انتهاء نوبة العمل",
+        "اسأل مريضًا آخر عن قائمة الأدوية التي يتناولها في المنزل"
       ]
     },
     {
       en: [
         "use two identifiers including the identification number",
-        "use the bed number",
-        "rely on age",
-        "ask the visitor"
+        "identify both patients using only the bed identification number assigned to their room assignment",
+        "rely on age alone as the primary identifier for both patients",
+        "ask the visitor to confirm which patient is which before medication administration"
       ],
       ar: [
         "استخدم معرّفين يتضمنان رقم التعريف",
-        "استخدم رقم السرير",
-        "اعتمد على العمر",
-        "اسأل الزائر"
+        "تحديد هوية كلا المريضين باستخدام رقم تعريف السرير المخصص لغرفتهما فقط",
+        "الاعتماد على العمر وحده باعتباره المعيار الرئيسي لتحديد هوية كلا المريضين",
+        "اطلب من الزائر التأكد من هوية كل مريض قبل إعطاء الدواء"
       ]
     },
     {
@@ -3521,43 +3521,43 @@ export default {
     {
       en: [
         "verify against the reference and clarify before giving",
-        "give it and watch",
-        "give half",
-        "skip it silently"
+        "give it and watch for any side effects later",
+        "give half the amount without checking reference",
+        "discontinue the medication silently without recording the omission in documentation"
       ],
       ar: [
         "تحقق مقابل المرجع ووضّح قبل الإعطاء",
-        "أعطه وراقب",
-        "أعطِ النصف",
-        "تخطّه صامتاً"
+        "تناوله وانتبه لأي آثار جانبية قد تظهر لاحقًا",
+        "تقديم نصف المبلغ دون التحقق من المرجع",
+        "التوقف عن تناول الدواء بصمت دون تسجيل هذا الإغفال في السجلات"
       ]
     },
     {
       en: [
         "stop, recheck the drug and label against the prescription, and clarify if needed",
-        "reassure and give it",
-        "give two",
-        "discard it silently"
+        "reassure the patient and administer the tablet as planned without rechecking the label",
+        "give two tablets of the new appearance to maintain the prescribed dosage",
+        "discard it silently and proceed with the next item on the medication round"
       ],
       ar: [
         "توقف، أعد التحقق من الدواء والملصق مقابل الوصفة، ووضّح إذا لزم الأمر",
-        "اطمئن وأعطه",
-        "أعطِ اثنين",
-        "تخلص منه صامتاً"
+        "طمأن المريض وأعطه القرص وفقًا للخطة الموضوعة دون إعادة التحقق من الملصق",
+        "أعطِ طفلك قرصين من النوع الجديد مع الحفاظ على الجرعة الموصوفة",
+        "تجاهله بصمت والمضي قدمًا إلى البند التالي في جولة توزيع الأدوية"
       ]
     },
     {
       en: [
         "Checking two identifiers at the bedside against the band every time",
-        "Checking once at the start of the shift",
-        "Using the bed number",
-        "Asking the relative"
+        "Checking once at the start of the shift only and not again for any subsequent administrations or patient interactions",
+        "Using the bed number alone without asking the patient to verify their name or other required identifiers",
+        "Asking the relative instead of verifying the patient's own identifiers at the bedside before each dose"
       ],
       ar: [
         "التحقق من معرّفين اثنين عند السرير مقابل سوار المعصم في كل مرة",
-        "التحقق مرة واحدة في بداية المناوبة",
-        "استخدام رقم السرير",
-        "سؤال القريب"
+        "يتم إجراء الفحص مرة واحدة فقط في بداية الوردية، ولا يُعاد إجراؤه عند أي عمليات إعطاء لاحقة أو تفاعلات مع المرضى",
+        "الاعتماد على رقم السرير وحده دون مطالبة المريض بالتحقق من اسمه أو أي معرّفات أخرى مطلوبة",
+        "الاستفسار من أحد الأقارب بدلاً من التحقق من بيانات هوية المريض نفسه بجانب سريره قبل كل جرعة"
       ]
     },
     {
@@ -3579,15 +3579,15 @@ export default {
     {
       en: [
         "drug, dose with units, route, frequency and signature",
-        "the drug name only",
-        "the patient’s diagnosis only",
-        "the pharmacy name"
+        "the drug name only without units of measurement or frequency or route of administration",
+        "the patient’s diagnosis only without treatment details",
+        "the pharmacy name only without medication details"
       ],
       ar: [
         "الدواء، الجرعة مع الوحدات، الطريق، التكرار والتوقيع",
-        "اسم الدواء فقط",
-        "تشخيص المريض فقط",
-        "اسم الصيدلية"
+        "اسم الدواء فقط دون وحدات القياس أو التكرار أو طريقة التناول",
+        "تشخيص المريض فقط دون تفاصيل العلاج",
+        "اسم الصيدلية فقط دون تفاصيل الأدوية"
       ]
     },
     {
@@ -3621,43 +3621,43 @@ export default {
     {
       en: [
         "clarified with the prescriber before giving",
-        "guessed from context",
-        "given at the usual dose",
-        "ignored"
+        "assumed from the handwriting alone",
+        "given at the standard prescribed dose without question",
+        "completely ignored to prevent any delay in care"
       ],
       ar: [
         "توضيحه مع الطبيب المعالج قبل الإعطاء",
-        "تخمينه من السياق",
-        "إعطاؤه بالجرعة المعتادة",
-        "تجاهله"
+        "استنتج من خط اليد وحده",
+        "تُعطى بالجرعة القياسية المحددة دون أي شك",
+        "تم تجاهلها تمامًا لتجنب أي تأخير في تقديم الرعاية"
       ]
     },
     {
       en: [
         "write it down and read it back in full, then have it signed",
-        "give the drug without writing it",
-        "ask another nurse to remember it",
-        "wait for the round"
+        "administer the medication immediately from memory without documentation",
+        "ask another nurse to rely on oral recall during the next shift handover without written confirmation",
+        "delay transcription until the next scheduled medication round"
       ],
       ar: [
         "اكتبه واقرأه كاملاً، ثم اجعل شخصاً يوقعه",
-        "أعطِ الدواء دون كتابته",
-        "اطلب من ممرض آخر تذكره",
-        "انتظر الجولة"
+        "إعطاء الدواء فورًا من الذاكرة دون الاستعانة بأي مستندات",
+        "اطلب من ممرضة أخرى أن تعتمد على ما تتذكره شفوياً أثناء تسليم المناوبة التالية دون تأكيد كتابي",
+        "تأجيل التسجيل حتى الجولة التالية المقررة لتناول الدواء"
       ]
     },
     {
       en: [
         "clarify the maximum dose and frequency before giving",
-        "give as often as asked",
-        "give once only",
-        "give every hour"
+        "give as often as requested without checking the prescribed limits",
+        "provide the medication once and then discontinue the order",
+        "administer the medication at fixed intervals every sixty minutes"
       ],
       ar: [
         "وضّح الجرعة القصوى والتكرار قبل الإعطاء",
-        "أعطه بالقدر الذي يُطلب",
-        "أعطه مرة واحدة فقط",
-        "أعطه كل ساعة"
+        "تقديم المساعدة كلما طُلب ذلك دون الالتزام بالحدود المحددة",
+        "تقديم الدواء مرة واحدة ثم إلغاء الطلب",
+        "تناول الدواء على فترات زمنية محددة كل ستين دقيقة"
       ]
     },
     {
@@ -3677,29 +3677,29 @@ export default {
     {
       en: [
         "read the criteria and exclusions",
-        "act then read",
-        "ask the patient",
-        "ignore exclusions"
+        "act then read the criteria and exclusions",
+        "ask the patient about allergies and exclusions",
+        "ignore the exclusions and proceed with the protocol"
       ],
       ar: [
         "اقرأ المعايير والاستثناءات",
-        "اعمل ثم اقرأ",
-        "اسأل المريض",
-        "تجاهل الاستثناءات"
+        "اتخذ الإجراء ثم اطلع على المعايير والاستثناءات",
+        "اسأل المريض عن الحساسيات والأطعمة التي يجب تجنبها",
+        "تجاهل الاستثناءات وتابع تنفيذ البروتوكول"
       ]
     },
     {
       en: [
         "withhold it and escalate to the prescriber",
-        "give it and observe",
-        "give half",
-        "ask the family"
+        "give it and monitor the patient in the ward setting",
+        "give half and stop if any sign appears",
+        "ask the family to confirm the allergy status"
       ],
       ar: [
         "احجبه وصعّد إلى الطبيب المعالج",
-        "أعطه وراقب",
-        "أعطِ النصف",
-        "اسأل العائلة"
+        "إعطاؤه ومراقبة حالة المريض في الجناح",
+        "أعطِ النصف وتوقف إذا ظهرت أي علامة",
+        "اطلب من الأسرة تأكيد حالة الحساسية"
       ]
     },
     {
@@ -3719,29 +3719,29 @@ export default {
     {
       en: [
         "independently check the transcribed order against the original",
-        "trust the transcription",
-        "give a smaller dose",
-        "give it and check later"
+        "Accept the transcribed medication order without verification of the original prescription",
+        "give a smaller dose and proceed with administration using the estimated quantity",
+        "Provide the medication dose and perform reconciliation at a later shift time"
       ],
       ar: [
         "تحقق بشكل مستقل من الأمر المنقول مقابل الأمر الأصلي",
-        "ثق بالنقل",
-        "أعطِ جرعة أصغر",
-        "أعطه وتحقق لاحقاً"
+        "قبول أمر الدواء المكتوب دون التحقق من الوصفة الطبية الأصلية",
+        "أعطِ جرعة أصغر واستمر في الإعطاء باستخدام الكمية المقدرة",
+        "تقديم جرعة الدواء وإجراء مطابقة الجرعات في نوبة عمل لاحقة"
       ]
     },
     {
       en: [
         "hold the dose, clarify, and report it through the incident system",
-        "give it and monitor",
-        "keep it quiet",
-        "give a quarter dose"
+        "give it and monitor the patient for any delayed adverse effects before the next scheduled dose",
+        "keep it quiet and proceed with administration without reporting through the hospital system",
+        "administer one quarter of the prescribed amount as a reduced dose at the discretion of the ward nurse"
       ],
       ar: [
         "احجز الجرعة، وضّح، وأبلغ عنها عبر نظام الحوادث",
-        "أعطه وراقب",
-        "أبقِ الأمر هادئاً",
-        "أعطِ ربع جرعة"
+        "اعطِها للمريض وراقب حالته بحثًا عن أي آثار جانبية متأخرة قبل موعد الجرعة التالية المقررة",
+        "التكتم على الأمر ومواصلة الإجراءات الإدارية دون الإبلاغ عن ذلك عبر نظام المستشفى",
+        "تُعطى ربع الكمية الموصوفة كجرعة مخففة وفقًا لتقدير ممرضة القسم"
       ]
     }
   ],
@@ -3819,29 +3819,29 @@ export default {
     {
       en: [
         "weigh the patient and use the weight the protocol specifies",
-        "estimate the weight",
-        "use the last patient’s weight",
-        "use a rounded guess"
+        "estimate the weight of the patient using visual assessment alone",
+        "record the weight already listed in the triage notes",
+        "use a rounded guess based on the last known body mass index value"
       ],
       ar: [
         "وزن المريض واستخدام الوزن المحدَّد في البروتوكول",
-        "تقدير الوزن",
-        "استخدام وزن المريض السابق",
-        "استخدام تخمين مقرب"
+        "تقدير وزن المريض بالاعتماد على التقييم البصري وحده",
+        "تدوين الوزن المذكور بالفعل في ملاحظات الفرز",
+        "استخدم تقديرًا تقريبيًّا يستند إلى آخر قيمة معروفة لمؤشر كتلة الجسم"
       ]
     },
     {
       en: [
         "stop and recheck the calculation and the order",
-        "give what fits",
-        "give half",
-        "use a different drug"
+        "give what fits into the syringe regardless of volume",
+        "give half the calculated volume regardless of accuracy",
+        "use a different drug with similar spelling to the order"
       ],
       ar: [
         "التوقف وإعادة التحقق من الحساب والأمر",
-        "إعطاء ما يتسع",
-        "إعطاء النصف",
-        "استخدام دواء مختلف"
+        "ضع ما يتسع في المحقنة بغض النظر عن الحجم",
+        "أعطِ نصف الحجم المحسوب بغض النظر عن الدقة",
+        "استخدام دواء آخر له تهجئة مشابهة لتلك الواردة في الوصفة الطبية"
       ]
     },
     {
@@ -3875,15 +3875,15 @@ export default {
     {
       en: [
         "recalculate together, check the stock and clarify before giving",
-        "use the larger value",
-        "use the smaller value",
-        "average them"
+        "use the larger value and disregard the other nurse's calculation entirely",
+        "use the smaller value and document the discrepancy in the administration record and give the smaller volume",
+        "Calculate a mean value and proceed with the averaged total volume"
       ],
       ar: [
         "إعادة الحساب معاً، والتحقق من المتوفر والتوضيح قبل الإعطاء",
-        "استخدام القيمة الأكبر",
-        "استخدام القيمة الأصغر",
-        "أخذ المتوسط بينهما"
+        "استخدم القيمة الأكبر وتجاهل حساب الممرضة الأخرى تمامًا",
+        "استخدم القيمة الأصغر، وقم بتوثيق التباين في السجل الإداري، واذكر الحجم الأصغر",
+        "احسب القيمة المتوسطة ثم احسب الحجم الإجمالي المتوسط"
       ]
     },
     {
@@ -3903,15 +3903,15 @@ export default {
     {
       en: [
         "Always writing a leading zero and never a trailing zero",
-        "Rounding before calculating",
-        "Working without units",
-        "Using a calculator only"
+        "round numerical values before performing any calculation steps",
+        "calculate dosages and measurements without including unit labels",
+        "operate calculation software exclusively without manual verification"
       ],
       ar: [
         "كتابة صفر البداية دائماً وعدم كتابة صفر النهاية أبداً",
-        "التقريب قبل الحساب",
-        "العمل بدون وحدات",
-        "استخدام الآلة الحاسبة فقط"
+        "تقريب القيم العددية قبل إجراء أي خطوات حسابية",
+        "حساب الجرعات والقياسات دون تضمين تسميات الوحدات",
+        "تشغيل برامج الحساب حصريًّا دون الحاجة إلى التحقق اليدوي"
       ]
     }
   ],
@@ -3961,15 +3961,15 @@ export default {
     {
       en: [
         "pain, swelling and coolness at the site",
-        "a fever only",
-        "a rash on the chest",
-        "bradycardia"
+        "a fever only, indicating phlebitis at the insertion point",
+        "a rash on the chest, suggestive of an allergic infusion reaction",
+        "bradycardia, associated with vasovagal response to catheter manipulation"
       ],
       ar: [
         "ألم، وتورم، وبرودة في الموقع",
-        "حمى فقط",
-        "طفح جلدي على الصدر",
-        "بطء القلب"
+        "حمى فقط، مما يشير إلى التهاب الوريد في موضع الإدخال",
+        "طفح جلدي على الصدر، يشير إلى حدوث تفاعل تحسسي تجاه المحلول الوريدي",
+        "بطء القلب، المرتبط باستجابة وعائية-مبهمية للتلاعب بالقسطرة"
       ]
     },
     {
@@ -3989,15 +3989,15 @@ export default {
     {
       en: [
         "continue at the prescribed rate and report the delay",
-        "double the rate to catch up",
-        "stop the infusion",
-        "give a bolus"
+        "double the rate to catch up with the scheduled finish time",
+        "stop the infusion immediately regardless of the medication type",
+        "give a bolus to replace the missed volume over a short period"
       ],
       ar: [
         "الاستمرار بالمعدل الموصوف والإبلاغ عن التأخير",
-        "مضاعفة المعدل للتعويض",
-        "إيقاف التسريب",
-        "إعطاء جرعة تحميلية"
+        "مضاعفة السرعة للحاق بالموعد المقرر للانتهاء",
+        "أوقف التسريب فورًا بغض النظر عن نوع الدواء",
+        "إعطاء جرعة مركزة لتعويض الحجم المفقود خلال فترة قصيرة"
       ]
     },
     {
@@ -4017,43 +4017,43 @@ export default {
     {
       en: [
         "have an independent double check of the rate and concentration",
-        "check alone to save time",
-        "use a gravity set",
-        "skip the pump library"
+        "check the infusion rate alone to save time and verify later",
+        "use a gravity set instead of the infusion pump for better control",
+        "skip the pump library settings and set the rate manually without verification"
       ],
       ar: [
         "إجراء تحقق مزدوج مستقل للمعدل والتركيز",
-        "التحقق بمفردك لتوفير الوقت",
-        "استخدام مجموعة الجاذبية",
-        "تخطي مكتبة المضخة"
+        "تحقق من معدل التسريب فقط لتوفير الوقت، ثم تحقق من ذلك لاحقًا",
+        "استخدم مجموعة الجاذبية بدلاً من مضخة التسريب لتحقيق تحكم أفضل",
+        "تخطي إعدادات مكتبة المضخة واضبط المعدل يدويًّا دون التحقق"
       ]
     },
     {
       en: [
         "stopping the infusion and escalating for antidote and review",
-        "continuing at a slower rate",
-        "massaging the site",
-        "applying heat only"
+        "continuing the infusion at a slower rate despite signs of tissue damage",
+        "massaging the affected area to promote drug dispersion",
+        "applying heat only to the site to reduce swelling"
       ],
       ar: [
         "إيقاف التسريب والتصعيد للحصول على الترياق والمراجعة",
-        "الاستمرار بمعدل أبطأ",
-        "تدليك الموقع",
-        "وضع حرارة فقط"
+        "مواصلة التسريب بمعدل أبطأ على الرغم من ظهور علامات تلف الأنسجة",
+        "تدليك المنطقة المصابة لتسهيل انتشار الدواء",
+        "توجيه الحرارة إلى المنطقة المصابة فقط لتخفيف التورم"
       ]
     },
     {
       en: [
         "check the line, the site and the pump, then report the discrepancy",
-        "increase the rate",
-        "ignore it",
-        "restart the pump only"
+        "set the infusion rate to maximum flow regardless of the discrepancy",
+        "ignore it and continue monitoring the patient",
+        "restart the infusion pump after a brief pause"
       ],
       ar: [
         "فحص الخط، والموقع، والمضخة، ثم الإبلاغ عن التباين",
-        "زيادة المعدل",
-        "تجاهل الأمر",
-        "إعادة تشغيل المضخة فقط"
+        "اضبط معدل التسريب على أقصى تدفق بغض النظر عن التباين",
+        "تجاهل الأمر واستمر في مراقبة المريض",
+        "إعادة تشغيل مضخة التسريب بعد توقف قصير"
       ]
     },
     {
@@ -4073,15 +4073,15 @@ export default {
     {
       en: [
         "Comparing the programmed pump rate with the written order before starting",
-        "Setting the pump from memory",
-        "Starting at a fast rate then adjusting",
-        "Relying on the previous patient’s setting"
+        "program the infusion rate based solely on verbal report from the night shift",
+        "initiate the pump at twice the prescribed rate and decrease after the first assessment",
+        "Relying on the previous patient’s setting for this specific medication infusion"
       ],
       ar: [
         "مقارنة معدل المضخة المُبرمج مع الأمر المكتوب قبل البدء",
-        "ضبط المضخة من الذاكرة",
-        "الابتدام بمعدل سريع ثم التعديل",
-        "الاعتماد على إعداد المريض السابق"
+        "ضبط معدل التسريب بالاعتماد حصريًّا على التقرير الشفهي الوارد من نوبة العمل الليلية",
+        "ابدأ تشغيل المضخة بمعدل يبلغ ضعف المعدل المحدد، ثم قم بتخفيضه بعد التقييم الأول",
+        "الاعتماد على الإعدادات التي تم تحديدها للمريض السابق فيما يتعلق بهذا التسريب الدوائي المحدد"
       ]
     }
   ],
@@ -4145,29 +4145,29 @@ export default {
     {
       en: [
         "give small amounts slowly to the side of the mouth with gentle holding by two adults",
-        "pinch the nose and force it",
-        "pour it into a full bottle",
-        "skip the dose"
+        "pinch the nose and force the oral dose into the patient against the natural swallow reflex",
+        "mix the medication into a full feeding bottle and administer the entire volume all at once",
+        "omit the scheduled oral dose entirely from the medication administration record"
       ],
       ar: [
         "إعطاء كميات صغيرة ببطء إلى جانب الفم مع التثبيت اللطيف من قبل بالغين اثنين",
-        "قرص الأنف وإجبار الطفل",
-        "صبّه في قنينة حليب كاملة",
-        "تخطي الجرعة"
+        "اضغط على الأنف وأدخل الجرعة الفموية إلى المريض رغماً عن رد الفعل الطبيعي للبلع",
+        "امزج الدواء في زجاجة رضاعة ممتلئة، ثم أعطِ الطفل الكمية بأكملها دفعة واحدة",
+        "حذف الجرعة الفموية المقررة بالكامل من سجل إعطاء الأدوية"
       ]
     },
     {
       en: [
         "ask for a more dilute preparation to measure accurately",
-        "give 0.1 mL instead",
-        "use a teaspoon",
-        "give it undiluted"
+        "give 0.1 mL instead of the prescribed volume regardless of measurement accuracy",
+        "measure the dose using a household teaspoon",
+        "give it undiluted without attempting to adjust the volume for safe administration"
       ],
       ar: [
         "طلب مستحضرة أكثر تخفيفاً للقياس بدقة",
-        "إعطاء 0.1 مل بدلاً من ذلك",
-        "استخدام ملعقة صغيرة",
-        "إعطاؤه بدون تخفيف"
+        "أعطِ 0.1 مل بدلاً من الحجم الموصوف، بغض النظر عن دقة القياس",
+        "قم بقياس الجرعة باستخدام ملعقة شاي منزلية",
+        "أعطه دون تخفيفه دون محاولة تعديل الكمية لضمان سلامة الإعطاء"
       ]
     },
     {
@@ -4187,15 +4187,15 @@ export default {
     {
       en: [
         "specific for that medicine and written down",
-        "to double the next dose",
-        "to skip two doses",
-        "verbal only"
+        "to administer double the scheduled dose if one was missed",
+        "to intentionally skip the next two scheduled doses",
+        "provided only by voice without any written instructions"
       ],
       ar: [
         "محدداً لذلك الدواء ومكتوباً",
-        "مضاعفة الجرعة التالية",
-        "تخطي جرعتين",
-        "شفهي فقط"
+        "إعطاء ضعف الجرعة المقررة في حالة نسيان جرعة واحدة",
+        "لتخطي الجرعتين التاليتين المقررتين عن عمد",
+        "يتم تقديمها صوتياً فقط دون أي تعليمات مكتوبة"
       ]
     },
     {
@@ -4229,29 +4229,29 @@ export default {
     {
       en: [
         "use the adult maximum as the ceiling and clarify with the prescriber",
-        "give the calculated dose",
-        "give half",
-        "give the adult maximum without asking"
+        "infuse the entire calculated quantity without regard to established limits",
+        "give exactly fifty percent of the calculated dose to stay within perceived safety margins",
+        "proceed with the full calculated dose after informal peer consultation"
       ],
       ar: [
         "استخدام حد البالغ الأقصى كحد أعلى والتوضيح مع الطبيب المعالج",
-        "إعطاء الجرعة المحسوبة",
-        "إعطاء النصف",
-        "إعطاء حد البالغ الأقصى دون السؤال"
+        "ضخ الكمية المحسوبة بالكامل دون مراعاة الحدود المحددة",
+        "إعطاء خمسين بالمائة بالضبط من الجرعة المحسوبة للبقاء ضمن حدود الأمان المتوقعة",
+        "المضي قدمًا في إعطاء الجرعة الكاملة المحسوبة بعد التشاور غير الرسمي مع الزملاء"
       ]
     },
     {
       en: [
         "Weight in kilograms, actual concentration, independent double check and a reference range check",
-        "Using age-based rules of thumb",
-        "Estimating the weight",
-        "Single checking to save time"
+        "Using chronological age-based formulas without measuring actual weight in kilograms",
+        "Approximating patient weight without obtaining the actual measured weight",
+        "Performing a single verification to save time without any independent double check or reference range validation"
       ],
       ar: [
         "الوزن بالكيلوغرامات، التركيز الفعلي، المراجعة المزدوجة المستقلة والتحقق من نطاق المرجع",
-        "استخدام القواعد العامة القائمة على العمر",
-        "تقدير الوزن",
-        "المراجعة الفردية لتوفير الوقت"
+        "استخدام الصيغ القائمة على العمر الزمني دون قياس الوزن الفعلي بالكيلوغرامات",
+        "تقدير وزن المريض دون الحصول على الوزن الفعلي المقاس",
+        "إجراء عملية تحقق واحدة لتوفير الوقت دون إجراء أي مراجعة مستقلة أو التحقق من صحة النطاق المرجعي"
       ]
     }
   ],
@@ -4259,15 +4259,15 @@ export default {
     {
       en: [
         "the patient is vomiting or unconscious",
-        "the patient is hungry",
-        "the drug is a tablet",
-        "the patient is older"
+        "the patient is experiencing gastroenteritis symptoms",
+        "the drug is a tablet formulation to be taken with food",
+        "the patient demographic is an adult over eighty years of age"
       ],
       ar: [
         "المريض يتقيأ أو فاقد الوعي",
-        "المريض جائع",
-        "الدواء قرص",
-        "المريض كبير السن"
+        "يعاني المريض من أعراض التهاب المعدة والأمعاء",
+        "هذا الدواء عبارة عن تركيبة على شكل أقراص تُؤخذ مع الطعام",
+        "الخصائص الديموغرافية للمريض هي أنه شخص بالغ يزيد عمره عن ثمانين عامًا"
       ]
     },
     {
@@ -4287,71 +4287,71 @@ export default {
     {
       en: [
         "chest pain and ulceration",
-        "a rash",
-        "deafness",
-        "joint pain"
+        "a skin rash appearing after administration",
+        "deafness following exposure to the agent",
+        "aching in the small joints of the hands"
       ],
       ar: [
         "ألم في الصدر وتقرح",
-        "طفح جلدي",
-        "صمم",
-        "ألم في المفاصل"
+        "طفح جلدي يظهر بعد تناول الدواء",
+        "فقدان السمع نتيجة التعرض للعامل",
+        "ألم في المفاصل الصغيرة لليدين"
       ]
     },
     {
       en: [
         "some antibiotics",
-        "insulin",
-        "oxygen",
-        "saline"
+        "injected insulin",
+        "oxygen by mask",
+        "intravenous saline"
       ],
       ar: [
         "بعض المضادات الحيوية",
-        "الأنسولين",
-        "الأكسجين",
-        "المرهم المالح"
+        "الأنسولين المحقون",
+        "الأكسجين عن طريق القناع",
+        "محلول ملحي عن طريق الوريد"
       ]
     },
     {
       en: [
         "check for a liquid or dispersible form or ask the pharmacist",
-        "crush any tablet",
-        "open any capsule",
-        "skip the drug"
+        "Grinding any tablet preparation for enteral administration without checking formulation or consistency first",
+        "Dismantling any capsule and dispersing the contents into food without guidance or formulation verification",
+        "skip the drug entirely without notifying the prescriber or documenting the omission in the medication record"
       ],
       ar: [
         "التحقق من وجود شكل سائل أو قابل للتشتت أو سؤال الصيدلي",
-        "سحق أي قرص",
-        "فتح أي كبسولة",
-        "تخطي الدواء"
+        "طحن أي مستحضر على شكل أقراص مخصص للإعطاء المعوي دون التحقق أولاً من تركيبته أو قوامه",
+        "تفكيك أي كبسولة وتوزيع محتوياتها على الطعام دون إرشادات أو التحقق من التركيبة",
+        "تجاهل الدواء تمامًا دون إخطار الطبيب الذي وصفه أو توثيق هذا الإغفال في سجل الأدوية"
       ]
     },
     {
       en: [
         "report it and clarify rather than repeating the dose",
-        "repeat the full dose",
-        "give a double dose",
-        "ignore it"
+        "repeat the full prescribed dose as scheduled via the oral route",
+        "administer a double dose immediately via the intravenous route",
+        "ignore it and document the episode in the nursing notes"
       ],
       ar: [
         "البلإبلاغ عن ذلك والتوضيح بدلاً من تكرار الجرعة",
-        "تكرار الجرعة كاملة",
-        "إعطاء جرعة مضاعفة",
-        "تجاهله"
+        "كرر تناول الجرعة الكاملة الموصوفة وفقًا للجدول الزمني المحدد عن طريق الفم",
+        "إعطاء جرعة مضاعفة فورًا عن طريق الوريد",
+        "تجاهل الأمر وقم بتوثيق الحادثة في سجلات التمريض"
       ]
     },
     {
       en: [
         "It removes the administration check and the record",
-        "It wastes space",
-        "It is only a fire risk",
-        "It changes the drug"
+        "It wastes space needed for other bedside equipment and supplies",
+        "It is only a fire risk when stored near oxygen",
+        "It changes the drug into a different medicine"
       ],
       ar: [
         "يزيل التحقق من الإدارة والسجل",
-        "يهدر المساحة",
-        "هو خطر حريق فقط",
-        "يغير الدواء"
+        "إنه يهدر المساحة اللازمة لمعدات ومستلزمات أخرى بجانب السرير",
+        "ولا يشكل خطرًا من حيث احتمال نشوب حريق إلا عند تخزينه بالقرب من الأكسجين",
+        "إنه يحول العقار إلى دواء آخر"
       ]
     },
     {
@@ -4385,15 +4385,15 @@ export default {
     {
       en: [
         "check the mouth after administration and report the concern",
-        "leave the tablets with the patient",
-        "give extra doses",
-        "ignore it"
+        "collect all remaining tablets from the bedside drawer and store them securely",
+        "administer a supplementary dose if the patient reports missed previous intakes",
+        "ignore it if the patient has a valid prescription for the medication"
       ],
       ar: [
         "فحص الفم بعد الإدارة والابلاغ عن القلق",
-        "ترك الأقراص مع المريض",
-        "إعطاء جرعات إضافية",
-        "تجاهله"
+        "اجمع جميع الأقراص المتبقية من درج السرير واحفظها في مكان آمن",
+        "إعطاء جرعة تكميلية إذا أبلغ المريض عن نسيانه تناول جرعات سابقة",
+        "تجاهل ذلك إذا كان لدى المريض وصفة طبية سارية المفعول لهذا الدواء"
       ]
     },
     {
@@ -4457,71 +4457,71 @@ export default {
     {
       en: [
         "pain, redness, warmth and a cord along the vein",
-        "a dry cough",
-        "deafness",
-        "a rash on the trunk"
+        "A persistent nonproductive cough without fever",
+        "partial or total hearing loss or deafness in one ear",
+        "a maculopapular rash that spreads from the trunk to the extremities"
       ],
       ar: [
         "ألم، احمرار، دفء وخط على طول الوريد",
-        "سعال جاف",
-        "صمم",
-        "طفح جلدي على الجذع"
+        "سعال مستمر غير منتج دون حمى",
+        "فقدان السمع الجزئي أو الكلي أو الصمم في إحدى الأذنين",
+        "طفح جلدي بقعي حطاطي يمتد من الجذع إلى الأطراف"
       ]
     },
     {
       en: [
         "sudden breathlessness and chest pain",
-        "a slow rash",
-        "constipation",
-        "joint stiffness"
+        "a sudden blanching rash appearing on the trunk",
+        "constipation requiring laxative use in bedridden patients",
+        "reduced range of motion in the knee joint"
       ],
       ar: [
         "ضيق تنفس مفاجئ وألم في الصدر",
-        "طفح جلدي بطيء",
-        "إمساك",
-        "تيبس المفاصل"
+        "طفح جلدي مفاجئ يتسبب في شحوب الجلد ويظهر على الجذع",
+        "الإمساك الذي يتطلب استخدام الملينات لدى المرضى طريحي الفراش",
+        "انخفاض نطاق الحركة في مفصل الركبة"
       ]
     },
     {
       en: [
         "dilute as the product requires and give at the prescribed rate",
-        "give it undiluted slowly",
-        "give it as a bolus",
-        "give half the dose"
+        "administer the medication without diluent at a slow infusion rate",
+        "give it as a rapid bolus injection directly into the central venous catheter",
+        "deliver exactly one half of the prescribed quantity"
       ],
       ar: [
         "التخفيف حسب متطلبات المنتج وإعطاؤه بالمعدل الموصوف",
-        "إعطاؤه غير مخفف ببطء",
-        "إعطاؤه كجرعة تحميلية",
-        "إعطاء نصف الجرعة"
+        "إعطاء الدواء دون مادة مخففة بمعدل تسريب بطيء",
+        "أعطه على شكل حقنة سريعة (بولوس) مباشرةً في القسطرة الوريدية المركزية",
+        "تسليم نصف الكمية المحددة بالضبط"
       ]
     },
     {
       en: [
         "check compatibility before combining or giving them",
-        "mix them and watch",
-        "give both fast",
-        "give them together always"
+        "mix them and watch for adverse reactions",
+        "administer both medications rapidly back-to-back",
+        "give them together always as a standard practice without checking labels"
       ],
       ar: [
         "التحقق من التوافق قبل الدمج أو الإعطاء",
-        "خلطهما والمراقبة",
-        "إعطاء كلاهما بسرعة",
-        "إعطاؤهما معاً دائماً"
+        "امزجها وانتبه لأي ردود فعل سلبية",
+        "تناول كلا الدواءين بسرعة، أحدهما تلو الآخر مباشرةً",
+        "تقديمها معًا دائمًا كإجراء معتاد دون التحقق من الملصقات"
       ]
     },
     {
       en: [
         "stop the infusion, remove the cannula and escalate",
-        "increase the rate",
-        "massage the area",
-        "ignore it"
+        "increase the intravenous drip flow rate to the maximum limit for the prescribed medication",
+        "apply pressure and rub the affected area",
+        "ignore the finding and continue with the scheduled shift handover"
       ],
       ar: [
         "إيقاف التسريب، إزالة القسطرة والتصعيد",
-        "زيادة المعدل",
-        "تدليك المنطقة",
-        "تجاهله"
+        "زيادة معدل تدفق المحلول الوريدي إلى الحد الأقصى للدواء الموصوف",
+        "اضغط على المنطقة المصابة وافركها",
+        "تجاهل النتيجة ومواصلة عملية تسليم المناوبة المقررة"
       ]
     },
     {
@@ -4555,43 +4555,43 @@ export default {
     {
       en: [
         "stop at once, follow the extravasation protocol and escalate",
-        "flush the line vigorously",
-        "apply heat in all cases",
-        "continue at a slow rate"
+        "forcefully push bolus saline through the IV line to restore patency",
+        "apply a warm compress routinely for all vesicant injuries",
+        "continue the infusion at a reduced flow rate if the site is viable"
       ],
       ar: [
         "التوقف فوراً، اتباع بروتوكول التسرب الخارجي والتصعيد",
-        "غسل الخط بقوة",
-        "تطبيق الحرارة في جميع الحالات",
-        "الاستمرار بمعدل بطيء"
+        "دفع محلول ملحي بجرعة كبيرة بقوة عبر خط الحقن الوريدي لاستعادة سالكية القناة",
+        "استخدم كمادة دافئة بشكل منتظم لعلاج جميع الإصابات الناتجة عن المواد المسببة للتقرح",
+        "استمر في التسريب بمعدل تدفق مخفض إذا كان موقع الحقن سليمًا"
       ]
     },
     {
       en: [
         "remove it, document and re-site elsewhere",
-        "keep using it",
-        "cover it and continue",
-        "flush it harder"
+        "continue using the existing peripheral venous cannula",
+        "cover the site and continue routine care",
+        "flush the line with increased pressure"
       ],
       ar: [
         "إزالتها، توثيقها وإعادة موقعها في مكان آخر",
-        "الاستمرار في استخدامها",
-        "تغطيتها والاستمرار",
-        "غسلها بقوة أكبر"
+        "استمر في استخدام القنية الوريدية الطرفية الموجودة",
+        "تغطية الموقع ومواصلة الرعاية الروتينية",
+        "تنظيف الخط بضغط أعلى"
       ]
     },
     {
       en: [
         "Order based rate and concentration, pump delivery and independent checks for high-alert drugs",
-        "Gravity infusion for all drugs",
-        "Verbal rate instructions",
-        "Single checking under time pressure"
+        "Gravity infusion method used for every medication regardless of type or osmolarity and patient acuity",
+        "Verbal rate instructions provided without written documentation or pump verification",
+        "Single independent check performed rapidly without double verification under time pressure"
       ],
       ar: [
         "معدل وتركيز مستند إلى الأمر، التسليم بمضخة وفحوصات مستقلة للأدوية عالية الخطورة",
-        "تسريب الجاذبية لجميع الأدوية",
-        "تعليمات المعدل الشفهي",
-        "الفحص الفردي تحت ضغط الوقت"
+        "تُستخدم طريقة التسريب بالجاذبية مع جميع الأدوية بغض النظر عن نوعها أو الأسمولية أو حدة حالة المريض",
+        "تقديم تعليمات شفوية بشأن معدل التدفق دون توثيق مكتوب أو التحقق من المضخة",
+        "فحص واحد مستقل يتم إجراؤه بسرعة دون إعادة التحقق، في ظل ضغوط الوقت"
       ]
     }
   ],
@@ -4641,29 +4641,29 @@ export default {
     {
       en: [
         "placed in a sharps container at the point of use without recapping",
-        "recapped by hand",
-        "bent and discarded",
-        "kept for the next dose"
+        "recapped by hand immediately after use before disposal using a one-handed technique",
+        "bent at the hub and thrown into the general waste bin without segregation",
+        "kept on the bedside locker for administration of the next dose"
       ],
       ar: [
         "وضعها في حاوية الأدوات الحادة عند نقطة الاستخدام دون إعادة الغطاء",
-        "إعادة الغطاء باليد",
-        "ثنيها والتخلص منها",
-        "الاحتفاظ بها للجرعة التالية"
+        "يُغلق الغطاء يدويًّا فور الانتهاء من الاستخدام وقبل التخلص منه، باستخدام تقنية بيد واحدة",
+        "تم ثنيها عند المحور وإلقائها في سلة النفايات العامة دون فرزها",
+        "يُحفظ في خزانة بجانب السرير لتناول الجرعة التالية"
       ]
     },
     {
       en: [
         "inject into fatty tissue, avoid aspiration and massage, and apply pressure",
-        "massage the site firmly",
-        "aspirate vigorously",
-        "inject into muscle"
+        "rub the injection site deeply after needle removal to ensure proper absorption of the heparin dose",
+        "aspirate vigorously before injecting the heparin subcutaneous dose and confirm needle placement in the muscle layer",
+        "deposit the dose into the deltoid muscle for rapid effect"
       ],
       ar: [
         "الحقن في الأنسجة الدهنية، وتجنب الشفط والتدليك، وتطبيق الضغط",
-        "تدليك الموقع بقوة",
-        "الشفط بقوة",
-        "الحقن في العضل"
+        "افرك مكان الحقن بعمق بعد إزالة الإبرة لضمان الامتصاص السليم لجرعة الهيبارين",
+        "قم بالشفط بقوة قبل حقن جرعة الهيبارين تحت الجلد وتأكد من وضع الإبرة في طبقة العضلات",
+        "حقن الجرعة في العضلة الدالية لتحقيق تأثير سريع"
       ]
     },
     {
@@ -4683,29 +4683,29 @@ export default {
     {
       en: [
         "A short needle may deliver the drug into fat instead of muscle",
-        "It changes the drug colour",
-        "It affects the expiry date",
-        "It reduces cost"
+        "It changes the viscosity and colour consistency of the drug in the syringe before the injection is given",
+        "It extends beyond the expiry date interval for the medication vial",
+        "It calculates the overall price cost of the hospital stay"
       ],
       ar: [
         "قد تسلم الإبرة الدواء في الدهون بدلاً من العضل",
-        "يغير لون الدواء",
-        "يؤثر على تاريخ انتهاء الصلاحية",
-        "يقلل التكلفة"
+        "وهو يغير لزوجة الدواء وتجانس لونه داخل المحقنة قبل إعطاء الحقنة",
+        "وهي تتجاوز فترة صلاحية قارورة الدواء",
+        "ويحسب التكلفة الإجمالية للإقامة في المستشفى"
       ]
     },
     {
       en: [
         "site rotation and documentation of the site",
-        "the same site each time",
-        "a larger dose",
-        "no documentation"
+        "injected into the exact same anatomical site for every administration",
+        "administered as a larger volume than originally prescribed",
+        "no documentation of the injection procedure or site used"
       ],
       ar: [
         "تناوب المواقع وتوثيق الموقع",
-        "نفس الموقع في كل مرة",
-        "جرعة أكبر",
-        "بدون توثيق"
+        "يُحقن في الموقع التشريحي نفسه تمامًا في كل جرعة",
+        "يُعطى بجرعة أكبر من الجرعة الموصوفة أصلاً",
+        "لا توجد وثائق تتعلق بإجراء الحقن أو الموقع المستخدم"
       ]
     },
     {
@@ -4825,15 +4825,15 @@ export default {
     {
       en: [
         "space them by a few minutes and give ointment last",
-        "mix them together",
-        "give them at the same moment",
-        "give the ointment first"
+        "mix them together in the same dropper bottle",
+        "give them at the same moment into the conjunctival sac without waiting between them",
+        "give the ointment first before the solution drops"
       ],
       ar: [
         "الفصل بينهما ببضع دقائق ووضع المرهم أخيرًا",
-        "خلطهما معًا",
-        "إعطاؤهما في اللحظة نفسها",
-        "وضع المرهم أولاً"
+        "امزجها معًا في نفس زجاجة القطارة",
+        "ضعها في نفس اللحظة داخل الجيب الملتحمي دون الانتظار بين كل جرعة وأخرى",
+        "ضع المرهم أولاً قبل قطرات المحلول"
       ]
     },
     {
@@ -4853,29 +4853,29 @@ export default {
     {
       en: [
         "explain rebound congestion and advise review",
-        "continue it indefinitely",
-        "double the dose",
-        "use it more often"
+        "continue it indefinitely without monitoring",
+        "double the dose if symptoms persist or worsen without seeking medical review",
+        "use it more often than prescribed"
       ],
       ar: [
         "شرح الاحتقان الارتدادي والنصح بإعادة التقييم",
-        "الاستمرار بها إلى أجل غير مسمى",
-        "مضاعفة الجرعة",
-        "استخدامها بشكل متكرر"
+        "مواصلة ذلك إلى أجل غير مسمى دون مراقبة",
+        "ضاعف الجرعة إذا استمرت الأعراض أو تفاقمت دون استشارة الطبيب",
+        "استخدامه بمعدل أكبر مما هو موصوف"
       ]
     },
     {
       en: [
         "To protect the nurse from absorption and to apply a measured amount",
-        "To warm the cream",
-        "To make it spread further",
-        "It is not necessary"
+        "To warm the cream before applying to the skin surface",
+        "To make it spread further across the affected area using long gentle strokes",
+        "It is not necessary for the nurse to wear gloves when using the prescribed moisturizer"
       ],
       ar: [
         "لحماية الممرض من الامتصاص ولتطبيق كمية مقاسة",
-        "لتدفئة الكريم",
-        "لجعل انتشاره أوسع",
-        "غير ضروري"
+        "لتسخين الكريم قبل وضعه على سطح البشرة",
+        "لتوزيعه بشكل أوسع عبر المنطقة المصابة باستخدام حركات طويلة وناعمة",
+        "ليس من الضروري أن ترتدي الممرضة قفازات عند استخدام المرطب الموصوف"
       ]
     },
     {
@@ -4895,15 +4895,15 @@ export default {
     {
       en: [
         "use the minimum effective amount and monitor for systemic effects",
-        "apply liberally and occlude",
-        "use it indefinitely",
-        "apply to broken skin"
+        "apply a thick layer and cover with an airtight dressing for enhanced absorption over the whole affected area",
+        "use it indefinitely without reassessment of skin condition",
+        "apply to broken skin to promote rapid healing of the excoriated lesion"
       ],
       ar: [
         "استخدام الحد الأدنى من الكمية الفعالة والمراقبة بحثاً عن تأثيرات جهازية",
-        "التطبيق بوفرة مع التغطية",
-        "استخدامها بلا توقف",
-        "التطبيق على جلد متجرح"
+        "ضع طبقة سميكة وقم بتغطيتها بضمادة محكمة الإغلاق لتعزيز الامتصاص في جميع أنحاء المنطقة المصابة",
+        "استخدامه إلى أجل غير مسمى دون إعادة تقييم حالة البشرة",
+        "يُوضع على الجلد المتشقق لتسريع التئام الآفة المتقرحة"
       ]
     },
     {
@@ -4923,15 +4923,15 @@ export default {
     {
       en: [
         "One bottle per patient, no contact with the eye, discard at the end of treatment",
-        "Sharing a bottle between patients",
-        "Touching the dropper to the eye",
-        "Keeping opened bottles for months"
+        "Using one bottle for multiple patients in the clinic setting without wiping the tip between each administration and without hand hygiene",
+        "Allowing the dropper tip to touch the eyelid or surrounding skin during instillation in the home setting and without aseptic technique procedure",
+        "Storing the opened bottle in the refrigerator for several months after the treatment course has finished and beyond the expiry date"
       ],
       ar: [
         "زجاجة واحدة لكل مريض، بدون ملامسة العين، والتخلص منها نهاية العلاج",
-        "مشاركة الزجاجة بين المرضى",
-        "ملامسة القطارة للعين",
-        "الاحتفاظ بالزجاجات المفتوحة لأشهر"
+        "استخدام زجاجة واحدة لعدة مرضى في العيادة دون مسح طرف الزجاجة بين كل جرعة وأخرى ودون مراعاة نظافة اليدين",
+        "السماح لرأس القطارة بلمس الجفن أو الجلد المحيط به أثناء تقطير القطرات في المنزل ودون اتباع إجراءات التعقيم",
+        "تخزين الزجاجة المفتوحة في الثلاجة لعدة أشهر بعد انتهاء دورة العلاج وحتى بعد تاريخ انتهاء الصلاحية"
       ]
     }
   ],
@@ -4995,15 +4995,15 @@ export default {
     {
       en: [
         "stop the infusion, call for help, assess ABC and give adrenaline as prescribed",
-        "slow the infusion and observe",
-        "give an oral antihistamine and continue",
-        "document and wait"
+        "pause the infusion rate and observe the skin site for any change in colour or severity",
+        "administer an oral antihistamine and maintain the current intravenous flow rate",
+        "document the event in the progress notes and wait for the on-call medical officer to review the patient"
       ],
       ar: [
         "إيقاف التسريب، طلب المساعدة، تقييم ABC وإعطاء الأدرينالين كما هو موصوف",
-        "إبطاء التسريب والملاحظة",
-        "إعطاء مضاد هيستامين فموي والاستمرار",
-        "التوثيق والانتظار"
+        "أوقف معدل التسريب مؤقتًا وراقب منطقة الحقن على الجلد لملاحظة أي تغير في اللون أو شدة الأعراض",
+        "إعطاء مضاد للهستامين عن طريق الفم والحفاظ على معدل التدفق الوريدي الحالي",
+        "توثيق الواقعة في ملاحظات سير الحالة وانتظار قيام الطبيب المناوب بفحص المريض"
       ]
     },
     {
@@ -5023,15 +5023,15 @@ export default {
     {
       en: [
         "a documented plan and clear allergy records",
-        "nothing further",
-        "a larger dose",
-        "to give it faster"
+        "nothing further prior to re-exposure",
+        "a larger dose to overcome the previous mild reaction",
+        "to give it faster to complete the course before discharge"
       ],
       ar: [
         "خطة موثقة وسجلات حساسية واضحة",
-        "لا شيء إضافي",
-        "جرعة أكبر",
-        "إعطاؤه بشكل أسرع"
+        "لا شيء آخر قبل إعادة التعرض",
+        "جرعة أكبر للتغلب على رد الفعل الخفيف الذي حدث سابقًا",
+        "لتمكينه من إكمال الدورة بشكل أسرع قبل الخروج من المستشفى"
       ]
     },
     {
@@ -5051,57 +5051,57 @@ export default {
     {
       en: [
         "checked regularly and immediately accessible",
-        "locked away",
-        "in the pharmacy only",
-        "checked once a year"
+        "locked away in the medication room",
+        "in the pharmacy only on the day shift",
+        "checked once a year on the rehabilitation ward"
       ],
       ar: [
         "فحصها بانتظام والوصول إليها فوراً",
-        "إغلاقها بالمفتاح",
-        "في الصيدلية فقط",
-        "فحصها مرة سنوياً"
+        "محبوس في غرفة الأدوية",
+        "في الصيدلية خلال نوبة العمل النهارية فقط",
+        "يتم فحصه مرة واحدة سنويًّا في جناح إعادة التأهيل"
       ]
     },
     {
       en: [
         "Stop infusion, call help, assess airway, give adrenaline as prescribed",
-        "Give steroid, then stop infusion",
-        "Document, then assess",
-        "Slow the rate, then reassess in an hour"
+        "administer corticosteroid medication immediately, then discontinue the infusion",
+        "chart the vital sign changes and allergic reaction documentation first before stopping the infusion",
+        "reduce the infusion speed gradually, then observe the patient independently in one hour"
       ],
       ar: [
         "إيقاف التسريب، طلب المساعدة، تقييم المجرى الهوائي، إعطاء الأدرينالين كما هو موصوف",
-        "إعطاء الستيرويد ثم إيقاف التسريب",
-        "التوثيق ثم التقييم",
-        "إبطاء المعدل ثم إعادة التقييم بعد ساعة"
+        "قم بإعطاء دواء الكورتيكوستيرويد على الفور، ثم أوقف التسريب",
+        "قم بتسجيل التغيرات في العلامات الحيوية وتوثيق رد الفعل التحسسي أولاً قبل إيقاف التسريب",
+        "قم بتخفيض سرعة التسريب تدريجيًّا، ثم راقب المريض بمفردك لمدة ساعة واحدة"
       ]
     },
     {
       en: [
         "So emergency drugs can be given without new access",
-        "To dilute the drug further",
-        "To keep the cannula warm",
-        "It is not necessary"
+        "To further dilute the drug concentration in the administration set",
+        "To maintain the cannula at body temperature during the procedure",
+        "It is not necessary if the patient is not experiencing symptoms"
       ],
       ar: [
         "لكي تُعطى أدوية الطوارئ بدون مدخل جديد",
-        "لتخفيف الدواء أكثر",
-        "لإبقاء القنية دافئة",
-        "غير ضروري"
+        "لزيادة تخفيف تركيز الدواء في مجموعة الإعطاء",
+        "للحفاظ على درجة حرارة القنية عند درجة حرارة الجسم أثناء الإجراء",
+        "ليس ذلك ضروريًا إذا لم تكن لدى المريض أي أعراض"
       ]
     },
     {
       en: [
         "The drug, the reaction, the time, the treatment and an allergy alert",
-        "A brief note that a reaction occurred",
-        "Only a verbal handover",
-        "No entry to avoid blame"
+        "A brief note that a reaction occurred during the shift",
+        "Only a verbal handover to the oncoming nurse during change-of-shift report",
+        "No entry to avoid triggering any liability concerns or documentation requirements"
       ],
       ar: [
         "الدواء، التفاعل، الوقت، العلاج وتنبيه الحساسية",
-        "ملاحظة موجزة بحدوث تفاعل",
-        "تسليم شفهي فقط",
-        "عدم الإدخال لتجنب اللوم"
+        "ملاحظة موجزة تفيد بحدوث رد فعل خلال فترة العمل",
+        "اكتفاء بتسليم شفهي للممرضة التي ستحل محلها خلال تقرير تغيير النوبة",
+        "لا يُسمح بالدخول لتجنب إثارة أي مخاوف تتعلق بالمسؤولية أو متطلبات التوثيق"
       ]
     }
   ],
@@ -5165,29 +5165,29 @@ export default {
     {
       en: [
         "assess severity, consider the drug and report the reaction",
-        "ignore it",
-        "give an antidiarrhoeal and continue",
-        "double the dose"
+        "ignore it and stop the medication without assessment",
+        "give an antidiarrhoeal and continue the antibiotic as prescribed",
+        "double the dose and monitor for symptom improvement"
       ],
       ar: [
         "تقييم الشدة، النظر في الدواء والإبلاغ عن التفاعل",
-        "تجاهله",
-        "إعطاء مضاد إسهال والاستمرار",
-        "مضاعفة الجرعة"
+        "تجاهل الأمر وتوقف عن تناول الدواء دون إجراء تقييم",
+        "أعطِ دواءً مضادًا للإسهال واستمر في إعطاء المضاد الحيوي وفقًا للوصفة الطبية",
+        "مضاعفة الجرعة ومراقبة تحسن الأعراض"
       ]
     },
     {
       en: [
         "assess symptoms, withhold the dose and escalate",
-        "give the dose as ordered",
-        "give a double dose",
-        "ignore it"
+        "administer the ordered medication despite the low pulse reading",
+        "double the prescribed dosage of the beta blocker regardless of the vital sign",
+        "ignore it during the morning medication round on the surgical unit"
       ],
       ar: [
         "تقييم الأعراض، حجب الجرعة والتصعيد",
-        "إعطاء الجرعة كالمعتاد",
-        "إعطاء جرعة مضاعفة",
-        "تجاهله"
+        "تناول الدواء الموصوف رغم انخفاض معدل النبض",
+        "مضاعفة الجرعة الموصوفة من مثبطات بيتا بغض النظر عن المؤشرات الحيوية",
+        "تجاهل الأمر أثناء جولة توزيع الأدوية الصباحية في قسم الجراحة"
       ]
     },
     {
@@ -5207,71 +5207,71 @@ export default {
     {
       en: [
         "consider the drug as the cause and report it",
-        "assume dementia",
-        "give another sedative",
-        "ignore it"
+        "assume dementia is the underlying cause of the new confusion",
+        "give another sedative to manage the patient's agitation",
+        "ignore the symptom if the patient is otherwise stable"
       ],
       ar: [
         "اعتبار الدواء سبباً والإبلاغ عنه",
-        "افتراض الخرف",
-        "إعطاء مهدئ آخر",
-        "تجاهله"
+        "نفترض أن الخرف هو السبب الكامن وراء حالة الارتباك الجديدة",
+        "إعطاء مهدئ آخر للسيطرة على حالة الهياج التي يعاني منها المريض",
+        "تجاهل الأعراض إذا كان المريض مستقرًا من الناحية الأخرى"
       ]
     },
     {
       en: [
         "The cause may be an interaction rather than one drug",
-        "To reduce paperwork",
-        "To find cheaper drugs",
-        "To change the route"
+        "To reduce documentation burden in the nursing home",
+        "To find cheaper drugs than the current ones",
+        "To change the administration route from oral to subcutaneous"
       ],
       ar: [
         "قد يكون السبب تداخلًا دوائيًا وليس دواءً واحدًا",
-        "لتقليل الأعمال الورقية",
-        "لإيجاد أدوية أرخص",
-        "لتغيير طريق الإعطاء"
+        "لتخفيف عبء الأعمال الورقية في دار رعاية المسنين",
+        "للعثور على أدوية أرخص من الأدوية المتوفرة حالياً",
+        "لتغيير طريقة الإعطاء من الفم إلى تحت الجلد"
       ]
     },
     {
       en: [
         "stop the drug, assess urgently and escalate as a possible severe reaction",
-        "continue and observe",
-        "give the next dose",
-        "apply a cream only"
+        "continue and observe the patient in the general ward bay area with minimal disturbance",
+        "give the next scheduled dose immediately after the routine vitals check is documented",
+        "apply a topical emollient cream only to the affected skin areas and monitor for healing"
       ],
       ar: [
         "إيقاف الدواء، التقييم العاجل والتصعيد كتفاعل خطير محتمل",
-        "الاستمرار والملاحظة",
-        "إعطاء الجرعة التالية",
-        "تطبيق كريم فقط"
+        "مواصلة مراقبة المريض في منطقة الأجنحة العامة دون إزعاجه قدر الإمكان",
+        "قم بإعطاء الجرعة المقررة التالية فور توثيق فحص العلامات الحيوية الروتيني",
+        "استخدم كريمًا مرطبًا موضعيًّا على المناطق المصابة من الجلد فقط، وراقب عملية الشفاء"
       ]
     },
     {
       en: [
         "Reporting serious and unexpected reactions with full detail",
-        "Reporting only when certain",
-        "Reporting only deaths",
-        "Not reporting to avoid blame"
+        "Reporting only when the nurse feels certain the reaction is drug-related",
+        "Reporting only when the outcome is a confirmed fatality",
+        "Not reporting to avoid being blamed by colleagues or supervisors"
       ],
       ar: [
         "الإبلاغ عن التفاعلات الخطيرة وغير المتوقع بتفاصيل كاملة",
-        "الإبلاغ عند التأكد فقط",
-        "الإبلاغ عن حالات الوفاة فقط",
-        "عدم الإبلاغ لتجنب اللوم"
+        "لا يتم الإبلاغ إلا عندما تكون الممرضة متأكدة من أن رد الفعل مرتبط بالدواء",
+        "لا يتم الإبلاغ إلا عندما تكون النتيجة وفاة مؤكدة",
+        "عدم الإبلاغ لتجنب التعرض للوم من الزملاء أو المشرفين"
       ]
     },
     {
       en: [
         "The next clinician may re-expose the patient",
-        "The record becomes longer",
-        "The drug becomes cheaper",
-        "There is no risk"
+        "The record becomes longer in the medical chart documentation",
+        "The drug becomes cheaper to administer repeatedly",
+        "There is no risk because it was already documented elsewhere"
       ],
       ar: [
         "قد يعرض الطبيب التالي المريض للدواء مجدداً",
-        "يصبح السجل أطول",
-        "يصبح الدواء أرخص",
-        "لا يوجد خطر"
+        "يتم إضافة المزيد من المعلومات إلى الوثائق الواردة في الملف الطبي",
+        "يصبح تكلفة إعطاء الدواء بشكل متكرر أقل",
+        "لا يوجد أي خطر لأن الأمر قد تم توثيقه بالفعل في مكان آخر"
       ]
     }
   ],
@@ -5293,15 +5293,15 @@ export default {
     {
       en: [
         "removes useful drugs from the patient’s options",
-        "has no consequence",
-        "improves safety",
-        "is required by law"
+        "has no clinical consequence for prescribing",
+        "improves the patient’s therapeutic safety profile",
+        "is a mandatory legal requirement for all allergies"
       ],
       ar: [
         "يزيل أدوية مفيدة من خيارات المريض",
-        "بلا عواقب",
-        "يحسن الأمان",
-        "مطلوب قانوناً"
+        "لا تترتب عليه أي آثار سريرية فيما يتعلق بوصف الأدوية",
+        "يحسّن مستوى السلامة العلاجية للمريض",
+        "وهو شرط قانوني إلزامي بالنسبة لجميع حالات الحساسية"
       ]
     },
     {
@@ -5335,29 +5335,29 @@ export default {
     {
       en: [
         "record it as intolerance and clarify with the prescriber",
-        "record it as a severe allergy",
-        "ignore it",
-        "give the drug without noting it"
+        "record it as a severe IgE-mediated allergy in the medical record",
+        "ignore the symptoms and proceed with the prescribed antibiotic",
+        "administer the drug without documenting the reaction"
       ],
       ar: [
         "تسجيله كعدم تحمل والتوضيح مع الطبيب الوامص",
-        "تسجيله كحساسية خطيرة",
-        "تجاهله",
-        "إعطاء الدواء بدون ملاحظة"
+        "تسجيلها في السجل الطبي على أنها حساسية شديدة بوساطة IgE",
+        "تجاهل الأعراض واستمر في تناول المضاد الحيوي الموصوف",
+        "إعطاء الدواء دون توثيق رد الفعل"
       ]
     },
     {
       en: [
         "Severity and timing change the risk assessment",
-        "It is faster",
-        "It avoids paperwork",
-        "It changes the dose"
+        "It is faster to document when only a drug name is provided",
+        "It avoids paperwork by omitting the events surrounding the medication error",
+        "Evaluating the patient's response to change the prescribed dose"
       ],
       ar: [
         "الشدة والتوقيت يغيران تقييم الخطر",
-        "أسرع",
-        "يتجنب الأعمال الورقية",
-        "يغير الجرعة"
+        "يكون التوثيق أسرع عندما يتم تقديم اسم الدواء فقط",
+        "وهو يتجنب الإجراءات الورقية من خلال إغفال الأحداث المحيطة بخطأ الدواء",
+        "تقييم استجابة المريض لتغيير الجرعة الموصوفة"
       ]
     },
     {
@@ -5391,57 +5391,57 @@ export default {
     {
       en: [
         "clarify the details and document them accurately",
-        "delete the entry",
-        "ignore it",
-        "assume it was mild"
+        "delete the entry from the medical record immediately",
+        "ignore the vague description and continue care",
+        "assume it was mild and require no follow-up"
       ],
       ar: [
         "توضيح التفاصيل وتوثيقها بدقة",
-        "حذف الإدخال",
-        "تجاهله",
-        "افتراض أنه كان خفيفاً"
+        "حذف هذا البند من السجل الطبي على الفور",
+        "تجاهل الوصف الغامض واستمر في الرعاية",
+        "نفترض أن الحالة كانت خفيفة ولا تتطلب أي متابعة"
       ]
     },
     {
       en: [
         "give the needed drug as prescribed and document the unknown status",
-        "withhold all drugs",
-        "wait for the family",
-        "give a homeopathic dose"
+        "withhold all scheduled medications immediately and notify the charge nurse",
+        "wait for family arrival before any intervention or assessment on the unit",
+        "give a homeopathic micro-dose instead of the prescribed medication"
       ],
       ar: [
         "إعطاء الدواء اللازم كما وُصف وتوثيق الحالة المجهولة",
-        "حجب كل الأدوية",
-        "انتظار العائلة",
-        "إعطاء جرعة معالجة مثلية"
+        "أوقف فوراً إعطاء جميع الأدوية المقررة وأبلغ الممرضة المسؤولة",
+        "الانتظار حتى وصول الأسرة قبل القيام بأي تدخل أو تقييم في الوحدة",
+        "إعطاء جرعة ميكروية من العلاج المثلي بدلاً من الدواء الموصوف"
       ]
     },
     {
       en: [
         "Declare it at every prescription, pharmacy and dental visit",
-        "Only tell the hospital once",
-        "Keep it private",
-        "Rely on the record alone"
+        "Only tell the hospital team on admission and not at any other appointments",
+        "Keep it private between the patient and their primary care doctor only",
+        "Rely on the record alone and not inform any new prescribing clinicians"
       ],
       ar: [
         "الإعلان عنها في كل وصفة، صيدلية وزيارة أسنان",
-        "إخبار المستشفى مرة واحدة فقط",
-        "إبقاؤها سرية",
-        "الاعتماد على السجل وحده"
+        "لا تُخبر فريق المستشفى إلا عند دخولك المستشفى، وليس في أي مواعيد أخرى",
+        "يجب أن يظل الأمر سريًّا بين المريض وطبيبه المعالج فقط",
+        "اعتمد على السجل فقط ولا تقم بإبلاغ أي أطباء جدد يصفون الأدوية"
       ]
     },
     {
       en: [
         "As an allergy with the drug, the timing and the reaction described",
-        "As an intolerance",
-        "As a side effect",
-        "It need not be recorded"
+        "As an intolerance to the medication class with gradual onset",
+        "As a treatment-related side effect with graded severity and clinical observation",
+        "It need not be recorded in the chart or incident report for this occurrence"
       ],
       ar: [
         "كحساسية مع الدواء، التوقيت والتفاعل الموصوف",
-        "كعدم تحمل",
-        "كعرض جانبي",
-        "لا داعي لتسجيله"
+        "كحالة من عدم تحمل فئة الأدوية التي تظهر أعراضها تدريجيًّا",
+        "كأثر جانبي مرتبط بالعلاج يتفاوت في شدته ويخضع للمراقبة السريرية",
+        "ليس من الضروري تسجيل هذا الحدث في المخطط أو في تقرير الحادث"
       ]
     }
   ],
@@ -5449,15 +5449,15 @@ export default {
     {
       en: [
         "dependence, misuse or diversion",
-        "allergy",
-        "kidney injury only",
-        "photosensitivity"
+        "allergy to a previously prescribed medication",
+        "kidney injury only after a single dose",
+        "photosensitivity reaction to topical antifungal cream"
       ],
       ar: [
         "الاعتمادية أو سوء الاستخدام أو التحويل",
-        "حساسية",
-        "إصابة الكلى فقط",
-        "حساسية للضوء"
+        "حساسية تجاه دواء تم وصفه سابقًا",
+        "إصابة في الكلى بعد تناول جرعة واحدة فقط",
+        "تفاعل حساسية ضوئية تجاه كريم مضاد للفطريات يُستخدم موضعياً"
       ]
     },
     {
@@ -5519,29 +5519,29 @@ export default {
     {
       en: [
         "give adequate analgesia and monitor for effect and side effects",
-        "give the smallest possible dose",
-        "withhold it to avoid addiction",
-        "give a placebo"
+        "give the smallest possible dose and stop immediately",
+        "withhold it to avoid addiction in all patients regardless of pain severity",
+        "give a placebo instead of the ordered dose to assess pain tolerance first"
       ],
       ar: [
         "إعطاء مسكن ملائم ومراقبة التأثير والآثار الجانبية",
-        "إعطاء أصغر جرعة ممكنة",
-        "حجبه لتجنب الإدمان",
-        "إعطاء دواء وهمي"
+        "اعطِ أقل جرعة ممكنة وأوقف العلاج فورًا",
+        "الامتناع عن وصفه لتجنب الإدمان لدى جميع المرضى بغض النظر عن شدة الألم",
+        "إعطاء دواء وهمي بدلاً من الجرعة الموصوفة لتقييم تحمل الألم أولاً"
       ]
     },
     {
       en: [
         "So the register and the record stay accurate",
-        "To save time later",
-        "Because the patient asks",
-        "It is optional"
+        "To save time later in the shift by recording it all at once",
+        "Because the patient asks politely for it to be done",
+        "It is optional if busy and can be delayed until the end of the shift"
       ],
       ar: [
         "لكي يبقى السجل والتوثيق دقيقين",
-        "لتوفير الوقت لاحقاً",
-        "لأن المريض يطلب ذلك",
-        "إنه اختيار"
+        "لتوفير الوقت لاحقًا خلال نوبة العمل عن طريق تسجيل كل شيء دفعة واحدة",
+        "لأن المريض يطلب ذلك بأدب",
+        "وهذا الأمر اختياري في حالة الانشغال، ويمكن تأجيله حتى نهاية الوردية"
       ]
     },
     {
@@ -5575,15 +5575,15 @@ export default {
     {
       en: [
         "complete the count and report the discrepancy before signing",
-        "sign to avoid delay",
-        "sign later",
-        "adjust the register"
+        "sign the register to avoid delaying the outgoing nurse",
+        "sign to avoid delay without completing the count",
+        "sign later after adjusting the register manually"
       ],
       ar: [
         "إكمال الجرَد والإبلاغ عن التباين قبل التوقيع",
-        "التوقيع لتجنب التأخير",
-        "التوقيع لاحقاً",
-        "تعديل السجل"
+        "يرجى التوقيع في السجل لتجنب تأخير مغادرة الممرضة",
+        "قم بالتوقيع لتجنب التأخير دون إتمام عملية الفرز",
+        "التوقيع لاحقًا بعد تعديل السجل يدويًّا"
       ]
     },
     {
@@ -5634,14 +5634,14 @@ export default {
       en: [
         "An error caught before it reached the patient",
         "An error that harmed the patient",
-        "A missed dose",
-        "A wrong route given"
+        "A missed scheduled dose that was not documented in the medication record",
+        "A wrong route administration that was given to the patient"
       ],
       ar: [
         "خطأ تم اكتشافه قبل أن يصل إلى المريض",
-        "خطأ أضر بالمريض",
-        "جرعة فائتة",
-        "مسار إعطاء خاطئ"
+        "خطأ تسبب في إلحاق الضرر بالمريض",
+        "جرعة مجدولة فاتت ولم يتم توثيقها في سجل الأدوية",
+        "إعطاء الدواء للمريض بطريقة خاطئة"
       ]
     },
     {
@@ -5661,15 +5661,15 @@ export default {
     {
       en: [
         "slip errors such as wrong selection",
-        "allergic reactions",
-        "expired stock",
-        "drug interactions"
+        "allergic responses to the medication",
+        "expired medication stock in the pharmacy",
+        "drug interaction alert triggers"
       ],
       ar: [
         "أخطاء الزلة مثل الاختيار الخاطئ",
-        "ردود فعل تحسسية",
-        "مخزون منتهي الصلاحية",
-        "تفاعلات دوائية"
+        "ردود الفعل التحسسية تجاه الدواء",
+        "مخزون الأدوية منتهية الصلاحية في الصيدلية",
+        "عوامل تنبيه التفاعلات الدوائية"
       ]
     },
     {
@@ -5689,29 +5689,29 @@ export default {
     {
       en: [
         "In the incident reporting system, not in place of clinical notes",
-        "In the clinical notes only",
-        "In the patient’s discharge letter",
-        "In the drug chart"
+        "Document solely in clinical notes only, and never substitute alone",
+        "In the patient’s discharge letter only, and never substitute alone",
+        "Report exclusively in the drug chart only, and never substitute alone"
       ],
       ar: [
         "في نظام الإبلاغ عن الحوادث، وليس كبديل للملاحظات السريرية",
-        "في الملاحظات السريرية فقط",
-        "في رسالة خروج المريض",
-        "في مخطط الدواء"
+        "يُوثَّق في الملاحظات السريرية حصريًّا، ولا يُستخدم أبدًا كبديل وحده",
+        "في خطاب خروج المريض فقط، ولا تستخدم كلمة «وحده» كبديل أبدًا",
+        "يُذكر ذلك حصريًّا في جدول الأدوية فقط، ولا يُستبدل أبدًا بمفرده"
       ]
     },
     {
       en: [
         "assess, inform the prescriber, document and report",
-        "give two doses next time",
-        "ignore it",
-        "change the record"
+        "administer a double dose at the next scheduled interval",
+        "ignore it since the drug will not be needed anymore for this patient",
+        "alter the medication record without notification"
       ],
       ar: [
         "التقييم، وإبلاغ الطبيب الوصف، والتوثيق، والإبلاغ",
-        "إعطاء جرعتين في المرة القادمة",
-        "تجاهله",
-        "تغيير السجل"
+        "إعطاء جرعة مضاعفة في الموعد المقرر التالي",
+        "تجاهل الأمر، لأن هذا المريض لن يحتاج إلى هذا الدواء بعد الآن",
+        "تعديل سجل الأدوية دون إخطار"
       ]
     },
     {
@@ -5745,43 +5745,43 @@ export default {
     {
       en: [
         "support honest disclosure to the patient with the team",
-        "avoid mentioning it",
-        "say it was a different drug",
-        "wait until discharge"
+        "avoid mentioning the incident to prevent unnecessary distress to the patient",
+        "state that it was a different medication than the one actually administered",
+        "delay disclosure until the patient leaves hospital"
       ],
       ar: [
         "دعم الإفصاح الصادق للمريض مع الفريق",
-        "تجنب ذكره",
-        "القول إنه كان دواءً مختلفاً",
-        "الانتظار حتى الخروج"
+        "تجنب ذكر الحادثة لتجنب إثارة قلق لا داعي له لدى المريض",
+        "يذكرون أنه كان دواءً مختلفًا عن الدواء الذي تم إعطاؤه فعليًّا",
+        "تأجيل الإفصاح حتى مغادرة المريض المستشفى"
       ]
     },
     {
       en: [
         "Non-punitive reporting with system fixes and near miss review",
-        "Punishing every error",
-        "Removing double checks",
-        "Relying on individual vigilance"
+        "Punishing every error individually without system review during day shift rounds",
+        "Removing double checks to save time on the evening medication round in a busy ward",
+        "Relying on individual vigilance without team communication during handover"
       ],
       ar: [
         "الإبلاغ غير العقابي مع إصلاحات النظام ومراجعة الحوادث الكادحة",
-        "معاقبة كل خطأ",
-        "إزالة عمليات التحقق المزدوج",
-        "الاعتماد على اليقظة الفردية"
+        "معاقبة كل خطأ على حدة دون إجراء مراجعة نظامية خلال جولات المراقبة في نوبة النهار",
+        "إلغاء عمليات الفحص المزدوجة لتوفير الوقت خلال جولة توزيع الأدوية المسائية في جناح مزدحم",
+        "الاعتماد على اليقظة الفردية دون التواصل الجماعي أثناء تسليم المهام"
       ]
     },
     {
       en: [
         "Separate storage and distinct labelling for routes that are easily confused",
-        "A memo to staff",
-        "A verbal reminder",
-        "Removing the drug from stock entirely"
+        "A printed staff bulletin displayed on the unit notice board outlining the new policy",
+        "A verbal reminder given by the charge nurse during the morning shift handover",
+        "Discontinuing the high-alert medication from the automated dispensing cabinet permanently"
       ],
       ar: [
         "التخزين المنفصل والتسميات المميزة للمسارات التي يسهل الخلط بينها",
-        "مذكرة للموظفين",
-        "تذكير شفوي",
-        "إزالة الدواء من المخزون بالكامل"
+        "نشرة مطبوعة للطاقم الطبي معروضة على لوحة الإعلانات بالوحدة توضح السياسة الجديدة",
+        "تذكير شفهي قدمته رئيسة الممرضات أثناء تسليم نوبة العمل الصباحية",
+        "إيقاف صرف الدواء المخصص لحالات الطوارئ بشكل دائم من خزانة التوزيع الآلية"
       ]
     }
   ],
@@ -5789,15 +5789,15 @@ export default {
     {
       en: [
         "explain in their own words what they will do",
-        "repeat the drug name",
-        "sign a form",
-        "read the leaflet"
+        "repeat the exact medication name aloud",
+        "sign the informed consent document before surgery",
+        "read the medication guide leaflet aloud"
       ],
       ar: [
         "أن يشرح بكلماتهم الخاصة ما سيقومون به",
-        "أن يكرر اسم الدواء",
-        "أن يوقع على استمارة",
-        "أن يقرأ النشرة"
+        "كرر اسم الدواء بالضبط بصوت عالٍ",
+        "التوقيع على وثيقة الموافقة المستنيرة قبل الجراحة",
+        "اقرأ نشرة دليل الدواء بصوت عالٍ"
       ]
     },
     {
@@ -5817,71 +5817,71 @@ export default {
     {
       en: [
         "stopping early risks relapse and resistance",
-        "it expires quickly",
-        "it tastes better later",
-        "the course is a legal requirement"
+        "the pharmacy script date passes quickly",
+        "the patient prefers oral suspension later",
+        "institutional protocol requires the full course"
       ],
       ar: [
         "التوقف مبكراً يعرض للخطر الانتكاس والمقاومة",
-        "ينتهي صلاحيته بسرعة",
-        "يكون مذاقه أفضل لاحقاً",
-        "الدورة هي متطلب قانوني"
+        "يمر تاريخ الوصفة الصيدلانية بسرعة",
+        "يفضل المريض تناول المعلق الفموي لاحقًا",
+        "يتطلب البروتوكول المؤسسي الالتزام بالدورة التدريبية بالكامل"
       ]
     },
     {
       en: [
         "A pharmacist prepared blister pack",
-        "A bigger bag",
-        "A second pharmacy",
-        "No schedule"
+        "A bigger bag of liquid nutritional supplement to carry home",
+        "using two separate dispensing pharmacies",
+        "leaving the medication schedule completely unplanned"
       ],
       ar: [
         "علبة دواء مقسمة معدة من الصيدلي",
-        "حقيبة أكبر",
-        "صيدلية ثانية",
-        "بدون جدول"
+        "كيس أكبر من المكملات الغذائية السائلة لأخذه إلى المنزل",
+        "من خلال صيدليتين منفصلتين لتوزيع الأدوية",
+        "ترك جدول تناول الأدوية دون أي تخطيط على الإطلاق"
       ]
     },
     {
       en: [
         "explore the problem without judgement and discuss options with the prescriber",
-        "warn them about consequences only",
-        "increase the dose",
-        "record non-compliance as a criticism"
+        "warn them about severe health consequences and complications exclusively",
+        "increase the medication amount without clinical assessment or prescriber involvement",
+        "record the patient's missed doses as a personal failure in their chart"
       ],
       ar: [
         "استكشاف المشكلة بدون إحكام ومناقشة الخيارات مع الوصف الطبي",
-        "تحذيرهم من العواقب فقط",
-        "زيادة الجرعة",
-        "تسجيل عدم الالتزام كنوع من الانتقاد"
+        "تحذيرهم حصريًّا من العواقب الصحية الخطيرة والمضاعفات",
+        "زيادة جرعة الدواء دون إجراء تقييم سريري أو استشارة الطبيب الموصوف",
+        "تسجيل الجرعات التي فاتت المريض في ملفه الطبي باعتبارها إخفاقًا شخصيًا"
       ]
     },
     {
       en: [
         "use pictures, verbal teaching and a carer if agreed",
-        "give the leaflet anyway",
+        "give the leaflet anyway regardless of the patient's ability to read or understand the text",
         "assume no teaching is possible",
-        "increase the dose"
+        "increase the dose to compensate for the patient's inability to read the label"
       ],
       ar: [
         "استخدام الصور، والتعليم اللفظي، ومقدم رعاية إذا تم الاتفاق",
-        "إعطاء النشرة على أي حال",
-        "افتراض أنه لا يمكن التعليم",
-        "زيادة الجرعة"
+        "قم بتسليم النشرة على أي حال، بغض النظر عن قدرة المريض على قراءة النص أو فهمه",
+        "نفترض أنه لا يمكن إجراء أي تدريس",
+        "زيادة الجرعة لتعويض عدم قدرة المريض على قراءة الملصق"
       ]
     },
     {
       en: [
         "To find duplicates, interactions and expired items",
-        "To check the bag",
-        "To reduce pharmacy stock",
-        "To save time"
+        "To check the bag and expired product labels in the clinical setting",
+        "To minimize the total number of items stocked in the pharmacy dispensary",
+        "To save time and reduce workload on the nursing unit"
       ],
       ar: [
         "لإيجاد الأدوية المكررة، التداخلات، والعناصر منتهية الصلاحية",
-        "لفحص الحقيبة",
-        "لتقليل مخزون الصيدلية",
-        "لتوفير الوقت"
+        "للتحقق من ملصقات الأكياس والمنتجات منتهية الصلاحية في البيئة السريرية",
+        "لتقليل العدد الإجمالي للمنتجات المخزنة في مخزن الصيدلية إلى أدنى حد ممكن",
+        "لتوفير الوقت وتخفيف عبء العمل في وحدة التمريض"
       ]
     },
     {
@@ -5915,43 +5915,43 @@ export default {
     {
       en: [
         "discuss affordable alternatives with the prescriber and pharmacist",
-        "tell them to take half a dose",
-        "say cost is not a clinical issue",
-        "stop the drug"
+        "Tell the patient to take half a dose of the prescribed medication to reduce costs",
+        "Inform the patient that medication cost is outside the scope of nursing assessment and management",
+        "Stop the drug entirely and notify the prescriber of the patient's financial concerns"
       ],
       ar: [
         "مناقشة البدائل ميسورة التكلفة مع الواصف والصيدلي",
-        "إخبارهم بأخذ نصف جرعة",
-        "القول إن التكلفة ليست مشكلة سريرية",
-        "إيقاف الدواء"
+        "اطلب من المريض أن يتناول نصف جرعة الدواء الموصوف لتقليل التكاليف",
+        "أبلغ المريض بأن تكلفة الأدوية تقع خارج نطاق التقييم والإدارة التمريضية",
+        "أوقف تناول الدواء تمامًا وأبلغ الطبيب الذي وصفه بالمشاكل المالية التي يواجهها المريض"
       ]
     },
     {
       en: [
         "Short sessions, plain words, written backup and teach back",
-        "One long session with a leaflet",
-        "Verbal instructions only",
+        "conduct a single prolonged teaching session using only a printed handout",
+        "provide instructions solely through spoken communication without any supplementary materials",
         "Teaching the family without the patient"
       ],
       ar: [
         "جلسات قصيرة، كلمات بسيطة، دعم مكتوب، وإعادة الشرح",
-        "جلسة واحدة طويلة مع نشرة",
-        "تعليم لفظي فقط",
-        "تعليم العائلة بدون المريض"
+        "إجراء حصة تعليمية واحدة مطولة باستخدام نشرة مطبوعة فقط",
+        "تقديم التعليمات عن طريق التواصل الشفهي فقط دون أي مواد تكميلية",
+        "تثقيف الأسرة في غياب المريض"
       ]
     },
     {
       en: [
         "keep vitamin K intake consistent and report bleeding signs",
-        "avoid all green vegetables",
-        "drink grapefruit daily",
-        "double the dose if a meal is missed"
+        "avoid all green vegetables and leafy greens throughout the day",
+        "drink grapefruit juice daily with meals and snacks and between meals as well",
+        "double the dose if a meal is missed and skip the next one"
       ],
       ar: [
         "الحفاظ على تناول فيتامين K بثبات والإبلاغ عن علامات النزيف",
-        "تجنب جميع الخضروات الخضراء",
-        "شرب الجريب فروت يومياً",
-        "مضاعفة الجرعة إذا تم تفويت وجبة"
+        "تجنب جميع الخضروات الخضراء والخضروات الورقية طوال اليوم",
+        "اشرب عصير الجريب فروت يوميًا مع الوجبات والوجبات الخفيفة، وكذلك بين الوجبات",
+        "ضاعف الجرعة في حالة تخطي وجبة، وتخطَّ الجرعة التالية"
       ]
     }
   ],
@@ -5987,71 +5987,71 @@ export default {
     {
       en: [
         "the designated cytotoxic container",
-        "general waste",
-        "a paper bag",
-        "the patient’s bin"
+        "general waste after the shift ends",
+        "a paper bag labeled 'infectious'",
+        "the patient’s bedside bin for non-hazardous items"
       ],
       ar: [
         "حاوية المواد السامة للخلايا المخصصة",
-        "النفايات العامة",
-        "كيس ورقي",
-        "سلة المريض"
+        "النفايات العامة بعد انتهاء الوردية",
+        "كيس ورقي مكتوب عليه «مُعدٍ»",
+        "سلة بجانب سرير المريض المخصصة للمواد غير الخطرة"
       ]
     },
     {
       en: [
         "an emergency needing immediate action",
-        "a routine finding",
-        "a reason to flush vigorously",
-        "harmless"
+        "a routine finding on routine post-dose checks",
+        "a reason to flush vigorously with normal saline",
+        "harmless and expected after rapid infusion"
       ],
       ar: [
         "حالة طوارئ تتطلب إجراءً فورياً",
-        "نتيجة روتينية",
-        "سبب لتدفق قوي",
-        "غير ضار"
+        "نتيجة روتينية في الفحوصات الروتينية التي تُجرى بعد تناول الجرعة",
+        "سبب يدعو إلى الشطف بقوة بمحلول ملحي عادي",
+        "أمر غير ضار ومتوقع بعد التسريب السريع"
       ]
     },
     {
       en: [
         "use a closed system device and protective equipment in a designated area",
-        "prepare it at the bedside",
-        "prime the line into the air",
-        "wear only gloves"
+        "prepare it at the nursing station general medication preparation area without specialized hazardous containment",
+        "prime the line directly into the ambient room air in an open environment without containment precautions",
+        "wear only sterile examination gloves without a protective gown or dedicated hazardous drug handling apparel"
       ],
       ar: [
         "استخدام جهاز نظام مغلق ومعدات وقاية في منطقة مخصصة",
-        "تحضيره بجانب السرير",
-        "تفريغ الخط في الهواء",
-        "ارتداء القفازات فقط"
+        "تحضيره في منطقة تحضير الأدوية العامة بمركز التمريض دون وجود وسائل احتواء متخصصة للمواد الخطرة",
+        "توجيه الخط مباشرةً إلى الهواء المحيط بالغرفة في بيئة مفتوحة دون اتخاذ احتياطات الاحتواء",
+        "ارتداء قفازات الفحص المعقمة فقط دون ارتداء رداء واقٍ أو ملابس مخصصة للتعامل مع الأدوية الخطرة"
       ]
     },
     {
       en: [
         "use the spill kit and follow the protocol",
-        "wipe it with paper towels",
-        "leave it to dry",
-        "use a mop only"
+        "wipe it with paper towels from the emergency cupboard",
+        "leave it to dry without notifying anyone in the ward",
+        "use a mop only without consulting the facility's hazardous drug spill procedure"
       ],
       ar: [
         "استخدام عدة الانسكاب واتباع البروتوكول",
-        "مسحه بمناشف ورقية",
-        "تركه ليجف",
-        "استخدام ممسحة فقط"
+        "امسحه بمناديل ورقية من خزانة الطوارئ",
+        "اتركه ليجف دون إخطار أي شخص في الجناح",
+        "استخدام الممسحة دون الرجوع إلى إجراءات المنشأة المتعلقة بالتعامل مع انسكاب الأدوية الخطرة"
       ]
     },
     {
       en: [
         "infection precautions and when to seek urgent help",
-        "stopping all fluids",
-        "avoiding all visitors forever",
-        "doubling the dose"
+        "stop all IV infusions immediately and disconnect the tubing",
+        "avoid all visitors indefinitely regardless of symptoms",
+        "double the prescribed fluid rate for enhanced hydration"
       ],
       ar: [
         "احتياطات العدوى ومتى طلب المساعدة العاجلة",
-        "إيقاف جميع السوائل",
-        "تجنب جميع الزوار للأبد",
-        "مضاعفة الجرعة"
+        "أوقف جميع عمليات التسريب الوريدي فورًا وافصل الأنابيب",
+        "تجنب استقبال جميع الزوار إلى أجل غير مسمى بغض النظر عن وجود أعراض أم لا",
+        "مضاعفة معدل السوائل الموصوف لتحسين الترطيب"
       ]
     },
     {
@@ -6085,43 +6085,43 @@ export default {
     {
       en: [
         "explain simple hygiene measures and reassure that contact is safe with care",
-        "tell them to avoid the child entirely",
-        "say nothing",
-        "tell them the drug is harmless"
+        "restrict all physical interaction with the child completely and isolate the patient from all family contact",
+        "say nothing and advise the parent to avoid the child entirely",
+        "tell them the drug is harmless and has no side effects"
       ],
       ar: [
         "شرح تدابير النظافة البسيطة والاطمئنان بأن الاتصال آمن مع الحذر",
-        "إخبارهم بتجنب الطفل تماماً",
-        "عدم قول شيء",
-        "إخبارهم أن الدواء غير ضار"
+        "تقييد جميع أشكال التفاعل الجسدي مع الطفل تقييدًا تامًا وعزل المريض عن أي اتصال مع أفراد الأسرة",
+        "لا تقل شيئًا، ونصح الوالد بتجنب الطفل تمامًا",
+        "أخبرهم أن الدواء غير ضار ولا توجد له آثار جانبية"
       ]
     },
     {
       en: [
         "Closed system transfer devices plus training and spill readiness",
-        "Working faster",
-        "Using single gloves",
-        "Preparing at the bedside"
+        "working rapidly through the procedure without checking for spills",
+        "wearing a single pair of latex examination gloves during handling",
+        "Preparing at the bedside away from the sterile compounding area and away from the pharmacy verification workflow"
       ],
       ar: [
         "أجهزة نقل النظام المغلق بالإضافة إلى التدريب الجاهزية للانسكاب",
-        "العمل بشكل أسرع",
-        "استخدام قفازات مفردة",
-        "التحضير بجانب السرير"
+        "القيام بالإجراءات بسرعة دون التحقق من وجود أي انسكابات",
+        "ارتداء زوج واحد من قفازات الفحص المصنوعة من اللاتكس أثناء التعامل مع العينات",
+        "التحضير بجانب سرير المريض بعيدًا عن منطقة التحضير المعقمة وبعيدًا عن سير عمل التحقق في الصيدلية"
       ]
     },
     {
       en: [
         "wash the area and follow the exposure protocol immediately",
-        "finish the task first",
-        "report at the end of the shift",
-        "ignore it"
+        "finish the task first and then dispose of the sharps in the designated container",
+        "report at the end of the shift after completing all other assigned duties",
+        "ignore it and continue with the medication round without informing anyone"
       ],
       ar: [
         "غسل المنطقة واتباع بروتوكول التعرض فوراً",
-        "إنهاء المهمة أولاً",
-        "الإبلاغ في نهاية المناوبة",
-        "تجاهله"
+        "أنهِ المهمة أولاً، ثم تخلص من الأدوات الحادة في الحاوية المخصصة لذلك",
+        "تقديم تقرير في نهاية الوردية بعد إنجاز جميع المهام الأخرى الموكلة إليك",
+        "تجاهل الأمر واستمر في جولة الأدوية دون إخبار أحد"
       ]
     }
   ],
@@ -6129,29 +6129,29 @@ export default {
     {
       en: [
         "admission, transfer and discharge",
-        "discharge only",
-        "admission only",
-        "once a year"
+        "discharge only from hospital today",
+        "admission only on initial presentation today",
+        "once each calendar year for routine review"
       ],
       ar: [
         "القبول، النقل والخروج",
-        "الخروج فقط",
-        "القبول فقط",
-        "مرة واحدة في السنة"
+        "الخروج من المستشفى اليوم فقط",
+        "يُسمح بالدخول فقط عند الحضور لأول مرة اليوم",
+        "مرة واحدة كل سنة تقويمية لإجراء مراجعة روتينية"
       ]
     },
     {
       en: [
         "the patient and the actual medicines",
-        "a relative’s memory",
-        "an old printed list",
-        "the admission clerk"
+        "a relative’s recall of medication names from five years ago",
+        "an old printed list from the last hospitalization ten years prior",
+        "the admission clerk's documentation of prescribed medications at intake"
       ],
       ar: [
         "المريض والأدوية الفعلية",
-        "ذاكرة أحد الأقارب",
-        "قائمة مطبوعة قديمة",
-        "موظف القبول"
+        "تذكر أحد الأقارب لأسماء الأدوية التي كان يتناولها منذ خمس سنوات",
+        "قائمة مطبوعة قديمة تعود إلى آخر دخول للمستشفى قبل عشر سنوات",
+        "تسجيل موظف الاستقبال للأدوية الموصوفة عند دخول المريض"
       ]
     },
     {
@@ -6171,29 +6171,29 @@ export default {
     {
       en: [
         "double dosing after discharge with old and new lists",
-        "early discharge",
-        "a single missed appointment",
-        "using one pharmacy"
+        "early discharge from the acute facility without follow-up and with no discharge plan",
+        "missing one single outpatient clinic visit",
+        "handing all prescriptions to one pharmacy counter"
       ],
       ar: [
         "مضاعفة الجرعة بعد الخروج بالقوائم القديمة والجديدة",
-        "الخروج المبكر",
-        "تفويت موعد واحد",
-        "استخدام صيدلية واحدة"
+        "الخروج المبكر من وحدة العناية الحادة دون متابعة ودون خطة للخروج",
+        "تغيب عن زيارة واحدة فقط في العيادة الخارجية",
+        "تسليم جميع الوصفات الطبية إلى مكتب صيدلية واحدة"
       ]
     },
     {
       en: [
         "contact the pharmacy, care home or family doctor and document the source",
-        "guess the usual drugs",
-        "wait for the family",
-        "use the previous patient’s list"
+        "guess the usual medications from memory without asking the patient",
+        "wait until the family can arrive with the list and delay administration until then",
+        "use the previous patient’s medication list and substitute any missing items"
       ],
       ar: [
         "التواصل مع الصيدلية، دار الرعاية أو طبيب العائلة وتوثيق المصدر",
-        "تخمين الأدوية المعتادة",
-        "انتظار العائلة",
-        "استخدام قائمة المريض السابق"
+        "تخمين الأدوية المعتادة من الذاكرة دون سؤال المريض",
+        "انتظر حتى تصل العائلة حاملةً القائمة، وأرجئ الإجراءات الإدارية حتى ذلك الحين",
+        "استخدم قائمة أدوية المريض السابق واستبدل أي بنود ناقصة"
       ]
     },
     {
@@ -6213,85 +6213,85 @@ export default {
     {
       en: [
         "A patient on twelve medicines transferred between units",
-        "A patient on no medicines",
-        "A patient with a single inhaler",
-        "A patient attending for a dressing"
+        "A patient taking a single vitamin supplement",
+        "A patient using only an over-the-counter probiotic preparation",
+        "A patient present solely for a wound check"
       ],
       ar: [
         "مريض يتناول اثني عشر دواءً تم نقله بين الأقسام",
-        "مريض لا يتناول أي أدوية",
-        "مريض يستخدم بخاخة واحدة",
-        "مريض يحضر لتغيير ضماد"
+        "مريض يتناول مكملًا فيتامينيًّا واحدًا",
+        "مريض يستخدم مستحضرًا بروبيوتيكيًا متاحًا دون وصفة طبية فقط",
+        "مريض حضر فقط لفحص جرح"
       ]
     },
     {
       en: [
         "identify them through the pharmacy or prescriber rather than guessing",
-        "give them as before",
-        "discard them silently",
-        "assume they are vitamins"
+        "give them as previously scheduled on the medication cart during the morning shift pass",
+        "discard them silently without documentation in the nursing notes",
+        "assume they are over-the-counter vitamins and supplements taken by the patient at home"
       ],
       ar: [
         "تحديدها من خلال الصيدلية أو الوصف بدلاً من التخمين",
-        "إعطاؤها كما في السابق",
-        "التخلص منها بصمت",
-        "افتراض أنها فيتامينات"
+        "تسليمها كما هو مقرر مسبقًا على عربة الأدوية أثناء تسليم المناوبة الصباحية",
+        "تجاهلها بصمت دون توثيقها في سجلات التمريض",
+        "نفترض أنها فيتامينات ومكملات غذائية متاحة دون وصفة طبية ويتناولها المريض في المنزل"
       ]
     },
     {
       en: [
         "So the next supply matches the current plan",
-        "To increase sales",
-        "To replace the patient’s copy",
-        "It is not useful"
+        "To increase sales volume through additional dispensing fees and generate revenue",
+        "substitute the patient's personal medication list",
+        "It is not useful and creates redundant administrative burden for the pharmacy team"
       ],
       ar: [
         "لكي يتطابق التوريد التالي مع الخطة الحالية",
-        "زيادة المبيعات",
-        "استبدال نسخة المريض",
-        "ليست مفيدة"
+        "لزيادة حجم المبيعات من خلال رسوم الصرف الإضافية وتحقيق إيرادات",
+        "استبدال قائمة الأدوية الشخصية للمريض",
+        "إنه أمر غير مفيد ويشكل عبئًا إداريًا زائدًا على فريق الصيدلية"
       ]
     },
     {
       en: [
         "raise it immediately as a possible omission with withdrawal risk",
-        "assume it was stopped on purpose",
-        "wait a week",
-        "give a double dose later"
+        "assume it was intentionally discontinued during discharge planning",
+        "wait exactly seven days before addressing it during handover",
+        "give a double dose later if the patient reports recurring symptoms of the original condition"
       ],
       ar: [
         "طرح الأمر فوراً كاحتمال إغفال مع خطر الانسحاب",
-        "افتراض أنه أُوقف عمداً",
-        "انتظار أسبوع",
-        "إعطاء جرعة مضاعفة لاحقاً"
+        "نفترض أنه تم إيقافه عمدًا أثناء التخطيط للتسريح من المستشفى",
+        "انتظر سبعة أيام بالضبط قبل التطرق إلى هذا الأمر أثناء عملية التسليم",
+        "أعطِ جرعة مضاعفة لاحقًا إذا أبلغ المريض عن عودة أعراض الحالة الأصلية"
       ]
     },
     {
       en: [
         "A reconciled final list checked against what was actually given",
-        "A verbal summary only",
-        "The old home list",
-        "A photocopy of the drug chart"
+        "A verbal summary only without written documentation at the bedside",
+        "The old home list transcribed without verification against the MAR",
+        "A photocopy of the drug chart with no dose confirmation for high-risk agents"
       ],
       ar: [
         "قائمة نهائية مطابقة تم التحقق منها مقابل ما تم إعطاؤه فعلياً",
-        "ملخص شفهي فقط",
-        "قائمة المنزل القديمة",
-        "نسخة ضوئية من مخطط الأدوية"
+        "ملخص شفهي فقط دون توثيق مكتوب بجانب سرير المريض",
+        "قائمة المنازل القديمة التي تم نسخها دون التحقق من صحتها مقارنةً بقائمة MAR",
+        "نسخة مصورة من سجل الأدوية لا تتضمن تأكيدًا للجرعة بالنسبة للعقاقير عالية الخطورة"
       ]
     },
     {
       en: [
         "use pharmacy records and the patient’s own supply to identify it",
-        "choose a common heart drug",
-        "give none",
-        "ask the patient to guess"
+        "choose a common heart drug from the formulary without further checks",
+        "give none of the patient's home medications on ward rounds",
+        "ask the patient to guess the tablet name and strength"
       ],
       ar: [
         "استخدام سجلات الصيدلية وإمدادات المريض الخاصة لتحديدها",
-        "اختيار دواء قلب شائع",
-        "عدم إعطاء أي شيء",
-        "طلب تخمين المريض"
+        "اختر دواءً شائعًا لعلاج أمراض القلب من قائمة الأدوية دون إجراء مزيد من الفحوصات",
+        "لا تُعطِ أيًا من الأدوية التي يتناولها المريض في المنزل أثناء جولات الزيارة في الجناح",
+        "اطلب من المريض أن يخمن اسم الدواء وتركيزه"
       ]
     }
   ],
@@ -6327,141 +6327,141 @@ export default {
     {
       en: [
         "confusion, dry mouth and urinary retention",
-        "diarrhoea and sweating",
-        "bradycardia only",
-        "hair growth"
+        "diarrhoea and excessive perspiration",
+        "bradycardia only resulting from excessive vagal tone",
+        "hair growth stimulated by prolonged anticholinergic blockade"
       ],
       ar: [
         "الارتباك، جفاف الفم واحتباس البول",
-        "الإسهال والتعرق",
-        "بطء القلب فقط",
-        "نمو الشعر"
+        "الإسهال والتعرق المفرط",
+        "بطء القلب الناتج حصريًّا عن فرط نشاط العصب المبهم",
+        "تحفيز نمو الشعر نتيجة الحصار المضاد للكولين لفترات طويلة"
       ]
     },
     {
       en: [
         "only for clear indications at the lowest dose for the shortest time",
-        "routinely for all patients",
-        "as first-line for mild anxiety",
-        "at high dose long term"
+        "routinely for all patients admitted with behavioral changes regardless of diagnosis",
+        "as first-line for mild anxiety in elderly patients without assessing other causes",
+        "at high dose long term for patients with mild cognitive impairment"
       ],
       ar: [
         "فقط لدواعٍ واضحة وبأقل جرعة ولأقصر وقت",
-        "روتينياً لجميع المرضى",
-        "كخط أول للقلق البسيط",
-        "بجرعة عالية على المدى الطويل"
+        "بشكل روتيني لجميع المرضى الذين يتم إدخالهم إلى المستشفى بسبب تغيرات سلوكية، بغض النظر عن التشخيص",
+        "كعلاج أولي لحالات القلق الخفيف لدى المرضى المسنين دون تقييم الأسباب الأخرى",
+        "بجرعات عالية وعلى المدى الطويل للمرضى الذين يعانون من ضعف إدراكي خفيف"
       ]
     },
     {
       en: [
         "consider the drug as the cause and report for review",
-        "assume it is dementia",
-        "give a second sedative",
-        "restrain the patient"
+        "assume it is advanced dementia and document the observed symptom in the progress notes",
+        "administer an additional dose of the sedative to manage agitation",
+        "secure the patient using physical immobilization devices"
       ],
       ar: [
         "اعتبار الدواء هو السبب والإبلاغ عنه للمراجعة",
-        "افتراض أنه خرف",
-        "إعطاء مهدئ ثانٍ",
-        "تقييد المريض"
+        "افترض أنها حالة خرف متقدمة وقم بتوثيق الأعراض الملاحظة في ملاحظات التطور",
+        "إعطاء جرعة إضافية من المهدئ للتحكم في حالة الهياج",
+        "تثبيت المريض باستخدام أجهزة التثبيت الجسدي"
       ]
     },
     {
       en: [
         "report for a review of the drug and dose",
-        "increase the dose",
-        "ignore it",
-        "add another agent"
+        "increase the prescribed dose without clinical review",
+        "ignore the recurring low glucose reading",
+        "add another agent without medical review"
       ],
       ar: [
         "الإبلاغ لمراجعة الدواء والجرعة",
-        "زيادة الجرعة",
-        "تجاهله",
-        "إضافة عامل آخر"
+        "زيادة الجرعة الموصوفة دون إجراء تقييم سريري",
+        "تجاهل القراءة المنخفضة المتكررة لمستوى الجلوكوز",
+        "إضافة وكيل آخر دون مراجعة طبية"
       ]
     },
     {
       en: [
         "Does this drug still have an indication at this dose?",
-        "Is the drug expensive?",
-        "Is the box full?",
+        "Is the drug expensive compared to alternatives on the hospital formulary?",
+        "Is the medication box physically full despite being partially empty?",
         "Did the patient read the leaflet?"
       ],
       ar: [
         "هل ما زال لهذا الدواء استطباب بهذه الجرعة؟",
-        "هل الدواء باهظ الثمن؟",
-        "هل العلبة ممتلئة؟",
+        "هل هذا الدواء باهظ الثمن مقارنةً بالبدائل المدرجة في قائمة الأدوية المعتمدة بالمستشفى؟",
+        "هل صندوق الأدوية يبدو ممتلئًا من الناحية المادية رغم أنه فارغ جزئيًا؟",
         "هل قرأ المريض النشرة؟"
       ]
     },
     {
       en: [
         "So the effect of each change can be assessed",
-        "To save money",
-        "To reduce paperwork",
-        "To avoid discussion"
+        "To save money on pharmacy costs and reduce institutional spending",
+        "To reduce paperwork associated with medication reconciliation processes",
+        "To avoid discussion regarding the patient's quality of life preferences"
       ],
       ar: [
         "لكي يُقيّم تأثير كل تغيير",
-        "توفير المال",
-        "تقليل الأعمال الورقية",
-        "تجنب النقاش"
+        "لتوفير المال على تكاليف الصيدلية وخفض الإنفاق المؤسسي",
+        "لتقليل الأعمال الورقية المرتبطة بعمليات مطابقة الأدوية",
+        "لتجنب الخوض في نقاش حول تفضيلات المريض فيما يتعلق بنوعية الحياة"
       ]
     },
     {
       en: [
         "arrange an easier container where safe and teach the carer",
-        "tell them to force it",
-        "leave the lid off",
-        "stop the drug"
+        "instruct the patient to apply maximum force to open the container",
+        "remove the lid entirely and leave it off",
+        "stop the drug entirely due to the patient's inability to open the container"
       ],
       ar: [
         "ترتيب حاوية أسهل حيث يكون ذلك آمناً وتعليم مقدم الرعاية",
-        "إخبارهم بفتحها بقوة",
-        "ترك الغطاء مفتوحاً",
-        "إيقاف الدواء"
+        "اطلب من المريض بذل أقصى قوة لفتح الحاوية",
+        "أزل الغطاء تمامًا واتركه مفتوحًا",
+        "التوقف عن تناول الدواء تمامًا بسبب عدم قدرة المريض على فتح العبوة"
       ]
     },
     {
       en: [
         "assess for bleeding, escalate and monitor closely",
-        "give a double dose",
-        "send home",
-        "apply ice and nothing else"
+        "give a double dose of the anticoagulant and document the fall",
+        "send home the patient with verbal discharge instructions only",
+        "apply ice to the forehead and nothing else"
       ],
       ar: [
         "التقييم بحثاً عن نزيف، التصعيد والمراقبة عن كثب",
-        "إعطاء جرعة مضاعفة",
-        "الإرسال للمنزل",
-        "وضع ثلج وعدم فعل أي شيء آخر"
+        "أعطِ جرعة مضاعفة من مضاد التخثر وقم بتوثيق حادثة السقوط",
+        "إرسال المريض إلى منزله مع تزويده بتعليمات شفوية فقط بشأن ما يجب عليه فعله بعد الخروج من المستشفى",
+        "ضع الثلج على الجبين ولا شيء غير ذلك"
       ]
     },
     {
       en: [
         "An anticoagulant plus a non-steroidal anti-inflammatory drug",
-        "A vitamin plus a statin",
-        "An inhaler plus a nasal spray",
-        "A laxative plus a stool softener"
+        "a vitamin supplement plus a cholesterol-lowering medication taken at bedtime",
+        "an inhaler plus an over-the-counter nasal decongestant used for seasonal allergies",
+        "a laxative plus an over-the-counter stool softener taken for constipation management"
       ],
       ar: [
         "مضاد تخثر بالإضافة إلى مضاد التهاب غير ستيرويدي",
-        "فيتامين بالإضافة إلى ستاتين",
-        "بخاخ بالإضافة إلى بخاخ أنفي",
-        "ملين بالإضافة إلى ملين براز"
+        "مكمل فيتاميني بالإضافة إلى دواء لخفض الكوليسترول يُتناول قبل النوم",
+        "جهاز استنشاق بالإضافة إلى مزيل احتقان الأنف المتاح دون وصفة طبية والمستخدم لعلاج الحساسية الموسمية",
+        "ملين بالإضافة إلى مُليّن للبراز متاح دون وصفة طبية يُتناول لعلاج الإمساك"
       ]
     },
     {
       en: [
         "discuss a simpler licensed regimen with the prescriber",
-        "change the timing alone",
-        "halve the doses",
-        "refuse the discussion"
+        "change the dosing timing alone without prescriber input",
+        "halve all current doses independently without professional guidance",
+        "refuse to discuss the family's request"
       ],
       ar: [
         "مناقشة نظام أبسط مرخص مع الطبيب المعالج",
-        "تغيير التوقيت وحدَه",
-        "تنصيف الجرعات",
-        "رفض النقاش"
+        "تغيير توقيت الجرعات بمفردك دون الرجوع إلى الطبيب الموصوف",
+        "تقليل جميع الجرعات الحالية إلى النصف بشكل مستقل دون استشارة متخصصة",
+        "رفض مناقشة طلب الأسرة"
       ]
     }
   ],
@@ -6469,29 +6469,29 @@ export default {
     {
       en: [
         "cool, dry and away from direct light",
-        "in the bathroom",
-        "in the freezer",
-        "in direct sunlight"
+        "in the lavatory beside the running bath tap",
+        "at sub-zero temperatures in the kitchen freezer compartment",
+        "direct beam exposure under unfiltered outdoor sunshine"
       ],
       ar: [
         "بارد، جاف وبعيد عن الضوء المباشر",
-        "في الحمام",
-        "في الفريزر",
-        "في ضوء الشمس المباشر"
+        "في الحمام بجانب صنبور الحوض المفتوح",
+        "في درجات حرارة دون الصفر داخل حجرة التجميد بالمطبخ",
+        "التعرض المباشر للأشعة تحت أشعة الشمس في الهواء الطلق دون استخدام مرشح"
       ]
     },
     {
       en: [
         "a thermometer and no food",
-        "food for space",
-        "an open door",
-        "no monitoring"
+        "food for extra storage space",
+        "an open door to the hallway",
+        "no monitoring of temperature"
       ],
       ar: [
         "ميزان حرارة وبدون طعام",
-        "طعام للمساحة",
-        "باب مفتوح",
-        "بدون مراقبة"
+        "أطعمة لتوفير مساحة تخزين إضافية",
+        "باب مفتوح على الرواق",
+        "لا توجد مراقبة لدرجة الحرارة"
       ]
     },
     {
@@ -6539,15 +6539,15 @@ export default {
     {
       en: [
         "physical separation with shelf alerts",
-        "a memo to staff",
-        "a verbal reminder",
-        "storing them together"
+        "a memo to staff distributed at the next shift handover",
+        "a verbal reminder given during the busy morning round",
+        "storing them together on the same shelf for convenience"
       ],
       ar: [
         "الفصل الجسدي مع تنبيهات الرفوف",
-        "مذكرة للموظفين",
-        "تذكير شفهي",
-        "تخزينها معاً"
+        "مذكرة موجهة إلى الموظفين يتم توزيعها عند تسليم المناوبة التالية",
+        "تذكير شفهي يتم تقديمه خلال جولة الصباح المزدحمة",
+        "تخزينها معًا على نفس الرف لتسهيل الأمر"
       ]
     },
     {
@@ -6581,57 +6581,57 @@ export default {
     {
       en: [
         "Expired or missing stock delays emergency treatment",
-        "To count for accounting",
-        "To reduce storage space",
-        "It is unnecessary"
+        "To count for accounting purposes and reconcile inventory discrepancies monthly",
+        "minimize medication storage footprint in the unit",
+        "It is unnecessary and wastes nursing time during shift handover"
       ],
       ar: [
         "المخزون المنتهي أو المفقود يؤخر علاج الطوارئ",
-        "العد لأغراض المحاسبة",
-        "تقليل مساحة التخزين",
-        "غير ضروري"
+        "إجراء الجرد لأغراض محاسبية ومطابقة الفروق في المخزون شهريًّا",
+        "تقليل المساحة المخصصة لتخزين الأدوية داخل الوحدة",
+        "إنه أمر غير ضروري ويؤدي إلى إهدار وقت طاقم التمريض أثناء تسليم المناوبة"
       ]
     },
     {
       en: [
         "return them to a pharmacy and never self-treat with leftovers",
-        "use them when symptoms return",
-        "share them with family",
-        "keep them in the fridge"
+        "Use them when symptoms return and self-treating with the leftover medication",
+        "Share them with family members who have similar symptoms and self-medicate",
+        "Keep them in the fridge at home to maintain potency for later use"
       ],
       ar: [
         "إعادتها إلى الصيدلية وعدم العلاج الذاتي بالبقايا أبداً",
-        "استخدامها عندما تعود الأعراض",
-        "مشاركتها مع العائلة",
-        "الاحتفاظ بها في الثلاجة"
+        "استخدمها عند عودة الأعراض وعند العلاج الذاتي باستخدام ما تبقى من الدواء",
+        "شاركها مع أفراد العائلة الذين يعانون من أعراض مشابهة ويقومون بالعلاج الذاتي",
+        "احتفظ بها في الثلاجة بالمنزل للحفاظ على فعاليتها لاستخدامها لاحقًا"
       ]
     },
     {
       en: [
         "check the product stability information and discard if outside the range",
-        "use it quickly",
-        "refrigerate it again and use it",
-        "give a larger dose"
+        "use it quickly before the end of the shift and check the expiry date on the label",
+        "refrigerate it again and use it within the next hour regardless of the label instructions",
+        "give a larger dose to compensate for the temperature exposure"
       ],
       ar: [
         "فحص معلومات ثبات المنتج والتخلص منه إذا كان خارج النطاق",
-        "استخدامه بسرعة",
-        "تبريده مرة أخرى واستخدامه",
-        "إعطاء جرعة أكبر"
+        "استخدمه بسرعة قبل انتهاء نوبة العمل وتحقق من تاريخ انتهاء الصلاحية المذكور على الملصق",
+        "أعده إلى الثلاجة واستخدمه خلال الساعة التالية بغض النظر عن التعليمات الموضحة على الملصق",
+        "إعطاء جرعة أكبر للتعويض عن التعرض لدرجة الحرارة"
       ]
     },
     {
       en: [
         "Locked storage with named key holders and regular checks",
-        "Open shelves for speed",
-        "Shared keys for all staff",
-        "Storing at the bedside"
+        "Open shelving units in the medication room for immediate access",
+        "Shared keys for all ward staff without individual accountability",
+        "Storing high-risk insulin at the bedside without locks"
       ],
       ar: [
         "التخزين المقفل مع حاملي مفاتيح مسمين وفحوصات منتظمة",
-        "الرفوف المفتوحة للسرعة",
-        "المفاتيح المشتركة لجميع الموظفين",
-        "التخزين بجانب السرير"
+        "وحدات رفوف مفتوحة في غرفة الأدوية لتسهيل الوصول الفوري إليها",
+        "مفاتيح مشتركة لجميع موظفي القسم دون مساءلة فردية",
+        "تخزين الأنسولين عالي الخطورة بجانب السرير دون أقفال"
       ]
     }
   ],
@@ -6667,29 +6667,29 @@ export default {
     {
       en: [
         "a single line, the correction, initials and date",
-        "correction fluid",
-        "overwriting",
-        "removing the page"
+        "correction fluid used to cover the error on the nursing notes",
+        "overwriting the ink with a new entry and signing beside it",
+        "removing the page from the chart and filing it separately"
       ],
       ar: [
         "خط واحد مفرد، التصحيح، الاحرف الأولى والتاريخ",
-        "سائل التصحيح",
-        "الكتابة فوق الخطأ",
-        "إزالة الصفحة"
+        "سائل التصحيح المستخدم لتغطية الخطأ في ملاحظات التمريض",
+        "الكتابة فوق الحبر بمدخل جديد والتوقيع بجانبه",
+        "إزالة الصفحة من الجدول وحفظها بشكل منفصل"
       ]
     },
     {
       en: [
         "given, due, withheld, running and new medicines",
-        "only that the patient is stable",
-        "the visiting times",
-        "the meal menu"
+        "The patient's vital signs are within normal parameters at the time of handover",
+        "the visiting times scheduled for the unit",
+        "the meal menu available for the dietary department"
       ],
       ar: [
         "الأدوية المُعطاة، المستحقة، الموقوفة، الجارية والجديدة",
-        "فقط أن المريض مستقر",
-        "أوقات الزيارة",
-        "قائمة الطعام"
+        "تقع المؤشرات الحيوية للمريض ضمن المعدلات الطبيعية وقت تسليم الحالة",
+        "أوقات الزيارة المقررة في الوحدة",
+        "قائمة الوجبات المتاحة لقسم التغذية"
       ]
     },
     {
@@ -6709,43 +6709,43 @@ export default {
     {
       en: [
         "escalate the supply problem rather than skipping silently",
-        "skip it quietly",
-        "substitute another drug",
-        "halve the dose"
+        "skip it quietly while completing the medication pass for other patients",
+        "substitute another drug without notifying the prescriber or pharmacy",
+        "reduce the prescribed dose by half silently without clinical reassessment"
       ],
       ar: [
         "تصعيد مشكلة التوريد بدلاً من تخطيه بصمت",
-        "تخطيه بهدوء",
-        "استبدال دواء آخر",
-        "تنصيف الجرعة"
+        "تجاهل الأمر بهدوء أثناء إتمام توزيع الأدوية على المرضى الآخرين",
+        "استبدال دواء آخر دون إخطار الطبيب الذي وصفه أو الصيدلية",
+        "تخفيض الجرعة الموصوفة إلى النصف دون إبداء أي تعليق ودون إعادة تقييم الحالة السريرية"
       ]
     },
     {
       en: [
         "add an addendum that keeps the original visible",
-        "delete the entry",
-        "ask someone else to change it",
-        "leave it wrong"
+        "delete the entire database record",
+        "ask someone else to change it on the medication administration record",
+        "leave it wrong in the chart"
       ],
       ar: [
         "إضافة ملاحظة إضافية تحافظ على الأصل مرئياً",
-        "حذف الإدخال",
-        "طلب شخص آخر لتغييره",
-        "تركه خاطئاً"
+        "حذف السجل بأكمله من قاعدة البيانات",
+        "اطلب من شخص آخر تعديل ذلك في سجل إعطاء الأدوية",
+        "اتركه كما هو في الجدول"
       ]
     },
     {
       en: [
         "An infusion rate and a new high-alert drug",
-        "The patient’s room number",
-        "The linen stock",
-        "The menu choice"
+        "The patient’s room number located on the third floor unit",
+        "The linen stock levels currently available in storage",
+        "The menu choice selected for the patient's dinner tray"
       ],
       ar: [
         "معدل التسريحة ودواء جديد عالي الإنذار",
-        "رقم غرفة المريض",
-        "مخزون البياضات",
-        "خيار القائمة"
+        "رقم غرفة المريض الموجودة في الجناح بالطابق الثالث",
+        "مستويات مخزون الكتان المتوفرة حاليًا في المستودع",
+        "خيار الوجبة الذي تم اختياره لصينية عشاء المريض"
       ]
     },
     {
@@ -6765,43 +6765,43 @@ export default {
     {
       en: [
         "decline, because only the giver signs",
-        "sign to help",
-        "sign later",
-        "sign for both"
+        "The nurse refuses to co-sign for medication administration",
+        "sign later after checking the drug chart",
+        "The nurse explains that signatures must reflect personal administration"
       ],
       ar: [
         "الرفض، لأن المعطي هو من يوقع فقط",
-        "التوقيع للمساعدة",
-        "التوقيع لاحقاً",
-        "التوقيع لكليهما"
+        "ترفض الممرضة التوقيع المشترك على إعطاء الدواء",
+        "قم بالتوقيع لاحقًا بعد مراجعة سجل الأدوية",
+        "تشرح الممرضة أن التوقيعات يجب أن تعكس الإدارة الشخصية"
       ]
     },
     {
       en: [
         "Concurrent recording plus structured handover with read back",
-        "Verbal memory based handover",
-        "Recording at the end of the shift",
-        "Skipping the review when busy"
+        "Verbal report without any written confirmation at shift change",
+        "Recording at the end of the shift shift without read back verification of the key details",
+        "Skipping the review when busy with other clinical duties"
       ],
       ar: [
         "التسجيل المتزامن بالإضافة إلى تسليم منظم مع إعادة القراءة",
-        "التسليم القائم على الذاكرة الشفهية",
-        "التسجيل في نهاية المناوبة",
-        "تخطي المراجعة عند الانشغال"
+        "تقرير شفهي دون أي تأكيد كتابي عند تغيير المناوبة",
+        "تسجيل البيانات في نهاية الوردية دون التحقق من قراءة التفاصيل الأساسية",
+        "تخطي المراجعة عند الانشغال بمهام سريرية أخرى"
       ]
     },
     {
       en: [
         "raise the pattern for review of the drug and the timing",
-        "record it and continue",
-        "give a bigger dose",
-        "stop all drugs"
+        "record the episode and administer the next scheduled dose",
+        "give a bigger dose to overcome the vomiting",
+        "stop all drugs immediately and notify the physician"
       ],
       ar: [
         "طرح النمط لمراجعة الدواء والتوقيت",
-        "تسجيله والمتابعة",
-        "إعطاء جرعة أكبر",
-        "إيقاف جميع الأدوية"
+        "تسجيل الحلقة وإعطاء الجرعة التالية المقررة",
+        "أعطِ جرعة أكبر للتغلب على القيء",
+        "توقف عن تناول جميع الأدوية فورًا وأبلغ الطبيب بذلك"
       ]
     }
   ],
@@ -6809,15 +6809,15 @@ export default {
     {
       en: [
         "the dose of renally cleared drugs",
-        "the colour of the tablets",
-        "the visiting policy",
-        "the meal times"
+        "the colour of the tablets in the blister pack",
+        "the visiting policy for patients on dialysis units",
+        "the meal times for patients with restricted fluid intake"
       ],
       ar: [
         "جرعة الأدوية التي تُطرح عبر الكلى",
-        "لون الأقراص",
-        "سياسة الزيارة",
-        "أوقات الوجبات"
+        "لون الأقراص الموجودة في العبوة البلاستيكية",
+        "سياسة الزيارة للمرضى في وحدات غسيل الكلى",
+        "أوقات الوجبات للمرضى الذين يخضعون لقيود في تناول السوائل"
       ]
     },
     {
@@ -6851,29 +6851,29 @@ export default {
     {
       en: [
         "judge the intended and unintended effects",
-        "fill the chart",
-        "satisfy the pharmacy",
-        "replace handover"
+        "fill in every column on the nursing flowsheet",
+        "satisfy the pharmacy by documenting every dose",
+        "substitute the initial nursing shift handover report"
       ],
       ar: [
         "تقييم التأثيرات المقصودة وغير المقصودة",
-        "ملء السجل",
-        "إرضاء الصيدلية",
-        "استبدال تسليم المهام"
+        "املأ كل عمود في ورقة سير الرعاية التمريضية",
+        "تلبية متطلبات الصيدلية من خلال توثيق كل جرعة",
+        "استبدال تقرير تسليم المناوبة الأولي للتمريض"
       ]
     },
     {
       en: [
         "report it and follow the replacement plan, watching for arrhythmia",
-        "ignore it",
-        "give more diuretic",
-        "restrict fluids"
+        "ignore it and continue the current medication schedule on the general ward",
+        "administer an additional diuretic dose immediately in the outpatient clinic",
+        "restrict fluids to correct the electrolyte imbalance in the elderly patient"
       ],
       ar: [
         "إبلاغه واتباع خطة التعويض مع مراقبة اضطراب النظم",
-        "تجاهله",
-        "إعطاء المزيد من المدرر",
-        "تقييد السوائل"
+        "تجاهل الأمر واستمر في اتباع جدول الأدوية الحالي في الجناح العام",
+        "إعطاء جرعة إضافية من مدرات البول على الفور في العيادة الخارجية",
+        "الحد من تناول السوائل لتصحيح اختلال توازن الإلكتروليت لدى المريض المسن"
       ]
     },
     {
@@ -6893,15 +6893,15 @@ export default {
     {
       en: [
         "hold the dose as instructed and report for review",
-        "give the next dose",
-        "double the dose",
-        "give extra fluid only"
+        "give the next dose immediately after each main meal",
+        "double the dose at the scheduled time regardless of appetite",
+        "give extra fluid only without holding the medication"
       ],
       ar: [
         "إيقاف الجرعة حسب التعليمات والإبلاغ للتقييم",
-        "إعطاء الجرعة التالية",
-        "مضاعفة الجرعة",
-        "إعطاء سوائل إضافية فقط"
+        "أعطِ الجرعة التالية فورًا بعد كل وجبة رئيسية",
+        "ضاعف الجرعة في الموعد المحدد بغض النظر عن الشهية",
+        "أعطِ المريض سوائل إضافية فقط دون إعطاء الدواء"
       ]
     },
     {
@@ -6935,29 +6935,29 @@ export default {
     {
       en: [
         "hold the dose, escalate and check the digoxin level as ordered",
-        "give the dose",
-        "give a double dose",
-        "ignore it"
+        "give the prescribed dose and monitor the patient for worsening visual disturbances",
+        "administer a supplemental dose calculated by weight",
+        "ignore the symptoms as they are expected side effects of digoxin therapy"
       ],
       ar: [
         "إيقاف الجرعة، التصعيد وفحص مستوى الديجوكسين حسب الأمر",
-        "إعطاء الجرعة",
-        "إعطاء جرعة مضاعفة",
-        "تجاهله"
+        "أعطِ الجرعة الموصوفة وراقب المريض تحسبًا لتفاقم الاضطرابات البصرية",
+        "إعطاء جرعة تكميلية تُحسب على أساس الوزن",
+        "تجاهل هذه الأعراض، فهي آثار جانبية متوقعة للعلاج بالديجوكسين"
       ]
     },
     {
       en: [
         "A diuretic, an ACE inhibitor and an NSAID in an older patient",
-        "A vitamin and a probiotic",
-        "A nasal spray and an inhaler",
-        "A laxative and a stool softener"
+        "a multivitamin tablet and a daily probiotic capsule taken with breakfast",
+        "a saline nasal spray and a corticosteroid inhaler used for seasonal allergies",
+        "a bisacodyl laxative and a docusate stool softener administered with dinner"
       ],
       ar: [
         "مدرر، ومثبط الإنزيم المحول للأنجيوتنسين، ومضاد التهاب لا ستيرويدي لدى مريض مسن",
-        "فيتامين ومبروكز",
-        "بخاخ أنف ومستنشق",
-        "ملين ومطري براز"
+        "قرص متعدد الفيتامينات وكبسولة بروبيوتيك يومية تُتناولان مع وجبة الإفطار",
+        "رذاذ أنفي ملحي وجهاز استنشاق يحتوي على كورتيكوستيرويد يُستخدمان لعلاج الحساسية الموسمية",
+        "ملين من نوع بيساكوديل ومُليّن للبراز من نوع دوكوسات يُتناولان مع العشاء"
       ]
     },
     {
@@ -6979,15 +6979,15 @@ export default {
     {
       en: [
         "ask which principle of safe practice it tests",
-        "guess from the drug name",
-        "choose the longest option",
-        "skip it"
+        "infer the safe practice principle from the pharmacological class designation",
+        "choose the longest option on the paper",
+        "skip it and guess based on the stem keywords and your clinical intuition"
       ],
       ar: [
         "السؤال عن مبدأ الممارسة الآمنة الذي يختبره",
-        "التخمين من اسم الدواء",
-        "اختر الخيار الأطول",
-        "تخطيه"
+        "استنتاج مبدأ الممارسة الآمنة من تصنيف الفئة الدوائية",
+        "اختر الخيار الأطول الموجود على الورقة",
+        "تجاهل السؤال وخمن الإجابة استنادًا إلى الكلمات المفتاحية في السؤال وإلى حدسك السريري"
       ]
     },
     {
@@ -7049,15 +7049,15 @@ export default {
     {
       en: [
         "stop and clarify the order and the calculation",
-        "give the nearest volume",
-        "round up",
-        "use another drug"
+        "administer the calculated nearest volume without question",
+        "round the calculated volume upward to the next whole number",
+        "use another drug that has no calculated volume discrepancy in the clinical notes"
       ],
       ar: [
         "التوقف توضيح الأمر والحساب",
-        "إعطاء أقرب حجم",
-        "التقريب لأعلى",
-        "استخدام دواء آخر"
+        "تطبيق الحجم الأقرب المحسوب دون أي تردد",
+        "قم بتقريب الحجم المحسوب إلى الأعلى إلى أقرب عدد صحيح",
+        "استخدام دواء آخر لا يوجد بشأنه تباين محسوب في الحجم في الملاحظات السريرية"
       ]
     },
     {
@@ -7105,43 +7105,43 @@ export default {
     {
       en: [
         "stop the infusion and give intramuscular adrenaline as prescribed",
-        "give an oral antihistamine",
-        "slow the infusion",
-        "document first"
+        "stop the infusion and administer an oral antihistamine by mouth via a glass of water",
+        "slow the infusion rate to a maintenance flow as ordered for this patient",
+        "document the event in the patient chart first before any clinical action"
       ],
       ar: [
         "إيقاف التسريب وإعطاء الأدرينالين بالعضل حسب الوصفة",
-        "إعطاء مضاد هيستامين فموي",
-        "إبطاء التسريب",
-        "التوثيق أولاً"
+        "أوقف التسريب وأعطِ المريض مضادًا للهستامين عن طريق الفم مع كوب من الماء",
+        "قم بتخفيض معدل التسريب إلى معدل التدفق الصياني وفقًا للتعليمات الطبية الخاصة بهذا المريض",
+        "توثيق الحادثة في ملف المريض أولاً قبل اتخاذ أي إجراء سريري"
       ]
     },
     {
       en: [
         "hold the dose, escalate and prepare reversal as ordered",
-        "give the next dose",
-        "increase the dose",
-        "ignore it"
+        "administer the next scheduled warfarin dose immediately",
+        "increase the anticoagulant dose to maintain therapeutic range",
+        "ignore the elevated INR result if no bleeding symptoms are visible"
       ],
       ar: [
         "إيقاف الجرعة، التصعيد وتحضير العكس حسب الأمر",
-        "إعطاء الجرعة التالية",
-        "زيادة الجرعة",
-        "تجاهله"
+        "قم بإعطاء الجرعة التالية المقررة من الوارفارين على الفور",
+        "زيادة جرعة مضاد التخثر للحفاظ على النطاق العلاجي",
+        "تجاهل نتيجة ارتفاع مؤشر INR إذا لم تظهر أي أعراض نزيف"
       ]
     },
     {
       en: [
         "Consistent checks, honest reporting and deliberate practice",
-        "Relying on memory",
-        "Skipping checks when experienced",
-        "Avoiding difficult cases"
+        "Relying entirely on recall without double-checking entries",
+        "Skipping verification steps after years of clinical rotation",
+        "Avoiding complex patient scenarios during final placements"
       ],
       ar: [
         "الفحوصات المتسقة، الإبلاغ الصادق والممارسة المتعمدة",
-        "الاعتماد على الذاكرة",
-        "تخطي الفحوصات عند اكتساب الخبرة",
-        "تجنب الحالات الصعبة"
+        "الاعتماد كليًّا على الذاكرة دون إعادة التحقق من البيانات المدخلة",
+        "تخطي خطوات التحقق بعد سنوات من التدريب السريري المتناوب",
+        "تجنب السيناريوهات المعقدة المتعلقة بالمرضى خلال فترة التدريب النهائي"
       ]
     }
   ]

@@ -9,99 +9,99 @@ export default {
     {
       en: [
         "allows full skin inspection and assessment",
-        "keeps the linen clean",
-        "saves the patient energy",
-        "is required daily by policy"
+        "maintains clean bed linens throughout the procedure",
+        "conserves patient energy for other activities",
+        "meets the facility daily hygiene policy requirement"
       ],
       ar: [
         "يسمح بفحص وتقييم كاملين للجلد",
-        "يحافظ على نظافة الشراشف",
-        "يوفر طاقة المريض",
-        "مطلوب يومياً حسب السياسة"
+        "يحافظ على نظافة ملاءات السرير خلال الإجراء",
+        "يحافظ على طاقة المريض للأنشطة الأخرى",
+        "يلبي متطلبات سياسة النظافة اليومية للمنشأة"
       ]
     },
     {
       en: [
         "The perineum",
-        "The face",
-        "The arms",
-        "The back"
+        "Washing the face first",
+        "Washing both upper extremities",
+        "Washing the posterior trunk area"
       ],
       ar: [
         "منطقة العجان",
-        "الوجه",
-        "الذراعان",
-        "الظهر"
+        "غسل الوجه أولاً في التسلسل",
+        "غسل الطرفين العلويين كليهما",
+        "غسل منطقة الجذع الخلفية"
       ]
     },
     {
       en: [
         "check for movement restrictions and gather all equipment",
-        "raise the bed to the highest position",
-        "open the curtains for light",
-        "ask the patient to sit in a chair"
+        "Raise the hospital bed frame to the highest ergonomic working level",
+        "Open the window curtains fully to allow maximum natural daylight",
+        "Ask the patient to move from the bed to the bedside chair now"
       ],
       ar: [
         "التحقق من قيود الحركة وتجميع جميع المعدات",
-        "رفع السرير إلى أعلى وضعية",
-        "فتح الستائر للإضاءة",
-        "الطلب من المريض الجلوس على الكرسي"
+        "ارفع إطار سرير المستشفى إلى أعلى مستوى مريح للعمل",
+        "افتح ستائر النافذة بالكامل للسماح بأقصى ضوء طبيعي",
+        "اطلب من المريض الانتقال من السرير إلى كرسي جانب السرير الآن"
       ]
     },
     {
       en: [
         "A red area over the sacrum that does not blanch",
-        "A mole present for years",
-        "Dry skin on the elbows",
-        "A request for a warmer room"
+        "A chronic pigmented nevus recorded during the admission assessment",
+        "Dry hyperkeratotic plaques present on both elbow surfaces bilaterally",
+        "A spoken request from the patient to raise the room thermostat"
       ],
       ar: [
         "منطقة حمراء فوق العجز لا تبيض عند الضغط",
-        "شامة موجودة منذ سنوات",
-        "جلد جاف على المرفقين",
-        "طلب غرفة أكثر دفئاً"
+        "شامة مصبوغة مزمنة سجلت أثناء تقييم القبول",
+        "لويحات جافة مفرطة التقرن موجودة على سطحين المرفقين",
+        "طلب شفهي من المريض لرفع منظم حرارة الغرفة"
       ]
     },
     {
       en: [
         "follow the prescribed movement precautions during washing and turning",
-        "turn the patient freely to reach the back",
-        "ask the patient to lie on the operated side",
-        "skip the back and perineal care"
+        "rotate the patient without restriction to access the back",
+        "position the patient on the surgical hip side",
+        "omit posterior trunk and perineal hygiene entirely"
       ],
       ar: [
         "اتباع احتياطات الحركة الموصوفة أثناء الغسل والتقليب",
-        "تقليب المريض بحرية للوصول إلى الظهر",
-        "الطلب من المريض الاستلقاء على الجانب الذي أجريت فيه الجراحة",
-        "تخطي العناية بالظهر والعجان"
+        "تدوير المريض بلا قيود للوصول للظهر",
+        "وضع المريض على جانب الورك الجراحي",
+        "إهمال نظافة الجذع الخلفي والعجان بالكامل"
       ]
     },
     {
       en: [
         "let them do it and assist with the areas they cannot reach",
-        "do everything to save time",
-        "refuse because of infection risk",
-        "wait until the end of the shift"
+        "Complete the entire bed bath alone without any patient participation",
+        "Refuse the patient request due to potential cross infection risk",
+        "Postpone the hygiene procedure until the next shift takes over"
       ],
       ar: [
         "السماح له بفعل ذلك والمساعدة في المناطق التي لا يطالها",
-        "القيام بكل شيء لتوفير الوقت",
-        "الرفض بسبب خطر العدوى",
-        "الانتظار حتى نهاية المناوبة"
+        "أكمل حمام السرير بالكامل بمفردك دون أي مشاركة من المريض",
+        "ارفض طلب المريض بسبب خطر العدوى المتقاطعة المحتمل",
+        "أجل إجراء النظافة حتى تستلم الوردة القادمة"
       ]
     },
     {
       en: [
         "Moisture there promotes infection and skin breakdown",
-        "It reduces laundry use",
-        "It warms the patient faster",
-        "It prevents muscle wasting"
+        "Damp creases encourage fungal growth and maceration of the epidermis",
+        "Thorough drying prevents chilling and supports thermal comfort",
+        "Careful inspection detects pressure damage before it worsens"
       ],
       ar: [
         "الرطوبة هناك تحفز العدوى وتكوس الجلد",
-        "يقلل من استخدام الغسيل",
-        "يدفئ المريض بشكل أسرع",
-        "يمنع ضمور العضلات"
+        "الرطوبة في الثنايا تشجع الفطريات وتسبب تمزق البشرة",
+        "التجفيف الجيد يمنع القشعريرة ويمنح راحة حرارية",
+        "الفحص الدقيق يكشف أذية الضغط قبل تفاقمها"
       ]
     },
     {
@@ -121,57 +121,57 @@ export default {
     {
       en: [
         "A cool pale foot with a weak pulse",
-        "Warm pink skin",
-        "A healed scar",
-        "Fine hair growth on the arm"
+        "Skin appears warm and pink with brisk capillary refill",
+        "A well-healed surgical scar is noted on the abdomen",
+        "Fine vellus hair is distributed evenly on the forearm"
       ],
       ar: [
         "قدم باردة وشاحبة مع نبض ضعيف",
-        "جلد وردي دافئ",
-        "ندبة ملتئمة",
-        "نمو شعر خفيف على الذراع"
+        "الجلد يبدو دافئاً ووردياً مع إعادة امتلاء سريعة",
+        "ندبة جراحية ملتئمة جيداً تُلاحظ على البطن",
+        "شعر زغبي ناعم موزع بانتظام على الساعد"
       ]
     },
     {
       en: [
         "pause, cover the patient, acknowledge the feeling and ask how they want to proceed",
-        "finish quickly and say nothing",
-        "explain that it is hospital routine",
-        "ask a colleague to take over without explanation"
+        "Hurry through the bath without speaking to the patient at all",
+        "State that bathing is a mandatory ward routine for everyone",
+        "Hand the task to another nurse without telling the patient why"
       ],
       ar: [
         "التوقف، تغطية المريض، الاعتراف بالشعور والسؤال عن كيفية المتابعة",
-        "الإنهاء بسرعة وعدم قول أي شيء",
-        "شرح أن هذا روتين للمستشفى",
-        "الطلب من زميل تولى الأمر دون توضيح"
+        "أكمل الحمام بسرعة دون التحدث مع المريض أبداً",
+        "أوضح أن الاستحمام روتين قسم إجباري للجميع",
+        "سلم المهمة لزميل دون إخبار المريض بالسبب"
       ]
     },
     {
       en: [
         "simplify the task, keep the routine familiar and stop if distress rises",
-        "complete the bath quickly with two staff holding the patient",
-        "give a sedative before every bath",
-        "bathe only when the patient is asleep"
+        "Restrain the patient with two staff to finish the bath fast",
+        "Administer a sedative prior to each scheduled bath time",
+        "Wait until the patient is asleep before attempting bathing"
       ],
       ar: [
         "تبسيط المهمة، الحفاظ على الروتين مألوفاً والتوقف إذا زاد الضيق",
-        "إكمال الحمام بسرعة مع موظفين اثنين يمسكان المريض",
-        "إعطاء مهدئ قبل كل حمام",
-        "الاستحمام فقط عندما يكون المريض نائماً"
+        "قيد المريض بممرضين لإنهاء الحمام بسرعة",
+        "أعطِ مهدئاً قبل كل موعد استحمام محدد",
+        "انتظر حتى ينام المريض قبل محاولة الاستحمام"
       ]
     },
     {
       en: [
         "document it precisely, inform the nurse in charge and follow the safeguarding process",
-        "assume it came from the transfer",
-        "write \"old bruise\" in the notes",
-        "ask the family to explain it"
+        "Assume the thigh bruise resulted from the recent bed to chair move",
+        "Chart the finding only as an old bruise without further description",
+        "Ask the visiting family members to explain the bruise origin"
       ],
       ar: [
         "توثيقها بدقة، إبلاغ الممرض المسؤول واتباع عملية الحماية",
-        "افترض أنها جاءت من عملية النقل",
-        "كتابة \"كدمة قديمة\" في الملاحظات",
-        "الطلب من العائلة تفسير ذلك"
+        "افترض أن كدمة الفخذ نتجت عن النقل الأخير من السرير للكرسي",
+        "سجل النتيجة فقط ككدمة قديمة دون وصف إضافي",
+        "اطلب من أفراد العائلة الزائرين شرح سبب الكدمة"
       ]
     }
   ],
@@ -179,169 +179,169 @@ export default {
     {
       en: [
         "reduces the risk of aspiration pneumonia",
-        "improves appearance only",
-        "replaces tooth brushing at home",
-        "is required once a week"
+        "improves appearance but does not prevent infection or aspiration risk",
+        "replaces tooth brushing at home with routine nursing oral hygiene",
+        "is required once a week instead of the recommended daily schedule"
       ],
       ar: [
         "يقلل من خطر ذات الرئة بالاستنشاق",
-        "يحسن المظهر فقط",
-        "يستبدل تنظيف الأسنان بالفرشاة في المنزل",
-        "مطلوب مرة واحدة في الأسبوع"
+        "يحسّن المظهر فقط ولا يمنع العدوى أو خطر الاستنشاق",
+        "يحلّ محل تنظيف الأسنان المنزلي بالعناية الفموية الروتينية",
+        "مطلوب مرة أسبوعياً بدلاً من الجدول اليومي الموصى به"
       ]
     },
     {
       en: [
         "Semi-upright or side-lying with the head low and suction ready",
-        "Flat on the back with the mouth wide open",
-        "Sitting fully upright without suction",
-        "Standing at the sink"
+        "Flat on the back with the mouth wide open increases aspiration danger",
+        "Sitting fully upright without suction equipment ready at bedside",
+        "Standing at the sink is unsafe for a patient unable to swallow saliva"
       ],
       ar: [
         "شبه قائم أو مستلق على الجنب مع انخفاض الرأس وجاهزية الشفط",
-        "مسطح على الظهر مع فتح الفم على وسعه",
-        "جالوس بشكل كامل دون شفط",
-        "واقف عند الحوض"
+        "الاستلقاء على الظهر والفم مفتوح على مصراعيه يزيد خطر الاستنشاق",
+        "الجلوس منتصباً تماماً دون تجهيز جهاز الشفط بجانب السرير",
+        "الوقوف عند المغسلة غير آمن للمريض غير القادر على بلع اللعاب"
       ]
     },
     {
       en: [
         "over a protected basin, not with hot water",
-        "in hot water to sterilise them",
-        "in the patient’s drinking glass",
-        "only by the patient"
+        "in hot water to sterilise them which warps the acrylic base material",
+        "in the patient's drinking glass where they may be lost or contaminated",
+        "only by the patient without nursing supervision or assistance provided"
       ],
       ar: [
         "فوق حوض محمي، وليس بالماء الساخن",
-        "في ماء ساخن لتعقيمها",
-        "في كوب شرب المريض",
-        "من قبل المريض فقط"
+        "بالماء الساخن للتعقيم مما يشوّه قاعدة الأكريليك",
+        "في كوب شرب المريض حيث قد تضيع أو تتلوث",
+        "من المريض فقط دون إشراف تمريضي أو مساعدة مقدمة"
       ]
     },
     {
       en: [
         "at least twice a day and often more",
-        "only when they ask",
-        "once a week",
-        "not at all because they are not eating"
+        "only when they ask for it despite high risk of mucosal breakdown",
+        "once a week which allows plaque and debris to accumulate heavily",
+        "not at all because they are not eating any solid food by mouth"
       ],
       ar: [
         "على الأقل مرتين في اليوم وغالباً أكثر",
-        "فقط عندما يطلبون ذلك",
-        "مرة واحدة في الأسبوع",
-        "ليس إطلاقاً لكونهم لا يأكلون"
+        "فقط عند الطلب رغم خطر عالٍ لتآكل الغشاء المخاطي",
+        "مرة أسبوعياً مما يسمح بتراكم البلاك والحطام بكثافة",
+        "ليس على الإطلاق لأنهم لا يأكلون أي طعام صلب بالفم"
       ]
     },
     {
       en: [
         "report it and provide gentle frequent care with a bland rinse",
-        "use a strong antiseptic mouthwash",
-        "scrub the ulcer with a hard brush",
-        "ignore it as expected"
+        "use a strong antiseptic mouthwash that irritates ulcerated mucosa",
+        "scrub the ulcer with a hard brush causing bleeding and more pain",
+        "ignore it as expected side effect without assessment or intervention"
       ],
       ar: [
         "يبلغ عنه ويقدم عناية لطيفة متكررة بغسول خفيف",
-        "يستخدم غسول فم مطهر قوي",
-        "يفرك القرحة بفرشاة خشنة",
-        "يتجاهله كأمر متوقع"
+        "استخدام غسول مطهر قوي يهيّج الغشاء المخاطي المتقرّح",
+        "فرك التقرّح بفرشاة صلبة مسبباً نزيفاً وألماً إضافياً",
+        "تجاهله كتأثير جانبي متوقع دون تقييم أو تدخل"
       ]
     },
     {
       en: [
         "A white patch that does not scrape off and does not heal",
-        "A coated tongue in a fasting patient",
-        "Mild dryness",
-        "A missing molar lost years ago"
+        "A coated tongue in a fasting patient is a common temporary finding",
+        "Mild dryness often resolves with routine oral hydration measures used",
+        "A missing molar lost years ago is an old dental history not acute"
       ],
       ar: [
         "بقعة بيضاء لا تكشط ولا تلتئم",
-        "لسان مغطى لدى مريض صائم",
-        "جفاف خفيف",
-        "ضرس مفقود منذ سنوات"
+        "اللسان المغلّف في مريض صائم إيجاد شائع ومؤقت",
+        "جفاف خفيف غالباً يزول بإجراءات ترطيب فموي روتينية مستخدمة",
+        "ضرس مفقود منذ سنوات هو تاريخ أسنان قديم ليس حاداً"
       ]
     },
     {
       en: [
         "nostril and the lips because of friction and dryness",
-        "ears only",
-        "hair only",
-        "feet only"
+        "clean the nares and lips to prevent irritation and dryness from the tube",
+        "wash the hair and scalp daily to remove oil and prevent matting",
+        "inspect the feet and heels for pressure injury and keep skin dry"
       ],
       ar: [
         "فتحة الأنف والشفاه بسبب الاحتكاك والجفاف",
-        "الأذنين فقط",
-        "الشعر فقط",
-        "القدمين فقط"
+        "تنظيف فتحتي الأنف والشفتين لمنع التهيج والجفاف الناتج عن الأنبوب",
+        "غسل الشعر وفروة الرأس يومياً لإزالة الزيت ومنع التشابك",
+        "فحص القدمين والكعبين بحثاً عن إصابات الضغط والحفاظ على جفاف الجلد"
       ]
     },
     {
       en: [
         "clean the mouth to reduce the bacterial load drawn into the airway",
-        "instil water into the stoma",
-        "remove the tube",
-        "give a hot drink"
+        "instil sterile saline into the tracheostomy stoma before suctioning",
+        "remove the tracheostomy tube completely to clear the airway manually",
+        "offer the patient a warm beverage to thin secretions before the procedure"
       ],
       ar: [
         "ينظف الفم لتقليل العبء البكتيري المسحوب إلى مجرى الهواء",
-        "يقطر الماء في الفغرة",
-        "يزيل الأنبوب",
-        "يعطي مشروباً ساخناً"
+        "تقطير محلول ملحي معقم في فغرة القصبة الهوائية قبل الشفط",
+        "إزالة أنبوب القصبة الهوائية بالكامل لتطهير مجرى الهواء يدوياً",
+        "تقديم مشروب دافئ للمريض لتخفيف الإفرازات قبل الإجراء"
       ]
     },
     {
       en: [
         "use a soft swab or an adapted brush and clean all mouth surfaces",
-        "skip brushing and use mouthwash only",
-        "ask the family to brush once a week",
-        "give chewing gum instead"
+        "omit mechanical brushing and rely solely on antiseptic mouth rinses",
+        "delegate toothbrushing to family members on a weekly basis only",
+        "substitute chewing gum for mechanical plaque removal entirely"
       ],
       ar: [
         "يستخدم مسحة ناعمة أو فرشاة مكيّفة وينظف جميع أسطح الفم",
-        "يتخطى التنظيف بالفرشاة ويستخدم غسول الفم فقط",
-        "يطلب من العائلة التنظيف مرة في الأسبوع",
-        "يعطي علكة بدلاً من ذلك"
+        "إهمال التنظيف الميكانيكي والاعتماد فقط على غسول فم مطهر",
+        "تفويض تنظيف الأسنان لأفراد الأسرة على أساس أسبوعي فقط",
+        "استبدال العلكة بإزالة البلاك الميكانيكية بالكامل"
       ]
     },
     {
       en: [
         "try a calm approach at a settled time, use a small swab and clean what is possible",
-        "force the mouth open with a spatula",
-        "stop mouth care permanently",
-        "wait for a dentist to do all care"
+        "force the mouth open with a padded tongue blade to complete oral care",
+        "discontinue all oral hygiene measures permanently due to resistance",
+        "defer all mouth care until a dental professional can attend the patient"
       ],
       ar: [
         "يجرب نهجاً هادئاً في وقت مستقر، ويستخدم مسحة صغيرة وينظف ما هو ممكن",
-        "يفتح الفم بالقوة باستخدام خافض لسان",
-        "يوقف العناية بالفم نهائياً",
-        "ينتظر طبيب أسنان للقيام بكل العناية"
+        "إجبار الفم على الفتح بملعقة لسان مبطنة لإكمال العناية الفموية",
+        "إيقاف جميع إجراءات نظافة الفم نهائياً بسبب المقاومة",
+        "تأجيل كل عناية الفم حتى يتمكن أخصائي أسنان من معاينة المريض"
       ]
     },
     {
       en: [
         "use a very soft brush or foam swabs and avoid flossing, and report the bleeding",
-        "brush firmly to remove plaque",
-        "floss twice daily",
-        "use a firm toothpick"
+        "brush the teeth vigorously with a standard brush to eliminate plaque buildup",
+        "perform dental flossing two times each day to clean interdental spaces",
+        "use a rigid wooden toothpick to dislodge food debris between teeth"
       ],
       ar: [
         "يستخدم فرشاة ناعمة جداً أو مسحات إسفنجية ويتجنب استخدام خيط الأسنان، ويبلغ عن النزف",
-        "ينظف بحزم لإزالة اللويحة",
-        "يستخدم خيط الأسنان مرتين يومياً",
-        "يستخدم خلال أسنان صلب"
+        "تنظيف الأسنان بقوة بفرشاة عادية لإزالة تراكم البلاك",
+        "استخدام خيط الأسنان مرتين يومياً لتنظيف المسافات بين الأسنان",
+        "استخدام عود أسنان خشبي صلب لإزالة بقايا الطعام بين الأسنان"
       ]
     },
     {
       en: [
         "Suction available, small fluid volume, side-lying, and cleaning before meals",
-        "Large mouthwash rinses after meals",
-        "Cleaning only in the morning",
-        "Using a hard brush with plenty of water"
+        "perform large-volume antiseptic mouth rinses immediately after each meal to reduce bacteria",
+        "limit oral hygiene to a single morning session only each day to minimize patient fatigue",
+        "scrub the oral mucosa with a firm-bristled brush and copious water to remove coating"
       ],
       ar: [
         "الشفط متوفر، حجم سائل صغير، الاستلقاء الجانبي، والتنظيف قبل الوجبات",
-        "شطفات واسعة بغسول الفم بعد الوجبات",
-        "التنظيف في الصباح فقط",
-        "استخدام فرشاة صلبة مع الكثير من الماء"
+        "إجراء مضمضات مطهرة كبيرة الحجم بعد كل وجبة مباشرة لتقليل البكتيريا",
+        "الاكتفاء بجلسة نظافة فموية صباحية واحدة يومياً لتقليل إرهاق المريض",
+        "فرك الغشاء المخاطي الفموي بفرشاة ذات شعيرات صلبة وماء وفير لإزالة الطلاء"
       ]
     }
   ],
@@ -363,85 +363,85 @@ export default {
     {
       en: [
         "intact skin with non-blanching redness",
-        "a shallow open wound",
-        "exposed bone",
-        "a blister with full-thickness loss"
+        "a shallow open wound with a red wound bed",
+        "exposed bone visible in the wound base",
+        "a blister with full-thickness skin loss"
       ],
       ar: [
         "جلد سليم مع احمرار لا يبيض عند الضغط",
-        "جرح مفتوح سطحي",
-        "عظم مكشوف",
-        "بثرة مع فقدان كامل سُمك الجلد"
+        "جروح سطحية مفتوحة ذات سرير جرح أحمر اللون",
+        "عظم مكشوف واضح في قاعدة الجرح",
+        "فقاعة مصحوبة بفقدان كامل السماكة للجلد"
       ]
     },
     {
       en: [
         "Place a pillow under the calves so the heels float",
-        "Massage the heels every shift",
-        "Apply a heat lamp to the heels",
-        "Rest the heels on a doughnut cushion"
+        "Massage the heels vigorously each shift to stimulate local circulation and prevent stasis",
+        "Apply a heat lamp directly to the heels to warm tissues and improve blood flow",
+        "Rest the heels on a doughnut-type cushion to relieve pressure on the ulcerated area"
       ],
       ar: [
         "وضع وسادة تحت الساقين بحيث يرتفع الكعبان",
-        "تدليك الكعبين كل مناوبة",
-        "تطبيق مصباح حراري على الكعبين",
-        "إراحة الكعبين على وسادة دائرية مفرغة"
+        "تدليك الكعبين بقوة كل نوبة لتحفيز الدورة الدموية المحلية ومنع الركود",
+        "تسليط مصباح حراري مباشرة على الكعبين لتدفئة الأنسجة وتحسين تدفق الدم",
+        "راحة الكعبين على وسادة دائرية لتخفيف الضغط على المنطقة المتقرحة"
       ]
     },
     {
       en: [
         "every two to four hours, or more often if needed",
-        "every eight hours",
-        "once a day",
-        "only when the patient asks"
+        "Reposition the patient only every eight hours to maintain skin integrity and comfort",
+        "Reposition the patient only once per day to reduce nursing workload and disruption",
+        "Reposition the patient only when they ask to respect autonomy and avoid discomfort"
       ],
       ar: [
         "كل ساعتين إلى أربع ساعات، أو بشكل متكرر أكثر إذا لزم الأمر",
-        "كل ثماني ساعات",
-        "مرة واحدة في اليوم",
-        "فقط عندما يطلب المريض"
+        "تغيير وضعية المريض كل ثماني ساعات فقط للحفاظ على سلامة الجلد والراحة",
+        "تغيير وضعية المريض مرة واحدة فقط في اليوم لتقليل عبء العمل التمريضي والإزعاج",
+        "تغيير وضعية المريض فقط عند الطلب احتراماً للاستقلالية وتجنباً للإزعاج"
       ]
     },
     {
       en: [
         "shear",
-        "compression only",
-        "friction only",
-        "vibration"
+        "compression force alone",
+        "friction force alone",
+        "vibration force"
       ],
       ar: [
         "القص (shear)",
-        "الضغط فقط",
-        "الاحتكاك فقط",
-        "الاهتزاز"
+        "قوة الضغط وحدها",
+        "قوة الاحتكاك وحدها",
+        "قوة الاهتزاز"
       ]
     },
     {
       en: [
         "apply prevention based on clinical judgment despite the score",
-        "accept the score and take no action",
-        "repeat the score until it changes",
-        "document only"
+        "accept the score and take no further action",
+        "repeat the score until it changes value",
+        "document the score only in the chart"
       ],
       ar: [
         "تطبيق الوقاية بناءً على التقييم السريري بغض النظر عن الدرجة",
-        "قبول الدرجة وعدم اتخاذ أي إجراء",
-        "إعادة تقييم الدرجة حتى تتغير",
-        "التوثيق فقط"
+        "قبول النتيجة وعدم اتخاذ أي إجراء",
+        "إعادة التقييم حتى تتغير النتيجة",
+        "توثيق النتيجة فقط في السجل"
       ]
     },
     {
       en: [
         "Behind the ears from a nasal cannula and oxygen tubing",
-        "The middle of the abdomen",
-        "The palms of the hands",
-        "The hairline"
+        "The middle of the abdomen area where the nasogastric tube exits and secures",
+        "The palms of both hands where the pulse oximeter sensor adheres tightly",
+        "The hairline on the forehead where the EEG electrodes attach firmly"
       ],
       ar: [
         "خلف الأذنين من القنية الأنفية وأنابيب الأكسجين",
-        "منتصف البطن",
-        "باطن اليدين",
-        "خط الشعر"
+        "منتصف منطقة البطن حيث يخرج أنبوب المعدة الأنفي ويثبت",
+        "كلا راحتي اليد حيث يلتصق مستشعر جهاز قياس التأكسج النبضي بإحكام",
+        "خط الشعر على الجبهة حيث تثبت أقطاب تخطيط كهربية الدماغ بإحكام"
       ]
     },
     {
@@ -461,57 +461,57 @@ export default {
     {
       en: [
         "Adequate protein and fluid with dietitian review",
-        "A low-protein diet",
-        "Fluid restriction for all patients",
-        "Vitamin C alone"
+        "Inadequate protein intake without dietitian assessment or supplementation",
+        "Restricting oral fluids for every patient regardless of hydration status",
+        "Relying solely on vitamin C supplements without protein or calories"
       ],
       ar: [
         "بروتين كافٍ وسوائل مع مراجعة اختصاصي التغذية",
-        "نظام غذائي منخفض البروتين",
-        "تقييد السوائل لجميع المرضى",
-        "فيتامين C بمفرده"
+        "تناول بروتين غير كافٍ دون تقييم أخصائي تغذية أو مكملات",
+        "تقييد السوائل الفموية لكل مريض بغض النظر عن حالة الترطيب",
+        "الاعتماد فقط على مكملات فيتامين سي دون بروتين أو سعرات حرارية"
       ]
     },
     {
       en: [
         "offloading the sacrum and heels and repositioning as the injury allows",
-        "keeping the patient flat and still",
-        "massaging pressure areas",
-        "waiting until admission to assess"
+        "Maintaining the patient supine and completely immobile on the trolley surface for the duration",
+        "Vigorously massaging bony prominences to stimulate local circulation and prevent pressure injury",
+        "Delaying any skin or pressure assessment until ward admission occurs and staff are available"
       ],
       ar: [
         "تخفيف الضغط عن العجز والكعبين وتغيير الوضعية بحسب ما تسمح به الإصابة",
-        "إبقاء المريض مسطحاً وثابتاً",
-        "تدليك مناطق الضغط",
-        "الانتظار حتى القبول للتقييم"
+        "إبقاء المريض مستلقياً على ظهره وغير متحرك تماماً على سطح النقالة للمدة كاملة",
+        "تدليك البروزات العظمية بقوة لتحفيز الدورة الدموية المحلية ومنع إصابة الضغط",
+        "تأخير أي تقييم للجلد أو الضغط حتى حدوث القبول في القسم وتوفر الكوادر"
       ]
     },
     {
       en: [
         "document it as present on admission, start a pressure plan and escalate",
-        "record it as hospital-acquired",
-        "cover it and reassess in a week",
-        "clean it with alcohol"
+        "Charting the injury as a new hospital-acquired pressure injury incorrectly",
+        "Applying a dressing only and postponing reassessment for seven days",
+        "Cleansing the wound bed with an alcohol-based antiseptic solution"
       ],
       ar: [
         "توثيقها كحالة موجودة عند الدخول، وبدء خطة ضغط والتصعيد",
-        "تسجيلها كحالة مكتسبة بالمستشفى",
-        "تغطيتها وإعادة تقييمها خلال أسبوع",
-        "تنظيفها بالكحول"
+        "توثيق الإصابة كقرحة ضاغطة مكتسبة حديثًا في المستشفى بشكل خاطئ",
+        "وضع ضمادة فقط وتأجيل إعادة التقييم لمدة سبعة أيام",
+        "تنظيف قاعدة الجرح بمحلول مطهر كحولي"
       ]
     },
     {
       en: [
         "A written schedule, slide sheet, recorded positions and skin checks each turn",
-        "Turning whenever someone is free",
-        "One position held all night to allow sleep",
-        "Turning only when the family visits"
+        "Repositioning the patient only whenever nursing staff become available",
+        "Maintaining a single side-lying position throughout the entire night shift",
+        "Turning the patient exclusively during scheduled family visiting hours"
       ],
       ar: [
         "جدول مكتوب، ورقة انزلاق، تسجيل الوضعيات وفحص الجلد مع كل تقليب",
-        "التقليب متى ما كان أي شخص متفرغاً",
-        "وضعية واحدة طوال الليل للسماح بالنوم",
-        "التقليب فقط عند زيارة العائلة"
+        "إعادة وضع المريض فقط عندما يتوفر طاقم التمريض",
+        "الحفاظ على وضعية استلقاء جانبية واحدة طوال نوبة الليل بأكملها",
+        "تدوير المريض حصرياً خلال ساعات الزيارة العائلية المجدولة"
       ]
     }
   ],
@@ -519,29 +519,29 @@ export default {
     {
       en: [
         "every two to four hours",
-        "every eight hours",
-        "once per shift",
-        "only when the patient complains"
+        "reposition the patient every eight hours only",
+        "turn the patient only once per nursing shift",
+        "wait until the patient complains before turning"
       ],
       ar: [
         "كل ساعتين إلى أربع ساعات",
-        "كل ثماني ساعات",
-        "مرة واحدة في كل مناوبة",
-        "فقط عندما يشتكي المريض"
+        "إعادة وضع المريض كل ثماني ساعات فقط",
+        "قلب المريض مرة واحدة فقط في كل مناوبة تمريض",
+        "انتظار شكوى المريض قبل قلبِه"
       ]
     },
     {
       en: [
         "A patient with an unstable spinal injury",
-        "A patient with a healed fracture",
-        "A patient with a cold",
-        "A patient requesting a position change"
+        "a patient whose fracture has completely healed and is stable",
+        "a patient admitted with a mild upper respiratory cold",
+        "a patient who simply requests a different position"
       ],
       ar: [
         "مريض مصاب بإصابة غير مستقرة في العمود الفقري",
-        "مريض يعاني من كسور ملتئمة",
-        "مريض يعاني من نزلة برد",
-        "مريض يطلب تغيير الوضعية"
+        "مريض كسره شُفي تماماً وأصبح مستقراً",
+        "مريض مُدخل بسبب نزلة برد تنفسية علوية خفيفة",
+        "مريض يطلب فقط تغيير وضعه الحالي"
       ]
     },
     {
@@ -561,127 +561,127 @@ export default {
     {
       en: [
         "Using a slide sheet or hoist and working at the bed’s raised height",
-        "Lifting the patient by the arms with a bent back",
-        "Pulling the draw sheet alone",
-        "Twisting while lifting"
+        "lifting the patient by the arms while the nurse bends at the waist",
+        "pulling the draw sheet alone without any assistive device",
+        "twisting the trunk while lifting the patient off the mattress"
       ],
       ar: [
         "استخدام ورقة انزلاق أو رافعة والعمل على ارتفاع السرير المرتفع",
-        "رفع المريض من الذراعين مع ثني الظهر",
-        "سحب ملاءة السحب وحدها",
-        "الالتواء أثناء الرفع"
+        "رفع المريض من ذراعيه بينما تنحني الممرضة عند الخصر",
+        "سحب ملاءة السحب وحدها دون أي جهاز مساعد",
+        "التواء الجذع أثناء رفع المريض عن الفراش"
       ]
     },
     {
       en: [
         "reposition for better oxygenation and reassess, escalating if it does not improve",
-        "leave the patient in the new position",
-        "document the reading and continue",
-        "increase the oxygen without reassessing"
+        "leave the patient in the new position without intervention",
+        "document the saturation reading and continue routine care",
+        "increase the oxygen flow rate without reassessing the patient"
       ],
       ar: [
         "إعادة تغيير الوضعية لتحسين الأكسجة وإعادة التقييم، مع التصعيد إذا لم تتحسن",
-        "ترك المريض في الوضعية الجديدة",
-        "توثيق القراءة والاستمرار",
-        "زيادة الأكسجين دون إعادة تقييم"
+        "ترك المريض في الوضع الجديد دون أي تدخل",
+        "توثيق قراءة التشبع ومتابعة الرعاية الروتينية",
+        "زيادة معدل تدفق الأكسجين دون إعادة تقييم المريض"
       ]
     },
     {
       en: [
         "Between the knees, under the upper arm and behind the back",
-        "Only under the head",
-        "Under the heels",
-        "Across the chest"
+        "place pillows only under the patient's head for comfort",
+        "position pillows under the heels to relieve pressure there",
+        "arrange pillows across the chest for added support"
       ],
       ar: [
         "بين الركبتين، وتحت الذراع العلوية، وخلف الظهر",
-        "تحت الرأس فقط",
-        "تحت الكعبين",
-        "عبر الصدر"
+        "وضع الوسائد تحت رأس المريض فقط للراحة",
+        "وضع الوسائد تحت الكعبين لتخفيف الضغط هناك",
+        "ترتيب الوسائد عبر الصدر لتوفير دعم إضافي"
       ]
     },
     {
       en: [
         "keep the hip relatively straight and the line secured to avoid kinking",
-        "flex the hip to 90 degrees",
-        "be avoided for the whole admission",
-        "involve removing the line"
+        "flex the hip to ninety degrees during the turn",
+        "avoid turning the patient for the entire hospital admission",
+        "remove the arterial line before repositioning the patient"
       ],
       ar: [
         "إبقاء الورك مستقيماً نسبياً وتثبيت الخط لتجنب التواءه",
-        "ثني الورك بزاوية 90 درجة",
-        "تجنبه طوال فترة التنويم",
-        "يتضمن إزالة الخط"
+        "ثني الورك إلى تسعين درجة أثناء القلب",
+        "تجنب قلب المريض طوال فترة الإقامة في المستشفى",
+        "إزالة الخط الشرياني قبل إعادة وضع المريض"
       ]
     },
     {
       en: [
         "It reduces shear and pressure over the sacrum and buttocks",
-        "It improves the view of the patient",
-        "It makes the bed easier to make",
-        "It prevents constipation"
+        "It gives the nurse a clearer line of sight to the patient",
+        "It simplifies the process of making the bed neatly",
+        "It promotes regular bowel movements and prevents constipation"
       ],
       ar: [
         "يقلل من قوى القص والضغط على العجز والألياف",
-        "يحسن رؤية المريض",
-        "يجعل ترتيب السرير أسهل",
-        "يمنع الإمساك"
+        "يمنح الممرض رؤية أوضح للمريض",
+        "يبسط عملية ترتيب الفراش بإتقان",
+        "يعزز حركات الأمعاء المنتظمة ويمنع الإمساك"
       ]
     },
     {
       en: [
         "Explain, position the slide sheet, coordinate the count, turn, support the limbs and check tubes",
-        "Turn first and explain afterwards",
-        "Pull the arms and then the legs",
-        "Turn without checking the tubes"
+        "Turn the patient first and then provide the explanation afterwards",
+        "Pull the patient's arms across the chest and then move the legs",
+        "Turn the patient without verifying the position of the tubes"
       ],
       ar: [
         "الشرح، وضع ورقة الانزلاق، تنسيق العد، التقليب، دعم الأطراف وفحص الأنابيب",
-        "التقليب أولاً والشرح لاحقاً",
-        "سحب الذراعين ثم الساقين",
-        "التقليب دون فحص الأنابيب"
+        "قم بتدوير المريض أولا ثم قدم الشرح بعد ذلك",
+        "اسحب ذراعي المريض عبر الصدر ثم حرك الساقين",
+        "قم بتدوير المريض دون التحقق من وضع الأنابيب"
       ]
     },
     {
       en: [
         "two staff, pre-oxygenation, tube secured, and abandon the turn if saturation drops further",
-        "one nurse turning quickly",
-        "turning without securing the tube",
-        "disconnecting the circuit to make it easier"
+        "A single nurse attempts to turn the patient rapidly without assistance",
+        "Turn the patient without first securing the endotracheal tube",
+        "Disconnect the ventilator circuit to make the turn easier"
       ],
       ar: [
         "طاقم من شخصين، إعطاء أكسجين مسبق، تثبيت الأنبوب، وإيقاف التقليب إذا انخفض التشبع أكثر",
-        "ممرض واحد يقلب بسرعة",
-        "التقليب دون تثبيت الأنبوب",
-        "فصل الدائرة لتسهيل الأمر"
+        "تحاول ممرضة واحدة تدوير المريض بسرعة دون مساعدة",
+        "قم بتدوير المريض دون تثبيت أنبوب التنبيب الرغامي أولا",
+        "افصل دائرة جهاز التنفس لتسهيل التدوير"
       ]
     },
     {
       en: [
         "reposition to relieve the kink and check that bubbling and drainage resume",
-        "leave it as the drain will compensate",
-        "clamp the tube permanently",
-        "raise the drain above the chest"
+        "Maintain the kinked position assuming the drainage system will overcome the obstruction",
+        "Apply a permanent clamp to the chest tube intending to eliminate the persistent air leak",
+        "Elevate the collection canister higher than the patient's chest to force fluid return"
       ],
       ar: [
         "تغيير الوضعية لتخفيف الالتواء والتأكد من استئناف الفقاعات والتصريف",
-        "ترك الأنبوب لأن المصرف سيعوض",
-        "إغلاق الأنبوب بشكل دائم",
-        "رفع المصرف فوق مستوى الصدر"
+        "الإبقاء على الوضعية الملتوية افتراضاً أن نظام التصريف سيتغلب على الانسداد",
+        "تطبيق مشبك دائم على أنبوب الصدر بهدف إيقاف تسرب الهواء المستمر",
+        "رفع قارورة التجميع أعلى من مستوى صدر المريض لإجبار عودة السائل"
       ]
     },
     {
       en: [
         "assess the shoulder, premedicate before turning and modify the position to avoid the painful side",
-        "continue the same turn to maintain the schedule",
-        "stop all turning",
-        "give a stronger sedative instead of analgesia"
+        "Continue the same turning schedule despite the severe shoulder pain",
+        "Stop all turning completely to avoid causing the patient pain",
+        "Administer a stronger sedative instead of giving analgesic medication"
       ],
       ar: [
         "تقييم الكتف، إعطاء مسكن قبل التقليب وتعديل الوضعية لتجنب الجانب المؤلم",
-        "الاستمرار في نفس التقليب للحفاظ على الجدول",
-        "إيقاف كل عمليات التقليب",
-        "إعطاء مهدئ أقوى بدلاً من المسكن"
+        "استمر في نفس جدول التدوير رغم ألم الكتف الشديد",
+        "أوقف كل التدوير تماما لتجنب إحداث ألم للمريض",
+        "أعطِ مهدئا أقوى بدلا من إعطاء دواء مسكن للألم"
       ]
     }
   ],
@@ -689,15 +689,15 @@ export default {
     {
       en: [
         "manual lifting done out of habit",
-        "using hoists",
-        "slide sheets",
-        "transfer boards"
+        "using hoists to lift patients",
+        "slide sheets to reposition patients",
+        "transfer boards to move patients"
       ],
       ar: [
         "الرفع اليدوي الناتج عن الاعتياد",
-        "استخدام الرافعة",
-        "ملايات الانزلاق",
-        "ألواح النقل"
+        "استخدام الرافعات لرفع المرضى",
+        "استخدام أوراق الانزلاق لإعادة وضع المرضى",
+        "استخدام ألواح النقل لتحريك المرضى"
       ]
     },
     {
@@ -717,43 +717,43 @@ export default {
     {
       en: [
         "the sling, the battery and the safe working load",
-        "the patient’s hair",
-        "the ward rota",
-        "the visiting hours"
+        "checking the patient’s hair for obstructions",
+        "reviewing the ward rota for staffing coverage",
+        "confirming visiting hours for patient safety"
       ],
       ar: [
         "حزام الرفع، البطارية، وحمل العمل الآمن",
-        "شعر المريض",
-        "جدول مناوبات القسم",
-        "ساعات الزيارة"
+        "فحص شعر المريض للتأكد من عدم وجود عوائق",
+        "مراجعة جدول العمل في القاعة للتأكد من التغطية الكافية",
+        "تأكيد ساعات الزيارة لضمان سلامة المريض"
       ]
     },
     {
       en: [
         "give a secure hold near the patient’s centre of gravity",
-        "lift the patient off the floor",
-        "restrain an agitated patient",
-        "replace a walking frame"
+        "lifting the patient completely off the floor using only the gait belt device",
+        "restraining an agitated patient by fastening the gait belt tightly around the waist",
+        "replacing a prescribed walking frame with the gait belt for all ambulation needs"
       ],
       ar: [
         "توفير تثبيت آمن بالقرب من مركز ثقل المريض",
-        "رفع المريض عن الأرض",
-        "تقييد مريض مضطرب",
-        "استبدال إطار المشي"
+        "رفع المريض بالكامل عن الأرض باستخدام حزام المشي فقط",
+        "تقييد المريض المضطرب بإحكام حزام المشي حول الخصر",
+        "استبدال مشاية موصوفة بحزام المشي لجميع احتياجات المشي"
       ]
     },
     {
       en: [
         "lower them in a controlled way and protect the head",
-        "hold them upright with the back",
-        "grab the arms and pull upward",
-        "step away and let them fall"
+        "attempting to hold the patient fully upright by gripping the back support tightly",
+        "grasping both arms and pulling the patient upward against gravity forcefully",
+        "releasing the patient and stepping back to allow an uncontrolled fall to the floor"
       ],
       ar: [
         "أن ينزل المريض بطريقة متحكم بها وحماية الرأس",
-        "إبقاؤه في وضع مستقيم باستخدام الظهر",
-        "إمساك الذراعين والسحب للأعلى",
-        "الابتعاد وتركه يسقط"
+        "محاولة إبقاء المريض منتصباً تماماً بالإمساك بدعم الظهر بإحكام",
+        "الإمساك بالذراعين وسحب المريض لأعلى ضد الجاذبية بقوة",
+        "ترك المريض والتراجع للخلف للسماح بسقوط غير متحكم فيه للأرض"
       ]
     },
     {
@@ -773,29 +773,29 @@ export default {
     {
       en: [
         "keep the patient calm and still, lower safely and get help before moving again",
-        "pull the patient out of the sling manually",
-        "leave the patient suspended and fetch a colleague",
-        "try to restart the hoist repeatedly"
+        "pulling the patient out of the sling manually",
+        "leaving the patient suspended and fetching a colleague",
+        "trying to restart the hoist repeatedly until it works"
       ],
       ar: [
         "الحفاظ على هدوء المريض وثباته، والنزول بأمان وطلب المساعدة قبل التحرك مجدداً",
-        "سحب المريض من الحزام يدوياً",
-        "ترك المريض معلقاً وإحضار زميل",
-        "محاولة إعادة تشغيل الرافعة بشكل متكرر"
+        "سحب المريض من الحزام يدويًا",
+        "ترك المريض معلقًا وجلب زميل",
+        "محاولة إعادة تشغيل الرافعة مرارًا حتى تعمل"
       ]
     },
     {
       en: [
         "It exposes equipment or training failures before someone is hurt",
-        "It assigns blame to a colleague",
-        "It is only needed if injury occurred",
-        "It replaces incident reporting"
+        "it identifies which colleague caused the near miss for disciplinary action",
+        "it is only required when an actual patient injury has already occurred",
+        "it substitutes the formal incident report with a much simpler process"
       ],
       ar: [
         "يكشف عن عخلات المعدات أو التدريب قبل أن يصاب أحد",
-        "يلقي اللوم على زميل",
-        "مطلوب فقط في حال حدوث إصابة",
-        "يستبدل الإبلاغ عن الحوادث"
+        "تحدد الزميل المسؤول عن الحادث الوشيك لاتخاذ إجراء تأديبي",
+        "مطلوبة فقط عند حدوث إصابة فعلية للمريض بالفعل",
+        "تستبدل تقرير الحادث الرسمي بعملية أبسط بكثير"
       ]
     },
     {
@@ -815,43 +815,43 @@ export default {
     {
       en: [
         "stop and arrange equipment rated for the weight before moving the patient",
-        "use the hoist carefully with extra staff",
-        "lift manually with four people",
-        "use two slide sheets instead"
+        "utilize the hoist carefully with additional staff to assist with the transfer",
+        "perform a manual lift using four staff members to support the weight",
+        "employ two slide sheets to facilitate the movement from bed to chair"
       ],
       ar: [
         "التوقف وترتيب معدات مصنفة للوزن قبل تحريك المريض",
-        "استخدام الرافعة بحذر مع طاقم إضافي",
-        "الرفع يدوياً بأربعة أشخاص",
-        "استخدام ملايتي انزلاق بدلاً من ذلك"
+        "استخدام الرافعة بحذر مع موظفين إضافيين للمساعدة في نقل المريض",
+        "إجراء رفع يدوي باستخدام أربعة موظفين لدعم وزن المريض أثناء النقل",
+        "استخدام صفحي انزلاقيتين لتسهيل حركة المريض من السرير إلى الكرسي"
       ]
     },
     {
       en: [
         "a hoist with a sling and two staff, with the patient told what will happen",
-        "a gait belt and one nurse",
-        "a walking frame and verbal prompting only",
-        "a slide board with the patient pulling"
+        "a gait belt held by one nurse to guide the patient's movement",
+        "a walking frame and verbal prompting only to encourage participation",
+        "a slide board with the patient pulling to assist with the transfer"
       ],
       ar: [
         "رافعة مع حزام رفع واثنين من الموظفين، مع إخبار المريض بما سيحدث",
-        "حزام مشي وممرض واحد",
-        "إطار مشي وتوجيه لفظي فقط",
-        "لوح انزلاق مع سحب المريض"
+        "حزام مشي يمسكه ممرض واحد لتوجيه حركة المريض أثناء عملية النقل",
+        "إطار مشي مع التوجيه اللفظي فقط لتشجيع مشاركة المريض في الحركة",
+        "لوحة انزلاق مع ابتعاد المريض عن السحب للمساعدة في عملية النقل"
       ]
     },
     {
       en: [
         "A handling assessment at admission and equipment available for every level of ability",
-        "Relying on the strongest staff for lifts",
-        "Teaching one lifting technique to everyone",
-        "Using manual lifting when equipment is busy"
+        "Relying on the strongest staff members to perform all patient lifts",
+        "Teaching a single standard lifting technique to every staff member",
+        "Using manual lifting methods when mechanical equipment is busy"
       ],
       ar: [
         "تقييم التعامل عند القبول وتوفر المعدات لكل مستوى قدرة",
-        "الاعتماد على أقوى الموظفين للرفع",
-        "تعليم تقنية رفع واحدة للجميع",
-        "استخدام الرفع اليدوي عندما تكون المعدات مشغولة"
+        "الاعتماد على أقوى أعضاء فريق العمل لتنفيذ جميع عمليات رفع المرضى",
+        "تعليم تقنية رفع قياسية واحدة لجميع أعضاء فريق العمل في الوحدة",
+        "استخدام طرق الرفع اليدوي عندما تكون المعدات الميكانيكية مشغولة"
       ]
     }
   ],
@@ -859,43 +859,43 @@ export default {
     {
       en: [
         "dizziness, blood pressure, pain and footwear",
-        "the patient’s weight only",
-        "the visiting schedule",
-        "the ward cleaning rota"
+        "the patient's current weight and body mass index",
+        "the schedule for visiting hours and family access",
+        "the cleaning rota for the patient's specific room"
       ],
       ar: [
         "الدوخة، ضغط الدم، الألم، والأحذية",
-        "وزن المريض فقط",
-        "جدول الزيارات",
-        "جدول تنظيف القسم"
+        "وزن المريض الحالي ومؤشر كتلة الجسم الخاص به",
+        "جدول مواعيد الزيارة وساعات دخول أفراد العائلة",
+        "جدول تنظيف الغرفة الخاصة بالمريض المعني"
       ]
     },
     {
       en: [
         "On the weaker side, slightly behind, with a hand on the gait belt",
-        "In front, pulling the patient forward",
-        "Far enough away to see the whole corridor",
-        "On the strong side holding the arm"
+        "stand directly in front of the patient and gently pull them forward by the arms",
+        "position yourself far enough back to observe the entire corridor clearly",
+        "stand on the patient's stronger side while gripping their arm tightly for support"
       ],
       ar: [
         "على الجانب الأضعف، متأخراً قليلاً، مع وضع يد على حزام المشي",
-        "في الأمام، مع سحب المريض للأمام",
-        "بعيداً بما يكفي لرؤية الممر بأكمله",
-        "على الجانب القوي مع إمساك الذراع"
+        "الوقوف مباشرة أمام المريض وسحبه برفق للأمام من ذراعيه",
+        "تموضع نفسك بعيدًا بما يكفي لمراقبة الممر بالكامل بوضوح",
+        "الوقوف على الجانب الأقوى للمريض مع الإمساك بذراعه بإحكام للدعم"
       ]
     },
     {
       en: [
         "a few steps to a chair",
-        "the length of the corridor",
-        "to the bathroom and back",
-        "until the patient feels tired"
+        "walk the full length of the unit corridor on the first attempt",
+        "walk to the bathroom and return to bed without stopping",
+        "continue walking until the patient says they feel too tired to proceed"
       ],
       ar: [
         "خطوات قليلة إلى الكرسي",
-        "طول الممر",
-        "إلى الحمام والعودة",
-        "حتى يشعر المريض بالتعب"
+        "المشي بطول ممر الوحدة بالكامل في المحاولة الأولى",
+        "المشي إلى الحمام والعودة للسرير دون توقف",
+        "مواصلة المشي حتى يقول المريض إنه يشعر بالتعب الشديد للمتابعة"
       ]
     },
     {
@@ -915,113 +915,113 @@ export default {
     {
       en: [
         "sit the patient down, reassess and stop the walk",
-        "encourage a few more steps",
-        "leave the patient standing to rest",
-        "record the distance achieved"
+        "encourage the patient to continue walking a few more steps despite symptoms",
+        "have the patient remain standing in place to rest for a short period",
+        "document the exact distance walked in the patient's clinical record immediately"
       ],
       ar: [
         "إجلاس المريض، إعادة التقييم، وإيقاف المشي",
-        "تشجيع بضع خطوات إضافية",
-        "ترك المريض واقفاً للراحة",
-        "تسجيل المسافة المقطوعة"
+        "تشجيع المريض على مواصلة المشي بضع خطوات إضافية رغم الأعراض",
+        "جعل المريض يبقى واقفًا في مكانه للراحة لفترة قصيرة",
+        "توثيق المسافة المقطوعة بدقة في السجل السريري للمريض فورًا"
       ]
     },
     {
       en: [
         "A patient on a diuretic with a previous faint",
-        "A patient with a healed ankle sprain",
-        "A patient awaiting a blood test",
-        "A patient with a rash"
+        "A patient with a fully healed ankle sprain",
+        "A patient awaiting a routine blood test result",
+        "A patient with a mild, non-itchy skin rash"
       ],
       ar: [
         "مريض يتناول مدر للبول مع إغماء سابق",
-        "مريض يعاني من التواء كاحل ملتئم",
-        "مريض ينتظر اختبار دم",
-        "مريض يعاني من طفح جلدي"
+        "مريض لديه كدمة في الكاحل التمت",
+        "مريض ينتظر نتيجة تحليل دم روتيني",
+        "مريض يعاني من طفح جلدي خفيف وغير حاك"
       ]
     },
     {
       en: [
         "confirm the weight-bearing instruction and check the cast and footwear",
-        "allow full weight bearing",
-        "refuse all walking for six weeks",
-        "remove the cast to inspect the skin"
+        "allow full weight bearing on the casted leg immediately",
+        "refuse all walking activity for the next six weeks",
+        "remove the cast to inspect the skin underneath it"
       ],
       ar: [
         "تأكيد تعليمات تحمل الوزن وفحص الجبيرة والأحذية",
-        "السماح بتحمل الوزن الكامل",
-        "رفض كل مشي لمدة ستة أسابيع",
-        "إزالة الجبيرة لفحص الجلد"
+        "السماح بالتحمل الكامل للوزن على الساق فوراً",
+        "رفض جميع أنشطة المشي لمدة ستة أسابيع",
+        "إزالة الجبس لفحص الجلد الموجود تحته"
       ]
     },
     {
       en: [
         "It lets the next clinician progress the plan safely",
-        "It fills the notes",
-        "It is needed only after a fall",
-        "It replaces physiotherapy assessment"
+        "It satisfies the requirement for complete chart entries",
+        "It is required only following an incident of falling",
+        "It serves as a substitute for the physiotherapy evaluation"
       ],
       ar: [
         "يسمح للملصق التالي بتقدم الخطة بأمان",
-        "يمتلئ الملاحظات",
-        "مطلوب فقط بعد السقوط",
-        "يستبدل تقييم العلاج الطبيعي"
+        "تلبية المتطلبات الخاصة بإكمال سجلات الملاحظات",
+        "لا تكون مطلوبة إلا بعد وقوع حادث سقوط",
+        "تعمل كبديل لتقييم العلاج الطبيعي الشامل"
       ]
     },
     {
       en: [
         "A clear, dry, well-lit path with a chair at the end",
-        "Curtains drawn around the bed",
-        "A quiet ward",
-        "The bed at its highest height"
+        "Curtains are fully drawn around the patient's bed area",
+        "The ward is kept completely silent to reduce noise",
+        "The hospital bed is adjusted to its highest position"
       ],
       ar: [
         "مسار واضح، جاف، جيد الإضاءة مع كرسي في النهاية",
-        "الستائر مسدولة حول السرير",
-        "قسم هادئ",
-        "السرير في أعلى ارتفاع له"
+        "إغلاق الستائر بالكامل حول منطقة سرير المريض",
+        "إبقاء الجناح هادئاً تماماً لتقليل الضوضاء المحيطة",
+        "تعديل سرير المستشفى ليصل إلى أعلى مستوى ممكن"
       ]
     },
     {
       en: [
         "treat it as a new clinical finding, reassess and escalate",
-        "assume it is low motivation",
-        "wait until tomorrow",
-        "document it as a refusal"
+        "assume the patient lacks motivation and skip a full mobility reassessment",
+        "wait until the next shift before reassessing the patient's ability to stand",
+        "document the inability to stand as a patient refusal without clinical review"
       ],
       ar: [
         "التعامل معه كنتيجة سريرية جديدة، إعادة التقييم والتصعيد",
-        "افتراض أنه نقص في الدافع",
-        "الانتظار حتى الغد",
-        "توثيقه كرفض"
+        "افترض أن المريض يفتقر للدافع وتجاوز إعادة التقييم الكاملة للحركة",
+        "انتظر حتى نوبة العمل التالية قبل إعادة تقييم قدرة المريض على الوقوف",
+        "سجل عدم القدرة على الوقوف كرفض من المريض دون مراجعة سريرية"
       ]
     },
     {
       en: [
         "stop, shift weight and use a visual cue such as a line to step over",
-        "push from behind",
-        "pull the patient through quickly",
-        "ask the patient to walk faster"
+        "firmly push the patient from behind to force movement through the doorway",
+        "grip the patient's arms and pull them quickly through the doorway opening",
+        "instruct the patient to hurry and walk faster now to clear the doorway"
       ],
       ar: [
         "التوقف، تغيير الوزن واستخدام إشارة بصري مثل خط لتجاوزه",
-        "الدفع من الخلف",
-        "سحب المريض بسرعة",
-        "طلب من المريض المشي بشكل أسرع"
+        "ادفع المريض بقوة من الخلف لإجباره على الحركة عبر المدخل",
+        "أمسك بذراعي المريض واسحبهما بسرعة عبر فتحة المدخل",
+        "أمر المريض بالإسراع والمشي أسرع الآن لتجاوز المدخل"
       ]
     },
     {
       en: [
         "check the documented weight-bearing and mobility plan before any attempt",
-        "decide by seniority",
-        "let the patient choose",
-        "try a short walk and see"
+        "defer to the senior nurse's judgment regarding mobility without checking the plan",
+        "allow the patient to decide if they feel ready to walk instead of verifying orders",
+        "assist the patient with a short trial walk to assess before confirming the order"
       ],
       ar: [
         "فحص تحمل الوزن الموثق وخطة الحركة قبل أي محاولة",
-        "القرر حسب الأقدمية",
-        "السماح للمريض بالاختيار",
-        "تجربة مشي قصير ورؤية النتيجة"
+        "أرجئ لحكم الممرضة الأقدم بخصوص الحركة دون مراجعة الخطة",
+        "اسمح للمريض بتقرير ما إذا كان يشعر بالاستعداد للمشي بدلاً من التحقق من الأوامر",
+        "ساعد المريض في مشي تجريبي قصير للتقييم قبل تأكيد الأمر"
       ]
     }
   ],
@@ -1029,29 +1029,29 @@ export default {
     {
       en: [
         "One who can bear weight, sit upright and follow instructions",
-        "One who cannot bear weight",
-        "One who is unconscious",
-        "One with an unstable spinal injury"
+        "One who is unable to bear weight on the lower extremities during transfer",
+        "One who is unconscious and cannot follow verbal commands during the move",
+        "One with an unstable spinal injury requiring strict log-rolling precautions"
       ],
       ar: [
         "من تستطيع تحمل الوزن، الجلوس باستقامة، واتباع التعليمات",
-        "من لا يستطيع تحمل الوزن",
-        "من هو فاقد الوعي",
-        "من لديه إصابة غير مستقرة في العمود الفقري"
+        "شخص غير قادر على تحمل الوزن على الأطراف السفلية أثناء النقل",
+        "شخص فاقد للوعي ولا يستطيع اتباع الأوامر الشفهية أثناء النقل",
+        "شخص يعاني من إصابة عمود فقري غير مستقرة تتطلب احتياطات التدحرج الصارمة"
       ]
     },
     {
       en: [
         "at the head end of the bed on the stronger side, brakes on",
-        "at the foot of the bed on the weaker side",
-        "facing away from the bed",
-        "on a sloping floor"
+        "at the foot of the bed on the weaker side with brakes on",
+        "facing away from the bed to allow easy backward movement",
+        "on a sloping floor to facilitate the patient's forward slide"
       ],
       ar: [
         "عند رأس السرير على الجانب الأقوى، مع تفعيل المكابح",
-        "عند نهاية السرير على الجانب الأضعف",
-        "مواجهاً للسرير ومعاكساً له",
-        "على أرضية منحدرة"
+        "في قدم السرير على الجانب الأضعف مع تفعيل الفرامل",
+        "بوجه بعيد عن السرير للسماح بالحركة الخلفية",
+        "على أرضية مائلة لتسهيل انزلاق المريض للأمام"
       ]
     },
     {
@@ -1071,71 +1071,71 @@ export default {
     {
       en: [
         "guide and control the patient without pulling the arms or neck",
-        "lift the patient off the floor",
-        "tie the patient to the chair",
-        "replace the chair brakes"
+        "lift the patient off the floor using a mechanical lifting device instead",
+        "tie the patient securely to the chair to prevent falling during the move",
+        "replace the chair brakes to ensure the wheelchair remains stationary now"
       ],
       ar: [
         "توجيه والتحكم بالمريض دون شد الذراعين أو الرقبة",
-        "رفع المريض عن الأرض",
-        "ربط المريض بالكرسي",
-        "استبدال مكابح الكرسي"
+        "ارفع المريض عن الأرض باستخدام جهاز رفع ميكانيكي بدلاً من ذلك",
+        "اربط المريض بإحكام بالكرسي لمنع السقوط أثناء النقل",
+        "استبدل فرامل الكرسي لضمان ثبات كرسي المتحرك الآن"
       ]
     },
     {
       en: [
         "block the knee with your own and lower the patient back to the bed or chair",
-        "pull the patient upright by the arms",
-        "let go and step back",
-        "continue the pivot quickly"
+        "pull the patient upright by the arms to stop the fall",
+        "release your grip and step back to avoid injury to yourself",
+        "force the pivot to finish quickly before the patient collapses"
       ],
       ar: [
         "حجب الركبة بركبتك وإنزال المريض مرة أخرى إلى السرير أو الكرسي",
-        "سحب المريض للأعلى من الذراعين",
-        "ترك المريض والتراجع للخلف",
-        "متابعة الدوران بسرعة"
+        "اسحب المريض إلى وضع الانتصاب من ذراعيه لإيقاف السقوط",
+        "أفلت قبضتك وتراجع خطوة للخلف لتجنب الإيذاء الذاتي",
+        "اكمل الدوران بسرعة قسرية قبل أن ينهار المريض على الأرض"
       ]
     },
     {
       en: [
         "check blood pressure and pulse and return them to bed if needed",
-        "ask them to stand again to test it",
-        "leave them sitting and document",
-        "give them water and continue"
+        "ask the patient to stand up again immediately to confirm if dizziness persists",
+        "leave the patient sitting upright at the bedside and document the dizziness episode",
+        "offer the patient a glass of water and continue with the planned care activity"
       ],
       ar: [
         "فحص ضغط الدم والنبض وإعادته إلى السرير إذا لزم الأمر",
-        "الطلب منه الوقوف مرة أخرى لاختبار ذلك",
-        "تركه جالساً والتوثيق",
-        "إعطاؤه ماء والمتابعة"
+        "اطلب من المريض الوقوف مرة أخرى فوراً للتأكد من استمرار الدوخة",
+        "اترك المريض جالساً في وضع مستقيم بجانب السرير ووثق نوبة الدوخة",
+        "قدم للمريض كوباً من الماء واستمر في نشاط الرعاية المخطط له"
       ]
     },
     {
       en: [
         "Sitting has its own risks, such as pressure and hypotension",
-        "Chairs are uncomfortable",
-        "The chair is needed by others",
-        "Documentation requires it"
+        "Chairs are generally uncomfortable for patients to remain seated in for long periods",
+        "The wheelchair is needed by other patients waiting for their scheduled transfers",
+        "Documentation policy requires a specific time limit be set for all sitting periods"
       ],
       ar: [
         "للجلوس مخاطر خاصة به، مثل الضغط وانخفاض ضغط الدم",
-        "الكراسي غير مريحة",
-        "الكرسي مطلوب من قِبل الآخرين",
-        "التوثيق يتطلب ذلك"
+        "الكراسي عادة ما تكون غير مريحة للمريض للبقاء جالساً لفترات طويلة",
+        "الكرسي المتحرك مطلوب من مرضى آخرين ينتظرون نقلهم المجدول",
+        "سياسة التوثيق تتطلب تحديد حد زمني محدد لجميع فترات الجلوس"
       ]
     },
     {
       en: [
         "Non-slip, enclosed, well-fitting shoes",
-        "Loose slippers",
-        "Bare feet",
-        "Socks only"
+        "Wearing loose, backless slippers without secure heel straps",
+        "Standing and walking barefoot on a smooth clinical floor",
+        "Using only cotton socks with no shoes on a polished surface"
       ],
       ar: [
         "أحذية مانعة للانزلاق، مغلقة، ومناسبة المقاس",
-        "نعال فضفاضة",
-        "أقدام حافية",
-        "جوارب فقط"
+        "ارتداء نعال فضفاضة مفتوحة من الخلف دون أحزمة تثبيت للكعب",
+        "الوقوف والمشي حافي القدمين على أرضية سريرية ملساء",
+        "استخدام جوارب قطنية فقط دون حذاء على سطح مصقول"
       ]
     },
     {
@@ -1155,43 +1155,43 @@ export default {
     {
       en: [
         "a hoist with a suitable sling and two staff, with stump care checked first",
-        "a gait belt and one nurse",
-        "a slide board with the patient pulling",
-        "a standing transfer with a frame"
+        "Attempting a gait belt transfer with only one nurse assisting the patient",
+        "Using a slide board while expecting the patient to pull themselves across",
+        "Performing a standing pivot transfer with a walking frame for support"
       ],
       ar: [
         "رافع مع حمالة مناسبة وموظفين اثنين، مع التحقق من العناية بالجذع أولاً",
-        "حزام مشي وممرض واحد",
-        "لوح انزلاق مع سحب المريض",
-        "نقل وقوف باستخدام إطار"
+        "محاولة النقل بحزام المشي مع ممرضة واحدة فقط تساعد المريض",
+        "استخدام لوح انزلاق مع توقع أن يسحب المريض نفسه عبره",
+        "إجراء نقل محوري واقف باستخدام إطار مشي للدعم"
       ]
     },
     {
       en: [
         "lower the patient back to a safe surface and restart with a corrected grip and method",
-        "carry the patient to the chair",
-        "twist away to release the grip",
-        "continue and correct it later"
+        "Lifting and carrying the patient directly to the chair despite the grip",
+        "Twisting the torso sharply away to break the hold on the neck",
+        "Proceeding with the transfer and correcting the grip afterward"
       ],
       ar: [
         "إنزال المريض مرة أخرى إلى سطح آمن وإعادة البدء لقبضة وطريقة مصححتين",
-        "حمل المريض إلى الكرسي",
-        "الالتفاف بعيداً لفك القبضة",
-        "المتابعة وتصحيح ذلك لاحقاً"
+        "رفع المريض وحمله مباشرة إلى الكرسي رغم الإمساك بالرقبة",
+        "الالتفاف بالجذع بشدة بعيدًا لكسر الإمساك بالرقبة",
+        "المتابعة في النقل وتصحيح الإمساك لاحقًا"
       ]
     },
     {
       en: [
         "Method used, assistance given, tolerance and any dizziness or pain",
-        "Chair transfer completed",
-        "Patient moved",
-        "Transfer done by two nurses"
+        "Documenting only that the chair transfer was completed without details",
+        "Recording simply that the patient was moved to the new location",
+        "Noting only that two nurses performed the transfer together"
       ],
       ar: [
         "الطريقة المستخدمة، المساعدة المقدمة، التحمل، وأي دوار أو ألم",
-        "تم نقل الكرسي بنجاح",
-        "تم تحريك المريض",
-        "تم النقل بواسطة ممرضين اثنين"
+        "توثيق أن النقل إلى الكرسي قد تم فقط دون تفاصيل",
+        "تسجيل أن المريض نُقل إلى الموقع الجديد فحسب",
+        "تدوين أن ممرضتين فقط قامتا بالنقل معًا"
       ]
     }
   ],
@@ -1199,169 +1199,169 @@ export default {
     {
       en: [
         "maintain existing joint range and muscle length",
-        "build strength rapidly",
-        "restore lost function completely",
-        "replace physiotherapy"
+        "increase muscle power and bulk quickly through resistance",
+        "return all lost mobility and function to normal levels",
+        "substitute for a formal physiotherapy treatment plan"
       ],
       ar: [
         "الحفاظ على مدى الحركة الحالي للمفصل وطول العضلات",
-        "بناء القوة بسرعة",
-        "استعادة الوظيفة المفقودة بالكامل",
-        "استبدال العلاج الطبيعي"
+        "زيادة القوة والكتلة العضلية بسرعة عبر المقاومة",
+        "إعادة كل الحركة والوظيفة المفقودة إلى المستويات الطبيعية",
+        "البديل عن خطة العلاج الطبيعي الرسمية"
       ]
     },
     {
       en: [
         "the nurse moves the joint while the patient relaxes",
-        "the patient moves the joint alone",
-        "the patient resists the movement",
-        "the joint is moved against pain"
+        "the patient performs the joint movement independently without any assistance",
+        "the patient actively opposes the applied movement force during the exercise",
+        "the joint is forced through the painful range limit despite patient discomfort"
       ],
       ar: [
         "يقوم الممرض بتحريك المفصل بينما يسترخي المريض",
-        "يقوم المريض بتحريك المفصل بمفرده",
-        "يقاوم المريض الحركة",
-        "يتم تحريك المفصل بالرغم من الألم"
+        "المريض يؤدي حركة المفصل بشكل مستقل دون أي مساعدة",
+        "المريض يعارض بنشاط قوة الحركة المطبقة أثناء التمرين",
+        "يُجبر المفصل على تجاوز الحد المؤلم رغم انزعاج المريض"
       ]
     },
     {
       en: [
         "the point of resistance, without forcing pain",
-        "the full textbook range regardless of pain",
-        "as far as the joint will go with pressure",
-        "until the patient complains strongly"
+        "move to the full textbook range despite patient pain",
+        "push the joint as far as it will go with firm pressure",
+        "continue moving until the patient voices strong complaint"
       ],
       ar: [
         "نقطة المقاومة، دون إجبار على الألم",
-        "المدى الكامل المذكور في الكتاب بغض النظر عن الألم",
-        "بقدر ما يتحرك المفصل مع الضغط",
-        "حتى يشكو المريض بقوة"
+        "التحرك للنطاق الكامل للكتاب رغم ألم المريض",
+        "دفع المفصل لأبعد مدى ممكن بضغط ثابت",
+        "الاستمرار في التحرك حتى يشتكي المريض بشدة"
       ]
     },
     {
       en: [
         "Above and below the joint being moved",
-        "Only at the hand or foot",
-        "At the joint itself",
-        "No support is needed"
+        "support the limb only at the distal hand or foot",
+        "place the support directly under the moving joint",
+        "perform the movement without any limb support"
       ],
       ar: [
         "فوق وتحت المفصل المُحرَّك",
-        "عند اليد أو القدم فقط",
-        "عند المفصل نفسه",
-        "لا حاجة للدعم"
+        "دعم الطرف فقط عند اليد أو القدم البعيدة",
+        "وضع الدعم مباشرة تحت المفصل المتحرك",
+        "أداء الحركة دون أي دعم للطرف"
       ]
     },
     {
       en: [
         "follow the prescribed movement limits and avoid excessive hip flexion",
-        "use the full range for all joints",
-        "avoid moving the hip at all for six weeks",
-        "rotate the hip to test stability"
+        "move every joint through its complete available range of motion without restriction",
+        "keep the hip completely immobile for the full prescribed recovery period",
+        "rotate the hip joint internally to assess its stability after the replacement"
       ],
       ar: [
         "اتباع حدود الحركة الموصوفة وتجنب ثني الورك المفرط",
-        "استخدام المدى الكامل لجميع المفاصل",
-        "تجنب تحريك الورك تماماً لمدة ستة أسابيع",
-        "تدوير الورك لاختبار الثبات"
+        "تحريك كل مفصل عبر نطاق حركته الكامل المتاح دون قيود",
+        "إبقاء الورك ثابتاً تماماً طوال فترة التعافي المحددة",
+        "تدوير مفصل الورك داخلياً لتقييم استقراره بعد الاستبدال"
       ]
     },
     {
       en: [
         "stop, assess the joint and report if the pain is new",
-        "continue slowly to overcome it",
-        "increase the range next time",
-        "ignore it as expected"
+        "proceed slowly through the range to overcome the pain",
+        "attempt a greater range of motion at the next session",
+        "treat the pain as an expected normal finding"
       ],
       ar: [
         "التوقف، تقييم المفصل والإبلاغ إذا كان الألم جديداً",
-        "المتابعة ببطء للتغلب عليه",
-        "زيادة المدى في المرة القادمة",
-        "تجاهله باعتباره متوقعاً"
+        "المتابعة ببطء خلال المدى للتغلب على الألم",
+        "محاولة مدى حركة أكبر في الجلسة القادمة",
+        "اعتبار الألم نتيجة طبيعية متوقعة"
       ]
     },
     {
       en: [
         "The ankle",
-        "The knee",
-        "The elbow",
-        "The wrist"
+        "The knee joint",
+        "The elbow joint",
+        "The wrist joint"
       ],
       ar: [
         "الكاحل",
-        "الركبة",
-        "المرفق",
-        "الرسغ"
+        "مفصل الركبة",
+        "مفصل المرفق",
+        "مفصل الرسغ"
       ]
     },
     {
       en: [
         "A good position maintains the range gained",
-        "It replaces the exercises",
-        "It warms the patient",
-        "It reduces documentation"
+        "It substitutes for the prescribed exercise program entirely",
+        "It increases the patient's body temperature before activity",
+        "It decreases the amount of charting required each shift"
       ],
       ar: [
         "الوضعية الجيدة تحافظ على المدى المكتسب",
-        "إنها تحل محل التمارين",
-        "تدفئة المريض",
-        "تقلل من التوثيق"
+        "يحل محل برنامج التمارين الموصوف بالكامل",
+        "يرفع درجة حرارة جسم المريض قبل النشاط",
+        "يقلل كمية التوثيق المطلوبة كل مناوبة"
       ]
     },
     {
       en: [
         "avoid vigorous movement or massage of that leg and escalate",
-        "perform full passive range on that leg",
-        "massage the calf to improve flow",
-        "apply heat and exercise it"
+        "perform full passive range of motion on the affected lower extremity",
+        "massage the calf muscles vigorously to promote venous return upward",
+        "apply warm compresses to the leg and begin active exercise program"
       ],
       ar: [
         "تجنب الحركة القوية أو تدليك تلك الساق والتصعيد",
-        "إجراء مدى حركة كامل على تلك الساق",
-        "تدليك الساق لتحسين التدفق",
-        "تطبيق الحرارة وتمرينها"
+        "إجراء مدى حركة سلبي كامل للطرف السفلي المصاب",
+        "تدليك عضلات الساق بقوة لتعزيز العودة الوريدية للأعلى",
+        "وضع كمادات دافئة على الساق وبدء برنامج تمارين نشطة"
       ]
     },
     {
       en: [
         "elevate the limb, check circulation and report the swelling as a possible tight cast",
-        "force the fingers straight",
-        "apply ice and wait a week",
-        "remove the cast at the bedside"
+        "forcefully extend the fingers to assess tendon function",
+        "apply cold packs and observe for several days before acting",
+        "remove the plaster cast immediately at the bedside"
       ],
       ar: [
         "رفع الطرف، فحص الدورة الدموية والإبلاغ عن التورم كجبيرة ضيقة محتملة",
-        "إجبار الأصابع على الاستقامة",
-        "وضع الثلج والانتظار لمدة أسبوع",
-        "إزالة الجبيرة عند السرير"
+        "فرد الأصابع بقوة لتقييم وظيفة الأوتار",
+        "وضع كمادات باردة والملاحظة لعدة أيام قبل التصرف",
+        "إزالة الجبيرة فوراً بجانب السرير"
       ]
     },
     {
       en: [
         "A sedated patient who has not moved for three days",
-        "A patient walking to the bathroom",
-        "A patient doing active exercises",
-        "A patient awaiting discharge"
+        "A patient ambulating independently to the bathroom without assistance",
+        "A patient performing active range of motion exercises on own initiative",
+        "A patient preparing for discharge home tomorrow with family support"
       ],
       ar: [
         "مريض مهدّأ لم تتحرك أطرافه منذ ثلاثة أيام",
-        "مريض يمشي إلى الحمام",
-        "مريض يؤدي تمارين نشطة",
-        "مريض ينتظر الخروج"
+        "مريض يمشي بشكل مستقل إلى الحمام دون مساعدة",
+        "مريض يؤدي تمارين مدى حركة نشطة بمبادرة ذاتية",
+        "مريض يستعد للخروج للمنزل غداً مع دعم عائلي"
       ]
     },
     {
       en: [
         "use a pain assessment tool suited to the patient and check for a cause before continuing",
-        "assume there is no pain and continue",
-        "stop all movement permanently",
-        "document non-compliance"
+        "assume the patient feels no pain and proceed with movement",
+        "discontinue all shoulder movement indefinitely from now on",
+        "chart the patient as refusing to cooperate with care"
       ],
       ar: [
         "استخدام أداة تقييم ألم مناسبة للمريض والتحقق من السبب قبل المتابعة",
-        "افتراض عدم وجود ألم والمتابعة",
-        "إيقاف جميع الحركات بشكل دائم",
-        "توثيق عدم الامتثال"
+        "افتراض أن المريض لا يشعر بألم والمتابعة بالحركة",
+        "إيقاف كل حركة للكتف إلى أجل غير مسمى من الآن",
+        "توثيق المريض على أنه يرفض التعاون مع الرعاية"
       ]
     }
   ],
@@ -1369,15 +1369,15 @@ export default {
     {
       en: [
         "More delirium and slower healing",
-        "Faster wound healing",
-        "Reduced pain",
-        "Improved immunity"
+        "Wound healing is delayed, not accelerated",
+        "Pain perception increases with sleep loss",
+        "Immune function declines, raising infection risk"
       ],
       ar: [
         "المزيد من الهذيان وبطء الشفاء",
-        "شفاء الجروح بشكل أسرع",
-        "تقليل الألم",
-        "تحسين المناعة"
+        "يتباطأ التئام الجروح ولا يتسارع",
+        "تزداد حدة الألم مع الحرمان من النوم",
+        "تنخفض المناعة مما يرفع خطر العدوى"
       ]
     },
     {
@@ -1397,141 +1397,141 @@ export default {
     {
       en: [
         "Clustering observations, medicines and turns",
-        "Checking on the patient every hour",
-        "Turning on lights for safety",
-        "Giving a sedative to every patient"
+        "Waking the patient hourly for vital signs",
+        "Switching on bright lights for each check",
+        "Administering a sedative to all patients"
       ],
       ar: [
         "تجميع الملاحظات والأدوية والتقليب",
-        "الاطمئنان على المريض كل ساعة",
-        "إضاءة الأنوار للسلامة",
-        "إعطاء مهدئ لكل مريض"
+        "إيقاظ المريض كل ساعة للعلامات الحيوية",
+        "تشغيل أضواء ساطعة عند كل فحص",
+        "إعطاء مهدئ لكل المرضى روتينيا"
       ]
     },
     {
       en: [
         "in time to take effect before the patient tries to sleep",
-        "after the patient has been in pain for an hour",
-        "only if the patient asks at 3 am",
-        "at the same time as the morning dose"
+        "Waiting until the patient has endured pain for sixty minutes before giving it",
+        "Providing analgesia only when the patient requests it at three am tonight",
+        "Giving the bedtime dose together with the morning medication round instead"
       ],
       ar: [
         "في الوقت المناسب ليأخذ مفعوله قبل أن يحاول المريض النوم",
-        "بعد أن يعاني المريض من الألم لمدة ساعة",
-        "فقط إذا طلب المريض ذلك في الساعة 3 صباحاً",
-        "في نفس وقت جرعة الصباح"
+        "الانتظار حتى يتحمل المريض الألم لمدة ستين دقيقة قبل إعطائه",
+        "توفير المسكن فقط عندما يطلبه المريض في الثالثة فجراً الليلة",
+        "إعطاء جرعة وقت النوم مع جولة أدوية الصباح بدلاً من ذلك"
       ]
     },
     {
       en: [
         "assess for pain, breathlessness, a full bladder and anxiety",
-        "give the tablet as requested",
-        "refuse and say nothing more",
-        "give half a dose"
+        "Handing over the sleeping tablet immediately on request",
+        "Declining the request without offering any explanation",
+        "Offering only half of the prescribed tablet strength"
       ],
       ar: [
         "تقييم الألم، وضيق التنفس، وامتلاء المثانة، والقلق",
-        "إعطاء الحبة كما طلبت",
-        "الرفض وعدم قول أي شيء آخر",
-        "إعطاء نصف الجرعة"
+        "تسليم قرص النوم فورا عند الطلب",
+        "رفض الطلب دون تقديم أي توضيح",
+        "عرض نصف قوة القرص الموصوف فقط"
       ]
     },
     {
       en: [
         "orthopnoea, possibly from heart failure",
-        "a normal night",
-        "a sleep habit",
-        "a need for more blankets"
+        "Considering the presentation a typical night pattern",
+        "Attributing the problem to a poor sleep habit",
+        "Assuming extra blankets will resolve the breathing difficulty"
       ],
       ar: [
         "ضيق التنفس الاستلقائي، المحتمل حدوثه بسبب قصور القلب",
-        "ليلة طبيعية",
-        "عادة نوم",
-        "الحاجة إلى المزيد من الأغطية"
+        "اعتبار العرض نمط ليلة اعتيادي",
+        "عزو المشكلة إلى عادة نوم سيئة",
+        "افتراض أن بطانيات إضافية ستحل صعوبة التنفس"
       ]
     },
     {
       en: [
         "An older patient with confusion and a recent fall",
-        "A young adult after minor surgery",
-        "A patient with a stable chronic illness",
-        "A patient who walks independently"
+        "A young adult recovering from minor surgery",
+        "A patient whose chronic illness is well controlled",
+        "A patient who mobilises independently without aids"
       ],
       ar: [
         "مريض مسن يعاني من الارتباك وسقوط حديث",
-        "شاب بالغ بعد جراحة صغرى",
-        "مريض بحالة مزمنة مستقرة",
-        "مريض يمشي بشكل مستقل"
+        "شاب يتعافى من جراحة بسيطة",
+        "مريض مرضه المزمن مسيطر عليه جيدا",
+        "مريض يتنقل باستقلالية دون مساعدات"
       ]
     },
     {
       en: [
         "Encouraging activity and limiting long naps",
-        "Encouraging long afternoon naps",
-        "Serving coffee at 8 pm",
-        "Keeping the patient in bed all day"
+        "Promoting extended rest periods during late afternoon hours",
+        "Offering a cup of caffeinated coffee at eight in the evening",
+        "Maintaining the patient on bed rest for the entire daytime period"
       ],
       ar: [
         "تشجيع النشاط وتقليل القيلولة الطويلة",
-        "تشجيع القيلولة الطويلة بعد الظهر",
-        "تقديم القهوة الساعة 8 مساءً",
-        "إبقاء المريض في السرير طوال اليوم"
+        "تعزيز فترات راحة مطولة خلال ساعات ما بعد الظهر",
+        "تقديم فنجان قهوة محتوي على الكافيين في الثامنة مساء",
+        "إبقاء المريض في الفراش طيلة فترة النهار"
       ]
     },
     {
       en: [
         "a familiar routine, a night light and reassurance",
-        "restraint",
-        "a sedative at 6 pm",
-        "moving them to a side room alone"
+        "Applying physical restraints to limit movement during nighttime hours",
+        "Administering a prescribed sedative medication at six in the evening",
+        "Transferring the patient to a private side room without companionship"
       ],
       ar: [
         "روتين مألوف، ضوء ليلي وطمأنة",
-        "التقييد",
-        "مهدئ الساعة 6 مساءً",
-        "نقلهم إلى غرفة جانبية بمفردهم"
+        "تطبيق قيود جسدية للحد من الحركة أثناء الليل",
+        "إعطاء دواء مهدئ موصوف في السادسة مساء",
+        "نقل المريض إلى غرفة جانبية خاصة دون مرافق"
       ]
     },
     {
       en: [
         "treat the insomnia and confusion as linked and escalate for review",
-        "give a stronger sedative",
-        "assume the confusion is dementia",
-        "wait for it to resolve"
+        "Prescribing a more potent sedative agent to induce deeper sleep quickly",
+        "Concluding the acute confusion represents irreversible dementia progression",
+        "Delaying intervention while expecting spontaneous improvement overnight"
       ],
       ar: [
         "معالجة الأرق والارتباك كحالتين مترابطتين والتصعيد للمراجعة",
-        "إعطاء مهدئ أقوى",
-        "افتراض أن الارتباك هو خرف",
-        "انتظار زواله"
+        "وصف عامل مهدئ أقوى لحث نوم أعمق بسرعة",
+        "الاستنتاج أن الارتباك الحاد يمثل تطور خرف لا رجعة فيه",
+        "تأخير التدخل مع توقع تحسن تلقائي خلال الليل"
       ]
     },
     {
       en: [
         "assist them, check for a cause such as a full bladder and review the drug with the team",
-        "restrain them until morning",
-        "increase the dose",
-        "leave them to settle alone"
+        "Securing the patient with restraints until the morning shift arrives",
+        "Raising the hypnotic medication dose to achieve stronger sedation effect",
+        "Leaving the patient unattended to self-settle without nursing support"
       ],
       ar: [
         "مساعدتهم، التحقق من وجود سبب مثل امتلاء المثانة ومراجعة الدواء مع الفريق",
-        "تقييدهم حتى الصباح",
-        "زيادة الجرعة",
-        "تركهم ليهدأوا بمفردهم"
+        "تثبيت المريض بقيود حتى وصول نوبة الصباح",
+        "زيادة جرعة الدواء المنوم لتحقيق تأثير مهدئ أقوى",
+        "ترك المريض دون مراقبة لتهدئة نفسه دون دعم تمريضي"
       ]
     },
     {
       en: [
         "Adequate analgesia timed before sleep, optimal positioning and clustered night care",
-        "A sedative every night plus four-hourly observations separately",
-        "Lights on for safety and hourly checks",
-        "No analgesia at night to reduce sedation"
+        "Providing a nightly sedative while conducting four-hourly checks separately",
+        "Keeping ward lights illuminated for safety and performing hourly checks",
+        "Withholding analgesic medication at night to minimise sedation risk"
       ],
       ar: [
         "مسكن ملائم يتم توقيته قبل النوم، وضعية مثالية وتجميع العناية الليلية",
-        "مهدئ كل ليلة بالإضافة إلى ملاحظات كل أربع ساعات بشكل منفصل",
-        "تشغيل الأنوار للسلامة والفحوصات كل ساعة",
-        "عدم إعطاء مسكن ليلاً لتقليل التخدير"
+        "تقديم مهدئ ليلي مع إجراء فحوص كل أربع ساعات بشكل منفصل",
+        "إبقاء أضواء القسم مضاءة للأمان وإجراء فحوص كل ساعة",
+        "حجب الدواء المسكن ليلاً لتقليل خطر التهدئة"
       ]
     }
   ],
@@ -1539,43 +1539,43 @@ export default {
     {
       en: [
         "soiled, wet or wrinkled",
-        "changed once a month",
-        "newly bought",
-        "ironed only"
+        "changed on a monthly schedule only",
+        "linen purchased new for the unit",
+        "pressed flat with a hot iron only"
       ],
       ar: [
         "ملوثة، مبللة أو متجعدة",
-        "تُغيَّر مرة في الشهر",
-        "مشترات حديثاً",
-        "مكوية فقط"
+        "يتم تغييره وفق جدول شهري فقط",
+        "بياضات مشتراة حديثاً للوحدة",
+        "مكوى بالمكواة الساخنة فقط"
       ]
     },
     {
       en: [
         "gather all linen and offer the bedpan",
-        "remove all the covers at once",
-        "raise the bed to maximum height",
-        "ask the patient to stand"
+        "strip every cover from the bed at once",
+        "elevate the bed frame to its highest setting",
+        "request the patient to stand beside the bed"
       ],
       ar: [
         "جمع كل الملايات وعرض القصرية",
-        "إزالة جميع الأغطية مرة واحدة",
-        "رفع السرير إلى أقصى ارتفاع",
-        "طلب الوقوف من المريض"
+        "نزع جميع الأغطية من السرير دفعة واحدة",
+        "رفع إطار السرير لأعلى إعداد",
+        "طلب وقوف المريض بجانب السرير"
       ]
     },
     {
       en: [
         "concentrates pressure on the skin",
-        "looks untidy",
-        "is hard to wash",
-        "causes the bed to sag"
+        "creates an untidy appearance for the unit",
+        "makes the fabric difficult to launder later",
+        "allows the mattress surface to sag unevenly"
       ],
       ar: [
         "يركز الضغط على الجلد",
-        "يبدو غير مرتب",
-        "صعب الغسل",
-        "يسبب ترهل السرير"
+        "يخلق مظهراً غير مرتب للوحدة",
+        "يجعل القماش صعب الغسيل لاحقاً",
+        "يسمح لسطح المراتب بالترهل بشكل غير متساوٍ"
       ]
     },
     {
@@ -1609,99 +1609,99 @@ export default {
     {
       en: [
         "that no creases lie under the sacrum, heels or elbows",
-        "the patient’s hair",
-        "the linen cupboard stock",
-        "the visitors’ chairs"
+        "Inspecting the patient's hair for tangles or debris present",
+        "Verifying the linen cupboard inventory is fully adequate",
+        "Ensuring visitor chairs are positioned correctly in room"
       ],
       ar: [
         "عدم وجود ثنايا تحت العجز، الكعبين أو المرفقين",
-        "شعر المريض",
-        "مخزون خزانة الملاءات",
-        "كراسي الزوار"
+        "فحص شعر المريض بحثاً عن تشابكات أو حطام",
+        "التحقق من أن مخزون خزانة البياضات كافٍ تماماً",
+        "التأكد من وضع كراسي الزوار بشكل صحيح في الغرفة"
       ]
     },
     {
       en: [
         "So the clean linen is not immediately soiled",
-        "To measure output only",
-        "Because it is policy for all patients",
-        "To save a trip later in the day"
+        "to obtain an accurate urinary output measurement",
+        "because facility protocol requires it for everyone",
+        "to avoid an extra trip to the room later today"
       ],
       ar: [
         "لئلا تتلوث الملاءات النظيفة فوراً",
-        "قياس الإخراج فقط",
-        "لأنه سياسة لجميع المرضى",
-        "لتوفير رحلة لاحقاً في اليوم"
+        "للحصول على قياس دقيق لإخراج البول",
+        "لأن بروتوكول المرفق يتطلبه للجميع",
+        "لتجنب رحلة إضافية للغرفة في وقت لاحق اليوم"
       ]
     },
     {
       en: [
         "A new reddened area over the sacrum",
-        "The brand of linen",
-        "The time the laundry arrived",
-        "The number of pillows used"
+        "record the manufacturer name of the bed linen",
+        "note the exact time the clean laundry was delivered",
+        "document the total pillows placed on the bed"
       ],
       ar: [
         "منطقة محمرة جديدة فوق العجز",
-        "ماركة الملاءات",
-        "وقت وصول الغسيل",
-        "عدد الوسائد المستخدمة"
+        "تسجيل اسم الشركة المصنعة لبياضات السرير",
+        "تدوين وقت وصول الغسيل النظيف بالضبط",
+        "توثيق إجمالي الوسائد الموضوعة على السرير"
       ]
     },
     {
       en: [
         "stop, reposition to ease breathing and reassess",
-        "finish quickly regardless",
-        "sit the patient up and continue turning",
-        "document only at the end of the shift"
+        "complete the turn rapidly despite worsening respiratory distress",
+        "elevate the head of the bed and proceed with the turning maneuver",
+        "record the episode only after the shift has concluded"
       ],
       ar: [
         "التوقف، إعادة وضعية المريض لتسهيل التنفس وإعادة التقييم",
-        "الإنهاء بسرعة بغض النظر عن ذلك",
-        "إجلاس المريض ومواصلة التقليب",
-        "التوثيق فقط في نهاية المناوبة"
+        "إكمال التقلب بسرعة رغم تفاقم ضيق التنفس",
+        "رفع رأس السرير والمتابعة في مناورة التقلب",
+        "توثيق الحادثة فقط بعد انتهاء المناوبة"
       ]
     },
     {
       en: [
         "a coordinated log roll with enough staff, or a specialist surface that avoids turning",
-        "rolling the patient onto their side alone",
-        "lifting the pelvis with the draw sheet",
-        "changing only the top linen"
+        "perform a unilateral lateral rotation without assistance or stabilization",
+        "elevate the pelvic girdle using the draw sheet for linen removal",
+        "replace only the upper bedding layers while the patient remains supine"
       ],
       ar: [
         "لفة جانبية منسقة مع طاقم كافٍ، أو سطح متخصص يتجنب التقليب",
-        "دحرج المريض على جانبه بمفرده",
-        "رفع الحوض بملاءة الشد",
-        "تغيير الملاءات العلوية فقط"
+        "إجراء دوران جانبي أحادي الجانب دون مساعدة أو تثبيت",
+        "رفع الحوض باستخدام ملاءة السحب لإزالة البياضات",
+        "استبدال طبقات الفراش العلوية فقط بينما المريض مستلقٍ على ظهره"
       ]
     },
     {
       en: [
         "frequent checks, a barrier product and a scheduled change",
-        "changing once a shift",
-        "using plastic sheets against the skin",
-        "restricting fluids"
+        "schedule linen changes only once during each nursing shift",
+        "place impermeable plastic sheeting directly against irritated skin",
+        "limit oral fluid intake to decrease urinary output volume"
       ],
       ar: [
         "فحوصات متكررة، مستحضر حاجز وتغيير مجدول",
-        "التغيير مرة في المناوبة",
-        "استخدام ملاءات بلاستيكية ملامسة للجلد",
-        "تقييد السوائل"
+        "جدولة تغيير البياضات مرة واحدة فقط خلال كل مناوبة تمريض",
+        "وضع صفائح بلاستيكية غير منفذة مباشرة على الجلد المتهيج",
+        "تقييد تناول السوائل الفموية لتقليل حجم البول"
       ]
     },
     {
       en: [
         "check the patient for injury, complete an incident report and use two staff next time",
-        "say nothing because no harm occurred",
-        "record it as a near miss only if the family asks",
-        "blame the patient for moving"
+        "Remain silent and take no action because the patient was not injured during the event",
+        "Document the event as a near miss only when the family specifically requests it",
+        "Accuse the patient of causing the incident by moving unexpectedly in bed"
       ],
       ar: [
         "فحص المريض بحثاً عن إصابة، استكمال تقرير حادث واستخدام موظفين اثنين في المرة القادمة",
-        "عدم قول شيء لعدم حدوث ضرر",
-        "تسجيله كحادث كاد يقع فقط إذا طلبت العائلة",
-        "لوم المريض على التحرك"
+        "الالتزام بالصمت وعدم اتخاذ أي إجراء لأن المريض لم يصب بأذى أثناء الواقعة",
+        "توثيق الواقعة على أنها حادث وشيك فقط عندما تطلب الأسرة ذلك تحديدا",
+        "اتهام المريض بالتسبب في الحادث بسبب تحركه بشكل غير متوقع في السرير"
       ]
     }
   ],
@@ -1709,29 +1709,29 @@ export default {
     {
       en: [
         "allows inspection of the scalp for damage and lesions",
-        "improves the ward appearance",
-        "replaces bathing",
-        "must be done daily by policy"
+        "improves the overall appearance of the ward environment for visitors and staff",
+        "replaces the need for a complete bed bath on that shift",
+        "must be performed daily according to unit policy guidelines"
       ],
       ar: [
         "يسمح بفحص فروة الرأس بحثاً عن تلف أو آفات",
-        "يحسن مظهر العنبر",
-        "يستبدل الاستحمام",
-        "يجب أن يُجرى يومياً حسب السياسة"
+        "يحسن المظهر العام لبيئة الجناح للزوار والموظفين",
+        "يغني عن الحاجة لحمام سرير كامل في تلك الوردية",
+        "يجب أداؤه يومياً وفق إرشادات سياسة الوحدة"
       ]
     },
     {
       en: [
         "straight across and filed smooth",
-        "as short as possible into the corners",
-        "with rounded deep corners",
-        "only by a doctor"
+        "trimmed as short as possible into the nail corners",
+        "shaped with rounded deep corners for comfort",
+        "performed only by a medical doctor"
       ],
       ar: [
         "بشكل مستقيم وعرضي مع برد الحواف لتصبح ناعمة",
-        "قصير قدر الإمكان داخل الزوايا",
-        "مع زوايا دائرية عميقة",
-        "بواسطة الطبيب فقط"
+        "مقصرة قدر الإمكان داخل زوايا الظفر",
+        "مشكلة بزوايا مدورة عميقة للراحة",
+        "يتم فقط بواسطة طبيب مختص"
       ]
     },
     {
@@ -1751,127 +1751,127 @@ export default {
     {
       en: [
         "daily inspection of the sole and between the toes",
-        "hot water soaks",
-        "cutting corns with a blade",
-        "medicated plasters for calluses"
+        "soaking the feet in hot water to promote circulation",
+        "cutting corns with a sharp blade at the bedside",
+        "applying medicated plasters to callused areas"
       ],
       ar: [
         "الفحص اليومي باطن القدم وبين الأصابع",
-        "النقع في الماء الساخن",
-        "قص مسمار القدم بشفرة",
-        "اللصقات الدوائية للثفن"
+        "نقع القدمين في ماء ساخن لتعزيز الدورة الدموية",
+        "قطع مسامير اللحم بشفرة حادة بجانب السرير",
+        "وضع لصقات طبية على مناطق الجلد السميك"
       ]
     },
     {
       en: [
         "explain the burn risk and offer warm socks or a safe alternative",
-        "provide the bottle with a cover",
-        "fill it with very hot water",
-        "ignore the request"
+        "provide the hot water bottle with a protective fabric cover",
+        "fill the bottle with very hot water for maximum warmth",
+        "ignore the patient request for a hot water bottle"
       ],
       ar: [
         "شرح خطر الحروق وتقديم جوارب دافئة أو بديل آمن",
-        "توفير القربة بغطاء",
-        "ملؤها بماء ساخن جداً",
-        "تجاهل الطلب"
+        "توفير قارورة ماء ساخن بغطاء قماشي واقي",
+        "ملء القارورة بماء شديد الحرارة لأقصى دفء",
+        "تجاهل طلب المريض لقارورة ماء ساخن"
       ]
     },
     {
       en: [
         "A patient with diabetes and an ingrowing toenail",
-        "A patient with healthy feet and long nails",
-        "A patient who walks daily",
-        "A patient with a healed ankle sprain"
+        "A patient with healthy feet who has long toenails",
+        "A patient who walks daily for regular exercise",
+        "A patient with a previously healed ankle sprain"
       ],
       ar: [
         "مريض بسكري لديه ظفر غائر",
-        "مريض بسليمة قدمين وأظافر طويلة",
-        "مريض يمشي يومياً",
-        "مريض بتلتواء كاحل ملتئم"
+        "مريض بأقدام سليمة وأظافر طويلة",
+        "مريض يمشي يومياً للتمارين المنتظمة",
+        "مريض بتمزق كاحل شفي سابقاً"
       ]
     },
     {
       en: [
         "reported immediately as possible tissue death",
-        "left until the next routine review",
-        "covered with a dry dressing only",
-        "rubbed to improve circulation"
+        "left alone until the next scheduled routine review",
+        "covered only with a dry sterile dressing",
+        "rubbed vigorously to improve local circulation"
       ],
       ar: [
         "الإبلاغ عنها فوراً باعتبارها موتاً محتملاً للأنسجة",
-        "تركها حتى المراجعة الروتينية القادمة",
-        "تغطيتها بضمادة جافة فقط",
-        "فركها لتحسين الدورة الدموية"
+        "تركها وحدها حتى المراجعة الروتينية المجدولة التالية",
+        "تغطيتها فقط بضمادة معقمة جافة",
+        "فركها بقوة لتحسين الدورة الدموية المحلية"
       ]
     },
     {
       en: [
         "Trapped moisture promotes fungal infection and maceration",
-        "It saves powder",
-        "It prevents nail growth",
-        "It warms the feet"
+        "Residual moisture between toes encourages athlete's foot and skin breakdown",
+        "Skipping drying does not stop toenails from growing longer or thicker",
+        "Air-drying alone cannot generate enough heat to warm cold feet effectively"
       ],
       ar: [
         "الرطوبة المحتجزة تعزز العدوى الفطرية والتلين",
-        "يوفر البودرة",
-        "يمنع نمو الأظافر",
-        "يدفئ القدمين"
+        "الرطوبة المتبقية بين الأصابع تشجع قدم الرياضي وتحلل الجلد",
+        "تخطي التجفيف لا يمنع الأظافر من النمو الأطول أو السمك",
+        "التجفيف بالهواء وحده لا يولد حرارة كافية لتدفئة القدمين بفعالية"
       ]
     },
     {
       en: [
         "use a detangling product and work gently in sections, stopping if pain increases",
-        "cut the matted section off without asking",
-        "pull a comb through quickly",
-        "leave it uncombed"
+        "Cutting away matted hair without consent violates patient autonomy and dignity",
+        "Forcing a comb through tangled hair rapidly tears the scalp and worsens pain",
+        "Leaving matted hair untouched allows knots to tighten and skin to break down"
       ],
       ar: [
         "استخدام منتج لفك التشابك والعمل بلطف على أقسام، والتوقف إذا زاد الألم",
-        "قص القسم المتشابك دون سؤال",
-        "سحب المششط خلاله بسرعة",
-        "تركه بدون تمشيط"
+        "قص الشعر المتشابك دون موافقة ينتهك استقلالية المريض وكرامته",
+        "إجبار المشط عبر الشعر المتشابك بسرعة يمزق فروة الرأس ويزيد الألم",
+        "ترك الشعر المتشابك دون لمس يسمح للعقد بالتشديد وتحلل الجلد"
       ]
     },
     {
       en: [
         "describe the pattern precisely, document it and escalate through safeguarding",
-        "assume it is from blood pressure cuffs",
-        "write \"fragile skin\" and move on",
-        "ask the family to explain"
+        "Attributing bruises solely to cuff pressure ignores possible non-accidental injury",
+        "Charting only 'fragile skin' without describing the pattern misses legal detail",
+        "Relying on relatives to clarify bruising may delay mandatory safeguarding referral"
       ],
       ar: [
         "وصف النمط بدقة، توثيقه والتصعيد عبر حماية المستضعفين",
-        "افتراض أنها ناتجة عن أجهزة ضغط الدم",
-        "كتابة \"جلد هش\" والمضي قدماً",
-        "طلب التفسير من العائلة"
+        "عزو الكدمات لضغط الكفة فقط يتجاهل الإصابة غير العرضية المحتملة",
+        "توثيق 'جلد هش' فقط دون وصف النمط يفوت التفاصيل القانونية",
+        "الاعتماد على الأقارب لتوضيح الكدمات قد يؤخر الإحالة الإلزامية للحماية"
       ]
     },
     {
       en: [
         "A painless ulcer with a black rim and foul smell",
-        "Dry skin on the heel",
-        "A long toenail",
-        "A pale nail bed on one toe"
+        "Heel fissures from xerosis need emollient therapy but are not immediately limb-threatening",
+        "An overgrown toenail requires trimming to prevent pressure injury but can wait",
+        "A single pale nail bed suggests reduced perfusion yet lacks signs of active necrosis"
       ],
       ar: [
         "قرحة غير مؤلمة بحافة سوداء ورائحة كريهة",
-        "جلد جاف على الكعب",
-        "ظفر طويل",
-        "سرير ظفر شاحب على إصبع واحد"
+        "تشققات الكعب من الجفاف تحتاج مرطبات لكنها لا تهدد الطرف فورًا",
+        "ظفر القدم المطول يحتاج تقليم لمنع إصابة الضغط لكن يمكنه الانتظار",
+        "سرير ظفر شاحب واحد يشير لانخفاض التروية لكن يفتقر لعلامات النخر النشط"
       ]
     },
     {
       en: [
         "include foot inspection and care in the daily plan rather than waiting for a request",
-        "wait for the patient to ask",
-        "ask a visiting patient to help",
-        "refer to podiatry only"
+        "Waiting for a verbal request delays detection of pressure injury or infection",
+        "Asking another patient to assist breaches confidentiality and infection control",
+        "Referring solely to podiatry omits the nurse's duty for daily skin surveillance"
       ],
       ar: [
         "إدراج فحص القدم والعناية بها في الخطة اليومية بدلاً من انتظار الطلب",
-        "انتظار المريض ليطلب",
-        "طلب المساعدة من مريض زائر",
-        "الإحالة إلى أخصائي القدم فقط"
+        "انتظار طلب شفوي يؤخر اكتشاف إصابة الضغط أو العدوى",
+        "طلب مساعدة مريض آخر ينتهك السرية ومكافحة العدوى",
+        "الإحالة لأخصائي القدم فقط تغفل واجب الممرضة في المراقبة اليومية للجلد"
       ]
     }
   ],
@@ -1879,169 +1879,169 @@ export default {
     {
       en: [
         "diet order, fluid consistency and swallow safety",
-        "the patient’s food preferences only",
-        "the ward menu",
-        "the visitor schedule"
+        "review the patient's stated food preferences only before serving the tray",
+        "read the ward menu posted at the nursing station for today's choices",
+        "check the visitor schedule posted outside the room for meal timing"
       ],
       ar: [
         "أمر الحمية، قوام السوائل وسلامة البلع",
-        "تفضيلات طعام المريض فقط",
-        "قائمة طعام العنبر",
-        "جدول الزوار"
+        "مراجعة تفضيلات الطعام المعلنة من المريض فقط قبل تقديم الصينية",
+        "قراءة قائمة الجناح المعلقة في محطة التمريض لخيارات اليوم",
+        "التحقق من جدول الزوار المعلق خارج الغرفة لتوقيت الوجبات"
       ]
     },
     {
       en: [
         "sitting upright at about 90 degrees with the chin slightly down",
-        "lying flat on the back",
-        "lying on the left side",
-        "sitting with the head tilted back"
+        "position the patient lying flat on the back with the head of bed completely lowered",
+        "turn the patient onto the left lateral side with the head supported by a single pillow",
+        "sit the patient upright but tilt the head backward to open the airway wider"
       ],
       ar: [
         "الجلوس باستقامة بزاوية 90 درجة تقريباً مع خفض الذقن قليلاً",
-        "الاستلقاء بشكل مسطح على الظهر",
-        "الاستلقاء على الجانب الأيسر",
-        "الجلوس مع إرجاع الرأس للوراء"
+        "وضع المريض مستلقياً على الظهر مع خفض رأس السرير بالكامل",
+        "إدارة المريض على الجانب الأيمن الجانبي مع دعم الرأس بوسادة واحدة",
+        "إجلاس المريض منتصباً لكن إمالة الرأس للخلف لتوسيع مجرى الهواء"
       ]
     },
     {
       en: [
         "Waiting until the mouth is empty before the next spoonful",
-        "Offering two spoons in quick succession",
-        "Encouraging the patient to talk while eating",
-        "Feeding while the patient lies back"
+        "offer a second spoonful quickly before the first one is fully swallowed",
+        "encourage the patient to converse continuously while food is in the mouth",
+        "continue feeding the patient while they remain reclined against the pillows"
       ],
       ar: [
         "الانتظار حتى يصبح الفم فارغاً قبل ملعقة الطعام التالية",
-        "تقديم ملعقتين بتتابع سريع",
-        "تشجيع المريض على التحدث أثناء الأكل",
-        "الإطعام أثناء استلقاء المريض للخلف"
+        "تقديم ملعقة ثانية بسرعة قبل ابتلاع الأولى بالكامل",
+        "تشجيع المريض على التحدث باستمرار بينما الطعام في الفم",
+        "مواصلة إطعام المريض بينما يبقى متكئاً على الوسائد"
       ]
     },
     {
       en: [
         "nil by mouth until the assessment",
-        "fed soft food only",
-        "given thickened fluids only",
-        "fed with a small spoon"
+        "provide soft textured food items only until the swallow evaluation occurs",
+        "allow thickened consistency fluids only while awaiting the swallow study",
+        "use a small teaspoon for each bite until the swallow assessment is done"
       ],
       ar: [
         "ممنوع من عن طريق الفم حتى التقييم",
-        "يُطعم طعاماً ليناً فقط",
-        "يُعطى سوائل كثيفة فقط",
-        "يُطعم بملعقة صغيرة"
+        "تقديم أطعمة ذات قوام طري فقط حتى تقييم البلع",
+        "السماح بالسوائل ذات القوام المكثف فقط أثناء انتظار دراسة البلع",
+        "استخدام ملعقة صغيرة لكل لقمة حتى يتم تقييم البلع"
       ]
     },
     {
       en: [
         "A wet gurgly voice after swallowing",
-        "A smile",
-        "Increased appetite",
-        "A dry mouth"
+        "the patient smiles broadly at the nurse during the meal service",
+        "the patient reports a noticeably increased appetite during the meal",
+        "the patient complains of a persistently dry mouth while eating"
       ],
       ar: [
         "صوت رطب غرغري بعد البلع",
-        "ابتسامة",
-        "زيادة الشهية",
-        "جفاف الفم"
+        "يبتسم المريض على نطاق واسع للممرضة أثناء خدمة الوجبة",
+        "يبلغ المريض عن شهية متزايدة بشكل ملحوظ أثناء الوجبة",
+        "يشكو المريض من جفاف مستمر في الفم أثناء الأكل"
       ]
     },
     {
       en: [
         "place food in the left, stronger side of the mouth",
-        "place food in the right side",
-        "feed from the front only",
-        "avoid oral feeding entirely"
+        "deposit each portion of food onto the right weaker side of the mouth",
+        "stand directly in front of the patient and feed from that position only",
+        "withhold all oral feeding and request alternative nutrition methods"
       ],
       ar: [
         "وضع الطعام في الجانب الأيسر الأقوى من الفم",
-        "وضع الطعام في الجانب الأيمن",
-        "الإطعام من الأمام فقط",
-        "تجنب الإطعام الفموي تماماً"
+        "وضع كل جزء من الطعام على الجانب الأيمن الأضعف من الفم",
+        "الوقوف مباشرة أمام المريض والإطعام من هذا الوضع فقط",
+        "حجب جميع التغذية الفموية وطلب طرق تغذية بديلة"
       ]
     },
     {
       en: [
         "record the intake and escalate to the team and dietitian",
-        "record it and say nothing",
-        "order a supplement without telling anyone",
-        "persuade the patient with threats"
+        "document the intake amount but do not notify the team or dietitian",
+        "request a nutritional supplement without informing the team or dietitian",
+        "pressure the patient to eat by using intimidation or threats"
       ],
       ar: [
         "تسجيل المدخول والتصعيد للفريق وأخصائي التغذية",
-        "تسجيله وعدم قول شيء",
-        "طلب مكمل غذائي دون إخبار أحد",
-        "إقناع المريض بالتهديد"
+        "توثيق كمية الاستهلاك دون إبلاغ الفريق أو أخصائي التغذية",
+        "طلب مكمل غذائي دون إخطار الفريق أو أخصائي التغذية",
+        "إكراه المريض على الأكل باستخدام الترهيب أو التهديد"
       ]
     },
     {
       en: [
         "Calm, quiet, one food at a time, with prompts to chew and swallow",
-        "A busy room with the television on",
-        "Several foods presented at once",
-        "Feeding quickly to finish before the tray is collected"
+        "serve meals in a noisy dining area with television playing loudly",
+        "place multiple different food items on the tray simultaneously",
+        "rush the feeding process to finish before the tray collection time"
       ],
       ar: [
         "هادئة، هادئة، طعام واحد في كل مرة، مع إشارات للمضغ والبلع",
-        "غرفة مزدحمة مع تشغيل التلفاز",
-        "أطعمة متعددة مقدمة دفعة واحدة",
-        "الإطعام بسرعة للانتهاء قبل جمع الصينية"
+        "تقديم الوجبات في قاعة طعام صاخبة مع تشغيل التلفاز بصوت عالٍ",
+        "وضع أصناف طعام متعددة ومختلفة على الصينية في وقت واحد",
+        "الإسراع في عملية الإطعام للانتهاء قبل موعد جمع الصينية"
       ]
     },
     {
       en: [
         "it reduces reflux and aspiration of residual food",
-        "it helps digestion of fat only",
-        "it prevents constipation",
-        "it saves making the bed"
+        "upright positioning assists only with the digestion of dietary fats",
+        "staying upright after eating prevents constipation from developing",
+        "keeping the patient upright avoids the need to remake the bed"
       ],
       ar: [
         "لأنه يقلل الارتجاع وشفط بقايا الطعام",
-        "لأنه يساعد على هضم الدهون فقط",
-        "يمنع الإمساك",
-        "يوفر ترتيب السرير"
+        "الوضع المستقيم يساعد فقط على هضم الدهون الغذائية",
+        "البقاء منتصباً بعد الأكل يمنع حدوث الإمساك",
+        "إبقاء المريض منتصباً يغني عن إعادة ترتيب الفراش"
       ]
     },
     {
       en: [
         "stop thin fluids, report and request a swallow assessment and thickened fluids",
-        "continue thin fluids slowly",
-        "give thin fluids with a straw",
-        "stop all oral intake permanently"
+        "continue offering thin fluids at a slower pace despite persistent coughing episodes",
+        "provide thin fluids using a drinking straw to control the flow rate carefully",
+        "discontinue all oral intake indefinitely without further swallow assessment referral"
       ],
       ar: [
         "إيقاف السوائل الرقيقة، الإبلاغ وطلب تقييم البلع وسوائل كثيفة",
-        "متابعة السوائل الرقيقة ببطء",
-        "إعطاء السوائل الرقيقة بقشطة",
-        "إيقاف كل المدخول الفموي نهائياً"
+        "الاستمرار في تقديم السوائل الرقيقة ببطء رغم نوبات السعال المستمرة",
+        "تقديم السوائل الرقيقة باستخدام ماصة شرب للتحكم في معدل التدفق بعناية",
+        "إيقاف جميع المدخولات الفموية إلى أجل غير مسمى دون إحالة لتقييم البلع"
       ]
     },
     {
       en: [
         "stop feeding, call for help and manage the airway as a possible obstruction",
-        "offer water to wash it down",
-        "continue feeding slowly",
-        "document and observe for a while"
+        "give a sip of water to help clear the suspected airway blockage immediately",
+        "keep feeding the patient at a reduced rate despite the warning signs observed",
+        "record the event in the notes and continue observing the patient closely"
       ],
       ar: [
         "إيقاف الإطعام، طلب المساعدة والتعامل مع مجرى الهواء كاحتمال انسداد",
-        "تقديم الماء لتنزيله",
-        "متابعة الإطعام ببطء",
-        "التوثيق والمراقبة لفترة"
+        "إعطاء رشفة ماء للمساعدة في إزالة انسداد مجرى الهواء المشتبه به فوراً",
+        "الاستمرار في إطعام المريض بمعدل مخفض رغم العلامات التحذيرية الملاحظة",
+        "تسجيل الحدث في الملاحظات ومواصلة مراقبة المريض عن كثب"
       ]
     },
     {
       en: [
         "Upright for meals, prescribed fluid consistency, oral care before eating and supervision at every meal",
-        "Supervision at lunch only",
-        "Thickened fluids at breakfast only",
-        "Feeding by a different person each time"
+        "provide mealtime supervision only during the midday meal each day",
+        "use thickened fluid consistency solely at the morning breakfast meal",
+        "assign a different caregiver to feed the patient at every single meal"
       ],
       ar: [
         "الجلوس باستقامة للوجبات، قوام السوائل الموصوف، العناية الفموية قبل الأكل والإشراف في كل وجبة",
-        "الإشراف في الغداء فقط",
-        "سوائل كثيفة في الفطور فقط",
-        "الإطعام بواسطة شخص مختلف في كل مرة"
+        "توفير الإشراف على الوجبات فقط خلال وجبة الغداء كل يوم",
+        "استخدام قوام السوائل المكثفة فقط في وجبة الفطور الصباحية",
+        "تعيين مقدم رعاية مختلف لإطعام المريض في كل وجبة على حدة"
       ]
     }
   ],
@@ -2049,169 +2049,169 @@ export default {
     {
       en: [
         "Cold metal is uncomfortable and makes it harder for the patient to relax",
-        "It sterilises the pan",
-        "It prevents spillage",
-        "It reduces odour"
+        "Warming the bedpan sterilises the metal surface before patient contact",
+        "A warmed bedpan prevents urine or stool from spilling onto the sheets",
+        "Heating the pan reduces unpleasant odours during and after elimination"
       ],
       ar: [
         "المعدن البارد غير مريح ويصعب على المريض الاسترخاء",
-        "يعقم القصرية",
-        "يمنع الانسكاب",
-        "يقلل الرائحة"
+        "تسخين المِنجَل يُعقِّم سطح المعدن قبل ملامسة المريض",
+        "المِنجَل المُدفَّأ يمنع تسرُّب البول أو البراز إلى الملاءات",
+        "تسخين المِنجَل يقلِّل الروائح الكريهة أثناء الإخراج وبعده"
       ]
     },
     {
       en: [
         "from front to back",
-        "from back to front",
-        "in circles",
-        "with a dry cloth only"
+        "Cleaning the perineum from back to front direction",
+        "Wiping the perineal area using circular motions",
+        "Using only a dry cloth for perineal cleansing"
       ],
       ar: [
         "من الأمام إلى الخلف",
-        "من الخلف إلى الأمام",
-        "في دوائر",
-        "بقطعة قماش جافة فقط"
+        "تنظيف العِجان من الخلف إلى الأمام",
+        "مسح منطقة العِجان بحركات دائرية",
+        "استخدام قطعة قماش جافة فقط للتنظيف"
       ]
     },
     {
       en: [
         "reported as a possible sign of upper gastrointestinal bleeding",
-        "recorded as normal",
-        "ignored if the patient feels well",
-        "treated with a laxative"
+        "Documenting black tarry stool as a normal expected finding in the chart",
+        "Disregarding the stool change because the patient reports feeling well",
+        "Administering a laxative to treat the black tarry stool appearance"
       ],
       ar: [
         "الإبلاغ عنه كعلامة محتملة لنزيف الجهاز الهضمي العلوي",
-        "تسجيله كأمر طبيعي",
-        "تجاهله إذا كان المريض بحالة جيدة",
-        "علاجه بملين"
+        "توثيق البراز الأسود القَطِراني كاكتشاف طبيعي متوقع",
+        "تجاهل تغيُّر البراز لأن المريض يشعر بأنه بخير",
+        "إعطاء مُليِّن لعلاج مظهر البراز الأسود القَطِراني"
       ]
     },
     {
       en: [
         "Fluids, fibre, mobility and a toileting routine",
-        "Long-term stimulant laxatives",
-        "Bed rest with no activity",
-        "Fluid restriction"
+        "Prescribing long-term stimulant laxatives as the primary prevention method",
+        "Maintaining strict bed rest with no physical activity for the patient",
+        "Restricting daily fluid intake to prevent bowel distension episodes"
       ],
       ar: [
         "السوائل، الألياف، الحركة وروتين التبرز",
-        "الملينات المنبهة طويلة الأمد",
-        "الراحة في السرير دون نشاط",
-        "تقييد السوائل"
+        "وصف مُليِّنات منبهة طويلة الأمد كطريقة وقاية رئيسية",
+        "الحفاظ على راحة تامة في السرير دون أي نشاط بدني",
+        "تقييد السوائل اليومية لمنع نوبات انتفاخ الأمعاء"
       ]
     },
     {
       en: [
         "assess bowel sounds, flatus and discomfort, and escalate",
-        "give a strong laxative immediately",
-        "assume constipation and wait",
-        "restrict fluids"
+        "Administering a strong stimulant laxative immediately without assessment",
+        "Assuming simple constipation and waiting for spontaneous bowel movement",
+        "Restricting oral fluids to reduce abdominal distension and discomfort"
       ],
       ar: [
         "تقييم أصوات الأمعاء، الغازات والانزعاج، والتصعيد",
-        "إعطاء ملين قوي فوراً",
-        "افتراض وجود إمساك والانتظار",
-        "تقييد السوائل"
+        "إعطاء مُليِّن منبه قوي فوراً دون تقييم مسبق",
+        "افتراض إمساك بسيط والانتظار لحركة أمعاء تلقائية",
+        "تقييد السوائل الفموية لتقليل انتفاخ البطن والانزعاج"
       ]
     },
     {
       en: [
         "check for urinary infection, constipation and medicines contributing to delirium",
-        "assume dementia",
-        "restrict fluids to reduce wetting",
-        "apply a catheter"
+        "Attributing the new confusion solely to underlying dementia progression only",
+        "Restricting oral fluid intake to minimise further incontinence episodes occurring",
+        "Inserting an indwelling urinary catheter to manage the incontinence problem"
       ],
       ar: [
         "التحقق من وجود عدوى بولية، إمساك وأدوية تساهم في الهذيان",
-        "افتراض وجود خرف",
-        "تقييد السوائل لتقليل البلل",
-        "تركيب قسطرة"
+        "عزو الارتباك الجديد فقط لتطور الخرف الكامن فقط",
+        "تقييد المدخول الفموي للسوائل لتقليل نوبات سلس البول اللاحقة",
+        "إدخال قسطرة بولية مقيمة لإدارة مشكلة سلس البول"
       ]
     },
     {
       en: [
         "record it, check for cloudy or offensive urine and report it",
-        "advise drinking less fluid",
-        "ignore it as normal",
-        "give an enema"
+        "advise the patient to restrict oral fluid intake significantly",
+        "dismiss the symptom as a normal finding without assessment",
+        "administer a cleansing enema to relieve the discomfort"
       ],
       ar: [
         "تسجيله، التحقق من وجود بول عكر أو كريه الرائحة والإبلاغ عنه",
-        "النصح بشرب كمية أقل من السوائل",
-        "تجاهله باعتباره أمراً طبيعياً",
-        "إعطاء حقنة شرجية"
+        "نصح المريض بتقليل تناول السوائل الفموية بشكل ملحوظ",
+        "تجاهل العرض باعتباره نتيجة طبيعية دون تقييم",
+        "إعطاء حقنة شرجية تنظيفية لتخفيف الانزعاج"
       ]
     },
     {
       en: [
         "The hard rim presses on the sacrum and skin, risking pressure damage",
-        "It is uncomfortable only",
-        "It makes the pan cold",
-        "It increases urine output"
+        "prolonged contact causes only temporary discomfort for the patient",
+        "the bedpan material becomes uncomfortably cold against the skin",
+        "extended time on the pan stimulates increased urine production"
       ],
       ar: [
         "الحافة الصلبة تضغط على العجز والجلد، مما يعرضه لخطر تلف الضغط",
-        "غير مريح فقط",
-        "يجعل القصرية باردة",
-        "يزيد من إخراج البول"
+        "الاتصال المطول يسبب انزعاجاً مؤقتاً فقط للمريض",
+        "تصبح مادة المغطس باردة بشكل مزعج على الجلد",
+        "الوقت الممتد على المغطس يحفز زيادة إنتاج البول"
       ]
     },
     {
       en: [
         "Cleaning with a pH-balanced cleanser, patting dry and applying a barrier cream",
-        "Washing with strong soap and rubbing dry",
-        "Using a plastic sheet against the skin",
-        "Changing pads once per shift"
+        "Washing the perineal region with harsh alkaline soap then rubbing vigorously with a coarse towel",
+        "Placing an impermeable plastic drawsheet directly against the patient's fragile skin surface",
+        "Replacing incontinence pads only once during each nursing shift regardless of saturation"
       ],
       ar: [
         "التنظيف بمنظف متوازن الحموضة، التربيت حتى الجفاف وتطبيق كريم حاجز",
-        "الغسيل بصابون قوي والفرك حتى الجفاف",
-        "استخدام غطاء بلاستيكي ملامس للجلد",
-        "تغيير الفوط مرة في المناوبة"
+        "غسل منطقة العجان بصابون قلوي قاسٍ ثم الفرك بقوة بمنشفة خشنة",
+        "وضع مفرش بلاستيكي غير نفاذ مباشرة على سطح جلد المريض الهش",
+        "استبدال فوط السلس مرة واحدة فقط خلال كل مناوبة تمريض بغض النظر عن التشبع"
       ]
     },
     {
       en: [
         "question the order, as impaction may be the cause and needs different treatment",
-        "give it as ordered",
-        "give a double dose",
-        "withhold all fluids"
+        "Administering the prescribed antidiarrhoeal medication exactly as ordered by the attending physician",
+        "Increasing the prescribed antidiarrhoeal dose to double the amount written on the medication chart",
+        "Restricting all oral fluid intake completely to reduce the total volume of diarrhoeal output"
       ],
       ar: [
         "الشك في الطلب، فقد يكون الانحشار هو السبب ويحتاج علاجاً مختلفاً",
-        "إعطاؤه كما هو مصفوف",
-        "إعطاء جرعة مضاعفة",
-        "حجب جميع السوائل"
+        "إعطاء دواء الإسهال الموصوف تماماً كما أمر الطبيب المعالج",
+        "زيادة جرعة دواء الإسهال الموصوفة إلى ضعف الكمية المدونة في سجل الأدوية",
+        "تقييد تناول السوائل الفموية بالكامل لتقليل الحجم الكلي لإخراج الإسهال"
       ]
     },
     {
       en: [
         "check with the team before giving it, as bleeding risk is high",
-        "insert it gently as ordered",
-        "use two suppositories instead",
-        "give an enema instead"
+        "Inserting the rectal suppository gently into the rectum following the written prescription order",
+        "Administering two rectal suppositories instead of the single dose ordered by the provider",
+        "Substituting a cleansing enema for the ordered rectal suppository without consulting the team"
       ],
       ar: [
         "التحقق مع الفريق قبل إعطائه، حيث أن خطر النزيف مرتفع",
-        "إدخاله برفق كما هو مصفوف",
-        "استخدام لبوسين بدلاً من ذلك",
-        "إعطاء حقنة شرجية بدلاً من ذلك"
+        "إدخال التحميلة الشرجية برفق إلى المستقيم اتباعاً للوصفة الطبية المكتوبة",
+        "إعطاء تحميلتين شرجيتين بدلاً من الجرعة المفردة التي أمر بها مقدم الرعاية",
+        "استبدال حقنة شرجية منظفة بالتحميلة الشرجية المأمور بها دون استشارة الفريق"
       ]
     },
     {
       en: [
         "Date, amount, consistency, colour and any pain or straining",
-        "Bowels open",
-        "Patient used bedpan",
-        "No complaints"
+        "document only that the patient had a bowel movement today",
+        "record that the patient used the bedpan for elimination",
+        "note that the patient voiced no complaints about bowel function"
       ],
       ar: [
         "التاريخ، الكمية، القوام، اللون وأي ألم أو إجهاد",
-        "فتح الأمعاء",
-        "المريض استخدم القصرية",
-        "لا توجد شكاوى"
+        "توثيق أن المريض فقط كان لديه حركة أمعاء اليوم",
+        "تسجيل أن المريض استخدم المغطس للإخراج",
+        "تدوين أن المريض لم يشكُ من وظيفة الأمعاء"
       ]
     }
   ],
@@ -2219,169 +2219,169 @@ export default {
     {
       en: [
         "before and after patient contact and before clean procedures",
-        "only after visible soiling",
-        "once at the start of a shift",
-        "only when gloves are not worn"
+        "perform hand hygiene only when hands appear visibly soiled or sticky",
+        "perform hand hygiene a single time at the beginning of the shift",
+        "perform hand hygiene only when gloves are not worn during care"
       ],
       ar: [
         "قبل وبعد ملامسة المريض وقبل الإجراءات النظيفة",
-        "فقط بعد الاتساخ المرئي",
-        "مرة واحدة في بداية المناوبة",
-        "فقط عند عدم ارتداء القفازات"
+        "أداء نظافة اليدين فقط عند ظهور الأوساخ أو اللزوجة",
+        "أداء نظافة اليدين مرة واحدة في بداية المناوبة",
+        "أداء نظافة اليدين فقط عند عدم ارتداء القفازات"
       ]
     },
     {
       en: [
         "hands are visibly soiled or the patient has a spore-forming infection",
-        "the patient has a viral infection",
-        "the patient is asleep",
-        "the shift is busy"
+        "alcohol gel is not sufficient when the patient has a viral infection present",
+        "alcohol gel is not sufficient when the patient is asleep in bed",
+        "alcohol gel is not sufficient when the shift is busy with many tasks"
       ],
       ar: [
         "تكون اليدان متسختين بوضوح أو يكون المريض مصاباً بعدوى تشكل أبواغاً",
-        "يكون المريض مصاباً بعدوى فيروسية",
-        "يكون المريض نائماً",
-        "تكون المناوبة مزدحمة"
+        "الجل الكحولي غير كافٍ عندما يكون المريض مصاباً بعدوى فيروسية",
+        "الجل الكحولي غير كافٍ عندما يكون المريض نائماً في السرير",
+        "الجل الكحولي غير كافٍ عندما تكون المناوبة مشغولة بالعديد من المهام"
       ]
     },
     {
       en: [
         "Remove them and clean hands immediately after contact",
-        "Wash them and continue to the next patient",
-        "Wear them for the whole shift",
-        "Use them instead of hand hygiene"
+        "wash gloves with soap and continue to the next patient directly",
+        "wear the same gloves for the entire shift without changing them",
+        "use gloves as a substitute for performing hand hygiene steps"
       ],
       ar: [
         "خلعها وتنظيف اليدين فوراً بعد التلامس",
-        "غسلها والاستمرار مع المريض التالي",
-        "ارتداؤها طوال المناوبة",
-        "استخدامها بدلاً من نظافة اليدين"
+        "غسل القفازات بالصابون والاستمرار للمريض التالي مباشرة",
+        "ارتداء نفس القفازات للمناوبة كاملة دون تغييرها",
+        "استخدام القفازات بديلاً عن خطوات نظافة اليدين"
       ]
     },
     {
       en: [
         "keeping clean items away from contaminated ones",
-        "sterilising all equipment",
-        "wearing gloves for all care",
-        "cleaning the ward weekly"
+        "sterilising all equipment used during every patient encounter",
+        "wearing gloves for all care activities throughout the shift",
+        "cleaning the entire ward thoroughly on a weekly basis only"
       ],
       ar: [
         "إبعاد العناصر النظيفة عن العناصر الملوثة",
-        "تعقيم جميع المعدات",
-        "ارتداء القفازات لجميع أنواع الرعاية",
-        "تنظيف الجناح أسبوعياً"
+        "تعقيم جميع المعدات المستخدمة في كل مواجهة مريض",
+        "ارتداء القفازات لجميع أنشطة الرعاية خلال المناوبة",
+        "تنظيف الجناح بالكامل بدقة على أساس أسبوعي فقط"
       ]
     },
     {
       en: [
         "Care for the immunocompromised patient before the patient with an infected wound",
-        "Care for the infected wound first",
-        "Care for both at the same time",
-        "Care for the wound patient first if they are older"
+        "Caring for the patient with the infected wound before the immunocompromised patient in the schedule",
+        "Caring for both the wound patient and the immunocompromised patient at the same time during one visit",
+        "Caring for the wound patient first if they are older in age than the immunocompromised patient"
       ],
       ar: [
         "رعاية المريض ضعيف المناعة قبل المريض المصاب بجرح ملتهب",
-        "رعاية الجرح الملتهب أولاً",
-        "رعاية الاثنين في نفس الوقت",
-        "رعاية مريض الجرح أولاً إذا كان مسناً"
+        "رعاية المريض ذي الجرح المصاب قبل المريض مثبط المناعة في الجدول",
+        "رعاية كل من مريض الجرح ومريض مثبط المناعة في نفس الوقت خلال زيارة واحدة",
+        "رعاية مريض الجرح أولاً إذا كان أكبر سناً من المريض مثبط المناعة"
       ]
     },
     {
       en: [
         "cleaned between patients with the specified product",
-        "cleaned at the end of the shift",
-        "used by one nurse only",
-        "wiped with a dry cloth"
+        "cleaned only once at the end of the entire shift period",
+        "used by only one nurse during the whole shift assignment",
+        "wiped quickly with a dry cloth between each patient use"
       ],
       ar: [
         "تنظيفها بين المرضى بالمنتج المحدد",
-        "تنظيفها في نهاية المناوبة",
-        "استخدامها من قبل ممرض واحد فقط",
-        "مسحها بقطعة قماش جافة"
+        "تنظيفه مرة واحدة فقط في نهاية المناوبة كاملة",
+        "استخدامه من قبل ممرضة واحدة فقط خلال المناوبة",
+        "مسحه بسرعة بقطعة قماش جافة بين كل استخدام"
       ]
     },
     {
       en: [
         "Wound irrigation with a risk of splashing",
-        "Taking a temperature",
-        "Making a bed",
-        "Recording a weight"
+        "Measuring an oral temperature with a digital probe",
+        "Changing soiled linen on an occupied bed",
+        "Documenting a daily standing weight on the chart"
       ],
       ar: [
         "ري الجروح مع خطر التناثر",
-        "قياس درجة الحرارة",
-        "ترتيب السرير",
-        "تسجيل الوزن"
+        "قياس الحرارة الفموية بمسبار رقمي",
+        "تغيير الملاءات الملوثة على سرير مشغول",
+        "توثيق الوزن اليومي واقفا في الرسم"
       ]
     },
     {
       en: [
         "Gloves first, then apron, then mask and eye protection, with hand hygiene after",
-        "Mask first, then gloves",
-        "All at once",
-        "Apron first, then mask, then gloves"
+        "Removing the mask first then taking off gloves before hand hygiene",
+        "Pulling off gloves apron and mask together in one motion",
+        "Taking off the apron then the mask then the gloves last"
       ],
       ar: [
         "القفازات أولاً، ثم المريول، ثم الكمام وواقي العين، مع تنظيف اليدين بعد ذلك",
-        "الكمام أولاً، ثم القفازات",
-        "الكل مرة واحدة",
-        "المريول أولاً، ثم الكمام، ثم القفازات"
+        "نزع الكمامة أولا ثم خلع القفازات قبل نظافة اليدين",
+        "خلع القفازات والمريول والكمامة معا في حركة واحدة",
+        "نزع المريول ثم الكمامة ثم القفازات أخيرا"
       ]
     },
     {
       en: [
         "Wash hands with soap and water and use dedicated equipment",
-        "Use alcohol gel only and share equipment",
-        "Wear gloves but skip hand hygiene",
-        "Clean with a dry cloth"
+        "Relying on alcohol hand rub alone and using shared commodes",
+        "Wearing gloves for contact but omitting hand washing after removal",
+        "Wiping the bedside table with a dry disposable cloth only"
       ],
       ar: [
         "غسل اليدين بالماء والصابون واستخدام معدات مخصصة",
-        "استخدام الجل الكحولي فقط ومشاركة المعدات",
-        "ارتداء القفازات وتخطي نظافة اليدين",
-        "التنظيف بقطعة قماش جافة"
+        "الاعتماد على فرك الكحول وحده واستخدام المراحيض المشتركة",
+        "ارتداء القفازات للملامسة لكن إغفال غسل اليدين بعد الخلع",
+        "مسح طاولة السرير بقطعة قماش جافة يمكن التخلص منها فقط"
       ]
     },
     {
       en: [
         "speak to them directly and respectfully at the time, and escalate if it continues",
-        "report them anonymously without speaking",
-        "say nothing to avoid conflict",
-        "clean the equipment yourself and ignore it"
+        "Filing an anonymous incident report without addressing the colleague first",
+        "Remaining silent to preserve team harmony despite the risk",
+        "Wiping down the shared trolley yourself and not reporting the lapse"
       ],
       ar: [
         "التحدث معهم مباشرة وباحترام في الوقت نفسه، والتصعيد إذا استمر الأمر",
-        "الإبلاغ عنهم بشكل مجهول دون التحدث",
-        "عدم قول أي شيء لتجنب النزاع",
-        "تنظيف المعدات بنفسك وتجاهل الأمر"
+        "تقديم بلاغ حادث مجهول دون مخاطبة الزميل أولا",
+        "البقاء صامتا للحفاظ على انسجام الفريق رغم الخطر",
+        "مسح العربة المشتركة بنفسك وعدم الإبلاغ عن التقصير"
       ]
     },
     {
       en: [
         "apply the prescribed contact precautions and cohort or isolate as policy allows",
-        "move the other patients without telling anyone",
-        "use gloves only for procedures",
-        "clean the bay once a week"
+        "Relocating the three roommates to another bay without informing the team",
+        "Donning gloves only during direct procedures with the infected patient",
+        "Scheduling a terminal clean of the bay at the end of the week"
       ],
       ar: [
         "تطبيق احتياطات التلامس الموصوفة وتجميع المرضى في مجموعة أو عزلهم حسب السياسة",
-        "نقل المرضى الآخرين دون إخبار أحد",
-        "استخدام القفازات للإجراءات فقط",
-        "تنظيف الجناح مرة في الأسبوع"
+        "نقل زملاء الغرفة الثلاثة إلى حجرة أخرى دون إخطار الفريق",
+        "ارتداء القفازات فقط أثناء الإجراءات المباشرة مع المريض المصاب",
+        "جدولة تنظيف نهائي للحجرة في نهاية الأسبوع"
       ]
     },
     {
       en: [
         "Shared equipment and hands not cleaned at the right moments",
-        "Too few staff on nights",
-        "Poor documentation",
-        "Slow laundry"
+        "Inadequate nurse staffing levels during the night shift period",
+        "Incomplete nursing documentation of care interventions provided",
+        "Delayed laundry turnaround for soiled linen processing"
       ],
       ar: [
         "المعدات المشتركة وعدم تنظيف اليدين في اللحظات المناسبة",
-        "قلة عدد الموظفين في ليالي المناوبة",
-        "سوء التوثيق",
-        "بطء الغسيل"
+        "مستويات توظيف تمريض غير كافية خلال فترة الوردية الليلية",
+        "توثيق تمريضي غير كامل لتدخلات الرعاية المقدمة",
+        "تأخر دورة الغسيل لمعالجة الملاءات الملوثة"
       ]
     }
   ],
@@ -2395,9 +2395,9 @@ export default {
       ],
       ar: [
         "احتياطات هوائية",
-        "احتياطات التلامس",
-        "احتياطات الرشاش",
-        "الاحتياطات القياسية"
+        "احتياطات التواصل",
+        "احتياطات الرذاذ",
+        "احتياطات قياسية"
       ]
     },
     {
@@ -2409,9 +2409,9 @@ export default {
       ],
       ar: [
         "الرداء، الكمام، واقي العين، القفازات",
-        "القفازات، الرداء، الكمام، واقي العين",
-        "الكمام، القفازات، الرداء، واقي العين",
-        "القفازات، الكمام، الرداء، واقي العين"
+        "قفازات، معطف، قناع، حماية للعينين",
+        "قناع، قفازات، معطف، حماية للعينين",
+        "قفازات، قناع، معطف، حماية للعينين"
       ]
     },
     {
@@ -2423,7 +2423,7 @@ export default {
       ],
       ar: [
         "فوق الأنف والفم مع التأكد من إحكام الغلق",
-        "تحت الأنف للراحة",
+        "تحت الأنف من أجل الراحة",
         "تحت الذقن بين المرضى",
         "حول الرقبة"
       ]
@@ -2445,15 +2445,15 @@ export default {
     {
       en: [
         "leave the room and remove the equipment before speaking, or use the phone system",
-        "lower the mask to speak",
-        "speak through the mask without lowering it",
-        "step into the corridor still wearing them"
+        "lower the mask just below the nose to articulate words clearly",
+        "speak through the mask without lowering it to maintain the seal",
+        "step into the corridor still wearing the gown and mask to talk"
       ],
       ar: [
         "مغادرة الغرفة وخلع المعدات قبل التحدث، أو استخدام نظام الهاتف",
-        "خفض الكمام للتحدث",
-        "التحدث من خلال الكمام دون خفضه",
-        "الخطو إلى الممر مع ارتدائها"
+        "خفض القناع قليلاً أسفل الأنف لتوضيح الكلمات بشكل جيد",
+        "التحدث عبر القناع دون خفضه للحفاظ على الإحكام",
+        "الخطوة إلى الممر مع ارتداء القفازات والقناع للحديث"
       ]
     },
     {
@@ -2473,85 +2473,85 @@ export default {
     {
       en: [
         "there is a risk of splashing blood or body fluids",
-        "the patient has a rash",
-        "the patient is in a side room",
-        "the nurse wears glasses"
+        "the patient presents with a visible skin rash",
+        "the patient is isolated in a private side room",
+        "the nurse is wearing prescription eyeglasses"
       ],
       ar: [
         "وجود خطر تطاير الدم أو سوائل الجسم",
-        "إصابة المريض بطفح جلدي",
-        "وجود المريض في غرفة جانبية",
-        "ارتداء الممرض نظارات"
+        "عندما يظهر لدى المريض طفح جلدي واضح",
+        "عندما يكون المريض معزولاً في غرفة جانبية خاصة",
+        "عندما يرتدي الممرض نظارات طبية وصفية"
       ]
     },
     {
       en: [
         "keep it closed and covering the front of the body",
-        "make it easier to remove",
-        "improve appearance",
-        "prevent it from being reused"
+        "facilitate a quicker removal process during doffing",
+        "improve the overall professional appearance of the staff",
+        "prevent the gown from being accidentally reused later"
       ],
       ar: [
         "إبقاؤه مغلقاً ويغطي الجزء الأمامي من الجسم",
-        "تسهيل خلعه",
-        "تحسين المظهر",
-        "منع إعادة استخدامه"
+        "تسهيل عملية إزالة أسرع أثناء خلع الملابس الواقية",
+        "تحسين المظهر المهني العام للعاملين في القطاع الصحي",
+        "منع إعادة استخدام القفازات عن طريق الخطأ في وقت لاحق"
       ]
     },
     {
       en: [
         "leave the area and refit or replace it before continuing",
-        "continue because it is close enough",
-        "tape it to the face",
-        "use a surgical mask over it"
+        "proceed with care assuming the seal is adequate enough",
+        "secure the fit by applying medical tape directly to the skin",
+        "place a standard surgical mask over the respirator"
       ],
       ar: [
         "مغادرة المكان وإعادة ضبطه أو استبداله قبل المتابعة",
-        "المتابعة لأنه قريب بدرجة كافية",
-        "تثبيته بشريط لاصق على الوجه",
-        "استخدام كمام جراحي فوقه"
+        "متابعة الرعاية بافتراض أن الإحكام كافٍ للاستخدام",
+        "تثبيت الإحكام بتطبيق شريط طبي لاصق مباشرة على الجلد",
+        "وضع قناع جراحي قياسي فوق جهاز التنفس الواقي"
       ]
     },
     {
       en: [
         "stop, remove gloves, perform hand hygiene and report the exposure for assessment",
-        "continue and wash at the end of the shift",
-        "wipe the face with alcohol",
-        "say nothing because nothing happened"
+        "finish the current task and wash hands thoroughly at the end of the shift",
+        "immediately wipe the contaminated facial area with antiseptic alcohol",
+        "remain silent because no visible injury or symptom has occurred"
       ],
       ar: [
         "التوقف، خلع القفازات، إجراء نظافة اليدين والإبلاغ عن التعرض للتقييم",
-        "المتابعة والغسل في نهاية المناوبة",
-        "مسح الوجه بالكحول",
-        "عدم قول شيء لعدم حدوث شيء"
+        "إنهاء المهمة الحالية وغسل اليدين بشكل شامل في نهاية الوردية",
+        "مسح منطقة الوجه الملوثة فوراً باستخدام الكحول المطهر",
+        "البقاء صامتاً لأن لا إصابة مرئية أو أعراض قد ظهرت"
       ]
     },
     {
       en: [
         "Remove gloves first, fold the gown inside out, take the mask off by the straps, then clean hands",
-        "Remove everything quickly and clean hands once",
-        "Remove the mask first then the gown",
-        "Remove equipment in the corridor"
+        "Doff all protective items rapidly and perform hand hygiene a single time",
+        "Take off the face mask initially and then remove the protective gown",
+        "Undress the personal protective equipment in the hospital corridor"
       ],
       ar: [
         "خلع القفازات أولاً، طي الرداء للداخل، إزالة الكمام من الأشرطة، ثم تنظيف اليدين",
-        "خلع كل شيء بسرعة وتطهير اليدين مرة واحدة",
-        "خلع الكمام أولاً ثم الرداء",
-        "خلع المعدات في الممر"
+        "خلع جميع العناصر الواقية بسرعة وأداء نظافة اليدين مرة واحدة",
+        "إزالة قناع الوجه أولاً ثم خلع الرداء الواقي الطبي",
+        "خلع معدات الوقاية الشخصية في ممر المستشفى الداخلي"
       ]
     },
     {
       en: [
         "contact precautions with dedicated equipment and hand hygiene at every exit",
-        "a mask for all visitors",
-        "cleaning the bay twice a day",
-        "moving the other patient without precautions"
+        "requiring all visitors to wear surgical masks upon entering the shared bay",
+        "wiping down all non-critical surfaces in the bay with disinfectant twice daily",
+        "transferring the other patient to a different room without specific precautions"
       ],
       ar: [
         "احتياطات التلامس مع معدات مخصصة ونظافة اليدين عند كل خروج",
-        "كمام لكل الزوار",
-        "تنظيف الغرفة مرتين يومياً",
-        "نقل المريض الآخر بدون احتياطات"
+        "إلزام جميع الزوار بارتداء الكمامات الجراحية عند دخول الغرفة المشتركة",
+        "مسح جميع الأسطح غير الحرجة في الغرفة بمطهر معقم مرتين يوميًا",
+        "نقل المريض الآخر إلى غرفة مختلفة دون اتخاذ إجراءات وقائية محددة"
       ]
     }
   ],
@@ -2559,169 +2559,169 @@ export default {
     {
       en: [
         "Airborne",
-        "Contact",
-        "Droplet",
-        "Standard"
+        "Contact precautions required",
+        "Droplet precautions needed",
+        "Standard precautions apply"
       ],
       ar: [
         "هوائية",
-        "تلامس",
-        "رشاش",
-        "قياسية"
+        "الاحتياطات التماسية مطلوبة",
+        "الاحتياطات الرذاذية مطلوبة",
+        "الاحتياطات القياسية تطبق"
       ]
     },
     {
       en: [
         "gloves and gown for every entry plus dedicated equipment",
-        "a surgical mask only",
-        "a respirator",
-        "no special measures"
+        "Wearing a surgical mask only for room entry without gloves or gown",
+        "Using a fit-tested respirator for all contact instead of gown and gloves",
+        "No additional protective measures are needed beyond standard precautions"
       ],
       ar: [
         "قفازات ورداء مع كل دخول بالإضافة إلى معدات مخصصة",
-        "كمام جراحي فقط",
-        "مرشح",
-        "لا توجد إجراءات خاصة"
+        "ارتداء قناع جراحي فقط عند دخول الغرفة دون قفازات أو ثوب",
+        "استخدام جهاز تنفس مجرب الملاءمة لجميع حالات التماس بدلاً من الثوب والقفازات",
+        "لا توجد تدابير وقائية إضافية مطلوبة بخلاف الاحتياطات القياسية"
       ]
     },
     {
       en: [
         "Outside the room, stocked and ready",
-        "Inside the room",
-        "At the nurses’ station",
-        "In the sluice room"
+        "Place the trolley inside the patient room",
+        "Store the trolley at the nurses' station",
+        "Keep the trolley in the sluice room area"
       ],
       ar: [
         "خارج الغرفة، ومجهزة وجاهزة",
-        "داخل الغرفة",
-        "في محطة الممرضين",
-        "في غرفة الأدوات"
+        "ضع العربة داخل غرفة المريض",
+        "خزن العربة في محطة التمريض",
+        "احتفظ بالعربة في منطقة غرفة القذارة"
       ]
     },
     {
       en: [
         "for close contact with staff and visitors",
-        "only during procedures",
-        "never",
-        "only when leaving the ward"
+        "Mask required only during aerosol procedures",
+        "Mask is never required for this patient",
+        "Mask needed only when leaving the ward"
       ],
       ar: [
         "للاتصال القريب مع الطاقم والزوار",
-        "فقط أثناء الإجراءات",
-        "أبداً",
-        "فقط عند مغادرة الجناح"
+        "الكمامة مطلوبة فقط أثناء إجراءات الهباء الجوي",
+        "الكمامة غير مطلوبة أبداً لهذا المريض",
+        "الكمامة مطلوبة فقط عند مغادرة الجناح"
       ]
     },
     {
       en: [
         "A patient with Clostridioides difficile diarrhoea",
-        "A patient with a healed wound",
-        "A patient with hypertension",
-        "A patient awaiting physiotherapy"
+        "A patient with a fully healed surgical wound and no drainage",
+        "A patient with controlled hypertension only and no infection risk",
+        "A patient scheduled for physiotherapy session later today"
       ],
       ar: [
         "مريض مصاب بإسهال كلوستريديوديس ديفيسيل",
-        "مريض بجرح ملتئم",
-        "مريض مصاب بارتفاع ضغط الدم",
-        "مريض ينتظر العلاج الطبيعي"
+        "مريض بجروح جراحية ملتئمة بالكامل دون إفرازات",
+        "مريض بارتفاع ضغط الدم المتحكم فيه فقط دون خطر عدوى",
+        "مريض مجدول لجلسة علاج طبيعي في وقت لاحق اليوم"
       ]
     },
     {
       en: [
         "Fewer entries reduce contamination risk and leave the patient less disturbed",
-        "It saves gloves only",
-        "It is required by law",
-        "It reduces documentation"
+        "Clustering care only reduces glove consumption",
+        "Clustering care is mandated by hospital policy",
+        "Clustering care decreases charting workload"
       ],
       ar: [
         "عمليات الدخول الأقل تقلل خطر التلوث وتترك المريض منزعجاً بشكل أقل",
-        "توفير القفازات فقط",
-        "مطلوب بموجب القانون",
-        "يقلل التوثيق"
+        "تجميع الرعاية يقلل استهلاك القفازات فقط",
+        "تجميع الرعاية مطلوب بموجب سياسة المستشفى",
+        "تجميع الرعاية يقلل عبء عمل التوثيق"
       ]
     },
     {
       en: [
         "explain the reason in plain words and increase contact and stimulation",
-        "tell them it is hospital policy",
-        "limit visits to reduce risk",
-        "say nothing to avoid upsetting them"
+        "State it is required by hospital infection-control policy without further explanation",
+        "Restrict all visitors to the room to lower transmission risk to others",
+        "Remain silent to prevent causing the patient further emotional distress"
       ],
       ar: [
         "شرح السبب بكلمات بسيطة وزيادة التواصل والتحفيز",
-        "إخباره بأنها سياسة المستشفى",
-        "تقييد الزيارات لتقليل الخطر",
-        "عدم قول شيء لتجنب إزعاجهم"
+        "أوضح أنه مطلوب حسب سياسة مكافحة العدوى في المستشفى دون توضيح إضافي",
+        "قصر جميع الزوار على الغرفة لتقليل خطر الانتقال للآخرين",
+        "التزام الصمت لمنع التسبب في ضيق نفسي إضافي للمريض"
       ]
     },
     {
       en: [
         "Clean and disinfect it first, according to policy",
-        "Remove it as it is and clean later",
-        "Leave it in the room permanently",
-        "Wipe it with a dry cloth"
+        "Take the equipment out unchanged and decontaminate it at a later time",
+        "Keep the equipment inside the isolation room for the entire stay",
+        "Rub the surface only with a dry cloth before removing it"
       ],
       ar: [
         "التنظيف والتطهير أولاً، وفقاً للسياسة",
-        "إزالتها كما هي وتنظيفها لاحقاً",
-        "تركها في الغرفة بشكل دائم",
-        "مسحها بقطعة قماش جافة"
+        "أخرج المعدات كما هي وعقمها في وقت لاحق",
+        "اترك المعدات داخل غرفة العزل طوال فترة الإقامة",
+        "امسح السطح بقطعة قماش جافة فقط قبل إخراجه"
       ]
     },
     {
       en: [
         "apply a surgical mask to the patient, notify the department and plan the route",
-        "send the patient alone",
-        "remove the precautions for the trip",
-        "cancel the scan indefinitely"
+        "Dispatch the patient to radiology unaccompanied and without a protective mask",
+        "Suspend airborne precautions temporarily for the duration of the transport",
+        "Cancel the scheduled imaging study indefinitely until precautions are lifted"
       ],
       ar: [
         "وضع كمام جراحي للمريض، إبلاغ القسم وتخطيط المسار",
-        "إرسال المريض بمفرده",
-        "إلغاء الاحتياطات للرحلة",
-        "إلغاء التصوير إلى أجل غير مسمى"
+        "أرسل المريض إلى الأشعة دون مرافق ودون كمامة واقية",
+        "أوقف احتياطات العدوى المنقولة بالهواء مؤقتاً أثناء النقل",
+        "ألغِ دراسة التصوير المجدولة إلى أجل غير مسمى حتى رفع الاحتياطات"
       ]
     },
     {
       en: [
         "explain the risk clearly, offer alternatives such as a phone call and follow the policy on visiting",
-        "allow the visit without protection",
-        "remove the patient from precautions",
-        "argue and then ignore it"
+        "Permit the visitor to enter the room without wearing the required protective gown",
+        "Discontinue contact precautions for the patient so the visitor can enter freely",
+        "Engage in a heated argument with the visitor then take no further action"
       ],
       ar: [
         "شرح الخطر بوضوح، تقديم بدائل مثل المكالمة الهاتفية واتباع سياسة الزيارة",
-        "السماح بالزيارة دون حماية",
-        "إزالة المريض من الاحتياطات",
-        "الجدال ثم تجاهل الأمر"
+        "اسمح للزائر بدخول الغرفة دون ارتداء الرداء الواقي المطلوب",
+        "أوقف احتياطات الاتصال للمريض حتى يتمكن الزائر من الدخول بحرية",
+        "ادخل في جدال حاد مع الزائر ثم لا تتخذ أي إجراء آخر"
       ]
     },
     {
       en: [
         "start contact precautions, dedicate equipment and ask about isolation or cohorting",
-        "wait for the culture result",
-        "move the other patient without precautions",
-        "close the bay to all visitors"
+        "Delay implementing any precautions until the laboratory culture result returns",
+        "Transfer the roommate to another bed without applying contact precautions",
+        "Prohibit all visitors from entering the entire bay area immediately"
       ],
       ar: [
         "بدء احتياطات التلامس، تخصيص المعدات والسؤال عن العزل أو التجميع",
-        "انتظار نتيجة المزرعة",
-        "نقل المريض الآخر دون احتياطات",
-        "إغلاق الجناح أمام كل الزوار"
+        "أجل تنفيذ أي احتياطات حتى تعود نتيجة الزرع المخبري",
+        "انقل المريض الآخر إلى سرير آخر دون تطبيق احتياطات الاتصال",
+        "امنع جميع الزوار من دخول منطقة الجناح بالكامل فوراً"
       ]
     },
     {
       en: [
         "Frequent visits, orientation, mobility plan and early review of the precaution",
-        "Restricting visitors and keeping the door shut",
-        "Sedation for agitation",
-        "Only essential entries"
+        "Restrict all family visitors and maintain the isolation room door closed continuously",
+        "Administer prescribed sedative medication to manage agitation resulting from isolation",
+        "Permit only essential staff entries into the room for required care tasks only"
       ],
       ar: [
         "الزيارات المتكررة، التوجيه، خطة الحركة والمراجعة المبكرة للاحتياط",
-        "تقييد الزوار وإبقاء الباب مغلقاً",
-        "المهدئات للهياج",
-        "الزيارات الضرورية فقط"
+        "تقييد جميع الزيارات العائلية وإبقاء باب غرفة العزل مغلقاً بشكل مستمر",
+        "إعطاء دواء مهدئ موصوف للسيطرة على الهياج الناتج عن العزل",
+        "السماح فقط بدخول الطاقم الأساسي للغرفة لمهام الرعاية المطلوبة فقط"
       ]
     }
   ],
@@ -2729,15 +2729,15 @@ export default {
     {
       en: [
         "The diluent used to give an intravenous antibiotic",
-        "Urine in a catheter bag",
-        "Vomit in a bowl",
-        "Drain fluid"
+        "Urine volume measured in a closed catheter drainage bag",
+        "Emesis collected and measured in a graduated basin",
+        "Surgical drain output recorded in a calibrated container"
       ],
       ar: [
         "المخفف المستخدم لإعطاء مضاد حيوي وريدي",
-        "البول في كيس القسطرة",
-        "القيء في وعاء",
-        "سائل التصريف"
+        "حجم البول المقاس في كيس تصريف القسطرة المغلق",
+        "القيء المجموع والمقاس في حوض مدرج",
+        "مخرجات المصرف الجراحي المسجلة في وعاء معاير"
       ]
     },
     {
@@ -2757,15 +2757,15 @@ export default {
     {
       en: [
         "more fluid in than out over the period",
-        "the patient is well hydrated",
-        "the kidneys are failing",
-        "the patient is dehydrated"
+        "intake exceeds output during the measured period",
+        "renal function has deteriorated significantly now",
+        "output exceeds intake during the measured period"
       ],
       ar: [
         "سوائل داخلة أكثر من الخارجة خلال الفترة",
-        "المريض مرطب جيداً",
-        "الكلى تفشل",
-        "المريض مصاب بالجفاف"
+        "الكمية الداخلة تتجاوز الخارجة خلال الفترة المقاسة",
+        "وظيفة الكلى تدهورت بشكل ملحوظ الآن",
+        "الكمية الخارجة تتجاوز الداخلة خلال الفترة المقاسة"
       ]
     },
     {
@@ -2785,113 +2785,113 @@ export default {
     {
       en: [
         "report it as possible oliguria and check for causes such as obstruction or dehydration",
-        "record it and continue",
-        "give a diuretic",
-        "increase oral fluids rapidly"
+        "document the finding in the chart and continue routine monitoring without further action",
+        "administer a prescribed diuretic medication to increase urinary output immediately",
+        "encourage the patient to drink large volumes of oral fluids quickly to correct the deficit"
       ],
       ar: [
         "الإبلاغ عنها كقلة بول محتملة والبحث عن أسباب مثل الانسداد أو الجفاف",
-        "تسجيلها والمتابعة",
-        "إعطاء مدر للبول",
-        "زيادة السوائل الفموية بسرعة"
+        "توثيق النتيجة في السجل ومتابعة المراقبة الروتينية دون اتخاذ إجراء إضافي",
+        "إعطاء دواء مدر للبول موصوف لزيادة الإخراج البولي فوراً",
+        "تشجيع المريض على شرب كميات كبيرة من السوائل الفموية بسرعة لتصحيح العجز"
       ]
     },
     {
       en: [
         "Dizziness on standing and a rising creatinine",
-        "A dry mouth only",
-        "A weight stable for a week",
-        "Normal skin turgor"
+        "Persistent dry oral mucosa despite frequent water intake",
+        "Body weight unchanged over seven consecutive days",
+        "Skin elasticity remains within expected normal limits"
       ],
       ar: [
         "دوخة عند الوقوف وارتفاع الكرياتينين",
-        "جفاف الفم فقط",
-        "وزن مستقر لمدة أسبوع",
-        "مرونة الجلد الطبيعية"
+        "جفاف مستمر في الغشاء المخاطي للفم رغم شرب الماء المتكرر",
+        "ثبات وزن الجسم على مدى سبعة أيام متتالية",
+        "مرونة الجلد تبقى ضمن الحدود الطبيعية المتوقعة"
       ]
     },
     {
       en: [
         "escalate for review of fluid status and oxygen needs",
-        "increase intravenous fluids",
-        "record the balance and wait",
-        "restrict all fluids without an order"
+        "increase intravenous fluid infusion rate",
+        "document the fluid balance and await further orders",
+        "withhold all oral and IV fluids without physician order"
       ],
       ar: [
         "التصعيد لمراجعة حالة السوائل واحتياجات الأكسجين",
-        "زيادة السوائل الوريدية",
-        "تسجيل التوازن والانتظار",
-        "تقييد جميع السوائل بدون أمر"
+        "زيادة معدل ضخ السوائل الوريدية",
+        "توثيق ميزان السوائل وانتظار أوامر إضافية",
+        "حجب جميع السوائل الفموية والوريدية دون أمر طبي"
       ]
     },
     {
       en: [
         "A patient can become dehydrated even with normal measured output",
-        "It can be measured from the chart",
-        "It is always 500 ml exactly",
-        "It does not change in fever"
+        "It cannot be measured accurately from routine intake and output charts",
+        "It varies significantly and is never a fixed volume like 500 ml",
+        "It increases noticeably during fever due to elevated body temperature"
       ],
       ar: [
         "يمكن أن يصاب المريض بالجفاف حتى مع الإخراج المقاس الطبيعي",
-        "يمكن قياسه من المخطط",
-        "دائماً 500 مل بالضبط",
-        "لا يتغير مع الحمى"
+        "لا يمكن قياسه بدقة من جداول المدخلات والمخرجات الروتينية",
+        "يختلف بشكل كبير ولا يمثل حجماً ثابتاً مثل 500 مل",
+        "يزيد بشكل ملحوظ أثناء الحمى بسبب ارتفاع درجة حرارة الجسم"
       ]
     },
     {
       en: [
         "Measuring each drink and adding intravenous volumes at the time",
-        "Estimating at the end of the shift",
-        "Recording only what the patient remembers",
-        "Counting cups without volume"
+        "Estimating total intake retrospectively during shift handover documentation",
+        "Documenting only the volumes the patient recalls consuming that shift",
+        "Counting empty containers without measuring actual fluid volume"
       ],
       ar: [
         "قياس كل مشروب وإضافة الحجم الوريدي في وقتها",
-        "التقدير في نهاية المناوبة",
-        "تسجيل ما يتذكره المريض فقط",
-        "عد الأكواب بدون حجم"
+        "تقدير إجمالي المدخول بأثر رجعي أثناء توثيق تسليم المناوبة",
+        "توثيق الكميات التي يتذكر المريض استهلاكها فقط في المناوبة",
+        "عد الحاويات الفارغة دون قياس حجم السائل الفعلي"
       ]
     },
     {
       en: [
         "scan or assess for retention and escalate rather than record it as normal output",
-        "record the total as adequate output",
-        "give a diuretic",
-        "restrict fluids"
+        "Documenting the cumulative volume as sufficient urinary output despite retention signs",
+        "Administering a prescribed loop diuretic to increase urine production immediately",
+        "Restricting oral fluid intake to prevent further bladder distension episodes"
       ],
       ar: [
         "مسح أو تقييم الاحتباس والتصعيد بدلاً من تسجيله كإخراج طبيعي",
-        "تسجيل المجموع كإخراج كافٍ",
-        "إعطاء مدر للبول",
-        "تقييد السوائل"
+        "توثيق الحجم التراكمي كمخرج بولي كافٍ رغم علامات الاحتباس",
+        "إعطاء مدر حلقي موصوف لزيادة إنتاج البول فوراً",
+        "تقييد السوائل الفموية لمنع نوبات تمدد المثانة الإضافية"
       ]
     },
     {
       en: [
         "Weight loss, dry mucosa, postural drop and low urine output",
-        "Weight gain, raised jugular pressure and crackles",
-        "Bilateral oedema and breathlessness",
-        "Raised blood pressure with a full neck vein"
+        "Weight gain with elevated jugular venous pressure and bilateral lung crackles",
+        "Bilateral pitting oedema accompanied by dyspnoea on minimal exertion",
+        "Elevated blood pressure reading with visibly distended neck veins present"
       ],
       ar: [
         "فقدان الوزن، جفاف الأغشية المخاطية، الهبوط الانتصابي وانخفاض إخراج البول",
-        "زيادة الوزن، ارتفاع ضغط الوداجي والخرخرة",
-        "وذمة ثنائية الجانب وضيق نفس",
-        "ارتفاع ضغط الدم مع امتلاء وريد الرقبة"
+        "زيادة الوزن مع ارتفاع الضغط الوريدي الوداجي وطقطقة رئوية ثنائية",
+        "وذمة حفرية ثنائية مصحوبة بضيق تنفس عند أقل مجهود",
+        "قراءة ضغط دم مرتفعة مع أوردة عنق بارزة ومتمددة بوضوح"
       ]
     },
     {
       en: [
         "record it accurately and tell the team, then discuss strategies with the patient",
-        "record 1000 ml to match the order",
-        "stop all fluids for the rest of the day",
-        "say nothing to avoid a complaint"
+        "Recording only the prescribed one thousand millilitre limit in the fluid balance chart",
+        "Withholding all further oral fluids until the next twenty four hour period begins",
+        "Omitting the excess intake from documentation to prevent formal complaint escalation"
       ],
       ar: [
         "تسجيله بدقة وإخبار الفريق، ثم مناقشة الاستراتيجيات مع المريض",
-        "تسجيل 1000 مل لمطابقة الأمر",
-        "إيقاف جميع السوائل بقية اليوم",
-        "عدم قول شيء لتجنب الشكوى"
+        "تسجيل الحد الموصوف فقط ألف مليلتر في رسم توازن السوائل",
+        "حجب جميع السوائل الفموية الإضافية حتى بدء فترة الأربع والعشرين ساعة التالية",
+        "إغفال المدخول الزائد من التوثيق لمنع تصعيد الشكوى الرسمية"
       ]
     }
   ],
@@ -2913,155 +2913,155 @@ export default {
     {
       en: [
         "offering the toilet at set times rather than waiting to be asked",
-        "limiting fluids to reduce output",
-        "using pads for all patients",
-        "catheterising at night"
+        "restricting oral fluids deliberately to decrease urine volume produced",
+        "applying incontinence pads routinely to every patient regardless of need",
+        "inserting an indwelling catheter each night for overnight drainage only"
       ],
       ar: [
         "عرض المرحاض في أوقات محددة بدلاً من انتظار الطلب",
-        "تقييد السوائل لتقليل الإخراج",
-        "استخدام الفوط لجميع المرضى",
-        "القسطرة ليلاً"
+        "تقييد السوائل الفموية عمداً لتقليل حجم البول المنتج",
+        "وضع حفاظات سلس البول روتينياً لكل مريض بغض النظر عن الحاجة",
+        "إدخال قسطرة مقيمة كل ليلة للتصريف الليلي فقط"
       ]
     },
     {
       en: [
         "urinary obstruction",
-        "incontinence alone",
-        "staff convenience",
-        "confusion alone"
+        "managing incontinence only without clinical indication",
+        "placing a catheter for staff convenience rather than patient need",
+        "catheterising solely because the patient is confused"
       ],
       ar: [
         "انسداد البول",
-        "السلس وحده",
-        "راحة الطاقم",
-        "الارتباك وحده"
+        "إدارة السلس البولي فقط دون مؤشر سريري",
+        "وضع قسطرة لراحة الطاقم لا لحاجة المريض",
+        "القسطرة لمجرد أن المريض مشوش الذهن"
       ]
     },
     {
       en: [
         "below the bladder and off the floor",
-        "above the bladder",
-        "on the floor",
-        "on the bed beside the patient"
+        "positioning the drainage bag higher than the bladder level",
+        "resting the collection bag directly on the floor surface",
+        "leaving the bag on the mattress right next to the patient"
       ],
       ar: [
         "تحت المثانة وبعيداً عن الأرض",
-        "فوق المثانة",
-        "على الأرض",
-        "على السرير بجانب المريض"
+        "وضع كيس التصريف أعلى من مستوى المثانة",
+        "وضع كيس الجمع مباشرة على سطح الأرضية",
+        "ترك الكيس على الفراش بجانب المريض مباشرة"
       ]
     },
     {
       en: [
         "assess whether the catheter is still needed and consider alternatives",
-        "restrain the patient",
-        "insert a new catheter each time without review",
-        "tape it more firmly to the leg"
+        "applying physical restraints to prevent the patient from pulling the catheter",
+        "replacing the catheter each time it is removed without clinical reassessment",
+        "securing the catheter tubing more tightly to the thigh with tape"
       ],
       ar: [
         "تقييم ما إذا كانت القسطرة لا تزال مطلوبة والنظر في البدائل",
-        "تقييد المريض",
-        "إدخال قسطرة جديدة في كل مرة بدون مراجعة",
-        "تثبيتها بقوة أكبر في الساق"
+        "تطبيق قيود بدنية لمنع المريض من نزع القسطرة",
+        "استبدال القسطرة في كل مرة تُنزع دون إعادة تقييم سريري",
+        "تثبيت أنبوب القسطرة بإحكام أكبر على الفخذ بالشريط اللاصق"
       ]
     },
     {
       en: [
         "assist to the commode before sleep, night light, clear path and a quick response to the bell",
-        "restrict evening fluids",
-        "apply a pad and leave them",
-        "catheterise overnight"
+        "limiting fluid intake after dinner to reduce nighttime urine production",
+        "placing an absorbent pad and not checking the patient through the night",
+        "inserting an indwelling urinary catheter for the entire night period"
       ],
       ar: [
         "المساعدة للوصول إلى القصرية قبل النوم، ضوء ليلي، طريق واضح واستجابة سريعة للجرس",
-        "تقييد سوائل المساء",
-        "وضع فوطة وتركهم",
-        "تركيب قسطرة طوال الليل"
+        "تقليل تناول السوائل بعد العشاء لتقليل إنتاج البول الليلي",
+        "وضع وسادة ماصة وعدم تفقد المريض طوال الليل",
+        "إدخال قسطرة بولية مقيمة طوال فترة الليل"
       ]
     },
     {
       en: [
         "A patient who has not passed urine for six hours and feels suprapubic discomfort",
-        "A patient with normal output",
-        "A patient asking for water",
-        "A patient with a healed wound"
+        "a patient who voids adequate volumes at regular intervals without difficulty",
+        "a patient requesting a glass of water because they feel thirsty",
+        "a patient whose surgical incision has healed completely without issues"
       ],
       ar: [
         "مريض لم يتبول لمدة ست ساعات ويشعر بانزعاج فوق العانة",
-        "مريض بإخراج طبيعي",
-        "مريض يطلب الماء",
-        "مريض بجرح ملتئم"
+        "مريض يفرغ أحجاماً كافية بفترات منتظمة دون صعوبة",
+        "مريض يطلب كوب ماء لأنه يشعر بالعطش",
+        "مريض شُفي جرحه الجراحي تماماً دون مشاكل"
       ]
     },
     {
       en: [
         "Concentrated urine irritates the bladder and dehydration causes harm",
-        "It increases urine output",
-        "It causes constipation only",
-        "It has no effect at all"
+        "Fluid restriction concentrates urine which irritates the bladder lining and increases urgency",
+        "Dehydration from limiting drinks slows bowel motility and produces hard dry stool",
+        "Restricting fluids does not stop night wetting and instead creates new health risks"
       ],
       ar: [
         "البول المركز يهيج المثانة والجفاف يسبب الضرر",
-        "يزيد إخراج البول",
-        "يسبب الإمساك فقط",
-        "ليس له تأثير أبداً"
+        "تقييد السوائل يركز البول مما يهيج بطانة المثانة ويزيد الإلحاح",
+        "الجفاف من تقليل المشروبات يبطئ حركة الأمعاء وينتج برازاً صلباً جافاً",
+        "تقييد السوائل لا يوقف التبول الليلي بل يخلق مخاطر صحية جديدة"
       ]
     },
     {
       en: [
         "Frequent checks, gentle cleansing and a barrier cream",
-        "A pad changed once a shift",
-        "Frequent washing with soap",
-        "Fluid restriction"
+        "Changing a pad only once per shift leaves moisture against skin for many hours",
+        "Washing repeatedly with soap strips protective oils and damages the acid mantle",
+        "Limiting fluid intake concentrates urine which increases skin irritation from leaks"
       ],
       ar: [
         "الفحوصات المتكررة، التنظيف اللطيف الكريم العازل",
-        "فوطة تُغيَّر مرة في المناوبة",
-        "الغسيل المتكرر بالصابون",
-        "تقييد السوائل"
+        "تغيير الفوطة مرة كل مناوبة يترك الرطوبة على الجلد لساعات طويلة",
+        "الغسيل المتكرر بالصابون يزيل الزيوت الواقية ويضر بالغطاء الحمضي",
+        "تقييد تناول السوائل يركز البول مما يزيد تهيج الجلد من التسرب"
       ]
     },
     {
       en: [
         "a bladder management programme with scanning and intermittent catheterisation as prescribed",
-        "indwelling catheter for life without review",
-        "waiting for the patient to feel the need",
-        "fluid restriction"
+        "Leaving an indwelling catheter in place indefinitely without scheduled review increases urinary tract infection risk",
+        "Waiting for bladder sensation that will never return allows overdistension and causes renal damage",
+        "Restricting fluid intake does not restore bladder control and leads to dehydration complications"
       ],
       ar: [
         "برنامج لإدارة المثانة مع الفحص والالقسطرة المتقطعة حسب الوصفة",
-        "قسطرة دائمية مدى الحياة بدون مراجعة",
-        "انتظار المريض للشعور بالحاجة",
-        "تقييد السوائل"
+        "ترك القسطرة الساكنة في مكانها إلى أجل غير مسمى دون مراجعة مجدولة يرفع خطر عدوى المسالك البولية",
+        "انتظار إحساس المثانة الذي لن يعود يسمح بالامتلاء الزائد ويسبب تلف الكلى",
+        "تقييد تناول السوائل لا يستعيد السيطرة على المثانة ويؤدي لمضاعفات الجفاف"
       ]
     },
     {
       en: [
         "screen for infection, constipation, retention and drugs, and escalate",
-        "accept it as ageing",
-        "catheterise immediately",
-        "restrict fluids"
+        "Assuming new incontinence is normal ageing delays treatment of reversible causes",
+        "Inserting a catheter right away introduces infection risk before assessment is done",
+        "Cutting back fluids worsens dehydration and can precipitate acute confusion"
       ],
       ar: [
         "فحص العدوى، الإمساك، الاحتباس والأدوية، والتصعيد",
-        "قبوله كجزء من الشيخوخة",
-        "القسطرة فوراً",
-        "تقييد السوائل"
+        "افتراض أن السلس الجديد هو شيخوخة طبيعية يؤخر علاج الأسباب القابلة للعكس",
+        "إدخال القسطرة فوراً يدخل خطر العدوى قبل إكمال التقييم",
+        "تقليل السوائل يفاقم الجفاف وقد يثير الارتباك الحاد"
       ]
     },
     {
       en: [
         "Scheduled toileting with assistance, a commode within reach and hip precautions respected",
-        "A pad and bed rest",
-        "An indwelling catheter until discharge",
-        "Fluid restriction at night"
+        "Relying on pads while keeping the patient on bed rest promotes skin breakdown and deconditioning",
+        "Keeping an indwelling catheter until discharge increases infection risk and delays mobility",
+        "Limiting evening fluids does not prevent leakage and contributes to dehydration risk"
       ],
       ar: [
         "التبول الموقوت مع المساعدة، توفير قصرية في متناول اليد واحترام احتياطات الورك",
-        "فوطة وراحت السرير",
-        "قسطرة دائمية حتى الخروج",
-        "تقييد السوائل ليلاً"
+        "الاعتماد على الفوط مع إبقاء المريض في الفراش يعزز انهيار الجلد ونقص اللياقة",
+        "إبقاء القسطرة الدائمة حتى الخروج يزيد خطر العدوى ويؤخر الحركة",
+        "تقييد سوائل المساء لا يمنع التسرب ويساهم في خطر الجفاف"
       ]
     }
   ],
@@ -3069,15 +3069,15 @@ export default {
     {
       en: [
         "increases lung volume and reduces the work of breathing",
-        "reduces blood pressure",
-        "prevents vomiting",
-        "slows the heart rate"
+        "decreases venous return and lowers systemic arterial pressure",
+        "lowers aspiration risk by keeping gastric contents down",
+        "decreases sympathetic drive and slows the cardiac rate"
       ],
       ar: [
         "يزيد حجم الرئة ويقلل جهد التنفس",
-        "يقلل ضغط الدم",
-        "يمنع القيء",
-        "يبطئ معدل ضربات القلب"
+        "يقلل العائد الوريدي ويخفض الضغط الشرياني الجهازي",
+        "يقلل خطر الاستنشاق بإبقاء محتويات المعدة لأسفل",
+        "يقلل الدافع الودي ويبطئ معدل القلب"
       ]
     },
     {
@@ -3097,141 +3097,141 @@ export default {
     {
       en: [
         "gravity to move secretions toward larger airways",
-        "pressure on the chest",
-        "cold air",
-        "suction alone"
+        "manual percussion and vibration applied to the chest wall",
+        "cool humidified gas delivered through a face mask",
+        "mechanical suctioning without any positional change"
       ],
       ar: [
         "الجاذبية لتحريك الإفرازات نحو المسالك الهوائية الأكبر",
-        "الضغط على الصدر",
-        "الهواء البارد",
-        "الشفط وحده"
+        "القرع اليدوي والاهتزاز المطبق على جدار الصدر",
+        "غاز بارد مرطب يسلم عبر قناع الوجه",
+        "الشفط الميكانيكي دون أي تغيير في الوضعية"
       ]
     },
     {
       en: [
         "a patient with raised intracranial pressure",
-        "a patient with a cough",
-        "a patient with a cold",
-        "a patient with a healed fracture"
+        "a patient experiencing an acute productive cough episode",
+        "a patient with active upper respiratory tract infection",
+        "a patient with a recently consolidated bone fracture"
       ],
       ar: [
         "مريض بارتفاع الضغط داخل القحف",
-        "مريض يعاني من السعال",
-        "مريض يعاني من نزلة برد",
-        "مريض بجرح ملتئم"
+        "مريض يعاني من نوبة سعال حاد منتج للبلغم",
+        "مريض بعدوى نشطة في الجهاز التنفسي العلوي",
+        "مريض بكسر عظمي ملتئم حديثا"
       ]
     },
     {
       en: [
         "stop the position, sit them up and reassess",
-        "continue for the full session",
-        "increase the tilt",
-        "give water and continue"
+        "maintain the head-down tilt until the planned time ends",
+        "steepen the Trendelenburg angle to improve drainage flow",
+        "offer oral fluids while keeping the dependent position"
       ],
       ar: [
         "إيقاف الوضعية، إجلساؤه وإعادة التقييم",
-        "الاستمرار طوال الجلسة كاملة",
-        "زيادة الميل",
-        "إعطاء الماء والمتابعة"
+        "الحفاظ على الميل الرأسي للرأس حتى ينتهي الوقت المحدد",
+        "زيادة زاوية ترندلينبورغ لتحسين تدفق التصريف",
+        "تقديم سوائل فموية مع إبقاء الوضعية المعتمدة"
       ]
     },
     {
       en: [
         "Before meals and before physiotherapy",
-        "Immediately after a large meal",
-        "During the night",
-        "Only when the patient asks"
+        "schedule the session right after a heavy meal is eaten",
+        "perform the procedure during sleeping hours at night",
+        "wait until the patient specifically requests the therapy"
       ],
       ar: [
         "قبل الوجبات وقبل العلاج الطبيعي",
-        "فورا بعد وجبة كبيرة",
-        "خلال الليل",
-        "فقط عندما يطلب المريض"
+        "جدولة الجلسة مباشرة بعد تناول وجبة ثقيلة",
+        "إجراء العملية خلال ساعات النوم ليلاً",
+        "الانتظار حتى يطلب المريض العلاج تحديداً"
       ]
     },
     {
       en: [
         "Saturation improved and the patient is breathing more easily",
-        "The patient is asleep",
-        "The chart is complete",
-        "The position was held for the full time"
+        "the patient falls asleep immediately after the session ends",
+        "documentation of the procedure is fully completed on time",
+        "the prescribed position was maintained for the entire duration"
       ],
       ar: [
         "تحسن التشبع ويتنفس المريض بسهولة أكبر",
-        "المريض نائم",
-        "المخطط مكتمل",
-        "تم الحفاظ على الوضعية طوال الوقت"
+        "ينام المريض فور انتهاء الجلسة مباشرة",
+        "توثيق الإجراء مكتمل بالكامل في الوقت المحدد",
+        "الوضعية الموصوفة استمرت للمدة الكاملة المحددة"
       ]
     },
     {
       en: [
         "It guides the next session toward what worked",
-        "It is needed for billing",
-        "It replaces the observation chart",
-        "It proves the patient cooperated"
+        "It satisfies mandatory insurance and reimbursement documentation requirements",
+        "It substitutes for the mandatory respiratory observation and monitoring chart",
+        "It confirms the patient actively participated in the therapy session"
       ],
       ar: [
         "يوجه الجلسة القادمة نحو ما نجح",
-        "مطلوب للفوترة",
-        "يستبدل مخطط الملاحظة",
-        "يثبت أن المريض تعاون"
+        "يلبي متطلبات التوثيق الإلزامية للتأمين والسداد",
+        "يحل محل مخطط المراقبة والتنفس الإلزامي",
+        "يؤكد مشاركة المريض الفعالة في جلسة العلاج"
       ]
     },
     {
       en: [
         "modified to a tolerated position with other clearance techniques added",
-        "abandoned permanently",
-        "performed flat regardless",
-        "replaced by suction only"
+        "Discontinue postural drainage indefinitely and document the patient intolerance",
+        "Proceed with the standard flat head-down position despite respiratory distress",
+        "Substitute the entire regimen with nasotracheal suctioning as sole intervention"
       ],
       ar: [
         "معدل إلى وضعية يتم تحملها مع إضافة تقنيات تنظيف أخرى",
-        "التخلي عنه نهائياً",
-        "إجراؤه بشكل مسطح بغض النظر",
-        "استبداله بالشفط وحده"
+        "إيقاف التصريف الوضعي نهائياً وتوثيق عدم تحمل المريض",
+        "المتابعة بوضعية الاستلقاء المسطحة بالرأس لأسفل رغم ضيق التنفس",
+        "استبدال النظام بالكامل بالشفط الأنفي القصبي كتدخل وحيد"
       ]
     },
     {
       en: [
         "avoid head-down positions and use alternatives such as huffing and supported coughing",
-        "use full postural drainage",
-        "suction every hour",
-        "withhold all clearance"
+        "Perform standard postural drainage with full Trendelenburg positioning included",
+        "Perform nasotracheal suctioning on a strict hourly schedule around the clock",
+        "Withhold all airway clearance interventions until surgical clearance obtained"
       ],
       ar: [
         "تجنب وضعيات الرأس للأسفل واستخدام بدائل مثل الزفير القسري (huffing) والسعال المدعوم",
-        "استخدام التصريف الوضعي الكامل",
-        "الشفط كل ساعة",
-        "الامتناع عن كل التنظيف"
+        "إجراء التصريف الوضعي القياسي متضمناً وضعية ترندلينبورغ الكاملة",
+        "إجراء الشفط الأنفي القصبي على جدول زمني صارم كل ساعة على مدار الساعة",
+        "حجب جميع تدخلات تنظيف المجاري الهوائية حتى الحصول على تصريح جراحي"
       ]
     },
     {
       en: [
         "maintain the position with planned checks and document the response and duration",
-        "return to supine immediately",
-        "leave the patient unmonitored",
-        "stop the sedation"
+        "Reposition the patient back to supine immediately despite improved oxygenation",
+        "Maintain prone position without scheduled monitoring or vital sign checks",
+        "Discontinue the continuous sedation infusion following the position change"
       ],
       ar: [
         "الحفاظ على الوضعية مع فحوصات مخطط لها وتوثيق الاستجابة والمدة",
-        "العودة للوضع الظهري فوراً",
-        "ترك المريض بدون مراقبة",
-        "إيقاف التخدير"
+        "إعادة المريض لوضعية الاستلقاء فوراً رغم تحسن الأوكسجة",
+        "الحفاظ على وضعية الانبطاح دون مراقبة مجدولة أو فحص العلامات الحيوية",
+        "إيقاف التسريب المستمر للتخدير بعد تغيير الوضعية"
       ]
     },
     {
       en: [
         "A short modified drainage session, huffing, hydration and reassessment",
-        "Long head-down sessions twice daily",
-        "Suctioning on a fixed schedule",
-        "Nebulised saline without assessment"
+        "Schedule prolonged head-down drainage sessions two times every day",
+        "Perform nasotracheal suctioning according to a fixed predetermined timetable",
+        "Administer nebulised saline therapy without prior respiratory assessment"
       ],
       ar: [
         "جلسة تصريف قصيرة معدلة، الزفير القسري، الترطيب وإعادة التقييم",
-        "جلسات طويلة للرأس للأسفل مرتين يومياً",
-        "الشفط في جدول زمني ثابت",
-        "ملح بخاخ بدون تقييم"
+        "جدولة جلسات تصريف مطولة بالرأس لأسفل مرتين كل يوم",
+        "إجراء الشفط الأنفي القصبي وفق جدول زمني ثابت ومحدد مسبقاً",
+        "إعطاء علاج الملح المبخر دون تقييم تنفسي مسبق"
       ]
     }
   ],
@@ -3239,15 +3239,15 @@ export default {
     {
       en: [
         "needing to use the toilet",
-        "wanting to read",
+        "wanting to read a book",
         "looking for a nurse",
-        "feeling cold"
+        "feeling cold in bed"
       ],
       ar: [
         "الحاجة لاستخدام المرحاض",
-        "رغبة القراءة",
-        "البحث عن ممرض",
-        "الشعور بالبرد"
+        "رغبة المريض في قراءة كتاب",
+        "بحث المريض عن ممرضة قريبة",
+        "شعور المريض بالبرد الشديد"
       ]
     },
     {
@@ -3268,14 +3268,14 @@ export default {
       en: [
         "Within reach without stretching",
         "On the wall behind the bed",
-        "On the floor",
+        "On the floor near the bed",
         "At the nurses’ station"
       ],
       ar: [
         "في متناول اليد دون تمدد",
-        "على الجدار خلف السرير",
-        "على الأرض",
-        "في محطة الممرضات"
+        "على الحائط خلف السرير",
+        "على الأرض بجانب السرير",
+        "في محطة الممرضات الرئيسية"
       ]
     },
     {
@@ -3295,15 +3295,15 @@ export default {
     {
       en: [
         "walk beside them on the weaker side and stay for the return",
-        "let them go alone as they have an aid",
-        "carry the frame for them",
-        "ask them to wait until later"
+        "allow the patient to ambulate independently with the frame without supervision",
+        "carry the walking frame ahead of the patient to the bathroom doorway",
+        "ask the patient to remain seated until a staff member becomes available"
       ],
       ar: [
         "المشي بجانبه على الجانب الأضعف والبقاء حتى العودة",
-        "السماح له بالذهاب وحده نظراً لوجود مساعدة",
-        "حمل المشاية نيابة عنه",
-        "الطلب منه الانتظار لوقت لاحق"
+        "السماح للمريض بالمشي بشكل مستقل مع الإطار دون إشراف مباشر",
+        "حمل إطار المشي أمام المريض حتى مدخل الحمام",
+        "طلب من المريض البقاء جالساً حتى يتوفر أحد أفراد الطاقم"
       ]
     },
     {
@@ -3315,93 +3315,93 @@ export default {
       ],
       ar: [
         "ضوء ليلي وقصرية بجانب السرير",
-        "ممر أكثر إشراقاً",
+        "ممر أكثر إضاءة",
         "إغلاق باب الغرفة",
-        "خفض حاجز السرير"
+        "خفض حافة السرير"
       ]
     },
     {
       en: [
         "assess consciousness, injury and pain before moving them",
-        "help them back into bed",
-        "check the bed height",
-        "call the family"
+        "assist the patient back into bed immediately",
+        "adjust the bed height to prevent further falls",
+        "notify the family members of the incident"
       ],
       ar: [
         "تقييم الوعي، الإصابة والألم قبل تحريكه",
-        "مساعدته في العودة للسرير",
-        "فحص ارتفاع السرير",
-        "اتصال بالعائلة"
+        "مساعدة المريض على العودة إلى السرير فوراً",
+        "تعديل ارتفاع السرير لمنع المزيد من السقوط",
+        "إبلاغ أفراد العائلة بالحادث"
       ]
     },
     {
       en: [
         "It records system factors to prevent recurrence, not clinical care",
-        "It replaces the clinical note",
-        "It assigns blame",
-        "It is optional"
+        "It replaces the clinical progress note documented in the patient's medical record",
+        "It identifies the specific staff member who is responsible for the error made",
+        "It serves as an optional administrative task assigned to the nursing unit staff"
       ],
       ar: [
         "يسجل عوامل النظام لمنع التكرار وليس الرعاية السريرية",
-        "يحل محل الملاحظة السريرية",
-        "يحدد اللوم",
-        "اختياري"
+        "يحل محل ملاحظة التقدم السريري الموثقة في السجل الطبي للمريض",
+        "يحدد عضو الطاقم المحدد المسؤول عن الخطأ المرتكب",
+        "يعمل كمهمة إدارية اختيارية مخصصة لموظفي وحدة التمريض"
       ]
     },
     {
       en: [
         "assist them and check for dizziness, and consider a bedside commode",
-        "tell them to wait until morning",
-        "restrain them",
-        "let them walk alone to preserve independence"
+        "instruct the patient to remain in bed until morning to completely avoid any injury risk",
+        "apply physical restraints to the bed frame to prevent the patient from any movement",
+        "allow the patient to walk to the toilet unassisted to maintain their full independence"
       ],
       ar: [
         "مساعدته والتحقق من الدوخة، والنظر في وضع قصرية بجانب السرير",
-        "إخباره بالانتظار حتى الصباح",
-        "تقييده",
-        "السماح له بالمشي وحده للحفاظ على الاستقلالية"
+        "تعليم المريض بالبقاء في السرير حتى الصباح لتجنب أي خطر إصابة تماماً",
+        "تطبيق قيود جسدية على إطار السرير لمنع المريض من أي حركة",
+        "السماح للمريض بالمشي إلى المرحاض دون مساعدة للحفاظ على استقلاليته الكاملة"
       ]
     },
     {
       en: [
         "keep them still, call for help and escalate for suspected fracture",
-        "help them walk to bed",
-        "sit them on the toilet to rest",
-        "apply ice and reassess in an hour"
+        "assist the patient to stand and walk slowly back to the bed",
+        "help the patient sit on the toilet seat to relieve hip pain",
+        "apply an ice pack to the hip and reassess the pain in an hour"
       ],
       ar: [
         "إبقاؤه ساكناً، طلب المساعدة والتصعيد للاشتباه بوجود كسر",
-        "مساعدته على المشي للسرير",
-        "إجلاسه على المرحاض للراحة",
-        "وضع ثلج وإعادة التقييم خلال ساعة"
+        "ساعد المريض على الوقوف والمشي ببطء عائداً إلى السرير",
+        "ساعد المريض على الجلوس على مقعد المرحاض لتخفيف ألم الورك",
+        "ضع كمادة ثلج على الورك وأعد تقييم الألم بعد ساعة واحدة"
       ]
     },
     {
       en: [
         "Proactive toileting rounds, bedside commodes for high-risk patients and a check that bells are in reach",
-        "Asking patients to call for help",
-        "Hourly bed checks without toileting",
-        "Keeping all patients in bed"
+        "Instructing all patients to use the call bell only when they need help",
+        "Performing hourly bed checks without providing any toileting assistance",
+        "Keeping every patient in bed at night to eliminate the risk of falling"
       ],
       ar: [
         "جولات تبول استباقية، قصرية بجانب السرير للمرضى عالي الخطورة والتحقق من أن الأجراس في المتناول",
-        "طلب من المرضى طلب المساعدة",
-        "فحوصات سرير بالساعة بدون تبول",
-        "إبقاء جميع المرضى في السرير"
+        "توجيه جميع المرضى لاستخدام جرس الاستدعاء فقط عندما يحتاجون إلى مساعدة",
+        "إجراء فحوصات سريرية كل ساعة دون تقديم أي مساعدة في استخدام المرحاض",
+        "إبقاء كل مريض في السرير ليلاً للقضاء على خطر السقوط تماماً"
       ]
     },
     {
       en: [
         "negotiate a supervised walk now, provide the aid and make the route safe",
-        "forbid walking entirely",
-        "restrain the patient",
-        "remove the walking aid"
+        "prohibit all independent ambulation immediately to prevent any fall injury risk",
+        "apply physical restraints to the bed rails to stop the patient moving unsafely",
+        "take away the walker so the patient cannot attempt to move alone unassisted"
       ],
       ar: [
         "التفاوض على مشية بإشراف الآن، توفير المساعدة وجعل المسار آمنًا",
-        "منع المشي نهائياً",
-        "تقييد المريض",
-        "إزالة مساعدة المشي"
+        "منع كل المشي المستقل فوراً لمنع أي خطر إصابة بالسقوط",
+        "تطبيق القيود الجسدية على قضبان السرير لإيقاف حركة المريض غير الآمنة",
+        "إزالة المشاية حتى لا يحاول المريض التحرك وحيداً دون مساعدة"
       ]
     }
   ],
@@ -3409,29 +3409,29 @@ export default {
     {
       en: [
         "a fresh injury with swelling",
-        "a chronic stiff joint",
-        "a healed wound",
-        "muscle tightness of long standing"
+        "a stiff joint with chronic pain",
+        "a wound that has fully healed",
+        "muscle tightness from long use"
       ],
       ar: [
         "إصابة حديثة مع تورم",
-        "مفصل متيبس مزمن",
-        "جرح ملتئم",
-        "شد عضلي قديم"
+        "مفصل متصلب مع ألم مزمن",
+        "جرح قد التأم بشكل كامل",
+        "شد عضلي من الاستخدام"
       ]
     },
     {
       en: [
         "chronic pain and stiffness",
-        "a new sprain",
-        "a bleeding wound",
-        "an acute inflammation"
+        "a freshly injured ankle sprain",
+        "a wound with active bleeding",
+        "an acute inflammatory response"
       ],
       ar: [
         "الألم المزمن والتيبس",
-        "التواء جديد",
-        "جرح ينزف",
-        "التهاب حاد"
+        "التواء كاحل جديد الإصابة",
+        "جرح به نزيف نشط",
+        "استجابة التهابية حادة"
       ]
     },
     {
@@ -3465,113 +3465,113 @@ export default {
     {
       en: [
         "A patient with peripheral neuropathy and no sensation in the feet",
-        "A patient with a stiff shoulder",
-        "A patient with chronic back pain",
-        "A patient with a healed scar"
+        "A patient with a stiff shoulder joint",
+        "A patient with chronic lower back pain",
+        "A patient with a healed surgical scar"
       ],
       ar: [
         "مريض مصاب باعتلال الأعصاب المحيطية ولا حس في قدميه",
-        "مريض مصاب بتيبس الكتف",
-        "مريض مصاب بألم الظهر المزمن",
-        "مريض مصاب ندبة ملتئمة"
+        "مريض يعاني من كتف متصلب",
+        "مريض يعاني من ألم أسفل الظهر",
+        "مريض يعاني من ندبة جراحية التئمت"
       ]
     },
     {
       en: [
         "explain that cold is appropriate now and apply it with a barrier",
-        "apply the hot pack as requested",
-        "apply heat and cold together",
-        "refuse without explanation"
+        "apply the hot pack as requested to promote circulation in the ankle",
+        "apply heat and cold together to balance the tissue temperature response",
+        "refuse the request without providing any clinical rationale or explanation"
       ],
       ar: [
         "توضيح أن البرودة مناسبة الآن وتطبيقها مع وجود حاجز",
-        "تطبيق الكمادة الساخنة كما طلب",
-        "تطبيق الحرارة والبرودة معاً",
-        "الرفض بدون توضيح"
+        "ضع الكمادات الساخنة كما طُلب لتعزيز الدورة الدموية في الكاحل",
+        "ضع الحرارة والبرودة معًا لموازنة استجابة الأنسجة لتغير درجة الحرارة",
+        "رفض الطلب دون تقديم أي مبرر سريري أو شرح للمريض بشأن السبب"
       ]
     },
     {
       en: [
         "stop immediately, remove the pack, assess the burn and report it",
-        "reduce the temperature and continue",
-        "apply more cloth and continue",
-        "cover it and check later"
+        "reduce the temperature and continue the therapy for the remaining time",
+        "apply more cloth over the area and continue the heat application",
+        "cover the blistered skin with a bandage and check it later"
       ],
       ar: [
         "التوقف فوراً، وإزالة الكمادة، وتقييم الحرق والإبلاغ عنه",
-        "خفض درجة الحرارة والاستمرار",
-        "تطبيق قماش إضافي والاستمرار",
-        "تغطيتها والفحص لاحقاً"
+        "خفّض درجة الحرارة واستمر في العلاج لمدة الوقت المتبقي كاملة",
+        "ضع طبقة قماش إضافية فوق المنطقة واستمر في تطبيق الحرارة",
+        "غطِّ الجلد المتقشر بضمادة وفحصه مرة أخرى في وقت لاحق"
       ]
     },
     {
       en: [
         "It shows whether the application helped",
-        "It is needed for stock control",
-        "It replaces skin checks",
-        "It documents patient cooperation"
+        "It is needed for stock control of therapeutic supplies",
+        "It replaces the need for routine skin integrity checks",
+        "It documents patient cooperation during the procedure"
       ],
       ar: [
         "يوضح ما إذا كان التطبيق مفيداً",
-        "مطلوب للتحكم بالمخزون",
-        "يحل محل فحوصات الجلد",
-        "يوثق تعاون المريض"
+        "يُعد ضروريًا للتحكم في مخزون المستلزمات العلاجية",
+        "يستغني عن الحاجة إلى فحوصات سلامة الجلد الدورية",
+        "وثّق تعاون المريض أثناء إجراء العلاج الحراري"
       ]
     },
     {
       en: [
         "A patient with Raynaud’s phenomenon",
-        "A patient with a sprained wrist",
-        "A patient with a headache",
-        "A patient with a bruise"
+        "A patient with an acute wrist sprain injury",
+        "A patient experiencing a severe migraine headache",
+        "A patient with a deep soft tissue contusion"
       ],
       ar: [
         "مريض مصاب بظاهرة رينود",
-        "مريض مصاب بالتواء الرسغ",
-        "مريض مصاب بصداع",
-        "مريض مصاب بكدمة"
+        "مريض بإصابة التواء معصم حاد",
+        "مريض يعاني من صداع نصفي شديد",
+        "مريض بكدمة عميقة في الأنسجة الرخوة"
       ]
     },
     {
       en: [
         "refuse, explain the burn risk and offer warm socks and better glycaemic and vascular review",
-        "provide it wrapped in a towel",
-        "provide it for 15 minutes only",
-        "apply a heat pad instead"
+        "place the bottle wrapped in a thick towel over the ulcerated foot area",
+        "allow the bottle to remain in contact for fifteen minutes only",
+        "substitute an electric heating pad set on a low temperature setting"
       ],
       ar: [
         "الرفض، وتوضيح خطر الحرق، وتقديم جوارب دافئة ومراجعة أفضل لنسبة السكر والأوعية الدموية",
-        "توفيرها ملفوفة بمنشفة",
-        "توفيرها لمدة 15 دقيقة فقط",
-        "تطبيق وسادة حرارية بدلاً من ذلك"
+        "ضع الزجاجة ملفوفة بمنشفة سميكة فوق منطقة القدم المتقرحة",
+        "اسمح ببقاء الزجاجة ملامسة لمدة خمس عشرة دقيقة فقط",
+        "استبدلها بوسادة تدفئة كهربائية مضبوطة على درجة حرارة منخفضة"
       ]
     },
     {
       en: [
         "continue safely while checking the skin, and ask for review of analgesia and swelling",
-        "continue indefinitely without review",
-        "use heat instead at night",
-        "stop all cold therapy"
+        "continue indefinitely without assessing skin or requesting analgesia review",
+        "apply a warm compress overnight instead of the prescribed cold pack",
+        "discontinue all cold therapy despite ongoing surgical knee pain"
       ],
       ar: [
         "الاستمرار بأمان مع فحص الجلد، والطلب بمراجعة المسكنات والتورم",
-        "الاستمرار إلى أجل غير مسمى دون مراجعة",
-        "استخدام الحرارة بدلاً من ذلك في الليل",
-        "إيقاف كل علاج بالبرودة"
+        "الاستمرار إلى أجل غير مسمى دون فحص الجلد أو طلب مراجعة المسكنات",
+        "وضع كمادة دافئة ليلاً بدلاً من الكمادة الباردة الموصوفة",
+        "إيقاف العلاج بالبرودة بالكامل رغم استمرار ألم الركبة الجراحي"
       ]
     },
     {
       en: [
         "A cloth barrier, a timer, skin checks every few minutes and no leaving them alone",
-        "A pack straight on the skin with a timer",
-        "A hot pack with extra blankets",
-        "A cold pack for 45 minutes"
+        "Placing a hot or cold pack directly on fragile skin while using a timer",
+        "Applying a heated pack and covering it with multiple extra blankets",
+        "Leaving a cold pack in place continuously for forty-five minutes"
       ],
       ar: [
         "حاجز قماشي، مؤقت، وفحص الجلد كل بضع دقائق وعدم تركهم بمفردهم",
-        "كمادة مباشرة على الجلد مع مؤقت",
-        "كمادة ساخنة مع بطانيات إضافية",
-        "كمادة باردة لمدة 45 دقيقة"
+        "وضع كمادة ساخنة أو باردة مباشرة على جلد هش مع استخدام مؤقت",
+        "تطبيق كمادة مدفأة وتغطيتها بعدة بطانيات إضافية",
+        "ترك كمادة باردة في مكانها بشكل مستمر لمدة خمسة وأربعين دقيقة"
       ]
     }
   ],
@@ -3579,85 +3579,85 @@ export default {
     {
       en: [
         "cause, depth and wound bed",
-        "colour of the dressing",
-        "age of the patient only",
-        "number of staples"
+        "the dressing colour and saturation level",
+        "patient age as the sole determining factor",
+        "the total count of staples applied"
       ],
       ar: [
         "السبب، العمق، وقاع الجرح",
-        "لون الضماد",
-        "عمر المريض فقط",
-        "عدد الدبابيس"
+        "لون الضمادة ودرجة تشبعها",
+        "عمر المريض باعتباره العامل الوحيد المحدد",
+        "العدد الكلي للدبابيس المستخدمة"
       ]
     },
     {
       en: [
         "A diabetic foot ulcer",
-        "A surgical incision from yesterday",
-        "A fresh laceration",
-        "A burn from today"
+        "a surgical incision made yesterday",
+        "a fresh laceration from trauma",
+        "a burn injury sustained today"
       ],
       ar: [
         "قرحة القدم السكري",
-        "شق جراحي من الأمس",
-        "جرح قطعي حديث",
-        "حرق من اليوم"
+        "شق جراحي تم إجراؤه أمس",
+        "جرح رضّي طازج من صدمة",
+        "حروق تعرض لها المريض اليوم"
       ]
     },
     {
       en: [
         "centimetres, measuring length, width and depth",
-        "approximate words",
-        "the number of dressings used",
-        "the patient’s own estimate"
+        "descriptive terms such as small or large only without measurements",
+        "the total number of dressing changes performed during the shift",
+        "the patient subjective size estimation only without clinical verification"
       ],
       ar: [
         "السنتيمترات، مع قياس الطول والعرض والعمق",
-        "كلمات تقريبية",
-        "عدد الضمادات المستخدمة",
-        "تقدير المريض نفسه"
+        "مصطلحات وصفية مثل صغير أو كبير فقط دون قياسات",
+        "إجمالي عدد تغييرات الضماد المنفذة خلال الوردية",
+        "تقدير المريض الذاتي للحجم فقط دون تحقق سريري"
       ]
     },
     {
       en: [
         "Spreading redness with increasing pain and thick exudate",
-        "A clean pink wound bed",
-        "A healed scar",
-        "Mild itching at the edge"
+        "a clean pink granulating wound bed noted during routine assessment today",
+        "a fully healed scar with no open areas or drainage present at all",
+        "mild itching sensation at wound margins reported by the patient only"
       ],
       ar: [
         "احمرار منتشر مع زيادة الألم وإفرازات كثيفة",
-        "قاع جرح وردي نظيف",
-        "ندبة ملتئمة",
-        "حكة خفيفة في الحافة"
+        "سرير جرح نظيف وردي حبيبي لوحظ خلال التقييم الروتيني اليوم",
+        "ندبة ملتئمة تماماً بلا مناطق مفتوحة أو إفرازات موجودة على الإطلاق",
+        "إحساس حكة خفيف بهوامش الجرح أبلغ عنه المريض فقط"
       ]
     },
     {
       en: [
         "request a review of the wound plan and the factors delaying healing",
-        "continue the same dressing",
-        "increase the frequency only",
-        "apply a strong antiseptic"
+        "continue the existing dressing regimen without any modification or reassessment",
+        "raise the frequency of dressing changes without addressing underlying causes",
+        "apply a strong topical antiseptic preparation to the wound bed directly"
       ],
       ar: [
         "طلب مراجعة خطة الجرح والعوامل المؤخرة للشفاء",
-        "الاستمرار على نفس الضماد",
-        "زيادة التكرار فقط",
-        "تطبيق مطهر قوي"
+        "الاستمرار في نظام الضماد الحالي دون أي تعديل أو إعادة تقييم",
+        "زيادة وتيرة تغيير الضمادات دون معالجة الأسباب الكامنة",
+        "تطبيق مطهر موضعي قوي على فراش الجرح مباشرة"
       ]
     },
     {
       en: [
         "Poor perfusion and malnutrition",
-        "A healed fracture",
-        "A recent haircut",
-        "Wearing glasses"
+        "a previously healed fracture site noted",
+        "a recent cosmetic haircut appointment",
+        "wearing prescription eyeglasses daily"
       ],
       ar: [
         "سوء التروية وسوء التغذية",
-        "كسر ملتئم",
-        "قص شعر حديث",
-        "ارتداء النظارات"
+        "موقع كسر ملتئم سابقاً ملحوظ",
+        "موعد حلاقة تجميلي حديث",
+        "ارتداء نظارات طبية يومياً"
       ]
     },
     {
@@ -3677,71 +3677,71 @@ export default {
     {
       en: [
         "4 by 3 cm shallow ulcer with sloughy base and moderate serous exudate",
-        "Wound looks better",
-        "Dressing changed",
-        "Wound okay"
+        "Wound appears improved with reduced slough and less exudate noted today",
+        "Hydrocolloid dressing removed and replaced with fresh hydrocolloid",
+        "Wound assessed as stable with no increase in size or infection signs"
       ],
       ar: [
         "قرحة سطحية بحجم 4 في 3 سم مع قاعدة نخرية وإفرازات مصلية متوسطة",
-        "الجرح يبدو أفضل",
-        "تم تغيير الضماد",
-        "الجرح بخير"
+        "الجرح يبدو محسنًا مع تقليل النخر وانخفاض الإفرازات المسجلة اليوم",
+        "تمت إزالة الضمادة المائية واستبدالها بأخرى جديدة",
+        "تم تقييم الجرح على أنه مستقر دون زيادة في الحجم أو علامات عدوى"
       ]
     },
     {
       en: [
         "Many antiseptics damage healing tissue and the choice belongs to the plan",
-        "They are too expensive",
-        "They never work",
-        "They need a doctor to apply"
+        "Numerous antiseptic products impose significant procurement expenses on the institution",
+        "Particular antiseptic solutions demonstrate limited activity against established wound biofilms",
+        "Antiseptic use mandates a valid physician prescription order before any application"
       ],
       ar: [
         "العديد من المطهرات تلحق الضرر بالأنسجة الملتئمة والاختيار يعود للخطة",
-        "هي باهظة الثمن جداً",
-        "لا تعمل أبداً",
-        "تحتاج طبيباً لتطبيقها"
+        "تفرض العديد من منتجات المطهرات تكاليف شراء كبيرة على المؤسسة",
+        "تظهر محاليل مطهرة معينة فعالية محدودة ضد الأغشية الحيوية الراسخة في الجروح",
+        "يتطلب استخدام المطهرات أمر وصفة طبية ساري المفعول من الطبيب قبل أي تطبيق"
       ]
     },
     {
       en: [
         "treat it as possible systemic infection and escalate urgently",
-        "clean the wound and reassess tomorrow",
-        "increase the dressing frequency",
-        "assume it is the dementia"
+        "Cleanse wound thoroughly and schedule reassessment for next shift",
+        "Increase dressing change frequency and monitor the wound more often",
+        "Attribute new confusion solely to underlying dementia progression"
       ],
       ar: [
         "معاملته كعدوى جهازية محتملة والتصعيد بشكل عاجل",
-        "تنظيف الجرح وإعادة التقييم غداً",
-        "زيادة تكرار الضماد",
-        "افترض أنه الخرف"
+        "نظف الجرح جيدًا وجدول إعادة التقييم للوردية القادمة",
+        "زيادة وتيرة تغيير الضمادة ومراقبة الجرح بشكل متكرر",
+        "عزِ الارتباك الجديد فقط لتطور الخرف الكامن"
       ]
     },
     {
       en: [
         "necrotic tissue that may need debridement by a specialist",
-        "normal healing",
-        "a dressing stain",
-        "granulation tissue"
+        "Indicates normal healing progression with eschar formation present",
+        "Represents a dark stain left by previous dressing material used",
+        "Shows healthy granulation tissue developing at the wound base"
       ],
       ar: [
         "نسيج نكري قد يحتاج إلى تنضير من قبل أخصائي",
-        "شفاء طبيعي",
-        "بقعة ضماد",
-        "نسيج حبيبي"
+        "يشير لتقدم الشفاء الطبيعي مع وجود تشكيل الإسكار",
+        "يمثل بقعة داكنة خلفتها مادة الضمادة السابقة المستخدمة",
+        "يظهر نسيج حبيبي صحي يتطور في قاعدة الجرح"
       ]
     },
     {
       en: [
         "Offloading, glycaemic control, infection monitoring and regular specialist review",
-        "Daily antiseptic soaks",
-        "Keeping the foot moist with a wet dressing only",
-        "Bed rest without offloading"
+        "Daily povidone-iodine soaks applied to the ulcerated foot area",
+        "Maintain wound moisture using only wet saline gauze dressings",
+        "Prescribe strict bed rest without any mechanical offloading devices"
       ],
       ar: [
         "تفريغ الضغط، التحكم في نسبة السكر، مراقبة العدوى، والمراجعة المتخصصة المنتظمة",
-        "نقع مطهر يومي",
-        "إبقاء القدم رطبة بضماد رطب فقط",
-        "الراحة في السرير بدون تفريغ الضغط"
+        "نقع يومي بالبوفيدون يود يطبق على منطقة القدم المتقرحة",
+        "الحفاظ على رطوبة الجرح باستخدام شاش ملحي مبلل فقط",
+        "وصف راحة سرير صارمة دون أي أجهزة تخفيف ضغط ميكانيكية"
       ]
     }
   ],
@@ -3763,155 +3763,155 @@ export default {
     {
       en: [
         "drop below waist level or be left unattended",
-        "be covered with a drape",
-        "have items dropped into it",
-        "be used for one patient"
+        "be covered with a sterile drape before the procedure begins",
+        "have contaminated instruments dropped directly into its center",
+        "be used for multiple patients during the same surgical day"
       ],
       ar: [
         "النزول تحت مستوى الخصر أو تُترك دون مراقبة",
-        "تغطيتها بغطاء",
-        "إسقاط أشياء فيها",
-        "استخدامها لمريض واحد"
+        "يتم تغطيته بغطاء معقم قبل بدء الإجراء",
+        "إسقاط أدوات ملوثة مباشرة في مركزه",
+        "استخدامه لعدة مرضى خلال نفس اليوم الجراحي"
       ]
     },
     {
       en: [
         "from the centre outward",
-        "from the outside toward the centre",
-        "in a circular scrub",
-        "with a dry swab only"
+        "from the outer edges toward the central incision line",
+        "using a circular scrub motion around the wound perimeter",
+        "with a dry sterile swab instead of saline-moistened gauze"
       ],
       ar: [
         "من المركز إلى الخارج",
-        "من الخارج نحو المركز",
-        "فرك دائري",
-        "بمسحة جافة فقط"
+        "من الحواف الخارجية نحو خط الشق المركزي",
+        "باستخدام حركة فرك دائرية حول محيط الجرح",
+        "بمسحة معقمة جافة بدلاً من الشاش المبلل بالمحلول الملحي"
       ]
     },
     {
       en: [
         "Treat it as contaminated and replace it",
-        "Use it if it looks clean",
-        "Wipe it with alcohol",
-        "Use it only on the wound edge"
+        "proceed using the item if it appears visibly clean and intact",
+        "wipe the item thoroughly with an alcohol prep pad first",
+        "restrict use of the item to only the intact wound margins"
       ],
       ar: [
         "معاملتها كملوثة واستبدالها",
-        "استخدامها إذا كانت تبدو نظيفة",
-        "مسحها بالكحول",
-        "استخدامها فقط على حافة الجرح"
+        "المتابعة باستخدام العنصر إذا بدا نظيفاً وسليماً",
+        "مسح العنصر جيداً بقطنة كحولية أولاً",
+        "تقييد استخدام العنصر على حواف الجرح السليمة فقط"
       ]
     },
     {
       en: [
         "wear gloves and dispose of it without touching clean items",
-        "remove it bare-handed",
-        "place it on the sterile field",
-        "keep it to compare later"
+        "remove the soiled dressing with bare hands to assess drainage",
+        "place the used dressing directly onto the new sterile field",
+        "retain the old dressing at bedside to compare exudate later"
       ],
       ar: [
         "ارتداء القفازات والتخلص منه دون لمس الأدوات النظيفة",
-        "إزالته بالأيدي المجردة",
-        "وضعه على الحقل المعقم",
-        "الاحتفاظ به للمقارنة لاحقاً"
+        "إزالة الضمادة المتسخة باليدين العاريتين لتقييم الإفرازات",
+        "وضع الضمادة المستخدمة مباشرة على المجال المعقم الجديد",
+        "الاحتفاظ بالضمادة القديمة بجانب السرير لمقارنة الإفرازات لاحقاً"
       ]
     },
     {
       en: [
         "Loosely, so exudate can drain",
-        "Tightly, to stop all drainage",
-        "Not at all",
-        "With dry gauze only"
+        "pack the cavity tightly to completely prevent any drainage",
+        "leave the wound cavity completely unpacked and open to air",
+        "use only dry sterile gauze without any saline moistening"
       ],
       ar: [
         "بشكل فضفاض، لتتمكن الإفرازات من التصريف",
-        "بشكل محكم، لإيقاف كل التصريف",
-        "ليس على الإطلاق",
-        "بشاشة جافة فقط"
+        "حشو التجويف بإحكام لمنع أي تصريف تماماً",
+        "ترك تجويف الجرح غير محشو ومفتوح للهواء تماماً",
+        "استخدام الشاش المعقم الجاف فقط دون أي ترطيب بالمحلول الملحي"
       ]
     },
     {
       en: [
         "report it and request a review of the dressing and exudate",
-        "change it quietly without reporting",
-        "add extra padding and say nothing",
-        "leave it until the planned day"
+        "change the saturated dressing quietly without documenting it",
+        "add extra absorbent padding over it and say nothing to anyone",
+        "leave the saturated dressing in place until the scheduled day"
       ],
       ar: [
         "الإبلاغ عن ذلك وطلب مراجعة الضماد والإفرازات",
-        "تغييره بهدوء دون إبلاغ",
-        "إضافة حشوة إضافية وعدم قول شيء",
-        "تركه حتى اليوم المحدد"
+        "تغيير الضمادة المشبعة بهدوء دون توثيق ذلك",
+        "إضافة حشوة ماصة إضافية فوقها وعدم إخبار أحد",
+        "ترك الضمادة المشبعة في مكانها حتى اليوم المحدد"
       ]
     },
     {
       en: [
         "A packaged swab dropped from its wrapper",
-        "A swab carried in the hand",
-        "An unwrapped instrument from the trolley",
-        "A bottle of saline touched to the field"
+        "A sterile swab carried inside an ungloved hand",
+        "An unwrapped instrument taken from the procedure trolley",
+        "A saline bottle tip touched directly onto the sterile field"
       ],
       ar: [
         "مسحة معلفة أُسقطت من غلافها",
-        "مسحة محمولة باليد",
-        "أداة غير مغلفة من العربة",
-        "زجاجة محلول ملحي تم لمسها بالحقل"
+        "مسحة معقمة محمولة داخل يد غير معقمة",
+        "أداة غير مغلفة مأخوذة من عربة الإجراء",
+        "فوهة قارورة ملحية تلامس المجال المعقم مباشرة"
       ]
     },
     {
       en: [
         "So the next change uses the same product and the plan can be evaluated",
-        "For stock ordering only",
-        "It is not necessary",
-        "To bill the patient"
+        "Documentation serves only to reorder dressing supplies from central stores",
+        "Recording the product is optional and not required for care continuity",
+        "The entry is needed solely to generate a billing charge for the patient"
       ],
       ar: [
         "لكي يستخدم التغيير التالي نفس المنتج ويمكن تقييم الخطة",
-        "لطلب المخزون فقط",
-        "هذا غير ضروري",
-        "لإصدار فاتورة للمريض"
+        "التوثيق يخدم فقط طلب مستلزمات الضمادات من المخازن المركزية",
+        "تسجيل المنتج اختياري وغير مطلوب لاستمرارية الرعاية",
+        "القيد مطلوب فقط لتوليد رسوم فوترة للمريض"
       ]
     },
     {
       en: [
         "use a full sterile technique because of immunosuppression",
-        "use a clean technique as the wound is small",
-        "skip the dressing",
-        "use tap water to clean"
+        "Apply a clean technique because the wound size is very small",
+        "Omit the dressing change entirely for this immunosuppressed patient",
+        "Cleanse the wound using unsterile tap water instead of saline"
       ],
       ar: [
         "استخدام تقنية معقمة كاملة بسبب تثبيط المناعة",
-        "استخدام تقنية نظيفة لأن الجرح صغير",
-        "تخطي الضماد",
-        "استخدام مياه الصنبور للتنظيف"
+        "تطبيق تقنية نظيفة لصغر حجم الجرح",
+        "إلغاء تغيير الضمادة بالكامل لهذا المريض المثبط مناعة",
+        "تنظيف الجرح بماء صنبور غير معقم بدلا من المحلول الملحي"
       ]
     },
     {
       en: [
         "stop, consider the field contaminated and start again with fresh supplies",
-        "continue and finish quickly",
-        "wipe the field with saline",
-        "cover it and continue"
+        "Continue quickly to finish the sterile procedure without any pause or pause",
+        "Wipe the contaminated field using sterile saline soaked gauze pads gently",
+        "Place a sterile drape over the contaminated field and continue the procedure"
       ],
       ar: [
         "التوقف، اعتبار الحقل ملوثاً والبدء من جديد بمستلزمات جديدة",
-        "الاستمرار والانتهاء بسرعة",
-        "مسح الحقل بالمحلول الملحي",
-        "تغطيتها والاستمرار"
+        "المتابعة بسرعة لإنهاء الإجراء المعقم دون أي توقف أو توقف",
+        "مسح المجال الملوث باستخدام شاش مبلل بالمحلول الملحي المعقم بلطف",
+        "وضع غطاء معقم فوق المجال الملوث ومتابعة الإجراء"
       ]
     },
     {
       en: [
         "Sterile technique, clean from the wound outward toward the drain, and secure the drain",
-        "Clean from the drain inward",
-        "Daily antiseptic irrigation",
-        "Leaving the wound open to air"
+        "Clean the skin starting at the drain site and moving outward away from the wound",
+        "Irrigate the wound cavity daily using a povidone-iodine antiseptic solution",
+        "Leave the wound edges exposed to ambient air without any dressing cover"
       ],
       ar: [
         "تقنية معقمة، التنظيف من الجرح نحو الخارج باتجاه المصرف، وتثبيت المصرف",
-        "التنظيف من المصرف إلى الداخل",
-        "ري مطهر يومي",
-        "ترك الجرح مكشوفاً للهواء"
+        "تنظيف الجلد بدءا من موقع المصرف والتحرك للخارج بعيدا عن الجرح",
+        "سحب تجويف الجرح يوميا باستخدام محلول مطهر بوفيدون يود",
+        "ترك حواف الجرح مكشوفة للهواء المحيط دون أي غطاء ضمادة"
       ]
     }
   ],
@@ -3919,169 +3919,169 @@ export default {
     {
       en: [
         "a written order and a wound that looks healed",
-        "the patient’s permission only",
-        "a colleague present",
-        "a dressing trolley"
+        "obtain the patient's informed consent before starting the procedure",
+        "ensure a second registered nurse is present during removal",
+        "prepare a sterile suture removal tray with instruments"
       ],
       ar: [
         "أمر كتابي وجرح يبدو ملتئماً",
-        "إذن المريض فقط",
-        "وجود زميل",
-        "عربة ضماد"
+        "الحصول على موافقة المريض المستنيرة قبل البدء",
+        "ضمان وجود ممرضة مسجلة ثانية أثناء الإزالة",
+        "إعداد صينية معقمة لإزالة الغرز مع الأدوات"
       ]
     },
     {
       en: [
         "close to the skin on one side of the knot, pulling the thread out the other side",
-        "in the middle of the thread",
-        "at the knot itself",
-        "with scissors through the wound"
+        "cut the suture material in the middle of the thread length",
+        "snip the suture directly at the knot itself instead of near skin",
+        "use scissors to cut through the healing wound tissue accidentally"
       ],
       ar: [
         "بالقرب من الجلد على جانب واحد من العقدة، وسحب الخيط من الجانب الآخر",
-        "في منتصف الخيط",
-        "عند العقدة نفسها",
-        "بمقص عبر الجرح"
+        "قطع مادة الغرز في منتصف طول الخيط",
+        "قص الغرز مباشرة عند العقدة نفسها بدلاً من قرب الجلد",
+        "استخدام المقص للقطع عبر نسيج الجرح الشافي عن طريق الخطأ"
       ]
     },
     {
       en: [
         "A wound over a joint under tension",
-        "A small facial wound",
-        "A healed scar",
-        "A wound on the forearm"
+        "a small clean wound on the face with minimal tension",
+        "a fully healed surgical scar with mature collagen tissue",
+        "a superficial laceration located on the forearm area"
       ],
       ar: [
         "جرح فوق مفصل وتحت ضغط",
-        "جرح وجهي صغير",
-        "ندبة ملتئمة",
-        "جرح على الساعد"
+        "جرح صغير نظيف على الوجه بأقل توتر",
+        "ندبة جراحية ملتئمة بالكامل بنسيج كولاجين ناضج",
+        "جرح سطحي موجود في منطقة الساعد"
       ]
     },
     {
       en: [
         "check the wound and count the sharps for safe disposal",
-        "apply a tight bandage",
-        "leave the wound open without advice",
-        "record nothing"
+        "apply a compressive bandage tightly over the staple line",
+        "leave the incision open to air without clinical assessment",
+        "omit documentation of staple count and wound condition"
       ],
       ar: [
         "فحص الجرح وعد للمواد الحادة للتخلص الآمن منها",
-        "تطبيق ضمادة محكمة",
-        "ترك الجرح مفتوحاً دون نصيحة",
-        "عدم تسجيل شيء"
+        "وضع ضمادة ضاغطة بإحكام فوق خط الدبابيس",
+        "ترك الشق مفتوحاً للهواء دون تقييم سريري",
+        "إغفال توثيق عدد الدبابيس وحالة الجرح"
       ]
     },
     {
       en: [
         "not remove them and report for review",
-        "remove them anyway",
-        "remove half of them",
-        "clean and remove them"
+        "proceed with suture removal despite signs of infection present",
+        "remove only half the sutures and leave the remainder in place",
+        "cleanse the wound thoroughly then remove all sutures as scheduled"
       ],
       ar: [
         "عدم إزالتها والإبلاغ عنها للمراجعة",
-        "إزالتها على أي حال",
-        "إزالة نصفها",
-        "التنظيف وإزالتها"
+        "المضي في إزالة الغرز رغم وجود علامات عدوى",
+        "إزالة نصف الغرز فقط وترك الباقي في مكانه",
+        "تنظيف الجرح جيداً ثم إزالة جميع الغرز كما هو مجدول"
       ]
     },
     {
       en: [
         "To check the wound holds before removing the rest",
-        "To make it faster",
-        "To reduce pain only",
-        "Because the others are absorbable"
+        "to complete the suture removal procedure more quickly overall",
+        "to decrease patient discomfort during the removal process only",
+        "because the remaining sutures are made of absorbable material"
       ],
       ar: [
         "للتحقق من تماسك الجرح قبل إزالة الباقي",
-        "لجعلها أسرع",
-        "لتقليل الألم فقط",
-        "لأن البقية قابلة للامتصاص"
+        "لإكمال إجراء إزالة الغرز بشكل أسرع بشكل عام",
+        "لتقليل انزعاج المريض أثناء عملية الإزالة فقط",
+        "لأن الغرز المتبقية مصنوعة من مادة قابلة للامتصاص"
       ]
     },
     {
       en: [
         "A patient on long-term steroids with poor nutrition",
-        "A healthy young adult",
-        "A patient with a healed scar",
-        "A patient with a cold"
+        "A healthy young adult with normal wound healing and no risk factors",
+        "A patient with a healed scar showing strong tensile strength",
+        "A patient with a mild upper respiratory infection only"
       ],
       ar: [
         "مريض على ستيرويدات طويلة الأمد مع سوء تغذية",
-        "بالغ شاب بصحة جيدة",
-        "مريض مصاب بندبة ملتئمة",
-        "مريض مصاب بنزلة برد"
+        "شخص بالغ سليم مع التئام جرح طبيعي دون عوامل خطر",
+        "مريض بندبة ملتئمة تتمتع بقوة شد قوية",
+        "مريض بعدوى تنفسية علوية خفيفة فقط"
       ]
     },
     {
       en: [
         "To report separation, discharge, fever or increasing pain",
-        "That the wound can never reopen",
-        "To scrub the area daily",
-        "To keep it covered for a month"
+        "That the wound will never reopen under any circumstances",
+        "To vigorously scrub the incision line with antiseptic daily",
+        "To keep the site covered continuously for a full month"
       ],
       ar: [
         "الإبلاغ عن الانفصال، الإفرازات، الحمى أو زيادة الألم",
-        "أن الجرح لا يمكن أن ينفتح أبداً",
-        "فرك المنطقة يومياً",
-        "إبقاؤها مغطاة لمدة شهر"
+        "أن الجرح لن ينفتح مجدداً تحت أي ظرف من الظروف",
+        "فرك خط الشق بقوة بمطهر يومياً",
+        "إبقاء الموقع مغطى باستمرار لمدة شهر كامل"
       ]
     },
     {
       en: [
         "Number removed, wound appearance, tolerance and advice",
-        "Only the time",
-        "Nothing if the wound looked fine",
-        "The patient’s opinion only"
+        "Only the exact time the removal procedure was completed",
+        "Nothing documented if the wound appeared intact and clean",
+        "Only the patient's personal opinion about the procedure"
       ],
       ar: [
         "العدد المُزال، مظهر الجرح، التحمل والنصيحة",
-        "الوقت فقط",
-        "لا شيء إذا كان الجرح يبدو جيداً",
-        "رأي المريض فقط"
+        "الوقت الدقيق فقط الذي اكتمل فيه إجراء الإزالة",
+        "لا يتم توثيق أي شيء إذا بدا الجرح سليماً ونظيفاً",
+        "رأي المريض الشخصي فقط حول الإجراء"
       ]
     },
     {
       en: [
         "cover with a sterile saline-soaked dressing, keep the patient still and escalate as an emergency",
-        "push the tissue back in",
-        "apply a tight binder",
-        "give the patient a drink"
+        "Attempt to manually push the exposed bowel back into the abdomen",
+        "Apply a tight abdominal binder to hold the wound edges together",
+        "Offer the patient oral fluids to maintain hydration status"
       ],
       ar: [
         "التغطية بضماد معقم مشبع بالمحلول الملحي، إبقاء المريض ساكناً والتصعيد كحالة طارئة",
-        "دفع الأنسجة للداخل",
-        "تطبيق رابط محكم",
-        "إعطاء المريض مشروباً"
+        "محاولة دفع الأمعاء المكشوفة يدوياً إلى داخل البطن",
+        "وضع رابط بطني مشد لإبقاء حواف الجرح معاً",
+        "تقديم سوائل فموية للمريض للحفاظ على حالة الترطيب"
       ]
     },
     {
       en: [
         "obtain the correct instrument rather than improvise with scissors",
-        "use scissors to lever the staples out",
-        "use forceps",
-        "delay indefinitely without telling anyone"
+        "Use standard scissors to lever each staple out of the skin carefully",
+        "Use standard forceps to grasp and pull the staples free from tissue",
+        "Delay the review indefinitely without notifying the clinical team"
       ],
       ar: [
         "الحصول على الأداة الصحيحة بدلاً من ارتجال مقص",
-        "استخدام المقص لرفع الدبابيس",
-        "استخدام الملقط",
-        "التأجيل إلى أجل غير مسمى دون إخبار أحد"
+        "استخدام مقص قياسي لرفع كل مشبك من الجلد بعناية",
+        "استخدام ملقط قياسي للإمساك بالمشابك وسحبها من الأنسجة",
+        "تأجيل المراجعة لأجل غير مسمى دون إخطار الفريق السريري"
       ]
     },
     {
       en: [
         "Count removed, wound appearance at removal, technique used and advice given",
-        "Sutures removed",
-        "Wound reviewed",
-        "No concerns"
+        "Document only that the sutures were removed from the wound",
+        "Document only that the wound was reviewed on this date",
+        "Document only that no concerns were noted at the time"
       ],
       ar: [
         "العدد المُزال، مظهر الجرح عند الإزالة، التقنية المستخدمة والنصيحة المُعطاة",
-        "تمت إزالة الخيوط",
-        "تمت مراجعة الجرح",
-        "لا مخاوف"
+        "توثيق أن الغرز أزيلت من الجرح فقط",
+        "توثيق أن الجرح تمت مراجعته في هذا التاريخ فقط",
+        "توثيق أنه لم تُلاحظ أي مخاوف في ذلك الوقت فقط"
       ]
     }
   ],
@@ -4089,169 +4089,169 @@ export default {
     {
       en: [
         "diagnose a urinary tract infection with minimal contamination",
-        "measure kidney function over 24 hours",
-        "check for glucose only",
-        "replace a catheter"
+        "obtain a 24-hour specimen to calculate creatinine clearance rate",
+        "screen exclusively for glycosuria without assessing other parameters",
+        "substitute an indwelling catheter when sterile collection is needed"
       ],
       ar: [
         "تشخيص التهاب المسالك البولية بأقل قدر من التلوث",
-        "قياس وظائف الكلى على مدار 24 ساعة",
-        "التحقق من الجلوكوز فقط",
-        "استبدال القسطرة"
+        "الحصول على عينة 24 ساعة لحساب معدل تصفية الكرياتينين",
+        "فحص وجود السكر في البول حصرياً دون تقييم المعايير الأخرى",
+        "استبدال القسطرة الدائمة عند الحاجة لجمع معقم"
       ]
     },
     {
       en: [
         "the sampling port with a sterile syringe",
-        "the drainage bag",
-        "the tubing below the bag",
-        "the urine meter floor"
+        "empty the collection bag directly into a sterile specimen cup",
+        "puncture the drainage tubing distal to the collection chamber",
+        "aspirate from the graduated meter receptacle on the stand"
       ],
       ar: [
         "من منفذ أخذ العينات باستخدام محقنة معقمة",
-        "من كيس التصريف",
-        "من الأنبوب الموجود أسفل الكيس",
-        "من أرضية جهاز قياس البول"
+        "تفريغ كيس الجمع مباشرة في كوب عينة معقم",
+        "ثقب أنبوب التصريف البعيد عن حجرة الجمع",
+        "شفط العينة من وعاء المقياس المدرج على الحامل"
       ]
     },
     {
       en: [
         "at the bedside with patient details, time and type",
-        "at the laboratory",
-        "after the shift ends",
-        "with the ward name only"
+        "defer labelling until the specimen reaches the central laboratory",
+        "complete the label after the current nursing shift finishes",
+        "write only the unit name on the container identification tag"
       ],
       ar: [
         "بجانب السرير مع تفاصيل المريض، والوقت، والنوع",
-        "في المختبر",
-        "بعد انتهاء المناوبة",
-        "باسم الجناح فقط"
+        "تأجيل وضع الملصق حتى تصل العينة للمختبر المركزي",
+        "إكمال الملصق بعد انتهاء مناوبة التمريض الحالية",
+        "كتابة اسم الوحدة فقط على بطاقة تعريف الحاوية"
       ]
     },
     {
       en: [
         "discarded and the start time recorded",
-        "kept in the container",
-        "sent separately",
-        "used to measure volume only"
+        "pour the initial void into the collection jug to start the volume",
+        "forward the first specimen to the laboratory as a separate sample",
+        "measure only the volume of the opening void and discard it"
       ],
       ar: [
         "يُهمل ويُسجل وقت البدء",
-        "يُحفظ في الوعاء",
-        "يُرسل بشكل منفصل",
-        "يُستخدم لقياس الحجم فقط"
+        "صب التبول الأول في إبريق الجمع لبدء حساب الحجم",
+        "إرسال العينة الأولى للمختبر كعينة منفصلة",
+        "قياس حجم التبول الافتتاحي فقط ثم التخلص منه"
       ]
     },
     {
       en: [
         "Organisms multiply at room temperature and change the result",
-        "It dries out",
-        "It changes colour only",
-        "The container leaks"
+        "evaporation concentrates solutes and alters specific gravity readings",
+        "pigment oxidation shifts colour without affecting microbial growth",
+        "cracked containers leak preservative and compromise sterility"
       ],
       ar: [
         "تتكاثر الكائنات الحية في درجة حرارة الغرفة وتغير النتيجة",
-        "تجف",
-        "تتغير اللون فقط",
-        "يسرب الوعاء"
+        "التبخر يركز المواد المذابة ويغير قراءات الوزن النوعي",
+        "أكسدة الصبغة تغير اللون دون التأثير على النمو الجرثومي",
+        "الحاويات المتشققة تسرب المادة الحافظة وتضر بالتعقيم"
       ]
     },
     {
       en: [
         "collect it as ordered and document that antibiotics are running",
-        "wait until the course ends without telling anyone",
-        "collect from the bag",
-        "refuse to collect it"
+        "delay collection until the antibiotic regimen is fully completed",
+        "withdraw the specimen from the drainage bag port instead",
+        "decline the request and notify the provider of the conflict"
       ],
       ar: [
         "يجمعها حسب الأمر ويوثق أن المضادات الحيوية تعمل",
-        "ينتظر حتى انتهاء دورة العلاج دون إخبار أحد",
-        "يجمعها من الكيس",
-        "يرفض جمعها"
+        "تأخير الجمع حتى يكتمل نظام المضادات الحيوية بالكامل",
+        "سحب العينة من منفذ كيس التصريف بدلاً من ذلك",
+        "رفض الطلب وإبلاغ مقدم الرعاية بالتعارض"
       ]
     },
     {
       en: [
         "Touching the inside of the lid or container rim",
-        "Washing hands first",
-        "Cleaning front to back",
-        "Using a sterile container"
+        "Washing hands before opening the sterile container",
+        "Cleaning the urethral area from front to back",
+        "Using a sterile container for the specimen"
       ],
       ar: [
         "لمس الجزء الداخلي للغطاء أو حافة الوعاء",
-        "غسل اليدين أولاً",
-        "التنظيف من الأمام إلى الخلف",
-        "استخدام وعاء معقم"
+        "غسل اليدين قبل فتح العلبة المعقمة",
+        "تنظيف منطقة الإحليل من الأمام إلى الخلف",
+        "استخدام علبة معقمة للعينة"
       ]
     },
     {
       en: [
         "check the order for an alternative such as a catheter sample and help with hydration",
-        "take it from the bag if one is present",
-        "send an empty container",
-        "wait three days"
+        "Collect the specimen from the drainage bag if one is attached",
+        "Send an empty container to the laboratory for processing",
+        "Wait several days before attempting another collection"
       ],
       ar: [
         "يتحقق من الأمر لوجود بديل مثل عينة القسطرة ويساعد في الإرواء",
-        "يأخذها من الكيس إذا كان موجوداً",
-        "يرسل وعاءً فارغاً",
-        "ينتظر ثلاثة أيام"
+        "جمع العينة من كيس التصريف إذا كان موجوداً",
+        "إرسال علبة فارغة للمختبر للمعالجة",
+        "انتظار عدة أيام قبل محاولة جمع أخرى"
       ]
     },
     {
       en: [
         "A 24-hour urine collection",
-        "A midstream sample",
-        "A catheter sample",
-        "A dipstick test"
+        "A clean-catch midstream urine sample",
+        "A sterile catheter urine specimen",
+        "A routine urine dipstick test sample"
       ],
       ar: [
         "جمع البول لمدة 24 ساعة",
-        "عينة وسطى",
-        "عينة قسطرة",
-        "فحص الشريط القماشي"
+        "عينة بول وسطى نظيفة",
+        "عينة بول قسطرة معقمة",
+        "عينة اختبار شريط البول الروتيني"
       ]
     },
     {
       en: [
         "include that void and send the collection at the end time",
-        "discard it as too early",
-        "send the collection immediately",
-        "start a new collection"
+        "Discard the void because it occurred before the end time and restart the entire collection period",
+        "Send the collection to the laboratory immediately without the final void included",
+        "Begin a new twenty-four hour collection period starting with that early void"
       ],
       ar: [
         "يُدرج ذلك التبول ويُرسل الجمع في وقت الانتهاء",
-        "يُهمل لكونه مبكراً جداً",
-        "يُرسل الجمع فوراً",
-        "يبدأ جمعاً جديداً"
+        "تخلص من العينة لأنها حدثت قبل وقت الانتهاء وأعد بدء فترة الجمع بالكامل",
+        "أرسل العينة إلى المختبر فوراً دون تضمين العينة النهائية",
+        "ابدأ فترة جمع جديدة مدتها أربع وعشرون ساعة بدءاً من تلك العينة المبكرة"
       ]
     },
     {
       en: [
         "take a specimen from the port and escalate for possible catheter-associated infection",
-        "change the bag and observe",
-        "take a sample from the bag",
-        "remove the catheter without an order"
+        "Change the drainage bag and monitor the patient closely for any further temperature spikes",
+        "Obtain a urine sample from the drainage bag port instead of the sampling port",
+        "Remove the indwelling catheter without a provider order to stop the infection source"
       ],
       ar: [
         "يأخذ عينة من المنفذ ويصعد الحالة لاحتمال عدوى مرتبطة بالقسطرة",
-        "يغير الكيس ويلاحظ",
-        "يأخذ عينة من الكيس",
-        "يزيل القسطرة بدون أمر"
+        "غيّر كيس التصريف وراقب المريض عن كثب لأي ارتفاعات حرارية لاحقة",
+        "احصل على عينة بول من منفذ كيس التصريف بدلاً من منفذ أخذ العينات",
+        "أزل القسطرة الدائمة دون أمر من مقدم الرعاية لإيقاف مصدر العدوى"
       ]
     },
     {
       en: [
         "Correct container, bedside labelling, prompt transport and the required volume",
-        "Sending it with the next shift",
-        "Using any clean pot available",
-        "Labelling after transport"
+        "Sending the specimen with the next scheduled shift transport",
+        "Using any clean container available on the unit",
+        "Labelling the specimen after it arrives at the laboratory"
       ],
       ar: [
         "الوعاء الصحيح، التوسيم بجانب السرير، النقل السريع والحجم المطلوب",
-        "إرسالها مع المناوبة التالية",
-        "استخدام أي إناء نظيف متاح",
-        "التوسيم بعد النقل"
+        "إرسال العينة مع نوبة النقل المجدولة التالية",
+        "استخدام أي علبة نظيفة متاحة في الوحدة",
+        "وضع ملصق على العينة بعد وصولها للمختبر"
       ]
     }
   ],
@@ -4273,155 +4273,155 @@ export default {
     {
       en: [
         "thick and purulent from a deep cough",
-        "watery saliva",
-        "a mouth rinse",
-        "a nasal swab"
+        "thin and watery oral saliva collected from the front of the mouth",
+        "a clear mouth rinse solution obtained after swishing with water",
+        "a nasal swab specimen sample taken from the anterior nares"
       ],
       ar: [
         "سميك وقيحي من كحة عميقة",
-        "لعاب مائي",
-        "غسول فم",
-        "مسحة أنفية"
+        "لعاب فموي رقيق ومائي جُمع من مقدمة الفم",
+        "محلول مضمضة فموي صافٍ تم الحصول عليه بعد المضمضة بالماء",
+        "عينة مسحة أنفية أُخذت من فتحتي الأنف الأماميتين"
       ]
     },
     {
       en: [
         "rinse the mouth with water",
-        "eat breakfast",
-        "lie flat",
-        "drink milk"
+        "consume a heavy breakfast",
+        "lie flat on the back",
+        "drink a glass of milk"
       ],
       ar: [
         "شطف الفم بالماء",
-        "تناول الإفطار",
-        "الاستلقاء بشكل مسطح",
-        "شرب الحليب"
+        "تناول فطور ثقيل",
+        "الاستلقاء على الظهر",
+        "شرب كوب من الحليب"
       ]
     },
     {
       en: [
         "urine or toilet paper",
-        "the lid spoon",
+        "the plastic lid spoon",
         "the collection container",
-        "gloves"
+        "used examination gloves"
       ],
       ar: [
         "البول أو ورق التواليت",
-        "ملعقة الغطاء",
-        "وعاء الجمع",
-        "القفازات"
+        "ملعقة الغطاء البلاستيكية",
+        "وعاء جمع العينة",
+        "قفازات الفحص المستخدمة"
       ]
     },
     {
       en: [
         "collect in a clean hat, protect the skin and send it promptly",
-        "wait for a formed stool",
-        "collect from the bed sheet",
-        "keep it until the morning"
+        "Wait specifically for a formed stool specimen to arrive in the ward",
+        "Scrape the sample directly from the bed sheet where the patient defecated",
+        "Store the loose stool in the refrigerator until the morning laboratory run"
       ],
       ar: [
         "يجمع في قبعة نظيفة، يحمي الجلد ويرسلها فوراً",
-        "ينتظر برازاً متماسكاً",
-        "يجمع من غطاء السرير",
-        "يحفظها حتى الصباح"
+        "انتظر خصيصاً وصول عينة البراز المتشكل إلى الجناح قبل أي إجراء",
+        "اكشط العينة مباشرة من ورقة السرير حيث قام المريض بإخراج البراز",
+        "خزّن البراز السائل في الثلاجة حتى جولة المختبر الصباحية التالية"
       ]
     },
     {
       en: [
         "teach the technique again and consider an induced specimen as ordered",
-        "send the saliva",
-        "give water and send that",
-        "abandon the test"
+        "Send the saliva sample to the lab as it is the only material available",
+        "Give the patient water to drink and then send the resulting fluid sample",
+        "Abandon the sputum test entirely since the patient cannot produce it"
       ],
       ar: [
         "يعلم التقنية مرة أخرى ويعتبر العينة المستحثة حسب الأمر",
-        "يرسل اللعاب",
-        "يعطي ماء ويرسل ذلك",
-        "يتخلى عن الفحص"
+        "أرسل عينة اللعاب إلى المختبر لأنها المادة الوحيدة المتاحة للمريض حالياً",
+        "قدم للمريض ماءً للشرب ثم أرسل عينة السائل الناتج عن ذلك الإجراء",
+        "تخلَّ تماماً من اختبار البلغم لأن المريض غير قادر على إنتاجه بنفسه"
       ]
     },
     {
       en: [
         "Antibiotics reduce the organism load and can make culture negative",
-        "Antibiotics change the colour only",
-        "It is easier for the patient",
-        "It avoids paperwork"
+        "Antibiotics only alter the visual appearance and colour of the sputum",
+        "Collecting before antibiotics is significantly easier for the patient",
+        "It avoids the extra paperwork required for post-antibiotic testing"
       ],
       ar: [
         "المضادات الحيوية تقلل حمل الكائنات ويمكن أن تجعل المزرعة سلبية",
-        "المضادات الحيوية تغير اللون فقط",
-        "أسهل للمريض",
-        "يتجنب الأعمال الورقية"
+        "المضادات الحيوية تغير فقط المظهر البصري ولون البلغم دون التأثير على الكائنات",
+        "جمع العينة قبل المضادات الحيوية أسهل بكثير على المريض من الناحية العملية",
+        "يتم ذلك لتجنب الأوراق الإضافية المطلوبة لاختبارات ما بعد المضادات الحيوية"
       ]
     },
     {
       en: [
         "Some swabs and parasite specimens, per the laboratory instructions",
-        "All urine samples",
-        "All sputum samples",
-        "All stool samples"
+        "All urine specimens must remain at room temperature unless the lab requests otherwise",
+        "All sputum samples require immediate refrigeration after collection to preserve cells",
+        "All stool samples should be placed in a cold box right after the patient passes them"
       ],
       ar: [
         "بعض المسحات وعينات الطفيليات، حسب تعليمات المختبر",
-        "جميع عينات البول",
-        "جميع عينات البلغم",
-        "جميع عينات البراز"
+        "يجب حفظ جميع عينات البول في درجة حرارة الغرفة ما لم يطلب المختبر خلاف ذلك",
+        "تحتاج جميع عينات البلغم للتبريد الفوري بعد الجمع لحفظ الخلايا",
+        "يجب وضع جميع عينات البراد في صندوق بارد فور إخراج المريض لها"
       ]
     },
     {
       en: [
         "Label it at the bedside with time and patient details",
-        "Label it at the lab",
-        "Send it unlabelled with the request form",
-        "Write the details on the bag only"
+        "Label the container only after it arrives at the laboratory reception desk",
+        "Dispatch the unlabelled container together with the completed request form",
+        "Record patient identifiers solely on the outer transport bag, not the pot"
       ],
       ar: [
         "يوسمها بجانب السرير مع الوقت وتفاصيل المريض",
-        "يوسمها في المختبر",
-        "يرسلها بدون وسم مع نموذج الطلب",
-        "يكتب التفاصيل على الكيس فقط"
+        "ضع الملصق على الحاوية فقط بعد وصولها لمكتب استقبال المختبر",
+        "أرسل الحاوية غير المسماة مع نموذج الطلب المكتمل",
+        "سجل بيانات المريض على كيس النقل الخارجي فقط لا على الوعاء"
       ]
     },
     {
       en: [
         "report it and request an induced sputum or other ordered alternative",
-        "send saliva as sputum",
-        "wait a week and try again",
-        "start antibiotics without a specimen"
+        "Submit the patient's saliva to the laboratory labelled as a sputum specimen",
+        "Delay collection for one week then attempt spontaneous expectoration again",
+        "Begin empirical anti-tuberculosis therapy before any specimen is obtained"
       ],
       ar: [
         "يبلغ عنها ويطلب بلغماً مستحثاً أو بديلًا آخر مأموراً",
-        "يرسل اللعاب كبلغم",
-        "ينتظر أسبوعاً ويحاول مجدداً",
-        "يبدأ المضادات الحيوية بدون عينة"
+        "قدم لعاب المريض للمختبر معنوناً كعينة بلغم",
+        "أجل الجمع لأسبوع ثم حاول الحصول على بلغم تلقائي مرة أخرى",
+        "ابدأ العلاج التجريبي للسل قبل الحصول على أي عينة"
       ]
     },
     {
       en: [
         "tell the laboratory and expect that a repeat may be needed",
-        "send it as normal",
-        "refrigerate it now and send",
-        "discard it without telling anyone"
+        "Forward the specimen to the laboratory following the standard transport routine",
+        "Place the container in the refrigerator now and then send it to the lab",
+        "Dispose of the specimen in clinical waste without informing the laboratory"
       ],
       ar: [
         "يخبر المختبر ويتوقع أن إعادة الفحص قد تكون مطلوبة",
-        "يرسلها بشكل طبيعي",
-        "يبردها الآن ويرسلها",
-        "يتخلص منها دون إخبار أحد"
+        "أرسل العينة للمختبر وفق روتين النقل القياسي",
+        "ضع الحاوية في الثلاجة الآن ثم أرسلها للمختبر",
+        "تخلص من العينة في النفايات السريرية دون إخطار المختبر"
       ]
     },
     {
       en: [
         "Gloves, apron, hand hygiene and treating equipment as contaminated",
-        "Gloves only",
-        "Hand hygiene only",
-        "A mask for all specimens"
+        "Wear clean examination gloves alone without any additional barrier protection",
+        "Perform hand hygiene before and after the procedure but omit glove use",
+        "Don a surgical mask for every specimen collection regardless of the sample type"
       ],
       ar: [
         "القفازات، المئزر، نظافة اليدين ومعاملة المعدات كمמلوثة",
-        "القفازات فقط",
-        "نظافة اليدين فقط",
-        "قناع لجميع العينات"
+        "ارتدِ قفازات فحص نظيفة وحدها دون أي حماية حاجزة إضافية",
+        "أجرِ نظافة اليدين قبل الإجراء وبعده لكن امتنع عن استخدام القفازات",
+        "ارتدِ كمامة جراحية لكل جمع عينات بغض النظر عن نوع العينة"
       ]
     }
   ],
@@ -4443,15 +4443,15 @@ export default {
     {
       en: [
         "no more than about a minute",
-        "five minutes",
-        "as long as needed",
-        "until the tubes are full"
+        "leave the tourniquet in place for five minutes",
+        "keep the tourniquet applied as long as needed",
+        "maintain the tourniquet until the tubes are full"
       ],
       ar: [
         "لا يزيد عن حوالي دقيقة واحدة",
-        "خمس دقائق",
-        "طالما كان ذلك مطلوباً",
-        "حتى تمتلئ الأنابيب"
+        "ترك الرباط الضاغط في مكانه لمدة خمس دقائق",
+        "إبقاء الرباط الضاغط مطبقا طالما دعت الحاجة",
+        "المحافظة على الرباط الضاغط حتى تمتلئ الأنابيب"
       ]
     },
     {
@@ -4471,127 +4471,127 @@ export default {
     {
       en: [
         "Blood culture tubes",
-        "EDTA tubes",
-        "Fluoride tubes",
-        "Serum tubes"
+        "draw the EDTA tubes before the blood culture bottles",
+        "collect the fluoride tubes as the very first specimen",
+        "obtain the serum tubes prior to any other tube type"
       ],
       ar: [
         "أنابيب مزرعة الدم",
-        "أنابيب EDTA",
-        "أنابيب الفلورايد",
-        "أنابيب المصل"
+        "سحب أنابيب EDTA قبل قوارير الزرع الدموي",
+        "جمع أنابيب الفلورايد كأول عينة على الإطلاق",
+        "الحصول على أنابيب المصل قبل أي نوع أنابيب آخر"
       ]
     },
     {
       en: [
         "apply firm pressure for longer after removal",
-        "use a smaller needle only",
-        "bend the arm sharply",
-        "avoid pressure to see if it clots"
+        "select a smaller gauge needle as the only precaution taken",
+        "flex the elbow sharply immediately after needle withdrawal",
+        "withhold firm pressure to observe whether clotting occurs"
       ],
       ar: [
         "تطبيق ضغط ثابِت لفترة أطول بعد الإزالة",
-        "استخدام إبرة أصغر حجماً فقط",
-        "ثني الذراع بقوة",
-        "تجنب الضغط لمعرفة ما إذا كان سيتجلط"
+        "اختيار إبرة ذات قطر أصغر كإجراء وقائي وحيد متخذ",
+        "ثني المرفق بشدة مباشرة بعد سحب الإبرة",
+        "الامتناع عن الضغط الثابت لمراقبة ما إذا كان التخثر سيحدث"
       ]
     },
     {
       en: [
         "An arm with an arteriovenous fistula",
-        "The antecubital fossa",
-        "The back of the hand",
-        "The forearm"
+        "The antecubital fossa is a standard venepuncture site",
+        "The dorsal hand veins are commonly used for access",
+        "The forearm offers suitable veins for blood collection"
       ],
       ar: [
         "ذراع تحتوي على ناسور شرياني وريدي",
-        "الحفرة المرفقية",
-        "ظهر اليد",
-        "الساعد"
+        "الحفرة المرفقية موقع قياسي لسحب الدم",
+        "أوردة ظهر اليد تُستخدم عادة للوصول الوريدي",
+        "الساعد يوفر أوردة مناسبة لجمع عينات الدم"
       ]
     },
     {
       en: [
         "Bending can increase bleeding and haematoma and hides the site",
-        "It hurts the elbow",
-        "It changes the sample",
-        "It is only a preference"
+        "Bending the elbow causes sharp pain at the joint and delays the clotting process",
+        "Flexion alters the specimen quality and test results by contaminating the sample",
+        "Keeping the arm straight is merely a nurse preference not based on evidence"
       ],
       ar: [
         "الثني يمكن أن يزيد من النزف والورم الدموي ويخفي الموقع",
-        "يؤذي المرفق",
-        "يغير العينة",
-        "هو مجرد تفضيل"
+        "ثني المرفق يسبب ألماً حاداً في المفصل ويؤخر عملية التخثر",
+        "الثني يغير جودة العينة ونتائج الاختبار عن طريق تلويث العينة",
+        "إبقاء الذراع مستقيماً مجرد تفضيل للممرضة لا يستند إلى أدلة"
       ]
     },
     {
       en: [
         "stop, lay them flat and manage as a faint",
-        "finish quickly",
-        "sit them up",
-        "give them water immediately"
+        "Complete the blood draw quickly to minimise delay",
+        "Place the patient in an upright sitting position",
+        "Offer the patient a glass of water right away"
       ],
       ar: [
         "التوقف، وتسطيحه والتعامل معه كحالة إغماء",
-        "الإنهاء بسرعة",
-        "إجلساً",
-        "إعطاؤه الماء فوراً"
+        "أكمل سحب الدم بسرعة لتقليل التأخير الحاصل",
+        "ضع المريض في وضع جلوس مستقيم تماما",
+        "قدم للمريض كوب ماء فورا دون تأخير"
       ]
     },
     {
       en: [
         "Shaking causes haemolysis and inaccurate results",
-        "It is faster",
-        "It mixes the label",
-        "It warms the blood"
+        "Shaking disrupts red cells and falsely elevates potassium levels",
+        "Inversion prevents clotting by blending anticoagulant with whole blood",
+        "Gentle turning preserves cell integrity for reliable laboratory values"
       ],
       ar: [
         "القلب بلطف يمنع الانحلال الدموي والنتائج غير الدقيقة",
-        "أسرع",
-        "يمزج الملصق",
-        "يسخن الدم"
+        "الرج يهشم الكريات الحمراء ويرفع البوتاسيوم كاذباً",
+        "القلب يمنع التخثر بمزج مضاد التخثر مع الدم الكامل",
+        "الدوران اللطيف يحفظ سلامة الخلايا لنتائج مخبرية موثوقة"
       ]
     },
     {
       en: [
         "retrieve it safely with forceps and dispose of it in the sharps container",
-        "pick it up by hand",
-        "leave it for housekeeping",
-        "kick it aside"
+        "Grasping the contaminated needle by hand risks immediate percutaneous injury",
+        "Leaving the sharp on the floor endangers housekeeping staff and patients",
+        "Kicking the needle aside creates an unseen hazard for anyone walking by"
       ],
       ar: [
         "استرجاعها بأمان باستخدام وملقط والتخلص منها في حاوية الأدوات الحادة",
-        "التقاطها باليد",
-        "تركها لخدمات التدبير المنزلي",
-        "ركلها جانباً"
+        "الإمساك بالإبرة الملوثة باليد يعرض لجرح الوخز المباشر",
+        "ترك الأداة الحادة على الأرض يهدد طاقم التنظيف والمرضى",
+        "ركل الإبرة جانباً يخلق خطراً خفياً لكل من يمر بالمكان"
       ]
     },
     {
       en: [
         "use the other arm, or follow the specific policy if a line sample is required",
-        "draw below the line without telling anyone",
-        "draw above the line",
-        "stop the infusion permanently"
+        "Drawing below the IV site without notification contaminates the sample with infusion fluid",
+        "Drawing above the IV site still risks dilution from retrograde infusion flow",
+        "Stopping the infusion permanently denies the patient prescribed therapy unnecessarily"
       ],
       ar: [
         "استخدام الذراع الأخرى، أو اتباع السياسة المحددة إذا كانت عينة الخط مطلوبة",
-        "السحب تحت الخط دون إخبار أي شخص",
-        "السحب فوق الخط",
-        "إيقاف المحلول نهائياً"
+        "السحب تحت موقع الوريد دون إبلاغ يلوث العينة بسائل التسريب",
+        "السحب فوق موقع الوريد لا يزال يخاطر بالتخفيف من التدفق الرجعي للتسريب",
+        "إيقاف التسريب نهائياً يحرم المريض من العلاج الموصوف دون داع"
       ]
     },
     {
       en: [
         "Immediate disposal in a sharps container without recapping",
-        "Recapping carefully with one hand",
-        "Placing the needle on the trolley",
-        "Bending the needle before disposal"
+        "One‑handed recapping still exposes the clinician to a contaminated sharp point",
+        "Setting the used needle on the trolley leaves an exposed sharp for others",
+        "Bending the needle before disposal increases the chance of a puncture wound"
       ],
       ar: [
         "التخلص الفوري في حاوية الأدوات الحادة بدون إعادة الغطاء",
-        "إعادة الغطاء بحذر بيد واحدة",
-        "وضع الإبرة على العربة",
-        "ثني الإبرة قبل التخلص منها"
+        "إعادة الكبس بيد واحدة لا تزال تعرض الطبيب لنقطة ملوثة حادة",
+        "وضع الإبرة المستعملة على العربة يترك أداة حادة مكشوفة للآخرين",
+        "ثني الإبرة قبل التخلص يزيد فرصة جرح الوخز"
       ]
     }
   ],
@@ -4613,29 +4613,29 @@ export default {
     {
       en: [
         "below the bladder and off the floor",
-        "above the bladder",
-        "on the bed",
-        "hanging on the drip stand"
+        "position the bag above the bladder level",
+        "rest the drainage bag on the bed surface",
+        "suspend the bag from the IV pole hook"
       ],
       ar: [
         "تحت المثانة وبعيداً عن الأرض",
-        "فوق المثانة",
-        "على السرير",
-        "معلقاً على حامل المحلول"
+        "وضع الكيس فوق مستوى المثانة",
+        "وضع كيس التصريف على سطح السرير",
+        "تعليق الكيس على خطاف عمود المحلول"
       ]
     },
     {
       en: [
         "about two thirds full",
-        "completely full",
-        "empty",
-        "once a week"
+        "wait until the bag is completely full",
+        "empty the bag when it is empty",
+        "empty the bag only once a week"
       ],
       ar: [
         "حوالي ثلثي الامتلاء",
-        "ممتلئ تماماً",
-        "فارغ",
-        "مرة واحدة في الأسبوع"
+        "انتظار امتلاء الكيس بالكامل",
+        "تفريغ الكيس وهو فارغ",
+        "تفريغ الكيس مرة واحدة أسبوعيا"
       ]
     },
     {
@@ -4655,113 +4655,113 @@ export default {
     {
       en: [
         "assess, take a specimen from the port and escalate for possible infection",
-        "change the bag and observe",
-        "irrigate with antiseptic",
-        "remove the catheter without an order"
+        "replace the drainage bag and monitor the patient for changes in vital signs and urine character",
+        "irrigate the catheter with antiseptic solution immediately using sterile technique",
+        "remove the indwelling catheter without a provider order despite the infection signs"
       ],
       ar: [
         "التقييم، وأخذ عينة من المنفذ والتصعيد لاحتمال وجود عدوى",
-        "تغيير الكيس والمراقبة",
-        "الري بالمطهر",
-        "إزالة القسطرة بدون أمر"
+        "استبدل كيس الصرف وراقب المريض لتغيرات العلامات الحيوية وطبيعة البول",
+        "أجرِ غسلاً للقسطرة بمحلول مطهر فوراً باستخدام تقنية معقمة",
+        "أزل القسطرة الساكنة دون أمر من مقدم الرعاية رغم علامات العدوى"
       ]
     },
     {
       en: [
         "check for kinks and dependent loops, then escalate for replacement or irrigation",
-        "press on the bladder",
-        "give a diuretic",
-        "clamp the tubing"
+        "apply firm pressure over the suprapubic bladder area",
+        "administer a diuretic medication to increase urine output",
+        "clamp the catheter tubing to prevent backflow"
       ],
       ar: [
         "التحقق من وجود التواءات وحلقات تابعة، ثم التصعيد للاستبدال أو الري",
-        "الضغط على المثانة",
-        "إعطاء مدر بول",
-        "مشبك الأنبوب"
+        "الضغط بقوة على منطقة المثانة فوق العانة",
+        "إعطاء دواء مدر للبول لزيادة كمية البول",
+        "كتم أنبوب القسطرة لمنع الارتجاع"
       ]
     },
     {
       en: [
         "Use the separate outlet without letting the spout touch anything",
-        "Open the closed system at the catheter junction",
-        "Let the spout touch the measuring jug",
-        "Empty it into the bedpan"
+        "disconnect the closed system at the catheter junction to access the drainage port",
+        "allow the drainage spout to touch the measuring jug during the emptying procedure",
+        "empty the urine directly into a bedpan instead of using the graduated container"
       ],
       ar: [
         "استخدام المخرج المنفصل دون السماح للفوهة بملامسة أي شيء",
-        "فتح النظام المغلق عند ملتقى القسطرة",
-        "السماح للفوهة بملامسة إبريق القياس",
-        "إفراغه في حوض السرير"
+        "افصل النظام المغلق عند وصلة القسطرة للوصول لمنفذ الصرف",
+        "اسمح لفوهة الصرف بلمس إبريق القياس أثناء إجراء التفريغ",
+        "أفرغ البول مباشرة في وعاء الفراش بدلاً من استخدام الحاوية المقاسة"
       ]
     },
     {
       en: [
         "Asymptomatic colonisation is common and treatment breeds resistance",
-        "Cloudy urine is always normal",
-        "Antibiotics do not work in urine",
-        "It is only a laboratory error"
+        "cloudy urine is considered a normal finding in catheter patients",
+        "antibiotics are ineffective against urinary tract bacteria",
+        "cloudy appearance is only a laboratory testing error"
       ],
       ar: [
         "الاستعمار بدون أعراض شائع والعلاج يولد مقاومة",
-        "البول العكر طبيعي دائماً",
-        "المضادات الحيوية لا تعمل في البول",
-        "إنه مجرد خطأ مخبري"
+        "البول العكر يعتبر نتيجة طبيعية في مرضى القسطرة",
+        "المضادات الحيوية غير فعالة ضد بكتيريا المسالك",
+        "المظهر العكر مجرد خطأ في الفحص المخبري"
       ]
     },
     {
       en: [
         "assess for retention, scan the bladder and escalate",
-        "wait until the next shift",
-        "reinsert a catheter immediately",
-        "restrict fluids"
+        "document the finding and wait for the next scheduled voiding attempt",
+        "replace the catheter immediately without assessing bladder volume first",
+        "limit oral fluid intake to decrease urine production and bladder filling"
       ],
       ar: [
         "التقييم للبول المحتبس، وفحص المثانة والتصعيد",
-        "الانتظار حتى المناوبة التالية",
-        "إعادة إدخال القسطرة فوراً",
-        "تقييد السوائل"
+        "توثيق النتيجة والانتظار حتى محاولة التبول المجدولة التالية",
+        "استبدال القسطرة فوراً دون تقييم حجم المثانة أولاً",
+        "تقليل السوائل الفموية لتقليل إنتاج البول وملء المثانة"
       ]
     },
     {
       en: [
         "secure the tubing, assess the trauma and escalate",
-        "irrigate forcefully",
-        "remove the catheter",
-        "ignore it as expected"
+        "flush the catheter forcefully with saline to clear visible blood clots",
+        "pull out the catheter immediately to stop further urethral trauma",
+        "consider the bleeding normal and continue routine monitoring only"
       ],
       ar: [
         "تثبيت الأنبوب، وتقييم الصدمة والتصعيد",
-        "الري بقوة",
-        "إزالة القسطرة",
-        "تجاهلها كما هو متوقع"
+        "غسل القسطرة بقوة بالمحلول الملحي لإزالة الجلطات الدموية المرئية",
+        "سحب القسطرة فوراً لإيقاف المزيد من رضّ الإحليل",
+        "اعتبار النزيف طبيعياً والاستمرار في المراقبة الروتينية فقط"
       ]
     },
     {
       en: [
         "A patient who is mobilising, drinking and has no retention",
-        "A patient with urinary obstruction",
-        "A patient in critical care needing hourly measurement",
-        "A patient with a sacral wound contaminated by urine"
+        "A patient with documented urinary retention requiring drainage",
+        "A critically ill patient requiring strict hourly urine output monitoring",
+        "A patient with a sacral pressure injury soiled by urine leakage"
       ],
       ar: [
         "مريض يتحرك، ويشرب وليس لديه احتباس",
-        "مريض يعاني من انسداد بولي",
-        "مريض في العناية الحرجة يحتاج إلى قياس بالساعة",
-        "مريض يعاني من جرح عجزي ملوث بالبول"
+        "مريض باحتباس بولي موثق يتطلب تصريفاً",
+        "مريض حرج يحتاج مراقبة دقيقة لساعة البول كل ساعة",
+        "مريض بإصابة ضغط عجزية ملوثة بتسرب البول"
       ]
     },
     {
       en: [
         "Daily need review, closed system, dependent drainage, meatal hygiene and hand hygiene",
-        "Weekly catheter change",
-        "Routine antiseptic irrigation",
-        "Prophylactic antibiotics"
+        "Schedule catheter replacement every seven days to maintain patency",
+        "Perform routine antiseptic bladder irrigation to reduce bacterial colonisation",
+        "Administer prophylactic antibiotics while the catheter remains in situ"
       ],
       ar: [
         "مراجعة الحاجة اليومية، النظام المغلق، التصريف التابع، نظافة الإحليل ونظافة اليدين",
-        "تغيير القسطرة أسبوعياً",
-        "الري المطهر الروتين",
-        "المضادات الحيوية الوقائية"
+        "جدولة استبدال القسطرة كل سبعة أيام للحفاظ على سالكيتها",
+        "إجراء غسيل مثانة مطهر روتيني لتقليل استعمار البكتيريا",
+        "إعطاء مضادات حيوية وقائية بينما تبقى القسطرة في مكانها"
       ]
     }
   ],
@@ -4769,169 +4769,169 @@ export default {
     {
       en: [
         "estimate bladder volume without catheterising",
-        "diagnose infection",
-        "measure kidney function",
-        "replace a urine culture"
+        "identify a urinary tract infection using the scan results",
+        "assess renal filtration rate with the portable device",
+        "substitute a laboratory urine culture with the scanner"
       ],
       ar: [
         "تقدير حجم المثانة بدون قسطرة",
-        "تشخيص العدوى",
-        "قياس وظائف الكلى",
-        "استبدال مزرعة البول"
+        "تشخيص عدوى المسالك البولية بنتائج الفحص",
+        "قياس معدل الترشيح الكلوي بالجهاز المحمول",
+        "استبدال مزرعة البول المخبرية بالماسح"
       ]
     },
     {
       en: [
         "reduces the risk of infection",
-        "increases infection risk",
-        "needs no hygiene",
-        "is only for men"
+        "raises the chance of catheter-associated infection",
+        "eliminates the need for sterile insertion technique",
+        "is appropriate only for male patients"
       ],
       ar: [
         "يقلل من خطر العدوى",
-        "يزيد من خطر العدوى",
-        "لا يحتاج إلى نظافة",
-        "هو للرجال فقط"
+        "يرفع احتمال العدوى المرتبطة بالقسطرة",
+        "يلغي الحاجة لتقنية الإدخال المعقمة",
+        "مناسب فقط للمرضى الذكور"
       ]
     },
     {
       en: [
         "stop and reassess, never force",
-        "push firmly",
-        "use a larger catheter",
-        "withdraw and reinsert forcefully"
+        "advance the catheter with steady pressure",
+        "select a larger French size catheter",
+        "pull back and reinsert the catheter forcefully"
       ],
       ar: [
         "يتوقف ويعيد التقييم، ولا يضغط أبداً",
-        "يدفع بقوة",
-        "يستخدم قسطرة أكبر",
-        "يسحبها ويعيد إدخالها بقوة"
+        "ادفع القسطرة بضغط ثابت ومستمر",
+        "اختر قسطرة بحجم فرنسي أكبر",
+        "اسحب وأعد إدخال القسطرة بقوة"
       ]
     },
     {
       en: [
         "guides how often catheterisation is needed",
-        "measures kidney function",
-        "predicts infection only",
-        "replaces the fluid chart"
+        "evaluates glomerular filtration rate directly",
+        "indicates infection risk and nothing else",
+        "eliminates the need for intake-output recording"
       ],
       ar: [
         "يُوجه مدى الحاجة إلى القسطرة",
-        "يقيس وظائف الكلى",
-        "يتنبأ بالعدوى فقط",
-        "يستبدل جدول السوائل"
+        "يقيّم معدل الترشيح الكبيبي مباشرة",
+        "يدل على خطر العدوى ولا شيء غيره",
+        "يلغي الحاجة لتسجيل المدخلات والمخرجات"
       ]
     },
     {
       en: [
         "scan the bladder and act on the result",
-        "give a diuretic",
-        "wait another four hours",
-        "restrict fluids"
+        "administer a loop diuretic to promote voiding",
+        "delay intervention for four more hours",
+        "limit oral fluid intake to reduce urine production"
       ],
       ar: [
         "يفحص المثانة ويتصرف بناءً على النتيجة",
-        "يعطي مدرراً للبول",
-        "ينتظر أربع ساعات أخرى",
-        "يُقيد السوائل"
+        "أعطِ مدرًا حلقيًا لتحفيز التبول",
+        "أجل التدخل لأربع ساعات إضافية",
+        "قلل السوائل الفموية لتقليل إنتاج البول"
       ]
     },
     {
       en: [
         "A patient with a neurogenic bladder from a spinal injury",
-        "A patient needing hourly measurement in intensive care",
-        "A patient with urethral obstruction",
-        "A patient with an unstable pelvic fracture"
+        "A patient requiring hourly urine output measurement in intensive care",
+        "A patient with a urethral stricture blocking catheter passage",
+        "A patient with an unstable pelvic fracture needing bed rest"
       ],
       ar: [
         "مريض لديه مثانة عصبية نتيجة إصابة في الحبل الشوكي",
-        "مريض يحتاج قياساً بالساعة في العناية المركزة",
-        "مريض لديه انسداد في الإحليل",
-        "مريض لديه كسر غير مستقر في الحوض"
+        "مريض يحتاج قياس مخرجات البول كل ساعة بالعناية المركزة",
+        "مريض بتضيق إحليل يمنع مرور القسطرة",
+        "مريض بكسر حوض غير مستقر يحتاج راحة تامة"
       ]
     },
     {
       en: [
         "stop the procedure and escalate immediately as autonomic dysreflexia",
-        "continue quickly to finish",
-        "give an antihypertensive and continue",
-        "document and observe"
+        "Stop catheter insertion immediately and notify the provider for autonomic dysreflexia management",
+        "Administer prescribed antihypertensive medication then resume catheterisation cautiously",
+        "Record vital signs and continue monitoring the patient for further neurological changes"
       ],
       ar: [
         "يوقف الإجراء ويصعد الحالة فوراً باعتبارها فرط التنبؤ اللاإرادي",
-        "يستمر بسرعة لإنهاء الإجراء",
-        "يعطي خافضاً للضغط ويستمر",
-        "يوثق ويراقب"
+        "إيقاف إدخال القسطرة فوراً وإبلاغ الطبيب لإدارة فرط التوتر اللاإرادي",
+        "إعطاء دواء خافض للضغط موصوف ثم استئناف القسطرة بحذر",
+        "تسجيل العلامات الحيوية ومتابعة المريض لأي تغيرات عصبية أخرى"
       ]
     },
     {
       en: [
         "Hand hygiene, technique, anatomy and equipment storage",
-        "Only how often to do it",
-        "Only the catheter size",
-        "Nothing, the nurse does it"
+        "Teach only the recommended frequency for performing intermittent self-catheterisation",
+        "Focus solely on selecting the correct French size catheter for the urethra",
+        "Assume the nursing staff will perform all catheterisations for the patient"
       ],
       ar: [
         "نظافة اليدين، التقنية، التشريح، وتخزين المعدات",
-        "مدى تكرار القيام بها فقط",
-        "حجم القسطرة فقط",
-        "لا شيء، الممرض يقوم بها"
+        "تعليم التردد الموصى به فقط لإجراء القسطرة الذاتية المتقطعة",
+        "التركيز فقط على اختيار الحجم الفرنسي الصحيح للقسطرة للإحليل",
+        "افتراض أن طاقم التمريض سيقوم بجميع عمليات القسطرة للمريض"
       ]
     },
     {
       en: [
         "Visible blood in the urine and pain",
-        "A trace of pink at the tip",
-        "Clear yellow urine",
-        "Mild relief of discomfort"
+        "Note a small amount of pink-tinged urine at the meatus after removal",
+        "Observe clear yellow urine returning through the catheter tubing",
+        "Patient reports mild relief of bladder discomfort after drainage"
       ],
       ar: [
         "وجود دم مرئي في البول وألم",
-        "أثر وردي طفيف عند الطرف",
-        "بول أصفر صافٍ",
-        "خفيف من الانزعاج"
+        "ملاحظة كمية صغيرة من البول الوردي عند الفوهة بعد الإزالة",
+        "ملاحظة بول أصفر صافٍ يعود عبر أنبوب القسطرة",
+        "المريض يبلغ عن ارتياح خفيف من انزعاج المثانة بعد التصريف"
       ]
     },
     {
       en: [
         "report the retention, as absent sensation can mask a full bladder",
-        "assume the scan is wrong",
-        "wait for symptoms",
-        "restrict fluids"
+        "Question the bladder scanner accuracy and repeat the measurement immediately",
+        "Delay intervention until the patient reports urge or discomfort symptoms",
+        "Limit oral fluid intake to decrease further urine production in the bladder"
       ],
       ar: [
         "يبلغ عن الاحتباس، لأن غياب الإحساس قد يخفي امتلاء المثانة",
-        "يفترض أن المسح خاطئ",
-        "ينتظر ظهور الأعراض",
-        "يُقيد السوائل"
+        "التشكيك في دقة ماسح المثانة وإعادة القياس فوراً",
+        "تأخير التدخل حتى يبلغ المريض عن الرغبة أو أعراض الانزعاج",
+        "تقييد السوائل الفموية لتقليل إنتاج البول الإضافي في المثانة"
       ]
     },
     {
       en: [
         "Clean technique, full emptying, adequate fluids and a schedule based on residual volumes",
-        "Prophylactic antibiotics",
-        "Catheter changes every day",
-        "Fluid restriction"
+        "Prescribe prophylactic antibiotics to prevent recurrent urinary tract infections routinely",
+        "Schedule routine catheter changes every twenty-four hours regardless of clinical need",
+        "Restrict daily fluid intake to reduce the frequency of catheterisation episodes significantly"
       ],
       ar: [
         "تقنية نظيفة، إفراغ كامل، سوائل كافية، وجدول زمني بناءً على الأحجام المتبقية",
-        "المضادات الحيوية الوقائية",
-        "تغيير القسطرة كل يوم",
-        "تقييد السوائل"
+        "صف مضادات حيوية وقائية لمنع التهابات المسالك البولية المتكررة بشكل روتيني",
+        "جدول تغييرات القسطرة الروتينية كل أربع وعشرين ساعة بغض النظر عن الحاجة السريرية",
+        "قلل تناول السوائل اليومي لتقليل تكرار نوبات القسطرة بشكل ملحوظ"
       ]
     },
     {
       en: [
         "stop and escalate to a more experienced clinician",
-        "try a third time with more force",
-        "use a larger size",
-        "leave the patient without a plan"
+        "Attempt a third catheterisation using increased force to pass the obstruction",
+        "Select a larger diameter catheter to facilitate easier passage into the bladder",
+        "Leave the patient without a urinary drainage plan after failed attempts"
       ],
       ar: [
         "يتوقف ويصعد الحالة إلى طبيب أكثر خبرة",
-        "يحاول للمرة الثالثة بقوة أكبر",
-        "يستخدم مقاساً أكبر",
-        "يترك المريض بدون خطة"
+        "محاولة قسطرة ثالثة باستخدام قوة متزايدة لتجاوز العائق",
+        "اختيار قسطرة بقطر أكبر لتسهيل المرور إلى المثانة",
+        "ترك المريض دون خطة لتصريف البول بعد المحاولات الفاشلة"
       ]
     }
   ],
@@ -4939,85 +4939,85 @@ export default {
     {
       en: [
         "at least every shift and before each infusion",
-        "once a day",
-        "only when it hurts",
-        "only on insertion"
+        "inspect the cannula site at least once during every nursing shift",
+        "wait until the patient complains of pain at the site",
+        "check the insertion site only when the cannula is first placed"
       ],
       ar: [
         "على الأقل في كل مناوبة وقبل كل تسريب",
-        "مرة واحدة في اليوم",
-        "فقط عندما تؤلم",
-        "فقط عند الإدخال"
+        "فحص موقع الكانيولا مرة واحدة على الأقل خلال كل مناوبة تمريض",
+        "الانتظار حتى يشتكي المريض من ألم في الموقع",
+        "فحص موقع الإدخال فقط عند وضع الكانيولا لأول مرة"
       ]
     },
     {
       en: [
         "redness, warmth and a cord along the vein",
-        "cool pale swelling",
-        "clear fluid leaking",
-        "a blocked catheter"
+        "cool pale swelling around the catheter insertion site",
+        "clear fluid leaking from the puncture site onto the skin",
+        "a completely blocked catheter that will not flush or aspirate"
       ],
       ar: [
         "احمرار، دفء، وشريط صلب على طول الوريد",
-        "تورم بارد شاحب",
-        "تسريب سوائل صافية",
-        "قسطرة مسدودة"
+        "تورم بارد وشاحب حول موقع إدخال القسطرة",
+        "سائل صافٍ يتسرب من موقع الوخز إلى الجلد",
+        "قسطرة مسدودة تمامًا لا تُغسل ولا يُسحب منها دم"
       ]
     },
     {
       en: [
         "fluid leaking into surrounding tissue",
-        "infection of the blood",
-        "a blocked cannula",
-        "an allergic reaction"
+        "infection spreading through the bloodstream from the site",
+        "a cannula lumen obstructed by clot or medication precipitate",
+        "an allergic reaction causing hives and itching at the site"
       ],
       ar: [
         "تسرب السوائل إلى الأنسجة المحيطة",
-        "عدوى في الدم",
-        "كانيولا مسدودة",
-        "رد فعل تحسسي"
+        "عدوى تنتشر في مجرى الدم من الموقع",
+        "لمعة الكانيولا مسدودة بجلطة أو راسب دوائي",
+        "رد فعل تحسسي يسبب شرى وحكة في الموقع"
       ]
     },
     {
       en: [
         "stop the infusion immediately and do not flush",
-        "flush the line to clear it",
-        "increase the rate to finish the dose",
-        "apply heat at once"
+        "attempt to flush the intravenous line to clear the catheter lumen",
+        "increase the infusion rate to complete the prescribed dose quickly",
+        "apply a warm compress to the affected area immediately after stopping"
       ],
       ar: [
         "إيقاف التسريب فوراً وعدم الغسل",
-        "غسل الخط لتنظيفه",
-        "زيادة السرعة لإنهاء الجرعة",
-        "وضع الحرارة فوراً"
+        "محاولة غسل الخط الوريدي لتنظيف لمعة القسطرة",
+        "زيادة معدل التسريب لإكمال الجرعة الموصوفة بسرعة",
+        "وضع كمادة دافئة على المنطقة المصابة فورًا بعد الإيقاف"
       ]
     },
     {
       en: [
         "stop the infusion, assess the site and remove the cannula if infiltrated",
-        "slow the rate",
-        "apply a warm compress and continue",
-        "ignore it if the line still flows"
+        "reduce the infusion flow rate and continue monitoring the site closely",
+        "apply a warm compress to the swelling and keep the infusion running",
+        "ignore the complaint because the intravenous line still flows freely"
       ],
       ar: [
         "يوقف التسريب، ويقيّم الموقع، ويزيل الكانيولا إذا حدث تسرب",
-        "يبطئ السرعة",
-        "يضع كمادة دافئة ويستمر",
-        "يتجاهل الأمر إذا كان الخط لا يزال يتدفق"
+        "تقليل معدل تدفق التسريب والاستمرار في مراقبة الموقع عن كثب",
+        "وضع كمادة دافئة على التورم وإبقاء التسريب يعمل",
+        "تجاهل الشكوى لأن الخط الوريدي لا يزال يتدفق بحرية"
       ]
     },
     {
       en: [
         "A sedated patient receiving a vesicant drug",
-        "A patient with a saline lock and no pain",
-        "A patient about to be discharged",
-        "A patient with a healed site"
+        "a patient with a saline lock who reports no pain at the site",
+        "a patient who is being prepared for discharge home today",
+        "a patient whose previous cannula site has completely healed"
       ],
       ar: [
         "مريض مُهدّأ يتلقى دواءً مُهيجاً للأنسجة",
-        "مريض لديه قفل محلول ملحي وبدون ألم",
-        "مريض على وشك الخروج",
-        "مريض لديه موقع ملتئم"
+        "مريض بقفل ملحي لا يبلغ عن ألم في الموقع",
+        "مريض يُجهز للخروج إلى المنزل اليوم",
+        "مريض موقع الكانيولا السابق لديه شُفي تمامًا"
       ]
     },
     {
@@ -5037,71 +5037,71 @@ export default {
     {
       en: [
         "A transparent sterile dressing that allows inspection and is dated",
-        "A thick gauze bandage",
-        "A cotton wool pad",
-        "No dressing"
+        "A bulky sterile gauze bandage wrapped tightly around the insertion site",
+        "A sterile cotton wool pad secured with adhesive tape over the hub",
+        "Leaving the cannula site completely uncovered with no protective cover"
       ],
       ar: [
         "ضماد عقيم وشفاف يسمح بالفحص ومؤرخ",
-        "ضماد شاش سميك",
-        "قطعة قطن صوفي",
-        "بدون ضماد"
+        "رباط شاش معقم ضخم ملفوف بإحكام حول موضع الإدخال",
+        "وسادة قطن معقمة مثبتة بلاصق طبي فوق المحور",
+        "ترك موقع الكانيولا مكشوفاً تماماً دون غطاء واقٍ"
       ]
     },
     {
       en: [
         "Redness can track along the vein away from the puncture",
-        "To check for bruising only",
-        "To compare with the other arm",
-        "Because policy requires a full skin check"
+        "Inspecting the limb solely to identify any bruising near the puncture",
+        "Comparing the cannulated arm with the contralateral arm for symmetry",
+        "Performing a complete skin assessment because unit policy mandates it"
       ],
       ar: [
         "يمكن أن يمتد الاحمرار على طول الوريد بعيداً عن موقع الوخز",
-        "للتحقق من الكدمات فقط",
-        "المقارنة مع الذراع الأخرى",
-        "لأن السياسة تقتضي فحصاً كاملاً للجلد"
+        "فحص الطرف فقط لتحديد أي كدمات بالقرب من موضع البزل",
+        "مقارنة الذراع المكنولة بالذراع المقابل للتحقق من التناظر",
+        "إجراء تقييم شامل للجلد لأن سياسة الوحدة تفرض ذلك"
       ]
     },
     {
       en: [
         "follow the protocol, aspirate as directed, then remove and escalate",
-        "remove the cannula immediately and ignore the protocol",
-        "flush the line first",
-        "apply ice regardless of the drug"
+        "Removing the cannula immediately without following the extravasation protocol",
+        "Flushing the intravenous line with normal saline before any other action",
+        "Applying an ice pack to the site regardless of the extravasated medication"
       ],
       ar: [
         "يتبع البروتوكول، ويسحب كما هو موجه، ثم يزيل ويصعد الحالة",
-        "يزيل الكانيولا فوراً ويتجاهل البروتوكول",
-        "يغسل الخط أولاً",
-        "يضع الثلج بغض النظر عن الدواء"
+        "إزالة الكانيولا فوراً دون اتباع بروتوكول التسرب",
+        "غسل الخط الوريدي بالمحلول الملحي الطبيعي قبل أي إجراء آخر",
+        "وضع كمادة ثلج على الموقع بغض النظر عن الدواء المتسرب"
       ]
     },
     {
       en: [
         "question the site with the team, as distal sites in poor circulation risk serious injury",
-        "continue as it is convenient",
-        "increase the infusion rate",
-        "apply a tight bandage"
+        "Continuing the infusion because the foot site is convenient for access",
+        "Increasing the infusion flow rate to improve peripheral perfusion distal",
+        "Applying a constrictive bandage firmly around the foot and ankle"
       ],
       ar: [
         "يستفسر عن الموقع مع الفريق، لأن المواقع البعيدة في ضعف التروية تعرض لإصابة خطيرة",
-        "يستمر طالما أنه مناسب",
-        "يزيد معدل التسريب",
-        "يضع ضماداً محكماً"
+        "استمرار التسريب لأن موقع القدم مناسب للوصول",
+        "زيادة معدل تدفق التسريب لتحسين التروية الطرفية البعيدة",
+        "وضع رباط ضاغط بإحكام حول القدم والكاحل"
       ]
     },
     {
       en: [
         "Shift checks, transparent dated dressing, prompt removal when not needed and protocol-led response to problems",
-        "Changing the cannula daily regardless",
-        "Routine antibiotic cover",
-        "Flushing with a large syringe only"
+        "Replacing the peripheral cannula every shift regardless of clinical indication",
+        "Administering prophylactic antibiotics routinely with every cannula insertion",
+        "Flushing the device exclusively with a large volume syringe each shift"
       ],
       ar: [
         "فحوصات المناوبة، ضماد شفاف مؤرخ، إزالة فورية عند عدم الحاجة، واستجابة موجهة بالبروتوكول للمشكلات",
-        "تغيير الكانيولا يومياً بغض النظر",
-        "تغطية روتينية بالمضادات الحيوية",
-        "الغسل بمحقنة كبيرة فقط"
+        "استبدال الكانيولا الطرفية كل مناوبة بغض النظر عن المؤشر السريري",
+        "إعطاء مضادات حيوية وقائية روتينياً مع كل إدخال كانيولا",
+        "غسل الجهاز حصرياً بمحقنة كبيرة الحجم كل مناوبة"
       ]
     }
   ],
@@ -5123,71 +5123,71 @@ export default {
     {
       en: [
         "breathlessness, crackles and a raised jugular venous pressure",
-        "dry mucosa and weight loss",
-        "low blood pressure and tachycardia",
-        "oliguria and thirst"
+        "dry mucous membranes with unintentional weight loss",
+        "hypotension accompanied by a rapid heart rate",
+        "decreased urine output combined with excessive thirst"
       ],
       ar: [
         "ضيق التنفس، الخراخر وارتفاع ضغط الوريد الوداجي",
-        "جفاف الأغشية المخاطية وفقدان الوزن",
-        "انخفاض ضغط الدم وتسرع القلب",
-        "قلة البول والعطش"
+        "جفاف الأغشية المخاطية مع نقصان غير مقصود في الوزن",
+        "انخفاض ضغط الدم مصحوب بتسارع القلب",
+        "قلة البول المصحوبة بعطش شديد"
       ]
     },
     {
       en: [
         "potassium infusions and patients with cardiac or renal disease",
-        "all fluids",
-        "saline only",
-        "fluids given orally"
+        "every type of intravenous fluid administered",
+        "only normal saline solution infusions",
+        "fluids administered by the oral route"
       ],
       ar: [
         "تسريب البوتاسيوم والمرضى الذين يعانون من أمراض القلب أو الكلى",
-        "جميع السوائل",
-        "المحلول الملحي فقط",
+        "كل نوع من السوائل الوريدية المعطاة",
+        "تسريب محلول الملح الطبيعي فقط",
         "السوائل المعطاة عن طريق الفم"
       ]
     },
     {
       en: [
         "water and a little glucose",
-        "sodium and potassium",
-        "colloid volume expansion",
-        "clotting factors"
+        "sodium and potassium electrolytes",
+        "colloid volume expansion effect",
+        "clotting factor replacement"
       ],
       ar: [
         "الماء وقليل من الجلوكوز",
-        "الصوديوم والبوتاسيوم",
-        "توسيع حجم الغروانيات",
-        "عوامل التجلط"
+        "صوديوم وبوتاسيوم",
+        "تأثير توسع الحجم بالروابط الغروية",
+        "استبدال عوامل التخثر"
       ]
     },
     {
       en: [
         "slow or stop as ordered, sit them up, check saturation and escalate",
-        "increase the rate to finish sooner",
-        "lie them flat",
-        "record and continue"
+        "increase the infusion rate to complete it faster",
+        "place the patient in a supine position",
+        "document the finding and continue the infusion"
       ],
       ar: [
         "إبطاء أو إيقاف التسريب حسب الوصفة، إجلساؤه، فحص التشبع والتصعيد",
-        "زيادة المعدل للانتهاء مبكراً",
-        "تنويمه بشكل مسطح",
-        "التسجيل والاستمرار"
+        "زيادة معدل التسريب لإنهائه بشكل أسرع",
+        "وضع المريض في وضع الاستلقاء على الظهر",
+        "توثيق النتيجة ومواصلة التسريب"
       ]
     },
     {
       en: [
         "check the site, the bag and the settings, then correct and report the discrepancy",
-        "change the chart to match",
-        "ignore it as rounding",
-        "stop all fluids"
+        "alter the fluid balance chart to match the pump reading",
+        "dismiss the difference as a rounding error",
+        "discontinue all intravenous fluid therapy immediately"
       ],
       ar: [
         "فحص الموقع، الكيس والإعدادات، ثم تصحيح والإبلاغ عن التناقض",
-        "تغيير الجدول ليطابق",
-        "تجاهله كتقريب",
-        "إيقاف جميع السوائل"
+        "تعديل رسم توازن السوائل ليطابق قراءة المضخة",
+        "تجاهل الفرق كخطأ تقريبي",
+        "إيقاف كل علاج السوائل الوريدية فوراً"
       ]
     },
     {
@@ -5207,71 +5207,71 @@ export default {
     {
       en: [
         "reassess and escalate rather than repeat or speed up the infusion",
-        "give another bolus without an order",
-        "increase the rate",
-        "stop all monitoring"
+        "administer another fluid bolus without a prescription",
+        "raise the infusion rate on the pump",
+        "cease all vital sign monitoring for the patient"
       ],
       ar: [
         "إعادة التقييم والتصعيد بدلاً من تكرار أو تسريع التسريب",
-        "إعطاء بلعة أخرى بدون وصفة",
-        "زيادة المعدل",
-        "إيقاف جميع المتابعات"
+        "إعطاء بلعة سوائل أخرى دون وصفة طبية",
+        "رفع معدل التسريب على المضخة",
+        "إيقاف كل مراقبة للعلامات الحيوية للمريض"
       ]
     },
     {
       en: [
         "To show the drug, dose and time added, preventing wrong administration",
-        "To record the cost",
-        "To identify the ward",
-        "To show the patient’s weight"
+        "To document the unit price and total charge for pharmacy billing records",
+        "To display the ward name and bed number for correct delivery routing",
+        "To record the patient's current body weight in kilograms on the label"
       ],
       ar: [
         "لإظهار الدواء، الجرعة ووقت الإضافة، مما يمنع الإعطاء الخاطئ",
-        "لتسجيل التكلفة",
-        "لتحديد العنبر",
-        "لإظهار وزن المريض"
+        "لتوثيق سعر الوحدة والتكلفة الإجمالية لسجلات فوترة الصيدلية",
+        "لعرض اسم الجناح ورقم السرير لتوجيه التسليم الصحيح",
+        "لتسجيل وزن جسم المريض الحالي بالكيلوغرام على الملصق"
       ]
     },
     {
       en: [
         "a slower prescribed rate with close monitoring of saturation, JVP and urine output",
-        "a rapid bolus to correct it quickly",
-        "oral fluids only without review",
-        "a potassium bolus"
+        "Administer a rapid intravenous bolus to correct the deficit quickly",
+        "Provide oral fluids only without medical review of the cardiac status",
+        "Give an intravenous potassium bolus to address electrolyte imbalance"
       ],
       ar: [
         "معدل أوطأ موصوف مع مراقبة دقيقة للتشبع، ضغط الوريد الوداجي وإخراج البول",
-        "بلعة سريعة لتصحيحه بسرعة",
-        "سوائل عن طريق الفم فقط بدون مراجعة",
-        "بلعة بوتاسيوم"
+        "إعطاء بلعة وريدية سريعة لتصحيح العجز بسرعة",
+        "توفير سوائل فموية فقط دون مراجعة طبية للحالة القلبية",
+        "إعطاء بلعة بوتاسيوم وريدية لمعالجة اختلال الشوارد"
       ]
     },
     {
       en: [
         "stop or slow the infusion as ordered, escalate and document the event",
-        "continue and reassess in the morning",
-        "increase the rate to finish",
-        "ignore crackles in a smoker"
+        "Continue the current infusion rate and reassess the patient in the morning",
+        "Increase the infusion rate to finish the prescribed volume on schedule",
+        "Ignore the new crackles because the patient has a smoking history"
       ],
       ar: [
         "إيقاف أو إبطاء التسريب حسب الوصفة، التصعيد وتوثيق الحدث",
-        "الاستمرار وإعادة التقييم في الصباح",
-        "زيادة المعدل للانتهاء",
-        "تجاهل الخراخر لدى المدخن"
+        "استمرار معدل التسريب الحالي وإعادة تقييم المريض في الصباح",
+        "زيادة معدل التسريب لإنهاء الحجم الموصوف في الموعد",
+        "تجاهل الطقطقة الجديدة لأن المريض لديه تاريخ تدخين"
       ]
     },
     {
       en: [
         "Order, fluid, concentration, rate, route and patient identity at the point of administration",
-        "Checking the bag only",
-        "Relying on the pump settings",
-        "Checking at the start of the shift only"
+        "Checking only the fluid bag label against the written prescription order",
+        "Relying solely on the infusion pump programmed settings for accuracy",
+        "Performing verification checks only at the beginning of the nursing shift"
       ],
       ar: [
         "الأمر، السائل، التركيز، المعدل، الطريق وهُويّة المريض في نقطة الإعطاء",
-        "فحص الكيس فقط",
-        "الاعتماد على إعدادات المضخة",
-        "الفحص في بداية المناوبة فقط"
+        "فحص ملصق كيس السائل فقط مقابل أمر الوصفة الطبية المكتوبة",
+        "الاعتماد فقط على إعدادات مضخة التسريب المبرمجة للدقة",
+        "إجراء فحوصات التحقق فقط في بداية مناوبة التمريض"
       ]
     }
   ],
@@ -5293,15 +5293,15 @@ export default {
     {
       en: [
         "A patient at risk of hypercapnic respiratory failure",
-        "A patient with a fractured wrist",
-        "A healthy adult",
-        "A patient after a blood test"
+        "A patient with a stable fractured wrist",
+        "A healthy adult with no respiratory issues",
+        "A patient after a routine blood test"
       ],
       ar: [
         "مريض معرض لخطر الفشل التنفسي الناجم عن فرط كربونات الدم",
-        "مريض مصاب بكسر في الرسغ",
-        "بالغ سليم",
-        "مريض بعد تحليل دم"
+        "مريض يعاني من كسر مستقر في الرسغ",
+        "شخص بالغ سليم لا يعاني من مشاكل تنفسية",
+        "مريض بعد إجراء تحليل دم روتيني"
       ]
     },
     {
@@ -5321,127 +5321,127 @@ export default {
     {
       en: [
         "Keep it away from flames and avoid oil-based products",
-        "Store cylinders lying down",
-        "Use petroleum jelly on the nose",
-        "Leave cylinders unsecured"
+        "Store oxygen cylinders lying down horizontally on the floor",
+        "Use petroleum jelly on the nasal mucosa for lubrication",
+        "Leave oxygen cylinders unsecured and free to roll around"
       ],
       ar: [
         "إبقاؤه بعيداً عن اللهب وتجنب المنتجات الزتية",
-        "تخزين الاسطوانات مستلقية",
-        "استخدام هلام الفازلين على الأنف",
-        "ترك الاسطوانات غير مؤمنة"
+        "تخزين أسطوانات الأكسجين ممددة أفقياً على الأرض",
+        "استخدام الفازلين على الغشاء المخاطي الأنفي للترطيب",
+        "ترك أسطوانات الأكسجين غير مثبتة وحرة للتدحرج"
       ]
     },
     {
       en: [
         "treat it as deterioration and escalate",
-        "increase the flow without reporting",
-        "remove the oxygen to test",
-        "wait for the next round"
+        "Increase the oxygen flow without reporting it",
+        "Remove the oxygen device to test saturation",
+        "Wait for the next scheduled observation round"
       ],
       ar: [
         "التعامل معه كحالة تدهور والتصعيد",
-        "زيادة التدفق دون إبلاغ",
-        "إزالة الأكسجين للاختبار",
-        "انتظار الجولة القادمة"
+        "زيادة تدفق الأكسجين دون الإبلاغ عنه",
+        "إزالة جهاز الأكسجين لاختبار التشبع",
+        "الانتظار لجولة المراقبة المجدولة التالية"
       ]
     },
     {
       en: [
         "ensure humidification, check the prongs and escalate for review",
-        "stop the oxygen",
-        "increase the flow",
-        "use an oil-based lubricant"
+        "Stop the high-flow oxygen therapy immediately",
+        "Increase the oxygen flow rate further up",
+        "Apply an oil-based lubricant to the nares"
       ],
       ar: [
         "التأكد من الترطيب، فحص الشُّعَب والتصعيد للمراجعة",
-        "إيقاف الأكسجين",
-        "زيادة التدفق",
-        "استخدام مرطب زيتي"
+        "إيقاف علاج الأكسجين عالي التدفق فوراً",
+        "زيادة معدل تدفق الأكسجين أكثر",
+        "وضع مادة تشحيم زيتي على فتحتي الأنف"
       ]
     },
     {
       en: [
         "explain the need, adjust the fit and stay with them, escalating if distress continues",
-        "remove the mask",
-        "tell them to tolerate it",
-        "increase the flow"
+        "Remove the oxygen mask to relieve the fear",
+        "Tell the patient to tolerate the mask anyway",
+        "Increase the oxygen flow rate on the mask"
       ],
       ar: [
         "شرح الحاجة، ضبط الملاءمة والبقاء معه، مع التصعيد إذا استمر الانزعاج",
-        "إزالة القناع",
-        "إخباره بتحمله",
-        "زيادة التدفق"
+        "إزالة قناع الأكسجين لتخفيف الخوف",
+        "أخبر المريض بتحمل القناع على أي حال",
+        "زيادة معدل تدفق الأكسجين في القناع"
       ]
     },
     {
       en: [
         "Device, flow or concentration and the target range",
-        "The cylinder colour only",
-        "The patient’s preference",
-        "The number of masks used"
+        "Document only the oxygen cylinder colour code used during the shift",
+        "Document the patient's personal device preference instead of clinical data",
+        "Document the total number of masks used today rather than therapy details"
       ],
       ar: [
         "الجهاز، التدفق أو التركيز والنطاق المستهدف",
-        "لون الاسطوانة فقط",
-        "تفضيل المريض",
-        "عدد الأقنعة المستخدمة"
+        "توثيق رمز لون أسطوانة الأكسجين المستخدم خلال المناوبة فقط",
+        "توثيق تفضيل المريض الشخصي للجهاز بدلاً من البيانات السريرية",
+        "توثيق إجمالي عدد الأقنعة المستخدمة اليوم بدلاً من تفاصيل العلاج"
       ]
     },
     {
       en: [
         "It prevents mucosal drying and thick secretions",
-        "It increases the concentration",
-        "It warms the room",
-        "It reduces the flow"
+        "It raises the inspired oxygen fraction above prescribed levels",
+        "It heats the surrounding environment instead of the gas stream",
+        "It decreases the delivered gas velocity to the patient"
       ],
       ar: [
         "يمنع جفاف الأغشية المخاطية والإفرازات السميكة",
-        "يزيد التركيز",
-        "يدفئ الغرفة",
-        "يقلل التدفق"
+        "يرفع نسبة الأكسجين المستنشق فوق المستويات الموصوفة",
+        "يسخن البيئة المحيطة بدلاً من تيار الغاز",
+        "يقلل سرعة الغاز المسلم إلى المريض"
       ]
     },
     {
       en: [
         "reduce oxygen toward the target as ordered and escalate for assessment",
-        "increase the oxygen",
-        "leave it and reassess later",
-        "remove all oxygen at once"
+        "increase the oxygen flow rate further via the nasal cannula",
+        "maintain the current four litre flow and plan to reassess the patient later",
+        "discontinue the oxygen therapy completely and observe for respiratory improvement"
       ],
       ar: [
         "تقليل الأكسجين نحو الهدف حسب الوصفة والتصعيد للتقييم",
-        "زيادة الأكسجين",
-        "تركه وإعادة التقييم لاحقاً",
-        "إزالة كل الأكسجين دفعة واحدة"
+        "زيادة معدل تدفق الأكسجين أكثر عبر القنية الأنفية",
+        "الإبقاء على التدفق الحالي بأربعة لترات وإعادة تقييم المريض لاحقاً",
+        "إيقاف العلاج بالأكسجين بالكامل ومراقبة التحسن التنفسي"
       ]
     },
     {
       en: [
         "find the cause of distress, consider a better-tolerated device and escalate",
-        "restrain the patient",
-        "accept the removal",
-        "sedate the patient"
+        "Apply soft wrist restraints and document the clinical justification for their use",
+        "Allow the mask to remain off and monitor oxygen saturation continuously instead",
+        "Administer intravenous midazolam to reduce agitation and improve tolerance"
       ],
       ar: [
         "معرفة سبب الانزعاج، النظر في جهاز يتم تحمله بشكل أفضل والتصعيد",
-        "تقييد المريض",
-        "قبول الإزالة",
-        "تخدير المريض"
+        "تطبيق قيود ناعمة على المعصمين وتوثيب المبرر السريري لاستخدامها",
+        "السماح ببقاء القناع مرفوعاً ومراقبة تشبع الأكسجين بشكل مستمر",
+        "إعطاء ميدازولام وريدياً لتقليل الهياج وتحسين التحمل"
       ]
     },
     {
       en: [
         "Saturation, respiratory rate, work of breathing and device checks at set intervals",
-        "Saturation once a shift",
-        "Cylinder level only",
-        "The patient’s own report only"
+        "Document SpO2 reading once per shift without continuous monitoring or trend review",
+        "Check oxygen cylinder pressure gauge only and omit patient respiratory assessment",
+        "Rely solely on patient subjective dyspnoea report without objective measurements"
       ],
       ar: [
         "التشبع، معدل التنفس، جهد التنفس وفحوصات الجهاز على فترات محددة",
-        "التشبع مرة في المناوبة",
-        "مستوى الاسطوانة فقط",
-        "تقرير المريض وحده"
+        "توثيق قراءة تشبع الأكسجين مرة كل وردية دون مراقبة مستمرة أو مراجعة الاتجاهات",
+        "فحص مقياس ضغط أسطوانة الأكسجين فقط وتجاهل تقييم تنفس المريض",
+        "الاعتماد فقط على تقرير المريض الذاتي عن ضيق التنفس دون قياسات موضوعية"
       ]
     }
   ],
@@ -5449,29 +5449,29 @@ export default {
     {
       en: [
         "the patient cannot clear secretions and shows signs such as gurgling or falling saturation",
-        "it is 8 am",
-        "the patient is asleep",
-        "every four hours"
+        "The patient is scheduled for routine morning vital signs assessment at eight o'clock",
+        "The patient is resting quietly with eyes closed and regular breathing pattern",
+        "Suctioning is performed automatically every four hours regardless of clinical need"
       ],
       ar: [
         "لا يستطيع المريض تنظيف الإفرازات ويظهر علامات مثل الغرغرة أو انخفاض التشبع",
-        "الساعة 8 صباحاً",
-        "المريض نائم",
-        "كل أربع ساعات"
+        "المريض مجدول لتقييم العلامات الحيوية الروتيني الصباحي في الساعة الثامنة",
+        "يستريح المريض بهدوء مع عيون مغلقة ونمط تنفس منتظم",
+        "يتم الشفط تلقائياً كل أربع ساعات بغض النظر عن الحاجة السريرية"
       ]
     },
     {
       en: [
         "on withdrawal only",
-        "during insertion",
-        "both ways",
-        "before insertion"
+        "Apply suction while advancing the catheter into the airway",
+        "Apply suction continuously during both insertion and withdrawal phases",
+        "Apply suction before the catheter enters the patient's airway"
       ],
       ar: [
         "عند السحب فقط",
-        "أثناء الإدخال",
-        "في كلا الاتجاهين",
-        "قبل الإدخال"
+        "تطبيق الشفط أثناء إدخال القسطرة في مجرى الهواء",
+        "تطبيق الشفط المستمر أثناء كل من مرحلتي الإدخال والسحب",
+        "تطبيق الشفط قبل دخول القسطرة مجرى هواء المريض"
       ]
     },
     {
@@ -5505,113 +5505,113 @@ export default {
     {
       en: [
         "stop, oxygenate and allow recovery before any further pass",
-        "continue to finish quickly",
-        "increase the suction pressure",
-        "suction deeper"
+        "Continue the suction pass rapidly to clear the airway as quickly as possible",
+        "Increase the negative pressure setting on the suction regulator to maximum",
+        "Advance the catheter deeper into the trachea to reach lower secretions"
       ],
       ar: [
         "توقف، أكسج واترك المريض يتعافى قبل أي تمريرة أخرى",
-        "استمر لإنهاء الإجراء بسرعة",
-        "زد ضغط الشفط",
-        "اشفط بعمق أكبر"
+        "متابعة عملية الشفط بسرعة لتنظيف مجرى الهواء بأسرع ما يمكن",
+        "زيادة إعداد الضغط السلبي على منظم الشفط إلى الحد الأقصى",
+        "إدخال القسطرة أعمق في القصبة الهوائية للوصول للإفرازات السفلية"
       ]
     },
     {
       en: [
         "Suctioning removes oxygen and the reserve limits the fall",
-        "It makes suction faster",
-        "It cleans the catheter",
-        "It prevents infection"
+        "Pre-oxygenation shortens the time required to complete each suction pass",
+        "Pre-oxygenation flushes the catheter lumen with oxygen before insertion",
+        "Pre-oxygenation reduces bacterial colonisation of the suction equipment"
       ],
       ar: [
         "الشفط يزيل الأكسجين والاحتياطي يحد من الانخفاض",
-        "يجعل الشفط أسرع",
-        "ينظف القسطرة",
-        "يمنع العدوى"
+        "الأكسجة المسبقة تقصر الوقت اللازم لإتمام كل عملية شفط",
+        "الأكسجة المسبقة تشطف تجويف القسطرة بالأكسجين قبل الإدخال",
+        "الأكسجة المسبقة تقلل استعمار البكتيريا لمعدات الشفط"
       ]
     },
     {
       en: [
         "stop and consider humidification, physiotherapy or escalation",
-        "keep suctioning until clear",
-        "increase the pressure",
-        "use a larger catheter"
+        "Continue repeated suction passes until the airway sounds completely clear",
+        "Increase the suction pressure setting to improve secretion removal effectiveness",
+        "Switch to a larger diameter catheter to extract thicker secretions more easily"
       ],
       ar: [
         "توقف وفكر في الترطيب، العلاج الطبيعي أو التصعيد",
-        "استمر في الشفط حتى ينظف",
-        "زد الضغط",
-        "استخدم قسطرة أكبر"
+        "متابعة محاولات الشفط المتكررة حتى يصبح مجرى الهواء صافياً تماماً",
+        "زيادة إعداد ضغط الشفط لتحسين فعالية إزالة الإفرازات",
+        "التحول إلى قسطرة بقطر أكبر لاستخراج الإفرازات السميكة بسهولة أكبر"
       ]
     },
     {
       en: [
         "In sterile water or saline",
-        "In the patient’s water jug",
-        "In tap water",
-        "It should not be rinsed"
+        "Rinse the catheter in the water pitcher kept at the patient's bedside",
+        "Rinse the catheter under running tap water from the unit sink",
+        "Omit the rinsing step between suction passes to save procedure time"
       ],
       ar: [
         "في ماء معقم أو محلول ملحي",
-        "في إبريق ماء المريض",
-        "في ماء الصنبور",
-        "لا ينبغي غسلها"
+        "شطف القسطرة في إبريق الماء المحفوظ بجانب سرير المريض",
+        "شطف القسطرة تحت ماء الصنبور الجاري من مغسلة الوحدة",
+        "تخطي خطوة الشطف بين محاولات الشفط لتوفير وقت الإجراء"
       ]
     },
     {
       en: [
         "Gloves, eye protection and a mask",
-        "Gloves only",
-        "A gown only",
-        "No protection"
+        "Gloves worn for hand hygiene",
+        "A gown worn for splash protection",
+        "No protection is needed at all"
       ],
       ar: [
         "قفازات، حماية العينين وكمامة",
-        "قفازات فقط",
-        "رداء فقط",
-        "لا توجد حماية"
+        "قفازات مرتداة لصحة اليدين",
+        "رداء يرتدى للحماية من الرذاذ",
+        "لا حاجة لأي حماية على الإطلاق"
       ]
     },
     {
       en: [
         "pre-oxygenate, use the shortest passes possible and monitor for raised intracranial pressure",
-        "prolonged passes to clear fully",
-        "suction without pre-oxygenation",
-        "avoid suctioning entirely"
+        "performing prolonged suction passes to ensure the airway is completely cleared of secretions",
+        "initiating suctioning immediately without providing any pre-oxygenation to the patient",
+        "avoiding suctioning entirely to prevent any increase in intracranial pressure"
       ],
       ar: [
         "أكسج مسبقاً، استخدم أقصر تمريرات ممكنة وراقب ارتفاع الضغط القحفي",
-        "تمريرات مطولة للتنظيف الكامل",
-        "اشفط بدون أكسجة مسبقة",
-        "تجنب الشفط تماماً"
+        "إجراء مسارات شفط مطولة للتأكد من إزالة الإفرازات من مجرى الهواء بالكامل",
+        "بدء الشفط فوراً دون تقديم أي أكسجين مسبق للمريض",
+        "تجنب الشفط تماماً لمنع أي ارتفاع في الضغط داخل الجمجمة"
       ]
     },
     {
       en: [
         "stop immediately, oxygenate, check the rhythm and escalate",
-        "continue and reassess after",
-        "increase suction",
-        "give atropine without an order"
+        "continue suctioning and reassess the patient",
+        "increase suction pressure to clear the airway",
+        "administer atropine without a physician order"
       ],
       ar: [
         "توقف فورا، أكسج، افحص النظم وصعد الإجراء",
-        "استمر وأعد التقييم لاحقاً",
-        "زد الشفط",
-        "أعطِ أتوروبين بدون وصفة"
+        "متابعة الشفط وإعادة تقييم المريض",
+        "زيادة ضغط الشفط لتفريغ مجرى الهواء",
+        "إعطاء الأتروبين دون أمر من الطبيب"
       ]
     },
     {
       en: [
         "Humidification, hydration, positioning and an effective cough technique",
-        "Scheduled suction every two hours",
-        "Higher suction pressure",
-        "Frequent deep passes"
+        "Performing suctioning on a fixed two-hour schedule regardless of secretions",
+        "Increasing the suction pressure to clear the airway more aggressively",
+        "Inserting the catheter deeply into the trachea with frequent passes"
       ],
       ar: [
         "الترطيب، الإماهة، وضعية الجسم وتقنية السعال الفعال",
-        "شفط مجدول كل ساعتين",
-        "ضغط شفط أعلى",
-        "تمريرات عميقة متكررة"
+        "تنفيذ شفط منتظم كل ساعتين بغض النظر عن كمية الإفرازات",
+        "زيادة ضغط الشفط لتنظيف مجرى الهواء بشكل أكثر عدوانية",
+        "إدخال القسطرة بعمق في القصبة الهوائية مع تكرار المرور"
       ]
     }
   ],
@@ -5619,169 +5619,169 @@ export default {
     {
       en: [
         "pH of aspirate of 5.5 or below, or imaging",
-        "Listening for insufflated air",
-        "Bubbling in a glass of water",
-        "The patient’s report"
+        "Auscultating over the epigastrium after injecting air through the tube",
+        "Observing for air bubbles when the tube tip is placed in water",
+        "Relying on the patient stating the tube feels correctly placed"
       ],
       ar: [
         "درجة الحموضة للمحتوى الممتص 5.5 أو أقل، أو التصوير بالأشعة",
-        "الاستماع إلى الهواء المنفخ",
-        "الفقاعات في كأس ماء",
-        "تقرير المريض"
+        "الاستماع فوق منطقة فوق المعدة بعد حقن الهواء عبر الأنبوب",
+        "ملاحظة فقاعات الهواء عند وضع طرف الأنبوب في الماء",
+        "الاعتماد على قول المريض إن الأنبوب يبدو في موضعه الصحيح"
       ]
     },
     {
       en: [
         "30 to 45 degrees or more, and kept upright after",
-        "flat on the back",
-        "lying on the left side",
-        "head down"
+        "Supine and flat on the bed with the head of the bed lowered",
+        "Lateral recumbent position turned onto the left side",
+        "Trendelenburg position with the head lower than the feet"
       ],
       ar: [
         "30 إلى 45 درجة أو أكثر، ويُترك في وضعية الجلوس بعدها",
-        "مسطح على الظهر",
-        "مستلقٍ على الجانب الأيسر",
-        "الرأس إلى الأسفل"
+        "الاستلقاء على الظهر مع خفض رأس السرير",
+        "الوضع الجانبي الأيمن مع الاستدارة على الجانب الأيسر",
+        "وضع ترنديلينبورغ مع انخفاض الرأس عن مستوى القدمين"
       ]
     },
     {
       en: [
         "flush between each medicine",
-        "give them all together",
-        "mix them in the feed",
-        "use cola to flush"
+        "Administering all prescribed medications simultaneously down the tube",
+        "Dissolving each medication together directly into the enteral formula",
+        "Using carbonated cola beverage to clear the tube between drugs"
       ],
       ar: [
         "الغسل بين كل دواء",
-        "إعطاؤها كلها معاً",
-        "خلطها في التغذية",
-        "استخدام الكولا للغسل"
+        "إعطاء كل الأدوية الموصوفة دفعة واحدة عبر الأنبوب",
+        "إذابة كل دواء معاً مباشرة في تركيبة التغذية المعوية",
+        "استخدام مشروب الكولا الغازي لتنظيف الأنبوب بين الأدوية"
       ]
     },
     {
       en: [
         "Modified-release and enteric-coated tablets",
-        "Any small tablet",
-        "Effervescent tablets",
-        "Chewable tablets"
+        "Crushing any tablet simply because its size appears small enough",
+        "Crushing effervescent tablets designed to dissolve in water first",
+        "Crushing chewable tablets that are formulated for oral mastication"
       ],
       ar: [
         "الأقراص ذات التحرير المعدل والمغلفة معوية",
-        "أي قرص صغير",
-        "الأقراص الفوارة",
-        "الأقراص القابلة للمضغ"
+        "سحق أي قرص لمجرد أن حجمه يبدو صغيراً بما يكفي",
+        "سحق الأقراص الفوارة المصممة لتذوب في الماء أولاً",
+        "سحق الأقراص القابلة للمضغ المصممة للمضغ الفموي"
       ]
     },
     {
       en: [
         "stop the feed, sit them up, check the tube position and escalate",
-        "slow the feed",
-        "increase the rate to finish",
-        "lie them flat"
+        "Reducing the infusion rate while maintaining the current supine position",
+        "Increasing the pump speed to complete the feeding before reassessment",
+        "Lowering the head of the bed flat to promote gastric emptying quickly"
       ],
       ar: [
         "أوقف التغذية، أجلس المريض، افحص موضع الأنبوب وصعد الإجراء",
-        "اببطئ التغذية",
-        "زد السرعة للإنهاء",
-        "اجعله مستلقياً بوضع مسطح"
+        "تقليل معدل التسريب مع الحفاظ على وضع الاستلقاء الحالي",
+        "زيادة سرعة المضخة لإكمال التغذية قبل إعادة التقييم",
+        "خفض رأس السرير بشكل مسطح لتعزيز إفراغ المعدة بسرعة"
       ]
     },
     {
       en: [
         "try warm water with a push-pause technique and a small syringe, then report if it fails",
-        "force with a large syringe",
-        "use a wire",
-        "use cola"
+        "Applying excessive force with a large-volume syringe to clear the blockage",
+        "Inserting a guidewire or stylet blindly to mechanically dislodge the clog",
+        "Pouring carbonated cola into the tube hoping the bubbles dissolve the plug"
       ],
       ar: [
         "جرب الماء الدافئ باستخدام تقنية الدفع والإيقاف مع محقنة صغيرة، ثم أبلغ إذا فشل",
-        "الضغط بقوة باستخدام محقنة كبيرة",
-        "استخدم سلكاً",
-        "استخدم الكولا"
+        "استخدام قوة مفرطة مع حقنة كبيرة الحجم لإزالة الانسداد",
+        "إدخال سلك توجيه أو دعامة بشكل أعمى لإزاحة الانسداد ميكانيكياً",
+        "صب الكولا الغازية في الأنبوب على أمل أن الفقاعات تذوب السدادة"
       ]
     },
     {
       en: [
         "Redness and skin breakdown under the fixation tape",
-        "The tube being visible",
-        "A clean dry nostril",
-        "A patient who can feel the tube"
+        "The tube being visible at the nostril opening",
+        "A clean dry nostril with intact surrounding skin",
+        "A patient who can feel the tube inside the nose"
       ],
       ar: [
         "احمرار وتكشف الجلد تحت شريط التثبيت",
-        "أن يكون الأنبوب مرئياً",
-        "منخر نظيف وجاف",
-        "مريض يستطيع الإحساس بالأنبوب"
+        "ظهور الأنبوب عند فتحة المنخر",
+        "منخر نظيف وجاف مع جلد سليم حوله",
+        "مريض يشعر بالأنبوب داخل الأنف"
       ]
     },
     {
       en: [
         "A change indicates the tube has moved",
-        "It is needed for billing",
-        "It shows the tube size",
-        "It replaces pH testing"
+        "It is needed for accurate billing documentation",
+        "It shows the tube size used for insertion",
+        "It replaces pH testing for placement check"
       ],
       ar: [
         "التغير يشير إلى تحرك الأنبوب",
-        "مطلوب للفوترة",
-        "يوضح حجم الأنبوب",
-        "يستبدل اختبار درجة الحموضة"
+        "مطلوب لتوثيق الفوترة الدقيقة",
+        "يوضح حجم الأنبوب المستخدم للإدخال",
+        "يحل محل اختبار الأس الهيدروجيني للتحقق"
       ]
     },
     {
       en: [
         "assess the feed rate, the medicines and for infection before changing the feed",
-        "stop all nutrition",
-        "increase the rate",
-        "give an antidiarrhoeal without an order"
+        "Stop all nutrition immediately and notify the provider for further orders",
+        "Increase the feed rate to meet caloric goals despite loose stools",
+        "Give an antidiarrhoeal medication without a prescriber order"
       ],
       ar: [
         "قيّم معدل التغذية، الأدوية ووجود عدوى قبل تغيير التغذية",
-        "أوقف كل التغذية",
-        "زد السرعة",
-        "أعطِ مضاداً للإسهال بدون وصفة"
+        "إيقاف كل التغذية فوراً وإبلاغ الطبيب لأوامر أخرى",
+        "زيادة معدل التغذية لتلبية أهداف السعرات رغم البراز اللين",
+        "إعطاء دواء مضاد للإسهال دون أمر من الواصف"
       ]
     },
     {
       en: [
         "stop the feed and escalate for possible ileus or obstruction",
-        "increase the feed rate",
-        "give a laxative and continue",
-        "ignore it as air swallowing"
+        "Increase the feed rate to maintain the prescribed nutritional target",
+        "Give a laxative and continue the feed as originally scheduled",
+        "Ignore it as air swallowing and document the finding only"
       ],
       ar: [
         "أوقف التغذية وصعد الحالة لاحتمال وجود علوص أو انسداد",
-        "زد معدل التغذية",
-        "أعطِ ملخناً واستمر",
-        "تجاهل الأمر باعتباره ابتلاع هواء"
+        "زيادة معدل التغذية للحفاظ على الهدف الغذائي الموصوف",
+        "إعطاء ملين ومتابعة التغذية كما هو مجدول أصلاً",
+        "تجاهله كبلع هواء وتوثيق النتيجة فقط"
       ]
     },
     {
       en: [
         "hold the feed and obtain a new tube and position confirmation as ordered",
-        "feed orally instead",
-        "reinsert and feed at once without confirmation",
-        "wait a day"
+        "Administer the prescribed feed orally via cup or syringe instead of the nasogastric route",
+        "Reinsert the nasogastric tube immediately and begin feeding without confirming gastric placement",
+        "Delay restarting nutrition or replacing the tube for a full day before taking any action"
       ],
       ar: [
         "أوقف التغذية واحصل على أنبوب جديد وتأكيد الموضع حسب الوصف",
-        "غذِّ عن طريق الفم بدلاً من ذلك",
-        "أعد الإدخال وغذِّ فوراً بدون تأكيد",
-        "انتظر يوماً"
+        "إعطاء التغذية الموصوفة فموياً عبر الكوب أو المحقنة بدلاً من المسار الأنفي المعدي",
+        "إعادة إدخال الأنبوب الأنفي المعدي فوراً والبدء بالتغذية دون تأكيد الوضعية المعدية",
+        "تأخير إعادة التغذية أو استبدال الأنبوب ليوم كامل قبل اتخاذ أي إجراء"
       ]
     },
     {
       en: [
         "Position checks, upright posture, controlled rate, flushes and stopping the feed if signs appear",
-        "Feeding overnight while asleep",
-        "A rapid bolus to save time",
-        "Checking position once a day"
+        "Feeding overnight while the patient remains asleep and supine",
+        "A rapid bolus to save time instead of a controlled infusion rate",
+        "Checking tube position only once a day during morning rounds"
       ],
       ar: [
         "فحوصات الوضعية، وضعية الجلوس، معدل مضبوط، الغسلات وإيقاف التغذية إذا ظهرت علامات",
-        "التغذية طوال الليل أثناء النوم",
-        "بلعة سريعة لتوفير الوقت",
-        "فحص الموضع مرة واحدة في اليوم"
+        "التغذية ليلاً بينما المريض نائم ومستلقٍ على ظهره",
+        "حقنة سريعة لتوفير الوقت بدلاً من معدل تسريب متحكم",
+        "فحص وضعية الأنبوب مرة واحدة فقط يومياً خلال الجولات الصباحية"
       ]
     }
   ],
@@ -5789,169 +5789,169 @@ export default {
     {
       en: [
         "upright and below the level of the chest",
-        "above the chest",
-        "on the bed beside the patient",
-        "lying flat on the floor"
+        "position the collection chamber above the patient's chest level",
+        "place the drainage unit on the bed right next to the patient",
+        "allow the drainage system to rest flat on the floor surface"
       ],
       ar: [
         "منتصبة وتحت مستوى الصدر",
-        "فوق الصدر",
-        "على السرير بجانب المريض",
-        "مستلقية بشكل مسطح على الأرض"
+        "وضع حجرة التجميع فوق مستوى صدر المريض",
+        "وضع وحدة التصريف على السرير بجانب المريض",
+        "ترك نظام التصريف مستلقياً على سطح الأرضية"
       ]
     },
     {
       en: [
         "a tension pneumothorax",
-        "infection",
-        "a blocked catheter",
-        "hypoglycaemia"
+        "introduce bacteria leading to empyema development",
+        "obstruct the catheter lumen with fibrin clot formation",
+        "trigger a sudden drop in blood glucose levels"
       ],
       ar: [
         "استرواح الصدر الضاغط",
-        "العدوى",
-        "انسداد القسطرة",
-        "نقص سكر الدم"
+        "إدخال بكتيريا تؤدي لتطور مقيح",
+        "انسداد تجويف القسطرة بتشكل خثرة فيبرين",
+        "تحفيز انخفاض مفاجئ في مستويات سكر الدم"
       ]
     },
     {
       en: [
         "the tube is blocked, kinked or the lung has re-expanded",
-        "the drain is working well",
-        "the patient is improving only",
-        "the unit is too low"
+        "indicate the drainage system is functioning exactly as expected",
+        "show the patient's respiratory status is improving steadily only",
+        "suggest the collection unit is positioned too low below the chest"
       ],
       ar: [
         "الأنبوب مسدود، ملتوٍ أو أن الرئة قد أعادت تمددها",
-        "المصرف يعمل بشكل جيد",
-        "المريض يتحسن فقط",
-        "الوحدة منخفضة جداً"
+        "يشير إلى أن نظام التصريف يعمل تماماً كما هو متوقع",
+        "يوضح أن حالة المريض التنفسية تتحسن بثبات فقط",
+        "يقترح أن وحدة التجميع موضوعة منخفضة جداً تحت الصدر"
       ]
     },
     {
       en: [
         "an air leak that should be reported",
-        "normal function",
-        "an empty chamber",
-        "excess suction only"
+        "represent normal expected function of the water seal chamber",
+        "mean the water seal chamber has become completely empty",
+        "result solely from the suction regulator being set too high"
       ],
       ar: [
         "تسرب هواء يجب الابلاغ عنه",
-        "وظيفة طبيعية",
-        "حجرة فارغة",
-        "شفط زائد فقط"
+        "تمثل الوظيفة الطبيعية المتوقعة لحجرة الختم المائي",
+        "تعني أن حجرة الختم المائي أصبحت فارغة تماماً",
+        "تنتج فقط من ضبط منظم الشفط على مستوى عالٍ جداً"
       ]
     },
     {
       en: [
         "keep the tube open, reattach it promptly and call for help",
-        "clamp the tube immediately",
-        "cover the tube end with gauze and wait",
-        "raise the unit above the chest"
+        "apply a clamp to the chest tube immediately to stop air entry",
+        "cover the open tube end with sterile gauze and await assistance",
+        "elevate the drainage collection unit above the patient's chest level"
       ],
       ar: [
         "حافظ على الأنبوب مفتوحاً، أعد ربطه فوراً واطلب المساعدة",
-        "أقفل الأنبوب فوراً",
-        "غطِّ طرف الأنبوب بشاش وانتظر",
-        "ارفع الوحدة فوق الصدر"
+        "تطبيق مشبك على أنبوب الصدر فوراً لإيقاف دخول الهواء",
+        "تغطية نهاية الأنبوب المفتوحة بالشاش المعقم وانتظار المساعدة",
+        "رفع وحدة تجميع التصريف فوق مستوى صدر المريض"
       ]
     },
     {
       en: [
         "escalate immediately as possible bleeding",
-        "record it and continue",
-        "clamp the drain",
-        "milk the tubing"
+        "document the output in the chart and continue routine monitoring",
+        "apply a clamp to the drainage tube to limit further blood loss",
+        "strip the drainage tubing manually to clear the fresh blood clot"
       ],
       ar: [
         "صعد الإجراء فوراً لاحتمال حدوث نزيف",
-        "سجله واستمر",
-        "أقفل المصرف",
-        "اعصر الأنابيب"
+        "توثيق المخرجات في الرسم البياني ومتابعة المراقبة الروتينية",
+        "تطبيق مشبك على أنبوب التصريف للحد من المزيد من فقدان الدم",
+        "عصر أنبوب التصريف يدوياً لإزالة خثرة الدم الطازجة"
       ]
     },
     {
       en: [
         "They help the lung re-expand and clear secretions",
-        "They increase drainage only",
-        "They reduce pain",
-        "They replace physiotherapy"
+        "They promote fluid drainage from the pleural space",
+        "They alleviate post-operative chest wall discomfort",
+        "They serve as a complete substitute for chest physio"
       ],
       ar: [
         "تساعد الرئة على إعادة التمدد وتنظيف الإفرازات",
-        "تزيد التصريف فقط",
-        "تقلل الألم",
-        "تستبدل العلاج الطبيعي"
+        "يعملون على تعزيز تصريف السوائل من الفراغ الجنبي",
+        "يساعدون في تخفيف الانزعاج في جدار الصدر بعد الجراحة",
+        "يعملون كبديل كامل للعلاج الطبيعي للصدر"
       ]
     },
     {
       en: [
         "reported, as it suggests air tracking into tissue",
-        "ignored",
-        "massaged",
-        "covered tightly without reporting"
+        "monitored silently without notifying the surgical team",
+        "gently massaged to help disperse the trapped air pockets",
+        "covered with a tight occlusive dressing to prevent entry"
       ],
       ar: [
         "يجب الابلاغ عنه، لأنه يوحي بتسرب الهواء إلى الأنسجة",
-        "يُتجاهل",
-        "يُدلك",
-        "يُغطى بإحكام بدون إبلاغ"
+        "يتم مراقبته بصمت دون إبلاغ الفريق الجرازي بأي تفاصيل",
+        "يتم تدليكه بلطف لمساعدة جيب الهواء المحبوس على التشتت",
+        "يُغطى بضمادة محكمة الإغلاق لمنع دخول الهواء الخارجي"
       ]
     },
     {
       en: [
         "With the unit carried upright below chest level",
-        "With the unit on the drip stand above the chest",
-        "Without the unit",
-        "With the tubing clamped"
+        "With the drainage unit secured on a stand above the chest",
+        "Without the drainage unit, relying solely on the chest",
+        "With the connecting tubing clamped to prevent air entry"
       ],
       ar: [
         "مع حمل الوحدة بشكل منتصب تحت مستوى الصدر",
-        "مع وضع الوحدة على حامل المحلول فوق الصدر",
-        "بدون الوحدة",
-        "مع إغلاق الأنبوب"
+        "مع تثبيت وحدة التصريف على حامل فوق مستوى الصدر",
+        "دون وحدة التصريف، والاعتماد فقط على جدار الصدر",
+        "مع إغلاق الأنبوب المتصل بمشبك لمنع دخول الهواء"
       ]
     },
     {
       en: [
         "cover the site as policy directs, call for help and stay with the patient",
-        "push the tube back in",
-        "clamp the tube and observe",
-        "leave the site open to air"
+        "reinsert the dislodged tube into the chest cavity immediately",
+        "clamp the disconnected tube and monitor the patient closely",
+        "leave the open wound site exposed to air for rapid healing"
       ],
       ar: [
         "غطِّ الموقع حسب توجيهات السياسة، اطلب المساعدة وابقَ مع المريض",
-        "أدخل الأنبوب إلى الداخل",
-        "أقفل الأنبوب وراقب",
-        "اترك الموقع مكشوفاً للهواء"
+        "إعادة إدخال الأنبوب المنفصل في تجويف الصدر فوراً دون تأخير",
+        "إغلاق الأنبوب المنفصل بالمشبك ومراقبة حالة المريض عن كثب",
+        "ترك موقع الجرح المفتوح مكشوفاً للهواء لتسريع عملية الالتئام"
       ]
     },
     {
       en: [
         "assess the drain and tubing and escalate as an emergency",
-        "increase the suction",
-        "clamp the tube",
-        "sit them up and wait"
+        "increase the suction pressure on the drainage system",
+        "clamp the chest drain tubing to stop the air leak",
+        "position the patient upright and wait for improvement"
       ],
       ar: [
         "قيّم المصرف والأنابيب وصعد الحالة كحالة طارئة",
-        "زد الشفط",
-        "أقفل الأنبوب",
-        "اجلسه وانتظر"
+        "زيادة ضغط السحب على نظام التصريف بشكل فوري",
+        "إغلاق أنبوب التصريف بالمشبك لوقف تسرب الهواء",
+        "وضع المريض في وضعية الجلوس وانتظار تحسن الأعراض"
       ]
     },
     {
       en: [
         "Swinging, bubbling, drainage volume and character, site and observations",
-        "Drainage volume once a day",
-        "The suction level only",
-        "The patient’s pain score only"
+        "Measure the total chest drainage volume only once per shift and document the amount",
+        "Check the suction control chamber gauge reading without performing other required assessments",
+        "Record the patient's pain score as the sole indicator of chest drain function and patency"
       ],
       ar: [
         "التذبذب، الفقاعات، حجم التصريف وطبيعته، الموقع والملاحظات",
-        "حجم التصريف مرة في اليوم",
-        "مستوى الشفط فقط",
-        "درجة ألم المريض فقط"
+        "قياس إجمالي حجم تصريف الصدر مرة واحدة لكل نوبة وتوثيق الكمية",
+        "فحص قراءة مقياس غرفة التحكم بالشفط دون إجراء التقييمات الأخرى المطلوبة",
+        "تسجيل درجة ألم المريض كمؤشر وحيد لوظيفة تصريف الصدر وسلامته"
       ]
     }
   ],
@@ -5959,169 +5959,169 @@ export default {
     {
       en: [
         "Suction, oxygen, and a spare tube with one size smaller",
-        "A commode and a bedpan",
-        "A nebuliser only",
-        "A chest drain set"
+        "A commode chair and a bedpan kept at the bedside for patient toileting needs",
+        "A nebuliser device only kept at the bedside for inhaled medication delivery",
+        "A chest drain insertion set kept at the bedside for emergency pleural drainage"
       ],
       ar: [
         "شفط، أكسجين، وأنبوب احتياطي بحجم أصغر بدرجة واحدة",
-        "كرسي متنقل وبطة سرير",
-        "جهاز رذاذ فقط",
-        "مجموعة تصريف صدر"
+        "كرسي مراحيض ومبولة محفوظين بجانب السرير لاحتياجات تواليت المريض",
+        "جهاز رذاذ فقط محفوظ بجانب السرير لتوصيل الدواء المستنشق",
+        "مجموعة إدخال تصريف الصدر محفوظة بجانب السرير لتصريف الجنبة الطارئ"
       ]
     },
     {
       en: [
         "tight enough to hold and allow one finger underneath",
-        "as tight as possible",
-        "loose",
-        "replaced weekly"
+        "Secure the tracheostomy ties as tightly as possible to prevent any tube movement whatsoever",
+        "Leave the tracheostomy ties loose enough to allow two fingers to fit underneath easily",
+        "Replace the tracheostomy ties weekly according to the standard unit protocol schedule"
       ],
       ar: [
         "مغلقة بإحكام بما يكفي للتثبيت والسماح بإدخال إصبع واحد تحتها",
-        "محكمة الإغلاق قدر الإمكان",
-        "رخوة",
-        "تُستبدل أسبوعياً"
+        "تثبيت أشرطة القصبة الهوائية بأقصى إحكام ممكن لمنع أي حركة للأنبوب على الإطلاق",
+        "ترك أشرطة القصبة الهوائية فضفاضة بما يكفي للسماح بإدخال إصبعين تحتها بسهولة",
+        "استبدال أشرطة القصبة الهوائية أسبوعياً وفقاً لجدول بروتوكول الوحدة القياسي"
       ]
     },
     {
       en: [
         "The nose no longer warms and moistens the air",
-        "It improves the oxygen concentration",
-        "It prevents infection only",
-        "It reduces suction needs entirely"
+        "It improves the oxygen concentration delivered",
+        "It prevents respiratory infection only",
+        "It reduces the need for suctioning entirely"
       ],
       ar: [
         "الأنف لم يعد يسخن ويرطب الهواء",
-        "يحسن تركيز الأكسجين",
-        "يمنع العدوى فقط",
-        "يقلل احتياجات الشفط تماماً"
+        "يرفع تركيز الأكسجين المُوَصَّل",
+        "يمنع العدوى التنفسية فقط",
+        "يُلغي الحاجة للشفط تماماً"
       ]
     },
     {
       en: [
         "a different catheter from the tracheostomy",
-        "the same catheter",
-        "no catheter",
-        "a suction tip used for the trachea"
+        "the same catheter used for the tracheostomy",
+        "no catheter, just a suction tip device",
+        "a suction tip designed for tracheal use"
       ],
       ar: [
         "بقسطرة مختلفة عن فغر الرغامى",
-        "بنفس القسطرة",
-        "بدون قسطرة",
-        "برأس شفط مستخدم للرغامى"
+        "نفس القسطرة المستخدمة للقصبة",
+        "بدون قسطرة، فقط رأس شفط",
+        "رأس شفط مصمم للاستخدام القصبي"
       ]
     },
     {
       en: [
         "remove the inner cannula, suction and escalate as an airway emergency",
-        "increase the oxygen flow only",
-        "give a nebuliser and wait",
-        "change the ties"
+        "increase the oxygen flow rate on the wall outlet and reassess the patient's respiratory status",
+        "administer a prescribed nebulised bronchodilator via the tracheostomy and wait for clinical effect",
+        "change the soiled tracheostomy securing ties and verify the tube position at the bedside"
       ],
       ar: [
         "أزل القنية الداخلية، اشفط وصعد الحالة كحالة طارئة في المجرى الهوائي",
-        "زد تدفق الأكسجين فقط",
-        "أعطِ جهاز رذاذ وانتظر",
-        "غيّر الأربطة"
+        "زيادة معدل تدفق الأكسجين من مخرج الحائط وإعادة تقييم حالة المريض التنفسية",
+        "إعطاء موسع قصبي موصوف عبر الرغامي باستخدام البخاخة وانتظار التأثير السريري",
+        "تغيير أشرطة تثبيت الرغامي الملوثة والتحقق من وضع الأنبوب عند جانب السرير"
       ]
     },
     {
       en: [
         "insert the spare tube immediately and call for help",
-        "wait for the doctor",
-        "cover the stoma and observe",
-        "give oxygen by mask only"
+        "wait for the medical team to arrive at the bedside before taking any action",
+        "cover the open stoma with sterile gauze dressing and observe the patient closely",
+        "apply high-flow oxygen using a non-rebreather face mask only without securing the airway"
       ],
       ar: [
         "أدخل الأبوب الاحتياطي فوراً واطلب المساعدة",
-        "انتظر الطبيب",
-        "غطِّ الفتحة وراقب",
-        "أعطِ الأكسجين بالكمامة فقط"
+        "انتظار وصول الفريق الطبي إلى جانب السرير قبل اتخاذ أي إجراء",
+        "تغطية الفتحة المفتوحة بضمادة شاش معقمة ومراقبة المريض عن كثب",
+        "تطبيق أكسجين عالي التدفق باستخدام قناع وجه غير معاد للتنفس فقط دون تأمين مجرى الهواء"
       ]
     },
     {
       en: [
         "Providing a pen and paper or a letter board and explaining before care",
-        "Speaking only to the family",
-        "Waiting for the patient to write",
-        "Removing the speaking valve"
+        "Speaking only to the family and ignoring the patient's attempts to communicate",
+        "Waiting for the patient to write without offering any communication aids",
+        "Removing the speaking valve before the patient is ready to speak"
       ],
       ar: [
         "توفير قلم ورقة أو لوحة حروف والشرح قبل العناية",
-        "التحدث إلى العائلة فقط",
-        "انتظار المريض ليكتب",
-        "إزالة صمام النطق"
+        "التحدث مع الأسرة فقط وتجاهل محاولات المريض للتواصل",
+        "انتظار كتابة المريض دون تقديم أي أدوات تواصل",
+        "إزالة صمام الكلام قبل أن يصبح المريض مستعداً للكلام"
       ]
     },
     {
       en: [
         "explain that a swallow assessment is needed first and offer mouth care",
-        "give small sips",
-        "give thickened fluid",
-        "give ice chips"
+        "Give small sips of water immediately despite the new tracheostomy tube",
+        "Give thickened fluid without confirming the patient can swallow safely",
+        "Give ice chips for comfort before a formal swallow evaluation is done"
       ],
       ar: [
         "اشرح أن تقييم البلع مطلوب أولاً وقدم العناية بالفم",
-        "أعطِ رشفات صغيرة",
-        "أعطِ سوائل كثيفة",
-        "أعطِ قطع ثلج"
+        "إعطاء رشفات صغيرة من الماء فوراً رغم وجود أنبوب تركيوستومي جديد",
+        "إعطاء سوائل مكثفة دون التأكد من قدرة المريض على البلع بأمان",
+        "إعطاء رقائق ثلج للراحة قبل إجراء تقييم رسمي للبلع"
       ]
     },
     {
       en: [
         "No air movement with distress and falling saturation",
-        "A cough after suction",
-        "A clean stoma",
-        "A speaking valve in place"
+        "A cough after suction that clears secretions from the airway passage",
+        "A clean stoma site with no redness or drainage around the tube",
+        "A speaking valve in place allowing the patient to produce voice sounds"
       ],
       ar: [
         "عدم حركة الهواء مع ضيق وانخفاض التشبع",
-        "سعال بعد الشفط",
-        "فتحة نظيفة",
-        "وجود صمام النطق في مكانه"
+        "سعال بعد الشفط يزيل الإفرازات من الممر الهوائي",
+        "موقع فغرة نظيف بدون احمرار أو إفرازات حول الأنبوب",
+        "صمام كلام موضوع يسمح للمريض بإصدار أصوات صوتية"
       ]
     },
     {
       en: [
         "deflate the cuff and, if still blocked, remove the tube and support the airway while help comes",
-        "keep suctioning repeatedly",
-        "increase the suction pressure",
-        "give a sedative"
+        "Keep suctioning repeatedly even though the tube remains completely blocked",
+        "Increase the suction pressure to maximum trying to clear the obstruction",
+        "Give a sedative medication to calm the patient while the tube is blocked"
       ],
       ar: [
         "أفرغ الكفة وإذا كان لا يزال مسدوداً، أزل الأنبوب واعمم المجرى الهوائي بينما تأتي المساعدة",
-        "استمر في الشفط المتكرر",
-        "زد ضغط الشفط",
-        "أعطِ مهدئاً"
+        "الاستمرار في الشفط المتكرر رغم بقاء الأنبوب مسدوداً تماماً",
+        "زيادة ضغط الشفط للحد الأقصى في محاولة لإزالة الانسداد",
+        "إعطاء دواء مهدئ لتهدئة المريض بينما الأنبوب مسدود"
       ]
     },
     {
       en: [
         "assess for hypoxia, pain, secretions and the cause, and use communication and reassurance",
-        "restrain the hands",
-        "sedate the patient",
-        "loosen the ties"
+        "Restrain the hands immediately without checking why the patient is agitated",
+        "Sedate the patient with medication before assessing the cause of agitation",
+        "Loosen the tracheostomy ties which risks accidental decannulation of the tube"
       ],
       ar: [
         "قيّم نقص الأكسجين، الألم، الإفرازات والسبب، واستخدم التواصل والطمأنة",
-        "قيّد اليدين",
-        "هدئ المريض",
-        "رخِّ الأربطة"
+        "تقييد اليدين فوراً دون التحقق من سبب هياج المريض",
+        "تهدئة المريض بالأدوية قبل تقييم سبب الهياج",
+        "إرخاء رباطات التركيوستومي مما يخاطر بنزع الأنبوب عرضياً"
       ]
     },
     {
       en: [
         "Bedside suction, oxygen, spare tubes, a bag-valve mask and staff trained in the emergency steps",
-        "A working suction only",
-        "A call bell and a note in the notes",
-        "A spare tube in the store room"
+        "A working suction device only without any other emergency equipment at the bedside",
+        "A call bell and a note in the notes instead of a complete emergency tray",
+        "A spare tracheostomy tube kept in the store room away from the patient's bedside"
       ],
       ar: [
         "شفط بجانب السرير، أكسجين، أنابيب احتياطية، كمامة صمام كيس وطاقم مدرب على خطوات الطوارئ",
-        "شفط يعمل فقط",
-        "جرس استدعاء وملاحظة في السجلات",
-        "أنبوب احتياطي في غرفة التخزين"
+        "جهاز شفط يعمل فقط دون أي معدات طوارئ أخرى بجانب السرير",
+        "جرس استدعاء وملاحظة في السجل بدلاً من صينية طوارئ كاملة",
+        "أنبوب تركيوستومي احتياطي محفوظ في غرفة المخزن بعيداً عن سرير المريض"
       ]
     }
   ],
@@ -6129,43 +6129,43 @@ export default {
     {
       en: [
         "faecal impaction or bowel preparation",
-        "routine constipation care",
-        "every patient on opioids",
-        "daily bowel management"
+        "routine constipation managed with oral laxatives and fibre first",
+        "every patient receiving scheduled opioid analgesia",
+        "daily bowel management using diet and scheduled toileting"
       ],
       ar: [
         "انحشار البراز أو تحضير الأمعاء",
-        "رعاية الإمساك الروتينية",
-        "كل مريض يتناول أفيونات",
-        "إدارة الأمعاء اليومية"
+        "الإمساك الروتيني يُعالج بالأدوية الملينة الفموية والألياف أولاً",
+        "كل مريض يتلقى مسكنات أفيونية مجدولة بانتظام",
+        "إدارة الأمعاء اليومية باستخدام الحمية والذهاب المجدول للمرحاض"
       ]
     },
     {
       en: [
         "left lateral with knees drawn up",
-        "flat on the back",
-        "right lateral",
-        "standing"
+        "supine position with legs extended flat on the bed",
+        "right lateral position with hips slightly flexed",
+        "standing upright beside the bed or commode"
       ],
       ar: [
         "الجانب الأيسر مع ثني الركبتين",
-        "مسطح على الظهر",
-        "الجانب الأيمن",
-        "الوقوف"
+        "الاستلقاء على الظهر مع فرد الساقين بشكل مسطح على السرير",
+        "الوضع الجانبي الأيمن مع ثني الوركين قليلاً",
+        "الوقوف منتصباً بجانب السرير أو كرسي المرحاض"
       ]
     },
     {
       en: [
         "stop and reassess rather than force",
-        "push harder",
-        "use a larger tip",
-        "withdraw and reinsert forcefully"
+        "apply firm steady pressure to advance the tube",
+        "select a larger rectal tip for easier passage",
+        "withdraw completely then reinsert with more force"
       ],
       ar: [
         "التوقف وإعادة التقييم بدلاً من القوة",
-        "الدفع بقوة أكبر",
-        "استخدام طرف أكبر",
-        "الإزالة والإعادة بقوة"
+        "تطبيق ضغط ثابت وقوي لدفع الأنبوب للأمام",
+        "اختيار طرف شرجي أكبر لسهولة المرور",
+        "السحب الكامل ثم إعادة الإدخال بقوة أكبر"
       ]
     },
     {
@@ -6185,113 +6185,113 @@ export default {
     {
       en: [
         "check the order and prepare for an enema as prescribed for impaction",
-        "give a routine enema daily",
-        "give an antidiarrhoeal",
-        "restrict fluids"
+        "administer a routine cleansing enema each morning regardless of the impaction diagnosis",
+        "give an antidiarrhoeal agent to slow gastrointestinal motility despite the hard faecal mass",
+        "restrict oral fluid intake to reduce stool bulk in a patient with confirmed faecal impaction"
       ],
       ar: [
         "التحقق من الطلب والتحضير لحقنة كما هو موصوف للانحشار",
-        "إعطاء حقنة رتينية يومياً",
-        "إعطاء مضاد للإسهال",
-        "تقييد السوائل"
+        "إعطاء حقنة شرجية تنظيفية روتينية كل صباح بغض النظر عن تشخيص الانحشار",
+        "إعطاء عامل مضاد للإسهال لإبطاء حركة الأمعاء رغم وجود كتلة برازية صلبة",
+        "تقييد تناول السوائل الفموية لتقليل حجم البراز في مريض مع انحشار برازي مؤكد"
       ]
     },
     {
       en: [
         "A patient two days after bowel surgery with an anastomosis",
-        "A patient with constipation",
-        "A patient awaiting a scan",
-        "A patient with a healed scar"
+        "A patient with chronic constipation needing routine relief measures",
+        "A patient awaiting an abdominal imaging scan later today",
+        "A patient with a well healed abdominal scar from past surgery"
       ],
       ar: [
         "مريض بعد يومين من جراحة الأمعاء مع مفاغرة",
-        "مريض يعاني من الإمساك",
-        "مريض ينتظر فحصاً",
-        "مريض يعاني من ندبة ملتئمة"
+        "مريض يعاني من إمساك مزمن يحتاج لتدابير روتينية للتخفيف",
+        "مريض بانتظار فحص تصوير بطني في وقت لاحق اليوم",
+        "مريض لديه ندبة بطنية ملتئمة جيدا من جراحة سابقة"
       ]
     },
     {
       en: [
         "Cold solution causes cramping and discomfort",
-        "It flows faster",
-        "It reduces the volume",
-        "It prevents infection"
+        "warmed solution flows faster into the rectum",
+        "warming reduces the volume needed for effect",
+        "warming the solution prevents bacterial growth"
       ],
       ar: [
         "المحلول البارد يسبب تشنجاً وعدم راحة",
-        "يتدفق بشكل أسرع",
-        "يقلل الحجم",
-        "يمنع العدوى"
+        "المحلول المدفأ يتدفق أسرع إلى المستقيم",
+        "التدفئة تقلل الحجم اللازم للتأثير",
+        "تدفئة المحلول تمنع نمو البكتيريا"
       ]
     },
     {
       en: [
         "stop the procedure, assess the abdomen and escalate",
-        "continue slowly",
-        "raise the container higher",
-        "ask them to hold on"
+        "Stop the procedure, assess the abdomen for distension and report findings",
+        "Lower the solution container to reduce the infusion pressure immediately",
+        "Instruct the patient to breathe slowly while you pause the infusion"
       ],
       ar: [
         "إيقاف الإجراء، تقييم البطن والتصعيد",
-        "الاستمرار ببطء",
-        "رفع الحاوية أعلى",
-        "الطلب منهم التحمل"
+        "أوقف الإجراء، قيم البطن بحثًا عن انتفاخ وأبلغ عن النتائج",
+        "أنزل وعاء المحلول لتقليل ضغط التسريب فورًا",
+        "وجه المريض للتنفس ببطء بينما توقف التسريب"
       ]
     },
     {
       en: [
         "Amount, consistency, colour and any blood, with the patient’s response",
-        "Only that it was given",
-        "The time only",
-        "Nothing if the result was normal"
+        "Document only that the enema was administered without outcome details",
+        "Record the exact time of administration and nothing else",
+        "Omit documentation entirely when the returned fluid appears normal"
       ],
       ar: [
         "الكمية، القوام، اللون وأي دم، مع استجابة المريض",
-        "فقط أنه تم إعطاؤها",
-        "الوقت فقط",
-        "لا شيء إذا كانت النتيجة طبيعية"
+        "سجل فقط أن الحقنة الشرجية أُعطيت دون تفاصيل النتيجة",
+        "سجل وقت الإعطاء الدقيق ولا شيء آخر",
+        "تجاهل التوثيق بالكامل عندما يبدو السائل المرتجع طبيعيًا"
       ]
     },
     {
       en: [
         "stop, lay them flat, check the observations and escalate as a vagal response",
-        "continue to finish",
-        "sit them up",
-        "increase the flow"
+        "Proceed with the infusion until the prescribed volume is completely given",
+        "Elevate the head of the bed to a high Fowler's position immediately",
+        "Open the clamp fully to increase the flow rate of the solution"
       ],
       ar: [
         "التوقف، تمديدهم بشكل مسطح، التحقق من الملاحظات والتصعيد كاستجابة مبهمة",
-        "الاستمرار حتى النهاية",
-        "إجلاسهم",
-        "زيادة التدفق"
+        "استمر في التسريب حتى يُعطى الحجم الموصوف بالكامل",
+        "ارفع رأس السرير لوضع فاولر العالي فورًا",
+        "افتح المشبك بالكامل لزيادة معدل تدفق المحلول"
       ]
     },
     {
       en: [
         "A patient on long-term opioids who has not responded to oral measures",
-        "A patient with a single episode of impaction",
-        "A patient awaiting bowel surgery prep",
-        "A patient with a prescribed medicine enema"
+        "A patient experiencing a first episode of faecal impaction only",
+        "A patient scheduled for bowel surgery requiring bowel preparation",
+        "A patient who has a medicated enema prescribed by the physician"
       ],
       ar: [
         "مريض على أفيونات طويلة الأمد لم يستجب للإجراءات الفموية",
-        "مريض يعاني من نوبة انحشار واحدة",
-        "مريض ينتظر تحضيراً لجراحة الأمعاء",
-        "مريض يعاني من حقنة دواء موصوفة"
+        "مريض يعاني من نوبة أولى من انحشار البراز فقط",
+        "مريض مجدول لجراحة أمعاء تتطلب تحضير الأمعاء",
+        "مريض لديه حقنة شرجية دوائية موصوفة من الطبيب"
       ]
     },
     {
       en: [
         "Checks for contraindications, gentle insertion, controlled flow, observation and documentation",
-        "Fast flow to finish quickly",
-        "A large volume for a better result",
-        "No need for privacy"
+        "Run the solution in rapidly so the procedure finishes in less time",
+        "Administer a larger volume than ordered to ensure a thorough result",
+        "Skip the privacy screen to save time during the busy shift"
       ],
       ar: [
         "التحقق من موانع الاستعمال، الإدخال اللطيف، التدفق المتحكم فيه، الملاحظة والتوثيق",
-        "تدفق سريع للانتهاء سريعاً",
-        "حجم كبير لنتيجة أفضل",
-        "لا حاجة للخصوصية"
+        "شغل المحلول بسرعة حتى ينتهي الإجراء في وقت أقل",
+        "أعطِ حجمًا أكبر من الموصوف لضمان نتيجة شاملة",
+        "تخطي ستارة الخصوصية لتوفير الوقت خلال المناوبة المزدحمة"
       ]
     }
   ],
@@ -6299,169 +6299,169 @@ export default {
     {
       en: [
         "pink to red, moist and slightly protruding",
-        "pale and flat",
-        "dark and dry",
-        "black and hard"
+        "pale, flat and level with the surrounding skin surface",
+        "dark purple or black, dry and shriveled in appearance",
+        "black, hard and necrotic with no visible moisture"
       ],
       ar: [
         "وردي إلى أحمر، رطب وبارز قليلاً",
-        "شاحب ومسطح",
-        "داكن وجاف",
-        "أسود وصلب"
+        "شاحب، مسطح ومُستوٍ مع سطح الجلد المحيط",
+        "أرجواني داكن أو أسود، جاف ومُجعد في المظهر",
+        "أسود، صلب وناخر دون رطوبة ظاهرة"
       ]
     },
     {
       en: [
         "urgent review for impaired circulation",
-        "a new pouch only",
-        "more cleaning",
-        "no action"
+        "apply a new pouching system without further assessment",
+        "increase the frequency of peristomal skin cleansing",
+        "observe without intervention unless output changes"
       ],
       ar: [
         "تقييم عاجل لضعف التروية",
-        "كيس جديد فقط",
-        "تنظيف أكثر",
-        "لا إجراء"
+        "وضع نظام تجميع جديد دون تقييم إضافي",
+        "زيادة وتيرة تنظيف الجلد حول الفغرة",
+        "المراقبة دون تدخل ما لم يتغير المخرج"
       ]
     },
     {
       en: [
         "no more than a couple of millimetres larger than the stoma",
-        "much larger for comfort",
-        "smaller than the stoma",
-        "in a square shape"
+        "cut the opening significantly wider than the stoma diameter",
+        "make the opening smaller than the stoma to prevent leaks",
+        "cut the opening into a square shape instead of round"
       ],
       ar: [
         "أكبر بما لا يزيد عن بضعة مليمترات من الفغرة",
-        "أكبر بكثير للراحة",
-        "أصغر من الفغرة",
-        "بشكل مربع"
+        "قص الفتحة أوسع بكثير من قطر الفغرة",
+        "جعل الفتحة أصغر من الفغرة لمنع التسرب",
+        "قص الفتحة بشكل مربع بدلاً من الدائري"
       ]
     },
     {
       en: [
         "warm water and a soft cloth",
-        "alcohol",
-        "strong soap",
-        "antiseptic solution daily"
+        "clean the peristomal skin using an alcohol-based wipe",
+        "wash the area with a strong antibacterial soap product",
+        "apply an antiseptic solution to the skin every day"
       ],
       ar: [
         "ماء دافئ وقطعة قماش ناعمة",
-        "كحول",
-        "صابون قوي",
-        "محلول مطهر يومياً"
+        "تنظيف الجلد حول الفغرة باستخدام منديل كحولي",
+        "غسل المنطقة بصابون مضاد للبكتيريا قوي",
+        "تطبيق محلول مطهر على الجلد يومياً"
       ]
     },
     {
       en: [
         "assess hydration, encourage appropriate fluids and escalate for advice",
-        "restrict fluids",
-        "give a laxative",
-        "ignore it as normal"
+        "limit oral fluid intake to reduce the volume of output",
+        "administer a laxative to regulate the bowel pattern",
+        "consider the high output normal and continue monitoring"
       ],
       ar: [
         "تقييم الترطيب، تشجيع السوائل المناسبة والتصعيد للحصول على المشورة",
-        "تقييد السوائل",
-        "إعطاء ملين",
-        "تجاهله لأنه طبيعي"
+        "تقييد تناول السوائل الفموي لتقليل حجم المخرج",
+        "إعطاء ملين لتنظيم نمط الأمعاء",
+        "اعتبار المخرج المرتفع طبيعياً ومواصلة المراقبة"
       ]
     },
     {
       en: [
         "check the fit and the template size and involve the stoma nurse",
-        "add more tape",
-        "change it more often only",
-        "ignore it"
+        "apply extra adhesive tape around the pouch edges to seal",
+        "increase the frequency of pouch changes without reassessment",
+        "disregard the leakage as an expected occasional occurrence"
       ],
       ar: [
         "التحقق من الملاءمة وحجم القالب وإشراك ممرضة الفغرة",
-        "إضافة المزيد من الشريط اللاصق",
-        "تغييره بشكل متكرر أكثر فقط",
-        "تجاهله"
+        "وضع شريط لاصق إضافي حول حواف الكيس للإغلاق",
+        "زيادة وتيرة تغيير الكيس دون إعادة تقييم",
+        "تجاهل التسرب كحدوث عرضي متوقع"
       ]
     },
     {
       en: [
         "Use an adhesive remover and peel gently",
-        "Pull it off quickly",
-        "Use alcohol to loosen it",
-        "Cut it off"
+        "Grip the flange firmly and yank it away fast",
+        "Wipe the edges with an alcohol prep pad first",
+        "Snip the adhesive border away with scissors"
       ],
       ar: [
         "استخدام مزيل لاصق والنزع برفق",
-        "سحبه بسرعة",
-        "استخدام الكحول لتخفيفه",
-        "قصه"
+        "أمسك الفلنج بقوة واسحبه بعيداً بسرعة",
+        "امسح الحواف بقطنة كحول أولاً",
+        "قص حافة اللاصق بالمقص"
       ]
     },
     {
       en: [
         "escalate as possible obstruction",
-        "give a laxative",
-        "massage the stoma",
-        "wait 24 hours"
+        "Administer a stimulant laxative right away",
+        "Apply gentle circular massage around the stoma",
+        "Observe the patient for a full day before acting"
       ],
       ar: [
         "التصعيد كاحتمال انسداد",
-        "إعطاء ملين",
-        "تدليك الفغرة",
-        "الانتظار 24 ساعة"
+        "أعطِ مليناً منبهاً فوراً",
+        "دلك برفق حول الفغرة بحركات دائرية",
+        "راقب المريض ليوم كامل قبل التصرف"
       ]
     },
     {
       en: [
         "So the patient learns which foods cause problems",
-        "To reduce cost",
-        "To slow recovery",
-        "Because diet does not matter"
+        "Introduce single items to keep meal expenses low",
+        "Space out new foods to deliberately delay healing",
+        "Assume nutritional choices have no real impact"
       ],
       ar: [
         "لكي يتعلم المريض الأطعمة التي تسبب مشاكل",
-        "لتقليل التكلفة",
-        "لإبطاء التعافي",
-        "لأن النظام الغذائي لا يهم"
+        "قدم أصنافاً مفردة لتقليل تكاليف الوجبات",
+        "افصل بين الأطعمة الجديدة لتأخير الشفاء عمداً",
+        "افترض أن الخيارات الغذائية ليس لها تأثير حقيقي"
       ]
     },
     {
       en: [
         "assess the amount, check the observations and escalate if it is more than slight",
-        "stop the anticoagulant without an order",
-        "ignore it as normal",
-        "apply pressure to the stoma"
+        "Discontinue the anticoagulant medication without a prescriber order",
+        "Treat the bleeding as expected and take no further action",
+        "Press a gauze pad directly against the stoma opening"
       ],
       ar: [
         "تقييم الكمية، التحقق من الملاحظات والتصعيد إذا كانت أكثر من طفيفة",
-        "إيقاف مضاد التخثر بدون أمر",
-        "تجاهله لأنه طبيعي",
-        "تطبيق ضغط على الفغرة"
+        "أوقف دواء مضاد التخثر دون أمر من الواصف",
+        "اعتبر النزيف متوقعاً ولا تتخذ إجراءً إضافياً",
+        "اضغط بشاش مباشرة على فتحة الفغرة"
       ]
     },
     {
       en: [
         "the patient can change the pouch independently and knows who to contact",
-        "a supply of pouches only",
-        "a diet sheet",
-        "a follow-up in six months"
+        "Provide only a box of pouches before the patient leaves",
+        "Hand the patient a printed dietary instruction sheet",
+        "Schedule a routine clinic visit in half a year"
       ],
       ar: [
         "المريض قادر على تغيير الكيس بشكل مستقل ويعرف بمن يتصل",
-        "توريد أكياس فقط",
-        "ورقة حمية",
-        "متابعة خلال ستة أشهر"
+        "قدم فقط علبة أكياس قبل مغادرة المريض",
+        "سلم المريض ورقة تعليمات غذائية مطبوعة",
+        "حدد موعد متابعة روتيني في العيادة بعد نصف عام"
       ]
     },
     {
       en: [
         "An itchy red rash with satellite spots in the skin folds",
-        "Pink moist stoma",
-        "A healed scar",
-        "Mild dryness"
+        "A pink moist stoma mucosa visible at the surface",
+        "A fully healed abdominal scar near the stoma site",
+        "Slight dryness of the peristomal skin area"
       ],
       ar: [
         "طفح جلدي أحمر ومثيرة للحكة مع بقع قمرية في طيات الجلد",
-        "فغرة وردية رطبة",
-        "ندبة ملتئمة",
-        "جفاف خفيف"
+        "غشاء فغرة وردي رطب مرئي على السطح",
+        "ندبة بطنية شفيت تماماً قرب موقع الفغرة",
+        "جفاف طفيف في منطقة الجلد حول الفغرة"
       ]
     }
   ],
@@ -6469,169 +6469,169 @@ export default {
     {
       en: [
         "Confirming identity, procedure and site with the patient and the marking",
-        "Checking the fasting time only",
-        "Asking the family",
-        "Reading the consent after surgery"
+        "Verifying only the fasting duration before the procedure",
+        "Relying on family members to confirm the operative site",
+        "Reviewing the signed consent form after the operation ends"
       ],
       ar: [
         "تأكيد الهوية والإجراء والموقع مع المريض والعلامة",
-        "التحقق من وقت الصيام فقط",
-        "سؤال العائلة",
-        "قراءة الموافقة بعد الجراحة"
+        "التحقق من مدة الصيام فقط قبل الإجراء",
+        "الاعتماد على أفراد الأسرة لتأكيد موقع العملية",
+        "مراجعة نموذج الموافقة الموقعة بعد انتهاء العملية"
       ]
     },
     {
       en: [
         "the written fasting policy",
-        "the patient’s preference",
-        "the ward custom",
-        "the surgeon’s memory"
+        "following the patient's personal preference",
+        "following the ward's customary practice",
+        "relying on the surgeon's memory alone"
       ],
       ar: [
         "سياسة الصيام المكتوبة",
-        "تفضيل المريض",
-        "عرف الجناح",
-        "ذاكرة الجراح"
+        "اتباع تفضيل المريض الشخصي",
+        "اتباع الممارسة المعتادة في الجناح",
+        "الاعتماد على ذاكرة الجراح وحدها"
       ]
     },
     {
       en: [
         "airway, breathing and circulation",
-        "pain and comfort",
-        "the wound dressing",
-        "the discharge plan"
+        "focusing on pain relief and patient comfort first",
+        "inspecting the surgical wound dressing immediately",
+        "reviewing the discharge planning documentation"
       ],
       ar: [
         "المجرى الهوائي، التنفس والدورة الدموية",
-        "الألم والراحة",
-        "ضمادة الجرح",
-        "خطة الخروج"
+        "التركيز على تخفيف الألم وراحة المريض أولاً",
+        "فحص ضمادة الجرح الجراحي فوراً",
+        "مراجعة وثائق تخطيط الخروج"
       ]
     },
     {
       en: [
         "bleeding that needs immediate escalation",
-        "normal drainage",
-        "a blocked drain",
-        "an infection only"
+        "expecting normal postoperative drainage volume",
+        "suspecting the drain tubing has become blocked",
+        "assuming it indicates an infection only"
       ],
       ar: [
         "نزيف يتطلب تصعيداً فورياً",
-        "تصريف طبيعي",
-        "مصرف مسدود",
-        "عدوى فقط"
+        "توقع حجم تصريف طبيعي بعد الجراحة",
+        "الاشتباه في انسداد أنبوب التصريف",
+        "افتراض أنه يشير إلى عدوى فقط"
       ]
     },
     {
       en: [
         "check that the plan for anticoagulation has been documented and escalate if not",
-        "give the usual dose",
-        "stop it without an order",
-        "ignore it"
+        "administering the regular warfarin dose as ordered",
+        "withholding the anticoagulant without a prescriber order",
+        "taking no action regarding the anticoagulation plan"
       ],
       ar: [
         "التحقق من توثيق خطة مضادات التخثر والتصعيد إن لم توثق",
-        "إعطاء الجرعة المعتادة",
-        "إيقافها بدون أمر",
-        "تجاهلها"
+        "إعطاء جرعة الوارفارين المعتادة كما هو موصوف",
+        "حجب مميع الدم دون أمر من الواصف",
+        "عدم اتخاذ أي إجراء بشأن خطة المضادة للتخثر"
       ]
     },
     {
       en: [
         "Deep breathing exercises, early mobility and adequate analgesia",
-        "Bed rest for three days",
-        "Fluid restriction",
-        "Keeping the patient flat"
+        "maintaining strict bed rest for three full days",
+        "restricting intravenous fluid administration postoperatively",
+        "keeping the patient supine and flat in bed"
       ],
       ar: [
         "تمارين التنفس العميق، الحركة المبكرة والمسكنات الكافية",
-        "الراحة في الفراش لمدة ثلاثة أيام",
-        "تقييد السوائل",
-        "إبقاء المريض مسطحاً"
+        "الحفاظ على راحة تامة في الفراش لثلاثة أيام كاملة",
+        "تقييد إعطاء السوائل الوريدية بعد الجراحة",
+        "إبقاء المريض مستلقياً على ظهره ومسطحاً في الفراش"
       ]
     },
     {
       en: [
         "assess for retention, scan and escalate as ordered",
-        "wait until the next day",
-        "restrict fluids",
-        "give a diuretic"
+        "wait until the next day to check output",
+        "restrict oral fluids until morning rounds",
+        "administer a diuretic as per protocol"
       ],
       ar: [
         "التقييم للاحتباس، الفحص والتصعيد حسب الوصف",
-        "الانتظار حتى اليوم التالي",
-        "تقييد السوائل",
-        "إعطاء مدر للبول"
+        "انتظر حتى اليوم التالي لفحص إخراج البول",
+        "قيّد السوائل الفموية حتى جولات الصباح",
+        "أعطِ مدرّ البول وفقاً للبروتوكول المعتمد"
       ]
     },
     {
       en: [
         "It reduces clots, pneumonia and ileus and speeds recovery",
-        "It saves staff time",
-        "It reduces the need for analgesia",
-        "It prevents all complications"
+        "It saves staff time by reducing bed occupancy and discharge delays",
+        "It reduces the need for analgesia significantly after major surgery",
+        "It prevents all postoperative complications entirely without exception"
       ],
       ar: [
         "يقلل الجلطات والالتهاب الرئوي والعلص ويسرع التعافي",
-        "يوفر وقت طاقم العمل",
-        "يقلل الحاجة للمسكنات",
-        "يمنع كل المضاعفات"
+        "توفر وقت الكوادر بتقليل إشغال الأسرة وتأخير الخروج",
+        "تقلل الحاجة للمسكنات بشكل ملحوظ بعد الجراحة الكبرى",
+        "تمنع جميع المضاعفات بعد الجراحة بالكامل دون استثناء"
       ]
     },
     {
       en: [
         "support the airway, give oxygen and escalate immediately",
-        "document and observe",
-        "sit them up and leave",
-        "give analgesia"
+        "document the saturation and continue to observe the patient closely",
+        "sit the patient up and leave the room briefly to get help",
+        "give analgesia to reduce pain-related distress and discomfort"
       ],
       ar: [
         "دعم المجرى الهوائي، إعطاء الأكسجين والتصعيد فوراً",
-        "التوثيق والملاحظة",
-        "إجلاسهم والمغادرة",
-        "إعطاء مسكن"
+        "توثيق التشبع ومواصلة مراقبة المريض عن كثب",
+        "إجلاس المريض ومغادرة الغرفة لفترة وجيزة لطلب المساعدة",
+        "إعطاء مسكن لتقليل الضيق وعدم الراحة المرتبطين بالألم"
       ]
     },
     {
       en: [
         "escalate immediately for suspected pulmonary embolism",
-        "give a cough suppressant",
-        "mobilise the patient vigorously",
-        "reassure and observe"
+        "administer a cough suppressant to reduce the patient's discomfort",
+        "assist the patient to walk vigorously to clear the airways",
+        "reassure the patient and continue to observe the vital signs"
       ],
       ar: [
         "التصعيد فوراً للاشتباه في الانصمام الرئوي",
-        "إعطاء مثبط للسعال",
-        "تحريك المريض بقوة",
-        "الطمأنة والملاحظة"
+        "إعطاء حارق للسعال لتقليل الانزعاج الذي يشعر به المريض",
+        "مساعدة المريض على المشي بنشاط شديد لتطهير الممرات الهوائية",
+        "طمأنة المريض والمواصلة في مراقبة العلامات الحيوية عن كثب"
       ]
     },
     {
       en: [
         "cover with a sterile dressing and escalate for review",
-        "apply pressure and leave it",
-        "clean with alcohol",
-        "reassure that it is normal"
+        "apply firm pressure to the wound and leave it uncovered",
+        "irrigate the open wound thoroughly with antiseptic alcohol",
+        "reassure the patient that wound separation is a normal finding"
       ],
       ar: [
         "التغطية بضمادة معقمة والتصعيد للمراجعة",
-        "تطبيق ضغط وتركه",
-        "التنظيف بالكحول",
-        "الطمأنة بأنه طبيعي"
+        "تطبيق ضغط قوي على الجرح وتركه مكشوفاً دون تغطية",
+        "غسل الجرح المفتوح جيداً باستخدام الكحول المطهر المعقم",
+        "طمأنة المريض بأن انفصال الجرح هو نتيجة طبيعية ومتوقعة"
       ]
     },
     {
       en: [
         "Consent, identity, site mark, allergies, fasting, medicines and the checklist",
-        "Consent only",
-        "Fasting and a gown",
-        "A family signature"
+        "Obtaining written consent from the patient is the sole requirement",
+        "Confirming the patient is fasting and has changed into a hospital gown",
+        "Securing a family member's signature on the pre-operative form"
       ],
       ar: [
         "الموافقة، الهوية، علامة الموقع، الحساسية، الصيام، الأدوية والقائمة التحققية",
-        "الموافقة فقط",
-        "الصيام والرداء",
-        "توقيع العائلة"
+        "الحصول على موافقة خطية من المريض هو المتطلب الوحيد قبل الجراحة",
+        "التأكد من صيام المريض وتغيير ملابسه إلى زي المستشفى المعتمد",
+        "الحصول على توقيع أحد أفراد العائلة على النموذج قبل العملية الجراحية"
       ]
     }
   ],
@@ -6639,169 +6639,169 @@ export default {
     {
       en: [
         "a normal feature of dying that does not need forced feeding",
-        "a sign of poor nursing care",
-        "always reversible with supplements",
-        "a reason for a feeding tube"
+        "an indicator that nursing assessments and interventions have been inadequate",
+        "a condition that can always be corrected by nutritional supplements",
+        "an indication for inserting a feeding tube to maintain nutrition"
       ],
       ar: [
         "سمة طبيعية للموت لا تحتاج إلى تغذية قسرية",
-        "علامة على رعاية تمريضية سيئة",
-        "قابلة للعكس دائماً بالمكملات",
-        "سبب لأنبوب تغذية"
+        "مؤشر على أن التقييمات والتدخلات التمريضية كانت غير كافية",
+        "حالة يمكن تصحيحها دائماً بالمكملات الغذائية",
+        "دليل على ضرورة إدخال أنبوب تغذية للحفاظ على التغذية"
       ]
     },
     {
       en: [
         "comfort and symptom control",
-        "routine observations",
-        "daily blood tests",
-        "maximising intake"
+        "performing routine vital sign observations every shift",
+        "obtaining daily blood tests to monitor laboratory values",
+        "maximising oral intake with high-calorie supplements"
       ],
       ar: [
         "الراحة والسيطرة على الأعراض",
-        "الملاحظات الروتينية",
-        "تحاليل الدم اليومية",
-        "تعظيم المدخول"
+        "إجراء الملاحظات الروتينية للعلامات الحيوية كل مناوبة",
+        "الحصول على تحاليل دم يومية لمراقبة القيم المخبرية",
+        "زيادة المدخول الفموي باستخدام مكملات عالية السعرات"
       ]
     },
     {
       en: [
         "secretions the patient cannot clear, not pain",
-        "severe pain",
-        "a chest infection always",
-        "a blocked tube"
+        "severe uncontrolled pain causing respiratory distress",
+        "an underlying chest infection requiring antibiotics",
+        "a blocked tracheostomy tube needing immediate suction"
       ],
       ar: [
         "إفرازات لا يستطيع المريض تنظيفها، وليست ألماً",
-        "ألم شديد",
-        "عدوى صدرية دائماً",
-        "أنبوب مسدود"
+        "ألم شديد غير منضبط يسبب ضائقة تنفسية",
+        "عدوى صدرية كامنة تتطلب مضادات حيوية",
+        "أنبوب فغر قصبة هوائية مسدود يحتاج شفط فوري"
       ]
     },
     {
       en: [
         "answer honestly and gently, exploring what they want to know",
-        "change the subject",
-        "say everything will be fine",
-        "refer the question to the family"
+        "avoid the question by changing the subject to daily care routines",
+        "provide false reassurance that everything will be fine soon",
+        "refer the question to the family instead of answering directly"
       ],
       ar: [
         "الإجابة بصدق ولطف مع استكشاف ما يريدون معرفته",
-        "تغيير الموضوع",
-        "القول إن كل شيء سيكون على ما يرام",
-        "إحالة السؤال للعائلة"
+        "تجنب السؤال بتغيير الموضوع إلى روتين الرعاية اليومية",
+        "تقديم طمأنينة كاذبة بأن كل شيء سيكون على ما يرام قريباً",
+        "إحالة السؤال إلى الأسرة بدلاً من الإجابة مباشرة"
       ]
     },
     {
       en: [
         "request an alternative route for symptom medicines as prescribed",
-        "stop all medicines",
-        "force oral medicines",
-        "crush them in water and give them anyway"
+        "discontinue all prescribed medications due to swallowing difficulty",
+        "force oral medications despite aspiration risk and patient distress",
+        "crush tablets in water and administer via oral syringe anyway"
       ],
       ar: [
         "طلب طريق بديل لأدوية الأعراض كما هو موصوف",
-        "إيقاف جميع الأدوية",
-        "فرض الأدوية عن طريق الفم",
-        "طحنها في الماء وإعطائها على أي حال"
+        "إيقاف جميع الأدوية الموصوفة بسبب صعوبة البلع",
+        "إجبار الأدوية الفموية رغم خطر الاستنشاق وضيق المريض",
+        "سحق الأقراص في الماء وإعطاؤها بحقنة فموية على أي حال"
       ]
     },
     {
       en: [
         "explain gently why it will not help and focus on comfort measures",
-        "agree to the tube",
-        "say it is not allowed",
-        "leave the room"
+        "agree to insert a feeding tube to meet the family's request",
+        "state that feeding tubes are not permitted in end-of-life care",
+        "leave the room to avoid discussing the feeding tube decision"
       ],
       ar: [
         "الشرح بلطف لماذا لن يساعد والتركيز على تدابير الراحة",
-        "الموافقة على الأنبوب",
-        "القول إنه غير مسموح",
-        "مغادرة الغرفة"
+        "الموافقة على إدخال أنبوب تغذية لتلبية طلب الأسرة",
+        "القول بأن أنابيب التغذية غير مسموح بها في رعاية نهاية الحياة",
+        "مغادرة الغرفة لتجنب مناقشة قرار أنبوب التغذية"
       ]
     },
     {
       en: [
         "Following the policy for last offices and respecting cultural practice",
-        "Completing paperwork before the family sees the patient",
-        "Removing property without recording it",
-        "Restricting family time"
+        "Completing all required paperwork before the family views the patient",
+        "Removing personal property without documenting it in the records",
+        "Restricting the family's time with the patient after death"
       ],
       ar: [
         "اتباع سياسة المراسم الأخيرة واحترام الممارسة الثقافية",
-        "إتمام الأعمال الورقية قبل أن ترى العائلة المريض",
-        "إزالة الممتلكات دون تسجيلها",
-        "تقييد وقت العائلة"
+        "إكمال جميع الأوراق المطلوبة قبل أن ترى الأسرة المريض",
+        "إزالة الممتلكات الشخصية دون توثيقها في السجلات",
+        "تقييد وقت الأسرة مع المريض بعد الوفاة"
       ]
     },
     {
       en: [
         "They do not change care and disturb comfort",
-        "They are inaccurate",
-        "They are not allowed",
-        "They cause infection"
+        "Routine observations provide inaccurate clinical data at this stage",
+        "Regulations prohibit routine observations during end-of-life care",
+        "Frequent vital sign checks introduce a significant infection risk"
       ],
       ar: [
         "فهي لا تغير الرعاية وتزعج الراحة",
-        "غير دقيقة",
-        "غير مسموحة",
-        "تسبب العدوى"
+        "الملاحظات الروتينية توفر بيانات سريرية غير دقيقة في هذه المرحلة",
+        "الأنظمة تمنع الملاحظات الروتينية أثناء رعاية نهاية الحياة",
+        "فحوصات العلامات الحيوية المتكررة تقدم خطر عدوى كبير"
       ]
     },
     {
       en: [
         "look for pain, a full bladder, constipation or breathlessness before assuming it is terminal restlessness",
-        "sedate immediately",
-        "restrain the patient",
-        "ignore it"
+        "Administer a sedative immediately to control the agitation quickly",
+        "Apply physical restraints to prevent the patient from causing self-harm",
+        "Disregard the agitation as an expected part of the dying process"
       ],
       ar: [
         "البحث عن ألم، امتلاء المثانة، إمساك أو ضيق نفس قبل افتراض أنه تململ احتضاري",
-        "التخدير الفوري",
-        "تقييد المريض",
-        "تجاهله"
+        "إعطاء مهدئ فوراً للسيطرة على الهياج بسرعة",
+        "تطبيق القيود الجسدية لمنع المريض من إيذاء نفسه",
+        "تجاهل الهياج كجزء متوقع من عملية الاحتضار"
       ]
     },
     {
       en: [
         "escalate to the team for a documented decision and support the discussion",
-        "decide based on the family’s majority",
-        "start resuscitation planning alone",
-        "avoid the topic"
+        "Make the resuscitation decision based on the family's majority opinion",
+        "Initiate resuscitation planning independently without team consultation",
+        "Defer the resuscitation discussion to avoid conflict with the family"
       ],
       ar: [
         "التصعيد للفريق لاتخاذ قرار موثق ودعم المناقشة",
-        "القرار بناءً على أغلبية العائلة",
-        "بدء تخطيط الإنعاش بمفردك",
-        "تجنب الموضوع"
+        "اتخاذ قرار الإنعاش بناءً على رأي أغلبية الأسرة",
+        "بدء تخطيط الإنعاش بشكل مستقل دون استشارة الفريق",
+        "تأجيل مناقشة الإنعاش لتجنب الصراع مع الأسرة"
       ]
     },
     {
       en: [
         "Symptom control, honest communication, family support and respect for culture",
-        "Maximum intervention and monitoring",
-        "Avoiding the topic of death",
-        "Frequent tests to document decline"
+        "Prioritising aggressive life-prolonging interventions and continuous cardiac monitoring throughout the dying phase",
+        "Avoiding all discussion about imminent death with the patient and family to prevent emotional upset",
+        "Ordering frequent invasive diagnostic tests solely to document the irreversible clinical decline"
       ],
       ar: [
         "السيطرة على الأعراض، التواصل الصادق، دعم العائلة واحترام الثقافة",
-        "التدخل والمراقبة القصوى",
-        "تجنب موضوع الموت",
-        "الفحوصات المتكررة لتوثيق التدهور"
+        "إعطاء الأولوية للتدخلات إطالة الحياة العنيفة والمراقبة القلبية المستمرة طوال مرحلة الاحتضار",
+        "تجنب أي مناقشة حول الموت الوشيك مع المريض والأسرة لمنع الانزعاج العاطفي",
+        "طلب فحوص تشخيصية بولية متكررة فقط لتوثيق التدهور السريري غير القابل للعكس"
       ]
     },
     {
       en: [
         "use debriefing and support systems rather than carrying it alone",
-        "avoid caring for dying patients",
-        "ignore the feeling",
-        "take it as a personal failure"
+        "Request reassignment to avoid caring for any dying patients in future",
+        "Suppress the distressing feelings and continue working without support",
+        "Interpret the distress as evidence of personal professional failure"
       ],
       ar: [
         "استخدام جلسات الاستخلاص وأنظمة الدعم بدلاً من حملها بمفردك",
-        "تجنب رعاية المرضى المحتضرين",
-        "تجاهل الشعور",
-        "اعتبارها فشلاً شخصياً"
+        "طلب إعادة التعيين لتجنب رعاية أي مرضى محتضرين مستقبلاً",
+        "كبت المشاعر المؤلمة ومواصلة العمل دون دعم",
+        "تفسير الضيق كدليل على الفشل المهني الشخصي"
       ]
     }
   ],
@@ -6809,169 +6809,169 @@ export default {
     {
       en: [
         "the patient’s skin flora or the operator’s hands",
-        "the equipment manufacturer",
-        "the air conditioning only",
-        "the patient’s diet"
+        "contaminated instruments from the equipment manufacturer",
+        "airborne particles from the air conditioning system only",
+        "bacteria introduced through the patient’s diet intake"
       ],
       ar: [
         "نباتات جلد المريض أو يدان المشغل",
-        "الشركة المصنعة للجهاز",
-        "تكييف الهواء فقط",
-        "حمية المريض"
+        "أدوات ملوثة من الشركة المصنعة للمعدات",
+        "جسيمات هوائية من نظام التكييف فقط",
+        "بكتيريا مدخلة عبر تناول المريض للطعام"
       ]
     },
     {
       en: [
         "allowed to dry for the specified contact time",
-        "wiped off immediately",
-        "applied and covered at once",
-        "replaced with alcohol"
+        "wiped off immediately before contact time is complete",
+        "applied and covered with a sterile drape at once",
+        "replaced with an alcohol-based preparation instead"
       ],
       ar: [
         "يُترك ليفترة الجفاف المحددة",
-        "يُمحى فوراً",
-        "يُوضع ويُغطى فجأة",
-        "يُستبدل بالكحول"
+        "مسحه فوراً قبل اكتمال وقت التماس",
+        "تطبيقه وتغطيته بملاءة معقمة فوراً",
+        "استبداله بمحضّر كحولي بدلاً منه"
       ]
     },
     {
       en: [
         "Answering a phone during the procedure",
-        "Keeping items in date",
-        "Using single-use items",
-        "Wearing sterile gloves"
+        "keeping all supplies within their expiration dates",
+        "using single-use items for each procedure only",
+        "wearing sterile gloves throughout the procedure"
       ],
       ar: [
         "الإجابة على الهاتف أثناء الإجراء",
-        "الاحتفاظ بالأدوية/العناصر ضمن تاريخ الصلاحية",
-        "استخدام أدوات للاستخدام الفردي",
-        "ارتداء قفازات معقمة"
+        "إبقاء جميع الإمدادات ضمن تواريخ الانتهاء",
+        "استخدام مواد أحادية الاستعمال لكل إجراء فقط",
+        "ارتداء قفازات معقمة طوال الإجراء"
       ]
     },
     {
       en: [
         "not be touched with contaminated hands or gloves",
-        "wiped with a dry cloth",
-        "touched only with one finger",
-        "reused between patients"
+        "wiped with a dry cloth before each patient use",
+        "touched only with one finger during handling",
+        "reused between patients without proper sterilization"
       ],
       ar: [
         "ألا يُلمَس بيدين أو قفازات ملوثة",
-        "يُمسح بقماش جاف",
-        "يُلمَس بإصبع واحد فقط",
-        "يُعاد استخدامه بين المرضى"
+        "مسحه بقطعة قماش جافة قبل كل استخدام",
+        "لمسه بإصبع واحد فقط أثناء المناولة",
+        "إعادة استخدامه بين المرضى دون تعقيم مناسب"
       ]
     },
     {
       en: [
         "offer a moment for the antiseptic to dry before insertion",
-        "say nothing",
-        "report them afterwards",
-        "take over the procedure"
+        "remain silent and observe the insertion proceed",
+        "report the breach to the manager after the shift",
+        "take over the cannulation procedure immediately"
       ],
       ar: [
         "إتاحة لحظة لجفوف المطهر قبل الإدخال",
-        "عدم قول شيء",
-        "الإبلاغ عنهم لاحقاً",
-        "تولي الإجراء بأنفسهم"
+        "الصمت ومراقبة متابعة الإدخال",
+        "إبلاغ المدير عن الانتهاك بعد المناوبة",
+        "السيطرة على إجراء القسطرة فوراً"
       ]
     },
     {
       en: [
         "Chlorhexidine, full barrier precautions and careful site selection",
-        "Routine line changes weekly",
-        "Prophylactic antibiotics",
-        "A gauze dressing only"
+        "Scheduling routine central line changes every week regardless of clinical indication or infection signs",
+        "Administering prophylactic antibiotics before each central line insertion to prevent bloodstream infection",
+        "Applying a sterile gauze dressing over the site without using a transparent semipermeable film cover"
       ],
       ar: [
         "كلورهيكسيدين، احتياطات حاجز كاملة واختيار دقيق للموقع",
-        "تغييرات روتينية للخط أسبوعياً",
-        "مضادات حيوية وقائية",
-        "ضمادة شاش فقط"
+        "جدولة تغييرات الخط المركزي الروتينية كل أسبوع بغض النظر عن الإشارة السريرية أو علامات العدوى",
+        "إعطاء مضادات حيوية وقائية قبل كل إدخال للخط المركزي لمنع عدوى مجرى الدم",
+        "وضع ضمادة شاش معقمة على الموقع دون استخدام غشاء شفاف شبه نافذ"
       ]
     },
     {
       en: [
         "They cannot be guaranteed sterile and carry organisms between patients",
-        "They are expensive to clean",
-        "They lose their shape",
-        "They are hard to label"
+        "They cost too much to sterilize in the hospital central supply unit",
+        "Their plastic structure deforms permanently after repeated washing cycles",
+        "Identifying the specific patient for whom the item was intended is difficult"
       ],
       ar: [
         "لا يمكن ضمان تعقيمها وتنقل الكائنات الحية بين المرضى",
-        "تنظيفها مكلف",
-        "تفقد شكلها",
-        "يصعب وضع ملصق عليها"
+        "تكلفة تعقيمها في وحدة الإمداد المركزي للمستشفى مرتفعة جداً",
+        "يتشوه هيكلها البلاستيكي بشكل دائم بعد دورات الغسل المتكررة",
+        "من الصعب تحديد المريض المعني بالمنتج بشكل دقيق وموثوق"
       ]
     },
     {
       en: [
         "On a cleaned surface away from movement and doors",
-        "On the patient’s bed",
-        "Near an open window",
-        "In the corridor"
+        "Directly on the patient’s mattress to minimize the distance of transfer",
+        "Beside an open window to ensure adequate natural ventilation and airflow",
+        "In the hospital corridor where the lighting is bright and consistent"
       ],
       ar: [
         "على سطح مطهر بعيداً عن الحركة والأبواب",
-        "على سرير المريض",
-        "بالقرب من نافذة مفتوحة",
-        "في الممر"
+        "مباشرة على مرتبة المريض لتقليل مسافة نقل المعدات والأدوات",
+        "بجانب نافذة مفتوحة لضمان تهوية طبيعية كافية وتدفق الهواء",
+        "في ممر المستشفى حيث تكون الإضاءة ساطعة وثابتة ومستمرة"
       ]
     },
     {
       en: [
         "Auditing the process and feeding results back to the team",
-        "Counting the gloves used",
-        "Blaming individuals after an infection",
-        "Annual training only"
+        "Tallying the total number of disposable gloves consumed by the unit",
+        "Identifying and disciplining the specific staff member responsible for the breach",
+        "Mandating a single comprehensive infection control workshop each year"
       ],
       ar: [
         "تدقيق العملية وإعادة النتائج للفريق",
-        "عدم استخدام القفازات",
-        "إلقاء اللوم على الأفراد بعد حدوث العدوى",
-        "تدريب سنوي فقط"
+        "تعداد العدد الإجمالي من القفازات القابلة للرمي المستهلكة",
+        "تحديد الموظف المسؤول عن الخرق وتطبيق الإجراءات التأديبية عليه",
+        "فرض ورشة عمل شاملة واحدة للتحكم في العدوى سنوياً"
       ]
     },
     {
       en: [
         "treat the wet area as contaminated and replace the drape",
-        "continue as it looks clean",
-        "dry it with a sterile swab",
-        "cover it with another drape"
+        "continue the procedure because the drape surface appears visually clean",
+        "dry the wet area immediately using a sterile gauze swab",
+        "place a second sterile drape over the wet section to protect it"
       ],
       ar: [
         "معاملة المنطقة المبللة كمنطقة ملوثة واستبدال الملاءة",
-        "المتابعة لأنها تبدو نظيفة",
-        "تنشيفها بمسحة معقمة",
-        "تغطيتها بملاءة أخرى"
+        "استمر في الإجراء لأن سطح القماش المعقم يبدو نظيفاً بصرياً",
+        "جفف المنطقة الرطبة فوراً باستخدام شاش معقم",
+        "ضع قماشاً معقماً ثانياً فوق الجزء الرطب لحمايته"
       ]
     },
     {
       en: [
         "obtain the correct agent or delay and escalate rather than substitute something unsuitable",
-        "use alcohol instead",
-        "use water only",
-        "proceed without antisepsis"
+        "apply standard alcohol swabs to the skin as an immediate substitute",
+        "cleanse the site with sterile normal saline solution only",
+        "start the procedure without applying any antiseptic agent to the skin"
       ],
       ar: [
         "الحصول على العامل الصحيح أو التأجيل والتصعيد بدلاً من استبدال شيء غير مناسب",
-        "استخدام الكحول بدلاً من ذلك",
-        "استخدام الماء فقط",
-        "المتابعة دون تطهير"
+        "ضع مسحات الكحول القياسية على الجلد كبديل فوري",
+        "نظف الموقع بمحلول ملحي عادي معقم فقط",
+        "ابدأ الإجراء دون تطبيق أي مطهر على الجلد"
       ]
     },
     {
       en: [
         "Hand hygiene, full barriers, dry antisepsis, sterile field and no interruption",
-        "Speed and efficiency",
-        "Double gloves only",
-        "Antibiotics afterwards"
+        "Performing the task rapidly to minimize the total exposure time",
+        "Wearing two layers of sterile gloves to ensure double protection",
+        "Administering prophylactic antibiotics immediately after the procedure"
       ],
       ar: [
         "نظافة اليدين، الحواجز الكاملة، التطهير الجاف، الحقل المعقم وعدم المقاطعة",
-        "السرعة والكفاءة",
-        "قفازات مزدوجة فقط",
-        "مضادات حيوية لاحقاً"
+        "تنفيذ المهمة بسرعة لتقليل زمن التعرض الكلي",
+        "ارتداء طبقتين من القفازات المعقمة لضمان حماية مزدوجة",
+        "إعطاء المضادات الحيوية الوقائية مباشرة بعد الإجراء"
       ]
     }
   ],
@@ -6979,43 +6979,43 @@ export default {
     {
       en: [
         "a legal account of care and a communication tool",
-        "a private diary",
-        "optional if care was verbal",
-        "only for doctors"
+        "a personal journal kept by the nurse for private reflections on patient encounters",
+        "unnecessary documentation when verbal handoff occurs during shift change",
+        "a record maintained exclusively by physicians for medical decision making"
       ],
       ar: [
         "سجل قانوني للرعاية وأداة تواصل",
-        "مفكرة شخصية",
-        "اختياري إذا كانت الرعاية شفهية",
-        "للأطباء فقط"
+        "مذكرة شخصية يحتفظ بها الممرض لتأملاته الخاصة حول لقاءات المرضى",
+        "توثيق غير ضروري عند حدوث تسليم شفهي أثناء تغيير النوبة",
+        "سجل يديره الأطباء حصرا لاتخاذ القرارات الطبية"
       ]
     },
     {
       en: [
         "\"Refused analgesia at 14:00, pain 3, rationale explained, will reassess at 16:00\"",
-        "\"Patient difficult\"",
-        "\"Seen, all okay\"",
-        "\"As before\""
+        "Documenting \"Patient labeled as difficult and uncooperative during morning assessment by nursing staff\"",
+        "Documenting \"Routine check completed, patient stable with no changes noted today during the shift\"",
+        "Documenting \"Condition unchanged from previous shift, continuing standard care plan without modification\""
       ],
       ar: [
         "\"رُفِض المسكن الساعة 14:00، الألم 3، شُرِح المبرر، ستتم إعادة التقييم الساعة 16:00\"",
-        "\"المريض صعب\"",
-        "\"شوهد، كل شيء على ما يرام\"",
-        "\"كما سبق\""
+        "توثيق \"تم تصنيف المريض على أنه صعب وغير متعاون أثناء التقييم الصباحي من قبل طاقم التمريض\"",
+        "توثيق \"تم الانتهاء من الفحص الروتيني، المريض مستقر دون تغييرات ملحوظة اليوم أثناء المناوبة\"",
+        "توثيق \"الحالة دون تغيير عن المناوبة السابقة، الاستمرار في خطة الرعاية القياسية دون تعديل\""
       ]
     },
     {
       en: [
         "a single dated and signed line, per policy",
-        "erasing it",
-        "covering it with correction fluid",
-        "rewriting the page"
+        "completely erasing the incorrect entry from the paper chart",
+        "applying correction fluid to obscure the original documentation",
+        "copying the entire page onto a fresh sheet to replace it"
       ],
       ar: [
         "خط واحد مؤرخ وموقع، حسب السياسة",
-        "محوه",
-        "تغطيتها بمصحح سائل",
-        "إعادة كتابة الصفحة"
+        "مسح الإدخال الخاطئ بالكامل من الرسم الورقي",
+        "وضع سائل التصحيح لإخفاء التوثيق الأصلي",
+        "نسخ الصفحة بأكملها على ورقة جديدة لاستبدالها"
       ]
     },
     {
@@ -7035,113 +7035,113 @@ export default {
     {
       en: [
         "enter it with the actual time and note when it was written",
-        "enter it as if done at the original time",
-        "leave it out",
-        "ask a colleague to enter it"
+        "document the observation using the original scheduled time instead",
+        "omit the late observation entirely from the clinical record",
+        "request another nurse to enter the missed observation for you"
       ],
       ar: [
         "إدخاله بالوقت الفعلي مع ملاحظة وقت كتابته",
-        "إدخاله كما لو أنه أُجري في الوقت الأصلي",
-        "استبعاده",
-        "الطلب من زميل إدخاله"
+        "توثيق الملاحظة باستخدام الوقت المجدول الأصلي بدلا من ذلك",
+        "حذف الملاحظة المتأخرة بالكامل من السجل السريري",
+        "طلب ممرض آخر لإدخال الملاحظة الفائتة نيابة عنك"
       ]
     },
     {
       en: [
         "A measured description of the wound, exudate and dressing used",
-        "Dressing changed",
-        "Wound reviewed",
-        "No concerns"
+        "\"Dressing changed per protocol with standard gauze and tape applied\"",
+        "\"Wound assessed visually, edges approximated, no drainage observed\"",
+        "\"No concerns identified during routine wound inspection today\""
       ],
       ar: [
         "وصف مقاس للجرح، النتحة والضماد المستخدم",
-        "تغيير الضماد",
-        "مراجعة الجرح",
-        "لا مخاوف"
+        "\"تم تغيير الضماد حسب البروتوكول مع شاش ولاصق قياسيين\"",
+        "\"تم تقييم الجرح بصريا، الحواف مقاربة، لا إفرازات ملاحظة\"",
+        "\"لم يتم تحديد مخاوف أثناء فحص الجرح الروتيني اليوم\""
       ]
     },
     {
       en: [
         "record it with the actual time and report it",
-        "record it as on time",
-        "omit it from the record",
-        "change the chart time"
+        "document the medication as administered at the scheduled time",
+        "exclude the late dose completely from the medication record",
+        "alter the administration time on the chart to match schedule"
       ],
       ar: [
         "تسجيله بالوقت الفعلي والإبلاغ عنه",
-        "تسجيله في وقته",
-        "حذفه من السجل",
-        "تغيير وقت المخطط"
+        "توثيق الدواء على أنه أعطي في الوقت المجدول",
+        "استبعاد الجرعة المتأخرة تماما من سجل الأدوية",
+        "تعديل وقت الإعطاء في الرسم ليتوافق مع الجدول"
       ]
     },
     {
       en: [
         "use only their own login and log out each time",
-        "share a login to save time",
-        "leave the session open for the next shift",
-        "enter data for a colleague"
+        "Share a single login credential to expedite documentation tasks",
+        "Leave the active session unattended for the oncoming shift nurse",
+        "Document assessment findings or interventions performed by another nurse"
       ],
       ar: [
         "استخدام تسجيل الدخول الخاص بهم فقط وتسجيل الخروج في كل مرة",
-        "مشاركة تسجيل الدخول لتوفير الوقت",
-        "ترك الجلسة مفتوحة للمناوبة التالية",
-        "إدخال بيانات لزميل"
+        "مشاركة بيانات تسجيل دخول واحدة لتسريع مهام التوثيق",
+        "ترك الجلسة النشطة دون مراقبة لممرضة الوردية القادمة",
+        "توثيق نتائج التقييم أو التدخلات التي أجرتها ممرضة أخرى"
       ]
     },
     {
       en: [
         "It documents their view accurately and objectively",
-        "It is shorter",
-        "It replaces assessment",
-        "It protects the nurse only"
+        "Using the patient's exact phrasing reduces the length of the narrative note",
+        "Direct quotations substitute for the nurse's independent clinical judgment",
+        "Quoting the patient shields the nurse from documentation scrutiny"
       ],
       ar: [
         "يوثق وجهة نظرهم بدقة وبموضوعية",
-        "أقصر",
-        "يحل محل التقييم",
-        "يحمي المريض فقط"
+        "استخدام صياغة المريض الدقيقة يقلل طول الملاحظة السردية",
+        "الاقتباسات المباشرة تحل محل الحكم السريري المستقل للممرضة",
+        "اقتباس المريض يحمي الممرضة من تدقيق التوثيق"
       ]
     },
     {
       en: [
         "record what is known and state clearly what is not known",
-        "record that the bed was low",
-        "record nothing about the bed",
-        "ask a colleague to confirm the bed was low"
+        "Document the bed position as low despite lacking direct verification",
+        "Omit any reference to the bed height in the incident report entirely",
+        "Request another staff member to validate the bed was in low position"
       ],
       ar: [
         "تسجيل ما هو معروف وذكر بوضوح ما هو غير معروف",
-        "تسجيل أن السرير كان منخفضاً",
-        "عدم تسجيل أي شيء عن السرير",
-        "الطلب من زميل تأكيد أن السرير كان منخفضاً"
+        "توثيق وضع السرير كمنخفض رغم عدم وجود تحقق مباشر",
+        "حذف أي إشارة لارتفاع السرير في تقرير الحادث بالكامل",
+        "طلب موظف آخر للتحقق من أن السرير كان في الوضع المنخفض"
       ]
     },
     {
       en: [
         "Recording the plan and the time of the next assessment or action",
-        "Recording only completed tasks",
-        "Writing a summary at the end of the week",
-        "Relying on verbal handover"
+        "Documenting solely the tasks finished during the current shift period",
+        "Compiling a comprehensive weekly narrative instead of daily entries",
+        "Depending exclusively on spoken shift report for care continuity"
       ],
       ar: [
         "تسجيل الخطة ووقت التقييم أو الإجراء التالي",
-        "تسجيل المهام المكتملة فقط",
-        "كتابة ملخص في نهاية الأسبوع",
-        "الاعتماد على التسليم الشفهي"
+        "توثيق المهام المنجزة فقط خلال فترة الوردية الحالية",
+        "تجميع سرد أسبوعي شامل بدلاً من الإدخالات اليومية",
+        "الاعتماد حصرياً على تقرير الوردية الشفهي لاستمرارية الرعاية"
       ]
     },
     {
       en: [
         "refuse, as falsifying a record is unsafe and unlawful",
-        "do it as a favour",
-        "document it as verbal report",
-        "sign the colleague’s name"
+        "Comply with the request as a professional courtesy to the colleague",
+        "Record the care as hearsay information received from the colleague",
+        "Affix the colleague's signature to the fraudulent documentation entry"
       ],
       ar: [
         "الرفض، لأن تزوير السجل غير آمن وغير قانوني",
-        "القيام بذلك كخدمة",
-        "توثيقه كتقرير شفهي",
-        "التوقيع باسم الزميل"
+        "الامتثال للطلب كإحترافية مهنية تجاه الزميل",
+        "توثيق الرعاية كشائعة معلومات وردت من الزميل",
+        "وضع توقيع الزميل في إدخال التوثيق الاحتيالي"
       ]
     }
   ],
@@ -7149,169 +7149,169 @@ export default {
     {
       en: [
         "the threat that will harm the patient soonest and most severely",
-        "the easiest task to complete",
-        "the most visible problem",
-        "the order on the task list"
+        "Select the task that is simplest to finish first before addressing other problems",
+        "Focus on the problem that is most obvious to see rather than underlying threats",
+        "Follow the sequence listed on the assignment sheet instead of clinical urgency"
       ],
       ar: [
         "التهديد الذي سيضر المريض في أسرع وقت وأشد حدة",
-        "المهمة الأسهل إنجازاً",
-        "المشكلة الأكثر وضوحاً",
-        "الترتيب في قائمة المهام"
+        "اختيار المهمة الأسهل لإنهائها أولاً قبل معالجة المشاكل الأخرى",
+        "التركيز على المشكلة الأكثر وضوحاً للرؤية بدلاً من التهديدات الكامنة",
+        "اتباع التسلسل المدرج في ورقة التكليف بدلاً من الاستعجال السريري"
       ]
     },
     {
       en: [
         "New confusion with a falling saturation",
-        "A dry dressing due for change",
-        "A request for a shower",
-        "A soiled linen change"
+        "A dry dressing scheduled for routine change",
+        "A patient request to take a shower now",
+        "Changing bed linen that has become soiled"
       ],
       ar: [
         "ارتباك جديد مع هبوط في الإشباع",
-        "ضماد جاف حان وقت تغييره",
-        "طلب للاستحمام",
-        "تغيير بياضات متسخة"
+        "ضمادة جافة مجدولة للتغيير الروتيني",
+        "طلب المريض الاستحمام الآن",
+        "تغيير ملاءات السرير المتسخة"
       ]
     },
     {
       en: [
         "give the patient uninterrupted rest and reduce disturbance",
-        "finish the shift faster",
-        "reduce documentation",
-        "avoid talking to the patient"
+        "complete all assigned tasks before the shift ends",
+        "decrease the amount of charting required per patient",
+        "limit verbal interaction with the patient during care"
       ],
       ar: [
         "منح المريض راحة دون مقاطعة وتقليل الإزعاج",
-        "إنهاء المناوبة بشكل أسرع",
-        "تقليل التوثيق",
-        "تجنب التحدث إلى المريض"
+        "إتمام كل المهام الموكلة قبل نهاية الوردية",
+        "تقليل كمية التوثيق المطلوبة لكل مريض",
+        "الحد من التفاعل اللفظي مع المريض أثناء الرعاية"
       ]
     },
     {
       en: [
         "findings, meaning, action taken and what is needed",
-        "only the observation",
-        "only the diagnosis",
-        "a complaint"
+        "Reporting only the clinical finding observed without context or recommendation",
+        "Stating only the medical diagnosis suspected without supporting assessment data",
+        "Voicing a general complaint about the situation instead of a structured report"
       ],
       ar: [
         "النتائج، المعنى، الإجراء المتخذ وما هو مطلوب",
-        "الملاحظة فقط",
-        "التشخيص فقط",
-        "شكوى"
+        "الإبلاغ عن النتيجة السريرية الملاحظة فقط دون سياق أو توصية",
+        "ذكر التشخيص الطبي المشتبه به فقط دون بيانات تقييم داعمة",
+        "التعبير عن شكوى عامة حول الموقف بدلاً من تقرير منظم"
       ]
     },
     {
       en: [
         "start a bowel regimen as ordered and encourage fluids and mobility",
-        "wait for a complaint",
-        "give an enema daily",
-        "stop the opioid"
+        "Delay intervention until the patient reports abdominal discomfort or distension",
+        "Administer a daily enema to stimulate a bowel movement despite opioid use",
+        "Discontinue the prescribed opioid analgesic immediately to restore bowel function"
       ],
       ar: [
         "بدء نظام أمعاء كما وُصِف وتشجيع السوائل والحركة",
-        "انتظار الشكوى",
-        "إعطاء حقنة شرجية يومياً",
-        "إيقاف الأفيون"
+        "تأخير التدخل حتى يبلغ المريض عن انزعاج أو انتفاخ في البطن",
+        "إعطاء حقنة شرجية يومياً لتحفيز حركة الأمعاء رغم استخدام الأفيونيات",
+        "إيقاف المسكن الأفيوني الموصوف فوراً لاستعادة وظيفة الأمعاء"
       ]
     },
     {
       en: [
         "Review the catheter daily, assist toileting and use supervision instead of restraints",
-        "Restrain the patient at night",
-        "Leave the catheter until discharge",
-        "Restrict fluids"
+        "apply physical restraints during night hours only",
+        "keep the indwelling catheter in place until discharge",
+        "limit oral fluid intake to decrease urine output"
       ],
       ar: [
         "مراجعة القسطرة يومياً، المساعدة في قضاء الحاجة واستخدام الإشراف بدلاً من القيود",
-        "تقييد المريض ليلاً",
-        "ترك القسطرة حتى الخروج",
-        "تقييد السوائل"
+        "تطبيق القيود الجسدية خلال ساعات الليل فقط",
+        "إبقاء القسطرة البولية الدائمة حتى الخروج",
+        "تقييد السوائل الفموية لتقليل إنتاج البول"
       ]
     },
     {
       en: [
         "give the analgesia in time for the change and then proceed",
-        "change the dressing first",
-        "skip the analgesia",
-        "give the analgesia afterwards"
+        "change the dressing first and delay pain relief until later",
+        "skip the analgesia and proceed with the dressing change",
+        "give the analgesia afterwards once the dressing is complete"
       ],
       ar: [
         "إعطاء المسكن في الوقت المناسب للتغيير ثم المتابعة",
-        "تغيير الضماد أولاً",
-        "تخطي المسكن",
-        "إعطاء المسكن لاحقاً"
+        "غيار الضماد أولاً وتأخير مسكن الألم لوقت لاحق",
+        "تجاوز مسكن الألم والمضي في تغيير الضماد",
+        "إعطاء مسكن الألم بعد ذلك بمجرد اكتمال الضماد"
       ]
     },
     {
       en: [
         "Confirming the review happened and the plan changed",
-        "Sending the message",
-        "Documenting the concern",
-        "Telling the family"
+        "Sending the message to the team without confirming receipt",
+        "Documenting the concern in the notes but not verifying action",
+        "Telling the family the plan without closing the loop"
       ],
       ar: [
         "تأكيد حدوث المراجعة وتغير الخطة",
-        "إرسال الرسالة",
-        "توثيق القلق",
-        "إخبار العائلة"
+        "إرسال الرسالة للفريق دون تأكيد الاستلام",
+        "توثيق القلق في الملاحظات لكن دون التحقق من الإجراء",
+        "إخبار العائلة بالخطة دون إغلاق الحلقة"
       ]
     },
     {
       en: [
         "Clustered care, timed analgesia, early catheter removal and a protected rest period",
-        "Tasks in the order they appear",
-        "Observations spread through the night",
-        "All care in the first hour"
+        "Tasks in the order they appear on the list without clinical grouping",
+        "Observations spread through the night without protected rest periods",
+        "All care clustered in the first hour leaving the shift unstructured"
       ],
       ar: [
         "رعاية مجدولة، مسكنات في وقتها، إزالة مبكرة للقسطرة وفترة راحة محمية",
-        "المهام حسب ترتيب ظهورها",
-        "الملاحظات موزعة خلال الليل",
-        "كل الرعاية في الساعة الأولى"
+        "المهام بالترتيب الذي تظهر به في القائمة دون تجميع سريري",
+        "الملاحظات موزعة طوال الليل دون فترات راحة محمية",
+        "كل الرعاية مكتظة في الساعة الأولى تاركة المناوبة غير منظمة"
       ]
     },
     {
       en: [
         "Assess and treat the breathlessness and escalate",
-        "Reposition for the pressure area",
-        "Change the catheter",
-        "Document the redness"
+        "Reposition for the pressure area before addressing the breathlessness",
+        "Change the catheter while the patient remains short of breath",
+        "Document the redness in the notes before escalating the breathing"
       ],
       ar: [
         "تقييم وعلاج ضيق التنفس والتصعيد",
-        "إعادة التموضع لمنطقة الضغط",
-        "تغيير القسطرة",
-        "توثيق الاحمرار"
+        "تغيير الوضعية لمنطقة الضغط قبل معالجة ضيق التنفس",
+        "تغيير القسطرة بينما المريض لا يزال يعاني من ضيق التنفس",
+        "توثيق الاحمرار في الملاحظات قبل تصعيد مشكلة التنفس"
       ]
     },
     {
       en: [
         "clarify with the responsible clinician and document the agreed plan",
-        "follow the most recent instruction",
-        "let the patient decide",
-        "restrict mobility until it is resolved"
+        "implement the latest mobility order received without confirming the prescribing clinician or checking for contraindications",
+        "allow the patient to independently choose which team instruction to follow based on personal preference alone",
+        "withhold all mobilisation activities until the conflicting teams resolve the discrepancy without nursing facilitation"
       ],
       ar: [
         "التوضيح مع الطبيب المسؤول وتوثيق الخطة المتفق عليها",
-        "اتباع التعليمات الأحدث",
-        "ترك المريض يقرر",
-        "تقييد الحركة حتى يتم حلها"
+        "تنفيذ أمر التنقل الأخير المستلم دون تأكيد الطبيب الواصف أو التحقق من موانع الاستعمال",
+        "السماح للمريض باختيار تعليمات الفريق التي سيتبعها بشكل مستقل بناءً على التفضيل الشخصي فقط",
+        "حجب جميع أنشطة التنقل حتى يحل الفرق المتعارضة التناقض دون تسهيل من التمريض"
       ]
     },
     {
       en: [
         "The pattern, the likely cause, the actions taken and what is still needed",
-        "A list of every task completed",
-        "The patient’s diagnosis only",
-        "A summary of the notes"
+        "provide an exhaustive chronological list of every single task completed during the shift without any clinical synthesis",
+        "state only the patient's medical diagnosis without describing the clinical trajectory or response to interventions",
+        "offer a general summary of progress notes that omits prioritised actions still required for the oncoming team"
       ],
       ar: [
         "النمط، السبب المحتمل، الإجراءات المتخذة وما لا يزال مطلوباً",
-        "قائمة بكل مهمة أُنجِزت",
-        "تشخيص المريض فقط",
-        "ملخص الملاحظات"
+        "تقديم قائمة زمنية شاملة لكل مهمة تم إنجازها خلال الوردية دون أي تلخيص سريري",
+        "ذكر التشخيص الطبي للمريض فقط دون وصف المسار السريري أو الاستجابة للتدخلات",
+        "تقديم ملخص عام لملاحظات التقدم يغفل الإجراءات ذات الأولوية التي لا تزال مطلوبة للفريق القادم"
       ]
     }
   ],
@@ -7319,113 +7319,113 @@ export default {
     {
       en: [
         "recognition of risk, priority and safe action",
-        "memorised procedure steps",
-        "the names of instruments",
-        "speed of calculation"
+        "memorising isolated procedure steps without clinical reasoning",
+        "recalling the specific names of every instrument used",
+        "performing dosage calculations rapidly under time pressure"
       ],
       ar: [
         "التعرف على المخاطر، الأولوية والإجراء الآمن",
-        "خطوات الإجراء المحفوظة عن ظهر قلب",
-        "أسماء الأدوات",
-        "سرعة الحساب"
+        "حفظ خطوات الإجراءات بمعزل عن التفكير السريري",
+        "استرجاع الأسماء المحددة لكل أداة تُستخدم",
+        "إجراء حسابات الجرعات بسرعة تحت ضغط الوقت"
       ]
     },
     {
       en: [
         "addresses the greatest immediate risk",
-        "is quickest to perform",
-        "needs the least equipment",
-        "the patient prefers"
+        "selecting the intervention that is quickest to perform",
+        "choosing the option needing the least equipment",
+        "following the intervention the patient prefers most"
       ],
       ar: [
         "معالجة الخطر الأكبر المباشر",
-        "الأسرع في الأداء",
-        "الذي يحتاج أقل عدد من الأدوات",
-        "ما يفضله المريض"
+        "اختيار التدخل الأسرع في التنفيذ",
+        "اختيار الخيار الذي يحتاج لأقل معدات",
+        "اتباع التدخل الذي يفضله المريض أكثر"
       ]
     },
     {
       en: [
         "Never force against resistance",
-        "Always use the largest size",
-        "Always insert quickly",
-        "Always use lubricant only"
+        "Always select the largest size tube for the orifice",
+        "Insert the tube quickly to reduce patient discomfort",
+        "Rely solely on lubricant to ease tube passage"
       ],
       ar: [
         "عدم القسوة أبداً ضد المقاومة",
-        "استخدام الحجم الأكبر دائماً",
-        "الإدخال بسرعة دائماً",
-        "استخدام المزلق فقط دائماً"
+        "اختيار أكبر حجم أنبوب للفتحة دائماً",
+        "إدخال الأنبوب بسرعة لتقليل انزعاج المريض",
+        "الاعتماد فقط على المزلق لتسهيل مرور الأنبوب"
       ]
     },
     {
       en: [
         "identity using two identifiers",
-        "the visiting time",
-        "the shift rota",
-        "the equipment brand"
+        "confirming the scheduled visiting time for family",
+        "checking the current shift rota for staffing levels",
+        "verifying the specific equipment brand being used"
       ],
       ar: [
         "الهوية باستخدام معرفين اثنين",
-        "وقت الزيارة",
-        "جدول المناوبات",
-        "العلامة التجارية للأجهزة"
+        "تأكيد وقت الزيارة المجدول للعائلة",
+        "فحص جدول الورديات الحالي لمستويات التوظيف",
+        "التحقق من العلامة التجارية للمعدات المستخدمة"
       ]
     },
     {
       en: [
         "stop and manage the airway and breathing first",
-        "finish the procedure quickly",
-        "continue and reassess after",
-        "document and wait"
+        "finish the procedure quickly to resolve the situation",
+        "continue the task and reassess the patient after",
+        "document the event and wait for the doctor to arrive"
       ],
       ar: [
         "التوقف وإدارة مجرى الهواء والتنفس أولاً",
-        "إنهاء الإجراء بسرعة",
-        "المتابعة وإعادة التقييم لاحقاً",
-        "التوثيق والانتظار"
+        "إنهاء الإجراء بسرعة لحل الموقف",
+        "متابعة المهمة وإعادة تقييم المريض بعد ذلك",
+        "توثيق الحدث وانتظار وصول الطبيب"
       ]
     },
     {
       en: [
         "Mixed practice questions with review of every error",
-        "Re-reading notes",
-        "Highlighting",
-        "Watching videos twice"
+        "Re-reading lecture notes repeatedly without self-testing",
+        "Highlighting textbook passages during study sessions",
+        "Watching instructional videos twice for better recall"
       ],
       ar: [
         "أسئلة ممارسة مختلطة مع مراجعة كل خطأ",
-        "إعادة قراءة الملاحظات",
-        "التحديد بالألوان",
-        "مشاهدة الفيديوهات مرتين"
+        "إعادة قراءة ملاحظات المحاضرات مراراً دون اختبار ذاتي",
+        "تمييز فقرات الكتاب الدراسي أثناء جلسات المذاكرة",
+        "مشاهدة الفيديوهات التعليمية مرتين لتحسين الاسترجاع"
       ]
     },
     {
       en: [
         "why it is done, the checks before it and the common failures",
-        "only the steps",
-        "only the equipment list",
-        "only the documentation form"
+        "memorising only the procedural steps without the rationale",
+        "reciting only the equipment checklist without clinical reasoning",
+        "completing only the documentation form without verifying outcomes"
       ],
       ar: [
         "لماذا يُجرى، الفحوصات قبله والإخفاقات الشائعة",
-        "الخطوات فقط",
-        "قائمة الأدوات فقط",
-        "نموذج التوثيق فقط"
+        "حفظ خطوات الإجراء فقط دون معرفة الأسس المنطقية",
+        "ترديد قائمة المعدات فقط دون تطبيق التفكير السريري",
+        "ملء نموذج التوثيق فقط دون التحقق من النتائج"
       ]
     },
     {
       en: [
         "A rising respiratory rate with new confusion",
-        "A single high temperature",
-        "A request for analgesia",
-        "A dry mouth"
+        "an isolated elevated temperature reading without other cues",
+        "a patient request for pain medication as the first indicator",
+        "a dry oral mucosa noted during routine assessment"
       ],
       ar: [
         "معدل تنفس مرتفع مع ارتباك جديد",
-        "درجة حرارة مرتفعة واحدة",
-        "طلب مسكن",
-        "جفاف الفم"
+        "قراءة حرارة مرتفعة معزولة دون مؤشرات أخرى",
+        "طلب المريض لمسكن الألم كمؤشر أولي",
+        "ملاحظة جفاف الغشاء المخاطي للفم أثناء التقييم الروتيني"
       ]
     },
     {
@@ -7445,43 +7445,43 @@ export default {
     {
       en: [
         "explores the reason, explains the risk and documents the informed refusal",
-        "performs the procedure anyway",
-        "records non-compliance and moves on",
-        "asks the family to consent"
+        "proceeding with the procedure despite the explicit patient refusal",
+        "documenting non-compliance in the notes and continuing care",
+        "seeking surrogate consent from family members to override refusal"
       ],
       ar: [
         "استكشاف السبب، شرح الخطر وتوثيق الرفض المستنير",
-        "إجراء العملية على أي حال",
-        "تسجيل عدم الامتثال والمتابعة",
-        "طلب موافقة العائلة"
+        "المضي في الإجراء رغم رفض المريض الصريح والواضح",
+        "توثيق عدم الامتثال في الملاحظات ومتابعة الرعاية",
+        "طلب الموافقة البديلة من أفراد الأسرة لتجاوز الرفض"
       ]
     },
     {
       en: [
         "Open airway, intact skin, no infection, no fall, dignity and a truthful record",
-        "Speed, efficiency, tidiness and quiet",
-        "Documentation, stock control and rota",
-        "Diagnosis, prescribing and discharge"
+        "prioritising unit throughput speed, task efficiency, environmental tidiness and maintaining a quiet ward atmosphere",
+        "focusing exclusively on documentation accuracy, supply stock control and staff rota management above clinical outcomes",
+        "emphasising medical diagnosis formulation, prescribing authority exercise and early discharge planning coordination"
       ],
       ar: [
         "مجرى هواء مفتوح، جلد سليم، بلا عدوى، بلا سقوط، كرامة وسجل صادق",
-        "سرعة، كفاءة، ترتيب وهدوء",
-        "توثيق، مراقبة المخزون وجدول المناوبات",
-        "تشخيص، وصف وتسريح"
+        "إعطاء الأولوية لسرعة تدفق الوحدة، وكفاءة المهام، ونظافة البيئة، والحفاظ على جو هادئ في الجناح",
+        "التركيز حصريًا على دقة التوثيق، ومراقبة مخزون الإمدادات، وإدارة جداول الموظفين فوق النتائج السريرية",
+        "التشديد على صياغة التشخيص الطبي، وممارسة سلطة الوصف، وتنسيق تخطيط الخروج المبكر"
       ]
     },
     {
       en: [
         "applying principles to an unfamiliar situation",
-        "lack of memorisation",
-        "reading speed",
-        "not enough equipment knowledge"
+        "insufficient memorisation of the procedural protocol details",
+        "slow reading speed when reviewing the scenario instructions",
+        "inadequate knowledge of the specific equipment required"
       ],
       ar: [
         "تطبيق المبادئ على موقف غير مألوف",
-        "نقص الحفظ",
-        "سرعة القراءة",
-        "معرفة غير كافية بالأدوات"
+        "حفظ غير كافٍ لتفاصيل بروتوكول الإجراء المحدد",
+        "بطء سرعة القراءة عند مراجعة تعليمات السيناريو",
+        "معرفة غير كافية بالمعدات المحددة المطلوبة للإجراء"
       ]
     }
   ]

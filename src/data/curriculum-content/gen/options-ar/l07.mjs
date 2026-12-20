@@ -66,16 +66,16 @@ export default {
     },
     {
       en: [
-        "Stores glucose in tissues",
+        "Stores glucose in tissues as glycogen within the liver cells",
         "Maintains oncotic pressure that holds fluid in the vessels",
-        "Carries oxygen in the blood",
-        "Digests dietary fat"
+        "Carries carbon dioxide bound to hemoglobin in the plasma",
+        "Digests dietary fat with bile emulsification in the small intestine"
       ],
       ar: [
-        "يخزن الجلوكوز في الأنسجة",
+        "يخزن الجلوكوز في الأنسجة على شكل جليكوجين داخل خلايا الكبد",
         "يحافظ على الضغط التناضحي الذي يحفظ السوائل داخل الأوعية الدموية",
-        "ينقل الأكسجين في الدم",
-        "يهضم الدهون الغذائية"
+        "ينقل ثاني أكسيد الكربون المرتبط بالهيموجلوبين في البلازما",
+        "يهضم الدهون الغذائية عن طريق الاستحلاب الصفراوي في الأمعاء الدقيقة"
       ]
     },
     {
@@ -365,15 +365,15 @@ export default {
     {
       en: [
         "At admission and when the condition changes",
-        "Only at discharge",
-        "Only if the patient asks",
-        "Once a year"
+        "The screening procedure occurs exclusively at the time of patient discharge only",
+        "The screening is triggered solely by patient or family request",
+        "The screening interval is conducted precisely once per calendar year only"
       ],
       ar: [
         "عند القبول وعند تغير الحالة",
-        "عند الخروج فقط",
-        "فقط إذا طلب المريض",
-        "مرة واحدة في السنة"
+        "تُجرى عملية الفحص حصريًّا عند خروج المريض من المستشفى فقط",
+        "يتم إجراء الفحص بناءً على طلب المريض أو أسرته حصراً",
+        "يُجرى الفحص مرة واحدة فقط في السنة التقويمية"
       ]
     },
     {
@@ -421,15 +421,15 @@ export default {
     {
       en: [
         "It has a long half-life and falls with inflammation",
-        "It never changes in illness",
-        "It is only measured in urine",
-        "It rises in starvation"
+        "It remains perfectly constant and shows no alteration during any acute illness episode",
+        "It is only measured in urine output samples collected from an indwelling catheter",
+        "It demonstrates a rapid increase during prolonged starvation"
       ],
       ar: [
         "له عمر نصف طويل وينخفض مع الالتهاب",
-        "لا يتغير أبداً في المرض",
-        "يُقاس في البول فقط",
-        "يرتفع في المجاعة"
+        "ويظل ثابتًا تمامًا ولا يظهر أي تغير خلال أي نوبة مرضية حادة",
+        "ولا يُقاس إلا من خلال عينات البول التي يتم جمعها بواسطة قسطرة مقيمة",
+        "ويُظهر ذلك زيادة سريعة خلال فترة الجوع المطولة"
       ]
     },
     {
@@ -477,29 +477,29 @@ export default {
     {
       en: [
         "Weight 52 kg, down 6 kg in 2 months, eats a quarter of meals, MUST 3, dietitian referred",
-        "Poor eater",
-        "Patient not hungry",
-        "Diet is OK"
+        "Patient described as a poor eater with minimal interest in food intake and weight loss noted over the past quarter",
+        "Patient not hungry for breakfast but prefers snacks between meals throughout the day",
+        "Diet is adequate with three meals and two snacks daily according to family reporting"
       ],
       ar: [
         "الوزن 52 كغم، انخفض 6 كغم في شهرين، يأكل ربع الوجبات، نتيجة MUST هي 3، تمت الإحالة لاختصاصي التغذية",
-        "آكل ضعيف",
-        "المريض ليس جائعاً",
-        "النظام الغذائي جيد"
+        "وُصف المريض بأنه يعاني من ضعف الشهية، مع اهتمام ضئيل بتناول الطعام، ولوحظ انخفاض في وزنه خلال الربع الأخير",
+        "المريض لا يشعر بالجوع لتناول وجبة الإفطار، لكنه يفضل تناول وجبات خفيفة بين الوجبات الرئيسية على مدار اليوم",
+        "النظام الغذائي كافٍ، حيث يتضمن ثلاث وجبات ووجبتين خفيفتين يوميًا وفقًا لما أفادت به الأسرة"
       ]
     },
     {
       en: [
         "Weight may be masked by fluid so muscle and intake still need assessment",
-        "Nutrition is definitely normal",
-        "Albumin alone confirms starvation",
-        "No further assessment is needed"
+        "Nutrition is definitely normal because the patient's weight has not changed at all",
+        "Albumin laboratory value alone can confirm protein depletion without further clinical correlation",
+        "No further assessment is needed for this patient currently"
       ],
       ar: [
         "قد يتم إخفاء الوزن بسبب السوائل، لذا لا يزال العضلات والاستهلاك بحاجة إلى تقييم",
-        "التغذية طبيعية قطعا",
-        "الألبومين وحده يؤكد المجاعة",
-        "لا حاجة لتقييم إضافي"
+        "الحالة التغذوية طبيعية تمامًا، لأن وزن المريض لم يتغير على الإطلاق",
+        "يمكن أن تؤكد قيمة الألبومين المختبرية وحدها نقص البروتين دون الحاجة إلى مزيد من الترابط السريري",
+        "لا توجد حاجة إلى إجراء أي تقييم إضافي لهذا المريض في الوقت الحالي"
       ]
     },
     {
@@ -521,15 +521,15 @@ export default {
     {
       en: [
         "Weight in kg divided by height in metres squared",
-        "Height divided by weight",
-        "Weight multiplied by height",
-        "Waist divided by hip"
+        "Divide the height measurement by the weight value",
+        "Calculate weight times height as a combined index using metric measurements",
+        "Determine the ratio of waist size to hip girth"
       ],
       ar: [
         "الوزن بالكغم مقسوماً على الطول بالأمتار المربعة",
-        "الطول مقسوماً على الوزن",
-        "الوزن مضروباً في الطول",
-        "الخصر مقسوماً على الورك"
+        "اقسم قياس الطول على قيمة الوزن",
+        "احسب حاصل ضرب الوزن في الطول كمؤشر مركب باستخدام الوحدات المترية",
+        "احسب نسبة محيط الخصر إلى محيط الوركين"
       ]
     },
     {
@@ -549,15 +549,15 @@ export default {
     {
       en: [
         "Midway between the lowest rib and the iliac crest",
-        "Around the widest part of the hips",
-        "At the nipple line",
-        "Just below the knee"
+        "Around the widest part of the hips and thighs",
+        "At the nipple line over the breast tissue",
+        "Measure just below the knee on the shin bone with the leg straight"
       ],
       ar: [
         "في منتصف المسافة بين أدنى ضلع والعُرف الحرقفي",
-        "حول أوسع جزء من الوركين",
-        "عند خط الحلمة",
-        "أفقياً تحت الركبة مباشرة"
+        "حول الجزء الأعرض من الوركين والفخذين",
+        "عند خط الحلمة فوق نسيج الثدي",
+        "قم بالقياس أسفل الركبة مباشرةً على عظم الساق مع إبقاء الساق مستقيمة"
       ]
     },
     {
@@ -605,15 +605,15 @@ export default {
     {
       en: [
         "Look beyond BMI because fluid is masking weight loss",
-        "Document that nutrition is normal",
-        "Start a weight-loss diet",
-        "Stop weighing the patient"
+        "Document that nutrition is normal despite BMI readings",
+        "Start a weight-loss diet to reduce caloric intake",
+        "Stop weighing the patient and discharge from monitoring"
       ],
       ar: [
         "النظر لما بعد مؤشر كتلة الجسم لأن السوائل تخفي فقدان الوزن",
-        "توثيق أن التغذية طبيعية",
-        "البدء بنظام غذائي لإنقاص الوزن",
-        "التوقف عن وزن المريض"
+        "توثيق أن الحالة التغذوية طبيعية على الرغم من قراءات مؤشر كتلة الجسم",
+        "ابدأ نظامًا غذائيًّا لإنقاص الوزن لتقليل السعرات الحرارية التي تتناولها",
+        "التوقف عن قياس وزن المريض وإخراجه من المراقبة"
       ]
     },
     {
@@ -661,15 +661,15 @@ export default {
     {
       en: [
         "He still has increased central-fat related risk",
-        "He is at no risk",
-        "He is underweight",
-        "The waist value is irrelevant"
+        "He has no associated health risk factors despite the waist measurement",
+        "He is underweight with a BMI below the normal range despite the waist measurement",
+        "The waist circumference should not be used to assess his condition"
       ],
       ar: [
         "لا يزال لديه خطر متزايد مرتبط بالدهون المركزية",
-        "هو ليس في أي خطر",
-        "هو يعاني من نقص الوزن",
-        "قيمة الخصر غير مهمة"
+        "لا توجد لديه أي عوامل خطر صحية مرتبطة بذلك، على الرغم من قياس محيط الخصر",
+        "إنه يعاني من نقص الوزن، حيث يقل مؤشر كتلة الجسم (BMI) لديه عن المعدل الطبيعي، على الرغم من قياس محيط الخصر",
+        "لا ينبغي استخدام محيط الخصر لتقييم حالته"
       ]
     },
     {
@@ -733,15 +733,15 @@ export default {
     {
       en: [
         "Weekly and when the condition changes",
-        "Once at discharge",
-        "Only yearly",
-        "Never"
+        "MUST repeated once at hospital discharge and again at follow-up",
+        "Only yearly nutritional screening for stable inpatients",
+        "MUST assessment never performed on general ward patients"
       ],
       ar: [
         "أسبوعياً وعند تغير الحالة",
-        "مرة واحدة عند الخروج",
-        "سنوياً فقط",
-        "أبداً"
+        "يجب تكرار الفحص مرة واحدة عند الخروج من المستشفى ومرة أخرى أثناء المتابعة",
+        "يقتصر الفحص التغذوي على مرة واحدة سنويًّا للمرضى المقيمين في حالة مستقرة",
+        "لم يتم إجراء تقييم «MUST» مطلقًا لمرضى الأجنحة العامة"
       ]
     },
     {
@@ -775,15 +775,15 @@ export default {
     {
       en: [
         "Record dietary intake for 3 days and act if poor",
-        "Start parenteral nutrition",
-        "Ignore the result",
-        "Discharge the patient"
+        "Initiate total parenteral nutrition immediately",
+        "Ignore the result after initial triage categorization",
+        "Arrange patient discharge without further assessment or dietitian referral"
       ],
       ar: [
         "تسجيل المدخول الغذائي لمدة 3 أيام والتصرف إذا كان ضعيفاً",
-        "بدء التغذية الوريدية",
-        "تجاهل النتيجة",
-        "تصريح خروج المريض"
+        "ابدأ التغذية الوريدية الكاملة على الفور",
+        "تجاهل النتيجة بعد التصنيف الأولي في مرحلة الفرز",
+        "ترتيب خروج المريض من المستشفى دون إجراء تقييم إضافي أو إحالة إلى أخصائي تغذية"
       ]
     },
     {
@@ -831,15 +831,15 @@ export default {
     {
       en: [
         "Refer to the dietitian and start food and fluid charts",
-        "Repeat screening next month",
-        "Reassure the family only",
-        "Give vitamin tablets only"
+        "Conduct another malnutrition screening in thirty days",
+        "Reassure the family only and document no further action",
+        "Administer supplemental vitamins alone without dietary referral"
       ],
       ar: [
         "التحويل إلى أخصائي التغذية وبدء مخططات الطعام والسوائل",
-        "إعادة الفحص في الشهر القادم",
-        "طمأنة العائلة فقط",
-        "إعطاء أقراص الفيتامينات فقط"
+        "إجراء فحص آخر للكشف عن سوء التغذية بعد ثلاثين يومًا",
+        "طمأن الأسرة فقط، ولا تسجل أي إجراء آخر",
+        "إعطاء الفيتامينات التكميلية بمفردها دون الحاجة إلى إحالة إلى أخصائي تغذية"
       ]
     },
     {
@@ -903,29 +903,29 @@ export default {
     {
       en: [
         "The diet order and patient identity",
-        "The weather",
-        "The tray colour",
-        "The visitor list"
+        "The current weather conditions",
+        "The aesthetic colour scheme applied to the meal trays",
+        "The visitor list for the unit"
       ],
       ar: [
         "أمر النظام الغذائي وهُويّة المريض",
-        "الطقس",
-        "لون الصينية",
-        "قائمة الزوار"
+        "الأحوال الجوية الحالية",
+        "نظام الألوان الجمالي المطبق على صواني الوجبات",
+        "قائمة زوار الوحدة"
       ]
     },
     {
       en: [
         "Remove the tray, replace it and report the error",
-        "Let him eat a small amount",
-        "Tell him to pick them out",
-        "Serve it later"
+        "Let the patient eat a small portion of the prawns after removing the shell",
+        "Tell him to pick the prawns out of the sauce and continue eating",
+        "Serve it later after cooking the prawns thoroughly"
       ],
       ar: [
         "إزالة الصينية، واستبدالها، والإبلاغ عن الخطأ",
-        "السماح له بتناول كمية صغيرة",
-        "إخباره بانتقائها وإزالتها",
-        "تقديمها لاحقاً"
+        "دع المريض يتناول كمية صغيرة من الروبيان بعد إزالة القشرة",
+        "أخبره أن يفرز القريدس من الصلصة ويواصل تناول الطعام",
+        "قدّمه لاحقًا بعد طهي الروبيان جيدًا"
       ]
     },
     {
@@ -945,29 +945,29 @@ export default {
     {
       en: [
         "Clear liquids, then full liquids, then soft, then regular",
-        "Regular, then clear liquids",
-        "Pureed, then NPO",
-        "Solid food immediately"
+        "Regular solid foods served before initiating clear liquid diet",
+        "Pureed mechanical soft diet maintained with strict NPO status",
+        "Solid food consumption directly after anesthetic recovery"
       ],
       ar: [
         "سوائل صافية، ثم سوائل كاملة، ثم طعام لين، ثم طعام عادي",
-        "عادي، ثم سوائل صافية",
-        "مهروس، ثم لا شيء عن طريق الفم",
-        "طعام صلب فوراً"
+        "تقديم الأطعمة الصلبة العادية قبل البدء في اتباع نظام غذائي قائم على السوائل الشفافة",
+        "نظام غذائي لين ميكانيكي مهروس مع الحفاظ على حالة عدم تناول الطعام أو الشراب بشكل صارم",
+        "تناول الطعام الصلب مباشرة بعد الاستيقاظ من التخدير"
       ]
     },
     {
       en: [
         "Refer to the dietitian to adapt the diet",
-        "Insist he eats it",
-        "Document and take no action",
-        "Remove all meals"
+        "Insist he eats it against his religious beliefs",
+        "Document and take no action regarding the refusal",
+        "Eliminate all meal trays from his room and notify housekeeping"
       ],
       ar: [
         "التحويل إلى أخصائي التغذية لتعديل النظام الغذائي",
-        "الإصرار على أن يتناوله",
-        "التوثيق وعدم اتخاذ أي إجراء",
-        "إزالة جميع الوجبات"
+        "أصر على أن يأكلها رغم ما يتعارض مع معتقداته الدينية",
+        "تسجيل الرفض وعدم اتخاذ أي إجراء بشأنه",
+        "أزل جميع صواني الطعام من غرفته وأبلغ فريق خدمة الغرف بذلك"
       ]
     },
     {
@@ -987,43 +987,43 @@ export default {
     {
       en: [
         "Stop oral fluids and refer for swallowing assessment",
-        "Offer thicker tea",
-        "Ask him to drink faster",
-        "Give more water"
+        "Provide custard-thickened tea at the next scheduled meal",
+        "Ask him to drink faster to finish the glass quickly",
+        "Administer additional bottled water via syringe"
       ],
       ar: [
         "إيقاف السوائل عن طريق الفم والتحويل لتقييم البلع",
-        "تقديم شاي أكثر سماكة",
-        "طلب الشرب بشكل أسرع",
-        "إعطاء المزيد من الماء"
+        "قدم الشاي المكثف بالكاسترد في الوجبة التالية المقررة",
+        "اطلب منه أن يشرب بسرعة حتى يفرغ الكوب بسرعة",
+        "قم بإعطاء كمية إضافية من المياه المعبأة في زجاجات باستخدام حقنة"
       ]
     },
     {
       en: [
         "The patient explains why foods are limited and picks suitable items from a menu",
-        "The patient nods",
-        "The patient takes the leaflet",
-        "The patient asks to leave"
+        "The patient nods in agreement while sitting in the outpatient clinic waiting area",
+        "The patient takes the educational leaflet home without reading the content thoroughly",
+        "The patient asks to leave the room before the teaching session concludes"
       ],
       ar: [
         "المريض يشرح سبب تقييد بعض الأطعمة ويختار عناصر مناسبة من القائمة",
-        "المريض يومئ برأسه",
-        "المريض يأخذ النشرة",
-        "المريض يطلب المغادرة"
+        "يومئ المريض برأسه موافقاً وهو جالس في صالة انتظار العيادة الخارجية",
+        "يأخذ المريض النشرة التثقيفية إلى المنزل دون أن يقرأ محتواها بدقة",
+        "يطلب المريض مغادرة الغرفة قبل انتهاء الجلسة التعليمية"
       ]
     },
     {
       en: [
         "Hold the tray, verify with the order and a second check and correct it",
-        "Serve and tell the patient to be careful",
-        "Rely on the kitchen",
-        "Change the order herself"
+        "Deliver the meal tray and instruct the patient to eat cautiously despite discrepancies",
+        "Accept the kitchen preparation and assume the label is accurate",
+        "Contact the pharmacy to confirm the dose without verifying the original order first"
       ],
       ar: [
         "حجز الصينية، والتحقق من الأمر مع فحص ثانٍ وتصحيحه",
-        "تقديم الوجبة وإخبار المريض بتوخي الحذر",
-        "الاعتماد على المطبخ",
-        "تغيير الطلب بنفسها"
+        "قم بتسليم صينية الطعام واطلب من المريض أن يتناول طعامه بحذر على الرغم من وجود بعض الاختلافات",
+        "تقبل ما تم إعداده في المطبخ وافترض أن الملصق دقيق",
+        "اتصل بالصيدلية لتأكيد الجرعة دون التحقق أولاً من الوصفة الأصلية"
       ]
     }
   ],
@@ -1101,15 +1101,15 @@ export default {
     {
       en: [
         "15 g fast-acting carbohydrate and recheck in 15 minutes",
-        "Insulin",
-        "A large meal only",
-        "Nothing, observe"
+        "Administer a subcutaneous insulin injection and monitor blood glucose",
+        "Provide a large balanced meal consisting of protein and complex carbohydrates",
+        "Nothing, observe the patient without any intervention or glucose monitoring"
       ],
       ar: [
         "15 غ من الكربوهيدرات سريعة المفعول وإعادة الفحص بعد 15 دقيقة",
-        "إنسولين",
-        "وجبة طعام كبيرة فقط",
-        "لا شيء، مراقبة المريض فقط"
+        "إعطاء حقنة إنسولين تحت الجلد ومراقبة مستوى السكر في الدم",
+        "تقديم وجبة كبيرة ومتوازنة تتكون من البروتين والكربوهيدرات المعقدة",
+        "لا شيء، راقب المريض دون أي تدخل أو مراقبة لمستوى الجلوكوز"
       ]
     },
     {
@@ -1157,43 +1157,43 @@ export default {
     {
       en: [
         "All carbohydrates raise glucose, so portions and types matter",
-        "That is correct",
-        "Starches do not matter",
-        "Fruit has no effect"
+        "That statement is fully correct and no other carbohydrate sources affect glycaemic control",
+        "Starchy foods do not influence blood glucose concentrations",
+        "Fresh juice has a minimal effect on blood sugar"
       ],
       ar: [
         "جميع الكربوهيدرات ترفع سكر الدم، لذا فإن الكميات والأنواع مهمة",
-        "هذا صحيح",
-        "النشويات غير مهمة",
-        "الفاكهة ليس لها أي تأثير"
+        "هذا القول صحيح تمامًا، ولا تؤثر أي مصادر أخرى للكربوهيدرات على التحكم في مستوى السكر في الدم",
+        "الأطعمة النشوية لا تؤثر على مستويات السكر في الدم",
+        "العصير الطازج له تأثير ضئيل على مستوى السكر في الدم"
       ]
     },
     {
       en: [
         "Contact the provider for guidance; do not omit insulin without an order",
-        "Stop insulin completely",
-        "Double the dose",
-        "Give only at bedtime"
+        "Stop all insulin therapy right away because of the patient's nausea and inability to eat",
+        "Double the scheduled dose no matter what the glucose readings show",
+        "Administer the regular scheduled dose exclusively at bedtime only"
       ],
       ar: [
         "الاتصال بالطبيب المعالج للحصول على التوجيه؛ وعدم تخطي إنسولين بدون أمر طبى",
-        "إيقاف الإنسولين تماماً",
-        "مضاعفة الجرعة",
-        "الإعطاء عند وقت النوم فقط"
+        "يجب إيقاف العلاج بالأنسولين فوراً بسبب شعور المريض بالغثيان وعدم قدرته على تناول الطعام",
+        "ضاعف الجرعة المقررة بغض النظر عن قراءات الجلوكوز",
+        "يجب إعطاء الجرعة المعتادة المقررة حصريًّا عند وقت النوم فقط"
       ]
     },
     {
       en: [
         "I will keep taking insulin, drink fluids and check glucose more often",
-        "I will stop insulin if I do not eat",
-        "I will avoid water",
-        "I will check once a week"
+        "I will stop insulin if I do not eat a full breakfast and skip my morning dose entirely",
+        "I will avoid water and other beverages throughout the day to prevent glucose dilution",
+        "I will check glucose once per week only at bedtime"
       ],
       ar: [
         "سأستمر في تناول الإنسولين، وشرب السوائل وفحص سكر الدم بشكل متكرر أكثر",
-        "سأتوقف عن تناول الإنسولين إذا لم أتناول الطعام",
-        "سأتجنب شرب الماء",
-        "سأفحص السكر مرة واحدة في الأسبوع"
+        "سأتوقف عن تناول الأنسولين إذا لم أتناول وجبة إفطار كاملة وتخطيت جرعتي الصباحية تمامًا",
+        "سأتجنب شرب الماء والمشروبات الأخرى طوال اليوم لمنع تخفيف نسبة الجلوكوز",
+        "سأقوم بقياس مستوى الجلوكوز مرة واحدة في الأسبوع فقط قبل النوم"
       ]
     }
   ],
@@ -1257,43 +1257,43 @@ export default {
     {
       en: [
         "Advise checking with the provider because it contains potassium",
-        "Encourage it to replace all salt",
-        "Say it has no risk",
-        "Recommend large amounts"
+        "Encourage it to replace all dietary sodium without exception",
+        "Say it has no risk even with reduced kidney function completely",
+        "Recommend large amounts as a complete salt alternative completely"
       ],
       ar: [
         "إرشاد المريض بمراجعة الطبيب المعالج لأنه يحتوي على البوتاسيوم",
-        "تشجيعه لاستبدال كل الملح به",
-        "القول إنه لا يمثل أي خطورة",
-        "التوصية بتناول كميات كبيرة منه"
+        "تشجيعه على استبدال كل الصوديوم الموجود في النظام الغذائي دون استثناء",
+        "لنفترض أنه لا ينطوي على أي مخاطر حتى في حالة انخفاض وظائف الكلى بشكل كامل",
+        "نوصي باستخدام كميات كبيرة كبديل كامل للملح تمامًا"
       ]
     },
     {
       en: [
         "Gain of more than 1 kg in one day",
-        "Loss of 100 g",
-        "Gain of 100 g",
-        "No change"
+        "Loss of 100 g noted after the morning void and breakfast",
+        "Gain of 100 g overnight while supine",
+        "No change recorded after the morning void"
       ],
       ar: [
         "زيادة الوزن بأكثر من 1 كغم في يوم واحد",
-        "فقدان 100 غ",
-        "زيادة 100 غ",
-        "عدم حدوث أي تغيير"
+        "لوحظ فقدان 100 غرام بعد التبول الصباحي وتناول وجبة الإفطار",
+        "زيادة قدرها 100 غرام خلال الليل أثناء الاستلقاء على الظهر",
+        "لم يُسجل أي تغيير بعد التبول الصباحي"
       ]
     },
     {
       en: [
         "Grilled fresh chicken with steamed vegetables",
-        "Ham sandwich",
-        "Instant noodles",
-        "Cheese pizza"
+        "Ham sandwich on white bread with processed deli meat and condiments",
+        "Instant noodles with the seasoning packet and added processed meat toppings",
+        "Frozen cheese pizza with pepperoni and extra cheese"
       ],
       ar: [
         "الدجاج الطازج المشوي مع الخضار على البخار",
-        "شطيرة اللحم المدخن (الهم)",
-        "النودلز الفورية",
-        "بيتزا بالجبن"
+        "شطيرة لحم خنزير على خبز أبيض مع لحم معلب وتوابل",
+        "مكرونة سريعة التحضير مع كيس التوابل وإضافات من اللحوم المصنعة",
+        "بيتزا بالجبن المجمدة مع الببروني وكمية إضافية من الجبن"
       ]
     },
     {
@@ -1341,29 +1341,29 @@ export default {
     {
       en: [
         "Avoid processed meats and report rapid weight gain or abdominal girth increase",
-        "Eat more cheese",
-        "Drink extra water to flush sodium",
-        "Stop weighing"
+        "Consume additional sodium-rich cheese while maintaining the prescribed restriction",
+        "Ingest dairy products to meet protein needs while adhering to the sodium restriction",
+        "Cease weighing the patient each morning to reduce anxiety about fluid changes"
       ],
       ar: [
         "تجنب اللحوم المعالجة والإبلاغ عن زيادة الوزن السريعة أو زيادة محيط البطن",
-        "تناول المزيد من الجبن",
-        "شرب كمية إضافية من الماء لغسل الصوديوم",
-        "التوقف عن وزن الجسم"
+        "تناول المزيد من الجبن الغني بالصوديوم مع الالتزام بالحد الموصوف",
+        "تناول منتجات الألبان لتلبية احتياجاتك من البروتين مع الالتزام بالحد الأقصى المسموح به من الصوديوم",
+        "توقف عن قياس وزن المريض كل صباح لتقليل القلق بشأن التغيرات في كمية السوائل"
       ]
     },
     {
       en: [
         "Hyperkalaemia with dysrhythmia",
-        "Hypokalaemia",
-        "Hypoglycaemia",
-        "Hypercalcaemia"
+        "Hypokalaemia with muscle weakness",
+        "Hypoglycaemia following missed meals and sweating episodes",
+        "Hypercalcaemia and cardiac arrest"
       ],
       ar: [
         "فرط بوتاسيوم الدم المصحوب باضطراب النظم القلبي",
-        "نقص بوتاسيوم الدم",
-        "نقص سكر الدم",
-        "فرط كالسيوم الدم"
+        "نقص البوتاسيوم المصحوب بضعف عضلي",
+        "انخفاض سكر الدم نتيجة عدم تناول الوجبات ونوبات التعرق",
+        "فرط كالسيوم الدم والسكتة القلبية"
       ]
     }
   ],
@@ -1427,15 +1427,15 @@ export default {
     {
       en: [
         "Baked potato with tomato sauce and a banana",
-        "Rice with green beans",
-        "White bread with butter",
-        "Apple slices"
+        "Rice with steamed broccoli and a side salad of raw vegetables",
+        "White bread with a thick layer of margarine spread evenly on both slices",
+        "Apple slices with peanut butter dip served as a mid-afternoon snack"
       ],
       ar: [
         "بطاطس محمشة مع صلصة الطماطم وموزة",
-        "أرز مع الفاصوليا الخضراء",
-        "خبز أبيض مع الزبدة",
-        "شرائح التفاح"
+        "أرز مع بروكولي مطهو على البخار وسلطة جانبية من الخضار النيئة",
+        "خبز أبيض مع طبقة سميكة من المارجرين موزعة بالتساوي على الشريحتين",
+        "شرائح التفاح مع صلصة زبدة الفول السوداني تُقدم كوجبة خفيفة في منتصف بعد الظهر"
       ]
     },
     {
@@ -1455,15 +1455,15 @@ export default {
     {
       en: [
         "Peel, soak and boil them in plenty of water",
-        "Bake them whole",
-        "Eat the skins",
-        "Mash with milk"
+        "Bake the potatoes in their skins without peeling first",
+        "Consume the potato skins along with the flesh for added fiber",
+        "Mash the potatoes with butter and cream instead of milk"
       ],
       ar: [
         "تقشيرها، نقعها، وغليها في كمية وفيرة من الماء",
-        "شيّها كاملة",
-        "أكل القشور",
-        "هرسها مع الحليب"
+        "اخبز البطاطس بقشرتها دون تقشيرها مسبقًا",
+        "تناول قشور البطاطس مع اللب للحصول على المزيد من الألياف",
+        "اهرس البطاطس مع الزبدة والقشدة بدلاً من الحليب"
       ]
     },
     {
@@ -1511,29 +1511,29 @@ export default {
     {
       en: [
         "Report urgently and prepare for emergency treatment",
-        "Teach about bananas first",
-        "Repeat in 24 hours",
-        "Increase fluid intake"
+        "Instruct the patient to avoid banana-containing foods initially",
+        "Repeat the serum potassium measurement and ECG monitoring in exactly 24 hours",
+        "Encourage unrestricted oral fluid intake to promote renal excretion of potassium"
       ],
       ar: [
         "الإبلاغ بشكل عاجل والاستعداد للعلاج الطارئ",
-        "التعليم حول الموز أولاً",
-        "إعادة الفحص خلال 24 ساعة",
-        "زيادة تناول السوائل"
+        "اطلب من المريض تجنب الأطعمة التي تحتوي على الموز في البداية",
+        "أعد قياس مستوى البوتاسيوم في مصل الدم ومراقبة تخطيط القلب بعد مرور 24 ساعة بالضبط",
+        "تشجيع تناول السوائل عن طريق الفم دون قيود لتعزيز إفراز البوتاسيوم عن طريق الكلى"
       ]
     },
     {
       en: [
         "Refer to the renal dietitian to widen safe choices and flavour",
-        "Tell him to follow the diet strictly",
-        "Stop all restrictions",
-        "Give potassium supplements"
+        "Tell him to follow the diet strictly without question",
+        "Stop all restrictions on fluids and protein immediately without monitoring intake",
+        "Give potassium supplements with every meal and check serum levels daily"
       ],
       ar: [
         "التحويل إلى أخصائي تغذية الكلى لتوسيع الخيارات الآمنة والنكهات",
-        "إخباره باتباع النظام الغذائي بدقة",
-        "إيقاف جميع القيود",
-        "إعطاء مكملات البوتاسيوم"
+        "أخبره أن يلتزم بالنظام الغذائي بدقة ودون أي تردد",
+        "أوقفوا على الفور جميع القيود المفروضة على السوائل والبروتين دون مراقبة كمية تناولها",
+        "أعطِ مكملات البوتاسيوم مع كل وجبة وتحقق من مستوياته في مصل الدم يوميًا"
       ]
     }
   ],
@@ -1639,15 +1639,15 @@ export default {
     {
       en: [
         "LDL cholesterol",
-        "Serum sodium",
-        "Haemoglobin",
-        "Platelet count"
+        "Blood sodium concentration levels in the fasting blood sample",
+        "Haemoglobin concentration in the blood",
+        "Thrombocyte aggregate count"
       ],
       ar: [
         "البروتين الدهني منخفض الكثافة (LDL)",
-        "صوديوم المصل",
-        "الهيموجلوبين",
-        "صفيحات الدم"
+        "مستويات تركيز الصوديوم في الدم في عينة الدم المأخوذة أثناء الصيام",
+        "تركيز الهيموجلوبين في الدم",
+        "عدد تكتلات الصفائح الدموية"
       ]
     },
     {
@@ -1667,15 +1667,15 @@ export default {
     {
       en: [
         "Saturated and trans fat from frying matter more than dietary cholesterol",
-        "You are right, fried food is harmless",
-        "Eat more fried food",
-        "Only eggs affect cholesterol"
+        "You are right, frying with vegetable oil poses no impact on blood lipids",
+        "Fried food poses significant cardiovascular risk regardless of egg or shellfish intake",
+        "Daily fried chicken consumption contributes more to cholesterol than avoidance of eggs or shellfish"
       ],
       ar: [
         "الدهون المشبعة والمتحولة من القلي مهمة أكثر من الكوليسترول الغذائي",
-        "أنت على حق، الطعام المقلي غير ضار",
-        "تناول المزيد من الطعام المقلي",
-        "البيض وحده يؤثر على الكوليسترول"
+        "أنت محق، فالقلي بالزيت النباتي لا يؤثر على مستويات الدهون في الدم",
+        "تشكل الأطعمة المقلية خطرًا كبيرًا على صحة القلب والأوعية الدموية، بغض النظر عن تناول البيض أو المحار",
+        "يساهم الاستهلاك اليومي للدجاج المقلي في ارتفاع الكوليسترول أكثر من الامتناع عن تناول البيض أو المحار"
       ]
     },
     {
@@ -1695,15 +1695,15 @@ export default {
     {
       en: [
         "Fat-soluble vitamins A, D, E and K",
-        "Vitamin C",
-        "Sodium",
-        "Iodine"
+        "Vitamin C supplementation to correct the suspected deficiency state",
+        "Serum sodium concentration",
+        "Iodine intake restriction to prevent thyroid function alteration"
       ],
       ar: [
         "الفيتامينات التي تذوب في الدهون A، D، E و K",
-        "فيتامين C",
-        "الصوديوم",
-        "اليود"
+        "تناول مكملات فيتامين ج لتصحيح حالة النقص المشتبه بها",
+        "تركيز الصوديوم في مصل الدم",
+        "تقييد تناول اليود للوقاية من حدوث تغيرات في وظيفة الغدة الدرقية"
       ]
     }
   ],
@@ -1767,43 +1767,43 @@ export default {
     {
       en: [
         "Document intake and refer to the dietitian",
-        "Wait for weight loss",
-        "Restrict protein",
-        "Withhold supplements"
+        "Wait for observable unintentional weight reduction",
+        "Restrict dietary protein intake systematically",
+        "Withhold oral nutritional supplements entirely despite the poor meal intake"
       ],
       ar: [
         "توثيق كمية الطعام المتناولة وتحويل المريض إلى اختصاصي التغذية",
-        "الانتظار حتى يحدث فقدان في الوزن",
-        "تقييد البروتين",
-        "حجب المكملات الغذائية"
+        "انتظر حتى يظهر انخفاض غير مقصود في الوزن",
+        "تقييد تناول البروتين الغذائي بشكل منهجي",
+        "الامتناع تمامًا عن تناول المكملات الغذائية الفموية على الرغم من قلة تناول الوجبات"
       ]
     },
     {
       en: [
         "A patient with advanced kidney failure not on dialysis",
-        "A patient with a burn",
-        "A patient after hip surgery",
-        "A patient with a leg ulcer"
+        "A patient with acute respiratory failure requiring mechanical ventilation",
+        "A patient after hip surgery should not receive routine high-protein increase without provider check",
+        "A patient with a leg ulcer should not receive routine high-protein increase without provider check"
       ],
       ar: [
         "مريض مصاب بفشل كلوي متقدم ولا يخضع للغسيل الكلوي",
-        "مريض مصاب بحروق",
-        "مريض بعد جراحة الورك",
-        "مريض مصاب بقرحة في الساق"
+        "مريض يعاني من فشل تنفسي حاد ويحتاج إلى التهوية الميكانيكية",
+        "لا ينبغي أن يتناول المريض الذي خضع لعملية جراحية في الورك جرعة إضافية روتينية من البروتين دون مراجعة الطبيب",
+        "لا ينبغي أن يتلقى المريض المصاب بقرحة في الساق زيادة روتينية في كمية البروتين دون مراجعة الطبيب"
       ]
     },
     {
       en: [
         "Small frequent nutrient-dense meals",
         "Three very large meals",
-        "Water before every meal",
-        "Only clear fluids"
+        "Water before every meal to promote early satiety",
+        "Only clear fluids with no protein content"
       ],
       ar: [
         "وجبات صغيرة متكررة وغنية بالعناصر الغذائية",
-        "ثلاث وجبات كبيرة جداً",
-        "ماء قبل كل وجبة",
-        "سوائل صافية فقط"
+        "ثلاث وجبات كبيرة جدًّا",
+        "شرب الماء قبل كل وجبة لتعزيز الشعور بالشبع المبكر",
+        "السوائل الصافية فقط التي لا تحتوي على بروتينات"
       ]
     },
     {
@@ -1851,29 +1851,29 @@ export default {
     {
       en: [
         "Reassess pressure relief, infection and glucose along with nutrition",
-        "Increase protein further only",
-        "Stop dressings",
-        "Restrict fluids"
+        "Focus exclusively on increasing the total daily protein grams regardless of other factors",
+        "Stop the wound dressings entirely to allow air exposure",
+        "Severely limit oral fluid intake to reduce edema in this patient"
       ],
       ar: [
         "إعادة تقييم تخفيف الضغط، والعدوى، ومستوى السكر في الدم إلى جانب التغذية",
-        "زيادة البروتين أكثر فقط",
-        "إيقاف الضمادات",
-        "تقييد السوائل"
+        "ركز بشكل حصري على زيادة إجمالي كمية البروتين اليومية بالجرام، بغض النظر عن العوامل الأخرى",
+        "توقف تمامًا عن وضع الضمادات على الجرح للسماح بتعرضه للهواء",
+        "يجب الحد بشدة من تناول السوائل عن طريق الفم لتقليل الوذمة لدى هذا المريض"
       ]
     },
     {
       en: [
         "Day, meal, items and percentage eaten",
-        "Ate well",
-        "Refused",
-        "Fine"
+        "Ate well without specifying day, meal, items or percentage consumed",
+        "Refused without specifying day, meal, items or percentage consumed",
+        "Fine morning tea and lunch with no items specified"
       ],
       ar: [
         "اليوم، الوجبة، الأصناف والنسبة المئوية المتناولة",
-        "أكل جيداً",
-        "رفض",
-        "بخير"
+        "تناول طعامًا جيدًا دون تحديد اليوم أو الوجبة أو الأطعمة أو النسبة المئوية المستهلكة",
+        "تم الرفض دون تحديد اليوم أو الوجبة أو الأصناف أو النسبة المئوية المستهلكة",
+        "شاي صباحي لذيذ ووجبة غداء دون تحديد الأطباق"
       ]
     }
   ],
@@ -1937,43 +1937,43 @@ export default {
     {
       en: [
         "Eat small dry snacks before getting up",
-        "Skip breakfast",
-        "Drink large amounts of coffee",
-        "Eat large fatty meals"
+        "Skip the morning meal entirely",
+        "Consume several cups of brewed coffee rapidly",
+        "Eat a large portion of greasy fried foods first thing in the morning"
       ],
       ar: [
         "تناول وجبات خفيفة وجافة وصغيرة قبل النهوض من الفراش",
-        "تخطي وجبة الإفطار",
-        "شرب كميات كبيرة من القهوة",
-        "تناول وجبات كبيرة ودسمة"
+        "تخطي وجبة الصباح تمامًا",
+        "تناول عدة أكواب من القهوة المُخمَّرة بسرعة",
+        "تناول كمية كبيرة من الأطعمة المقلية الدهنية أول شيء في الصباح"
       ]
     },
     {
       en: [
         "Swordfish",
-        "Sardines",
-        "Trout",
-        "Cod"
+        "Sardines in oil",
+        "Rainbow trout from freshwater lakes",
+        "Atlantic cod"
       ],
       ar: [
         "سمك السوردفيش (سيف البحر)",
-        "السردين",
-        "التراوت",
-        "القد"
+        "السردين بالزيت",
+        "سمك السلمون المرقط الملون من بحيرات المياه العذبة",
+        "سمك القد الأطلسي"
       ]
     },
     {
       en: [
         "Haemoglobin and ferritin",
-        "Urine ketones",
-        "Serum amylase",
-        "Blood gas"
+        "Urine ketones to screen for dehydration",
+        "Serum amylase to evaluate for pancreatitis",
+        "Blood gas to assess respiratory compensation"
       ],
       ar: [
         "الهيموجلوبين والفيريتين",
-        "أجسام كيتونية في البول",
-        "الأميليز في الدم",
-        "غازات الدم"
+        "الكيتونات في البول للكشف عن الجفاف",
+        "مستوى الأميليز في مصل الدم لتقييم التهاب البنكرياس",
+        "تحليل غازات الدم لتقييم التعويض التنفسي"
       ]
     },
     {
@@ -2035,15 +2035,15 @@ export default {
     {
       en: [
         "Vitamin B12 deficiency in mother and infant",
-        "Excess vitamin C",
-        "Hypernatraemia",
-        "Iodine overload"
+        "Excessive vitamin C intake leading to osmotic diarrhoea",
+        "Hypernatraemia from inadequate fluid intake and dietary restriction",
+        "Iodine overload causing thyroid dysfunction and goitre"
       ],
       ar: [
         "نقص فيتامين ب12 لدى الأم والرضيع",
-        "زيادة فيتامين ج",
-        "فرط صوديوم الدم",
-        "فرط اليود"
+        "الإفراط في تناول فيتامين ج يؤدي إلى الإسهال التناضحي",
+        "فرط صوديوم الدم الناتج عن عدم كفاية تناول السوائل والقيود الغذائية",
+        "تسبب زيادة اليود في الجسم خللاً في وظائف الغدة الدرقية وتضخم الغدة الدرقية"
       ]
     }
   ],
@@ -2079,15 +2079,15 @@ export default {
     {
       en: [
         "8 to 12 times in 24 hours",
-        "Once daily",
-        "Twice daily",
-        "Every 12 hours"
+        "Exactly once per day",
+        "Twice daily only and no more",
+        "Only once every twelve hours"
       ],
       ar: [
         "8 إلى 12 مرة خلال 24 ساعة",
-        "مرة واحدة يومياً",
-        "مرتان يومياً",
-        "كل 12 ساعة"
+        "مرة واحدة بالضبط في اليوم",
+        "مرتين يوميًا فقط ولا أكثر",
+        "مرة واحدة فقط كل اثنتي عشرة ساعة"
       ]
     },
     {
@@ -2107,15 +2107,15 @@ export default {
     {
       en: [
         "Assess feeding and weight and escalate",
-        "Reassure the mother",
-        "Give water",
-        "Wait a week"
+        "Reassure the mother that this is within normal limits for the first week",
+        "Give water by bottle after each feeding",
+        "Wait a week before reassessing hydration status"
       ],
       ar: [
         "تقييم الرضاعة والوزن والتصعيد",
-        "طمأنة الأم",
-        "إعطاء ماء",
-        "الانتظار لمدة أسبوع"
+        "طمأن الأم بأن هذا الأمر يقع ضمن الحدود الطبيعية خلال الأسبوع الأول",
+        "أعطِ الطفل الماء من الزجاجة بعد كل رضعة",
+        "انتظر أسبوعًا قبل إعادة تقييم حالة الترطيب"
       ]
     },
     {
@@ -2135,29 +2135,29 @@ export default {
     {
       en: [
         "Continue feeding or expressing, with analgesia and medical review",
-        "Stop immediately",
-        "Wean at once",
-        "Apply heat only and stop feeding"
+        "Stop immediately and switch to formula feeding completely regardless of infant age",
+        "Wean at once regardless of infant age or latch status completely",
+        "Use warm compresses and cease all feeding sessions completely"
       ],
       ar: [
         "مواصلة الرضاعة أو الشفط، مع مسكنات للألم ومراجعة طبية",
-        "التوقف فوراً",
-        "الفطام فوراً",
-        "تطبيق الحرارة فقط والتوقف عن الرضاعة"
+        "توقف فوراً وانتقل إلى الرضاعة الصناعية بشكل كامل بغض النظر عن عمر الرضيع",
+        "افطمه على الفور تمامًا بغض النظر عن عمر الرضيع أو حالة التمسك بالثدي",
+        "استخدمي الكمادات الدافئة وتوقفي عن الرضاعة تمامًا"
       ]
     },
     {
       en: [
         "Iron-rich pureed meat or fortified cereal",
-        "Salted crackers",
-        "Whole peanuts",
-        "Honey on toast"
+        "Salted crackers offered as a textured bite for a six-month-old infant",
+        "Whole peanuts presented as a choking-risk snack for a toddler",
+        "Honey spread on toast given to an infant under one year old"
       ],
       ar: [
         "لحم مهروس غني بالحديد أو حبوب مدعمة",
-        "بسكويت مالح",
-        "فول سوداني كامل",
-        "عسل على الخبز المحمص"
+        "بسكويت مملح يُقدم كوجبة خفيفة ذات قوام مميز لطفل يبلغ من العمر ستة أشهر",
+        "الفول السوداني الكامل يُعتبر وجبة خفيفة تنطوي على خطر الاختناق بالنسبة للأطفال الصغار",
+        "العسل المدهون على الخبز المحمص المقدم لطفل رضيع يقل عمره عن سنة واحدة"
       ]
     },
     {
@@ -2177,15 +2177,15 @@ export default {
     {
       en: [
         "Explain that waking is normal and exclusive milk is advised until 6 months unless the provider says otherwise",
-        "Start rice cereal in the bottle",
-        "Give honey",
-        "Stop all milk"
+        "Add rice cereal to the bottle at each feeding regardless of age to prevent night wakings in a healthy four month old",
+        "Give honey to soothe the baby during night wakings even though the infant is under one year old in the home setting",
+        "Discontinue all milk feeds immediately upon starting solids and replace them with pureed table foods for a four month old"
       ],
       ar: [
         "توضيح أن الاستيقاظ أمر طبيعي ويُصح بالحصرية في الرضاعة حتى عمر 6 أشهر ما لم يوصِ مقدم الخدمة بغير ذلك",
-        "بدء حبوب الأرز في الرضاعة",
-        "إعطاء العسل",
-        "إيقاف جميع أنواع الحليب"
+        "أضف حبوب الأرز إلى الزجاجة في كل وجبة، بغض النظر عن العمر، لمنع الاستيقاظ الليلي لدى الطفل السليم البالغ من العمر أربعة أشهر",
+        "أعطِ الطفل العسل لتهدئته عند استيقاظه ليلاً، حتى لو كان عمره أقل من سنة واحدة، في المنزل",
+        "توقف عن إعطاء الحليب تمامًا فور البدء في تقديم الأطعمة الصلبة، واستبدلها بأطعمة المائدة المهروسة المخصصة للأطفال في عمر أربعة أشهر"
       ]
     },
     {
@@ -2235,15 +2235,15 @@ export default {
     {
       en: [
         "At least 60 minutes",
-        "10 minutes",
-        "20 minutes",
-        "None"
+        "10 minutes of activity a day",
+        "20 minutes of activity a day",
+        "No regular daily activity"
       ],
       ar: [
         "60 دقيقة على الأقل",
-        "10 دقائق",
-        "20 دقيقة",
-        "لا توجد"
+        "10 دقائق من النشاط يوميًا",
+        "20 دقيقة من النشاط يوميًا",
+        "لا توجد أنشطة يومية منتظمة"
       ]
     },
     {
@@ -2277,15 +2277,15 @@ export default {
     {
       en: [
         "Appetite varies; offer healthy options without pressure",
-        "Force him to finish",
-        "Give sweets as rewards",
-        "Stop snacks entirely"
+        "Force the child to finish all food on his plate at lunch",
+        "Give sweets or sugary treats as rewards for eating vegetables",
+        "Stop all between-meal snacks entirely for the toddler"
       ],
       ar: [
         "الشهية تختلف؛ قدم خيارات صحية دون ضغط",
-        "أغلقه على الإنجاز",
-        "امنح الحلويات كمكافآت",
-        "أوقف الوجبات الخفيفة تماماً"
+        "إجبار الطفل على إنهاء كل الطعام الموجود في طبقه أثناء الغداء",
+        "قدم الحلوى أو الأطعمة التي تحتوي على السكر كمكافأة على تناول الخضروات",
+        "توقف تمامًا عن إعطاء الطفل الصغير أي وجبات خفيفة بين الوجبات الرئيسية"
       ]
     },
     {
@@ -2333,57 +2333,57 @@ export default {
     {
       en: [
         "It should be limited because of sugar and dental risk",
-        "It should replace milk",
-        "It is unlimited",
-        "It prevents obesity"
+        "It should replace milk entirely in the toddler's daily diet",
+        "It is unlimited because it provides essential vitamins and hydration",
+        "It prevents obesity when given in generous amounts between meals"
       ],
       ar: [
         "يجب الحد منه بسبب السكر وخطر تسوس الأسنان",
-        "يجب أن يحل محل الحليب",
-        "هو غير محدود",
-        "يمنع السمنة"
+        "ينبغي أن يحل محل الحليب تمامًا في النظام الغذائي اليومي للطفل الصغير",
+        "إنه غير محدود لأنه يوفر الفيتامينات الأساسية والترطيب",
+        "يمنع السمنة عند تناوله بكميات وفيرة بين الوجبات"
       ]
     },
     {
       en: [
         "Meet the family, set small shared goals, address bullying and refer if complications exist",
-        "Post a diet chart on the child's desk",
-        "Ask the child to weigh daily publicly",
-        "Ignore it"
+        "Post a diet chart on the child's desk in full view of classmates without any privacy or family consent",
+        "Ask the child to weigh themselves daily in front of classmates without therapeutic purpose or educational benefit",
+        "Ignore the teasing and BMI result entirely without assessment of psychosocial factors or health implications"
       ],
       ar: [
         "مقابلة العائلة، وضع أهداف مشتركة صغيرة، معالجة التنمر والتحويل في حال وجود مضاعفات",
-        "نشر مخطط نظام غذائي على مكتب الطفل",
-        "طلب وزن الطفل علناً بشكل يومي",
-        "تجاهل الأمر"
+        "ضع جدول النظام الغذائي على مكتب الطفل في مكان يراه زملاؤه بوضوح، دون أي مراعاة للخصوصية أو الحصول على موافقة الأسرة",
+        "اطلب من الطفل أن يزن نفسه يوميًا أمام زملائه في الفصل دون أي غرض علاجي أو فائدة تعليمية",
+        "تجاهل المضايقات ونتائج مؤشر كتلة الجسم (BMI) تمامًا دون تقييم العوامل النفسية والاجتماعية أو الآثار الصحية"
       ]
     },
     {
       en: [
         "Low energy availability affecting bone health",
-        "Excess calcium",
-        "Too much protein",
-        "Vitamin C overdose"
+        "Excess calcium interfering with iron absorption in adolescent females",
+        "Too much protein causing metabolic acidosis in the post-exercise recovery phase",
+        "Vitamin C overdose resulting in oxalate kidney stones in adolescents"
       ],
       ar: [
         "انخفاض توفر الطاقة مما يؤثر على صحة العظام",
-        "فائض الكالسيوم",
-        "الكثير من البروتين",
-        "جرعة زائدة من فيتامين C"
+        "تأثير فائض الكالسيوم على امتصاص الحديد لدى المراهقات",
+        "الإفراط في تناول البروتين يتسبب في الحماض الأيضي في مرحلة التعافي بعد التمرين",
+        "جرعة زائدة من فيتامين ج تؤدي إلى تكوّن حصوات الكلى الأوكسالاتية لدى المراهقين"
       ]
     },
     {
       en: [
         "Iron deficiency from displacement of iron-rich foods",
-        "Vitamin C overload",
-        "Excess vitamin A",
-        "Hyperkalaemia"
+        "Vitamin C toxicity from daily multivitamin supplements",
+        "Excess retinol storage in the hepatic parenchyma",
+        "Hyperkalaemia from excessive potassium chloride infusion"
       ],
       ar: [
         "نقص الحديد بسبب إزاحة الأطعمة الغنية بالحديد",
-        "فرط فيتامين C",
-        "فائض فيتامين A",
-        "فرط بوتاسيوم الدم"
+        "تسمم فيتامين ج الناتج عن تناول مكملات الفيتامينات المتعددة يوميًا",
+        "تراكم الريتينول الزائد في حمة الكبد",
+        "فرط بوتاسيوم الدم الناتج عن التسريب المفرط لكلوريد البوتاسيوم"
       ]
     }
   ],
@@ -2391,15 +2391,15 @@ export default {
     {
       en: [
         "Reduced thirst sensation",
-        "Increased thirst",
-        "Excess saliva",
-        "Faster digestion"
+        "Increased desire to drink fluids",
+        "Excess production of saliva",
+        "Faster digestion of meals"
       ],
       ar: [
         "انخفاض الإحساس بالعطش",
-        "زيادة العطش",
-        "فرط اللعاب",
-        "هضم أسرع"
+        "زيادة الرغبة في شرب السوائل",
+        "زيادة إفراز اللعاب",
+        "هضم أسرع للوجبات"
       ]
     },
     {
@@ -2447,15 +2447,15 @@ export default {
     {
       en: [
         "Screen nutritional risk and report to the provider and dietitian",
-        "Praise the weight loss",
-        "Reduce fluids",
-        "Wait for 6 months"
+        "Praise the weight loss as intentional to motivate the older adult patient in the rehabilitation ward",
+        "Decrease prescribed intravenous or oral fluid administration volumes immediately",
+        "Delay initiating any interdisciplinary nutritional consultation for exactly six calendar months"
       ],
       ar: [
         "فحص الخطر الغذائي والإبلاغ للطبيب واختصاصي التغذية",
-        "الثناء على فقدان الوزن",
-        "تقليل السوائل",
-        "الانتظار لمدة 6 أشهر"
+        "الإشادة بفقدان الوزن باعتباره أمرًا مقصودًا لتحفيز المريض المسن في جناح إعادة التأهيل",
+        "يجب تقليل كميات السوائل الموصوفة عن طريق الوريد أو الفم على الفور",
+        "تأجيل بدء أي استشارة تغذوية متعددة التخصصات لمدة ستة أشهر تقويمية بالضبط"
       ]
     },
     {
@@ -2475,29 +2475,29 @@ export default {
     {
       en: [
         "Arrange a dental review and refit while adjusting texture",
-        "Reduce meals",
-        "Remove protein",
-        "Wait"
+        "Cut back on the number of meals offered each day",
+        "Remove high-protein items from the menu for the patient with diabetes insipidus on fluid restriction",
+        "Wait for the dentures to be lost before ordering new ones while the patient continues on a pureed diet"
       ],
       ar: [
         "ترتيب تقييم للأسنان وإعادة تركيبها مع تعديل قوام الطعام",
-        "تقليل الوجبات",
-        "إزالة البروتين",
-        "الانتظار"
+        "تقليل عدد الوجبات المقدمة يوميًا",
+        "يجب إزالة الأطعمة الغنية بالبروتين من قائمة طعام المريض المصاب بالسكري الكاذب الخاضع لنظام تقييد السوائل",
+        "انتظر حتى يفقد المريض طقم الأسنان الاصطناعي قبل طلب طقم جديد، مع استمرار المريض في اتباع نظام غذائي قائم على الأطعمة المهروسة"
       ]
     },
     {
       en: [
         "About 1.5 to 2 litres per day",
-        "200 mL per day",
-        "500 mL per day",
-        "5 litres per day"
+        "Exactly 200 millilitres of fluid throughout the entire day",
+        "Only 500 millilitres of fluid intake per day",
+        "Consume precisely 5 litres of fluid daily"
       ],
       ar: [
         "حوالي 1.5 إلى 2 لتر يومياً",
-        "200 مل يومياً",
-        "500 مل يومياً",
-        "5 لترات يومياً"
+        "200 ملليلتر بالضبط من السوائل على مدار اليوم بأكمله",
+        "تناول 500 ملليلتر فقط من السوائل يوميًا",
+        "تناول 5 لترات بالضبط من السوائل يوميًا"
       ]
     },
     {
@@ -2517,43 +2517,43 @@ export default {
     {
       en: [
         "Screen for depression and malnutrition, offer company at meals and refer",
-        "Prescribe a diet only",
-        "Assume it is normal ageing",
-        "Discharge without follow-up"
+        "Order a restrictive clear liquid protocol only on the surgical ward after night surgery",
+        "Assume it is normal ageing and document without further assessment",
+        "Release the patient from care with no scheduled assessment or follow-up plan"
       ],
       ar: [
         "فحص الاكتئاب سوء التغذية، وتقديم رفقة أثناء الوجبات والإحالة",
-        "وصف نظام غذائي فقط",
-        "اعتبار ذلك شيخوخة طبيعية",
-        "الخروج دون متابعة"
+        "لا يُسمح بتطبيق بروتوكول السوائل الشفافة المقيدة إلا في جناح الجراحة بعد إجراء العمليات الجراحية الليلية",
+        "افترض أنه مجرد شيخوخة طبيعية وقم بتوثيق الحالة دون إجراء تقييم إضافي",
+        "إخراج المريض من الرعاية دون تحديد موعد لتقييم حالته أو وضع خطة متابعة"
       ]
     },
     {
       en: [
         "Clarify with the provider and dietitian before increasing protein",
-        "Increase protein anyway",
-        "Stop all fluids",
-        "Ignore the kidney disease"
+        "Double the prescribed protein grams per kilogram without further assessment",
+        "Stop all fluids completely in the intensive care unit",
+        "Ignore the kidney disease completely in the outpatient clinic"
       ],
       ar: [
         "الاستفسار من مقدم الرعاية واختصاصي التغذية قبل زيادة البروتين",
-        "زيادة البروتين على أي حال",
-        "إيقاف جميع السوائل",
-        "تجاهل مرض الكلى"
+        "مضاعفة كمية البروتين الموصوفة بالجرام لكل كيلوغرام دون إجراء تقييم إضافي",
+        "إيقاف جميع السوائل تمامًا في وحدة العناية المركزة",
+        "تجاهل مرض الكلى تمامًا في العيادة الخارجية"
       ]
     },
     {
       en: [
         "Weak grip and slow walking with muscle loss",
-        "Increased appetite",
-        "Warm skin",
-        "Rapid weight gain"
+        "Increased desire to consume food at mealtimes",
+        "Warm and flushed skin to touch",
+        "Rapid increase in body mass over a short period"
       ],
       ar: [
         "ضعف القبضة وبطء المشي مع فقدان العضلات",
-        "زيادة الشهية",
-        "دفء الجلد",
-        "زيادة سريعة في الوزن"
+        "زيادة الرغبة في تناول الطعام في أوقات الوجبات",
+        "بشرة دافئة ومحمرة عند لمسها",
+        "زيادة سريعة في كتلة الجسم خلال فترة قصيرة"
       ]
     }
   ],
@@ -2575,15 +2575,15 @@ export default {
     {
       en: [
         "24 to 48 hours",
-        "7 days",
-        "14 days",
-        "30 days"
+        "Delayed by 7 days",
+        "Delayed by 14 days",
+        "Delayed by 30 days"
       ],
       ar: [
         "من 24 إلى 48 ساعة",
-        "7 أيام",
-        "14 يوماً",
-        "30 يوماً"
+        "تأخر لمدة 7 أيام",
+        "تأخر لمدة 14 يومًا",
+        "تأخر لمدة 30 يومًا"
       ]
     },
     {
@@ -2617,15 +2617,15 @@ export default {
     {
       en: [
         "Phosphate, potassium and magnesium",
-        "Sodium only",
-        "Calcium only",
-        "Glucose only"
+        "Serum sodium elevation alone",
+        "Serum calcium reduction alone",
+        "Blood glucose concentration increase alone"
       ],
       ar: [
         "الفوسفات، البوتاسيوم والمغنيسيوم",
-        "الصوديوم فقط",
-        "الكالسيوم فقط",
-        "الجلوكوز فقط"
+        "ارتفاع مستوى الصوديوم في مصل الدم وحده",
+        "انخفاض مستوى الكالسيوم في مصل الدم وحده",
+        "ارتفاع تركيز الجلوكوز في الدم وحده"
       ]
     },
     {
@@ -2645,15 +2645,15 @@ export default {
     {
       en: [
         "Increases carbon dioxide production from carbohydrate",
-        "Lowers metabolism",
-        "Reduces appetite",
-        "Dilates the airways"
+        "Decrease the basal metabolic rate through decreased thyroid hormone activity",
+        "Suppress the patient's appetite via enhanced satiety signaling",
+        "Dilates the airways to improve oxygenation in the intubated patient"
       ],
       ar: [
         "يزيد من إنتاج ثاني أكسيد الكربون الناتج عن الكربوهيدرات",
-        "يخفض الأيض",
-        "يقلل الشهية",
-        "يوسّع مجرى الهواء"
+        "تقليل معدل الأيض الأساسي من خلال انخفاض نشاط هرمون الغدة الدرقية",
+        "تثبيط شهية المريض من خلال تعزيز إشارات الشعور بالشبع",
+        "يوسع المسالك الهوائية لتحسين الأوكسجين لدى المريض الذي تم إدخال أنبوب التنفس إليه"
       ]
     },
     {
@@ -2687,29 +2687,29 @@ export default {
     {
       en: [
         "Report; consider prokinetics or post-pyloric feeding and check position",
-        "Increase the rate",
-        "Flush with more feed",
-        "Remove head elevation"
+        "Increase the infusion rate of the gastric feeding solution immediately despite the vomiting episode",
+        "Instill a larger volume of feeding solution directly into the stomach through the nasogastric tube",
+        "Remove the semi-recumbent head positioning during gastric feeding to facilitate drainage"
       ],
       ar: [
         "الإبلاغ؛ التفكير في الأدوية المحفزة للحركة أو التغذية بعد البواب وفحص الوضع",
-        "زيادة المعدل",
-        "الغسل بمزيد من التغذية",
-        "إزالة رفع الرأس"
+        "قم بزيادة معدل ضخ محلول التغذية المعوية على الفور، على الرغم من نوبة التقيؤ",
+        "قم بضخ كمية أكبر من محلول التغذية مباشرةً إلى المعدة عبر الأنبوب الأنفي-المعدي",
+        "تجنب وضع الرأس شبه المستلقٍ أثناء التغذية المعوية لتسهيل التصريف"
       ]
     },
     {
       en: [
         "Irregular heartbeat and weakness",
-        "Mild hunger",
-        "Stable weight",
+        "Report the onset of mild muscle cramps during the infusion",
+        "Report a stable body weight measured at the same time each shift",
         "Normal temperature"
       ],
       ar: [
         "عدم انتظام ضربات القلب والضعف",
-        "جوع خفيف",
-        "وزن مستقر",
-        "درجة حرارة طبيعية"
+        "أبلغ عن ظهور تقلصات عضلية خفيفة أثناء التسريب",
+        "الإبلاغ عن وزن ثابت يتم قياسه في نفس الوقت من كل نوبة عمل",
+        "درجة الحرارة العادية"
       ]
     },
     {
@@ -2787,57 +2787,57 @@ export default {
     {
       en: [
         "Discuss with the provider to plan doses, glucose checks and safety",
-        "Tell him not to fast",
-        "Give insulin as usual and say nothing",
-        "Stop insulin"
+        "Inform the patient that fasting is strictly prohibited and must proceed with the scheduled insulin dose",
+        "Give the standard insulin dose and tell the patient to check their own blood sugar levels alone",
+        "Discontinue the insulin infusion entirely and notify the charge nurse"
       ],
       ar: [
         "ناقش مع مقدم الرعاية الصحية لتخطيط الجرعات، واختبارات الجلوكوز، والسلامة",
-        "أخبره ألا يصوم",
-        "أعطِ الإنسولين كالمعتاد ولا تقل شيئاً",
-        "أوقِف الإنسولين"
+        "أبلغ المريض بأن الصيام ممنوع منعاً باتاً، ويجب عليه تناول جرعة الأنسولين المقررة",
+        "أعطِ المريض جرعة الأنسولين المعتادة واطلب منه أن يقوم بنفسه بفحص مستويات السكر في الدم",
+        "أوقف ضخ الأنسولين تمامًا وأبلغ الممرضة المسؤولة"
       ]
     },
     {
       en: [
         "Apologise, replace the meal and update the diet record",
-        "Ask him to eat the vegetables",
-        "Say it is fine",
-        "Ignore it"
+        "Assist him to consume the vegetable side dishes only",
+        "Say it is fine and allow the patient to continue eating the current tray",
+        "Ignore the situation and proceed with routine meal service"
       ],
       ar: [
         "اعتذر، استبدل الوجبة، وحدّث سجل النظام الغذائي",
-        "اطلب منه تناول الخضروات",
-        "قل إنه أمر جيد",
-        "تجاهل الأمر"
+        "ساعده على تناول الأطباق الجانبية النباتية فقط",
+        "قل له إن الأمر على ما يرام واسمح للمريض بمواصلة تناول الطعام الموجود في الصينية الحالية",
+        "تجاهل الموقف واستمر في تقديم الوجبات كالمعتاد"
       ]
     },
     {
       en: [
         "Ask the pharmacist about an alternative formulation",
-        "Insist on the capsule",
-        "Skip the medicine silently",
-        "Open and hide it in food"
+        "Demand the patient swallow the prescribed capsule against their stated beliefs",
+        "Fail to record the medication refusal in any clinical documentation system",
+        "Open the capsule and mix its contents secretly into a patient's meal without informing them"
       ],
       ar: [
         "اسأل الصيدلي عن تركيبة بديلة",
-        "أصر على تناول الكبسولة",
-        "تخطي الدواء بصمت",
-        "افتح الكبسولة وأخفها في الطعام"
+        "اطلب من المريض أن يبتلع الكبسولة الموصوفة له رغم معتقداته المعلنة",
+        "عدم تسجيل رفض تناول الدواء في أي نظام من أنظمة التوثيق السريري",
+        "افتح الكبسولة واخلط محتواها سراً في وجبة المريض دون إخباره بذلك"
       ]
     },
     {
       en: [
         "Review with the dietitian and adapt recipes together",
-        "Refuse the food",
-        "Allow anything",
-        "Discard it silently"
+        "Refuse to accept the home-cooked meal from the family",
+        "Allow the patient to eat any food they have brought without restriction",
+        "Discard the food items quietly without informing the team"
       ],
       ar: [
         "راجعه مع أخصائي التغذية وقم بتكييف الوصفات معاً",
-        "ارفض الطعام",
-        "اسمَح بأي شيء",
-        "تخلص منه بصمت"
+        "رفض قبول الوجبة المنزلية التي أعدتها العائلة",
+        "اسمح للمريض بتناول أي طعام أحضره معه دون أي قيود",
+        "تخلص من المواد الغذائية بهدوء دون إخبار الفريق"
       ]
     },
     {
@@ -2857,43 +2857,43 @@ export default {
     {
       en: [
         "Which foods are important to you, and are there any you avoid?",
-        "Do you have a special diet?",
-        "You are Muslim, right?",
-        "Is food a problem?"
+        "Do you follow a specific eating plan due to health reasons?",
+        "You are Muslim, correct, and follow Halal guidelines during hospital meals?",
+        "Is getting enough food a daily problem for you in this long-term care setting?"
       ],
       ar: [
         "ما هي الأطعمة المهمة بالنسبة لك، وهل توجد أطعمة تتجنبها؟",
-        "هل تتبع نظاماً غذائياً خاصاً؟",
-        "أنت مسلم، أليس كذلك؟",
-        "هل يمثل الطعام مشكلة؟"
+        "هل تتبع نظامًا غذائيًّا معينًا لأسباب صحية؟",
+        "أنت مسلم، صحيح، وتلتزم بقواعد الحلال في وجبات المستشفى؟",
+        "هل يمثل الحصول على ما يكفي من الطعام مشكلة يومية بالنسبة لك في هذا المرفق للرعاية طويلة الأمد؟"
       ]
     },
     {
       en: [
         "Treat the hypoglycaemia and advise that breaking the fast is permitted for health",
-        "Encourage him to continue fasting",
-        "Wait until sunset",
-        "Give nothing"
+        "Urge the patient to continue abstaining from food for spiritual reasons despite acute symptoms",
+        "Delay oral intake until the designated prayer schedule concludes and religious obligations are met",
+        "Give nothing by mouth until the fasting period is complete for liturgical reasons"
       ],
       ar: [
         "عالج نقص السكر في الدم وانصح بأن الإفطار مسموح للحفاظ على الصحة",
-        "شجعه على مواصلة الصيام",
-        "انتظر حتى غروب الشمس",
-        "لا تعطِ شيئاً"
+        "حث المريض على الاستمرار في الامتناع عن الطعام لأسباب روحية على الرغم من الأعراض الحادة",
+        "تأجيل تناول الطعام عن طريق الفم حتى انتهاء أوقات الصلاة المحددة والوفاء بالواجبات الدينية",
+        "لا تُعطَ أي شيء عن طريق الفم حتى انتهاء فترة الصوم لأسباب طقسية"
       ]
     },
     {
       en: [
         "Halal diet, no pork gelatin, family to bring evening meal, dietitian informed",
-        "Standard diet",
-        "Patient picky",
-        "Diet per ward routine"
+        "Standard diet ordered routinely without specific cultural considerations documented",
+        "Patient characterised as a picky eater documented casually in the nursing notes without further assessment",
+        "Diet followed ward routine only with no family input recorded on the shift"
       ],
       ar: [
         "نظام غذائي حلال، بدون جيلاتين الخنزير، العائلة ستحضر وجبة المساء، وتم إبلاغ أخصائي التغذية",
-        "نظام غذائي قياسي",
-        "المريض صعب الإرضاء في طعامه",
-        "النظام الغذائي حسب روتين القسم"
+        "نظام غذائي قياسي يُوصى به بشكل روتيني دون توثيق أي اعتبارات ثقافية محددة",
+        "تم توثيق أن المريض يُعتبر من الأشخاص الانتقائيين في الطعام بشكل عابر في ملاحظات التمريض دون إجراء تقييم إضافي",
+        "التزم فريق التغذية بروتين العمل المعتاد في الجناح فقط، ولم يتم تسجيل أي تدخل من جانب الأسرة خلال تلك النوبة"
       ]
     }
   ],
@@ -2915,43 +2915,43 @@ export default {
     {
       en: [
         "Coughing during meals",
-        "Hunger",
-        "Cold hands",
-        "Itchy skin"
+        "Hunger before meals",
+        "Cold hands at rest",
+        "Itchy skin after meals"
       ],
       ar: [
         "السعال أثناء الوجبات",
-        "الجوع",
-        "برودة اليدين",
-        "حكة الجلد"
+        "الشعور بالجوع قبل الوجبات",
+        "برودة اليدين في حالة الراحة",
+        "حكة في الجلد بعد الوجبات"
       ]
     },
     {
       en: [
         "A swallowing screen is passed",
-        "The next morning",
-        "Visitors arrive",
-        "He asks"
+        "The next morning after initial stabilization",
+        "The time of visiting hours",
+        "He asks for water spontaneously"
       ],
       ar: [
         "اجتياز تقييم البلع",
-        "الصباح التالي",
-        "وصول الزوار",
-        "أن يطلب هو ذلك"
+        "في صباح اليوم التالي بعد تحقيق الاستقرار الأولي",
+        "أوقات الزيارة",
+        "يطلب الماء من تلقاء نفسه"
       ]
     },
     {
       en: [
         "Reduce bacteria that cause aspiration pneumonia",
-        "Increase appetite",
-        "Lower blood pressure",
-        "Warm the food"
+        "Increase the patient's desire to eat three meals each day",
+        "Lower the patient's blood pressure readings",
+        "Warm the food to room temperature before serving cold"
       ],
       ar: [
         "تقليل البكتيريا المسببة لالتهاب الرئوي الاستنشاقي",
-        "زيادة الشهية",
-        "خفض ضغط الدم",
-        "تدفئة الطعام"
+        "زيادة رغبة المريض في تناول ثلاث وجبات يوميًا",
+        "خفض قراءات ضغط الدم لدى المريض",
+        "قم بتسخين الطعام حتى يصل إلى درجة حرارة الغرفة قبل تقديمه باردًا"
       ]
     },
     {
@@ -2971,15 +2971,15 @@ export default {
     {
       en: [
         "Stop oral intake and refer for swallowing assessment",
-        "Give more water",
-        "Give a thicker drink to test",
-        "Continue feeding"
+        "Provide additional water immediately after the first sip",
+        "Offer a nectar-thickened beverage to assess tolerance",
+        "Proceed with the full feeding schedule as ordered without further swallowing assessment"
       ],
       ar: [
         "أوقف تناول الأطعمة عن طريق الفم وأحله لتقييم البلع",
-        "أعطِ المزيد من الماء",
-        "أعطِ مشروباً أكثر سمكاً للاختبار",
-        "استمر في الإطعام"
+        "قدم المزيد من الماء فورًا بعد الرشفة الأولى",
+        "قدم مشروبًا مكثفًا بالرحيق لتقييم درجة التحمل",
+        "استمر في اتباع جدول التغذية الكامل وفقًا للتعليمات دون إجراء تقييم إضافي للبلع"
       ]
     },
     {
@@ -2999,15 +2999,15 @@ export default {
     {
       en: [
         "Use the prescribed IDDSI level consistently for all fluids",
-        "Choose any thickness",
-        "Use thin water for medicines",
-        "Stop the recommendation"
+        "Choose any thickness that looks about right when preparing drinks at the bedside",
+        "Use a thin consistency for all oral medications",
+        "Discontinue the speech therapy recommendation for nutritional intake"
       ],
       ar: [
         "استخدم مستوى IDDSI الموصوف باستمرار لجميع السوائل",
-        "اختر أي سُمك",
-        "استخدم ماءً خفيفاً للأدوية",
-        "أوقِف التوصية"
+        "اختر أي سماكة تبدو مناسبة عند إعداد المشروبات بجانب السرير",
+        "استخدم قوامًا رقيقًا لجميع الأدوية التي تُؤخذ عن طريق الفم",
+        "إلغاء توصية العلاج النطقي المتعلقة بالتغذية"
       ]
     },
     {
@@ -3027,43 +3027,43 @@ export default {
     {
       en: [
         "Call for help and give back blows then abdominal thrusts",
-        "Give water",
-        "Wait",
-        "Do a finger sweep"
+        "Administer a small sip of bottled water while seated upright",
+        "Wait until the patient becomes unconscious before initiating any intervention",
+        "Insert a gloved finger into the oropharynx to remove visible debris"
       ],
       ar: [
         "اطلب المساعدة ونفذ ضربات الظهر ثم الضغطات البطنية",
-        "أعطِ الماء",
-        "انتظر",
-        "قم بإجراء الكسح بالإصبع"
+        "أعطِ الطفل رشفة صغيرة من الماء المعبأ في زجاجة وهو جالس في وضع مستقيم",
+        "انتظر حتى يفقد المريض وعيه قبل الشروع في أي تدخل",
+        "أدخل إصبعًا مرتديًا قفازًا في البلعوم الفموي لإزالة الأوساخ المرئية"
       ]
     },
     {
       en: [
         "Refer to speech therapy, check the mouth after meals and supervise with adapted textures",
-        "Increase portion size",
-        "Rush meals",
-        "Leave food on the tray"
+        "Increase the size of food portions to encourage faster swallowing",
+        "Rush the patient through each meal to reduce oral fatigue and prevent food pocketing in cheeks",
+        "Leave food on the bedside tray between bites unmonitored and allow the patient with dementia to self-feed without supervision"
       ],
       ar: [
         "أحله إلى علاج التخاطب، افحص الفم بعد الوجبات، وأشرف عليه مع أطعمة ذات قوام مكيّف",
-        "زيادة حجم الوجبة",
-        "استعجال الوجبات",
-        "اترك الطعام على الصينية"
+        "زيادة حجم حصص الطعام لتشجيع البلع بشكل أسرع",
+        "حث المريض على تناول كل وجبة بسرعة لتقليل إجهاد الفم ومنع تراكم الطعام في الخدين",
+        "اترك الطعام على صينية السرير بين كل لقمة وأخرى دون مراقبة، واسمح للمريض المصاب بالخرف بتناول الطعام بنفسه دون إشراف"
       ]
     },
     {
       en: [
         "Time, food type, signs, vital signs, action taken, notification and diet level",
-        "Patient choked",
-        "Coughed once",
-        "Fine afterwards"
+        "Patient choked on a turkey and cheese sandwich during midday lunch in the cafeteria and required suctioning at the bedside",
+        "Coughed once after receiving the bedside water swallow test in the ward setting",
+        "Appeared stable and comfortable without any further observation required after the meal concluded"
       ],
       ar: [
         "الوقت، نوع الطعام، العلامات، العلامات الحيوية، الإجراء المتخذ، الإبلاغ، ومستوى النظام الغذائي",
-        "اختنق المريض",
-        "سعل مرة واحدة",
-        "بخير بعد ذلك"
+        "اختنق المريض بشطيرة ديك رومي وجبن أثناء تناول غداء الظهيرة في الكافيتريا، وتطلب الأمر إجراء عملية شفط بجانب سريره",
+        "سعلت مرة واحدة بعد إجراء اختبار ابتلاع الماء بجانب السرير في الجناح",
+        "بدا مستقرًا ومرتاحًا دون الحاجة إلى مزيد من المراقبة بعد انتهاء الوجبة"
       ]
     }
   ],
@@ -3071,15 +3071,15 @@ export default {
     {
       en: [
         "The gut works but oral intake is inadequate",
-        "The bowel is obstructed",
-        "The patient has ileus",
-        "There is gut ischaemia"
+        "The bowel is completely obstructed and empty",
+        "The patient has a paralytic ileus with no gas passed",
+        "There is gut ischaemia with abdominal pain and bleeding"
       ],
       ar: [
         "الجهاز الهضمي يعمل ولكن المدخول الفموي غير كافٍ",
-        "الأمعاء مسدودة",
-        "المريض يعاني من علوص شللي (Ileus)",
-        "وجود نقص إروائي في الأمعاء (Ischaemia)"
+        "الأمعاء مسدودة تمامًا وخالية",
+        "يعاني المريض من انسداد معوي شللي دون خروج غازات",
+        "هناك نقص تروية في الأمعاء مصحوبًا بألم في البطن ونزيف"
       ]
     },
     {
@@ -3113,15 +3113,15 @@ export default {
     {
       en: [
         "To prevent wrong-route connections to IV lines",
-        "To make feeding faster",
-        "To heat the feed",
-        "To reduce costs"
+        "To make continuous nasogastric feeding administration faster in unconscious patients",
+        "To heat the enteral formula to body temperature before syringe feeding",
+        "To reduce overall medication administration costs in ward budgets"
       ],
       ar: [
         "لمنع التوصيلات الخاطئة بالأوردة (IV lines)",
-        "لجعل التغذية أسرع",
-        "لتسخين الغذاء",
-        "لتقليل التكاليف"
+        "لتسريع عملية التغذية الأنفية-المعدية المستمرة لدى المرضى الفاقدين للوعي",
+        "لتسخين تركيبة التغذية المعوية إلى درجة حرارة الجسم قبل إعطائها بواسطة المحقنة",
+        "لتخفيض التكاليف الإجمالية لتوزيع الأدوية في ميزانيات الأقسام"
       ]
     },
     {
@@ -3141,15 +3141,15 @@ export default {
     {
       en: [
         "A diabetes-specific, higher-fibre formula",
-        "A high-sugar formula",
-        "Water only",
-        "Clear juice"
+        "A formula with dextrose for rapid energy and quick absorption",
+        "Water only, with no nutritional supplementation",
+        "Clear juice, filtered and diluted with water"
       ],
       ar: [
         "تركيبة خاصة بمرضى السكري تحتوي على نسبة ألياف أعلى",
-        "تركيبة غنية بالسكر",
-        "ماء فقط",
-        "عصير صافٍ"
+        "تركيبة تحتوي على الدكستروز لتوفير طاقة سريعة وامتصاص سريع",
+        "الماء فقط، دون أي مكملات غذائية",
+        "عصير صافٍ، مُصفى ومخفف بالماء"
       ]
     },
     {
@@ -3211,29 +3211,29 @@ export default {
     {
       en: [
         "Review the reasons, report and involve the dietitian to adjust the plan",
-        "Ignore it",
-        "Double the rate",
-        "Stop feeding"
+        "Ignore the incomplete nutritional intake and continue the current tube feed schedule without interruption",
+        "Double the rate of the continuous enteral feed infusion to attempt to meet the full target energy requirement",
+        "Stop the enteral tube feeding completely until the patient's clinical condition stabilises completely"
       ],
       ar: [
         "مراجعة الأسباب، والإبلاغ، وإشراك اختصاصي التغذية لتعديل الخطة",
-        "تجاهل الأمر",
-        "مضاعفة معدل التدفق",
-        "إيقاف التغذية"
+        "تجاهل النقص في المدخول الغذائي واستمر في اتباع الجدول الزمني الحالي للتغذية الأنبوبية دون انقطاع",
+        "مضاعفة معدل التسريب المستمر للتغذية المعوية في محاولة لتلبية الاحتياجات الطاقية المستهدفة بالكامل",
+        "أوقف التغذية عبر الأنبوب المعوي تمامًا حتى تستقر الحالة السريرية للمريض تمامًا"
       ]
     },
     {
       en: [
         "Stop and trace the line from the patient to the source",
-        "Connect and monitor",
-        "Ask a colleague later",
-        "Use a luer adaptor"
+        "Connect and monitor the gastric residual volume hourly",
+        "Ask a senior colleague about the line setup during the next shift",
+        "Use a luer adaptor to secure the tubing connection"
       ],
       ar: [
         "التوقف وتتبع الخط من المريض إلى المصدر",
-        "التوصيل والمراقبة",
-        "سؤال الزميل لاحقًا",
-        "استخدام محول لور (Luer adaptor)"
+        "قم بتوصيل جهاز قياس الحجم المتبقي في المعدة ومراقبته كل ساعة",
+        "اسأل أحد الزملاء الأكبر سنًا عن ترتيب الخطوط خلال النوبة القادمة",
+        "استخدم محول لوير لتثبيت وصلة الأنبوب"
       ]
     }
   ],
@@ -3241,15 +3241,15 @@ export default {
     {
       en: [
         "Nose to earlobe to xiphisternum",
-        "Mouth to navel",
-        "Ear to ear",
-        "Nose to umbilicus only"
+        "Measure from mouth to navel",
+        "Measure from ear to ear across the head with a tape measure",
+        "Measure from nose to the belly button only"
       ],
       ar: [
         "من الأنف إلى شحمة الأذن إلى النتوء الرهابي",
-        "من الفم إلى السرة",
-        "من الأذن إلى الأذن",
-        "من الأنف إلى السرة فقط"
+        "قيس المسافة من الفم إلى السرة",
+        "قم بقياس الرأس من الأذن إلى الأذن باستخدام شريط قياس",
+        "يُقاس من الأنف إلى السرة فقط"
       ]
     },
     {
@@ -3269,15 +3269,15 @@ export default {
     {
       en: [
         "5.5 or below",
-        "7.0",
-        "8.5",
-        "10"
+        "7.0 or above",
+        "8.5 or above for post-pyloric",
+        "10 or above for small bowel"
       ],
       ar: [
         "5.5 أو أقل",
-        "7.0",
-        "8.5",
-        "10"
+        "7.0 أو أعلى",
+        "8.5 أو أعلى بالنسبة لحالات ما بعد البواب",
+        "10 أو أكثر بالنسبة للأمعاء الدقيقة"
       ]
     },
     {
@@ -3297,29 +3297,29 @@ export default {
     {
       en: [
         "Stop, withdraw the tube and assess the airway",
-        "Continue advancing",
-        "Push faster",
-        "Instil water"
+        "Continuing advancement of the tube while the patient coughs actively",
+        "Pushing the tube faster despite visible patient struggle and desaturation",
+        "Instilling sterile water into the tracheostomy tube during cuff inflation"
       ],
       ar: [
         "التوقف، وسحب الأنبوب، وتقييم مجرى الهواء",
-        "الاستمرار في التقديم للأمام",
-        "الدفع بشكل أسرع",
-        "حقن الماء"
+        "مواصلة دفع الأنبوب إلى الأمام أثناء سعال المريض بقوة",
+        "مواصلة دفع الأنبوب بسرعة أكبر رغم ما كان يظهر من صعوبة لدى المريض وانخفاض نسبة الأكسجين في الدم",
+        "حقن الماء المعقم في أنبوب القصبة الهوائية أثناء نفخ الكفة"
       ]
     },
     {
       en: [
         "Follow the policy, for example reposition and retest or request an X-ray",
-        "Start feeding anyway",
-        "Flush with air to check",
-        "Remove the pH paper"
+        "Start the enteral feeding protocol despite the lack of aspirate in the clinical setting",
+        "Flush the tube with a small volume of air to check for patency before reporting",
+        "Remove the pH indicator paper and document the result in the patient's chart"
       ],
       ar: [
         "اتباع السياسة، على سبيل المثال إعادة التمركز وإعادة الاختبار أو طلب أشعة سينية",
-        "بدء التغذية على أي حال",
-        "الغسل بالهواء للتحقق",
-        "إزالة ورقة قياس الحموضة"
+        "ابدأ بروتوكول التغذية المعوية على الرغم من عدم وجود سائل تم سحبه في السياق السريري",
+        "قم بشطف الأنبوب بكمية صغيرة من الهواء للتأكد من سلامة الممر قبل تقديم التقرير",
+        "أزل ورقة مؤشر درجة الحموضة (pH) وسجل النتيجة في ملف المريض"
       ]
     },
     {
@@ -3339,71 +3339,71 @@ export default {
     {
       en: [
         "Stop feeding and recheck placement",
-        "Use the tube anyway",
-        "Push it in",
-        "Continue medicine"
+        "Do not feed and recheck tube position",
+        "Push the tube further into the gastric fundus",
+        "Irrigate tube before continuing feeds"
       ],
       ar: [
         "إيقاف التغذية وإعادة التحقق من الموضع",
-        "استخدام الأنبوب على أي حال",
-        "دفعه إلى الداخل",
-        "متابعة الدواء"
+        "لا تقم بإطعام المريض، ثم أعد التحقق من موضع الأنبوب",
+        "ادفع الأنبوب إلى عمق أكبر داخل قاع المعدة",
+        "قم بشطف الأنبوب قبل مواصلة التغذية"
       ]
     },
     {
       en: [
         "Warm water flush with gentle push-pull",
-        "Guidewire insertion",
-        "High-pressure flush",
-        "Cola only"
+        "Insert a guidewire through the tubing to restore flow",
+        "Use a high-pressure syringe to force fluid through the line",
+        "Flush the tube exclusively with cola beverage"
       ],
       ar: [
         "غسل بالماء الدافئ مع دفع وسحب برفق",
-        "إدخال سلك موجه (Guidewire)",
-        "غسل عالي الضغط",
-        "كوكا كولا فقط"
+        "أدخل سلكًا توجيهيًّا عبر الأنبوب لاستعادة التدفق",
+        "استخدم حقنة عالية الضغط لدفع السائل عبر الأنبوب",
+        "اشطف الأنبوب بمشروب الكولا حصريًّا"
       ]
     },
     {
       en: [
         "Hold the feed, assess respiration and re-confirm or reinsert the tube",
-        "Feed as planned",
-        "Push the tube back",
-        "Give the feed faster"
+        "Proceed with the scheduled feed despite the partial tube dislodgement and without checking tube position",
+        "Attempt to force the tube deeper into the nostril against resistance",
+        "Administer the feed at a faster rate through the partially displaced tube"
       ],
       ar: [
         "إيقاف التغذية، وتقييم التنفس، وإعادة تأكيد الموضع أو إعادة إدخال الأنبوب",
-        "التغذية حسب التخطيط",
-        "دفع الأنبوب للداخل",
-        "إعطاء التغذية بشكل أسرع"
+        "استمر في التغذية المقررة على الرغم من انزياح الأنبوب جزئيًا ودون التحقق من موضعه",
+        "محاولة دفع الأنبوب إلى عمق أكبر داخل فتحة الأنف رغم وجود مقاومة",
+        "قم بتوصيل العلف بمعدل أسرع عبر الأنبوب المُزيَّح جزئيًّا"
       ]
     },
     {
       en: [
         "Oxygen saturation falling with coughing and no confirmed gastric aspirate",
-        "Mild nasal discomfort",
-        "Dry lips",
-        "Minor mucus"
+        "Mild nasal discomfort persists after tube placement in the nostril",
+        "Dry lips occur without bleeding after the tube is in place and the patient is conscious",
+        "Minor mucus production is present in the nasal passages after placement"
       ],
       ar: [
         "انخفاض تشبع الأكسجين مع السعال وعدم وجود سائل معدي مؤكد",
-        "انزعاج خفيف في الأنف",
-        "جفاف الشفاه",
-        "مخاط خفيف"
+        "يستمر الشعور بانزعاج خفيف في الأنف بعد إدخال الأنبوب في فتحة الأنف",
+        "تحدث جفاف الشفاه دون نزيف بعد تثبيت الأنبوب وبقاء المريض واعياً",
+        "يحدث إفراز طفيف للمخاط في الممرات الأنفية بعد الزرع"
       ]
     },
     {
       en: [
         "Tube type and size, external length, nostril, pH result and who checked",
-        "Only the time",
-        "Patient mood",
-        "The name of the manufacturer only"
+        "Only the exact clock time at which the tube was advanced into the stomach documented after post-operative recovery",
+        "Patient mood observed and recorded on the general medical ward intake assessment form",
+        "The manufacturer name of the feeding pump recorded only as brand Euclid"
       ],
       ar: [
         "نوع الأنبوب وحجمه، والطول الخارجي، والمنخر، ونتيجة الحموضة، والشخص الذي قام بالفحص",
-        "الوقت فقط",
-        "مزاج المريض",
-        "اسم الشركة المصنعة فقط"
+        "لم يتم توثيق سوى الوقت الدقيق الذي تم فيه إدخال الأنبوب إلى المعدة بعد فترة النقاهة التالية للجراحة",
+        "تمت ملاحظة حالة المريض المزاجية وتسجيلها في استمارة التقييم عند الدخول إلى جناح الطب العام",
+        "تم تسجيل اسم الشركة المصنعة لمضخة التغذية تحت العلامة التجارية «إيوكليد» فقط"
       ]
     }
   ],
@@ -3425,15 +3425,15 @@ export default {
     {
       en: [
         "Spreading redness with pus",
-        "Dry skin",
-        "Clean dressing",
-        "Slight tan"
+        "Skin that is dry and intact",
+        "A clean and dry dressing",
+        "A slight tan line around the insertion point"
       ],
       ar: [
         "احمرار متسع مع صديد",
-        "جلد جاف",
-        "ضماد نظيف",
-        "لون سمراوي خفيف"
+        "بشرة جافة وسليمة",
+        "ضمادة نظيفة وجافة",
+        "خط تسمير خفيف حول نقطة الإدخال"
       ]
     },
     {
@@ -3467,57 +3467,57 @@ export default {
     {
       en: [
         "Cover the site and urgently seek help to reinsert it",
-        "Wait until morning",
-        "Tape the site shut",
-        "Push in any tube"
+        "Postpone reinsertion of the tube until the next rostered shift begins",
+        "Secure the dislodged tube site with medical adhesive tape",
+        "Insert a nasogastric tube blindly without confirming gastric placement"
       ],
       ar: [
         "تغطية الموقع والطلب العاجل للمساعدة لإعادة إدخاله",
-        "الانتظار حتى الصباح",
-        "إغلاق الموقع بشريط لاصق",
-        "دفع أي أنبوب للداخل"
+        "تأجيل إعادة إدخال الأنبوب حتى بدء النوبة التالية المقررة",
+        "ثبّت موضع الأنبوب المنفصل بشريط لاصق طبي",
+        "إدخال أنبوب أنفي-معوي بشكل عشوائي دون التأكد من وصوله إلى المعدة"
       ]
     },
     {
       en: [
         "Emergency medical or surgical review; do not reinsert",
-        "Reinsert it at once",
-        "Feed by mouth",
-        "Observe for a day"
+        "Immediately reinsert the tube without seeking further assistance",
+        "Proceed to attempt oral feeding right away",
+        "Maintain observation without any intervention for twenty-four hours"
       ],
       ar: [
         "تقييم طبى أو جراحي طارئ؛ لا تقم بإعادة الإدخال",
-        "إعادة إدخاله فوراً",
-        "الإطعام عن طريق الفم",
-        "الملاحظة لمدة يوم واحد"
+        "أعد إدخال الأنبوب على الفور دون طلب أي مساعدة إضافية",
+        "ابدأ في محاولة التغذية عن طريق الفم على الفور",
+        "مواصلة المراقبة دون أي تدخل لمدة أربع وعشرين ساعة"
       ]
     },
     {
       en: [
         "Avoid tight dressings that compress the skin",
-        "Pack tightly with gauze",
-        "Apply tape tightly",
-        "Leave wet dressings on"
+        "Pack tightly with gauze to promote absorption",
+        "Apply tape tightly to secure the site",
+        "Leave wet dressings on to maintain moisture"
       ],
       ar: [
         "تجنب الضمادات الضيقة التي تضغط على الجلد",
-        "الحشو بإحكام بالشاش",
-        "وضع الشريط اللاصق بإحكام",
-        "إبقاء الضمادات المبتلة"
+        "قم بضغط الجرح بإحكام باستخدام الشاش لتعزيز الامتصاص",
+        "ضع الشريط بإحكام لتثبيت المنطقة",
+        "اترك الضمادات الرطبة في مكانها للحفاظ على الرطوبة"
       ]
     },
     {
       en: [
         "Check with the pharmacist; give each drug separately with flushes",
-        "It is fine",
-        "Mix with formula",
-        "Never flush"
+        "It is fine to crush all tablets and put them together in the tube",
+        "Mix all medications with thickened formula in the tube for the patient with dysphagia on liquid diet",
+        "Never flush the tube after administration of the mixture for the patient with residual gastric contents"
       ],
       ar: [
         "التحقق من الصيدلي؛ إعطاء كل دواء بشكل منفصل مع عمليات الغسل",
-        "الأمر لا بأس به",
-        "الخلط مع التركيبة الغذائية",
-        "عدم الغسل أبداً"
+        "لا بأس من سحق جميع الأقراص ووضعها معًا في الأنبوب",
+        "امزج جميع الأدوية مع الحليب المكثف الموجود في الأنبوب المخصص للمريض الذي يعاني من عسر البلع ويتبع نظامًا غذائيًّا سائلاً",
+        "لا تقم أبدًا بشطف الأنبوب بعد إعطاء الخليط للمريض الذي لا يزال لديه محتويات معدية متبقية"
       ]
     },
     {
@@ -3537,43 +3537,43 @@ export default {
     {
       en: [
         "Clean, protect the skin, check tube position and report",
-        "Increase feed volume",
-        "Tighten the bumper",
-        "Cover with plastic"
+        "Flush the tube with additional saline before each feeding session",
+        "Tighten the bumper securing the tube to prevent external migration",
+        "Seal the area with a waterproof plastic occlusive covering"
       ],
       ar: [
         "التنظيف، حماية الجلد، التحقق من وضع الأنبوب والإبلاغ",
-        "زيادة حجم الوجبة الغذائية",
-        "شد الصدادة",
-        "التغطية بالبلاستيك"
+        "اشطف الأنبوب بمحلول ملحي إضافي قبل كل جلسة تغذية",
+        "أحكم ربط المصد الذي يثبت الأنبوب لمنع انتقاله إلى الخارج",
+        "قم بإغلاق المنطقة بغطاء بلاستيكي مانع للتسرب ومقاوم للماء"
       ]
     },
     {
       en: [
         "Explain the aspiration risk and offer support and a practical routine",
-        "Blame the carer",
-        "Say it makes no difference",
-        "Stop home feeding"
+        "Blame the carer for failing to follow aspiration safety protocols during the home visit",
+        "Say it makes no difference to the patient's respiratory status during the overnight shift",
+        "Stop home feeding entirely and switch to nasogastric tube insertion in the acute ward setting"
       ],
       ar: [
         "شرح خطر الشفط وتقديم الدعم وروتين عملي",
-        "لوم مقدم الرعاية",
-        "القول بأنه لا يحدث أي فرق",
-        "إيقاف التغذية المنزلية"
+        "إلقاء اللوم على مقدم الرعاية لعدم اتباعه بروتوكولات السلامة المتعلقة بالشفط أثناء الزيارة المنزلية",
+        "لنفترض أن ذلك لا يؤثر على الحالة التنفسية للمريض خلال نوبة العمل الليلية",
+        "التوقف تمامًا عن التغذية المنزلية والانتقال إلى إدخال أنبوب أنفي معدي في جناح الحالات الحادة"
       ]
     },
     {
       en: [
         "Fever with rigid abdomen and tenderness",
         "Mild crust at the edge",
-        "Clean dry skin",
-        "Slight pink margin"
+        "Observation of clean and dry skin surrounding the stoma area",
+        "Marginal tissue exhibiting a pale salmon hue without edema"
       ],
       ar: [
         "حمى مع بطن صلب ومضض",
         "قشرة خفيفة عند الحافة",
-        "جلد جاف ونظيف",
-        "هامش وردي خفيف"
+        "ملاحظة أن الجلد المحيط بمنطقة الفغرة نظيف وجاف",
+        "نسيج هامشي يظهر بلون سلمون باهت دون وذمة"
       ]
     }
   ],
@@ -3609,15 +3609,15 @@ export default {
     {
       en: [
         "Sorbitol-containing liquid medicines",
-        "Adequate fluids",
-        "Fibre",
-        "Upright position"
+        "Adequate fluids administered via the enteral route at room temperature",
+        "Fibre supplementation added to the formula mixture slowly",
+        "Upright positioning maintained for thirty minutes post-feeding"
       ],
       ar: [
         "الأدوية السائلة التي تحتوي على السوربيتول",
-        "السوائل الكافية",
-        "الألياف",
-        "الوضع المستقيم"
+        "تناول كمية كافية من السوائل عن طريق الجهاز الهضمي في درجة حرارة الغرفة",
+        "تمت إضافة مكملات الألياف إلى خليط التركيبة ببطء",
+        "الحفاظ على وضعية الوقوف لمدة ثلاثين دقيقة بعد الرضاعة"
       ]
     },
     {
@@ -3637,57 +3637,57 @@ export default {
     {
       en: [
         "Report, review causes and send a stool sample if indicated, with infection control",
-        "Stop all fluids",
-        "Double the feed",
-        "Give antidiarrhoeals without advice"
+        "Stop all enteral fluids immediately without exception",
+        "Double the rate of continuous tube feeding infusion continuously to replace the fluid losses from the diarrhoea",
+        "Give antidiarrhoeal medication without any consultation with the prescribing provider"
       ],
       ar: [
         "الإبلاغ، مراجعة الأسباب وإرسال عينة براز إذا لزم الأمر، مع تطبيق مكافحة العدوى",
-        "إيقاف جميع السوائل",
-        "مضاعفة كمية الوجبة",
-        "إعطاء مضادات الإسهال دون استشارة"
+        "أوقفوا جميع السوائل المعوية فورًا دون استثناء",
+        "قم بمضاعفة معدل التسريب المستمر للتغذية الأنبوبية بشكل متواصل لتعويض السوائل المفقودة جراء الإسهال",
+        "إعطاء أدوية مضادة للإسهال دون استشارة الطبيب الذي وصفها"
       ]
     },
     {
       en: [
         "Stop the feed and sit the patient upright, suction if needed",
-        "Increase oxygen only",
-        "Continue and observe",
-        "Give a flush"
+        "Elevate the patient's oxygen delivery rate without adjusting the feeding position or stopping the infusion",
+        "Proceed with the continuous enteral feeding and observe the patient for signs of respiratory distress",
+        "Give a flush of sterile saline to maintain tube patency"
       ],
       ar: [
         "إيقاف التغذية وإجلاس المريض في وضع مستقيم، والشفط إذا لزم الأمر",
-        "زيادة الأكسجين فقط",
-        "الاستمرار والملاحظة",
-        "إعطاء غسول"
+        "زيادة معدل إمداد المريض بالأكسجين دون تعديل وضعية التغذية أو إيقاف التسريب",
+        "استمر في التغذية المعوية المستمرة وراقب المريض بحثًا عن أي علامات تدل على ضائقة تنفسية",
+        "قم بضخ كمية من المحلول الملحي المعقم للحفاظ على انفتاح الأنبوب"
       ]
     },
     {
       en: [
         "Vomiting with abdominal distension",
-        "Normal stool",
-        "Stable weight",
+        "Normal stool consistency and frequency during tube feeding",
+        "Stable weight maintained without changes over the monitoring period",
         "Comfortable abdomen"
       ],
       ar: [
         "القيء مع انتفاخ البطن",
-        "براز طبيعي",
-        "وزن مستقر",
-        "بطن مريح"
+        "قوام البراز الطبيعي وتواتره أثناء التغذية بالأنبوب",
+        "تم الحفاظ على وزن ثابت دون أي تغييرات خلال فترة المراقبة",
+        "راحة في البطن"
       ]
     },
     {
       en: [
         "Glucose monitoring and provider-directed treatment",
-        "Stopping all fluids",
-        "Raising the rate",
-        "Ignoring"
+        "Cease all parenteral and enteral fluid administration",
+        "Increasing the rate of glucose infusion solution",
+        "Ignoring persistent hyperglycaemia as clinically insignificant"
       ],
       ar: [
         "مراقبة الجلوكوز والعلاج الموجه من قبل الممارس الصحي",
-        "إيقاف جميع السوائل",
-        "رفع السرعة",
-        "التجاهل"
+        "وقف إعطاء جميع السوائل عن طريق الحقن أو عن طريق الأمعاء",
+        "زيادة معدل ضخ محلول الجلوكوز",
+        "تجاهل ارتفاع السكر المستمر في الدم باعتباره غير ذي أهمية سريرية"
       ]
     },
     {
@@ -3707,15 +3707,15 @@ export default {
     {
       en: [
         "Use warm water first and follow policy; never force a guidewire",
-        "Use the wire immediately",
-        "Remove the patient from feeding forever",
-        "Pump air"
+        "Use the guidewire immediately without verifying tube placement or checking for kinks",
+        "Discontinue all enteral feeding permanently for this patient",
+        "Pump air rapidly through the tube to clear the blockage and restore flow"
       ],
       ar: [
         "استخدام الماء الدافئ أولاً واتباع السياسة؛ لا تجبر سلك التوجيه أبداً",
-        "استخدام السلك فوراً",
-        "إبعاد المريض عن التغذية نهائياً",
-        "ضخ الهواء"
+        "استخدم السلك التوجيهي على الفور دون التحقق من وضع الأنبوب أو التأكد من عدم وجود انثناءات فيه",
+        "إيقاف جميع أشكال التغذية المعوية بشكل دائم لهذا المريض",
+        "قم بضخ الهواء بسرعة عبر الأنبوب لإزالة الانسداد واستعادة التدفق"
       ]
     },
     {
@@ -3735,15 +3735,15 @@ export default {
     {
       en: [
         "Volume delivered, tolerance, stool, weight and flushes",
-        "Fed",
-        "OK",
-        "No problems"
+        "The tube was positioned at the correct depth",
+        "Tolerance of intermittent feeds was assessed",
+        "No problems were noted during the shift with the current protocol in place"
       ],
       ar: [
         "الحجم المقدم، القدرة على التحمل، البراز، الوزن والغسول",
-        "تمت التغذية",
-        "حسن",
-        "لا توجد مشكلات"
+        "تم وضع الأنبوب على العمق الصحيح",
+        "تم تقييم تحمل التغذية المتقطعة",
+        "لم تُلاحظ أي مشكلات خلال فترة العمل مع تطبيق البروتوكول الحالي"
       ]
     }
   ],
@@ -3779,15 +3779,15 @@ export default {
     {
       en: [
         "Solutions are hypertonic and irritate peripheral veins",
-        "It is faster",
-        "It is cheaper",
-        "It is painless"
+        "It is faster to administer through a peripheral line in an emergency setting",
+        "It is cheaper than using a midline catheter for short-term nutritional support",
+        "It is painless when inserted using a local anesthetic cream in the clinic environment"
       ],
       ar: [
         "المحاليل عالية التوتر وتهيّج الأوردة المحيطية",
-        "أسرع",
-        "أرخص",
-        "غير مؤلم"
+        "يُعد إعطاء الدواء عبر قسطرة طرفية أسرع في حالات الطوارئ",
+        "وهي أرخص من استخدام قسطرة خط الوسط لتوفير الدعم الغذائي على المدى القصير",
+        "لا يسبب الإجراء أي ألم عند إدخاله باستخدام كريم التخدير الموضعي في العيادة"
       ]
     },
     {
@@ -3807,15 +3807,15 @@ export default {
     {
       en: [
         "Supplies essential fatty acids and energy",
-        "Replaces electrolytes",
-        "Lowers glucose directly",
-        "Provides vitamin C"
+        "Replaces sodium and potassium requirements",
+        "Lowers blood glucose levels directly",
+        "Provides ascorbic acid for wound healing"
       ],
       ar: [
         "يزود بالأحماض الدهنية الأساسية والطاقة",
-        "يستبدل الكهارل (الإلكتروليتات)",
-        "يخفض الجلوكوز مباشرة",
-        "يوفر فيتامين C"
+        "يغطي الاحتياجات من الصوديوم والبوتاسيوم",
+        "يخفض مستويات السكر في الدم بشكل مباشر",
+        "يوفر حمض الأسكوربيك لتضميد الجروح"
       ]
     },
     {
@@ -3849,15 +3849,15 @@ export default {
     {
       en: [
         "Glucose, electrolytes and fluid balance",
-        "Peak flow only",
-        "Hearing tests",
-        "Skin tone only"
+        "Monitoring peak flow rates exclusively during each shift assessment",
+        "Undergoing audiometric hearing testing as part of metabolic panel review",
+        "Assessing skin tone alone throughout the duration of therapy"
       ],
       ar: [
         "الجلوكوز، والكهارل، وتوازن السوائل",
-        "معدل التدفق الذروي فقط",
-        "اختبارات السمع",
-        "لون الجلد فقط"
+        "مراقبة معدلات التدفق القصوى حصريًّا خلال تقييم كل نوبة عمل",
+        "إجراء فحص السمع القياسي كجزء من فحص مجموعة المؤشرات الأيضية",
+        "تقييم لون البشرة وحده طوال فترة العلاج"
       ]
     },
     {
@@ -3877,43 +3877,43 @@ export default {
     {
       en: [
         "Catheter-related bloodstream infection",
-        "Hyperglycaemia only",
-        "Refeeding only",
-        "Dehydration only"
+        "Hyperglycaemia as the sole physiological abnormality present",
+        "Refeeding syndrome as the only anticipated complication",
+        "Dehydration as the exclusive underlying cause"
       ],
       ar: [
         "عدوى مجرى الدم المرتبطة بالقسطرة",
-        "فرط سكر الدم فقط",
-        "متلازمة إعادة التغذية فقط",
-        "الجفاف فقط"
+        "ارتفاع سكر الدم باعتباره الشذوذ الفسيولوجي الوحيد الموجود",
+        "متلازمة إعادة التغذية باعتبارها المضاعفة الوحيدة المتوقعة",
+        "الجفاف باعتباره السبب الأساسي الوحيد"
       ]
     },
     {
       en: [
         "PN is used only if enteral feeding is not possible or insufficient",
-        "PN is always better",
-        "PN is for mild nausea",
-        "PN should replace oral diet for all"
+        "Total parenteral nutrition provides better outcomes than enteral routes in all clinical scenarios",
+        "Parenteral nutrition is indicated for patients experiencing mild gastrointestinal upset as the primary intervention",
+        "Every individual receiving nutritional support must have their oral intake completely discontinued without exception"
       ],
       ar: [
         "تُستخدم التغذية الوريدية فقط إذا كانت التغذية المعوية مستحيلة أو غير كافية",
-        "التغذية الوريدية أفضل دائماً",
-        "التغذية الوريدية مخصصة الغثيان الخفيف",
-        "يجب أن تحل التغذية الوريدية محل النظام الغذائي الفموي للجميع"
+        "توفر التغذية الوريدية الكاملة نتائج أفضل من الطرق المعوية في جميع الحالات السريرية",
+        "يُوصى بالتغذية بالحقن للمرضى الذين يعانون من اضطرابات معوية خفيفة، باعتبارها التدخل الأولي",
+        "يجب إيقاف المدخول الغذائي عن طريق الفم تمامًا لكل فرد يتلقى الدعم الغذائي، دون استثناء"
       ]
     },
     {
       en: [
         "Correct electrolytes and give thiamine, then start slowly",
-        "Start at full rate",
-        "Give only dextrose",
-        "Skip bloods"
+        "Start parenteral nutrition at the maximum prescribed rate",
+        "Provide only dextrose solutions without additives",
+        "Skip all baseline laboratory monitoring before starting the feeding regimen"
       ],
       ar: [
         "تصحيح الكهارل وإعطاء الثيامين، ثم البدء ببطء",
-        "البدء بالمعدل الكامل",
-        "إعطاء سكر الدكستروز فقط",
-        "تخطي التحاليل الدموية"
+        "ابدأ التغذية بالحقن بالجرعة القصوى الموصوفة",
+        "يُرجى توفير محاليل الدكستروز فقط دون أي إضافات",
+        "تجاهل جميع الفحوصات المخبرية الأساسية قبل بدء نظام التغذية"
       ]
     }
   ],
@@ -3935,15 +3935,15 @@ export default {
     {
       en: [
         "Chlorhexidine in alcohol",
-        "Plain water",
-        "Saline",
-        "Tap water"
+        "Sterile water for irrigation only",
+        "Saline solution for wound cleansing exclusively",
+        "Cold tap water from the faucet"
       ],
       ar: [
         "كلورهيكسيدين في كحول",
-        "ماء عادٍ",
-        "محلول ملحي",
-        "ماء الصنبور"
+        "ماء معقم مخصص للري فقط",
+        "محلول ملحي مخصص حصريًّا لتنظيف الجروح",
+        "ماء الصنبور البارد"
       ]
     },
     {
@@ -4005,85 +4005,85 @@ export default {
     {
       en: [
         "Clamp the line, position the patient left side head down and call for help",
-        "Remove the line",
-        "Give oral fluids",
-        "Continue the infusion"
+        "Remove the peripheral intravenous catheter at the insertion site immediately",
+        "Provide a prescribed oral rehydration solution to restore electrolyte balance",
+        "Continue the blood transfusion as prescribed despite the suspected air embolism"
       ],
       ar: [
         "قم بغلق الخط، وضع المريض على الجانب الأيسر مع خفض الرأس واطلب المساعدة",
-        "قم بإزالة الخط",
-        "أعطِ سوائل عن طريق الفم",
-        "استمر في التسريب"
+        "قم بإزالة القسطرة الوريدية الطرفية من موقع الإدخال على الفور",
+        "تقديم محلول إماهة فموي محدد لاستعادة توازن الإلكتروليتات",
+        "استمر في عملية نقل الدم وفقًا للتعليمات الطبية على الرغم من الاشتباه في حدوث انسداد هوائي"
       ]
     },
     {
       en: [
         "Rapid weight gain with oedema and crackles",
-        "Weight loss",
-        "Dry mucosa",
-        "Low blood pressure"
+        "Weight reduction observed in the general ward setting",
+        "Persistent dryness of the lips and oral mucosa",
+        "Low blood pressure measured supine and standing in the general ward patient"
       ],
       ar: [
         "زيادة سريعة في الوزن مع وذمة وخرخرة في الصدر",
-        "فقدان الوزن",
-        "جفاف الأغشية المخاطية",
-        "انخفاض ضغط الدم"
+        "انخفاض الوزن الذي لوحظ في أقسام المستشفيات العامة",
+        "الجفاف المستمر للشفاه والغشاء المخاطي للفم",
+        "انخفاض ضغط الدم عند قياسه في وضعية الاستلقاء والوقوف لدى مريض في الجناح العام"
       ]
     },
     {
       en: [
         "About every 7 days or when soiled",
-        "Every hour",
-        "Never",
-        "Once a month"
+        "Every single hour without exception",
+        "Never changed unless clinically indicated by signs of infection",
+        "Once a month as part of a routine schedule"
       ],
       ar: [
         "حوالي كل 7 أيام أو عندما تتسخ",
-        "كل ساعة",
-        "أبداً",
-        "مرة شهرياً"
+        "كل ساعة دون استثناء",
+        "لا يتم تغييره أبدًا ما لم تقتضِ الحالة السريرية ذلك بسبب ظهور علامات العدوى",
+        "مرة واحدة في الشهر كجزء من جدول روتيني"
       ]
     },
     {
       en: [
         "Do not use the PN lumen; use another lumen or venepuncture",
-        "Do it quickly",
-        "Flush with air",
-        "Use a different syringe"
+        "Do it quickly without stopping the infusion despite the risk of air embolism and without checking the line",
+        "Flush with air to clear the catheter before sampling",
+        "Use a different syringe to draw the sample without disconnecting the line"
       ],
       ar: [
         "لا تستخدم منفذ التغذية الوريدية؛ استخدم منفذاً آخر أو قم بسحب دم وريدي",
-        "افعل ذلك بسرعة",
-        "قم بغسله بالهواء",
-        "استخدم حقنة مختلفة"
+        "قم بذلك بسرعة دون إيقاف التسريب، على الرغم من خطر حدوث انسداد هوائي ودون فحص الأنبوب",
+        "قم بشطف القسطرة بالهواء لتنظيفها قبل أخذ العينة",
+        "استخدم حقنة أخرى لسحب العينة دون فصل الأنبوب"
       ]
     },
     {
       en: [
         "Parenteral nutrition-associated liver disease or gallstones",
-        "Dehydration",
-        "Hypoglycaemia",
-        "Peptic ulcer"
+        "Dehydration resulting from insufficient fluid intake during the parenteral nutrition regimen",
+        "Hypoglycaemia occurring due to inadequate glucose delivery in the parenteral nutrition formulation",
+        "Peptic ulcer disease developing as a stress-related mucosal lesion from critical illness"
       ],
       ar: [
         "مرض الكبد المرتبط بالتغذية الوريدية أو حصوات المرارة",
-        "الجفاف",
-        "نقص سكر الدم",
-        "قرحة هضمية"
+        "الجفاف الناتج عن عدم كفاية تناول السوائل أثناء اتباع نظام التغذية بالحقن",
+        "نقص سكر الدم الناتج عن عدم كفاية إمداد الجلوكوز في تركيبة التغذية بالحقن",
+        "مرض القرحة الهضمية الذي يتطور كآفة في الغشاء المخاطي مرتبطة بالتوتر الناجم عن مرض خطير"
       ]
     },
     {
       en: [
         "Strict aseptic technique and when to call for fever or line problems",
-        "Wash hands after finishing only",
-        "Use any tap water",
-        "Skip pump alarms"
+        "Perform hand hygiene only after completing the dressing change",
+        "Use any tap water for dilution of the parenteral nutrition",
+        "Program the infusion pump and ignore audible alarm signals in the ward environment at home during the night"
       ],
       ar: [
         "تقنية تعقيم صارمة ومتى يجب طلب المساعدة عند الحمى أو مشاكل الخط",
-        "غسل اليدين بعد الانتهاء فقط",
-        "استخدام أي ماء من الصنبور",
-        "تخطي إنذارات المضخة"
+        "لا تقم بتنظيف اليدين إلا بعد الانتهاء من تغيير الضمادات",
+        "استخدم أي ماء صنبور لتخفيف التغذية بالحقن",
+        "برمجة مضخة التسريب وتجاهل إشارات الإنذار الصوتية في بيئة الجناح بالمنزل أثناء الليل"
       ]
     }
   ],
@@ -4091,15 +4091,15 @@ export default {
     {
       en: [
         "About 60%",
-        "10%",
-        "90%",
-        "30%"
+        "One tenth of total mass",
+        "Nine tenths of total mass",
+        "One third of total mass"
       ],
       ar: [
         "حوالي 60%",
-        "10%",
-        "90%",
-        "30%"
+        "عُشر الكتلة الإجمالية",
+        "تسعة أعشار الكتلة الإجمالية",
+        "ثلث الكتلة الإجمالية"
       ]
     },
     {
@@ -4161,15 +4161,15 @@ export default {
     {
       en: [
         "Same time, scale and clothing",
-        "Different scales",
-        "After meals",
-        "With shoes"
+        "Use a handheld bathroom scale",
+        "Weigh the patient after consuming a full breakfast meal",
+        "Wear heavy walking shoes during the weighing process"
       ],
       ar: [
         "نفس الوقت والميزان والملابس",
-        "موازين مختلفة",
-        "بعد الوجبات",
-        "مع الأحذية"
+        "استخدم ميزان حمام محمول",
+        "قم بوزن المريض بعد تناول وجبة إفطار كاملة",
+        "ارتدِ حذاءً ثقيلًا للمشي أثناء عملية الوزن"
       ]
     },
     {
@@ -4217,43 +4217,43 @@ export default {
     {
       en: [
         "Report to the provider, assess respiratory status and check fluid restriction orders",
-        "Encourage more fluids",
-        "Stop weighing",
-        "Reduce oxygen"
+        "Encourage additional oral fluids to maintain hydration status",
+        "Discontinue regular weight monitoring to reduce patient anxiety",
+        "Reduce supplemental oxygen therapy as ordered despite the positive fluid balance and weight gain in a patient with heart failure"
       ],
       ar: [
         "الإبلاغ للطبيب، وتقييم الحالة التنفسية، ومراجعة تعليمات تقييد السوائل",
-        "تشجيع تناول المزيد من السوائل",
-        "التوقف عن الوزن",
-        "تقليل الأكسجين"
+        "تشجيع تناول المزيد من السوائل عن طريق الفم للحفاظ على حالة الترطيب",
+        "التوقف عن مراقبة الوزن بانتظام لتخفيف قلق المريض",
+        "يجب تقليل العلاج بالأكسجين الإضافي وفقًا للتعليمات الطبية، على الرغم من التوازن الإيجابي في السوائل وزيادة الوزن لدى مريض يعاني من قصور القلب"
       ]
     },
     {
       en: [
         "They increase and are not measured, so balance may underestimate loss",
-        "They stop",
-        "They are included exactly",
-        "They reduce urine"
+        "Insensible losses stop completely during periods of bed rest in a febrile patient",
+        "Fluid intake included exactly in the balance chart every hour on the hour",
+        "Urine output reduced significantly overnight only in the recovery phase"
       ],
       ar: [
         "إنها تزداد ولا يتم قياسها، لذا قد تقلل الموازنة من تقدير الفاقد",
-        "إنها تتوقف",
-        "إنها مُتضمنة بدقة",
-        "إنها تقلل البول"
+        "تتوقف الخسائر غير المحسوسة تمامًا خلال فترات الراحة في الفراش لدى المريض المصاب بالحمى",
+        "تم إدراج كمية السوائل المتناولة بدقة في جدول التوازن كل ساعة عند بداية الساعة",
+        "انخفض معدل إخراج البول بشكل ملحوظ خلال الليل فقط في مرحلة التعافي"
       ]
     },
     {
       en: [
         "Nurse-directed measurement with a chart at the bedside and family help",
-        "Patient estimates",
-        "Skip charting",
-        "Guess at shift end"
+        "Patient verbal estimates of intake without nurse oversight at the medication station",
+        "Skip charting of intake and output during the evening shift transition",
+        "Guess at shift end without verification against the primary intake record"
       ],
       ar: [
         "القياس الموجه من قِبل الممرضة مع جدول بجانب السرير ومساعدة الأسرة",
-        "تقديرات المريض",
-        "تخطي التوثيق",
-        "التخمين نهاية المناوبة"
+        "التقديرات الشفوية للمرضى بشأن الجرعة المتناولة دون إشراف الممرضة في محطة توزيع الأدوية",
+        "تخطي تسجيل المدخلات والمخرجات أثناء فترة الانتقال بين نوبات العمل المسائية",
+        "التخمين عند انتهاء الوردية دون التحقق من سجل الاستلام الأساسي"
       ]
     }
   ],
@@ -4289,15 +4289,15 @@ export default {
     {
       en: [
         "Oral rehydration solution",
-        "Insulin",
-        "Antibiotics",
-        "Vitamin K"
+        "Administer a subcutaneous insulin injection",
+        "Prescribe a short-course antibiotic regimen",
+        "Give a vitamin K injection intramuscularly"
       ],
       ar: [
         "محلول الإماهة الفموية",
-        "الأنسولين",
-        "المضادات الحيوية",
-        "فيتامين ك"
+        "إعطاء حقنة إنسولين تحت الجلد",
+        "وصف نظام علاجي قصير الأمد بالمضادات الحيوية",
+        "أعطِ حقنة فيتامين ك عن طريق الحقن العضلي"
       ]
     },
     {
@@ -4317,15 +4317,15 @@ export default {
     {
       en: [
         "Report urgently and anticipate IV fluid replacement",
-        "Encourage tea",
-        "Give antidiarrhoeals",
-        "Record only"
+        "Encourage warm tea sips every four hours as a comfort measure",
+        "Give oral antidiarrhoeal medication as prescribed",
+        "Record urine output on the input and output chart only"
       ],
       ar: [
         "الإبلاغ بشكل عاجل وتوقع إعطاء سوائل تعويضية وريدية",
-        "تشجيع تناول الشاي",
-        "إعطاء مضادات الإسهال",
-        "التسجيل فقط"
+        "شجّع المريض على تناول رشفات من الشاي الدافئ كل أربع ساعات كإجراء لتخفيف الألم",
+        "أعطِ الدواء الفموي المضاد للإسهال وفقًا للوصفة الطبية",
+        "سجل كمية البول في جدول المدخول والمخرجات فقط"
       ]
     },
     {
@@ -4345,57 +4345,57 @@ export default {
     {
       en: [
         "Slow the infusion and report immediately",
-        "Increase the rate",
-        "Lay flat",
-        "Give more fluid"
+        "Rapidly increase the intravenous fluid infusion rate to achieve target volume",
+        "Position the patient flat in supine position to improve comfort",
+        "Administer additional intravenous fluid boluses as ordered"
       ],
       ar: [
         "إبطاء التسريب والإبلاغ فوراً",
-        "زيادة السرعة",
-        "الاستلقاء بشكل مسطح",
-        "إعطاء المزيد من السوائل"
+        "زيادة معدل ضخ السوائل عن طريق الوريد بسرعة للوصول إلى الحجم المستهدف",
+        "ضع المريض في وضع الاستلقاء على الظهر لتحسين راحته",
+        "قم بإعطاء جرعات إضافية من السوائل عن طريق الوريد وفقًا للتعليمات الطبية"
       ]
     },
     {
       en: [
         "Give oral rehydration solution and seek help if there is no urine for 8 hours",
-        "Stop all fluids",
-        "Give juice only",
-        "Wait without monitoring"
+        "Withhold all oral fluids and intravenous maintenance fluids until the diarrhoea resolves completely",
+        "Administer only concentrated fruit juice as the sole source of rehydration therapy",
+        "Observation without measurement of urinary output for an unspecified duration"
       ],
       ar: [
         "إعطاء محلول الإماهة الفموية وطلب المساعدة في حال عدم التبول لمدة 8 ساعات",
-        "إيقاف جميع السوائل",
-        "إعطاء العصير فقط",
-        "الانتظار دون مراقبة"
+        "يجب وقف جميع السوائل الفموية وسوائل الصيانة الوريدية حتى يزول الإسهال تمامًا",
+        "يجب إعطاء عصير الفاكهة المركز فقط باعتباره المصدر الوحيد لعلاج إعادة الترطيب",
+        "المراقبة دون قياس كمية البول لفترة غير محددة"
       ]
     },
     {
       en: [
         "A fall of 20 mmHg systolic on standing",
-        "Rise of 10 mmHg",
-        "No change",
-        "Fall of 5 mmHg"
+        "An increase of 10 mmHg systolic when changing from sitting to standing",
+        "No change in systolic blood pressure when shifting position",
+        "A drop of 5 mmHg systolic when changing from sitting to standing"
       ],
       ar: [
         "انخفاض بمقدار 20 ملم زئبق في الضغط الانقباضي عند الوقوف",
-        "ارتفاع بمقدار 10 ملم زئبق",
-        "لا توجد تغيرات",
-        "انخفاض بمقدار 5 ملم زئبق"
+        "ارتفاع في الضغط الانقباضي بمقدار 10 ملم زئبق عند الانتقال من وضعية الجلوس إلى الوقوف",
+        "لا يحدث أي تغير في ضغط الدم الانقباضي عند تغيير الوضعية",
+        "انخفاض في الضغط الانقباضي بمقدار 5 ملم زئبق عند الانتقال من وضعية الجلوس إلى الوقوف"
       ]
     },
     {
       en: [
         "Gradual rehydration as ordered with frequent sodium checks",
-        "Rapid free water bolus",
-        "Restrict fluids",
-        "Antipsychotics first"
+        "Bolus rapid free water infusion immediately with sodium monitoring in the emergency department",
+        "Restrict all fluid intake completely in the emergency department",
+        "Administer antipsychotic medication before addressing volume status"
       ],
       ar: [
         "الإماهة التدريجية حسب الوصفة الطبية مع فحص مستويات الصوديوم بشكل متكرر",
-        "جرعة وريدية سريعة من الماء الخالي",
-        "تقييد السوائل",
-        "مضادات الذهان أولاً"
+        "إعطاء جرعة سريعة من الماء الحر فورًا مع مراقبة مستويات الصوديوم في قسم الطوارئ",
+        "يجب تقييد تناول السوائل تمامًا في قسم الطوارئ",
+        "يجب إعطاء الأدوية المضادة للذهان قبل معالجة حالة حجم السوائل"
       ]
     },
     {
@@ -4431,15 +4431,15 @@ export default {
     {
       en: [
         "Crackles and rapid weight gain",
-        "Dry mouth",
-        "Sunken eyes",
-        "Weight loss"
+        "Dry mouth with decreased skin turgor and poor skin elasticity",
+        "Sunken eyes indicating advanced dehydration",
+        "Weight loss from fluid catabolism"
       ],
       ar: [
         "خراطيش هوائية (خرخرة) وزيادة سريعة في الوزن",
-        "جفاف الفم",
-        "عيون غائرة",
-        "فقدان الوزن"
+        "جفاف الفم مصحوبًا بانخفاض توتر الجلد وضعف مرونته",
+        "عيون غائرة تدل على جفاف متقدم",
+        "فقدان الوزن الناتج عن تقويض السوائل"
       ]
     },
     {
@@ -4473,29 +4473,29 @@ export default {
     {
       en: [
         "Fluid gain appears as weight gain",
-        "Muscle swells",
-        "Bone grows",
-        "Skin thickens"
+        "Muscle mass increases across the upper extremities",
+        "Bone mineral density rises throughout the skeleton",
+        "Epidermal layer thickness expands progressively"
       ],
       ar: [
         "يظهر اكتساب السوائل على شكل زيادة في الوزن",
-        "تورم العضلات",
-        "نمو العظام",
-        "تخن الجلد"
+        "تزداد الكتلة العضلية في الأطراف العلوية",
+        "ترتفع كثافة المعادن في العظام في جميع أنحاء الهيكل العظمي",
+        "يزداد سمك طبقة البشرة تدريجيًّا"
       ]
     },
     {
       en: [
         "Stop the infusion, sit upright and call for help",
-        "Increase the rate",
-        "Offer water",
-        "Reassure only"
+        "Increase the rate of intravenous fluid administration to enhance volume status",
+        "Provide a small oral mouth rinse of water",
+        "Provide verbal reassurance without further assessment"
       ],
       ar: [
         "إيقاف التسريب، الجلوس بوضع مستقيم، وطلب المساعدة",
-        "زيادة معدل التسريب",
-        "تقديم الماء",
-        "طمأنة المريض فقط"
+        "زيادة معدل إعطاء السوائل عن طريق الوريد لتحسين حالة حجم الدم",
+        "قم بشطف الفم بكمية صغيرة من الماء",
+        "تقديم الطمأنينة الشفوية دون إجراء تقييم إضافي"
       ]
     },
     {
@@ -4515,15 +4515,15 @@ export default {
     {
       en: [
         "Elevate legs and protect fragile skin",
-        "Rub vigorously",
-        "Apply tight bandage",
-        "Leave wet"
+        "Rub vigorously with rough towel on the dermatology ward",
+        "Apply circumferential compression bandage tightly from ankle to knee",
+        "Leave legs immersed in cool tap water continuously"
       ],
       ar: [
         "رفع الساقين وحماية الجلد الرقيق",
-        "الفرك بقوة",
-        "وضع ضماد ضيق",
-        "تركها رطبة"
+        "افرك بقوة باستخدام منشفة خشنة في قسم الأمراض الجلدية",
+        "ضع ضمادة ضاغطة محيطية بإحكام من الكاحل إلى الركبة",
+        "اترك الساقين مغمورتين في ماء الصنبور البارد بشكل مستمر"
       ]
     },
     {
@@ -4543,43 +4543,43 @@ export default {
     {
       en: [
         "Using a pump and checking IV rates and orders",
-        "Running fluids by gravity quickly",
-        "Giving fluids without records",
-        "Ignoring weights"
+        "Running fluids by gravity quickly without pumps",
+        "Giving fluids without records of input and output",
+        "Ignoring weights and intake/output balance"
       ],
       ar: [
         "استخدام المضخة والتحقق من معدلات وأوامر السوائل الوريدية",
-        "تشغيل السوائل بالجاذبية بسرعة",
-        "إعطاء السوائل دون سجلات",
-        "تجاهل الأوزان"
+        "تدفق السوائل بسرعة بالاعتماد على الجاذبية دون استخدام مضخات",
+        "إعطاء السوائل دون تسجيل كميات الدخول والخروج",
+        "تجاهل الأوزان وتوازن المد والخرج"
       ]
     },
     {
       en: [
         "Escalate for urgent dialysis or ultrafiltration",
-        "Increase oral fluids",
-        "Give saline",
-        "Wait"
+        "Increase oral fluids as tolerated by the patient over the next hour",
+        "Administer an intravenous saline bolus over fifteen minutes",
+        "Wait for the next scheduled dialysis session in the nephrology ward"
       ],
       ar: [
         "التصعيد للحصول على غسيل كلوي طارئ أو ترشيح فائق",
-        "زيادة السوائل الفموية",
-        "إعطاء محلول ملحي",
-        "الانتظار"
+        "زيادة كمية السوائل التي يتناولها المريض عن طريق الفم بقدر ما يتحملها خلال الساعة القادمة",
+        "إعطاء جرعة مركزة من محلول الملح الفسيولي عن طريق الوريد على مدار خمسة عشر دقيقة",
+        "انتظر موعد جلسة غسيل الكلى التالية المقررة في قسم أمراض الكلى"
       ]
     },
     {
       en: [
         "I will weigh myself every morning and call if I gain over 1 kg overnight",
-        "I do not need to weigh",
-        "I will drink as much as I like",
-        "I will add salt"
+        "Omitting morning weight monitoring during the treatment period",
+        "Drinking as much fluid as desired without restriction during the treatment period",
+        "Adding extra salt to every meal throughout the treatment period for heart failure management at home as well"
       ],
       ar: [
         "سأقوم بوزن نفسي كل صباح وأتصل إذا زاد وزني أكثر من 1 كغم بين عشية وضحاها",
-        "لست بحاجة للوزن",
-        "سأشرب قدر ما أشاء",
-        "سأضيف الملح"
+        "عدم قياس الوزن صباحًا خلال فترة العلاج",
+        "شرب أي كمية من السوائل ترغب فيها دون أي قيود خلال فترة العلاج",
+        "إضافة الملح الإضافي إلى كل وجبة طوال فترة العلاج، وذلك في إطار إدارة قصور القلب في المنزل أيضًا"
       ]
     },
     {
@@ -4629,15 +4629,15 @@ export default {
     {
       en: [
         "Thiazide diuretics",
-        "Vitamin D",
-        "Antacids",
-        "Statins"
+        "Vitamin D supplements",
+        "Antacid preparations",
+        "Statins for cholesterol"
       ],
       ar: [
         "مدرات البول الثيازيدية",
-        "فيتامين د",
-        "مضادات الحموضة",
-        "ستاتين"
+        "مكملات فيتامين د",
+        "مستحضرات مضادة للحموضة",
+        "أدوية الستاتينات لعلاج الكوليسترول"
       ]
     },
     {
@@ -4685,15 +4685,15 @@ export default {
     {
       en: [
         "Exercise-associated hyponatraemia",
-        "Dehydration",
-        "Hyperkalaemia",
-        "Hypoglycaemia"
+        "Dehydration secondary to inadequate fluid intake",
+        "Hyperkalaemia from renal impairment",
+        "Hypoglycaemia due to insulin overdose"
       ],
       ar: [
         "نقص الصوديوم المرتبط بالرياضة",
-        "الجفاف",
-        "فرط بوتاسيوم الدم",
-        "نقص سكر الدم"
+        "الجفاف الناجم عن عدم تناول كمية كافية من السوائل",
+        "فرط بوتاسيوم الدم الناجم عن القصور الكلوي",
+        "نقص سكر الدم الناجم عن جرعة زائدة من الأنسولين"
       ]
     },
     {
@@ -4713,57 +4713,57 @@ export default {
     {
       en: [
         "Frequently, such as every 2 to 4 hours",
-        "Once weekly",
-        "Once a month",
-        "Never"
+        "Check sodium levels once weekly",
+        "Check sodium levels once a month",
+        "Never check serum sodium laboratory values under any circumstances"
       ],
       ar: [
         "بشكل متكرر، مثل كل 2 إلى 4 ساعات",
-        "مرة واحدة أسبوعياً",
-        "مرة واحدة شهرياً",
-        "أبداً"
+        "افحص مستويات الصوديوم مرة واحدة أسبوعيًا",
+        "افحص مستويات الصوديوم مرة واحدة شهريًّا",
+        "لا تقم أبدًا بفحص قيم الصوديوم في مصل الدم في المختبر تحت أي ظرف من الظروف"
       ]
     },
     {
       en: [
         "Report urgently because the correction was too rapid",
-        "Document good progress",
-        "Increase saline",
-        "Stop monitoring"
+        "Record the sodium correction as excellent progress in the shift notes",
+        "Increase the intravenous saline infusion rate to maintain correction",
+        "Discontinue vital sign monitoring once sodium stabilizes"
       ],
       ar: [
         "الإبلاغ بشكل عاجل لأن التصحيح كان سريعاً جداً",
-        "توثيق التقدم الجيد",
-        "زيادة المحلول الملحي",
-        "إيقاف المراقبة"
+        "سجّل تصحيح مستوى الصوديوم باعتباره تقدمًا ممتازًا في ملاحظات النوبة",
+        "زيادة معدل ضخ محلول الملح الوريدي للحفاظ على تصحيح الحالة",
+        "يجب إيقاف مراقبة العلامات الحيوية بمجرد استقرار مستوى الصوديوم"
       ]
     },
     {
       en: [
         "Fluid restriction with medical review of diuretics",
-        "IV saline bolus",
-        "Unlimited water",
-        "Salt tablets only"
+        "IV saline bolus for volume expansion in a euvolemic patient",
+        "Unlimited water intake without restriction or monitoring",
+        "Salt tablets only to replace electrolytes"
       ],
       ar: [
         "تقييد السوائل مع مراجعة طبية لمدرات البول",
-        "جرعة محملة من المحلول الملحي الوريدي",
-        "ماء غير محدود",
-        "أقراص الملح فقط"
+        "حقنة مركزة من محلول الملح الفيزيولوجي الوريدي لتوسيع الحجم لدى مريض ذي حجم دم طبيعي",
+        "شرب الماء دون حدود ودون أي قيود أو مراقبة",
+        "أقراص الملح تُستخدم فقط لتعويض الشوارد"
       ]
     },
     {
       en: [
         "I will drink as much water as possible to flush my kidneys",
-        "I will follow my fluid limit",
-        "I will weigh daily",
-        "I will report confusion"
+        "Follow the exact fluid restriction ordered by the physician",
+        "Monitor body weight on a weekly basis without fasting requirements",
+        "I will report onset of visual disturbances"
       ],
       ar: [
         "سأشرب أكبر قدر ممكن من الماء لتنظيف كليتاي",
-        "سألتزم بحد السوائل الخاص بي",
-        "سأزن نفسي يومياً",
-        "سأبلغ عن أي ارتباك"
+        "التزم بدقة بالكمية المحددة من السوائل التي وصفها الطبيب",
+        "مراقبة وزن الجسم أسبوعيًا دون الحاجة إلى الصيام",
+        "سأبلغ عن ظهور اضطرابات بصرية"
       ]
     }
   ],
@@ -4799,15 +4799,15 @@ export default {
     {
       en: [
         "Sedated older adult unable to drink",
-        "Healthy young adult",
-        "Child drinking freely",
-        "Athlete after rest"
+        "Healthy young adult with full mobility and unrestricted oral intake",
+        "Child drinking freely from a cup",
+        "Athlete after a period of rest"
       ],
       ar: [
         "مريض مسن مهدئ غير قادر على الشرب",
-        "بالغ شاب سليم",
-        "طفل يشرب بحرية",
-        "رياضي بعد الراحة"
+        "شاب سليم يتمتع بقدرة كاملة على الحركة ولا يواجه أي قيود في تناول الطعام عن طريق الفم",
+        "طفل يشرب بحرية من كوب",
+        "الرياضي بعد فترة من الراحة"
       ]
     },
     {
@@ -4827,14 +4827,14 @@ export default {
     {
       en: [
         "5% dextrose or 0.45% saline",
-        "3% saline",
-        "Blood",
+        "3% hypertonic saline bolus in the emergency department",
+        "Packed red blood cells for volume replacement",
         "Potassium chloride"
       ],
       ar: [
         "محلول دكستروز 5% أو محلول ملحي 0.45%",
-        "محلول ملحي 3%",
-        "دم",
+        "جرعة مفردة من محلول ملحي مفرط التوتر بنسبة 3% في قسم الطوارئ",
+        "خلايا الدم الحمراء المعبأة لاستبدال الحجم",
         "كلوريد البوتاسيوم"
       ]
     },
@@ -4855,71 +4855,71 @@ export default {
     {
       en: [
         "Report and review free water flushes with the provider",
-        "Increase the feed concentration",
-        "Stop fluids",
-        "Give salt"
+        "Increase the tube feeding formula to a higher osmolar concentration",
+        "Discontinue all intravenous and tube feeding fluids immediately",
+        "Give salt tablets with water via the nasogastric tube"
       ],
       ar: [
         "إبلاغ الطبيب ومراجعة تدفقات الماء الحر معه",
-        "زيادة تركيز التغذية",
-        "إيقاف السوائل",
-        "إعطاء ملح"
+        "زيادة تركيز الأسمولية في تركيبة التغذية الأنبوبية",
+        "أوقفوا على الفور جميع سوائل التغذية الوريدية والتغذية عبر الأنبوب",
+        "أعطِ أقراص الملح مع الماء عبر الأنبوب الأنفي المعدي"
       ]
     },
     {
       en: [
         "Concentrated urine and dry mucosa",
-        "Pitting oedema",
-        "Bounding pulse",
-        "Weight gain"
+        "Pitting oedema of the bilateral lower extremities",
+        "Bounding pulse volume noted during a routine vital sign assessment",
+        "Weight gain observed during hospitalization"
       ],
       ar: [
         "بول مركز وغشاء مخاطي جاف",
-        "وذمة تنقرية",
-        "نبض قوي وممتلئ",
-        "زيادة الوزن"
+        "وذمة حُفرية في الأطراف السفلية على الجانبين",
+        "لوحظ وجود حجم نبض متذبذب أثناء الفحص الروتيني للعلامات الحيوية",
+        "زيادة الوزن التي لوحظت أثناء الإقامة في المستشفى"
       ]
     },
     {
       en: [
         "Offer fluids regularly and record intake and output",
-        "Restrict all fluids",
-        "Give salty snacks",
-        "Reduce monitoring"
+        "Restrict all intravenous and oral fluids strictly in the acute ward setting",
+        "Give salty crackers and pretzels as a between-meal snack option",
+        "Reduce monitoring of vital signs and urinary output to once per shift"
       ],
       ar: [
         "تقديم السوائل بانتظام وتسجيل الوارد والصادر",
-        "تقييد جميع السوائل",
-        "إعطاء وجبات خفيفة مالحة",
-        "تقليل المراقبة"
+        "يجب تقييد جميع السوائل التي تُعطى عن طريق الوريد أو عن طريق الفم تقييدًا صارمًا في جناح الحالات الحادة",
+        "قدم البسكويت المالح والبريتزل كخيار للوجبات الخفيفة بين الوجبات الرئيسية",
+        "تقليل مراقبة العلامات الحيوية وكمية البول إلى مرة واحدة في كل نوبة عمل"
       ]
     },
     {
       en: [
         "10 mmol/L or less",
-        "40 mmol/L",
-        "25 mmol/L",
-        "No limit"
+        "At least 40 mmol/L reduction",
+        "A drop of 25 mmol/L",
+        "No established upper limit applies"
       ],
       ar: [
         "10 mmol/L أو أقل",
-        "40 mmol/L",
-        "25 mmol/L",
-        "بدون حد"
+        "انخفاض بمقدار 40 مليمول/لتر على الأقل",
+        "انخفاض بمقدار 25 مليمول/لتر",
+        "لا يوجد حد أقصى محدد"
       ]
     },
     {
       en: [
         "Headache, confusion and falling sodium",
-        "Thirst and polyuria",
-        "Rising sodium",
-        "Dry mouth"
+        "Excessive thirst and increased urine output while on desmopressin therapy",
+        "Serum sodium concentration that continues to rise above normal limits",
+        "Dry mouth sensation and reduced skin turgor observed in the patient"
       ],
       ar: [
         "صداع، ارتباك وانخفاض الصوديوم",
-        "عطش وكثرة التبول",
-        "ارتفاع الصوديوم",
-        "جفاف الفم"
+        "العطش المفرط وزيادة كمية البول أثناء العلاج بالديسموبريسين",
+        "تركيز الصوديوم في مصل الدم الذي يستمر في الارتفاع فوق الحدود الطبيعية",
+        "لوحظ لدى المريض شعور بجفاف الفم وانخفاض توتر الجلد"
       ]
     },
     {
@@ -5011,15 +5011,15 @@ export default {
     {
       en: [
         "Urine output and renal function",
-        "Hair colour",
-        "Shoe size",
-        "Skin tone"
+        "The colour of the patient's hair on admission",
+        "The size of the patient's footwear when admitted",
+        "The natural skin tone of the patient's forearm"
       ],
       ar: [
         "إخراج البول وظائف الكلى",
-        "لون الشعر",
-        "مقاس الحذاء",
-        "لون الجلد"
+        "لون شعر المريض عند دخوله المستشفى",
+        "مقاس حذاء المريض عند دخوله المستشفى",
+        "اللون الطبيعي لبشرة ساعد المريض"
       ]
     },
     {
@@ -5081,29 +5081,29 @@ export default {
     {
       en: [
         "Report urgently, cardiac monitoring and IV replacement per order",
-        "Oral banana only",
-        "Wait for repeat test",
-        "Restrict fluids"
+        "Oral potassium supplements alone for the entire nursing shift",
+        "Wait for the results of a repeat serum potassium test before initiating any interventions",
+        "Restrict all intravenous fluid administration to maintain strictly low volume status"
       ],
       ar: [
         "إبلاغ عاجل، مراقبة قلبية وإعطاء وريدي حسب الوصفة",
-        "موز عن طريق الفم فقط",
-        "انتظار إعادة الاختبار",
-        "تقييد السوائل"
+        "مكملات البوتاسيوم الفموية وحدها طوال فترة نوبة التمريض بأكملها",
+        "انتظر نتائج إعادة فحص البوتاسيوم في مصل الدم قبل البدء في أي تدخلات",
+        "يجب قصر إعطاء السوائل عن طريق الوريد على ما يضمن الحفاظ على حالة انخفاض حجم السوائل بشكل صارم"
       ]
     },
     {
       en: [
         "Slow or stop the infusion and assess the site",
-        "Increase the rate",
-        "Ignore it",
-        "Flush rapidly"
+        "Increase the infusion rate to complete the therapy more quickly",
+        "Ignore the site symptoms and continue the potassium administration",
+        "Administer a rapid intravenous push of the solution"
       ],
       ar: [
         "إبطاء أو إيقاف التسريب وتقييم الموقع",
-        "زيادة السرعة",
-        "تجاهل ذلك",
-        "غسل بسرعة"
+        "زيادة معدل التسريب لإتمام العلاج بشكل أسرع",
+        "تجاهل أعراض الموقع واستمر في إعطاء البوتاسيوم",
+        "إعطاء جرعة سريعة من المحلول عن طريق الحقن الوريدي"
       ]
     }
   ],
@@ -5209,15 +5209,15 @@ export default {
     {
       en: [
         "Limit bananas, potatoes and tomatoes and avoid salt substitutes",
-        "Eat more bananas",
-        "Use potassium salt",
-        "Drink coconut water"
+        "Increase the daily intake of banana, potato, and tomato servings for the hyperkalaemia patient",
+        "Substitute regular table salt with a potassium-based salt alternative for seasoning",
+        "Consume fresh coconut water as a hydrating beverage throughout the day"
       ],
       ar: [
         "التقليل من الموز، البطاطس، والطماطم وتجنب بدائل الملح",
-        "تناول المزيد من الموز",
-        "استخدام ملح البوتاسيوم",
-        "شرب ماء جوز الهند"
+        "زيادة الكمية اليومية من الموز والبطاطس والطماطم التي يتناولها مريض فرط بوتاسيوم الدم",
+        "استبدل ملح المائدة العادي ببديل ملح يعتمد على البوتاسيوم في التتبيل",
+        "تناول ماء جوز الهند الطازج كمشروب مرطب على مدار اليوم"
       ]
     },
     {
@@ -5237,29 +5237,29 @@ export default {
     {
       en: [
         "Emergency call, cardiac monitoring and prepare IV calcium",
-        "Repeat test in the morning",
-        "Offer oral fluids",
-        "Give a banana"
+        "Repeat the serum potassium measurement at the start of the next shift",
+        "Provide warm oral hydration drinks for the patient to consume",
+        "Offer a peeled banana and monitor for hyperkalemia"
       ],
       ar: [
         "اتصال طارئ، مراقبة القلب، وتحضير الكالسيوم الوريدي",
-        "إعادة الفحص في الصباح",
-        "تقديم السوائل الفموية",
-        "إعطاء موزة"
+        "أعد قياس مستوى البوتاسيوم في مصل الدم في بداية النوبة التالية",
+        "تقديم مشروبات دافئة لترطيب الجسم عن طريق الفم للمريض لتناولها",
+        "قدم موزة مقشرة وراقب حالة فرط بوتاسيوم الدم"
       ]
     },
     {
       en: [
         "Report promptly for medicine review and ECG",
-        "Increase doses",
-        "Add potassium",
-        "Ignore"
+        "Increase the amounts of both ACE inhibitor and spironolactone",
+        "Administer oral potassium supplements to lower the level",
+        "Ignore the elevated potassium and mild kidney impairment as insignificant"
       ],
       ar: [
         "الإبلاغ الفوري لمراجعة الأدوية وتخطيط القلب",
-        "زيادة الجرعات",
-        "إضافة البوتاسيوم",
-        "التجاهل"
+        "زيادة جرعات كل من مثبطات الإنزيم المحول للأنجيوتنسين والسبيرونولاكتون",
+        "تناول مكملات البوتاسيوم عن طريق الفم لخفض المستوى",
+        "تجاهل ارتفاع مستوى البوتاسيوم والضعف الكلوي الخفيف باعتبارهما غير ذي أهمية"
       ]
     },
     {
@@ -5337,29 +5337,29 @@ export default {
     {
       en: [
         "Carpal spasm when a blood pressure cuff is inflated above systolic",
-        "Facial twitch on tapping",
-        "Knee jerk",
-        "Pupil dilation"
+        "Facial twitch when the facial nerve is tapped lightly in a seated patient",
+        "Knee jerk reflex assessed with the patient lying supine and relaxed",
+        "Pupil dilation checked with a penlight in a dimmed room"
       ],
       ar: [
         "تشنج الرسغ عند نفخ كفة ضغط الدم أعلى من الضغط الانقباضي",
-        "رعشة الوجه عند النقر",
-        "منعكس الركبة",
-        "اتساع حدقة العين"
+        "ارتعاش في الوجه عند النقر برفق على العصب الوجهي لدى مريض جالس",
+        "يتم تقييم رد الفعل الانعكاسي للركبة بينما يكون المريض مستلقياً على ظهره وفي حالة استرخاء",
+        "فحص توسع حدقة العين باستخدام مصباح قلمي في غرفة خافتة الإضاءة"
       ]
     },
     {
       en: [
         "Rapid infusion can cause arrhythmia",
-        "It causes hypoglycaemia",
-        "It causes vomiting only",
-        "It makes the line block"
+        "It can cause hypoglycaemia in diabetic patients",
+        "It causes vomiting only in cases of overdose",
+        "It makes the line block with precipitate"
       ],
       ar: [
         "التسريب السريع يمكن أن يسبب عدم انتظام ضربات القلب",
-        "يسبب نقص السكر في الدم",
-        "يسبب القيء فقط",
-        "يؤدي إلى انسداد الخط الوريدي"
+        "قد يتسبب ذلك في حدوث نقص سكر الدم لدى مرضى السكري",
+        "ولا يتسبب في حدوث القيء إلا في حالات الجرعة الزائدة",
+        "يؤدي ذلك إلى انسداد الخط بسبب الترسبات"
       ]
     },
     {
@@ -5394,56 +5394,56 @@ export default {
       en: [
         "Low albumin lowering total calcium",
         "Hyperparathyroidism",
-        "Vitamin D toxicity",
-        "Dehydration"
+        "Excessive vitamin D intake leading to hypercalcemia",
+        "Fluid shift from third-space dehydration"
       ],
       ar: [
         "انخفاض الألبومين يقلل الكالسيوم الكلي",
-        "فرط نشاط جارات الدرقية",
-        "سمية فيتامين د",
-        "الجفاف"
+        "فرط نشاط الغدة الجار درقية",
+        "الإفراط في تناول فيتامين د يؤدي إلى فرط كالسيوم الدم",
+        "انتقال السوائل نتيجة الجفاف في الفضاء الثالث"
       ]
     },
     {
       en: [
         "Review medicines and evaluate for hyperparathyroidism",
-        "Increase thiazide",
-        "Give calcium",
-        "Restrict fluids"
+        "Increase the thiazide diuretic dose immediately despite persistent hypercalcaemia",
+        "Administer oral calcium supplements immediately despite existing kidney stones",
+        "Restrict the patient's fluid intake strictly to minimise urine output"
       ],
       ar: [
         "مراجعة الأدوية والتقييم بحثاً عن فرط نشاط جارات الدرقية",
-        "زيادة الثيازيد",
-        "إعطاء الكالسيوم",
-        "تقييد السوائل"
+        "زيادة جرعة مدرات البول الثيازيدية على الفور رغم استمرار فرط كالسيوم الدم",
+        "يجب تناول مكملات الكالسيوم عن طريق الفم فورًا، حتى في حالة وجود حصوات في الكلى",
+        "يجب تقييد كمية السوائل التي يتناولها المريض بشكل صارم لتقليل كمية البول إلى أدنى حد ممكن"
       ]
     },
     {
       en: [
         "Report urgently and prepare IV calcium gluconate",
-        "Give oral fluids",
-        "Observe for 24 hours",
-        "Restrict calcium"
+        "Administer oral hydration and monitor intake",
+        "Observe the patient's level of consciousness for 24 hours",
+        "Limit the administration of calcium supplements"
       ],
       ar: [
         "الإبلاغ بشكل عاجل وتحضير غلوكونات الكالسيوم الوريدي",
-        "إعطاء السوائل الفموية",
-        "المراقبة لمدة 24 ساعة",
-        "تقييد الكالسيوم"
+        "توفير السوائل عن طريق الفم ومراقبة كمية السوائل المتناولة",
+        "راقب مستوى وعي المريض لمدة 24 ساعة",
+        "الحد من تناول مكملات الكالسيوم"
       ]
     },
     {
       en: [
         "Use a large or central vein and avoid extravasation",
-        "Push in a small hand vein",
-        "Mix with bicarbonate",
-        "Give quickly"
+        "Push via a superficial hand vein and ensure no infiltration occurs",
+        "Mix with bicarbonate solution in the IV tubing before starting the infusion",
+        "Give quickly over a short time period without monitoring the infusion site"
       ],
       ar: [
         "استخدام وريد كبير أو مركزي وتجنب التسرب خارج الوريد",
-        "الدفع في وريد يدوي صغير",
-        "الخلط مع البيكربونات",
-        "الإعطاء بسرعة"
+        "ادفع المحقن عبر وريد سطحي في اليد وتأكد من عدم حدوث أي تسرب",
+        "يُخلط مع محلول البيكربونات في أنبوب الحقن الوريدي قبل بدء التسريب",
+        "إعطاء الدواء بسرعة خلال فترة زمنية قصيرة دون مراقبة موقع الحقن"
       ]
     }
   ],
@@ -5451,43 +5451,43 @@ export default {
     {
       en: [
         "Loss of deep tendon reflexes",
-        "Hyperreflexia",
-        "Tremor",
-        "Muscle cramps"
+        "Hyperactive deep tendon reflexes with clonus",
+        "Limb tremor at rest with pill-rolling movements",
+        "Severe muscle cramping and spasms of the hands and feet"
       ],
       ar: [
         "فقدان منعكسات الأوتار العميقة",
-        "فرط منعكسات الأوتار",
-        "رعاش",
-        "تشنجات عضلية"
+        "فرط نشاط ردود الفعل الوترية العميقة مصحوبة برعاش",
+        "رعاش الأطراف أثناء الراحة مصحوبًا بحركات تشبه دحرجة حبة دواء",
+        "تشنجات عضلية شديدة وتقلصات في اليدين والقدمين"
       ]
     },
     {
       en: [
         "Calcium gluconate",
-        "Naloxone",
-        "Vitamin K",
-        "Protamine"
+        "Naloxone injection",
+        "Vitamin K injection",
+        "Protamine sulfate injection"
       ],
       ar: [
         "غلوكونات الكالسيوم",
-        "نالوكسون",
-        "فيتامين ك",
-        "بروتامين"
+        "حقنة النالوكسون",
+        "حقنة فيتامين ك",
+        "حقن كبريتات البروتامين"
       ]
     },
     {
       en: [
         "Chronic kidney disease",
-        "Refeeding",
-        "Alcoholism",
-        "Diarrhoea"
+        "Refeeding syndrome in a malnourished patient",
+        "Alcoholism with metabolic acidosis",
+        "Diarrhoea with potassium loss"
       ],
       ar: [
         "مرض الكلى المزمن",
-        "متلازمة إعادة التغذية",
-        "إدمان الكحولات",
-        "إسهال"
+        "متلازمة إعادة التغذية لدى مريض يعاني من سوء التغذية",
+        "إدمان الكحول المصحوب بحموضة استقلابية",
+        "الإسهال المصحوب بفقدان البوتاسيوم"
       ]
     },
     {
@@ -5507,15 +5507,15 @@ export default {
     {
       en: [
         "Stop the infusion, call for help and prepare calcium gluconate",
-        "Increase the rate",
-        "Continue",
-        "Give oral fluids"
+        "Increase the magnesium sulfate infusion rate rapidly",
+        "Continue the current magnesium sulfate infusion as planned",
+        "Provide the patient with oral water to drink to maintain hydration"
       ],
       ar: [
         "إيقاف التسريب، وطلب المساعدة، وتحضير غلوكونات الكالسيوم",
-        "زيادة معدل التسريب",
-        "الاستمرار",
-        "إعطاء سوائل فموية"
+        "زيادة معدل ضخ محلول كبريتات المغنيسيوم بسرعة",
+        "استمر في إعطاء التسريب الحالي من كبريتات المغنيسيوم وفقًا للخطة الموضوعة",
+        "قدم للمريض ماءً ليشربه عن طريق الفم للحفاظ على ترطيبه"
       ]
     },
     {
@@ -5549,29 +5549,29 @@ export default {
     {
       en: [
         "Prolonged QT and torsades de pointes",
-        "Peaked T waves",
-        "Delta wave",
-        "Shortened PR"
+        "Peaked T waves and prominent U waves",
+        "Delta wave indicating early repolarisation",
+        "Shortened PR interval with a wide QRS complex"
       ],
       ar: [
         "اطالة فترة QT وحدوث تورساد دي بوانت",
-        "موجات T المرتفعة والمستدقة",
-        "موجة دلتا",
-        "قصر فترة PR"
+        "موجات T ذات القمم وموجات U البارزة",
+        "موجة دلتا تشير إلى إعادة الاستقطاب المبكر",
+        "تقصير الفاصل الزمني بين النبضين PR مع اتساع مركب QRS"
       ]
     },
     {
       en: [
         "Hypocalcaemia and itching",
-        "Hypercalcaemia",
-        "Hypernatraemia",
-        "Hypoglycaemia"
+        "Hypercalcaemia and muscle weakness",
+        "Hypernatraemia and increased thirst",
+        "Hypoglycaemia and sweating"
       ],
       ar: [
         "انخفاض كالسيوم الدم وحكة",
-        "فرط كالسيوم الدم",
-        "فرط صوديوم الدم",
-        "انخفاض سكر الدم"
+        "فرط كالسيوم الدم وضعف العضلات",
+        "فرط صوديوم الدم وزيادة العطش",
+        "نقص السكر في الدم والتعرق"
       ]
     },
     {
@@ -5591,29 +5591,29 @@ export default {
     {
       en: [
         "Reflexes, respiratory rate, blood pressure and urine output",
-        "Hair colour",
-        "Weight only",
-        "Temperature only"
+        "Hair colour documented routinely on the observation chart",
+        "Weight measured only on admission at baseline in the emergency department",
+        "Temperature assessed and recorded precisely once per calendar day during the shift"
       ],
       ar: [
         "المنعكسات، ومعدل التنفس، وضغط الدم، وكمية البول الناتجة",
-        "لون الشعر",
-        "الوزن فقط",
-        "درجة الحرارة فقط"
+        "يتم تسجيل لون الشعر بشكل روتيني في سجل الملاحظة",
+        "تم قياس الوزن عند الدخول فقط كقيمة أساسية في قسم الطوارئ",
+        "يتم قياس درجة الحرارة وتسجيلها بدقة مرة واحدة في اليوم التقويمي خلال فترة العمل"
       ]
     },
     {
       en: [
         "Report urgently for phosphate replacement",
-        "Give more insulin",
-        "Restrict fluids",
-        "Reassure"
+        "Administer a supplementary dose of rapid-acting insulin",
+        "Limit the patient's intravenous fluid intake",
+        "Reassure the patient that these symptoms are a normal part of recovery"
       ],
       ar: [
         "الإبلاغ بشكل عاجل لتعويض الفوسفات",
-        "إعطاء المزيد من الإنسولين",
-        "تقييد السوائل",
-        "طمأنة المريض"
+        "إعطاء جرعة تكميلية من الأنسولين سريع المفعول",
+        "الحد من كمية السوائل التي يتناولها المريض عن طريق الوريد",
+        "طمأن المريض بأن هذه الأعراض هي جزء طبيعي من عملية التعافي"
       ]
     }
   ],
@@ -5621,15 +5621,15 @@ export default {
     {
       en: [
         "1,000 to 2,000 mL",
-        "100 mL",
-        "3,500 mL",
-        "5,000 mL"
+        "As little as 100 milliliters per day",
+        "Approximately 3,500 milliliters daily",
+        "Up to 5,000 milliliters total output"
       ],
       ar: [
         "1,000 إلى 2,000 مل",
-        "100 مل",
-        "3,500 مل",
-        "5,000 مل"
+        "ما لا يزيد عن 100 ملليلتر يوميًا",
+        "حوالي 3,500 ملليلتر يوميًا",
+        "إجمالي الإنتاج يصل إلى 5,000 ملليلتر"
       ]
     },
     {
@@ -5663,29 +5663,29 @@ export default {
     {
       en: [
         "Positive nitrites and leukocytes",
-        "Negative for all",
-        "Trace glucose",
-        "Negative ketones"
+        "Leukocyte esterase absent and nitrite negative",
+        "Bilirubin trace on reagent strip only",
+        "Ketone bodies undetected by dipstick analysis"
       ],
       ar: [
         "إيجابية النتريت وكرات الدم البيضاء",
-        "سلبي لجميع العناصر",
-        "أثر طفيف للجلوكوز",
-        "كيتونات سلبية"
+        "غياب إنزيم إستيراز الكريات البيضاء وسلبية النتريت",
+        "توجد آثار ضئيلة من البيليروبين على شريط الكاشف فقط",
+        "أجسام الكيتون التي لا يمكن الكشف عنها بواسطة تحليل شريط القياس"
       ]
     },
     {
       en: [
         "Cleaning the genital area, passing a little urine, then collecting the midstream",
-        "Taking the first drops",
-        "Taking the last drops",
-        "Collecting from the bedpan"
+        "Collect the first drops of urine directly into the specimen container before voiding begins before the stream is established",
+        "Obtain the last drops of urine after voiding into the specimen container",
+        "Drain urine from the collection bag immediately following the patient's voiding event"
       ],
       ar: [
         "تنظيف المنطقة التناسلية، ومرور كمية قليل من البول، ثم جمع عينة منتصف البول",
-        "أخذ القطرات الأولى",
-        "أخذ القطرات الأخيرة",
-        "الجمع من قصرية السرير"
+        "اجمع القطرات الأولى من البول مباشرةً في وعاء العينة قبل بدء التبول وقبل أن يستقر تدفق البول",
+        "قم بجمع آخر قطرات من البول بعد التبول في وعاء العينة",
+        "قم بتصريف البول من كيس التجميع فور انتهاء المريض من التبول"
       ]
     },
     {
@@ -5705,15 +5705,15 @@ export default {
     {
       en: [
         "Report oliguria and assess fluid status",
-        "Document and continue",
-        "Encourage caffeine",
-        "Restrict fluids"
+        "Document the output and continue current orders",
+        "Encourage oral caffeine intake to stimulate diuresis",
+        "Restrict all oral fluid intake immediately"
       ],
       ar: [
         "الإبلاغ عن قلة البول وتقييم حالة السوائل",
-        "توثيق الحالة والاستمرار",
-        "تشجيع تناول الكافيين",
-        "تقييد السوائل"
+        "توثيق النتائج ومواصلة تنفيذ الطلبات الحالية",
+        "تشجيع تناول الكافيين عن طريق الفم لتحفيز إدرار البول",
+        "توقف فورًا عن تناول أي سوائل عن طريق الفم"
       ]
     },
     {
@@ -5761,29 +5761,29 @@ export default {
     {
       en: [
         "Assessed promptly for pyelonephritis and have urine cultured",
-        "Told to drink cranberry juice only",
-        "Sent home without testing",
-        "Advised to restrict fluids"
+        "Told to drink cranberry juice only and nothing else by mouth",
+        "Sent home without urine testing or labs despite symptoms",
+        "Advised to restrict fluids severely to reduce output and prevent further irritation of the urethra"
       ],
       ar: [
         "تقييمها فوراً للتحقق من التهاب الحويضة والكلية وإجراء مزرعة للبول",
-        "يُنصح بشرب عصير التوت البري فقط",
-        "إرسالها للمنزل دون إجراء اختبارات",
-        "يُنصح بتقييد السوائل"
+        "طُلب منه أن يشرب عصير التوت البري فقط دون أي شيء آخر عن طريق الفم",
+        "أُعيد إلى المنزل دون إجراء فحص البول أو الفحوصات المخبرية رغم ظهور الأعراض",
+        "يُنصح بتقليل تناول السوائل بشكل كبير لتقليل كمية البول ومنع حدوث مزيد من تهيج مجرى البول"
       ]
     },
     {
       en: [
         "Time, volume, colour, clarity, odour and any symptoms",
-        "Voided",
-        "Normal",
-        "OK"
+        "Voided without recording output measurements",
+        "Normal appearing urine with no further assessment required",
+        "OK to discontinue fluid intake immediately without physician order or nursing assessment"
       ],
       ar: [
         "الوقت، الحجم، اللون، درجة الصفاء، الرائحة، وأي أعراض مصاحبة",
-        "تم التبول",
-        "طبيعي",
-        "جيد"
+        "تم إلغاء العملية دون تسجيل قياسات المخرجات",
+        "بول ذو مظهر طبيعي ولا يحتاج إلى مزيد من الفحوصات",
+        "لا بأس بوقف تناول السوائل فورًا دون أمر من الطبيب أو تقييم من طاقم التمريض"
       ]
     }
   ],
@@ -5791,43 +5791,43 @@ export default {
     {
       en: [
         "Suprapubic pain with inability to void",
-        "Pale polyuria",
-        "Dry mouth",
+        "Pale polyuria indicating diabetes insipidus",
+        "Dry mouth with excessive thirst",
         "Dysuria without distension"
       ],
       ar: [
         "ألم فوق العانة مع عدم القدرة على التبول",
-        "بولياريا باهتة",
-        "جفاف الفم",
-        "عسر التبول بدون امتلاء"
+        "بوال شاحب يشير إلى الإصابة بمرض السكري الكاذب",
+        "جفاف الفم مصحوبًا بعطش شديد",
+        "صعوبة في التبول دون انتفاخ"
       ]
     },
     {
       en: [
         "Anticholinergics",
-        "Diuretics",
-        "Insulin",
-        "Vitamin C"
+        "Loop diuretics",
+        "Insulin injections",
+        "Vitamin C supplements"
       ],
       ar: [
         "مضادات الكولين",
-        "مدرات البول",
-        "الأنسولين",
-        "فيتامين سي"
+        "مدرات البول من فئة الحلقة",
+        "حقن الأنسولين",
+        "مكملات فيتامين ج"
       ]
     },
     {
       en: [
         "Post-void residual volume",
-        "Blood pressure",
-        "Heart rate",
-        "Temperature"
+        "Systemic blood pressure",
+        "Heart rate variability during surgery",
+        "Temperature regulation in neonates"
       ],
       ar: [
         "حجم المتبقي بعد التبول",
-        "ضغط الدم",
-        "معدل ضربات القلب",
-        "درجة الحرارة"
+        "ضغط الدم الجهازي",
+        "تقلب معدل ضربات القلب أثناء الجراحة",
+        "تنظيم درجة الحرارة لدى الأطفال حديثي الولادة"
       ]
     },
     {
@@ -5847,15 +5847,15 @@ export default {
     {
       en: [
         "Palpate or scan the bladder and report",
-        "Give more opioids",
-        "Restrict fluids",
-        "Wait overnight"
+        "Administer additional opioid medication as prescribed for comfort",
+        "Limit all oral and intravenous fluids",
+        "Wait overnight before initiating any further clinical assessment"
       ],
       ar: [
         "جس أو فحص المثانة والإبلاغ",
-        "إعطاء المزيد من المواد الأفيونية",
-        "تقييد السوائل",
-        "الانتظار طوال الليل"
+        "يُعطى دواء أفيوني إضافي وفقًا للوصفة الطبية من أجل الراحة",
+        "تقييد جميع السوائل التي تُتناول عن طريق الفم أو الوريد",
+        "انتظر حتى صباح اليوم التالي قبل الشروع في أي تقييم سريري إضافي"
       ]
     },
     {
@@ -5889,15 +5889,15 @@ export default {
     {
       en: [
         "Treat constipation and mobilise early",
-        "Withhold fluids",
-        "Give anticholinergics",
-        "Bed rest"
+        "Discontinue all IV and PO fluid orders for the patient",
+        "Prescribe an anticholinergic medication to the patient",
+        "Maintain strict bed rest with catheter immobilization"
       ],
       ar: [
         "علاج الإمساك والتحرك المبكر",
-        "حجب السوائل",
-        "إعطاء مضادات الكولين",
-        "الراحة في السرير"
+        "أوقفوا جميع أوامر إعطاء السوائل عن طريق الوريد وعن طريق الفم للمريض",
+        "وصف دواءً مضادًا للكولين للمريض",
+        "الالتزام بالراحة التامة في الفراش مع تثبيت القسطرة"
       ]
     },
     {
@@ -5931,29 +5931,29 @@ export default {
     {
       en: [
         "Assess the bladder, report and review the medicines",
-        "Increase sedation",
-        "Restrict fluids",
-        "Reassure only"
+        "Enhance the level of sedation to patient comfort endpoints",
+        "Limit oral and intravenous fluid intake strictly",
+        "Provide verbal reassurance without physical intervention"
       ],
       ar: [
         "تقييم المثانة والإبلاغ ومراجعة الأدوية",
-        "زيادة التهدئة",
-        "تقييد السوائل",
-        "الطمأنة فقط"
+        "زيادة مستوى التخدير حتى بلوغ معايير راحة المريض",
+        "الالتزام الصارم بالحد من تناول السوائل عن طريق الفم وعن طريق الوريد",
+        "تقديم الطمأنينة اللفظية دون تدخل جسدي"
       ]
     },
     {
       en: [
         "Stop and escalate to a senior or urology clinician",
-        "Force the catheter",
-        "Use a larger catheter",
-        "Try repeatedly"
+        "Force the catheter into the urethra against resistance",
+        "Use a larger catheter to bypass the obstruction",
+        "Try repeatedly despite initial inability to pass"
       ],
       ar: [
         "التوقف والتصعيد إلى اختصاصي أقدم أو أخصائي مسالك بولية",
-        "إدخال القسطرة بالقوة",
-        "استخدام قسطرة أكبر",
-        "المحاولة بشكل متكرر"
+        "أدخل القسطرة في الإحليل رغم وجود مقاومة",
+        "استخدم قسطرة أكبر حجمًا لتجاوز الانسداد",
+        "حاول مرارًا وتكرارًا رغم عدم قدرتك في البداية على اجتياز الاختبار"
       ]
     }
   ],
@@ -5975,15 +5975,15 @@ export default {
     {
       en: [
         "Below bladder level and off the floor",
-        "On the bed",
-        "Above the bladder",
-        "On the floor"
+        "Position the drainage bag on the bed surface",
+        "Position the drainage bag above bladder level on the bedside locker",
+        "Position the drainage bag directly on the floor"
       ],
       ar: [
         "تحت مستوى المثانة وبعيداً عن الأرض",
-        "على السرير",
-        "فوق المثانة",
-        "على الأرض"
+        "ضع كيس التصريف على سطح السرير",
+        "ضع كيس التصريف فوق مستوى المثانة على الخزانة الموجودة بجانب السرير",
+        "ضع كيس التصريف مباشرةً على الأرض"
       ]
     },
     {
@@ -6017,43 +6017,43 @@ export default {
     {
       en: [
         "CAUTI or urosepsis",
-        "Dehydration only",
-        "Pain only",
-        "Dementia"
+        "Dehydration only, with no infection present",
+        "Pain only as the primary explanation for the new confusion and fever",
+        "Dementia as the underlying cause"
       ],
       ar: [
         "التهاب المسالك البولية المرتبط بالقسطرة أو تعفن الدم البولي",
-        "جفاف فقط",
-        "ألم فقط",
-        "خرف"
+        "جفاف فقط، دون وجود أي عدوى",
+        "الألم هو التفسير الرئيسي الوحيد لحالة الارتباك والحمى الجديدة",
+        "الخرف باعتباره السبب الأساسي"
       ]
     },
     {
       en: [
         "Blockage, constipation or bladder spasm",
-        "Overhydration only",
-        "Oversized bag",
-        "Weight gain"
+        "Overhydration in a postoperative patient only",
+        "Oversized drainage bag with a closed system",
+        "Weight gain from fluid retention after surgery"
       ],
       ar: [
         "الانسداد أو الإمساك أو تقلصات المثانة",
-        "فرط الترطيب فقط",
-        "كيس كبير الحجم",
-        "زيادة الوزن"
+        "الإفراط في الترطيب لدى المريض في مرحلة ما بعد الجراحة فقط",
+        "كيس تصريف كبير الحجم بنظام مغلق",
+        "زيادة الوزن الناتجة عن احتباس السوائل بعد الجراحة"
       ]
     },
     {
       en: [
         "Clean the sampling port and aspirate with a sterile syringe",
-        "Disconnect the bag",
-        "Take from the bag",
-        "Pour from the tubing"
+        "Disconnect the bag from the drainage system and discard the sample",
+        "Take specimen from the urinary bag outlet without aseptic technique",
+        "Pour from the tubing into a specimen container without cleaning the port"
       ],
       ar: [
         "تنظيف منفذ العينات والسحب بسرنجة معقمة",
-        "فصل الكيس",
-        "الأخذ من الكيس",
-        "الصب من الأنبوب"
+        "افصل الكيس عن نظام التصريف وتخلص من العينة",
+        "أخذ عينة من مخرج كيس البول دون اتباع تقنية التعقيم",
+        "اسكب المحتوى من الأنبوب إلى وعاء العينة دون تنظيف المنفذ"
       ]
     },
     {
@@ -6073,15 +6073,15 @@ export default {
     {
       en: [
         "Do not culture or treat unless symptomatic",
-        "Start antibiotics",
-        "Change the catheter daily",
-        "Irrigate the bladder"
+        "Start empirical antibiotic therapy after obtaining a urine specimen",
+        "Change the catheter daily in the morning before breakfast",
+        "Irrigate the bladder with sterile saline using a closed system"
       ],
       ar: [
         "عدم إجراء مزرعة أو علاج ما لم تظهر أعراض",
-        "بدء المضادات الحيوية",
-        "تغيير القسطرة يومياً",
-        "ري المثانة"
+        "ابدأ العلاج بالمضادات الحيوية بناءً على الفحوصات بعد الحصول على عينة بول",
+        "يجب تغيير القسطرة يوميًا في الصباح قبل الإفطار",
+        "شطف المثانة بمحلول ملحي معقم باستخدام نظام مغلق"
       ]
     },
     {
@@ -6101,29 +6101,29 @@ export default {
     {
       en: [
         "Assess ABCs and escalate urgently",
-        "Increase the catheter size",
-        "Flush the catheter",
-        "Remove the bag"
+        "Increase the catheter size to a larger gauge",
+        "Flush the indwelling catheter with sterile saline forcibly without assessing the patient first",
+        "Remove the urinary drainage bag from the system"
       ],
       ar: [
         "تقييم مجرى التنفس والتهوية والدورة الدموية والتصعيد بشكل عاجل",
-        "زيادة حجم القسطرة",
-        "غسل القسطرة",
-        "إزالة الكيس"
+        "زيادة حجم القسطرة إلى قياس أكبر",
+        "شطف القسطرة المزروعة بمحلول ملحي معقم بقوة دون تقييم حالة المريض أولاً",
+        "أزل كيس تصريف البول من النظام"
       ]
     },
     {
       en: [
         "Question it because routine irrigation is not recommended",
-        "Do it quickly",
-        "Irrigate twice",
-        "Use antibiotics in irrigation"
+        "Do it quickly without assessing the catheter or drainage system",
+        "Irrigate twice the standard volume of sterile solution",
+        "Use antibiotics in irrigation fluid as a routine measure"
       ],
       ar: [
         "الاستفسار لأن الري الروتيني غير موصى به",
-        "القيام بذلك بسرعة",
-        "الري مرتين",
-        "استخدام المضادات الحيوية في الري"
+        "افعل ذلك بسرعة دون فحص القسطرة أو نظام التصريف",
+        "قم بغسل المنطقة بكمية من المحلول المعقم تبلغ ضعف الكمية القياسية",
+        "استخدام المضادات الحيوية في سائل الري كإجراء روتيني"
       ]
     }
   ],
@@ -6131,29 +6131,29 @@ export default {
     {
       en: [
         "Normal soft formed stool",
-        "Hard lumps",
-        "Watery stool",
-        "Pellets"
+        "Hard lumps requiring straining during defecation",
+        "Watery stool with frequent loose bowel movements",
+        "Small pellet-like stools that are difficult to pass"
       ],
       ar: [
         "براز لِين ومتشكل طبيعي",
-        "كتل صلبة",
-        "براز مائي",
-        "كريات صلبة"
+        "كتل صلبة تتطلب بذل جهد أثناء التبرز",
+        "براز مائي مصحوب بتكرار التبرز الرخو",
+        "براز صغير يشبه الحبيبات ويصعب إخراجه"
       ]
     },
     {
       en: [
         "Black and tarry",
-        "Brown",
-        "Yellow",
-        "Green"
+        "Solid brown and well-formed",
+        "Bright yellow and liquid",
+        "Green and frothy"
       ],
       ar: [
         "أسود وقطراني",
-        "بني",
-        "أصفر",
-        "أخضر"
+        "بني صلب ومتناسق الشكل",
+        "أصفر فاتح وسائل",
+        "خضراء ورغوية"
       ]
     },
     {
@@ -6173,127 +6173,127 @@ export default {
     {
       en: [
         "25 to 30 g",
-        "5 g",
-        "60 g",
-        "100 g"
+        "About 5 g daily",
+        "About 60 g daily",
+        "About 100 g daily"
       ],
       ar: [
         "25 إلى 30 غرام",
-        "5 غرام",
-        "60 غرام",
-        "100 غرام"
+        "حوالي 5 غرامات يوميًا",
+        "حوالي 60 غرامًا يوميًا",
+        "حوالي 100 غرام يوميًا"
       ]
     },
     {
       en: [
         "Reassure that this can be normal",
-        "Give laxatives",
-        "Start an enema",
-        "Refer urgently"
+        "Prescribe a stimulant laxative at breakfast",
+        "Administer a cleansing enema now",
+        "Refer to gastroenterology for urgent review"
       ],
       ar: [
         "الطمأنة بأن هذا قد يكون طبيعياً",
-        "إعطاء ملينات",
-        "بدء حقنة شرجية",
-        "التحويل بشكل عاجل"
+        "وصف ملينًا منبهًا مع وجبة الإفطار",
+        "قم بإعطاء حقنة شرجية منظفة الآن",
+        "يرجى إحالة المريض إلى قسم أمراض الجهاز الهضمي لإجراء فحص عاجل"
       ]
     },
     {
       en: [
         "Fresh rectal bleeding with dizziness",
-        "Soft stool daily",
-        "Mild bloating",
-        "Normal Bristol 4"
+        "A soft bowel movement occurring every day",
+        "Mild abdominal bloating without pain",
+        "A Bristol Stool Scale type 4 result"
       ],
       ar: [
         "نزيف مستقيمي حديث مع دوخة",
-        "براز لِين يومياً",
-        "انتفاخ خفيف",
-        "برستول 4 الطبيعي"
+        "تبرز ناعم يحدث يوميًا",
+        "انتفاخ خفيف في البطن دون ألم",
+        "نتيجة من النوع 4 وفقًا لمقياس بريستول للبراز"
       ]
     },
     {
       en: [
         "Sitting with knees above hips and feet supported",
-        "Lying flat",
-        "Standing",
-        "Prone"
+        "Recumbent with the head of the bed flat",
+        "Standing erect without any upper or lower extremity support or bracing",
+        "Prone with the torso flat against the mattress and head turned to one side"
       ],
       ar: [
         "الجلوس مع رفع الركبتين فوق الوركين ودعم القدمين",
-        "الاستلقاء بشكل مسطح",
-        "الوقوف",
-        "الاستلقاء على البطن"
+        "سرير مستلقٍ مع مسند رأس مسطح",
+        "الوقوف منتصبًا دون أي دعم أو تثبيت للأطراف العلوية أو السفلية",
+        "في وضعية الانبطاح، مع الجذع مستويًا على المرتبة والرأس مائلًا إلى أحد الجانبين"
       ]
     },
     {
       en: [
         "Has there been any recent change in your usual pattern?",
-        "Do you like vegetables?",
-        "How old are you?",
-        "What is your job?"
+        "Do you prefer fresh seasonal vegetables over frozen ones?",
+        "How old were you when you started your formal education?",
+        "What industry does your current employment involve?"
       ],
       ar: [
         "هل حدث أي تغير مؤخرًا في نمطك المعتاد؟",
-        "هل تحب الخضروات؟",
-        "كم عمرك؟",
-        "ما هي مهنتك؟"
+        "هل تفضل الخضروات الموسمية الطازجة على المجمدة؟",
+        "كم كان عمرك عندما بدأت تعليمك النظامي؟",
+        "ما هو المجال الذي تعمل فيه حاليًا؟"
       ]
     },
     {
       en: [
         "Auscultation before palpation",
-        "Palpation first",
-        "X-ray only",
-        "Percussion only"
+        "Palpation first to evaluate abdominal masses",
+        "X-ray only to confirm gastrointestinal status",
+        "Percussion only to assess fluid presence"
       ],
       ar: [
         "التصيُّت قبل جس البطن",
-        "الجس أولاً",
-        "تصوير بالأشعة السينية فقط",
-        "القرع فقط"
+        "يُبدأ بالجس لتقييم الأورام البطنية",
+        "يُستخدم التصوير بالأشعة السينية فقط لتأكيد حالة الجهاز الهضمي",
+        "يقتصر الفحص على الإصوات النقرية فقط لتقييم وجود السوائل"
       ]
     },
     {
       en: [
         "Faecal impaction or obstruction",
-        "Normal slowing",
-        "Gastritis only",
-        "Dehydration only"
+        "Normal colonic transit delay in elderly patients",
+        "Gastritis accompanied by abdominal discomfort",
+        "Dehydration specifically in bedridden older adults"
       ],
       ar: [
         "انحشار برازي أو انسداد",
-        "تباطؤ طبيعي",
-        "التهاب المعدة فقط",
-        "جفاف فقط"
+        "تأخر العبور الطبيعي في القولون لدى المرضى المسنين",
+        "التهاب المعدة المصحوب بألم في البطن",
+        "الجفاف، ولا سيما لدى كبار السن طريحي الفراش"
       ]
     },
     {
       en: [
         "Bristol type 5, large amount, brown, no blood, 08:30",
-        "Bowels open",
-        "Normal",
-        "Regular"
+        "Record that the bowels have opened without further specification",
+        "Document bowel movements as within normal limits without detail",
+        "Note that the patient has regular bowel movements without consistency"
       ],
       ar: [
         "برستول نوع 5، كمية كبيرة، بني، بدون دم، 08:30",
-        "الأمعاء مفتوحة",
-        "طبيعي",
-        "منتظم"
+        "يُذكر أن الأمعاء قد تفرغت دون أي تفاصيل إضافية",
+        "تسجيل حالات التبرز على أنها ضمن الحدود الطبيعية دون تفاصيل",
+        "يرجى ملاحظة أن المريض يتبرز بانتظام دون أن يكون البراز متماسكًا"
       ]
     },
     {
       en: [
         "Provide privacy and a commode if possible and reassure",
-        "Ignore it",
-        "Give laxatives",
-        "Insist on bedpan use"
+        "Ignore the patient's discomfort and leave them in the room",
+        "Administer stimulant laxatives immediately to promote evacuation",
+        "Insist on bedpan use to maintain routine hygiene schedules"
       ],
       ar: [
         "توفير الخصوصية وكرسي مرحاض متنقل إن أمكن مع الطمأنة",
-        "تجاهل الأمر",
-        "إعطاء ملينات",
-        "الإصرار على استخدام سلطانية الفراش"
+        "تجاهل انزعاج المريض واتركه في الغرفة",
+        "قم بإعطاء ملينات منشطة على الفور لتسهيل التبرز",
+        "الإصرار على استخدام وعاء التبول للحفاظ على جداول النظافة الروتينية"
       ]
     }
   ],
@@ -6315,15 +6315,15 @@ export default {
     {
       en: [
         "Regular fluids, fibre and exercise",
-        "Ignoring the urge",
-        "Low-fibre diet",
-        "Bed rest"
+        "Ignore the urge to defecate until a convenient time after meals",
+        "Consume a low-fibre diet consisting primarily of refined grains",
+        "Remain on bed rest for prolonged periods to reduce bowel stimulation"
       ],
       ar: [
         "السوائل المنتظمة، الألياف والتمارين",
-        "تجاهل الرغبة",
-        "نظام غذائي منخفض الألياف",
-        "الراحة في السرير"
+        "تجاهل الرغبة في التبرز حتى يحين الوقت المناسب بعد الوجبات",
+        "اتبع نظامًا غذائيًّا منخفض الألياف يتكون أساسًا من الحبوب المكررة",
+        "الالتزام بالراحة في الفراش لفترات طويلة لتقليل تحفيز الأمعاء"
       ]
     },
     {
@@ -6357,15 +6357,15 @@ export default {
     {
       en: [
         "Ensure a laxative is prescribed from the start",
-        "Wait for constipation",
-        "Restrict fluids",
-        "Avoid fibre"
+        "Prescribe a laxative only after the patient develops constipation",
+        "Limit the patient's fluid intake to reduce bowel movements",
+        "Instruct the patient to avoid dietary fibre completely"
       ],
       ar: [
         "التأكد من وصف ملين منذ البداية",
-        "انتظار حدوث الإمساك",
-        "تقييد السوائل",
-        "تجنب الألياف"
+        "لا توصف المسهلات إلا بعد إصابة المريض بالإمساك",
+        "قلل من كمية السوائل التي يتناولها المريض لتقليل عدد مرات التبرز",
+        "اطلب من المريض تجنب الألياف الغذائية تمامًا"
       ]
     },
     {
@@ -6399,15 +6399,15 @@ export default {
     {
       en: [
         "Syncope or arrhythmia",
-        "Hypoglycaemia",
-        "Weight gain",
-        "Dehydration"
+        "Hypoglycaemia with sweating and tremor",
+        "Weight gain secondary to fluid retention",
+        "Dehydration from excessive insensible losses"
       ],
       ar: [
         "الإغماء أو اضطراب النظم القلبي",
-        "نقص سكر الدم",
-        "زيادة الوزن",
-        "الجفاف"
+        "نقص سكر الدم مصحوبًا بالتعرق والرعشة",
+        "زيادة الوزن الناتجة عن احتباس السوائل",
+        "الجفاف الناتج عن الفقدان غير المحسوس المفرط"
       ]
     },
     {
@@ -6427,43 +6427,43 @@ export default {
     {
       en: [
         "Report for urgent medical assessment",
-        "Give a laxative",
-        "Reassure",
-        "Give enema"
+        "Give a stimulant laxative scheduled every morning",
+        "Reassure the patient that the finding is benign",
+        "Give a large-volume cleansing enema in the bedside setting"
       ],
       ar: [
         "الإبلاغ لطلب تقييم طبي عاجل",
-        "إعطاء ملين",
-        "الطمأنة",
-        "إعطاء حقنة شرجية"
+        "أعطِ المريض ملينًا منبهًا في موعد محدد كل صباح",
+        "طمأن المريض بأن النتيجة حميدة",
+        "إعطاء حقنة شرجية منظفة بكمية كبيرة في بيئة الرعاية بجانب السرير"
       ]
     },
     {
       en: [
         "I will drink plenty of fluids with bulk laxatives and not use stimulants long term without advice",
-        "I will take stimulants daily indefinitely",
-        "I will not drink with bulk laxatives",
-        "I will use enemas weekly"
+        "I habitually take stimulant laxatives every single day indefinitely without any professional oversight",
+        "I strictly restrict all oral fluid consumption whenever I am using bulk laxative preparations at home every day",
+        "I perform a phosphate enema procedure precisely twice during every seven-day cycle without exception"
       ],
       ar: [
         "سأشرب الكثير من السوائل مع الملينات الحجمية ولن أستعمل المنبهات على المدى الطويل بدون استشارة",
-        "سأتناول المنبهات يومياً إلى أجل غير مسمى",
-        "لن أشرب السوائل مع الملينات الحجمية",
-        "سأستخدم الحقن الشرجية أسبوعياً"
+        "أنا أتناول عادةً ملينات منشطة كل يوم دون توقف ودون أي إشراف طبي",
+        "أقوم بتقييد استهلاك السوائل الفموية بشكل صارم كلما كنت أستخدم مستحضرات ملينة بكميات كبيرة في المنزل يوميًا",
+        "أقوم بإجراء حقنة شرجية بالفوسفات مرتين بالضبط خلال كل دورة مدتها سبعة أيام دون استثناء"
       ]
     },
     {
       en: [
         "Soften stool with fibre, fluids and prescribed topical treatment",
-        "Strain harder",
-        "Restrict fluids",
-        "Avoid toilet"
+        "Increase straining effort during defecation to promote bowel emptying",
+        "Limit fluid intake to reduce stool frequency and volume",
+        "Avoid using the toilet to minimise pain and bleeding episodes"
       ],
       ar: [
         "تليين البراز بالألياف والسوائل والعلاج الموضعي الموصوف",
-        "الضغط بقوة أكبر",
-        "تقييد السوائل",
-        "تجنب المرحاض"
+        "زيادة الجهد المبذول أثناء التبرز لتسهيل إفراغ الأمعاء",
+        "قلل من تناول السوائل لتقليل عدد مرات التبرز وحجم البراز",
+        "تجنب استخدام المرحاض لتقليل الألم ونوبات النزيف إلى أدنى حد ممكن"
       ]
     }
   ],
@@ -6499,15 +6499,15 @@ export default {
     {
       en: [
         "Dehydration and electrolyte loss",
-        "Weight gain",
-        "Hypertension",
-        "Fever only"
+        "Weight gain due to fluid retention in the pulmonary system",
+        "Hypertension secondary to renal compensation mechanisms",
+        "Fever only without any accompanying fluid imbalance"
       ],
       ar: [
         "الجفاف وفقدان الكهارل",
-        "زيادة الوزن",
-        "ارتفاع ضغط الدم",
-        "حمى فقط"
+        "زيادة الوزن الناتجة عن احتباس السوائل في الجهاز الرئوي",
+        "ارتفاع ضغط الدم الثانوي الناتج عن آليات التعويض الكلوية",
+        "حمى فقط دون أي خلل مصاحب في توازن السوائل"
       ]
     },
     {
@@ -6597,43 +6597,43 @@ export default {
     {
       en: [
         "Advise against it and report because it can worsen infection or colitis",
-        "Give it",
-        "Double dose",
-        "Give with antibiotics"
+        "Give it to the patient experiencing bloody diarrhoea and fever as ordered",
+        "Administer a double-strength dose of loperamide to manage the patient's symptoms",
+        "Administer loperamide concurrently with the prescribed antibiotic regimen"
       ],
       ar: [
         "النصح بعدم استخدامه والإبلاغ لأنه قد يفاقم العدوى أو التهاب القولون",
-        "إعطاؤه",
-        "مضاعفة الجرعة",
-        "الإعطاء مع المضادات الحيوية"
+        "أعطه للمريض الذي يعاني من إسهال دموي وحمى وفقًا للتعليمات",
+        "إعطاء جرعة مضاعفة من اللوبيراميد للتخفيف من أعراض المريض",
+        "يجب إعطاء اللوبيراميد بالتزامن مع نظام العلاج بالمضادات الحيوية الموصوف"
       ]
     },
     {
       en: [
         "Stay off work until 48 hours symptom-free",
-        "Return next day",
-        "Work with gloves only",
-        "Work if feeling better"
+        "Return to work the next day after symptoms",
+        "Wear sterile gloves when handling food trays",
+        "Resume duties if feeling slightly better"
       ],
       ar: [
         "البقاء خارج العمل حتى مرور 48 ساعة دون أعراض",
-        "العودة في اليوم التالي",
-        "العمل بالقفازات فقط",
-        "العمل في حال الشعور بتحسن"
+        "العودة إلى العمل في اليوم التالي لظهور الأعراض",
+        "يرجى ارتداء قفازات معقمة عند التعامل مع صواني الطعام",
+        "استأنف مهامك إذا شعرت بتحسن طفيف"
       ]
     },
     {
       en: [
         "Review medicines, feed hang time and rate",
-        "Stop all fluids",
-        "Double the feed",
-        "Add laxatives"
+        "Stop all fluids immediately and disconnect the feeding tube",
+        "Double the feed volume and continue at the same rate",
+        "Add laxatives to the current feed regimen without assessment"
       ],
       ar: [
         "مراجعة الأدوية، وقت تعليق التغذية ومعدلها",
-        "إيقاف جميع السوائل",
-        "مضاعفة التغذية",
-        "إضافة ملينات"
+        "أوقف جميع السوائل على الفور وافصل أنبوب التغذية",
+        "ضاعف حجم التغذية واستمر بنفس المعدل",
+        "إضافة الملينات إلى النظام الغذائي الحالي دون إجراء تقييم"
       ]
     }
   ],
@@ -6641,15 +6641,15 @@ export default {
     {
       en: [
         "Pink to red and moist",
-        "Black",
-        "Pale and dry",
-        "Purple"
+        "Black and necrotic with a shiny appearance",
+        "Pale and dry to the touch",
+        "Purple and dark with a bluish tint"
       ],
       ar: [
         "وردي إلى أحمر ورطب",
-        "أسود",
-        "شاحب وجاف",
-        "بنفسجي"
+        "أسود ونخرى ذو مظهر لامع",
+        "شاحب وجاف الملمس",
+        "أرجواني داكن مع مسحة زرقاء"
       ]
     },
     {
@@ -6669,15 +6669,15 @@ export default {
     {
       en: [
         "When one third to one half full",
-        "Only when full",
-        "Once daily",
-        "Weekly"
+        "Empty the pouch only when it appears completely full",
+        "Once daily at a fixed time regardless of output volume",
+        "Change the pouch collection system once per week"
       ],
       ar: [
         "عندما تمتلئ من ثلثها إلى نصفها",
-        "فقط عندما تمتلئ",
-        "مرة يومياً",
-        "أسبوعياً"
+        "لا تفرغ الكيس إلا عندما يبدو ممتلئًا تمامًا",
+        "مرة واحدة يوميًا في وقت محدد بغض النظر عن حجم الإنتاج",
+        "قم بتغيير نظام جمع الأكياس مرة واحدة في الأسبوع"
       ]
     },
     {
@@ -6725,15 +6725,15 @@ export default {
     {
       en: [
         "Check appliance fit and refer to the stoma nurse",
-        "Use a smaller flange",
-        "Apply oil",
+        "Use a smaller flange on the convex barrier for better skin contour adaptation",
+        "Apply mineral oil around the stoma barrier",
         "Change daily without checking"
       ],
       ar: [
         "التحقق من ملائمة الجهاز والإحالة إلى ممرض الفغرة",
-        "استخدام قاعدة أصغر",
-        "وضع زيت",
-        "التغيير يومياً دون تحقق"
+        "استخدم حافة أصغر حجمًا على الحاجز المحدب لتحقيق تكيف أفضل مع منحنيات الجلد",
+        "ضع الزيت المعدني حول حاجز الفغرة",
+        "التغيير يوميًا دون الحاجة إلى التحقق"
       ]
     },
     {
@@ -6753,57 +6753,57 @@ export default {
     {
       en: [
         "Involve the patient early and offer privacy and peer support",
-        "Avoid discussion",
-        "Do all care without involvement",
-        "Delay teaching until discharge"
+        "Ban any discussion about the stoma entirely to maintain patient dignity and prevent unease",
+        "Perform all stoma care and appliance changes exclusively without patient participation or input",
+        "Delay stoma education and rehabilitation until discharge planning is finalized"
       ],
       ar: [
         "إشراك المريض باكراً وتوفير الخصوصية ودعم الأقران",
-        "تجنب النقاش",
-        "القيام بكل الرعاية دون إشراك",
-        "تأجيل التعليم حتى الخروج"
+        "حظر أي حديث عن الفتحة الجراحية تمامًا حفاظًا على كرامة المريض وتجنب إحساسه بالانزعاج",
+        "القيام بجميع إجراءات العناية بالفغرة وتغيير الأجهزة بشكل حصري دون مشاركة المريض أو تدخله",
+        "تأجيل التثقيف بشأن الفغرة وإعادة التأهيل حتى الانتهاء من التخطيط للخروج من المستشفى"
       ]
     },
     {
       en: [
         "Document as expected and continue monitoring",
-        "Call emergency surgery",
-        "Remove the appliance",
-        "Apply pressure"
+        "Call emergency surgery immediately upon observing the stoma",
+        "Remove the appliance carefully from the skin site",
+        "Apply firm pressure to the abdominal area"
       ],
       ar: [
         "توثيق ذلك كأمر متوقع ومتابعة المراقبة",
-        "استدعاء جراحة الطوارئ",
-        "إزالة الجهاز",
-        "تطبيق ضغط"
+        "اتصل بفريق الجراحة الطارئة فور ملاحظة ظهور الفتحة الجراحية",
+        "أزل الجهاز بحذر من موضع الجلد",
+        "اضغط بقوة على منطقة البطن"
       ]
     },
     {
       en: [
         "Refer to the stoma nurse for convex appliance review",
-        "Use tape around the edge",
-        "Cut a very large opening",
-        "Stop pouching"
+        "Apply a single layer of hypoallergenic adhesive tape around the peristomal skin border",
+        "Creation of a stoma opening significantly larger than the diameter of the stoma itself",
+        "Discontinue the use of the ostomy pouch system entirely"
       ],
       ar: [
         "الإحالة إلى ممرض الفغرة لتقييم الجهاز المحدب",
-        "استخدام لاصق حول الحافة",
-        "قص فتحة كبيرة جداً",
-        "إيقاف التكييس"
+        "ضع طبقة واحدة من الشريط اللاصق المضاد للحساسية حول الحافة الجلدية المحيطة بالفغرة",
+        "إنشاء فتحة فغرة أكبر بكثير من قطر الفغرة نفسها",
+        "التوقف تمامًا عن استخدام نظام كيس الفغرة"
       ]
     },
     {
       en: [
         "Assess hydration and report high output",
-        "Restrict fluids",
-        "Give laxatives",
-        "Reassure only"
+        "Restrict oral fluid intake to reduce urine output volume",
+        "Give oral laxatives to promote bowel emptying",
+        "Reassure the patient that output is within normal limits"
       ],
       ar: [
         "تقييم حالة الإماهة والإبلاغ عن الإفراز المرتفع",
-        "تقييد السوائل",
-        "إعطاء ملينات",
-        "الطمأنة فقط"
+        "تقييد تناول السوائل عن طريق الفم لتقليل كمية البول المُفرزة",
+        "أعطِ المريض ملينات عن طريق الفم لتسهيل إفراغ الأمعاء",
+        "طمأن المريض بأن كمية البول تقع ضمن الحدود الطبيعية"
       ]
     }
   ],
@@ -6811,29 +6811,29 @@ export default {
     {
       en: [
         "Low urine output, thirst and dry mucosa",
-        "High urine output",
-        "Weight gain",
-        "Moist mouth"
+        "High urine output indicating polyuria and fluid overload",
+        "Increase in body weight of more than two kilograms",
+        "Perceptual report of a moist and hydrated oral mucosa"
       ],
       ar: [
         "انخفاض كمية البول، العطش، وجفاف الأغشية المخاطية",
-        "ارتفاع كمية البول",
-        "زيادة الوزن",
-        "فم رطب"
+        "زيادة كمية البول، مما يشير إلى كثرة التبول وزيادة السوائل في الجسم",
+        "زيادة في وزن الجسم تزيد عن كيلوغرامين",
+        "تقرير حسي عن الغشاء المخاطي للفم الرطب والمترطب"
       ]
     },
     {
       en: [
         "Structure handover communication",
-        "Measure BMI",
-        "Calculate fluids",
-        "Assess pain"
+        "Measure the patient's body mass index",
+        "Calculate total daily fluid requirements",
+        "Assess the patient's pain score using a standardized scale at each assessment"
       ],
       ar: [
         "تنظيم التواصل عند تسليم وتسلم الحالة (Handover)",
-        "قياس مؤشر كتلة الجسم",
-        "حساب السوائل",
-        "تقييم الألم"
+        "قياس مؤشر كتلة الجسم للمريض",
+        "حساب إجمالي الاحتياجات اليومية من السوائل",
+        "تقييم درجة الألم لدى المريض باستخدام مقياس موحد في كل عملية تقييم"
       ]
     },
     {
@@ -6867,15 +6867,15 @@ export default {
     {
       en: [
         "Escalate and start fluid resuscitation",
-        "Offer a snack",
-        "Give loperamide",
-        "Weigh daily"
+        "Provide a light between-meal snack",
+        "Administer loperamide as the first-line antidiarrhoeal agent",
+        "Record patient weight once every twenty-four hours"
       ],
       ar: [
         "تصعيد الحالة والبدء بالإنعاش بالسوائل",
-        "تقديم وجبة خفيفة",
-        "إعطاء اللوبراميد",
-        "الوزن يومياً"
+        "تقديم وجبة خفيفة بين الوجبات الرئيسية",
+        "يُعطى اللوبيراميد كعلاج أولي مضاد للإسهال",
+        "تسجيل وزن المريض مرة واحدة كل أربع وعشرين ساعة"
       ]
     },
     {
@@ -6895,15 +6895,15 @@ export default {
     {
       en: [
         "Early warning score with fluid balance chart",
-        "Diet sheet only",
-        "Visitor log",
-        "Bed plan"
+        "Diet sheet only for patient monitoring",
+        "Visitor log for clinical observations",
+        "Bed plan without nursing documentation or recording"
       ],
       ar: [
         "مؤشر الإنذار المبكر مع مخطط توازن السوائل",
-        "نموذج النظام الغذائي فقط",
-        "سجل الزوار",
-        "مخطط الأسرة"
+        "ورقة النظام الغذائي مخصصة لمراقبة حالة المريض فقط",
+        "سجل الزوار الخاص بالملاحظات السريرية",
+        "خطة السرير دون توثيق أو تسجيل رعاية المرضى"
       ]
     },
     {
@@ -6923,15 +6923,15 @@ export default {
     {
       en: [
         "Hand hygiene, fluids and warning signs",
-        "Fast for a week",
-        "Avoid all fluids",
-        "Share towels"
+        "Fast without fluids for seven days",
+        "Avoid all oral hydration completely",
+        "Share hand towels with household contacts"
       ],
       ar: [
         "النظافة الشخصية لليدين، السوائل، وعلامات التحذير",
-        "الصيام لمدة أسبوع",
-        "تجنب جميع السوائل",
-        "مشاركة المناشف"
+        "الصيام عن السوائل لمدة سبعة أيام",
+        "تجنب تمامًا تناول أي سوائل عن طريق الفم",
+        "تشارك المناشف اليدوية مع أفراد الأسرة المقيمين معك"
       ]
     },
     {
@@ -6951,15 +6951,15 @@ export default {
     {
       en: [
         "Dietitian review, skin protection and treating diarrhoea cause",
-        "Bed rest only",
-        "Fasting",
-        "Dressing only"
+        "Bed rest only with strict activity restriction and no early mobilization initiated",
+        "Fasting completely with nothing by mouth until wound closure is achieved",
+        "Application of a sterile dressing to the wound with silver sulfadiazine cream"
       ],
       ar: [
         "مراجعة أخصائي التغذية، حماية الجلد، ومعالجة سبب الإسهال",
-        "الراحة في السرير فقط",
-        "الصيام",
-        "الضماد فقط"
+        "الراحة في الفراش فقط مع تقييد صارم للنشاط وعدم البدء في الحركة المبكرة",
+        "الصيام التام مع الامتناع التام عن تناول أي شيء عن طريق الفم حتى يتم إغلاق الجرح",
+        "وضع ضمادة معقمة على الجرح مع كريم سلفاديازين الفضة"
       ]
     },
     {
@@ -7023,29 +7023,29 @@ export default {
     {
       en: [
         "Identify unstable findings using ABCs",
-        "Choose the longest option",
-        "Pick the first option",
+        "Choose the longest option listed",
+        "Pick the first option listed on the examination paper without reading the stem",
         "Choose the most familiar drug"
       ],
       ar: [
         "تحديد النتائج غير المستقرة باستخدام تقييم (ABCs)",
-        "اختر الخيار الأطول",
-        "اختر الخيار الأول",
-        "اختر الدواء الأكثر مألوفية"
+        "اختر الخيار الأطول من بين الخيارات المذكورة",
+        "اختر الخيار الأول المذكور في ورقة الامتحان دون قراءة السؤال",
+        "اختر الدواء الذي تعرفه جيدًا"
       ]
     },
     {
       en: [
         "Coughing, breathlessness and fever",
-        "Mild hunger",
-        "Normal bowel sounds",
-        "Mild thirst"
+        "A subjective sensation of mild appetite",
+        "Bowel sounds are audible in all four quadrants",
+        "A feeling of mild dryness in the mouth"
       ],
       ar: [
         "السعال، ضيق التنفس، والحمى",
-        "جوع خفيف",
-        "أصوات الأمعاء الطبيعية",
-        "عطش خفيف"
+        "إحساس شخصي بوجود شهية خفيفة",
+        "تُسمع أصوات الأمعاء في جميع الأرباع الأربعة",
+        "شعور بجفاف خفيف في الفم"
       ]
     },
     {
@@ -7079,15 +7079,15 @@ export default {
     {
       en: [
         "Rectal bleeding with weight loss",
-        "Brown formed stool",
-        "Daily soft stool",
+        "The patient reports formed brown stool daily",
+        "The patient describes soft unformed stool each morning",
         "Occasional bloating"
       ],
       ar: [
         "نزيف مستقيمي مع فقدان الوزن",
-        "براز بني متماسك",
-        "براز لين يومياً",
-        "انتفاخ عرضي"
+        "أفاد المريض بأنه يخرج برازًا بني اللون يوميًا",
+        "يصف المريض برازًا لينًا وغير متماسك كل صباح",
+        "انتفاخ البطن من حين لآخر"
       ]
     },
     {
@@ -7135,15 +7135,15 @@ export default {
     {
       en: [
         "Eliminate unsafe options and rank by priority",
-        "Always select the first",
-        "Avoid thinking",
-        "Choose absolute words"
+        "Always select whichever option appears first on the examination page",
+        "Avoid engaging in any cognitive processes or analytical thinking during the test",
+        "Choose answer choices containing absolute words like always and never"
       ],
       ar: [
         "استبعاد الخيارات غير الآمنة وترتيبها حسب الأولوية",
-        "حدد دائماً الأول",
-        "تجنب التفكير",
-        "اختر الكلمات المطلقة"
+        "اختر دائمًا الخيار الذي يظهر أولاً في صفحة الامتحان",
+        "تجنب الانخراط في أي عمليات معرفية أو تفكير تحليلي أثناء الاختبار",
+        "اختر الخيارات التي تحتوي على كلمات مطلقة مثل «دائمًا» و«أبدًا»"
       ]
     }
   ]
