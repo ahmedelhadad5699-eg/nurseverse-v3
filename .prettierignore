@@ -1,0 +1,10 @@
+node_modules
+dist
+android
+src/data
+src/content/gen
+*.gen.ts
+*.gen.tsx
+package-lock.json
+bun.lock
+coverage

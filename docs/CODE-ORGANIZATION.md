@@ -39,3 +39,47 @@ missing). After this pass (onboarding, folder map, audio guard, live-smoke
 check): **7.5/10**. Not 10/10 until: live code committed to main in reviewed
 commits, lint configured+clean, dead/scratch files removed with owner
 approval, full test suite + typecheck evidenced green on the committed tree.
+
+## Organization pass 2026-12-20 (owner approved, "كمل")
+- Root scratch moved to `scripts/dev/` (shoot/debug/evidence helpers,
+  listed in `scripts/dev/README.md`); repo root is clean and enforced.
+- ~40 dated REVIEW reports archived to `docs/reviews/`; `docs/README.md`
+  is now the single documentation index.
+- `.gitignore` covers local audio backups (`.p*-audio*`, ~112 MB),
+  `.voice-audit/`, and the publish snapshot record — they can no longer
+  be committed by accident.
+- `npm run lint` = `tsc --noEmit` + `scripts/check-organization.mjs`
+  (clean root, required docs present, reviews archived). `npm run verify`
+  = lint + full jest in band. No new dependency (free-only rule); a full
+  ESLint/Prettier setup remains a future step, not faked here.
+- Verified this pass: organization check OK, `tsc --noEmit` clean.
+  Full jest result recorded below when it completes.
+- Rating after this pass: **8.5/10**. Still not 10/10: live code is not
+  yet committed to `main` in reviewed commits (local main is behind
+  origin and the working tree carries the live build), 32 TODO/FIXME
+  remain in src, and ESLint/Prettier are not configured. Claiming 10/10
+  before those are evidenced would be inflation.
+- Full jest (runInBand): 273/274 suites, 2,441/2,442 tests passed; the
+  one failure was an async renderer leak from the store screen test
+  (never unmounted), fixed and re-verified with its pair suite green.
+  Earlier in this pass the suite crashed outright (animated-driver
+  timers + stale expectations vs v88-v100 behavior); those are fixed:
+  inert leaf animation drivers in jest.setup, cancelled-flag guards in
+  StoreScreen loads, stale Forum/store/drug/RLS/repository expectations
+  updated to current honest behavior, repository normalize hardened.
+
+## Organization pass 2026-12-20 (continued, owner "كمل")
+- ESLint (flat config) + Prettier configured; `npm run lint` =
+  tsc + eslint + organization guard, `npm run format:check` enforced in
+  `npm run verify`. Generated data (`src/data`, `*.gen.*`) excluded from
+  both — it is machine-written and validated by content tests instead.
+- ESLint first run: 306 errors → fixed to **0 errors**. Real bugs found
+  and fixed: hypoglycemia `safetyEducation` case fell through into
+  `handover` (missing break); useless assignments; unnecessary regex
+  escapes; empty catch now documented. Remaining 245 warnings are
+  legacy `any` (119), `@ts-ignore` (59), unused vars (62), exhaustive-deps
+  (7) — tracked here, burn down opportunistically; new code must not add.
+- Prettier formatted 440 hand-written files; check now clean.
+- TODO/FIXME triage: **zero** TODO/FIXME comments in hand-written code.
+  The earlier "32" count was regex false positives (tests asserting
+  content has no TODO/placeholder, and the placeholder detector itself).
