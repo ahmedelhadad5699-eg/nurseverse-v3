@@ -3,8 +3,14 @@
  *
  * 30 original, single-best-answer questions written for NurseVerse in
  * NCLEX style: six client-needs categories, five questions each.
- * English first, with an Arabic explanation underneath every rationale,
- * matching the bilingual rule used across the app.
+ * English first, with Arabic underneath the stem, every option and
+ * every rationale, matching the bilingual rule used across the app.
+ *
+ * Bank v2 (2026-12-10): Arabic stem/options added, correct answers
+ * rebalanced across A-D and distractors lengthened so the correct
+ * option is no longer usually the longest. Option ORDER changed, so
+ * stored answers (option indexes) from v1 must never be re-graded
+ * against this bank — see DIAGNOSTIC_BANK_VERSION gating in logic.ts.
  *
  * This is an educational readiness estimate only. It is not an official
  * NCLEX predictor, it is not affiliated with NCSBN, and a score here
@@ -82,12 +88,21 @@ export const DIAGNOSTIC_CATEGORIES: DiagnosticCategory[] = [
   },
 ];
 
+/** Bump whenever option order/text changes: stored answers are option
+ * indexes, so results saved under an older bank version are discarded
+ * on load instead of being silently re-graded (logic.ts). */
+export const DIAGNOSTIC_BANK_VERSION = 2;
+
 export interface DiagnosticQuestion {
   id: string;
   category: DiagnosticCategoryId;
   topic: string;
   stem: string;
+  /** Arabic translation of the stem, shown underneath the English. */
+  stemAr: string;
   options: [string, string, string, string];
+  /** Arabic translations, index-aligned with `options`. */
+  optionsAr: [string, string, string, string];
   correctIndex: number;
   rationale: string;
   rationaleAr: string;
@@ -104,13 +119,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'safe-effective-care',
     topic: 'Delegation',
     stem: 'The nurse is planning care with an unlicensed assistive personnel (UAP). Which task is most appropriate to delegate?',
+    stemAr: 'يخطط الممرض للرعاية مع مساعد تمريض غير مرخّص (UAP). أي مهمة هي الأنسب للتفويض؟',
     options: [
-      'Assessing a newly admitted patient with chest pain',
       'Ambulating a stable patient on postoperative day 2 and reporting any dizziness',
-      'Teaching a patient how to inject insulin at home',
-      'Deciding whether a confused patient needs restraints',
+      'Assessing a newly admitted patient with chest pain, including character, radiation and associated symptoms',
+      'Teaching a patient how to inject insulin at home, including site rotation and sharps disposal',
+      'Deciding whether a confused patient needs restraints tonight',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'تمشية مريض مستقر في اليوم الثاني بعد الجراحة والإبلاغ عن أي دوخة',
+      'تقييم مريض قُبل حديثاً بألم في الصدر، بما في ذلك طبيعة الألم وانتشاره والأعراض المصاحبة',
+      'تعليم مريض كيفية حقن الأنسولين في المنزل، بما في ذلك تدوير مواضع الحقن والتخلص من الإبر',
+      'تقرير ما إذا كان المريض المشوّش يحتاج إلى تقييد الليلة',
+    ],
+    correctIndex: 0,
     rationale:
       'Delegation fits tasks that are routine, predictable and do not require nursing judgment. Ambulating a stable patient with clear reporting instructions is appropriate; assessment, teaching and restraint decisions stay with the nurse.',
     rationaleAr:
@@ -122,13 +144,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'safe-effective-care',
     topic: 'Prioritisation',
     stem: 'The nurse receives report on four patients. Which patient should the nurse assess first?',
+    stemAr: 'يتلقى الممرض تقريراً عن أربعة مرضى. أي مريض يجب أن يقيّمه الممرض أولاً؟',
     options: [
-      'A patient with chronic back pain requesting a scheduled analgesic',
-      'A patient due for discharge teaching about a low-salt diet',
+      'A patient due for discharge teaching about a low-salt diet and daily weights at home',
+      'A stable patient waiting for routine morning blood work before breakfast is served',
+      'A patient with chronic back pain requesting a scheduled analgesic that is now due',
       'A patient reporting new chest pressure with sweating and nausea',
-      'A stable patient waiting for routine morning blood work',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      'مريض حان وقت تعليمه قبل الخروج عن حمية قليلة الملح وقياس الوزن يومياً في المنزل',
+      'مريض مستقر ينتظر تحاليل دم صباحية روتينية قبل تقديم الإفطار',
+      'مريض بألم مزمن في الظهر يطلب مسكّناً مجدولاً حان وقت جرعته',
+      'مريض يشتكي من ضغط جديد في الصدر مع عرق وغثيان',
+    ],
+    correctIndex: 3,
     rationale:
       'New chest pressure with sweating and nausea may signal a cardiac emergency, so airway, breathing and circulation come first. Pain relief, teaching and routine labs can wait until the unstable patient is assessed.',
     rationaleAr:
@@ -140,13 +169,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'safe-effective-care',
     topic: 'Infection control',
     stem: 'A patient with suspected pulmonary tuberculosis is admitted. Which precaution is required?',
+    stemAr: 'قُبل مريض يُشتبه بإصابته بسل رئوي. أي احتياطات مطلوبة؟',
     options: [
-      'Contact precautions with gloves and gown only',
-      'Droplet precautions with a surgical mask at the bedside',
+      'Standard precautions only, because tuberculosis spreads by large droplets that fall quickly',
       'Airborne precautions: fit-tested respirator and a negative-pressure room',
-      'Standard precautions only, because tuberculosis is not airborne',
+      'Contact precautions with gloves and gown only, plus dedicated equipment in the room',
+      'Droplet precautions with a surgical mask at the bedside',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      'الاحتياطات القياسية فقط، لأن السل ينتشر برذاذ كبير يسقط بسرعة',
+      'احتياطات هوائية: كمامة تنفسية مُحكمة القياس وغرفة بضغط سلبي',
+      'احتياطات تلامس بالقفازات والعباءة فقط، مع معدات مخصصة داخل الغرفة',
+      'احتياطات رذاذ مع كمامة جراحية بجانب السرير',
+    ],
+    correctIndex: 1,
     rationale:
       'Tuberculosis spreads through tiny airborne particles that stay suspended in air. Care requires airborne precautions: a fit-tested respirator for staff and a negative-pressure isolation room.',
     rationaleAr:
@@ -158,13 +194,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'safe-effective-care',
     topic: 'Fall prevention',
     stem: 'An older adult with new confusion keeps trying to climb out of bed. Which nursing action best promotes safety?',
+    stemAr:
+      'مسنّ يعاني تشوشاً جديداً يحاول باستمرار النزول من السرير. أي إجراء تمريضي يعزز السلامة أكثر؟',
     options: [
-      'Apply wrist restraints so the patient cannot climb out',
+      'Apply wrist restraints so the patient cannot climb out, and check circulation every hour',
+      'Raise all four side rails and leave the room dark and quiet so the patient settles to sleep',
       'Keep the bed low, place the call bell in reach, and round frequently to meet needs such as toileting',
-      'Raise all four side rails and leave the room dark so the patient sleeps',
-      'Tell the family they must stay at the bedside at all times',
+      'Tell the family they must stay at the bedside at all times, including overnight, to watch the patient',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'تطبيق قيود على المعصمين حتى لا يستطيع المريض النزول، وفحص الدورة الدموية كل ساعة',
+      'رفع الحواجز الجانبية الأربعة وترك الغرفة مظلمة وهادئة حتى يستقر المريض وينام',
+      'إبقاء السرير منخفضاً ووضع جرس النداء في المتناول والمرور المتكرر لتلبية احتياجات مثل قضاء الحاجة',
+      'إخبار الأسرة بأن عليها البقاء بجانب السرير في كل الأوقات، بما في ذلك الليل، لمراقبة المريض ومنعه من النزول',
+    ],
+    correctIndex: 2,
     rationale:
       'Confused patients often climb out to toilet or because of unmet needs. A low bed, reachable call bell and frequent rounding reduce falls without the harm and agitation that restraints and raised rails can cause.',
     rationaleAr:
@@ -176,13 +220,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'safe-effective-care',
     topic: 'Informed consent',
     stem: 'Before signing the surgical consent form, the patient tells the nurse, "I still do not understand what the risks of this operation are." What should the nurse do?',
+    stemAr:
+      'قبل توقيع نموذج الموافقة على الجراحة، يقول المريض للممرض: «ما زلت لا أفهم ما مخاطر هذه العملية». ماذا يجب أن يفعل الممرض؟',
     options: [
-      'Explain all the surgical risks in detail so the form can be signed',
-      'Reassure the patient that the operation is routine and witness the signature',
-      'Ask a family member to sign on the patient’s behalf',
       'Pause the signing and notify the surgeon so the risks can be explained and questions answered',
+      'Reassure the patient that the operation is routine, that complications are rare, and witness the signature',
+      'Ask a family member to sign the consent form on the patient’s behalf',
+      'Explain all the surgical risks in detail, including anaesthetic risks, so the form can be signed',
     ],
-    correctIndex: 3,
+    optionsAr: [
+      'إيقاف التوقيع وإبلاغ الجرّاح حتى تُشرح المخاطر ويُجاب عن الأسئلة',
+      'طمأنة المريض بأن العملية روتينية وأن المضاعفات نادرة، ثم الشهادة على التوقيع',
+      'طلب توقيع أحد أفراد الأسرة على نموذج الموافقة نيابة عن المريض',
+      'شرح كل مخاطر الجراحة بالتفصيل، بما في ذلك مخاطر التخدير، حتى يمكن توقيع النموذج',
+    ],
+    correctIndex: 0,
     rationale:
       'Informed consent requires the patient to understand the procedure, risks, benefits and alternatives, and explaining them is the provider’s responsibility. The nurse advocates by pausing the process and contacting the surgeon.',
     rationaleAr:
@@ -198,13 +250,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'health-promotion',
     topic: 'Immunisation',
     stem: 'A healthy toddler is due for a scheduled vaccine and has a mild runny nose without fever. What is the best nursing action?',
+    stemAr:
+      'طفل صغير سليم حان موعد تطعيمه المجدول وعنده سيلان أنف بسيط دون حرارة. ما أفضل إجراء تمريضي؟',
     options: [
-      'Cancel the vaccine until the cold has completely resolved',
+      'Give an antibiotic first to clear the runny nose, then vaccinate the child the next day',
+      'Cancel the vaccine until the cold has completely resolved and rebook in two to four weeks',
       'Proceed with vaccination, because mild illness without fever is generally not a reason to delay',
-      'Give half the dose because the child is unwell',
-      'Give an antibiotic first, then vaccinate the next day',
+      'Give half the dose because the child is unwell, and give the other half at the next visit',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعطاء مضاد حيوي أولاً لعلاج سيلان الأنف، ثم تطعيم الطفل في اليوم التالي',
+      'إلغاء التطعيم حتى يزول البرد تماماً وإعادة الحجز بعد أسبوعين إلى أربعة أسابيع',
+      'المضي في التطعيم، لأن المرض البسيط دون حرارة ليس عادة سبباً للتأجيل',
+      'إعطاء نصف الجرعة لأن الطفل مريض، وإعطاء النصف الآخر في الزيارة التالية',
+    ],
+    correctIndex: 2,
     rationale:
       'Mild illness such as a runny nose without fever is generally not a contraindication to vaccination, and delaying leaves the child unprotected. Moderate or severe acute illness is the usual reason to postpone.',
     rationaleAr:
@@ -216,13 +276,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'health-promotion',
     topic: 'Behaviour change',
     stem: 'A patient who smokes says, "I know smoking is bad for me, but I am not ready to quit." Which response best supports health promotion?',
+    stemAr:
+      'مريض يدخن يقول: «أعرف أن التدخين يضرني، لكنني لست مستعداً للإقلاع». أي رد يدعم تعزيز الصحة أكثر؟',
     options: [
-      '"You must quit now, or you will seriously damage your lungs."',
-      '"There is no point discussing it until you are ready."',
       '"What do you enjoy about smoking, and what concerns you about it?"',
-      '"I will document that you refused all health advice."',
+      '"You must quit now, or you will seriously damage your lungs and may need oxygen at home."',
+      '"There is no point discussing it until you are ready, so we will leave it for another visit."',
+      '"I will document that you refused all health advice, and we will not raise it again."',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      '«ما الذي تستمتع به في التدخين، وما الذي يقلقك بشأنه؟»',
+      '«يجب أن تقلع الآن، وإلا ستتلف رئتيك بشدة وقد تحتاج أكسجين في المنزل».',
+      '«لا فائدة من مناقشة الأمر حتى تكون مستعداً، لذا سنتركه لزيارة أخرى».',
+      '«سأوثق أنك رفضت كل النصائح الصحية، ولن نطرح الموضوع مجدداً».',
+    ],
+    correctIndex: 0,
     rationale:
       'Exploring the patient’s own reasons for and against change, without judgment, builds motivation and keeps the conversation open. Threats and dismissal usually create resistance rather than change.',
     rationaleAr:
@@ -234,13 +302,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'health-promotion',
     topic: 'Screening',
     stem: 'A healthy 46-year-old with no family history asks about colorectal cancer screening. Which teaching is correct?',
+    stemAr:
+      'شخص سليم عمره 46 سنة دون تاريخ عائلي يسأل عن فحص سرطان القولون والمستقيم. أي تعليم صحيح؟',
     options: [
-      'Screening is only needed if blood appears in the stool',
+      'Screening starts at age 65 for everyone, the same age as most other cancer screening tests',
+      'A normal blood test, including tumour markers, replaces the need for bowel screening',
+      'Screening is only needed if blood appears in the stool or bowel habits change for weeks',
       'Average-risk adults should begin colorectal cancer screening at age 45',
-      'Screening starts at age 65 for everyone',
-      'A normal blood test replaces the need for screening',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'يبدأ الفحص عند عمر 65 سنة للجميع، وهو نفس عمر معظم فحوصات السرطان الأخرى',
+      'تحليل دم طبيعي، بما في ذلك دلالات الأورام، يغني عن فحص الأمعاء',
+      'الفحص لازم فقط إذا ظهر دم في البراز أو تغيّرت عادات الإخراج لأسابيع',
+      'يجب أن يبدأ البالغون متوسطو الخطر فحص سرطان القولون والمستقيم عند عمر 45 سنة',
+    ],
+    correctIndex: 3,
     rationale:
       'Current guidance recommends that average-risk adults begin colorectal cancer screening at age 45, before symptoms appear, because early detection improves outcomes.',
     rationaleAr:
@@ -252,13 +328,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'health-promotion',
     topic: 'Diabetes foot care',
     stem: 'Which statement by a patient with diabetes shows correct understanding of foot care?',
+    stemAr: 'أي عبارة من مريض بالسكري تُظهر فهماً صحيحاً للعناية بالقدمين؟',
     options: [
-      '"I will soak my feet in hot water every evening."',
-      '"I walk barefoot at home so my feet can breathe."',
+      '"I trim my toenails in a deep curve at the corners to prevent ingrown nails forming."',
       '"I inspect my feet daily, wash with lukewarm water, and never walk barefoot."',
-      '"I trim my toenails in a deep curve to prevent ingrown nails."',
+      '"I will soak my feet in hot water every evening to improve the circulation in my toes."',
+      '"I walk barefoot at home so my feet can breathe."',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      '«أقص أظافر قدميّ بمنحنى عميق عند الزوايا لمنع نمو الأظافر داخل الجلد».',
+      '«أفحص قدميّ يومياً، وأغسلهما بماء فاتر، ولا أمشي حافياً أبداً».',
+      '«سأنقع قدميّ في ماء ساخن كل مساء لتحسين الدورة الدموية في أصابعي».',
+      '«أمشي حافياً في المنزل حتى تتنفس قدماي».',
+    ],
+    correctIndex: 1,
     rationale:
       'Daily inspection, lukewarm washing and always wearing footwear protect feet with reduced sensation and circulation. Hot soaks, barefoot walking and curved nail trimming increase injury and infection risk.',
     rationaleAr:
@@ -270,13 +353,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'health-promotion',
     topic: 'Pregnancy nutrition',
     stem: 'A woman planning pregnancy asks why folic acid is recommended before conception. The nurse explains it mainly helps prevent:',
+    stemAr:
+      'امرأة تخطط للحمل تسأل لماذا يُنصح بحمض الفوليك قبل الحمل. يشرح الممرض أنه يساعد أساساً في الوقاية من:',
     options: [
-      'Gestational diabetes',
+      'Gestational diabetes developing in the second half of pregnancy',
+      'Pre-eclampsia and high blood pressure late in pregnancy',
       'Neural tube defects in the baby',
-      'Pre-eclampsia',
-      'Iron-deficiency anaemia in the mother',
+      'Iron-deficiency anaemia in the mother during pregnancy',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'سكري الحمل الذي يظهر في النصف الثاني من الحمل',
+      'تسمم الحمل وارتفاع ضغط الدم في أواخر الحمل',
+      'عيوب الأنبوب العصبي لدى الطفل',
+      'أنيميا نقص الحديد لدى الأم أثناء الحمل',
+    ],
+    correctIndex: 2,
     rationale:
       'Folic acid taken before conception and in early pregnancy reduces the risk of neural tube defects such as spina bifida, because the neural tube closes very early, often before pregnancy is recognised.',
     rationaleAr:
@@ -292,13 +383,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'psychosocial',
     topic: 'Therapeutic communication',
     stem: 'A patient whose spouse died yesterday says, "I still cannot believe she is gone." Which nurse response is most therapeutic?',
+    stemAr:
+      'مريض توفيت زوجته أمس يقول: «ما زلت لا أصدق أنها رحلت». أي رد من الممرض هو الأكثر علاجية؟',
     options: [
-      '"You should stay strong for your children."',
-      '"At least she is no longer suffering."',
+      '"At least she is no longer suffering, and she had a long life with her family around her."',
+      '"Let’s talk about your discharge paperwork instead, so everything is ready when you leave."',
+      '"You should stay strong for your children, who will be looking to you for support now."',
       '"Tell me what these last two days have been like for you."',
-      '"Let’s talk about your discharge paperwork instead."',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      '«على الأقل لم تعد تتألم، وقد عاشت حياة طويلة وأسرتها حولها».',
+      '«لنتحدث عن أوراق خروجك بدلاً من ذلك، حتى يكون كل شيء جاهزاً عند مغادرتك».',
+      '«يجب أن تبقى قوياً من أجل أولادك، الذين سيعتمدون عليك في الدعم الآن».',
+      '«احكِ لي كيف كان هذان اليومان الأخيران بالنسبة لك».',
+    ],
+    correctIndex: 3,
     rationale:
       'An open-ended invitation lets the patient express grief in their own words. False reassurance, minimising the loss and changing the subject block communication.',
     rationaleAr:
@@ -310,13 +409,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'psychosocial',
     topic: 'Suicide risk',
     stem: 'A patient treated for depression has become suddenly calm and is giving away personal belongings. What is the nurse’s priority action?',
+    stemAr:
+      'مريض يُعالج من الاكتئاب أصبح هادئاً فجأة ويهدي ممتلكاته الشخصية. ما إجراء الممرض ذو الأولوية؟',
     options: [
-      'Congratulate the patient on feeling better and reduce observation',
       'Ask directly about thoughts of self-harm, intent and any plan, and keep the patient safe',
-      'Avoid mentioning suicide so the idea is not suggested',
-      'Document the behaviour and reassess at the end of the shift',
+      'Document the behaviour in the notes and reassess the patient at the end of the shift',
+      'Congratulate the patient on feeling better, reduce observation, and allow unaccompanied walks',
+      'Avoid mentioning suicide or self-harm so the idea is not suggested to the patient',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'السؤال مباشرة عن أفكار إيذاء النفس والنية وأي خطة، والحفاظ على سلامة المريض',
+      'توثيق السلوك في الملاحظات وإعادة تقييم المريض في نهاية الوردية',
+      'تهنئة المريض على تحسّن شعوره وتقليل المراقبة والسماح بالمشي دون مرافق خارج الجناح وحده',
+      'تجنب ذكر الانتحار أو إيذاء النفس حتى لا تُقترح الفكرة على المريض',
+    ],
+    correctIndex: 0,
     rationale:
       'Sudden calm and giving away belongings can be warning signs of a suicide plan. Asking directly about thoughts, intent and plan does not plant the idea; it allows safety measures to start immediately.',
     rationaleAr:
@@ -328,11 +435,19 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'psychosocial',
     topic: 'Panic attack',
     stem: 'A patient is having a panic attack: trembling, breathing fast and saying, "I feel like I am dying." What should the nurse do first?',
+    stemAr:
+      'مريض يعاني نوبة هلع: يرتجف ويتنفس بسرعة ويقول: «أشعر أنني أموت». ماذا يجب أن يفعل الممرض أولاً؟',
     options: [
-      'Leave the patient alone in a quiet room until it passes',
+      'Leave the patient alone in a quiet, dim room until the attack passes on its own',
       'Stay with the patient, speak calmly in short sentences, and guide slow breathing',
-      'Explain in detail the physiology of anxiety',
-      'Ask the patient to describe childhood experiences that caused the anxiety',
+      'Explain in detail the physiology of anxiety, adrenaline and hyperventilation symptoms',
+      'Ask the patient to describe childhood experiences that may have caused the anxiety',
+    ],
+    optionsAr: [
+      'ترك المريض وحده في غرفة هادئة خافتة الإضاءة حتى تمر النوبة من تلقاء نفسها',
+      'البقاء مع المريض والتحدث بهدوء بجمل قصيرة وتوجيهه لتنفس بطيء',
+      'شرح فسيولوجيا القلق والأدرينالين وأعراض فرط التنفس بالتفصيل',
+      'طلب وصف تجارب الطفولة التي قد تكون سببت القلق',
     ],
     correctIndex: 1,
     rationale:
@@ -346,13 +461,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'psychosocial',
     topic: 'Dementia care',
     stem: 'An older adult with dementia becomes agitated every evening, calling out and trying to leave. Which approach is best?',
+    stemAr: 'مسنّ مصاب بالخرف يهيج كل مساء، ينادي ويحاول المغادرة. أي أسلوب هو الأفضل؟',
     options: [
-      'Sedate the patient each evening before the agitation starts',
+      'Argue gently and repeatedly until the patient accepts that they are in hospital and cannot leave',
+      'Move the patient to a new room each day for variety, so the evenings feel less monotonous',
+      'Sedate the patient each evening before the agitation starts, using the prescribed as-needed dose',
       'Check basic needs such as pain, toileting and hunger, keep a calm routine and familiar cues',
-      'Argue gently until the patient accepts that they are in hospital',
-      'Move the patient to a new room each day for variety',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'المجادلة بلطف وبشكل متكرر حتى يقبل المريض أنه في المستشفى ولا يستطيع المغادرة',
+      'نقل المريض إلى غرفة جديدة كل يوم للتنويع، حتى تبدو الأمسيات أقل رتابة',
+      'تخدير المريض كل مساء قبل بدء الهياج، باستخدام جرعة عند الحاجة الموصوفة',
+      'فحص الاحتياجات الأساسية مثل الألم وقضاء الحاجة والجوع، والحفاظ على روتين هادئ وعلامات مألوفة',
+    ],
+    correctIndex: 3,
     rationale:
       'Evening agitation in dementia is often triggered by unmet needs, fatigue or an unfamiliar environment. Meeting basic needs and keeping routine, lighting and familiar cues calm the patient without routine sedation.',
     rationaleAr:
@@ -364,13 +486,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'psychosocial',
     topic: 'Safeguarding',
     stem: 'A patient has bruises in different stages of healing and avoids eye contact while the partner answers every question. What should the nurse do?',
+    stemAr:
+      'مريض لديه كدمات في مراحل مختلفة من الشفاء ويتجنب التواصل البصري بينما يجيب الشريك عن كل سؤال. ماذا يجب أن يفعل الممرض؟',
     options: [
-      'Ask the partner directly whether they caused the injuries',
+      'Tell the patient they must leave the partner today and not return home tonight',
+      'Ask the partner directly, in front of the patient, whether they caused the injuries',
       'Speak with the patient alone in private, assess safety, and offer support resources',
-      'Document "accidental bruising" to avoid conflict',
-      'Tell the patient they must leave the partner today',
+      'Document “accidental bruising” in the notes to avoid conflict with the partner',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إخبار المريض بأنه يجب أن يترك الشريك اليوم ولا يعود إلى المنزل الليلة',
+      'سؤال الشريك مباشرة، أمام المريض، عما إذا كان قد سبب الإصابات',
+      'التحدث مع المريض وحده على انفراد وتقييم السلامة وعرض موارد الدعم',
+      'توثيق «كدمات عرضية» في الملاحظات لتجنب الخلاف مع الشريك',
+    ],
+    correctIndex: 2,
     rationale:
       'Possible intimate-partner violence requires a private, non-judgmental conversation, a safety assessment and information about support services, following local safeguarding policy. Confronting the partner can increase danger.',
     rationaleAr:
@@ -386,13 +516,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'pharmacology',
     topic: 'Hypoglycaemia',
     stem: 'A patient who took insulin is sweaty, shaky and anxious. Blood glucose is 58 mg/dL (3.2 mmol/L) and the patient can swallow safely. What should the nurse do?',
+    stemAr:
+      'مريض أخذ أنسولين وهو يعرق ويرتجف وقلق. سكر الدم 58 ملغ/ديسيلتر (3.2 مليمول/لتر) والمريض قادر على البلع بأمان. ماذا يجب أن يفعل الممرض؟',
     options: [
-      'Give the next scheduled insulin dose early',
       'Give about 15 g of fast-acting carbohydrate and recheck glucose in 15 minutes',
-      'Give a full meal with extra protein and recheck in 2 hours',
-      'Encourage the patient to walk to raise the glucose',
+      'Give the next scheduled insulin dose early, before the meal tray arrives on the ward',
+      'Give a full meal with extra protein and fat, and recheck the glucose in 2 hours',
+      'Encourage the patient to walk to raise the glucose level',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعطاء حوالي 15 غراماً من كربوهيدرات سريعة المفعول وإعادة قياس السكر بعد 15 دقيقة',
+      'إعطاء جرعة الأنسولين المجدولة التالية مبكراً، قبل وصول صينية الوجبة إلى الجناح',
+      'إعطاء وجبة كاملة مع بروتين ودهون إضافية، وإعادة قياس السكر بعد ساعتين من بدء تناولها',
+      'تشجيع المريض على المشي لرفع مستوى السكر',
+    ],
+    correctIndex: 0,
     rationale:
       'A conscious patient who can swallow is treated with roughly 15 g of fast-acting carbohydrate, then glucose is rechecked after about 15 minutes and treatment repeated if still low.',
     rationaleAr:
@@ -404,13 +542,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'pharmacology',
     topic: 'Warfarin teaching',
     stem: 'Which statement shows a patient starting warfarin understands the teaching?',
+    stemAr: 'أي عبارة تُظهر أن مريضاً يبدأ الوارفارين فهم التعليم؟',
     options: [
-      '"I will stop eating all green vegetables completely."',
+      '"I can take ibuprofen freely for headaches, as long as I take it with food and water."',
+      '"I only need blood tests if I feel unwell or notice bleeding that will not stop."',
+      '"I will stop eating all green vegetables completely so the medicine works at full strength."',
       '"I will report unusual bruising or bleeding and keep my vitamin K intake consistent."',
-      '"I can take ibuprofen freely for headaches."',
-      '"I only need blood tests if I feel unwell."',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      '«يمكنني أخذ الإيبوبروفين بحرية للصداع، ما دمت آخذه مع الطعام والماء».',
+      '«أحتاج تحاليل دم فقط إذا شعرت بتوعك أو لاحظت نزيفاً لا يتوقف».',
+      '«سأتوقف عن أكل كل الخضروات الخضراء تماماً حتى يعمل الدواء بكامل قوته».',
+      '«سأبلّغ عن أي كدمات أو نزيف غير معتاد وسأحافظ على ثبات كمية فيتامين K التي أتناولها».',
+    ],
+    correctIndex: 3,
     rationale:
       'Warfarin teaching includes reporting bleeding, keeping vitamin K intake consistent rather than eliminating it, avoiding interacting painkillers unless advised, and attending regular INR monitoring.',
     rationaleAr:
@@ -422,13 +567,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'pharmacology',
     topic: 'Opioid safety',
     stem: 'After receiving morphine, a patient is difficult to arouse with a respiratory rate of 8 per minute and pinpoint pupils. What is the priority action?',
+    stemAr:
+      'بعد أخذ المورفين، يصعب إيقاظ المريض ومعدل تنفسه 8 في الدقيقة وحدقتا عينيه ضيقتان جداً. ما الإجراء ذو الأولوية؟',
     options: [
-      'Document the findings and reassess in one hour',
-      'Give a stimulant drink and sit the patient up',
+      'Give the next morphine dose at half strength so pain stays controlled overnight',
       'Support breathing, call for help, and give naloxone as prescribed or per protocol',
-      'Give the next morphine dose at half strength',
+      'Document the findings, dim the lights, and reassess the patient in one hour',
+      'Give a stimulant drink such as strong coffee and sit the patient fully upright',
     ],
-    correctIndex: 2,
+    optionsAr: [
+      'إعطاء جرعة المورفين التالية بنصف القوة حتى يبقى الألم مسيطراً عليه ليلاً',
+      'دعم التنفس وطلب المساعدة وإعطاء النالوكسون حسب الوصفة أو البروتوكول',
+      'توثيق النتائج وتخفيف الإضاءة وإعادة تقييم المريض بعد ساعة',
+      'إعطاء مشروب منبّه مثل قهوة قوية وإجلاس المريض منتصباً تماماً',
+    ],
+    correctIndex: 1,
     rationale:
       'Slow breathing, pinpoint pupils and reduced consciousness after an opioid indicate opioid-induced respiratory depression. Airway and breathing support come first, with naloxone as prescribed or per protocol.',
     rationaleAr:
@@ -440,13 +593,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'pharmacology',
     topic: 'Digoxin safety',
     stem: 'A patient taking digoxin reports nausea and seeing yellow halos around lights. The apical pulse is 52 per minute. What should the nurse do?',
+    stemAr:
+      'مريض يأخذ الديجوكسين يشتكي غثياناً ويرى هالات صفراء حول الأضواء. النبض القمي 52 في الدقيقة. ماذا يجب أن يفعل الممرض؟',
     options: [
-      'Give the digoxin with food to reduce nausea',
+      'Give the digoxin with food and an antiemetic to reduce the nausea before the dose',
+      'Encourage extra fluids throughout the day and give the dose a few hours late',
       'Hold the digoxin, assess the patient, and notify the provider',
-      'Encourage extra fluids and give the dose late',
-      'Reassure the patient these are expected effects',
+      'Reassure the patient these are expected effects that settle as the body adjusts',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعطاء الديجوكسين مع الطعام ومضاد للقيء لتقليل الغثيان قبل الجرعة',
+      'تشجيع سوائل إضافية طوال اليوم وإعطاء الجرعة متأخرة بضع ساعات',
+      'إيقاف الديجوكسين وتقييم المريض وإبلاغ الطبيب',
+      'طمأنة المريض بأن هذه آثار متوقعة تزول مع تكيّف الجسم',
+    ],
+    correctIndex: 2,
     rationale:
       'Nausea, visual changes and a slow pulse are classic signs of digoxin toxicity. The dose is held, the patient assessed, and the provider notified so levels and potassium can be checked.',
     rationaleAr:
@@ -458,13 +619,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'pharmacology',
     topic: 'Beta-blocker teaching',
     stem: 'A patient with diabetes starts a beta-blocker. Which teaching point is most important?',
+    stemAr: 'مريض بالسكري يبدأ حاصر بيتا. أي نقطة تعليم هي الأهم؟',
     options: [
-      'The medicine will cure the diabetes over time',
       'It can mask some warning signs of low blood glucose, such as a racing heart, so glucose monitoring matters',
-      'Insulin can be stopped once the beta-blocker starts',
-      'Blood pressure no longer needs checking at home',
+      'Insulin can be stopped once the beta-blocker starts controlling the heart rate',
+      'Blood pressure no longer needs checking at home once the dose is established',
+      'The medicine will gradually cure the diabetes over time as blood pressure improves',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'قد يُخفي بعض علامات تحذير هبوط سكر الدم، مثل تسارع ضربات القلب، لذا فإن قياس السكر مهم',
+      'يمكن إيقاف الأنسولين بمجرد أن يبدأ حاصر بيتا في التحكم بمعدل ضربات القلب',
+      'لم يعد قياس ضغط الدم في المنزل لازماً بمجرد تثبيت الجرعة',
+      'الدواء سيشفي السكري تدريجياً مع الوقت مع تحسّن ضغط الدم',
+    ],
+    correctIndex: 0,
     rationale:
       'Beta-blockers can blunt the adrenaline-driven warning signs of hypoglycaemia, such as tremor and palpitations, so patients must rely more on regular glucose monitoring and other symptoms such as sweating.',
     rationaleAr:
@@ -480,13 +648,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'reduction-of-risk',
     topic: 'Postoperative bleeding',
     stem: 'Two hours after abdominal surgery, a patient is restless, heart rate 122, blood pressure 92/58, and the dressing is saturated with blood. What is the nurse’s priority?',
+    stemAr:
+      'بعد ساعتين من جراحة في البطن، المريض قلق، نبضه 122، ضغطه 92/58، والضمادة مشبعة بالدم. ما أولوية الممرض؟',
     options: [
-      'Offer oral fluids to replace the lost volume',
+      'Give a sedative for the restlessness and dim the lights so the patient can rest and the heart rate settles down',
+      'Offer oral fluids in small sips to replace the lost volume while the dressing is reinforced and observations are repeated in 30 minutes',
+      'Change the saturated dressing for a clean dry one, mark the drainage, and reassess the patient’s vital signs in one hour',
       'Assess airway and circulation, call the surgeon or rapid response team urgently, and prepare IV access and fluids as ordered',
-      'Change the dressing and reassess in one hour',
-      'Give a sedative for the restlessness',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعطاء مهدئ للقلق وتخفيف الإضاءة حتى يرتاح المريض ويستقر نبضه',
+      'تقديم سوائل فموية برشفات صغيرة لتعويض الحجم المفقود أثناء تدعيم الضمادة وإعادة العلامات الحيوية بعد 30 دقيقة',
+      'تغيير الضمادة المشبعة بأخرى نظيفة جافة، وتعليم كمية الإفراز، وإعادة تقييم العلامات الحيوية بعد ساعة',
+      'تقييم المجرى الهوائي والدورة الدموية، واستدعاء الجرّاح أو فريق الاستجابة السريعة عاجلاً، وتجهيز وريد ومحاليل حسب الأوامر',
+    ],
+    correctIndex: 3,
     rationale:
       'Restlessness, tachycardia, hypotension and a saturated dressing suggest postoperative haemorrhage and early shock. Urgent assessment, escalation and IV access come before oral fluids, sedation or watchful waiting.',
     rationaleAr:
@@ -498,11 +674,19 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'reduction-of-risk',
     topic: 'Transfusion reaction',
     stem: 'Fifteen minutes into a blood transfusion, the patient develops fever, chills and back pain. What should the nurse do first?',
+    stemAr:
+      'بعد خمس عشرة دقيقة من بدء نقل دم، ظهرت على المريض حرارة وقشعريرة وألم في الظهر. ماذا يجب أن يفعل الممرض أولاً؟',
     options: [
-      'Slow the transfusion and give an antipyretic',
+      'Slow the transfusion to a keep-vein-open rate, give a prescribed antipyretic, and observe whether the fever and chills settle',
       'Stop the transfusion, keep the IV line open with normal saline through new tubing, and notify the provider and blood bank',
-      'Finish the unit quickly so the reaction ends sooner',
-      'Add the patient’s next antibiotic to the blood bag',
+      'Finish the unit more quickly so the reaction ends sooner, then send blood samples and a urine specimen to the laboratory',
+      'Add the patient’s next antibiotic dose to the blood bag so both infusions finish together through the same line',
+    ],
+    optionsAr: [
+      'إبطاء النقل إلى معدل إبقاء الوريد مفتوحاً، وإعطاء خافض حرارة، ومراقبة ما إذا كانت الحرارة والقشعريرة تزولان',
+      'إيقاف النقل، وإبقاء الوريد مفتوحاً بمحلول ملحي طبيعي عبر أنبوب جديد، وإبلاغ الطبيب وبنك الدم',
+      'إنهاء الوحدة بسرعة أكبر حتى ينتهي التفاعل أسرع، ثم إرسال عينات دم وبول إلى المختبر',
+      'إضافة جرعة المضاد الحيوي التالية إلى كيس الدم حتى ينتهي التسريبان معاً عبر نفس الخط',
     ],
     correctIndex: 1,
     rationale:
@@ -516,13 +700,20 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'reduction-of-risk',
     topic: 'Chest drain',
     stem: 'A patient with a chest drain has continuous bubbling in the water-seal chamber. How should the nurse interpret this?',
+    stemAr: 'مريض لديه درنق صدري تظهر فقاعات مستمرة في حجرة ختم الماء. كيف يجب أن يفسّر الممرض ذلك؟',
     options: [
-      'It is always normal and needs no action',
       'It suggests an air leak; check connections and the system, assess the patient, and escalate if it persists',
-      'It means the lung has fully re-expanded, so clamp the drain',
-      'It means suction should be increased to maximum',
+      'It means the lung has fully re-expanded and sealed, so clamp the drain and prepare for its removal',
+      'It means suction should be increased to maximum until the bubbling stops and the water level stabilises',
+      'It is always normal after chest surgery and needs no action beyond routine hourly drainage measurements',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'يشير إلى تسرب هواء؛ افحص الوصلات والنظام، وقيّم المريض، وصعّد الأمر إذا استمر',
+      'يعني أن الرئة تمددت من جديد بالكامل وانغلقت، لذا أغلق الدرنق بمشبك وجهّز لإزالته',
+      'يعني أنه يجب زيادة الشفط إلى الحد الأقصى حتى تتوقف الفقاعات ويستقر مستوى الماء',
+      'هذا طبيعي دائماً بعد جراحة الصدر ولا يحتاج إجراءً سوى قياس الإفراز كل ساعة بشكل روتيني',
+    ],
+    correctIndex: 0,
     rationale:
       'Gentle tidaling with breathing can be normal, but continuous bubbling in the water seal suggests an air leak somewhere in the system or from the lung. Connections are checked, the patient assessed, and persistent leaks escalated; the drain is not clamped.',
     rationaleAr:
@@ -534,13 +725,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'reduction-of-risk',
     topic: 'Hyperkalaemia',
     stem: 'A patient’s potassium result is 6.2 mmol/L and the ECG shows peaked T waves. What is the priority nursing action?',
+    stemAr:
+      'نتيجة بوتاسيوم مريض 6.2 مليمول/لتر وتخطيط القلب يُظهر موجات T مدببة. ما إجراء التمريض ذو الأولوية؟',
     options: [
-      'Encourage potassium-rich foods to stabilise the heart',
+      'Give oral potassium chloride as previously scheduled, because the ECG changes may be a recording artefact',
+      'Encourage potassium-rich foods such as bananas and oranges to stabilise the heart rhythm over the next few hours',
       'Place the patient on cardiac monitoring, notify the provider urgently, and hold potassium supplements',
-      'Repeat the test next week as an outpatient',
-      'Give oral potassium chloride as previously scheduled',
+      'Repeat the test next week as an outpatient, reporting palpitations meanwhile',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعطاء كلوريد البوتاسيوم فموياً كما هو مجدول سابقاً، لأن تغيّرات التخطيط قد تكون خطأ تسجيل',
+      'تشجيع أطعمة غنية بالبوتاسيوم مثل الموز والبرتقال لتثبيت نظم القلب خلال الساعات التالية',
+      'وضع المريض على مراقبة قلبية، وإبلاغ الطبيب عاجلاً، وإيقاف مكملات البوتاسيوم',
+      'إعادة التحليل الأسبوع القادم في العيادة الخارجية والإبلاغ عن الخفقان في هذه الأثناء',
+    ],
+    correctIndex: 2,
     rationale:
       'A potassium of 6.2 mmol/L with ECG changes is a cardiac emergency risk. Continuous cardiac monitoring, urgent escalation and stopping potassium sources come first while treatment is prescribed.',
     rationaleAr:
@@ -552,13 +751,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'reduction-of-risk',
     topic: 'Post-thyroidectomy',
     stem: 'After thyroid surgery, a patient reports tingling around the mouth and fingers, and facial twitching occurs when the cheek is tapped. What does this suggest?',
+    stemAr:
+      'بعد جراحة الغدة الدرقية، يشتكي مريض وخزاً حول الفم والأصابع، ويحدث ارتعاش في الوجه عند النقر على الخد. ماذا يشير ذلك؟',
     options: [
-      'Hypercalcaemia from excess parathyroid hormone',
+      'Hypercalcaemia from excess parathyroid hormone released during surgery, which usually settles without treatment',
+      'Normal healing that needs no follow-up beyond routine wound checks',
+      'A skin reaction to the surgical dressing adhesive, best treated by changing to a hypoallergenic dressing',
       'Hypocalcaemia, possibly from parathyroid gland injury; assess the airway and notify the provider',
-      'Normal healing that needs no follow-up',
-      'A reaction to the surgical dressing',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'فرط كالسيوم الدم بسبب هرمون جار درقي زائد أُطلق أثناء الجراحة، ويزول عادة دون علاج أو تدخل',
+      'شفاء طبيعي لا يحتاج متابعة سوى فحص الجرح الروتيني',
+      'تفاعل جلدي مع لاصق ضمادة الجراحة، وأفضل علاج له تغييرها إلى ضمادة مضادة للحساسية',
+      'نقص كالسيوم الدم، ربما بسبب إصابة الغدد جار الدرقية؛ قيّم المجرى الهوائي وأبلغ الطبيب',
+    ],
+    correctIndex: 3,
     rationale:
       'Perioral tingling and facial twitching (Chvostek sign) after thyroidectomy suggest hypocalcaemia from parathyroid injury, which can progress to tetany and airway spasm. Airway assessment and urgent notification are required.',
     rationaleAr:
@@ -574,11 +781,19 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'physiological-adaptation',
     topic: 'Heart failure',
     stem: 'A patient with heart failure is suddenly short of breath, cannot lie flat, has crackles throughout the lungs and oxygen saturation of 88%. What should the nurse do first?',
+    stemAr:
+      'مريض بفشل القلب ضاق نفسه فجأة، لا يستطيع الاستلقاء، خرخرة في كل رئتيه وتشبع أكسجينه 88%. ماذا يجب أن يفعل الممرض أولاً؟',
     options: [
-      'Lay the patient flat to rest the heart',
+      'Encourage a large glass of water and a salty snack to support the blood pressure before reassessing',
       'Sit the patient upright, apply oxygen, assess, and escalate urgently',
-      'Encourage a large glass of water',
-      'Wait for the routine morning round',
+      'Wait for the routine morning round, keeping the patient under hourly observation in the meantime',
+      'Lay the patient flat with the legs elevated to rest the heart and improve venous return to the circulation',
+    ],
+    optionsAr: [
+      'تشجيع كوب كبير من الماء ووجبة خفيفة مالحة لدعم ضغط الدم قبل إعادة التقييم',
+      'إجلاس المريض منتصباً، وإعطاء الأكسجين، والتقييم، والتصعيد عاجلاً',
+      'انتظار المرور الصباحي الروتيني، مع إبقاء المريض تحت مراقبة كل ساعة في هذه الأثناء',
+      'إرقاد المريض مسطحاً مع رفع الساقين لإراحة القلب وتحسين العود الوريدي إلى الدورة الدموية',
     ],
     correctIndex: 1,
     rationale:
@@ -592,13 +807,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'physiological-adaptation',
     topic: 'Asthma',
     stem: 'During an asthma attack, a patient can speak only single words, uses neck muscles to breathe, and wheezing has become very quiet. How should the nurse interpret this?',
+    stemAr:
+      'أثناء نوبة ربو، يستطيع المريض الكلام بكلمات مفردة فقط، يستخدم عضلات رقبته للتنفس، وأصبح الصفير هادئاً جداً. كيف يجب أن يفسّر الممرض ذلك؟',
     options: [
-      'The attack is resolving because the wheeze is quieter',
       'This is a severe attack with very limited airflow; give prescribed reliever therapy and escalate urgently',
-      'The patient needs reassurance only',
-      'The patient should be encouraged to cough forcefully for several minutes',
+      'The patient should be encouraged to cough forcefully for several minutes to clear mucus from the airways',
+      'The attack is resolving because the wheeze is quieter and the airways are opening up as the prescribed treatment takes effect',
+      'The patient needs calm reassurance only, because anxiety is now the main cause of the breathlessness',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'هذه نوبة شديدة بتدفق هواء محدود جداً؛ أعطِ العلاج الموسّع الموصوف وصعّد عاجلاً',
+      'يجب تشجيع المريض على السعال بقوة لعدة دقائق لطرد المخاط من المجاري الهوائية',
+      'النوبة تزول لأن الصفير أصبح أهدأ والمجاري الهوائية تنفتح مع بدء مفعول العلاج الموصوف',
+      'المريض يحتاج طمأنة هادئة فقط، لأن القلق أصبح الآن السبب الرئيسي لضيق النفس',
+    ],
+    correctIndex: 0,
     rationale:
       'Speaking in single words, accessory muscle use and a quiet chest mean air is barely moving — a life-threatening sign, not improvement. Urgent reliever therapy and escalation are required.',
     rationaleAr:
@@ -610,13 +833,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'physiological-adaptation',
     topic: 'Sepsis',
     stem: 'A patient with a urinary infection now has fever, heart rate 118, blood pressure 94/56, fast breathing and new confusion. What is the nurse’s priority?',
+    stemAr:
+      'مريض بعدوى في المسالك البولية الآن لديه حرارة، نبض 118، ضغط 94/56، تنفس سريع وتشوش جديد. ما أولوية الممرض؟',
     options: [
-      'Recheck vital signs at the next routine round',
+      'Recheck the vital signs at the next routine observation round and compare them with the admission baseline',
+      'Give oral fluids in small frequent sips and encourage sleep so the fever breaks naturally overnight',
       'Recognise possible sepsis, escalate urgently, and prepare for cultures, fluids and antibiotics as ordered without delay',
-      'Give oral fluids and encourage sleep',
-      'Document the findings for the next shift',
+      'Document the findings carefully in the notes for the next shift to review with the medical team',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'إعادة قياس العلامات الحيوية في جولة المراقبة الروتينية التالية ومقارنتها بخط أساس القبول',
+      'إعطاء سوائل فموية برشفات صغيرة متكررة وتشجيع النوم حتى تنكسر الحرارة طبيعياً ليلاً',
+      'التعرّف على إنتان محتمل، والتصعيد عاجلاً، والتجهيز للمزارع والمحاليل والمضادات الحيوية حسب الأوامر دون تأخير',
+      'توثيق النتائج بعناية في الملاحظات لتراجعها الوردية التالية مع الفريق الطبي',
+    ],
+    correctIndex: 2,
     rationale:
       'Fever, tachycardia, hypotension, fast breathing and new confusion in infection suggest sepsis with organ dysfunction. Early recognition and rapid escalation for the sepsis bundle save lives; waiting is dangerous.',
     rationaleAr:
@@ -628,13 +859,21 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'physiological-adaptation',
     topic: 'Stroke',
     stem: 'A patient suddenly develops facial droop, right arm weakness and slurred speech. What is the nurse’s priority action?',
+    stemAr:
+      'ظهر على مريض فجأة تدلّي في الوجه وضعف في الذراع اليمنى وكلام متلعثم. ما إجراء الممرض ذو الأولوية؟',
     options: [
-      'Offer water to check whether swallowing is safe',
+      'Let the patient rest in a quiet room and reassess the weakness and speech after lunch and medication',
+      'Ask the family to drive the patient to another hospital that has a larger neurology department',
+      'Offer small sips of water to check whether swallowing is safe before calling the medical team for review',
       'Note the time symptoms started or last known well, activate the stroke response urgently, and keep the patient nil by mouth until assessed',
-      'Let the patient rest and reassess after lunch',
-      'Ask the family to drive the patient to another hospital',
     ],
-    correctIndex: 1,
+    optionsAr: [
+      'ترك المريض يرتاح في غرفة هادئة وإعادة تقييم الضعف والكلام بعد الغداء والدواء',
+      'طلب أن تقود الأسرة المريض إلى مستشفى آخر لديه قسم أعصاب أكبر',
+      'تقديم رشفات صغيرة من الماء للتحقق من سلامة البلع قبل استدعاء الفريق الطبي للمراجعة',
+      'تسجيل وقت بدء الأعراض أو آخر وقت كان فيه طبيعياً، وتفعيل استجابة الجلطات عاجلاً، ومنع الأكل والشرب حتى التقييم',
+    ],
+    correctIndex: 3,
     rationale:
       'Sudden face, arm and speech changes suggest stroke, where treatment is time-critical. Recording last-known-well time and activating the stroke team come first; oral intake waits until swallowing is assessed.',
     rationaleAr:
@@ -646,11 +885,19 @@ export const DIAGNOSTIC_QUESTIONS: DiagnosticQuestion[] = [
     category: 'physiological-adaptation',
     topic: 'Diabetic ketoacidosis',
     stem: 'A patient with diabetic ketoacidosis is dehydrated with deep rapid breathing. Potassium is 3.1 mmol/L before insulin is started. Why must the nurse escalate this result before insulin?',
+    stemAr:
+      'مريض بحماض الكيتون السكري جاف وتنفسه عميق سريع. البوتاسيوم 3.1 مليمول/لتر قبل بدء الأنسولين. لماذا يجب أن يصعّد الممرض هذه النتيجة قبل الأنسولين؟',
     options: [
-      'Insulin raises potassium, so the level is safe',
+      'The deep rapid breathing pattern will correct the potassium on its own as the acidosis gradually resolves',
       'Insulin drives potassium into cells and can worsen hypokalaemia, risking cardiac arrhythmia; potassium usually needs replacement first as ordered',
-      'Potassium has no effect on the heart',
-      'The breathing pattern will correct the potassium on its own',
+      'Insulin raises serum potassium as it corrects the acidosis, so a level of 3.1 is safe to proceed with treatment',
+      'Potassium has no meaningful effect on cardiac rhythm, so the result can be filed and repeated tomorrow',
+    ],
+    optionsAr: [
+      'نمط التنفس العميق السريع سيصحح البوتاسيوم من تلقاء نفسه مع زوال الحماض تدريجياً',
+      'الأنسولين يدفع البوتاسيوم داخل الخلايا وقد يفاقم نقصه، مخاطراً باضطراب نظم القلب؛ عادة يحتاج البوتاسيوم تعويضاً أولاً حسب الأوامر',
+      'الأنسولين يرفع بوتاسيوم الدم أثناء تصحيحه الحماض، لذا مستوى 3.1 آمن للمضي في العلاج',
+      'ليس للبوتاسيوم تأثير يُذكر على نظم القلب، لذا يمكن حفظ النتيجة وإعادتها غداً',
     ],
     correctIndex: 1,
     rationale:

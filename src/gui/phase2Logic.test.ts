@@ -16,7 +16,10 @@ import {
   matchesKeywords,
 } from './phase2Logic';
 
-function galaxy(completed: Set<string>, attempts: Record<string, { setId: string; score: number; total: number }> = {}) {
+function galaxy(
+  completed: Set<string>,
+  attempts: Record<string, { setId: string; score: number; total: number }> = {},
+) {
   return buildGalaxyNodes({
     levels: CURRICULUM_LEVELS,
     lessons: LESSON_INDEX,
@@ -63,7 +66,11 @@ describe('Skill Galaxy nodes', () => {
     const completed = new Set(level1.map((l) => l.id));
     const firstQuiz = QUIZ_INDEX.find((q) => q.level === 1)!;
     const nodes = galaxy(completed, {
-      [firstQuiz.id]: { setId: firstQuiz.id, score: firstQuiz.questionCount, total: firstQuiz.questionCount },
+      [firstQuiz.id]: {
+        setId: firstQuiz.id,
+        score: firstQuiz.questionCount,
+        total: firstQuiz.questionCount,
+      },
     });
     expect(nodes[0].completionPct).toBe(100);
     expect(nodes[0].masteryPct).toBe(100);
@@ -99,7 +106,10 @@ describe('daily missions', () => {
     expect(missions.map((m) => m.id)).toEqual(['reviews', 'lesson', 'diagnostic', 'streak']);
     expect(missions[0].state).toBe('done');
     expect(missions[0].progressLabel).toBe('0 due');
-    expect(missions[1].route).toEqual({ name: 'LessonDetail', params: { lessonId: nextLesson.id } });
+    expect(missions[1].route).toEqual({
+      name: 'LessonDetail',
+      params: { lessonId: nextLesson.id },
+    });
     expect(missions[2].route.name).toBe('NclexDiagnostic');
     expect(missions[2].detail).toContain(String(DIAGNOSTIC_QUESTIONS.length));
     expect(missions[3].state).toBe('todo');
@@ -128,7 +138,10 @@ describe('daily missions', () => {
     expect(missions[0].detail).toContain('3 missed questions');
     expect(missions[0].detail).toContain('4 flashcards');
     expect(missions[2].title).toContain('Pharmacological');
-    expect(missions[2].route).toEqual({ name: 'LessonDetail', params: { lessonId: nextLesson.id } });
+    expect(missions[2].route).toEqual({
+      name: 'LessonDetail',
+      params: { lessonId: nextLesson.id },
+    });
     expect(missions[3].state).toBe('done');
     expect(missions[3].title).toContain('6-day streak');
   });
@@ -149,8 +162,16 @@ describe('daily missions', () => {
 
 describe('micro-challenges', () => {
   it('is deterministic for a day, mixes right/wrong proposals, and uses real options', () => {
-    const a = buildMicroChallenges({ questions: DIAGNOSTIC_QUESTIONS, day: '2026-12-06', count: 5 });
-    const b = buildMicroChallenges({ questions: DIAGNOSTIC_QUESTIONS, day: '2026-12-06', count: 5 });
+    const a = buildMicroChallenges({
+      questions: DIAGNOSTIC_QUESTIONS,
+      day: '2026-12-06',
+      count: 5,
+    });
+    const b = buildMicroChallenges({
+      questions: DIAGNOSTIC_QUESTIONS,
+      day: '2026-12-06',
+      count: 5,
+    });
     expect(a).toEqual(b);
     expect(a).toHaveLength(5);
     expect(new Set(a.map((c) => c.question.id)).size).toBe(5);
@@ -208,9 +229,7 @@ describe('body-map systems', () => {
     expect(
       cardiovascular.lessons.some((lesson) => /heart|cardiac|coronary/i.test(lesson.title)),
     ).toBe(true);
-    const linkedIds = new Set(
-      cardiovascular.lessons.map((l) => l.quizSetId).filter(Boolean),
-    );
+    const linkedIds = new Set(cardiovascular.lessons.map((l) => l.quizSetId).filter(Boolean));
     for (const id of linkedIds) {
       expect(cardiovascular.quizSets.some((quiz) => quiz.id === id)).toBe(true);
     }

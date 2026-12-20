@@ -14,7 +14,8 @@
 // which starts a new version back at `draft` and leaves the approval history in
 // place, so a change can never be published silently.
 
-export type ClinicalStage = 'draft' | 'clinical_review' | 'safety_review' | 'approved' | 'published' | 'retired';
+export type ClinicalStage =
+  'draft' | 'clinical_review' | 'safety_review' | 'approved' | 'published' | 'retired';
 
 export type ClinicalKind =
   | 'skill'
@@ -101,7 +102,8 @@ export function isReviewRequired(record: Pick<ClinicalRecord, 'stage'>): boolean
 
 /** Badge text for a card or a queue row. */
 export function clinicalLabel(record: Pick<ClinicalRecord, 'stage' | 'version'>): string {
-  if (isReviewRequired(record)) return `${REVIEW_REQUIRED_LABEL} · ${STAGE_LABELS[record.stage]} v${record.version}`;
+  if (isReviewRequired(record))
+    return `${REVIEW_REQUIRED_LABEL} · ${STAGE_LABELS[record.stage]} v${record.version}`;
   return `${STAGE_LABELS[record.stage]} v${record.version}`;
 }
 
@@ -160,12 +162,17 @@ export function advanceBlocker(record: ClinicalRecord): string | null {
 export function advance(record: ClinicalRecord, input: AdvanceInput): AdvanceResult {
   const target = nextStage(record.stage);
   if (!target) return { ok: false, record, reason: 'The record is retired.' };
-  if (!has(record.source)) return { ok: false, record, reason: 'Record the source before the content leaves draft.' };
+  if (!has(record.source))
+    return { ok: false, record, reason: 'Record the source before the content leaves draft.' };
   if (!has(input.actor)) return { ok: false, record, reason: 'A review needs a named person.' };
   if (!has(input.at)) return { ok: false, record, reason: 'A review needs a date.' };
   const required = ROLE_FOR_STAGE[target];
   if (required && input.role !== required) {
-    return { ok: false, record, reason: `Only a ${required.replace('_', ' ')} can move this to ${target}.` };
+    return {
+      ok: false,
+      record,
+      reason: `Only a ${required.replace('_', ' ')} can move this to ${target}.`,
+    };
   }
   if (CLINICIAN_STAGES.includes(target) && !has(input.credentials)) {
     return {
@@ -224,7 +231,8 @@ export function revise(record: ClinicalRecord, input: ReviseInput): AdvanceResul
   if (!has(input.version) || input.version === record.version) {
     return { ok: false, record, reason: 'A revision needs a new version number.' };
   }
-  if (!has(input.note)) return { ok: false, record, reason: 'A revision needs a note saying what changed.' };
+  if (!has(input.note))
+    return { ok: false, record, reason: 'A revision needs a note saying what changed.' };
   const next: ClinicalRecord = {
     ...record,
     version: input.version,
@@ -239,7 +247,14 @@ export function revise(record: ClinicalRecord, input: ReviseInput): AdvanceResul
     notes: input.note,
     history: [
       ...record.history,
-      { stage: 'draft', at: input.at, actor: input.actor, role: 'author', version: input.version, note: input.note },
+      {
+        stage: 'draft',
+        at: input.at,
+        actor: input.actor,
+        role: 'author',
+        version: input.version,
+        note: input.note,
+      },
     ],
   };
   return { ok: true, record: next };
@@ -252,7 +267,10 @@ export function pendingClinicalReview(records: ClinicalRecord[]): ClinicalRecord
 
 /** How many records sit in each stage, for the dashboard. */
 export function stageCounts(records: ClinicalRecord[]): Record<ClinicalStage, number> {
-  const counts = Object.fromEntries(STAGE_ORDER.map((stage) => [stage, 0])) as Record<ClinicalStage, number>;
+  const counts = Object.fromEntries(STAGE_ORDER.map((stage) => [stage, 0])) as Record<
+    ClinicalStage,
+    number
+  >;
   for (const record of records) counts[record.stage] += 1;
   return counts;
 }
@@ -261,8 +279,10 @@ export function stageCounts(records: ClinicalRecord[]): Record<ClinicalStage, nu
 export function clinicalLine(record: ClinicalRecord): string {
   const parts = [clinicalLabel(record), `source: ${record.source || 'not recorded'}`];
   if (record.reference) parts.push(`ref: ${record.reference}`);
-  if (record.clinicalReviewer) parts.push(`clinical: ${record.clinicalReviewer} ${record.clinicalReviewDate ?? ''}`.trim());
-  if (record.safetyReviewer) parts.push(`safety: ${record.safetyReviewer} ${record.safetyReviewDate ?? ''}`.trim());
+  if (record.clinicalReviewer)
+    parts.push(`clinical: ${record.clinicalReviewer} ${record.clinicalReviewDate ?? ''}`.trim());
+  if (record.safetyReviewer)
+    parts.push(`safety: ${record.safetyReviewer} ${record.safetyReviewDate ?? ''}`.trim());
   if (record.approvedByCredentials) parts.push(`credentials: ${record.approvedByCredentials}`);
   return parts.join(' · ');
 }

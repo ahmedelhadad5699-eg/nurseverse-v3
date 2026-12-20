@@ -3,7 +3,9 @@ import { SCENARIOS } from '../data/scenarios';
 import { WARD_SHIFT } from '../data/shifts';
 import type { Scenario } from './simulation';
 
-const registry: Record<string, Scenario> = Object.fromEntries(SCENARIOS.map((scenario) => [scenario.id, scenario]));
+const registry: Record<string, Scenario> = Object.fromEntries(
+  SCENARIOS.map((scenario) => [scenario.id, scenario]),
+);
 
 test('a shift starts with every bed alive and unseen', () => {
   const run = startShift(WARD_SHIFT, registry);
@@ -30,11 +32,22 @@ test('time passes for the beds you are not standing at', () => {
 test('deterioration alerts fire for unattended beds', () => {
   let run = startShift(WARD_SHIFT, registry);
   run = openPatient(run, WARD_SHIFT, registry, 'bed-1-dka');
-  for (const id of ['assess-abcde', 'check-glucose-ketones', 'send-labs', 'check-potassium', 'start-fluids', 'start-insulin']) {
+  for (const id of [
+    'assess-abcde',
+    'check-glucose-ketones',
+    'send-labs',
+    'check-potassium',
+    'start-fluids',
+    'start-insulin',
+  ]) {
     run = doAction(run, WARD_SHIFT, registry, 'bed-1-dka', id);
   }
   expect(run.alerts.length).toBeGreaterThan(0);
-  expect(run.alerts.some((alert) => alert.patientId === 'bed-2-pph' || alert.patientId === 'bed-3-sepsis')).toBe(true);
+  expect(
+    run.alerts.some(
+      (alert) => alert.patientId === 'bed-2-pph' || alert.patientId === 'bed-3-sepsis',
+    ),
+  ).toBe(true);
 });
 
 test('seeing the sickest beds first scores higher on prioritisation', () => {
@@ -50,7 +63,8 @@ test('seeing the sickest beds first scores higher on prioritisation', () => {
   bad = openPatient(bad, WARD_SHIFT, registry, 'bed-1-dka');
   const badReport = finishShift(bad, WARD_SHIFT, registry);
 
-  const pick = (report: typeof goodReport, id: string) => report.categories.find((category) => category.id === id)!.pct;
+  const pick = (report: typeof goodReport, id: string) =>
+    report.categories.find((category) => category.id === id)!.pct;
   expect(pick(goodReport, 'prioritisation')).toBeGreaterThan(pick(badReport, 'prioritisation'));
   expect(pick(goodReport, 'safety')).toBeGreaterThanOrEqual(pick(badReport, 'safety'));
 });

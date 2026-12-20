@@ -73,9 +73,7 @@ describe('shipped state: honest and closed', () => {
       open: false,
     });
     expect(renderableLiveWorkshops()).toEqual([]);
-    expect(
-      renderableLiveWorkshops([workshop], SHIPPED_PARTNER_FLAGS, [], NOW),
-    ).toEqual([]);
+    expect(renderableLiveWorkshops([workshop], SHIPPED_PARTNER_FLAGS, [], NOW)).toEqual([]);
   });
 
   it('workshop model carries no price or booking/payment field', () => {
@@ -95,12 +93,7 @@ describe('live-workshop gate', () => {
     expect(canRenderLiveWorkshop(workshop, ALL_ON, [unverifiedTrainer], NOW)).toBe(false);
     // Partner verified for a different program does not open workshops.
     expect(
-      canRenderLiveWorkshop(
-        workshop,
-        ALL_ON,
-        [{ ...verifiedTrainer, program: 'jobs-board' }],
-        NOW,
-      ),
+      canRenderLiveWorkshop(workshop, ALL_ON, [{ ...verifiedTrainer, program: 'jobs-board' }], NOW),
     ).toBe(false);
   });
 
@@ -114,8 +107,12 @@ describe('live-workshop gate', () => {
         NOW,
       ),
     ).toBe(false);
-    expect(canRenderLiveWorkshop({ ...workshop, status: 'draft' }, ALL_ON, registry, NOW)).toBe(false);
-    expect(canRenderLiveWorkshop({ ...workshop, status: 'cancelled' }, ALL_ON, registry, NOW)).toBe(false);
+    expect(canRenderLiveWorkshop({ ...workshop, status: 'draft' }, ALL_ON, registry, NOW)).toBe(
+      false,
+    );
+    expect(canRenderLiveWorkshop({ ...workshop, status: 'cancelled' }, ALL_ON, registry, NOW)).toBe(
+      false,
+    );
     expect(
       canRenderLiveWorkshop({ ...workshop, endsAt: workshop.startsAt }, ALL_ON, registry, NOW),
     ).toBe(false);
@@ -202,7 +199,9 @@ describe('workshop program copy', () => {
       expect(arabic).toMatch(ARABIC);
     }
     expect(info?.gateEn).toMatch(/no workshops, dates, prices or partners/i);
-    expect(info?.gateEn).toMatch(/not a guarantee of competence, certification, a job or a licence/i);
+    expect(info?.gateEn).toMatch(
+      /not a guarantee of competence, certification, a job or a licence/i,
+    );
     expect(info?.whoPaysEn).toMatch(/never a recruitment fee/i);
   });
 

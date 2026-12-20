@@ -26,7 +26,8 @@ import { advance, isReviewRequired, STAGE_LABELS } from './clinicalReview';
 import type { AuditedRecord } from './contentAudit';
 import { recordModification } from './contentAudit';
 
-export type AuthorableKind = 'lesson' | 'question' | 'skill' | 'scenario' | 'case' | 'exam' | 'remediation_path';
+export type AuthorableKind =
+  'lesson' | 'question' | 'skill' | 'scenario' | 'case' | 'exam' | 'remediation_path';
 
 export const KIND_LABELS: Record<AuthorableKind, string> = {
   lesson: 'Lesson',
@@ -52,17 +53,47 @@ export interface FieldSpec {
 }
 
 const EVIDENCE_FIELDS: FieldSpec[] = [
-  { key: 'source', label: 'Source', type: 'text', required: true, help: 'Where the clinical facts come from.' },
-  { key: 'reference', label: 'Reference', type: 'text', required: false, help: 'Section, page or URL inside that source.' },
-  { key: 'objective', label: 'Objective', type: 'longtext', required: true, help: 'What the learner should be able to do afterwards.' },
-  { key: 'competencyIds', label: 'Competencies', type: 'refs', required: true, help: 'At least one competency this content counts towards.' },
+  {
+    key: 'source',
+    label: 'Source',
+    type: 'text',
+    required: true,
+    help: 'Where the clinical facts come from.',
+  },
+  {
+    key: 'reference',
+    label: 'Reference',
+    type: 'text',
+    required: false,
+    help: 'Section, page or URL inside that source.',
+  },
+  {
+    key: 'objective',
+    label: 'Objective',
+    type: 'longtext',
+    required: true,
+    help: 'What the learner should be able to do afterwards.',
+  },
+  {
+    key: 'competencyIds',
+    label: 'Competencies',
+    type: 'refs',
+    required: true,
+    help: 'At least one competency this content counts towards.',
+  },
 ];
 
 /** What each kind of content must carry before it can be published. */
 export const AUTHORING_SCHEMA: Record<AuthorableKind, FieldSpec[]> = {
   lesson: [
     { key: 'summary', label: 'Summary', type: 'longtext', required: true },
-    { key: 'sections', label: 'Sections', type: 'list', required: true, help: 'One section per line.' },
+    {
+      key: 'sections',
+      label: 'Sections',
+      type: 'list',
+      required: true,
+      help: 'One section per line.',
+    },
     { key: 'questionIds', label: 'Question set', type: 'refs', required: true },
     { key: 'estimatedMinutes', label: 'Minutes', type: 'number', required: true, min: 1, max: 240 },
     ...EVIDENCE_FIELDS,
@@ -72,13 +103,25 @@ export const AUTHORING_SCHEMA: Record<AuthorableKind, FieldSpec[]> = {
     { key: 'options', label: 'Options', type: 'list', required: true, help: 'At least two.' },
     { key: 'correctIndex', label: 'Correct option', type: 'number', required: true, min: 0 },
     { key: 'points', label: 'Points', type: 'number', required: true, min: 1, max: 100 },
-    { key: 'difficulty', label: 'Difficulty', type: 'choice', required: true, options: ['easy', 'moderate', 'hard'] },
+    {
+      key: 'difficulty',
+      label: 'Difficulty',
+      type: 'choice',
+      required: true,
+      options: ['easy', 'moderate', 'hard'],
+    },
     ...EVIDENCE_FIELDS,
   ],
   skill: [
     { key: 'steps', label: 'Steps', type: 'list', required: true },
     { key: 'equipment', label: 'Equipment', type: 'list', required: false },
-    { key: 'criticalSteps', label: 'Critical steps', type: 'list', required: true, help: 'Steps that fail the attempt if missed.' },
+    {
+      key: 'criticalSteps',
+      label: 'Critical steps',
+      type: 'list',
+      required: true,
+      help: 'Steps that fail the attempt if missed.',
+    },
     { key: 'passScore', label: 'Pass score %', type: 'number', required: true, min: 1, max: 100 },
     ...EVIDENCE_FIELDS,
   ],
@@ -90,22 +133,53 @@ export const AUTHORING_SCHEMA: Record<AuthorableKind, FieldSpec[]> = {
     ...EVIDENCE_FIELDS,
   ],
   case: [
-    { key: 'templateId', label: 'Case template', type: 'text', required: true, help: 'The generated-case template this case is built from.' },
-    { key: 'difficulty', label: 'Difficulty', type: 'choice', required: true, options: ['easy', 'moderate', 'hard'] },
+    {
+      key: 'templateId',
+      label: 'Case template',
+      type: 'text',
+      required: true,
+      help: 'The generated-case template this case is built from.',
+    },
+    {
+      key: 'difficulty',
+      label: 'Difficulty',
+      type: 'choice',
+      required: true,
+      options: ['easy', 'moderate', 'hard'],
+    },
     { key: 'minutes', label: 'Minutes', type: 'number', required: true, min: 1, max: 240 },
     ...EVIDENCE_FIELDS,
   ],
   exam: [
-    { key: 'questionIds', label: 'Questions', type: 'refs', required: true, help: 'At least one question.' },
+    {
+      key: 'questionIds',
+      label: 'Questions',
+      type: 'refs',
+      required: true,
+      help: 'At least one question.',
+    },
     { key: 'totalPoints', label: 'Total points', type: 'number', required: true, min: 1 },
     { key: 'passMark', label: 'Pass mark', type: 'number', required: true, min: 1 },
-    { key: 'minutes', label: 'Time limit (minutes)', type: 'number', required: true, min: 1, max: 480 },
+    {
+      key: 'minutes',
+      label: 'Time limit (minutes)',
+      type: 'number',
+      required: true,
+      min: 1,
+      max: 480,
+    },
     ...EVIDENCE_FIELDS,
   ],
   remediation_path: [
     { key: 'triggerCompetencyId', label: 'Competency', type: 'text', required: true },
     { key: 'threshold', label: 'Below score %', type: 'number', required: true, min: 1, max: 100 },
-    { key: 'steps', label: 'Steps', type: 'refs', required: true, help: 'Ordered content ids: lesson, question, skill, scenario.' },
+    {
+      key: 'steps',
+      label: 'Steps',
+      type: 'refs',
+      required: true,
+      help: 'Ordered content ids: lesson, question, skill, scenario.',
+    },
     ...EVIDENCE_FIELDS,
   ],
 };
@@ -152,26 +226,39 @@ export interface ValidationContext {
 
 export function asList(value: unknown): string[] {
   if (Array.isArray(value)) return value.map((v) => String(v)).filter((v) => v.trim().length > 0);
-  if (typeof value === 'string') return value.split('\n').map((v) => v.trim()).filter(Boolean);
+  if (typeof value === 'string')
+    return value
+      .split('\n')
+      .map((v) => v.trim())
+      .filter(Boolean);
   return [];
 }
 
 function asNumber(value: unknown): number | null {
   if (typeof value === 'number' && Number.isFinite(value)) return value;
-  if (typeof value === 'string' && value.trim() !== '' && Number.isFinite(Number(value))) return Number(value);
+  if (typeof value === 'string' && value.trim() !== '' && Number.isFinite(Number(value)))
+    return Number(value);
   return null;
 }
 
 const EVIDENCE_KEYS = new Set(['source', 'reference', 'objective', 'competencyIds']);
 
 /** Validate one record. Errors block publication; warnings are shown and do not. */
-export function validateContent(content: AuthorableContent, ctx: ValidationContext): ValidationIssue[] {
+export function validateContent(
+  content: AuthorableContent,
+  ctx: ValidationContext,
+): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
   const schema = AUTHORING_SCHEMA[content.kind];
   const fields = content.fields;
 
   if (!content.title.trim()) {
-    issues.push({ code: 'missing_field', severity: 'error', field: 'title', message: 'A title is required.' });
+    issues.push({
+      code: 'missing_field',
+      severity: 'error',
+      field: 'title',
+      message: 'A title is required.',
+    });
   }
 
   for (const spec of schema) {
@@ -195,18 +282,38 @@ export function validateContent(content: AuthorableContent, ctx: ValidationConte
     if (spec.type === 'number') {
       const n = asNumber(value);
       if (n === null) {
-        issues.push({ code: 'missing_field', severity: 'error', field: spec.key, message: `${spec.label} must be a number.` });
+        issues.push({
+          code: 'missing_field',
+          severity: 'error',
+          field: spec.key,
+          message: `${spec.label} must be a number.`,
+        });
       } else {
         if (spec.min !== undefined && n < spec.min) {
-          issues.push({ code: 'impossible_scoring', severity: 'error', field: spec.key, message: `${spec.label} cannot be below ${spec.min}.` });
+          issues.push({
+            code: 'impossible_scoring',
+            severity: 'error',
+            field: spec.key,
+            message: `${spec.label} cannot be below ${spec.min}.`,
+          });
         }
         if (spec.max !== undefined && n > spec.max) {
-          issues.push({ code: 'unsafe_scoring', severity: 'error', field: spec.key, message: `${spec.label} cannot be above ${spec.max}.` });
+          issues.push({
+            code: 'unsafe_scoring',
+            severity: 'error',
+            field: spec.key,
+            message: `${spec.label} cannot be above ${spec.max}.`,
+          });
         }
       }
     }
     if (spec.type === 'choice' && spec.options && !spec.options.includes(String(value))) {
-      issues.push({ code: 'missing_field', severity: 'error', field: spec.key, message: `${spec.label} must be one of: ${spec.options.join(', ')}.` });
+      issues.push({
+        code: 'missing_field',
+        severity: 'error',
+        field: spec.key,
+        message: `${spec.label} must be one of: ${spec.options.join(', ')}.`,
+      });
     }
   }
 
@@ -214,7 +321,12 @@ export function validateContent(content: AuthorableContent, ctx: ValidationConte
     const options = asList(fields.options);
     const correct = asNumber(fields.correctIndex);
     if (options.length > 0 && options.length < 2) {
-      issues.push({ code: 'missing_field', severity: 'error', field: 'options', message: 'A question needs at least two options.' });
+      issues.push({
+        code: 'missing_field',
+        severity: 'error',
+        field: 'options',
+        message: 'A question needs at least two options.',
+      });
     }
     if (correct !== null && options.length > 0 && (correct < 0 || correct >= options.length)) {
       issues.push({
@@ -226,7 +338,12 @@ export function validateContent(content: AuthorableContent, ctx: ValidationConte
     }
     const duplicates = options.filter((o, i) => options.indexOf(o) !== i);
     if (duplicates.length > 0) {
-      issues.push({ code: 'unsafe_scoring', severity: 'warning', field: 'options', message: `Duplicate options: ${duplicates.join(', ')}.` });
+      issues.push({
+        code: 'unsafe_scoring',
+        severity: 'warning',
+        field: 'options',
+        message: `Duplicate options: ${duplicates.join(', ')}.`,
+      });
     }
   }
 
@@ -236,7 +353,12 @@ export function validateContent(content: AuthorableContent, ctx: ValidationConte
     const pass = asNumber(fields.passMark);
     const missing = ids.filter((id) => !ctx.knownIds.has(id));
     if (missing.length > 0) {
-      issues.push({ code: 'broken_mapping', severity: 'error', field: 'questionIds', message: `Questions that do not exist: ${missing.join(', ')}.` });
+      issues.push({
+        code: 'broken_mapping',
+        severity: 'error',
+        field: 'questionIds',
+        message: `Questions that do not exist: ${missing.join(', ')}.`,
+      });
     }
     if (ctx.questionPoints && ids.length > 0) {
       const sum = ids.reduce((acc, id) => acc + (ctx.questionPoints?.[id] ?? 0), 0);
@@ -271,14 +393,24 @@ export function validateContent(content: AuthorableContent, ctx: ValidationConte
     const steps = asList(fields.steps);
     const missing = steps.filter((id) => !ctx.knownIds.has(id));
     if (missing.length > 0) {
-      issues.push({ code: 'broken_mapping', severity: 'error', field: 'steps', message: `Steps that do not exist: ${missing.join(', ')}.` });
+      issues.push({
+        code: 'broken_mapping',
+        severity: 'error',
+        field: 'steps',
+        message: `Steps that do not exist: ${missing.join(', ')}.`,
+      });
     }
   }
 
   if (content.kind === 'lesson') {
     const missing = asList(fields.questionIds).filter((id) => !ctx.knownIds.has(id));
     if (missing.length > 0) {
-      issues.push({ code: 'broken_mapping', severity: 'error', field: 'questionIds', message: `Questions that do not exist: ${missing.join(', ')}.` });
+      issues.push({
+        code: 'broken_mapping',
+        severity: 'error',
+        field: 'questionIds',
+        message: `Questions that do not exist: ${missing.join(', ')}.`,
+      });
     }
   }
 
@@ -304,7 +436,10 @@ export function errorCount(issues: ValidationIssue[]): number {
 }
 
 /** Why publication is refused right now, or null when it may proceed. */
-export function publishBlocker(content: AuthorableContent, issues: ValidationIssue[]): string | null {
+export function publishBlocker(
+  content: AuthorableContent,
+  issues: ValidationIssue[],
+): string | null {
   if (content.record.stage !== 'approved') {
     return `Cannot publish from ${STAGE_LABELS[content.record.stage]}. Content must be approved by a named clinical reviewer first.`;
   }
@@ -359,7 +494,9 @@ export function buildPreview(content: AuthorableContent, issues: ValidationIssue
   return {
     title: content.title || '(untitled)',
     kind: content.kind,
-    banner: isReviewRequired(content.record) ? 'REVIEW REQUIRED — this is a preview of unapproved content' : null,
+    banner: isReviewRequired(content.record)
+      ? 'REVIEW REQUIRED — this is a preview of unapproved content'
+      : null,
     blocks,
     issues,
   };
@@ -386,8 +523,10 @@ export interface RollbackResult {
 export function rollback(content: AuthorableContent, input: RollbackInput): RollbackResult {
   const target = content.versions.find((v) => v.version === input.toVersion);
   if (!target) return { ok: false, error: `Version ${input.toVersion} does not exist.` };
-  if (input.toVersion === content.record.version) return { ok: false, error: 'That version is already current.' };
-  if (!input.reason.trim()) return { ok: false, error: 'A rollback needs a reason so the trail explains itself.' };
+  if (input.toVersion === content.record.version)
+    return { ok: false, error: 'That version is already current.' };
+  if (!input.reason.trim())
+    return { ok: false, error: 'A rollback needs a reason so the trail explains itself.' };
 
   const fields = { ...target.fields };
   const nextVersion = nextVersionNumber(content.record.version);
@@ -408,7 +547,10 @@ export function rollback(content: AuthorableContent, input: RollbackInput): Roll
     source: String(fields.source ?? content.record.source ?? ''),
     reference: fields.reference === undefined ? content.record.reference : String(fields.reference),
     objective: fields.objective === undefined ? content.record.objective : String(fields.objective),
-    competencyIds: fields.competencyIds === undefined ? content.record.competencyIds : asList(fields.competencyIds),
+    competencyIds:
+      fields.competencyIds === undefined
+        ? content.record.competencyIds
+        : asList(fields.competencyIds),
   };
   const modification = recordModification(content.record, after, {
     actor: input.actor,
@@ -464,12 +606,23 @@ export function authoringAdvance(
     record.stage === 'published' && !content.versions.some((v) => v.version === record.version)
       ? [
           ...content.versions,
-          { version: record.version, at: input.at, actor: input.actor, stage: 'published' as ClinicalStage, fields: { ...content.fields }, note: input.note },
+          {
+            version: record.version,
+            at: input.at,
+            actor: input.actor,
+            stage: 'published' as ClinicalStage,
+            fields: { ...content.fields },
+            note: input.note,
+          },
         ]
       : content.versions;
   return {
     ok: true,
-    content: { ...content, record: { ...record, changeHistory: content.record.changeHistory }, versions },
+    content: {
+      ...content,
+      record: { ...record, changeHistory: content.record.changeHistory },
+      versions,
+    },
   };
 }
 
@@ -480,7 +633,16 @@ export function authoringAdvance(
  */
 export function applyDecisions(
   base: ClinicalRecord,
-  rows: { item_id: string; to_stage: ClinicalStage; version: string; reviewer_name: string; reviewer_role: string; decided_at: string; notes?: string | null; reviewer_credentials?: string | null }[],
+  rows: {
+    item_id: string;
+    to_stage: ClinicalStage;
+    version: string;
+    reviewer_name: string;
+    reviewer_role: string;
+    decided_at: string;
+    notes?: string | null;
+    reviewer_credentials?: string | null;
+  }[],
 ): ClinicalRecord {
   // Only decisions recorded against the version in hand move that version. A new
   // draft (say 1.1) of content approved at 1.0 is a draft: the 1.0 approval signed
@@ -536,11 +698,17 @@ export interface ReviseInput {
  * one. Editing approved content without this is exactly what the audit trail
  * forbids, so the screen offers no other path.
  */
-export function reviseContent(content: AuthorableContent, input: ReviseInput): { ok: boolean; content?: AuthorableContent; error?: string } {
-  if (!input.note.trim()) return { ok: false, error: 'A new version needs a note saying what is changing.' };
+export function reviseContent(
+  content: AuthorableContent,
+  input: ReviseInput,
+): { ok: boolean; content?: AuthorableContent; error?: string } {
+  if (!input.note.trim())
+    return { ok: false, error: 'A new version needs a note saying what is changing.' };
   if (!input.actor.trim()) return { ok: false, error: 'A new version needs a named author.' };
   const nextVersion = nextVersionNumber(content.record.version);
-  const frozen: ContentVersion[] = content.versions.some((v) => v.version === content.record.version)
+  const frozen: ContentVersion[] = content.versions.some(
+    (v) => v.version === content.record.version,
+  )
     ? content.versions
     : [
         ...content.versions,

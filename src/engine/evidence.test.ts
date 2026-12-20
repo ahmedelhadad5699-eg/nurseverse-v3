@@ -1,17 +1,45 @@
-import { addEvidence, allStates, explainChange, overallMastery, recentEvidence, recencyWeight, stateFor, weakCompetencies } from './evidence';
+import {
+  addEvidence,
+  allStates,
+  explainChange,
+  overallMastery,
+  recentEvidence,
+  recencyWeight,
+  stateFor,
+  weakCompetencies,
+} from './evidence';
 import type { EvidenceRecord } from './evidence';
 
 const NOW = '2026-12-05T12:00:00.000Z';
 
 function records(): EvidenceRecord[] {
   let list: EvidenceRecord[] = [];
-  list = addEvidence(list, { competencyId: 'medication-safety', source: 'question', sourceId: 'quiz-1', score: 50, atISO: '2026-11-01T10:00:00.000Z' });
-  list = addEvidence(list, { competencyId: 'medication-safety', source: 'skill', sourceId: 'skill-med-rights', score: 90, atISO: '2026-12-04T10:00:00.000Z', note: 'all seven rights checked' });
+  list = addEvidence(list, {
+    competencyId: 'medication-safety',
+    source: 'question',
+    sourceId: 'quiz-1',
+    score: 50,
+    atISO: '2026-11-01T10:00:00.000Z',
+  });
+  list = addEvidence(list, {
+    competencyId: 'medication-safety',
+    source: 'skill',
+    sourceId: 'skill-med-rights',
+    score: 90,
+    atISO: '2026-12-04T10:00:00.000Z',
+    note: 'all seven rights checked',
+  });
   return list;
 }
 
 test('a lesson read is exposure, never evidence', () => {
-  const list = addEvidence([], { competencyId: 'clinical-judgment', source: 'lesson', sourceId: 'L01', score: 100, atISO: NOW });
+  const list = addEvidence([], {
+    competencyId: 'clinical-judgment',
+    source: 'lesson',
+    sourceId: 'L01',
+    score: 100,
+    atISO: NOW,
+  });
   const state = stateFor('clinical-judgment', list, NOW);
   expect(state.mastery).toBe(0);
   expect(state.scoredCount).toBe(0);
@@ -34,24 +62,72 @@ test('mastery follows the recent, better result', () => {
 test('confidence grows with the amount of scored evidence', () => {
   let list: EvidenceRecord[] = [];
   expect(stateFor('patient-safety', list, NOW).confidence).toBe('none');
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'question', sourceId: 'q1', score: 70, atISO: NOW });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'question',
+    sourceId: 'q1',
+    score: 70,
+    atISO: NOW,
+  });
   expect(stateFor('patient-safety', list, NOW).confidence).toBe('low');
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'exam', sourceId: 'e1', score: 70, atISO: NOW });
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'exam', sourceId: 'e2', score: 70, atISO: NOW });
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'exam', sourceId: 'e3', score: 70, atISO: NOW });
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'exam', sourceId: 'e4', score: 70, atISO: NOW });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'exam',
+    sourceId: 'e1',
+    score: 70,
+    atISO: NOW,
+  });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'exam',
+    sourceId: 'e2',
+    score: 70,
+    atISO: NOW,
+  });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'exam',
+    sourceId: 'e3',
+    score: 70,
+    atISO: NOW,
+  });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'exam',
+    sourceId: 'e4',
+    score: 70,
+    atISO: NOW,
+  });
   expect(stateFor('patient-safety', list, NOW).confidence).toBe('high');
 });
 
 test('percent and fraction scores are both accepted', () => {
-  const list = addEvidence([], { competencyId: 'infection-control', source: 'skill', sourceId: 's', score: 0.8, atISO: NOW });
+  const list = addEvidence([], {
+    competencyId: 'infection-control',
+    source: 'skill',
+    sourceId: 's',
+    score: 0.8,
+    atISO: NOW,
+  });
   expect(stateFor('infection-control', list, NOW).mastery).toBe(80);
 });
 
 test('weak competencies need evidence and sort by mastery', () => {
   let list: EvidenceRecord[] = [];
-  list = addEvidence(list, { competencyId: 'medication-safety', source: 'question', sourceId: 'q', score: 30, atISO: NOW });
-  list = addEvidence(list, { competencyId: 'patient-safety', source: 'question', sourceId: 'q2', score: 45, atISO: NOW });
+  list = addEvidence(list, {
+    competencyId: 'medication-safety',
+    source: 'question',
+    sourceId: 'q',
+    score: 30,
+    atISO: NOW,
+  });
+  list = addEvidence(list, {
+    competencyId: 'patient-safety',
+    source: 'question',
+    sourceId: 'q2',
+    score: 45,
+    atISO: NOW,
+  });
   const states = allStates(list, NOW);
   const weak = weakCompetencies(states);
   expect(weak.map((state) => state.id)).toEqual(['medication-safety', 'patient-safety']);
@@ -75,7 +151,13 @@ test('overall mastery ignores competencies without evidence', () => {
 
 test('recent evidence excludes lesson reads', () => {
   let list = records();
-  list = addEvidence(list, { competencyId: 'medication-safety', source: 'lesson', sourceId: 'L', score: 100, atISO: '2026-12-05T11:00:00.000Z' });
+  list = addEvidence(list, {
+    competencyId: 'medication-safety',
+    source: 'lesson',
+    sourceId: 'L',
+    score: 100,
+    atISO: '2026-12-05T11:00:00.000Z',
+  });
   expect(recentEvidence(list).every((record) => record.source !== 'lesson')).toBe(true);
   expect(recentEvidence(list)[0].source).toBe('skill');
 });

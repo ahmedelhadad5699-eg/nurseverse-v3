@@ -27,7 +27,10 @@ const record = (over: Partial<ClinicalRecord> = {}): AuditedRecord => ({
   ...over,
 });
 
-const question = (fields: Record<string, unknown> = {}, over: Partial<AuthorableContent> = {}): AuthorableContent => ({
+const question = (
+  fields: Record<string, unknown> = {},
+  over: Partial<AuthorableContent> = {},
+): AuthorableContent => ({
   id: 'q1',
   kind: 'question',
   title: 'Early shock',
@@ -65,7 +68,9 @@ describe('validation', () => {
 
   it('blocks a question whose correct option is outside the option list', () => {
     const issues = validateContent(question({ correctIndex: 5 }), ctx);
-    expect(issues.some((i) => i.code === 'impossible_scoring' && i.field === 'correctIndex')).toBe(true);
+    expect(issues.some((i) => i.code === 'impossible_scoring' && i.field === 'correctIndex')).toBe(
+      true,
+    );
   });
 
   it('flags missing evidence metadata separately from missing fields', () => {
@@ -93,7 +98,9 @@ describe('validation', () => {
       versions: [],
     };
     const issues = validateContent(lesson, ctx);
-    expect(issues.some((i) => i.code === 'broken_mapping' && i.message.includes('q-missing'))).toBe(true);
+    expect(issues.some((i) => i.code === 'broken_mapping' && i.message.includes('q-missing'))).toBe(
+      true,
+    );
   });
 
   it('catches exam arithmetic that cannot be satisfied', () => {
@@ -113,8 +120,13 @@ describe('validation', () => {
       record: record({ id: 'exam-1', kind: 'exam' }),
       versions: [],
     };
-    const issues = validateContent(exam, { knownIds: ctx.knownIds, questionPoints: { q1: 2, q2: 3 } });
-    expect(issues.some((i) => i.code === 'impossible_scoring' && i.field === 'totalPoints')).toBe(true);
+    const issues = validateContent(exam, {
+      knownIds: ctx.knownIds,
+      questionPoints: { q1: 2, q2: 3 },
+    });
+    expect(issues.some((i) => i.code === 'impossible_scoring' && i.field === 'totalPoints')).toBe(
+      true,
+    );
     expect(issues.some((i) => i.code === 'unsafe_scoring' && i.field === 'passMark')).toBe(true);
   });
 
@@ -186,42 +198,88 @@ describe('publication gate', () => {
   });
 
   it('refuses to publish approved content with validation errors', () => {
-    const approved = question({}, { record: record({ stage: 'approved', approvedBy: 'A. Reviewer', approvedByCredentials: 'RN, MSc' }) });
+    const approved = question(
+      {},
+      {
+        record: record({
+          stage: 'approved',
+          approvedBy: 'A. Reviewer',
+          approvedByCredentials: 'RN, MSc',
+        }),
+      },
+    );
     const blocker = publishBlocker(approved, validateContent(question({ correctIndex: 9 }), ctx));
     expect(blocker).toMatch(/validation error/i);
   });
 
   it('refuses to publish when the approval does not carry credentials', () => {
-    const approved = question({}, { record: record({ stage: 'approved', approvedBy: 'A. Reviewer' }) });
+    const approved = question(
+      {},
+      { record: record({ stage: 'approved', approvedBy: 'A. Reviewer' }) },
+    );
     expect(publishBlocker(approved, validateContent(approved, ctx))).toMatch(/credentials/i);
   });
 
   it('allows publication when approved, credentialed and valid', () => {
-    const approved = question({}, { record: record({ stage: 'approved', approvedBy: 'A. Reviewer', approvedByCredentials: 'RN, MSc' }) });
+    const approved = question(
+      {},
+      {
+        record: record({
+          stage: 'approved',
+          approvedBy: 'A. Reviewer',
+          approvedByCredentials: 'RN, MSc',
+        }),
+      },
+    );
     expect(publishBlocker(approved, validateContent(approved, ctx))).toBeNull();
   });
 });
 
 describe('stage moves', () => {
   it('will not advance without the role the stage needs', () => {
-    const result = authoringAdvance(question(), { actor: 'Editor', role: 'author', at: '2026-12-05' });
+    const result = authoringAdvance(question(), {
+      actor: 'Editor',
+      role: 'author',
+      at: '2026-12-05',
+    });
     expect(result.ok).toBe(true);
     expect(result.content?.record.stage).toBe('clinical_review');
-    const second = authoringAdvance(result.content!, { actor: 'Editor', role: 'author', at: '2026-12-05' });
+    const second = authoringAdvance(result.content!, {
+      actor: 'Editor',
+      role: 'author',
+      at: '2026-12-05',
+    });
     expect(second.ok).toBe(false);
     expect(second.error).toMatch(/clinical reviewer/i);
   });
 
   it('will not approve without credentials', () => {
     const inSafety = question({}, { record: record({ stage: 'safety_review' }) });
-    const result = authoringAdvance(inSafety, { actor: 'A. Reviewer', role: 'safety_reviewer', at: '2026-12-05' });
+    const result = authoringAdvance(inSafety, {
+      actor: 'A. Reviewer',
+      role: 'safety_reviewer',
+      at: '2026-12-05',
+    });
     expect(result.ok).toBe(false);
     expect(result.error).toMatch(/credentials/i);
   });
 
   it('records a published version once', () => {
-    const approved = question({}, { record: record({ stage: 'approved', approvedBy: 'A. Reviewer', approvedByCredentials: 'RN, MSc' }) });
-    const first = authoringAdvance(approved, { actor: 'Publisher', role: 'publisher', at: '2026-12-05' });
+    const approved = question(
+      {},
+      {
+        record: record({
+          stage: 'approved',
+          approvedBy: 'A. Reviewer',
+          approvedByCredentials: 'RN, MSc',
+        }),
+      },
+    );
+    const first = authoringAdvance(approved, {
+      actor: 'Publisher',
+      role: 'publisher',
+      at: '2026-12-05',
+    });
     expect(first.ok).toBe(true);
     expect(first.content?.versions).toHaveLength(1);
     expect(first.content?.versions[0].stage).toBe('published');
@@ -236,7 +294,10 @@ describe('preview', () => {
   });
 
   it('drops the banner once approved', () => {
-    const approved = question({}, { record: record({ stage: 'approved', approvedBy: 'A', approvedByCredentials: 'RN' }) });
+    const approved = question(
+      {},
+      { record: record({ stage: 'approved', approvedBy: 'A', approvedByCredentials: 'RN' }) },
+    );
     expect(buildPreview(approved, []).banner).toBeNull();
   });
 });
@@ -245,10 +306,28 @@ describe('versions and rollback', () => {
   const published: AuthorableContent = question(
     { points: 5 },
     {
-      record: record({ stage: 'published', version: '1.1', approvedBy: 'A', approvedByCredentials: 'RN', approvedAt: '2026-11-01' }),
+      record: record({
+        stage: 'published',
+        version: '1.1',
+        approvedBy: 'A',
+        approvedByCredentials: 'RN',
+        approvedAt: '2026-11-01',
+      }),
       versions: [
-        { version: '1.0', at: '2026-10-01', actor: 'Author', stage: 'published', fields: { ...question().fields, points: 2 } },
-        { version: '1.1', at: '2026-11-01', actor: 'Author', stage: 'published', fields: { ...question().fields, points: 5 } },
+        {
+          version: '1.0',
+          at: '2026-10-01',
+          actor: 'Author',
+          stage: 'published',
+          fields: { ...question().fields, points: 2 },
+        },
+        {
+          version: '1.1',
+          at: '2026-11-01',
+          actor: 'Author',
+          stage: 'published',
+          fields: { ...question().fields, points: 5 },
+        },
       ],
     },
   );
@@ -259,7 +338,12 @@ describe('versions and rollback', () => {
   });
 
   it('rolls back to an old payload as a new draft and clears the approval', () => {
-    const result = rollback(published, { toVersion: '1.0', actor: 'Editor', at: '2026-12-05', reason: 'Points were inflated' });
+    const result = rollback(published, {
+      toVersion: '1.0',
+      actor: 'Editor',
+      at: '2026-12-05',
+      reason: 'Points were inflated',
+    });
     expect(result.ok).toBe(true);
     expect(result.content?.fields.points).toBe(2);
     expect(result.content?.record.version).toBe('1.2');
@@ -270,15 +354,21 @@ describe('versions and rollback', () => {
   });
 
   it('refuses a rollback with no reason', () => {
-    expect(rollback(published, { toVersion: '1.0', actor: 'Editor', at: '2026-12-05', reason: ' ' }).ok).toBe(false);
+    expect(
+      rollback(published, { toVersion: '1.0', actor: 'Editor', at: '2026-12-05', reason: ' ' }).ok,
+    ).toBe(false);
   });
 
   it('refuses to roll back to a version that does not exist', () => {
-    expect(rollback(published, { toVersion: '9.9', actor: 'Editor', at: '2026-12-05', reason: 'x' }).ok).toBe(false);
+    expect(
+      rollback(published, { toVersion: '9.9', actor: 'Editor', at: '2026-12-05', reason: 'x' }).ok,
+    ).toBe(false);
   });
 
   it('refuses to roll back to the current version', () => {
-    expect(rollback(published, { toVersion: '1.1', actor: 'Editor', at: '2026-12-05', reason: 'x' }).ok).toBe(false);
+    expect(
+      rollback(published, { toVersion: '1.1', actor: 'Editor', at: '2026-12-05', reason: 'x' }).ok,
+    ).toBe(false);
   });
 });
 
@@ -286,13 +376,23 @@ describe('revising published content', () => {
   const published: AuthorableContent = question(
     {},
     {
-      record: record({ stage: 'published', version: '1.0', approvedBy: 'A', approvedByCredentials: 'RN', approvedAt: '2026-11-01' }),
+      record: record({
+        stage: 'published',
+        version: '1.0',
+        approvedBy: 'A',
+        approvedByCredentials: 'RN',
+        approvedAt: '2026-11-01',
+      }),
       versions: [],
     },
   );
 
   it('freezes the published version and starts a draft one number up', () => {
-    const result = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Points were wrong' });
+    const result = reviseContent(published, {
+      actor: 'Author',
+      at: '2026-12-05',
+      note: 'Points were wrong',
+    });
     expect(result.ok).toBe(true);
     expect(result.content?.record.version).toBe('1.1');
     expect(result.content?.record.stage).toBe('draft');
@@ -301,12 +401,23 @@ describe('revising published content', () => {
   });
 
   it('refuses a revision with no note', () => {
-    expect(reviseContent(published, { actor: 'Author', at: '2026-12-05', note: '  ' }).ok).toBe(false);
+    expect(reviseContent(published, { actor: 'Author', at: '2026-12-05', note: '  ' }).ok).toBe(
+      false,
+    );
   });
 
   it('lets a published 1.0 be rolled back after 1.1 exists', () => {
-    const revised = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Points were wrong' });
-    const back = rollback(revised.content!, { toVersion: '1.0', actor: 'Editor', at: '2026-12-06', reason: 'Revision was wrong' });
+    const revised = reviseContent(published, {
+      actor: 'Author',
+      at: '2026-12-05',
+      note: 'Points were wrong',
+    });
+    const back = rollback(revised.content!, {
+      toVersion: '1.0',
+      actor: 'Editor',
+      at: '2026-12-06',
+      reason: 'Revision was wrong',
+    });
     expect(back.ok).toBe(true);
     expect(back.content?.record.version).toBe('1.2');
     expect(back.content?.record.stage).toBe('draft');
@@ -317,7 +428,13 @@ describe('server decisions and versions', () => {
   const published: AuthorableContent = question(
     {},
     {
-      record: record({ stage: 'published', version: '1.0', approvedBy: 'A', approvedByCredentials: 'RN', approvedAt: '2026-11-01' }),
+      record: record({
+        stage: 'published',
+        version: '1.0',
+        approvedBy: 'A',
+        approvedByCredentials: 'RN',
+        approvedAt: '2026-11-01',
+      }),
       versions: [],
     },
   );
@@ -340,7 +457,11 @@ describe('server decisions and versions', () => {
   });
 
   it('does not carry an approval from 1.0 onto a 1.1 draft', () => {
-    const revised = reviseContent(published, { actor: 'Author', at: '2026-12-05', note: 'Correct option index was wrong' });
+    const revised = reviseContent(published, {
+      actor: 'Author',
+      at: '2026-12-05',
+      note: 'Correct option index was wrong',
+    });
     const record = applyDecisions(revised.content!.record, [row('1.0', 'approved')]);
     expect(record.stage).toBe('draft');
     expect(record.version).toBe('1.1');

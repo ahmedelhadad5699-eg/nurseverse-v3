@@ -40,7 +40,11 @@ describe('content audit trail', () => {
 
   it('lists exactly the fields that changed', () => {
     const before = base();
-    const after = { ...base(), objective: 'Perform hand hygiene correctly at the five moments', version: '1.0.1' };
+    const after = {
+      ...base(),
+      objective: 'Perform hand hygiene correctly at the five moments',
+      version: '1.0.1',
+    };
     const changes = diffRecords(before, after);
     expect(changes.map((change) => change.field).sort()).toEqual(['objective', 'version']);
     expect(changes.find((change) => change.field === 'objective')?.to).toContain('correctly');
@@ -50,18 +54,31 @@ describe('content audit trail', () => {
     const record = audited();
     expect(recordModification(record, base(), { actor: 'Dr A', at, note: 'x' }).ok).toBe(false);
     const edited = { ...base(), objective: 'Changed objective' };
-    expect(recordModification(record, edited, { actor: ' ', at, note: 'x' }).reason).toMatch(/named person/);
-    expect(recordModification(record, edited, { actor: 'Dr A', at, note: '  ' }).reason).toMatch(/note/);
+    expect(recordModification(record, edited, { actor: ' ', at, note: 'x' }).reason).toMatch(
+      /named person/,
+    );
+    expect(recordModification(record, edited, { actor: 'Dr A', at, note: '  ' }).reason).toMatch(
+      /note/,
+    );
   });
 
   it('appends every modification with who, when and what', () => {
     const record = audited();
     const edited = { ...base(), reference: 'part III', version: '1.0.1' };
-    const result = recordModification(record, edited, { actor: 'Dr B', at, note: 'WHO renumbered the sections' });
+    const result = recordModification(record, edited, {
+      actor: 'Dr B',
+      at,
+      note: 'WHO renumbered the sections',
+    });
     expect(result.ok).toBe(true);
     expect(result.record.changeHistory).toHaveLength(3);
     const entry = result.record.changeHistory.find((item) => item.field === 'reference');
-    expect(entry).toMatchObject({ actor: 'Dr B', from: 'part II', to: 'part III', action: 'modify' });
+    expect(entry).toMatchObject({
+      actor: 'Dr B',
+      from: 'part II',
+      to: 'part III',
+      action: 'modify',
+    });
     expect(auditLines(result.record).join(' ')).toContain('WHO renumbered the sections');
   });
 
@@ -77,7 +94,11 @@ describe('content audit trail', () => {
       approvedByCredentials: 'RN, MSc',
     });
     const edited = { ...base(), stage: 'approved' as const, source: 'A different guideline' };
-    const result = recordModification(approved, edited, { actor: 'Dr B', at, note: 'source corrected' });
+    const result = recordModification(approved, edited, {
+      actor: 'Dr B',
+      at,
+      note: 'source corrected',
+    });
 
     expect(result.ok).toBe(true);
     expect(result.record.stage).toBe('draft');
@@ -99,13 +120,21 @@ describe('content audit trail', () => {
 
   it('records lifecycle moves in the same trail', () => {
     const record = audited();
-    const moved = recordLifecycle(record, { ...base(), stage: 'clinical_review' }, {
-      actor: 'Dr A',
-      at,
-      action: 'advance',
-      note: 'sent for clinical review',
-    });
+    const moved = recordLifecycle(
+      record,
+      { ...base(), stage: 'clinical_review' },
+      {
+        actor: 'Dr A',
+        at,
+        action: 'advance',
+        note: 'sent for clinical review',
+      },
+    );
     expect(moved.changeHistory).toHaveLength(2);
-    expect(moved.changeHistory[1]).toMatchObject({ action: 'advance', from: 'draft', to: 'clinical_review' });
+    expect(moved.changeHistory[1]).toMatchObject({
+      action: 'advance',
+      from: 'draft',
+      to: 'clinical_review',
+    });
   });
 });

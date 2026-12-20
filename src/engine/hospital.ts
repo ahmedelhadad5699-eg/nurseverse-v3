@@ -10,7 +10,14 @@
 
 import type { CompetencyId } from './competency';
 import type { Governance } from '../data/governance';
-import { advance, applyAction, createRun, finishRun, type Scenario, type SimRun } from './simulation';
+import {
+  advance,
+  applyAction,
+  createRun,
+  finishRun,
+  type Scenario,
+  type SimRun,
+} from './simulation';
 
 export type ShiftCategory =
   | 'safety'
@@ -80,7 +87,14 @@ export interface ShiftReport {
   overall: number;
   categories: ShiftReportCategory[];
   lines: string[];
-  perPatient: { patientId: string; label: string; bed: string; seen: boolean; score: number; minutes: number }[];
+  perPatient: {
+    patientId: string;
+    label: string;
+    bed: string;
+    seen: boolean;
+    score: number;
+    minutes: number;
+  }[];
   evidence: { competencyId: CompetencyId; score: number; note: string }[];
 }
 
@@ -112,7 +126,11 @@ function syncOthers(
     const before = runs[patient.id];
     const after = advance(before, scenarioFor(scenarios, patient), minutes);
     for (const step of after.trace.slice(before.trace.length)) {
-      alerts.push({ atMin: step.atMin, patientId: patient.id, text: `${patient.bed}: ${step.event}` });
+      alerts.push({
+        atMin: step.atMin,
+        patientId: patient.id,
+        text: `${patient.bed}: ${step.event}`,
+      });
     }
     runs[patient.id] = after;
   }
@@ -154,7 +172,11 @@ export function doAction(
 }
 
 /** Close the shift and score it. */
-export function finishShift(run: ShiftRun, def: ShiftDefinition, scenarios: Record<string, Scenario>): ShiftReport {
+export function finishShift(
+  run: ShiftRun,
+  def: ShiftDefinition,
+  scenarios: Record<string, Scenario>,
+): ShiftReport {
   const perPatient = def.patients.map((patient) => {
     const scenario = scenarioFor(scenarios, patient);
     const patientRun = run.runs[patient.id];
@@ -172,64 +194,111 @@ export function finishShift(run: ShiftRun, def: ShiftDefinition, scenarios: Reco
   });
 
   const seen = perPatient.filter((item) => item.seen);
-  const acuityOf = (patientId: string) => def.patients.find((item) => item.id === patientId)?.acuity ?? 4;
-  const highAcuity = def.patients.filter((patient) => patient.acuity === 1).map((patient) => patient.id);
+  const acuityOf = (patientId: string) =>
+    def.patients.find((item) => item.id === patientId)?.acuity ?? 4;
+  const highAcuity = def.patients
+    .filter((patient) => patient.acuity === 1)
+    .map((patient) => patient.id);
   const highSeen = highAcuity.filter((id) => run.order.includes(id));
   const firstTwo = run.order.slice(0, 2);
   const highFirst = highAcuity.filter((id) => firstTwo.includes(id)).length;
 
   const safetyPct = Math.round(
-    (100 *
+    100 *
       (highAcuity.length === 0 ? 1 : highSeen.length / highAcuity.length) *
-      (perPatient.some((item) => item.status === 'critical' && !item.seen) ? 0.6 : 1)),
+      (perPatient.some((item) => item.status === 'critical' && !item.seen) ? 0.6 : 1),
   );
 
   const prioritisationPct = Math.round(
-    (100 * (highAcuity.length === 0 ? 1 : highFirst / Math.min(2, highAcuity.length)) * 0.7 +
-      100 * (seen.length / Math.max(1, def.patients.length)) * 0.3),
+    100 * (highAcuity.length === 0 ? 1 : highFirst / Math.min(2, highAcuity.length)) * 0.7 +
+      100 * (seen.length / Math.max(1, def.patients.length)) * 0.3,
   );
 
-  const timePct = run.clockMin <= def.minutes ? 100 : Math.max(0, Math.round((100 * def.minutes) / run.clockMin));
+  const timePct =
+    run.clockMin <= def.minutes ? 100 : Math.max(0, Math.round((100 * def.minutes) / run.clockMin));
 
   const communicationDone = seen.filter((item) =>
     item.trace.some((step) => {
-      const action = scenarioFor(scenarios, def.patients.find((p) => p.id === item.patientId)!).actions.find(
-        (a) => a.id === step.actionId,
-      );
+      const action = scenarioFor(
+        scenarios,
+        def.patients.find((p) => p.id === item.patientId)!,
+      ).actions.find((a) => a.id === step.actionId);
       return action?.category === 'communication' || action?.category === 'escalation';
     }),
   ).length;
 
   const documentationDone = seen.filter((item) =>
     item.trace.some((step) => {
-      const action = scenarioFor(scenarios, def.patients.find((p) => p.id === item.patientId)!).actions.find(
-        (a) => a.id === step.actionId,
-      );
+      const action = scenarioFor(
+        scenarios,
+        def.patients.find((p) => p.id === item.patientId)!,
+      ).actions.find((a) => a.id === step.actionId);
       return action?.category === 'documentation';
     }),
   ).length;
 
   const communicationPct = Math.round((100 * communicationDone) / Math.max(1, def.patients.length));
   const documentationPct = Math.round((100 * documentationDone) / Math.max(1, def.patients.length));
-  const decisionsPct = seen.length === 0 ? 0 : Math.round(seen.reduce((sum, item) => sum + item.score, 0) / seen.length);
+  const decisionsPct =
+    seen.length === 0
+      ? 0
+      : Math.round(seen.reduce((sum, item) => sum + item.score, 0) / seen.length);
 
   const categories: ShiftReportCategory[] = [
-    { id: 'safety', label: SHIFT_CATEGORY_LABELS.safety, pct: safetyPct, note: highSeen.length === highAcuity.length ? 'Every highest-acuity bed was seen.' : `Missed ${highAcuity.length - highSeen.length} highest-acuity bed(s).` },
-    { id: 'prioritisation', label: SHIFT_CATEGORY_LABELS.prioritisation, pct: prioritisationPct, note: `Order: ${run.order.map((id) => def.patients.find((p) => p.id === id)?.bed ?? id).join(' → ') || 'none'}.` },
-    { id: 'timeManagement', label: SHIFT_CATEGORY_LABELS.timeManagement, pct: timePct, note: `${run.clockMin} of ${def.minutes} shift minutes used.` },
-    { id: 'communication', label: SHIFT_CATEGORY_LABELS.communication, pct: communicationPct, note: `${communicationDone} of ${def.patients.length} beds had an escalation or a conversation.` },
-    { id: 'documentation', label: SHIFT_CATEGORY_LABELS.documentation, pct: documentationPct, note: `${documentationDone} of ${def.patients.length} beds were documented.` },
-    { id: 'clinicalDecisions', label: SHIFT_CATEGORY_LABELS.clinicalDecisions, pct: decisionsPct, note: 'Average of the per-patient scenario scores for the beds you saw.' },
+    {
+      id: 'safety',
+      label: SHIFT_CATEGORY_LABELS.safety,
+      pct: safetyPct,
+      note:
+        highSeen.length === highAcuity.length
+          ? 'Every highest-acuity bed was seen.'
+          : `Missed ${highAcuity.length - highSeen.length} highest-acuity bed(s).`,
+    },
+    {
+      id: 'prioritisation',
+      label: SHIFT_CATEGORY_LABELS.prioritisation,
+      pct: prioritisationPct,
+      note: `Order: ${run.order.map((id) => def.patients.find((p) => p.id === id)?.bed ?? id).join(' → ') || 'none'}.`,
+    },
+    {
+      id: 'timeManagement',
+      label: SHIFT_CATEGORY_LABELS.timeManagement,
+      pct: timePct,
+      note: `${run.clockMin} of ${def.minutes} shift minutes used.`,
+    },
+    {
+      id: 'communication',
+      label: SHIFT_CATEGORY_LABELS.communication,
+      pct: communicationPct,
+      note: `${communicationDone} of ${def.patients.length} beds had an escalation or a conversation.`,
+    },
+    {
+      id: 'documentation',
+      label: SHIFT_CATEGORY_LABELS.documentation,
+      pct: documentationPct,
+      note: `${documentationDone} of ${def.patients.length} beds were documented.`,
+    },
+    {
+      id: 'clinicalDecisions',
+      label: SHIFT_CATEGORY_LABELS.clinicalDecisions,
+      pct: decisionsPct,
+      note: 'Average of the per-patient scenario scores for the beds you saw.',
+    },
   ];
 
-  const overall = Math.round(categories.reduce((sum, item) => sum + item.pct, 0) / categories.length);
+  const overall = Math.round(
+    categories.reduce((sum, item) => sum + item.pct, 0) / categories.length,
+  );
 
   const lines = [
     `Shift: ${def.title}. You used ${run.clockMin} of ${def.minutes} minutes and saw ${seen.length} of ${def.patients.length} beds.`,
     ...perPatient.map(
-      (item) => `${item.bed} (${item.label}): ${item.seen ? `${item.score}% on the scenario, ${item.minutes} minutes` : 'never seen'}`,
+      (item) =>
+        `${item.bed} (${item.label}): ${item.seen ? `${item.score}% on the scenario, ${item.minutes} minutes` : 'never seen'}`,
     ),
-    ...(run.alerts.length ? [`Alerts while you were elsewhere: ${run.alerts.map((alert) => alert.text).join(' · ')}`] : ['No deterioration alerts fired.']),
+    ...(run.alerts.length
+      ? [`Alerts while you were elsewhere: ${run.alerts.map((alert) => alert.text).join(' · ')}`]
+      : ['No deterioration alerts fired.']),
     'This is a training shift, not a protocol for real care. Local policy and the treating clinician decide.',
   ];
 
@@ -239,5 +308,11 @@ export function finishShift(run: ShiftRun, def: ShiftDefinition, scenarios: Reco
     note: `hospital shift ${def.id}`,
   }));
 
-  return { overall, categories, lines, perPatient: perPatient.map(({ trace: _trace, status: _status, ...rest }) => rest), evidence };
+  return {
+    overall,
+    categories,
+    lines,
+    perPatient: perPatient.map(({ trace: _trace, status: _status, ...rest }) => rest),
+    evidence,
+  };
 }

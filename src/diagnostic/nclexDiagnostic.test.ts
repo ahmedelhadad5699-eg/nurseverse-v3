@@ -4,7 +4,7 @@
  */
 
 import { LESSON_INDEX } from '../data/catalog-index';
-import { DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from './questions';
+import { DIAGNOSTIC_BANK_VERSION, DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from './questions';
 import {
   DIAGNOSTIC_RESULT_KEY,
   DIAGNOSTIC_WAITLIST_KEY,
@@ -69,9 +69,53 @@ describe('question bank integrity', () => {
     }
   });
 
-  it('does not put the correct answer in the same position every time', () => {
-    const positions = new Set(DIAGNOSTIC_QUESTIONS.map((q) => q.correctIndex));
-    expect(positions.size).toBeGreaterThanOrEqual(3);
+  it('balances correct answers across A-D (about 25% each)', () => {
+    const counts = [0, 0, 0, 0];
+    for (const q of DIAGNOSTIC_QUESTIONS) counts[q.correctIndex] += 1;
+    // 30 questions: 7-8 per position is the balanced target; allow 6-9.
+    for (const count of counts) {
+      expect(count).toBeGreaterThanOrEqual(6);
+      expect(count).toBeLessThanOrEqual(9);
+    }
+  });
+
+  it('does not make the correct option usually the longest or shortest', () => {
+    const rankCounts = (lengthsOf: (q: (typeof DIAGNOSTIC_QUESTIONS)[number]) => number[]) => {
+      const ranks = [0, 0, 0, 0];
+      for (const q of DIAGNOSTIC_QUESTIONS) {
+        const lengths = lengthsOf(q);
+        ranks[[...lengths].sort((a, b) => a - b).indexOf(lengths[q.correctIndex])] += 1;
+      }
+      return ranks;
+    };
+    // Chance is 7.5/30 per rank; longest/shortest guessing must not pay.
+    for (const ranks of [
+      rankCounts((q) => q.options.map((o) => o.length)),
+      rankCounts((q) => q.optionsAr.map((o) => o.length)),
+    ]) {
+      expect(ranks[3]).toBeLessThanOrEqual(10);
+      expect(ranks[0]).toBeLessThanOrEqual(10);
+    }
+  });
+
+  it('keeps option lengths plausible within each question', () => {
+    for (const q of DIAGNOSTIC_QUESTIONS) {
+      const lengths = q.options.map((o) => o.length);
+      expect(Math.max(...lengths) / Math.min(...lengths)).toBeLessThanOrEqual(2.2);
+    }
+  });
+
+  it('every question has an Arabic stem and Arabic options aligned with English', () => {
+    for (const q of DIAGNOSTIC_QUESTIONS) {
+      expect(q.stemAr.trim().length).toBeGreaterThan(20);
+      expect(q.stemAr).toMatch(ARABIC);
+      expect(q.optionsAr).toHaveLength(4);
+      expect(new Set(q.optionsAr).size).toBe(4);
+      for (const optionAr of q.optionsAr) {
+        expect(optionAr.trim().length).toBeGreaterThan(5);
+        expect(optionAr).toMatch(ARABIC);
+      }
+    }
   });
 
   it('every study-plan lesson id is a real NurseVerse lesson', () => {
@@ -86,7 +130,12 @@ describe('question bank integrity', () => {
 
   it('copy makes no guarantee promises', () => {
     const bankText = JSON.stringify(DIAGNOSTIC_QUESTIONS).toLowerCase();
-    for (const banned of ['guaranteed pass', 'guarantee you will pass', 'guaranteed job', 'guaranteed visa']) {
+    for (const banned of [
+      'guaranteed pass',
+      'guarantee you will pass',
+      'guaranteed job',
+      'guaranteed visa',
+    ]) {
       expect(bankText).not.toContain(banned);
     }
   });
@@ -242,6 +291,9 @@ describe('local storage', () => {
       setItem: async (key: string, value: string) => {
         map.set(key, value);
       },
+      removeItem: async (key: string) => {
+        map.delete(key);
+      },
     };
   }
 
@@ -255,6 +307,7 @@ describe('local storage', () => {
       storage,
       new Date('2026-12-06T10:00:00.000Z'),
     );
+    expect(saved.bankVersion).toBe(DIAGNOSTIC_BANK_VERSION);
     expect(storage.map.has(DIAGNOSTIC_RESULT_KEY)).toBe(true);
     const loaded = await loadDiagnosticResult(storage);
     expect(loaded).toEqual(saved);
@@ -275,6 +328,56 @@ describe('local storage', () => {
     );
     expect(storage.map.has(DIAGNOSTIC_WAITLIST_KEY)).toBe(true);
     expect(await loadWaitlistEntry(storage)).toEqual(saved);
+  });
+
+  it('discards a pre-v2 stored result instead of re-grading its option indexes', async () => {
+    const storage = memoryStorage();
+    // Bank v1 shape: no bankVersion, answers are v1 option indexes.
+    storage.map.set(
+      DIAGNOSTIC_RESULT_KEY,
+      JSON.stringify({
+        correct: 30,
+        total: 30,
+        pct: 100,
+        answers: allCorrect(),
+        completedAt: '2026-12-06T10:00:00.000Z',
+      }),
+    );
+    expect(await loadDiagnosticResult(storage)).toBeNull();
+    expect(storage.map.has(DIAGNOSTIC_RESULT_KEY)).toBe(false);
+  });
+
+  it('discards a stored result from a different bank version', async () => {
+    const storage = memoryStorage();
+    storage.map.set(
+      DIAGNOSTIC_RESULT_KEY,
+      JSON.stringify({
+        bankVersion: DIAGNOSTIC_BANK_VERSION + 1,
+        correct: 30,
+        total: 30,
+        pct: 100,
+        answers: allCorrect(),
+        completedAt: '2026-12-06T10:00:00.000Z',
+      }),
+    );
+    expect(await loadDiagnosticResult(storage)).toBeNull();
+    expect(storage.map.has(DIAGNOSTIC_RESULT_KEY)).toBe(false);
+  });
+
+  it('rejects a current-version result with out-of-range answer indexes', async () => {
+    const storage = memoryStorage();
+    storage.map.set(
+      DIAGNOSTIC_RESULT_KEY,
+      JSON.stringify({
+        bankVersion: DIAGNOSTIC_BANK_VERSION,
+        correct: 1,
+        total: 30,
+        pct: 3,
+        answers: { [DIAGNOSTIC_QUESTIONS[0].id]: 9 },
+        completedAt: '2026-12-10T10:00:00.000Z',
+      }),
+    );
+    expect(await loadDiagnosticResult(storage)).toBeNull();
   });
 
   it('returns null for missing or corrupt stored data', async () => {

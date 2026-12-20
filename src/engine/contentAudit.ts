@@ -19,7 +19,8 @@
 import type { ClinicalRecord } from './clinicalReview';
 import { isReviewRequired } from './clinicalReview';
 
-export type AuditAction = 'create' | 'modify' | 'advance' | 'revise' | 'retire' | 'restore' | 'reject';
+export type AuditAction =
+  'create' | 'modify' | 'advance' | 'revise' | 'retire' | 'restore' | 'reject';
 
 /** Fields whose change alters what the clinical content claims. */
 export const CLINICAL_FIELDS = ['source', 'reference', 'objective', 'competencyIds'] as const;
@@ -57,7 +58,15 @@ export interface FieldChange {
 
 /** Every field that differs between two versions of the same record. */
 export function diffRecords(before: ClinicalRecord, after: ClinicalRecord): FieldChange[] {
-  const fields = ['source', 'reference', 'objective', 'version', 'notes', 'competencyIds', 'stage'] as const;
+  const fields = [
+    'source',
+    'reference',
+    'objective',
+    'version',
+    'notes',
+    'competencyIds',
+    'stage',
+  ] as const;
   const changes: FieldChange[] = [];
   for (const field of fields) {
     const from = show(before[field]);
@@ -101,7 +110,12 @@ export function recordModification(
     return { ok: false, record: before, changes, reason: 'A modification needs a named person.' };
   }
   if (!input.note.trim()) {
-    return { ok: false, record: before, changes, reason: 'A modification needs a note saying what changed and why.' };
+    return {
+      ok: false,
+      record: before,
+      changes,
+      reason: 'A modification needs a note saying what changed and why.',
+    };
   }
 
   const touchedClinical = changes.some((change) =>
@@ -166,7 +180,10 @@ export function recordLifecycle(
 }
 
 /** A new record starts its trail with a create entry. */
-export function newAuditedRecord(record: ClinicalRecord, input: { actor: string; at: string }): AuditedRecord {
+export function newAuditedRecord(
+  record: ClinicalRecord,
+  input: { actor: string; at: string },
+): AuditedRecord {
   return {
     ...record,
     changeHistory: [

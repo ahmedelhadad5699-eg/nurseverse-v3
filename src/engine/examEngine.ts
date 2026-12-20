@@ -12,7 +12,7 @@
 // new content needs no engine change. Nothing here invents a clinical fact: the
 // grader only compares the learner's answer with what the content already says.
 
-import { QUIZ_INDEX, levelOfQuiz } from '../data/catalog-index';
+import { QUIZ_INDEX, levelOfQuiz } from '../data/lessonIndex';
 import { ensureLevels, getLoadedLevel, loadAllContent } from '../content/repository';
 import { competenciesForSet } from './competency';
 import type { CompetencyId } from './competency';
@@ -118,7 +118,11 @@ export async function loadExamBank(options: BankOptions = {}): Promise<ExamQuest
   }
 
   const levels = Array.from(
-    new Set(matching.map((quiz) => levelOfQuiz(quiz.id)).filter((level): level is number => typeof level === 'number')),
+    new Set(
+      matching
+        .map((quiz) => levelOfQuiz(quiz.id))
+        .filter((level): level is number => typeof level === 'number'),
+    ),
   );
   await ensureLevels(levels);
 
@@ -146,10 +150,7 @@ export interface ExamConfig {
 }
 
 /** Per-mode defaults, all overridable. */
-export function defaultConfig(
-  mode: ExamMode,
-  extra: Partial<ExamConfig> = {},
-): ExamConfig {
+export function defaultConfig(mode: ExamMode, extra: Partial<ExamConfig> = {}): ExamConfig {
   const base: Record<ExamMode, Partial<ExamConfig>> = {
     learning: { length: 10 },
     practice: { length: 15 },
@@ -259,10 +260,7 @@ export interface ExamResult {
   setIds: string[];
 }
 
-export function scoreExam(
-  questions: ExamQuestion[],
-  answers: Record<string, Answer>,
-): ExamResult {
+export function scoreExam(questions: ExamQuestion[], answers: Record<string, Answer>): ExamResult {
   let correct = 0;
   let answered = 0;
   const missedQuestionIds: string[] = [];
@@ -305,7 +303,11 @@ export function scoreExam(
 }
 
 /** Seconds left for a timed run; null when the mode has no clock. */
-export function secondsLeft(timeLimitSec: number | undefined, startedAt: number, now: number): number | null {
+export function secondsLeft(
+  timeLimitSec: number | undefined,
+  startedAt: number,
+  now: number,
+): number | null {
   if (!timeLimitSec) return null;
   return Math.max(0, Math.round(timeLimitSec - (now - startedAt) / 1000));
 }

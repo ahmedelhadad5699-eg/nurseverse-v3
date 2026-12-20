@@ -162,7 +162,11 @@ export function seeded(seed: number): () => number {
   };
 }
 
-const DIFFICULTY_SCALE: Record<Difficulty, number> = { foundation: 0.4, intermediate: 1, advanced: 1.6 };
+const DIFFICULTY_SCALE: Record<Difficulty, number> = {
+  foundation: 0.4,
+  intermediate: 1,
+  advanced: 1.6,
+};
 const DIFFICULTY_RANK: Record<Difficulty, number> = { foundation: 0, intermediate: 1, advanced: 2 };
 
 function pick<T>(items: T[], random: () => number): T {
@@ -180,8 +184,11 @@ function round(value: number): number {
 function valueFor(field: NumericField, difficulty: Difficulty, random: () => number): number {
   const spread = field.variation * DIFFICULTY_SCALE[difficulty];
   const offset = (random() * 2 - 1) * spread;
-  const bias = field.worseWhen === 'low' ? -spread * 0.35 : field.worseWhen === 'high' ? spread * 0.35 : 0;
-  return round(clamp(field.base + offset + bias * DIFFICULTY_RANK[difficulty], field.min, field.max));
+  const bias =
+    field.worseWhen === 'low' ? -spread * 0.35 : field.worseWhen === 'high' ? spread * 0.35 : 0;
+  return round(
+    clamp(field.base + offset + bias * DIFFICULTY_RANK[difficulty], field.min, field.max),
+  );
 }
 
 /** Build one concrete case from a template. Pure: same seed, same patient. */
@@ -198,15 +205,26 @@ export function generateCase(
 
   const vitals: CaseInstance['vitals'] = {};
   for (const field of template.vitals) {
-    vitals[field.id] = { label: field.label, unit: field.unit, value: valueFor(field, difficulty, random) };
+    vitals[field.id] = {
+      label: field.label,
+      unit: field.unit,
+      value: valueFor(field, difficulty, random),
+    };
   }
   const labs: CaseInstance['labs'] = {};
   for (const field of template.labs) {
-    labs[field.id] = { label: field.label, unit: field.unit, value: valueFor(field, difficulty, random) };
+    labs[field.id] = {
+      label: field.label,
+      unit: field.unit,
+      value: valueFor(field, difficulty, random),
+    };
   }
 
   const stages = template.stages
-    .filter((stage) => !stage.minDifficulty || DIFFICULTY_RANK[difficulty] >= DIFFICULTY_RANK[stage.minDifficulty])
+    .filter(
+      (stage) =>
+        !stage.minDifficulty || DIFFICULTY_RANK[difficulty] >= DIFFICULTY_RANK[stage.minDifficulty],
+    )
     .slice()
     .sort((a, b) => a.atMin - b.atMin);
 
@@ -217,7 +235,11 @@ export function generateCase(
     difficulty,
     title: template.title,
     presentation: template.presentation,
-    demographics: { age, sex: pick(template.demographics.sexes, random), context: pick(template.demographics.contexts, random) },
+    demographics: {
+      age,
+      sex: pick(template.demographics.sexes, random),
+      context: pick(template.demographics.contexts, random),
+    },
     history: template.history,
     risks: template.risks,
     assessments: template.assessments,
@@ -248,7 +270,17 @@ export function initialState(instance: CaseInstance): CaseState {
   for (const [id, field] of Object.entries(instance.vitals)) vitals[id] = field.value;
   const labs: Record<string, number> = {};
   for (const [id, field] of Object.entries(instance.labs)) labs[id] = field.value;
-  return { atMin: 0, state: 'stable', vitals, labs, findings: [], risks: [], events: [], escalations: [], taken: [] };
+  return {
+    atMin: 0,
+    state: 'stable',
+    vitals,
+    labs,
+    findings: [],
+    risks: [],
+    events: [],
+    escalations: [],
+    taken: [],
+  };
 }
 
 function applyEffects(state: CaseState, effects: Effect[]): CaseState {
@@ -264,8 +296,10 @@ function applyEffects(state: CaseState, effects: Effect[]): CaseState {
   };
   for (const effect of effects) {
     if (effect.field && typeof effect.delta === 'number') {
-      if (effect.field in next.vitals) next.vitals[effect.field] = round(next.vitals[effect.field] + effect.delta);
-      else if (effect.field in next.labs) next.labs[effect.field] = round(next.labs[effect.field] + effect.delta);
+      if (effect.field in next.vitals)
+        next.vitals[effect.field] = round(next.vitals[effect.field] + effect.delta);
+      else if (effect.field in next.labs)
+        next.labs[effect.field] = round(next.labs[effect.field] + effect.delta);
     }
     if (effect.finding) next.findings.push(effect.finding);
     if (effect.risk) next.risks.push(effect.risk);
@@ -291,7 +325,11 @@ function fireStages(instance: CaseInstance, state: CaseState): CaseState {
  * Apply a decision. Unsafe actions are never correct, whatever the template says,
  * and a decision the template does not contain cannot be taken.
  */
-export function resolveDecision(instance: CaseInstance, state: CaseState, decisionId: string): CaseResolution | null {
+export function resolveDecision(
+  instance: CaseInstance,
+  state: CaseState,
+  decisionId: string,
+): CaseResolution | null {
   const decision = instance.decisions.find((item) => item.id === decisionId);
   if (!decision) return null;
   const unsafe = decision.unsafe === true;
@@ -300,7 +338,14 @@ export function resolveDecision(instance: CaseInstance, state: CaseState, decisi
   next.taken.push(decision.id);
   if (decision.escalation) next.escalations.push(decision.escalation);
   next = fireStages(instance, next);
-  return { decision, correct, unsafe, why: decision.why, state: next, debrief: decision.debrief ?? decision.why };
+  return {
+    decision,
+    correct,
+    unsafe,
+    why: decision.why,
+    state: next,
+    debrief: decision.debrief ?? decision.why,
+  };
 }
 
 /** Advance the clock without a decision — deterioration continues on its own. */
@@ -311,27 +356,47 @@ export function advance(instance: CaseInstance, state: CaseState, minutes: numbe
 /** Deterministic authoring checks: what stops unsafe scoring and unreviewed approval. */
 export function validateTemplate(template: CaseTemplate): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
-  const add = (code: string, message: string) => issues.push({ templateId: template.id, code, message });
+  const add = (code: string, message: string) =>
+    issues.push({ templateId: template.id, code, message });
 
   if (!template.decisions.length) add('no-decisions', 'A case needs at least one decision.');
-  if (!template.competencyIds.length) add('no-competencies', 'A case must map to at least one competency.');
-  if (!template.objectives.length) add('no-objectives', 'A case must state its assessment objectives.');
+  if (!template.competencyIds.length)
+    add('no-competencies', 'A case must map to at least one competency.');
+  if (!template.objectives.length)
+    add('no-objectives', 'A case must state its assessment objectives.');
   if (!template.lessonIds.length && !template.skillIds.length)
     add('no-content-mapping', 'A case must map to a lesson or a skill.');
-  if (!template.debrief.whatHappened || !template.debrief.whyItMattered || !template.debrief.whatToPractiseNext)
-    add('no-debrief', 'The debrief needs what happened, why it mattered and what to practise next.');
+  if (
+    !template.debrief.whatHappened ||
+    !template.debrief.whyItMattered ||
+    !template.debrief.whatToPractiseNext
+  )
+    add(
+      'no-debrief',
+      'The debrief needs what happened, why it mattered and what to practise next.',
+    );
 
   const ids = new Set<string>();
   for (const decision of template.decisions) {
     if (ids.has(decision.id)) add('duplicate-decision', `Decision ${decision.id} appears twice.`);
     ids.add(decision.id);
     if (decision.correct && decision.unsafe)
-      add('unsafe-scored-correct', `Decision ${decision.id} is marked unsafe and correct; an unsafe action cannot score as correct.`);
-    if (!decision.why.trim()) add('decision-without-rationale', `Decision ${decision.id} has no clinical rationale.`);
+      add(
+        'unsafe-scored-correct',
+        `Decision ${decision.id} is marked unsafe and correct; an unsafe action cannot score as correct.`,
+      );
+    if (!decision.why.trim())
+      add('decision-without-rationale', `Decision ${decision.id} has no clinical rationale.`);
     if (!decision.effects.length && !decision.escalation)
-      add('decision-without-consequence', `Decision ${decision.id} changes nothing; every decision needs a consequence.`);
+      add(
+        'decision-without-consequence',
+        `Decision ${decision.id} changes nothing; every decision needs a consequence.`,
+      );
     if (decision.escalation && !template.stages.some((stage) => stage.id === decision.escalation))
-      add('broken-escalation', `Decision ${decision.id} opens escalation ${decision.escalation}, which no stage defines.`);
+      add(
+        'broken-escalation',
+        `Decision ${decision.id} opens escalation ${decision.escalation}, which no stage defines.`,
+      );
   }
 
   if (!template.decisions.some((decision) => decision.correct && !decision.unsafe))
@@ -343,7 +408,8 @@ export function validateTemplate(template: CaseTemplate): ValidationIssue[] {
     if (field.min > field.max) add('bad-band', `${kind} ${field.id} has min above max.`);
     if (field.base < field.min || field.base > field.max)
       add('base-outside-band', `${kind} ${field.id} has a base value outside its own band.`);
-    if (field.variation < 0) add('negative-variation', `${kind} ${field.id} has a negative variation.`);
+    if (field.variation < 0)
+      add('negative-variation', `${kind} ${field.id} has a negative variation.`);
     if (field.variation > (field.max - field.min) / 2)
       add('variation-exceeds-band', `${kind} ${field.id} can vary beyond its clinical band.`);
   };
@@ -352,16 +418,28 @@ export function validateTemplate(template: CaseTemplate): ValidationIssue[] {
 
   let lastMin = -1;
   for (const stage of template.stages) {
-    if (stage.atMin < lastMin) add('stages-unordered', `Stage ${stage.id} fires before the stage above it.`);
+    if (stage.atMin < lastMin)
+      add('stages-unordered', `Stage ${stage.id} fires before the stage above it.`);
     lastMin = stage.atMin;
     if (stage.requiresDecision && !ids.has(stage.requiresDecision))
-      add('stage-unknown-decision', `Stage ${stage.id} waits for decision ${stage.requiresDecision}, which does not exist.`);
-    if (!stage.effects.length) add('stage-without-effect', `Stage ${stage.id} fires but changes nothing.`);
+      add(
+        'stage-unknown-decision',
+        `Stage ${stage.id} waits for decision ${stage.requiresDecision}, which does not exist.`,
+      );
+    if (!stage.effects.length)
+      add('stage-without-effect', `Stage ${stage.id} fires but changes nothing.`);
   }
 
-  if (!template.source.title || !template.source.organisation) add('missing-source', 'A case needs a source title and organisation.');
-  if (template.source.reviewStatus === 'approved' && (!template.source.reviewer || !template.source.reviewerCredentials))
-    add('approval-without-reviewer', 'A case cannot be approved without a named reviewer and their credentials.');
+  if (!template.source.title || !template.source.organisation)
+    add('missing-source', 'A case needs a source title and organisation.');
+  if (
+    template.source.reviewStatus === 'approved' &&
+    (!template.source.reviewer || !template.source.reviewerCredentials)
+  )
+    add(
+      'approval-without-reviewer',
+      'A case cannot be approved without a named reviewer and their credentials.',
+    );
   if (template.competencyIds.some((id) => !COMPETENCY_IDS.includes(id)))
     add('unknown-competency', 'A case maps to a competency that does not exist.');
 
@@ -381,7 +459,9 @@ export function publishable(template: CaseTemplate): {
 
 /** The end-of-case debrief, answered from the case's own record. */
 export function caseDebrief(instance: CaseInstance, state: CaseState) {
-  const unsafeTaken = state.taken.filter((id) => instance.decisions.find((d) => d.id === id)?.unsafe);
+  const unsafeTaken = state.taken.filter(
+    (id) => instance.decisions.find((d) => d.id === id)?.unsafe,
+  );
   const correctTaken = state.taken.filter((id) => {
     const decision = instance.decisions.find((d) => d.id === id);
     return decision?.correct && !decision.unsafe;
@@ -391,7 +471,10 @@ export function caseDebrief(instance: CaseInstance, state: CaseState) {
     whyItMattered: instance.debrief.whyItMattered,
     riskCreated: state.risks.length ? state.risks.join('; ') : 'No avoidable risk was created.',
     improve: unsafeTaken.length
-      ? instance.decisions.filter((d) => unsafeTaken.includes(d.id)).map((d) => `${d.label}: ${d.why}`).join(' ')
+      ? instance.decisions
+          .filter((d) => unsafeTaken.includes(d.id))
+          .map((d) => `${d.label}: ${d.why}`)
+          .join(' ')
       : correctTaken.length
         ? 'The decisions taken were the right ones; keep the same reasoning under time pressure.'
         : 'No decision was recorded, so there is nothing to debrief yet.',
@@ -408,7 +491,9 @@ export function caseOutcome(instance: CaseInstance, state: CaseState) {
   const taken = state.taken
     .map((id) => instance.decisions.find((decision) => decision.id === id))
     .filter((decision): decision is DecisionOption => !!decision);
-  const safeCorrect = instance.decisions.filter((decision) => decision.correct && !decision.unsafe).length;
+  const safeCorrect = instance.decisions.filter(
+    (decision) => decision.correct && !decision.unsafe,
+  ).length;
   const correct = taken.filter((decision) => decision.correct && !decision.unsafe).length;
   const unsafe = taken.filter((decision) => decision.unsafe).length;
   const raw = safeCorrect ? (correct / safeCorrect) * 100 - unsafe * 25 : 0;

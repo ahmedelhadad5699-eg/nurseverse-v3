@@ -36,12 +36,7 @@ export interface AttemptRef {
   dateISO: string;
 }
 
-export type DifficultyBand =
-  | 'calibrating'
-  | 'foundation'
-  | 'building'
-  | 'proficient'
-  | 'advanced';
+export type DifficultyBand = 'calibrating' | 'foundation' | 'building' | 'proficient' | 'advanced';
 
 /** Questions needed before accuracy is treated as a real signal. */
 export const MIN_QUESTIONS_FOR_BAND = 10;
@@ -104,7 +99,11 @@ export function difficultyBandFor(
   accuracyPct: number | null,
   questionsAnswered: number,
 ): DifficultyBand {
-  if (accuracyPct === null || !Number.isFinite(accuracyPct) || questionsAnswered < MIN_QUESTIONS_FOR_BAND) {
+  if (
+    accuracyPct === null ||
+    !Number.isFinite(accuracyPct) ||
+    questionsAnswered < MIN_QUESTIONS_FOR_BAND
+  ) {
     return 'calibrating';
   }
   if (accuracyPct < 50) return 'foundation';
@@ -419,10 +418,7 @@ export interface WeeklyActivity {
 }
 
 /** Real activity over the last 7 days including today. */
-export function weeklyActivity(
-  activityDays: readonly string[],
-  today: string,
-): WeeklyActivity {
+export function weeklyActivity(activityDays: readonly string[], today: string): WeeklyActivity {
   const active = new Set(cleanDays(activityDays, today));
   const days = Array.from({ length: 7 }, (_, i) => {
     const day = addDays(today, i - 6);
@@ -442,10 +438,7 @@ export function weeklyActivity(
  * full 7-day best streak, capped at 3 earned — see freezesEarned).
  * Null when the cap is already reached.
  */
-export function daysToNextFreeze(
-  activityDays: readonly string[],
-  today: string,
-): number | null {
+export function daysToNextFreeze(activityDays: readonly string[], today: string): number | null {
   const earned = freezesEarned(activityDays, today);
   if (earned >= 3) return null;
   return (earned + 1) * 7 - bestStreakDays(activityDays, today);

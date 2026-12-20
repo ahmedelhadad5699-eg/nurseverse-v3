@@ -17,8 +17,8 @@
 // with lessons finished but no questions answered is reported as unproven rather
 // than mastered.
 
-import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
-import type { LessonMeta, QuizSetMeta } from '../data/catalog-index';
+import { LESSON_INDEX, QUIZ_INDEX } from '../data/lessonIndex';
+import type { LessonMeta, QuizSetMeta } from '../data/lessonIndex';
 
 export type CompetencyId =
   | 'assessment'
@@ -89,8 +89,7 @@ export const COMPETENCIES: CompetencyDefinition[] = [
     title: 'Emergency response',
     titleAr: 'الاستجابة للطوارئ',
     domain: 'Acute care',
-    description:
-      'Recognising and responding to deterioration, arrest and time-critical events.',
+    description: 'Recognising and responding to deterioration, arrest and time-critical events.',
     icon: 'flash-outline',
   },
   {
@@ -204,7 +203,13 @@ export function competenciesForLesson(lesson: {
 }): CompetencyId[] {
   const fromTags: CompetencyId[] = [];
   for (const tag of lesson.competencyTags ?? []) {
-    const id = TAG_ALIASES[tag.toLowerCase().trim().replace(/[\s_]+/g, '-')];
+    const id =
+      TAG_ALIASES[
+        tag
+          .toLowerCase()
+          .trim()
+          .replace(/[\s_]+/g, '-')
+      ];
     if (id && !fromTags.includes(id)) fromTags.push(id);
   }
   if (fromTags.length > 0) return fromTags;

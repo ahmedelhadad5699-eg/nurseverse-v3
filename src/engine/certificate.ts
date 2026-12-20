@@ -72,7 +72,7 @@ export interface Certificate {
 }
 
 export const CERTIFICATE_DISCLAIMER =
-  'Platform-issued certificate from NurseVerse. It records competencies demonstrated on this platform against the requirement named above. It is not a nursing licence, not a registration and not a regulatory credential, and it does not certify fitness to practise.';
+  'Platform-issued, non-accredited certificate from NurseVerse. It records competencies demonstrated on this platform against the requirement named above. It awards no CPD/CME hours and is not a nursing licence, not a registration and not a regulatory credential, and it does not certify fitness to practise.';
 
 const STATE_RANK: Record<PassportBlock['state'], number> = {
   'not-started': 0,
@@ -108,8 +108,15 @@ function encode(value: number, length: number): string {
  * issue date. Two certificates that differ in any of those differ in the id, and
  * the same certificate re-rendered keeps its id.
  */
-export function publicIdFor(input: { learnerId: string; definitionId: string; definitionVersion: string; issuedAt: string }): string {
-  const seed = [input.learnerId, input.definitionId, input.definitionVersion, input.issuedAt].join('|');
+export function publicIdFor(input: {
+  learnerId: string;
+  definitionId: string;
+  definitionVersion: string;
+  issuedAt: string;
+}): string {
+  const seed = [input.learnerId, input.definitionId, input.definitionVersion, input.issuedAt].join(
+    '|',
+  );
   const a = hash32(seed);
   const b = hash32(`${seed}#nurseverse`);
   return `NV-${encode(a, 4)}-${encode(b, 4)}`;
@@ -122,7 +129,10 @@ export interface IssueCheck {
 }
 
 /** Whether this passport satisfies this definition right now, and exactly what is missing. */
-export function checkRequirements(passport: Passport, definition: CertificateDefinition): IssueCheck {
+export function checkRequirements(
+  passport: Passport,
+  definition: CertificateDefinition,
+): IssueCheck {
   const blockers: string[] = [];
   const results: CertificateRequirementResult[] = definition.requirements.map((line) => {
     const block = passport.blocks.find((b) => b.competencyId === line.competencyId);
@@ -146,7 +156,9 @@ export function checkRequirements(passport: Passport, definition: CertificateDef
     };
   });
   if (definition.minimumOverall !== undefined && passport.overall < definition.minimumOverall) {
-    blockers.push(`Overall score is ${passport.overall}%; the requirement is ${definition.minimumOverall}%.`);
+    blockers.push(
+      `Overall score is ${passport.overall}%; the requirement is ${definition.minimumOverall}%.`,
+    );
   }
   return { ok: blockers.length === 0, blockers, results };
 }
@@ -158,7 +170,8 @@ export interface IssueInput {
   issuedAt: string;
 }
 
-export type IssueResult = { ok: true; certificate: Certificate } | { ok: false; blockers: string[] };
+export type IssueResult =
+  { ok: true; certificate: Certificate } | { ok: false; blockers: string[] };
 
 /** Issue a certificate. Refuses on any unmet requirement — there is no override here. */
 export function issueCertificate(input: IssueInput): IssueResult {
@@ -229,7 +242,10 @@ export interface CertificateView {
 }
 
 /** What an employer sees at the public address: the record, its evidence and its limits. */
-export function certificateView(certificate: Certificate, base = 'https://ahmedelhadad5699-eg.nurseverse.app'): CertificateView {
+export function certificateView(
+  certificate: Certificate,
+  base = 'https://ahmedelhadad5699-eg.nurseverse.app',
+): CertificateView {
   const rows = certificate.requirements.map((line) => ({
     label: line.title,
     value: `${line.actualState} · ${line.score}% · ${line.evidenceCount} recorded ${line.evidenceCount === 1 ? 'result' : 'results'} · requirement: ${line.minimum}`,

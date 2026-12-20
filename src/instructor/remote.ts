@@ -5,6 +5,21 @@
 // cohort and a student to their own record, so this module does not filter by
 // hand and does not try to enforce anything the server already enforces.
 import { apiConfig, type ReviewApi } from '../reviews/remote';
+import {
+  checkAuthThrottle,
+  normalizeEmail,
+  recordAuthFailure,
+  recordAuthSuccess,
+} from '../security/authHardening';
+import { fetchWithTimeout } from '../reliability/fetchWithRetry';
+/** v94: every request here carries a 15s deadline, single attempt.
+ *  No retry — several of these are writes (issue certificate, record
+ *  review, invite/assign) and a blind retry could double-apply them.
+ *  A timeout throws into the existing honest catch in each caller. */
+const REMOTE_TIMEOUT_MS = 15_000;
+function timedFetch(fetchImpl: typeof fetch, url: string, init?: RequestInit): Promise<Response> {
+  return fetchWithTimeout(url, init, { fetchImpl, timeoutMs: REMOTE_TIMEOUT_MS });
+}
 
 export interface Cohort {
   id: string;
@@ -51,14 +66,23 @@ function base(config: ReviewApi): string | null {
 }
 
 function headers(config: ReviewApi, token: string): Record<string, string> {
-  return { apikey: config.key, Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' };
+  return {
+    apikey: config.key,
+    Authorization: `Bearer ${token}`,
+    'Content-Type': 'application/json',
+  };
 }
 
-async function read<T>(token: string, path: string, fetchImpl: typeof fetch, config: ReviewApi): Promise<T[]> {
+async function read<T>(
+  token: string,
+  path: string,
+  fetchImpl: typeof fetch,
+  config: ReviewApi,
+): Promise<T[]> {
   const url = base(config);
   if (!url || !token) return [];
   try {
-    const res = await fetchImpl(`${url}/${path}`, { headers: headers(config, token) });
+    const res = await timedFetch(fetchImpl, `${url}/${path}`, { headers: headers(config, token) });
     if (!res.ok) return [];
     const body = await res.json();
     return Array.isArray(body) ? (body as T[]) : [];
@@ -67,8 +91,17 @@ async function read<T>(token: string, path: string, fetchImpl: typeof fetch, con
   }
 }
 
-export async function fetchCohorts(token: string, fetchImpl: typeof fetch = fetch, config: ReviewApi = apiConfig()): Promise<Cohort[]> {
-  return read<Cohort>(token, 'cohorts?select=id,name,instructor_id,created_at&order=created_at.asc', fetchImpl, config);
+export async function fetchCohorts(
+  token: string,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<Cohort[]> {
+  return read<Cohort>(
+    token,
+    'cohorts?select=id,name,instructor_id,created_at&order=created_at.asc',
+    fetchImpl,
+    config,
+  );
 }
 
 export async function fetchMembers(
@@ -77,7 +110,12 @@ export async function fetchMembers(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<CohortMember[]> {
-  return read<CohortMember>(token, `cohort_members?select=cohort_id,student_id,joined_at&cohort_id=eq.${cohortId}`, fetchImpl, config);
+  return read<CohortMember>(
+    token,
+    `cohort_members?select=cohort_id,student_id,joined_at&cohort_id=eq.${cohortId}`,
+    fetchImpl,
+    config,
+  );
 }
 
 export async function fetchAssignments(
@@ -109,8 +147,7 @@ export async function fetchCompetencyRecords(
 }
 
 export type InviteResult =
-  | { ok: true; studentId: string; tempPassword: string }
-  | { ok: false; reason: string };
+  { ok: true; studentId: string; tempPassword: string } | { ok: false; reason: string };
 
 /**
  * Create the student account from the instructor side.
@@ -130,7 +167,7 @@ export async function inviteStudent(
   if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
   if (!input.email.trim()) return { ok: false, reason: 'Enter the student email.' };
   try {
-    const res = await fetchImpl(`${url}/rpc/invite_student_to_cohort`, {
+    const res = await timedFetch(fetchImpl, `${url}/rpc/invite_student_to_cohort`, {
       method: 'POST',
       headers: headers(config, session.accessToken),
       body: JSON.stringify({
@@ -142,9 +179,15 @@ export async function inviteStudent(
     if (!res.ok) {
       const body = (await res.json().catch(() => null)) as { message?: string } | null;
       const message = body?.message ?? '';
-      if (message.includes('already_registered')) return { ok: false, reason: 'That email already has an account. Ask the student to sign in instead.' };
-      if (message.includes('forbidden')) return { ok: false, reason: 'You do not own this cohort.' };
-      if (message.includes('invalid email')) return { ok: false, reason: 'That email does not look right.' };
+      if (message.includes('already_registered'))
+        return {
+          ok: false,
+          reason: 'That email already has an account. Ask the student to sign in instead.',
+        };
+      if (message.includes('forbidden'))
+        return { ok: false, reason: 'You do not own this cohort.' };
+      if (message.includes('invalid email'))
+        return { ok: false, reason: 'That email does not look right.' };
       return { ok: false, reason: refusal(res.status) };
     }
     const rows = (await res.json()) as Array<{ student_id: string; temp_password: string }>;
@@ -167,14 +210,19 @@ function refusal(status: number): string {
 
 export async function createAssignment(
   token: string,
-  input: { cohortId: string; kind: 'scenario' | 'skill' | 'quiz'; itemId: string; dueAt?: string | null },
+  input: {
+    cohortId: string;
+    kind: 'scenario' | 'skill' | 'quiz';
+    itemId: string;
+    dueAt?: string | null;
+  },
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<WriteResult> {
   const url = base(config);
   if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
   try {
-    const res = await fetchImpl(`${url}/assignments`, {
+    const res = await timedFetch(fetchImpl, `${url}/assignments`, {
       method: 'POST',
       headers: { ...headers(config, token), Prefer: 'return=minimal' },
       body: JSON.stringify({
@@ -204,16 +252,23 @@ export async function saveCompetencyRecord(
   const url = base(config);
   if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
   try {
-    const res = await fetchImpl(`${url}/competency_records?on_conflict=student_id,competency_id`, {
-      method: 'POST',
-      headers: { ...headers(config, token), Prefer: 'resolution=merge-duplicates,return=minimal' },
-      body: JSON.stringify({
-        competency_id: input.competencyId,
-        score: Math.max(0, Math.min(100, input.score)),
-        evidence_count: Math.max(0, Math.round(input.evidenceCount)),
-        updated_at: new Date().toISOString(),
-      }),
-    });
+    const res = await timedFetch(
+      fetchImpl,
+      `${url}/competency_records?on_conflict=student_id,competency_id`,
+      {
+        method: 'POST',
+        headers: {
+          ...headers(config, token),
+          Prefer: 'resolution=merge-duplicates,return=minimal',
+        },
+        body: JSON.stringify({
+          competency_id: input.competencyId,
+          score: Math.max(0, Math.min(100, input.score)),
+          evidence_count: Math.max(0, Math.round(input.evidenceCount)),
+          updated_at: new Date().toISOString(),
+        }),
+      },
+    );
     if (!res.ok) return { ok: false, reason: refusal(res.status) };
     return { ok: true };
   } catch {
@@ -221,7 +276,8 @@ export async function saveCompetencyRecord(
   }
 }
 
-export type AccountSignIn = { ok: true; session: InstructorSession; email: string } | { ok: false; reason: string };
+export type AccountSignIn =
+  { ok: true; session: InstructorSession; email: string } | { ok: false; reason: string };
 
 /** Sign in as any account; the database decides what that account may see. */
 export async function signInAccount(
@@ -230,17 +286,28 @@ export async function signInAccount(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<AccountSignIn> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Sign-in is not configured in this build.' };
   if (!email.trim() || !password) return { ok: false, reason: 'Enter your email and password.' };
+  const throttle = checkAuthThrottle('sign-in', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string };
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/token?grant_type=password`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/token?grant_type=password`, {
       method: 'POST',
       headers: { apikey: config.key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email.trim(), password }),
+      body: JSON.stringify({ email: normalizeEmail(email), password }),
     });
     const body = (await res.json()) as { access_token?: string; user?: { id?: string } };
-    if (!res.ok || !body?.access_token || !body.user?.id) return { ok: false, reason: 'Wrong email or password.' };
-    return { ok: true, session: { accessToken: body.access_token, userId: body.user.id }, email: email.trim() };
+    if (!res.ok || !body?.access_token || !body.user?.id) {
+      recordAuthFailure('sign-in', email);
+      return { ok: false, reason: 'Wrong email or password.' };
+    }
+    recordAuthSuccess('sign-in', email);
+    return {
+      ok: true,
+      session: { accessToken: body.access_token, userId: body.user.id },
+      email: email.trim(),
+    };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }
@@ -262,7 +329,7 @@ export async function createCohort(
   if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
   if (name.trim().length < 2) return { ok: false, reason: 'Give the cohort a name.' };
   try {
-    const res = await fetchImpl(`${url}/cohorts`, {
+    const res = await timedFetch(fetchImpl, `${url}/cohorts`, {
       method: 'POST',
       headers: { ...headers(config, session.accessToken), Prefer: 'return=minimal' },
       body: JSON.stringify({ name: name.trim(), instructor_id: session.userId }),
@@ -284,7 +351,7 @@ export async function addMemberByEmail(
   const url = base(config);
   if (!url) return { ok: false, status: 'not_configured' };
   try {
-    const res = await fetchImpl(`${url}/rpc/add_cohort_member_by_email`, {
+    const res = await timedFetch(fetchImpl, `${url}/rpc/add_cohort_member_by_email`, {
       method: 'POST',
       headers: headers(config, session.accessToken),
       body: JSON.stringify({ target_cohort: cohortId, student_email: email.trim() }),
@@ -307,10 +374,14 @@ export async function removeMember(
   const url = base(config);
   if (!url) return { ok: false, reason: 'The server is not configured in this build.' };
   try {
-    const res = await fetchImpl(`${url}/cohort_members?cohort_id=eq.${cohortId}&student_id=eq.${studentId}`, {
-      method: 'DELETE',
-      headers: headers(config, session.accessToken),
-    });
+    const res = await timedFetch(
+      fetchImpl,
+      `${url}/cohort_members?cohort_id=eq.${cohortId}&student_id=eq.${studentId}`,
+      {
+        method: 'DELETE',
+        headers: headers(config, session.accessToken),
+      },
+    );
     return res.ok ? { ok: true } : { ok: false, reason: refusal(res.status) };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
@@ -322,5 +393,10 @@ export async function fetchStudentProfiles(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<StudentProfile[]> {
-  return read<StudentProfile>(token, 'student_profiles?select=user_id,email,display_name', fetchImpl, config);
+  return read<StudentProfile>(
+    token,
+    'student_profiles?select=user_id,email,display_name',
+    fetchImpl,
+    config,
+  );
 }

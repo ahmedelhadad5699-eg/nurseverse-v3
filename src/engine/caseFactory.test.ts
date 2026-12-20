@@ -135,7 +135,9 @@ describe('case factory — validation and the review gate', () => {
     claimed.source.reviewStatus = 'approved';
     expect(approvalStatus(claimed.source)).toBe('draft');
     expect(publishable(claimed).ok).toBe(false);
-    expect(validateTemplate(claimed).map((issue) => issue.code)).toContain('approval-without-reviewer');
+    expect(validateTemplate(claimed).map((issue) => issue.code)).toContain(
+      'approval-without-reviewer',
+    );
   });
 
   it('approves only with a named reviewer who has credentials', () => {

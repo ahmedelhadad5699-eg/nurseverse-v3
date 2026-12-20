@@ -41,14 +41,46 @@ export interface SeenRecord {
 
 export type History = Record<string, SeenRecord>;
 
-const STOP = new Set(['the', 'a', 'an', 'of', 'and', 'or', 'to', 'in', 'is', 'are', 'for', 'with', 'on', 'at', 'by', 'what', 'which', 'how', 'that', 'this', 'it', 'be', 'as', 'from', 'when', 'should', 'does', 'do']);
+const STOP = new Set([
+  'the',
+  'a',
+  'an',
+  'of',
+  'and',
+  'or',
+  'to',
+  'in',
+  'is',
+  'are',
+  'for',
+  'with',
+  'on',
+  'at',
+  'by',
+  'what',
+  'which',
+  'how',
+  'that',
+  'this',
+  'it',
+  'be',
+  'as',
+  'from',
+  'when',
+  'should',
+  'does',
+  'do',
+]);
 
 export function tokens(text: string): string[] {
   return (text.toLowerCase().match(/[a-z0-9]+/g) ?? []).filter((w) => w.length > 2 && !STOP.has(w));
 }
 
 function sentencesOf(text: string): string[] {
-  return text.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter((s) => s.length > 20);
+  return text
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter((s) => s.length > 20);
 }
 
 /** Best matching lesson sentence for a question, or undefined when nothing overlaps enough. */
@@ -57,7 +89,11 @@ export function findSourceQuote(
   lesson: Lesson | undefined,
 ): { sectionTitle: string; quote: string } | undefined {
   if (!lesson) return undefined;
-  const want = new Set([...tokens(q.question), ...tokens(q.options[q.correctIndex] ?? ''), ...tokens(q.explanation)]);
+  const want = new Set([
+    ...tokens(q.question),
+    ...tokens(q.options[q.correctIndex] ?? ''),
+    ...tokens(q.explanation),
+  ]);
   if (want.size === 0) return undefined;
   let best: { sectionTitle: string; quote: string; score: number } | undefined;
   for (const section of lesson.sections) {
@@ -67,7 +103,8 @@ export function findSourceQuote(
       if (have.length === 0) continue;
       const hits = have.filter((w) => want.has(w)).length;
       const score = hits / Math.sqrt(have.length);
-      if (hits >= 3 && (!best || score > best.score)) best = { sectionTitle: section.title, quote: sentence, score };
+      if (hits >= 3 && (!best || score > best.score))
+        best = { sectionTitle: section.title, quote: sentence, score };
     }
   }
   return best ? { sectionTitle: best.sectionTitle, quote: best.quote } : undefined;
@@ -80,7 +117,8 @@ export function buildQuestionIndex(sets: QuizSet[], lessons: Lesson[]): IndexedQ
     const cur = lessonBySet.get(l.quizSetId);
     // A set named after its own lesson (quiz-NV-L04-004 -> NV-L04-004) belongs
     // to that lesson even when a sibling lesson links the same set.
-    if (!cur || (l.quizSetId.includes(l.id) && !l.quizSetId.includes(cur.id))) lessonBySet.set(l.quizSetId, l);
+    if (!cur || (l.quizSetId.includes(l.id) && !l.quizSetId.includes(cur.id)))
+      lessonBySet.set(l.quizSetId, l);
   }
   const out: IndexedQuestion[] = [];
   for (const set of sets) {
@@ -136,12 +174,17 @@ export function pickRound(candidates: IndexedQuestion[], opts: PickOptions): Ind
   });
   const ranked = pool
     .map((c, i) => ({ c, i, r: rank(c, opts.history) }))
-    .sort((a, b) => a.r[0] - b.r[0] || a.r[1] - b.r[1] || a.r[2].localeCompare(b.r[2]) || a.i - b.i);
+    .sort(
+      (a, b) => a.r[0] - b.r[0] || a.r[1] - b.r[1] || a.r[2].localeCompare(b.r[2]) || a.i - b.i,
+    );
   return ranked.slice(0, Math.max(0, opts.size)).map((x) => x.c);
 }
 
 export function questionsForLesson(index: IndexedQuestion[], lesson: Lesson): IndexedQuestion[] {
-  return index.filter((q) => q.lessonId === lesson.id || (lesson.quizSetId !== undefined && q.setId === lesson.quizSetId));
+  return index.filter(
+    (q) =>
+      q.lessonId === lesson.id || (lesson.quizSetId !== undefined && q.setId === lesson.quizSetId),
+  );
 }
 
 /** Record a finished round into the history (pure: returns a new object). */
@@ -178,7 +221,8 @@ export interface CoverageReport {
 
 export function coverageAudit(index: IndexedQuestion[], lessons: Lesson[]): CoverageReport {
   const per = new Map<string, CoverageRow>();
-  for (const l of lessons) per.set(l.id, { lessonId: l.id, title: l.title, level: l.level, questions: 0, withSource: 0 });
+  for (const l of lessons)
+    per.set(l.id, { lessonId: l.id, title: l.title, level: l.level, questions: 0, withSource: 0 });
   const bySet = new Map<string, { questions: number; withSource: number }>();
   for (const q of index) {
     const s = bySet.get(q.setId) ?? { questions: 0, withSource: 0 };
@@ -213,8 +257,16 @@ export function coverageAudit(index: IndexedQuestion[], lessons: Lesson[]): Cove
     withSourceQuote: index.filter((q) => q.sourceQuote).length,
     byLevel: levels.map((level) => {
       const rs = rows.filter((r) => r.level === level);
-      return { level, lessons: rs.length, questions: rs.reduce((n, r) => n + r.questions, 0), noQuestions: rs.filter((r) => r.questions === 0).length };
+      return {
+        level,
+        lessons: rs.length,
+        questions: rs.reduce((n, r) => n + r.questions, 0),
+        noQuestions: rs.filter((r) => r.questions === 0).length,
+      };
     }),
-    thin: rows.filter((r) => r.questions < 10).sort((a, b) => a.questions - b.questions || a.level - b.level).slice(0, 40),
+    thin: rows
+      .filter((r) => r.questions < 10)
+      .sort((a, b) => a.questions - b.questions || a.level - b.level)
+      .slice(0, 40),
   };
 }

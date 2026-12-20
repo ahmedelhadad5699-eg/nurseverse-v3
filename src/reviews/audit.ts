@@ -33,7 +33,8 @@ export interface NewAuditEntry {
   note?: string | null;
 }
 
-const SELECT = 'id,item_id,item_kind,action,actor_name,actor_role,version,field,value_from,value_to,note,at';
+const SELECT =
+  'id,item_id,item_kind,action,actor_name,actor_role,version,field,value_from,value_to,note,at';
 
 export function auditConfigured(config: ReviewApi = apiConfig()): boolean {
   return Boolean(config.url && config.key);
@@ -69,7 +70,8 @@ export async function postAuditEntry(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: true } | { ok: false; reason: string }> {
-  if (!config.url || !config.key) return { ok: false, reason: 'The audit server is not configured in this build.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'The audit server is not configured in this build.' };
   try {
     const res = await fetchImpl(`${config.url}/rest/v1/content_audit`, {
       method: 'POST',
@@ -85,7 +87,8 @@ export async function postAuditEntry(
         action: entry.action,
         actor_id: session.userId,
         actor_name: session.displayName,
-        actor_role: entry.action === 'advance' || entry.action === 'reject' ? session.role ?? null : null,
+        actor_role:
+          entry.action === 'advance' || entry.action === 'reject' ? (session.role ?? null) : null,
         version: entry.version,
         field: entry.field ?? null,
         value_from: entry.value_from ?? null,
@@ -93,7 +96,14 @@ export async function postAuditEntry(
         note: entry.note ?? null,
       }),
     });
-    if (!res.ok) return { ok: false, reason: res.status === 401 ? 'Your session expired. Sign in again.' : 'The audit server refused this entry.' };
+    if (!res.ok)
+      return {
+        ok: false,
+        reason:
+          res.status === 401
+            ? 'Your session expired. Sign in again.'
+            : 'The audit server refused this entry.',
+      };
     return { ok: true };
   } catch {
     return { ok: false, reason: 'Could not reach the audit server.' };

@@ -116,10 +116,14 @@ describe('exam engine — adaptive selection', () => {
     };
     let weakFirst = 0;
     for (let run = 0; run < 400; run += 1) {
-      const [first] = buildExam(bank, { mode: 'learning', length: 1 }, {
-        mastery: { 'medication-safety': 0, communication: 100 },
-        random,
-      });
+      const [first] = buildExam(
+        bank,
+        { mode: 'learning', length: 1 },
+        {
+          mastery: { 'medication-safety': 0, communication: 100 },
+          random,
+        },
+      );
       if (first.id === 'weak-1') weakFirst += 1;
     }
     expect(weakFirst).toBeGreaterThan(230);

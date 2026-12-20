@@ -49,7 +49,19 @@ export interface CompetitionTeam {
   createdHere: boolean;
 }
 
+export type RoundMode = 'sprint' | 'classic' | 'marathon';
+
+export const ROUND_MODES: Record<
+  RoundMode,
+  { questions: number; secondsPerQuestion: number; title: string; titleAr: string }
+> = {
+  sprint: { questions: 5, secondsPerQuestion: 30, title: 'Sprint', titleAr: 'سباق سريع' },
+  classic: { questions: 10, secondsPerQuestion: 60, title: 'Classic', titleAr: 'كلاسيكي' },
+  marathon: { questions: 20, secondsPerQuestion: 60, title: 'Marathon', titleAr: 'ماراثون' },
+};
+
 export interface RoundResult {
+  mode?: RoundMode;
   id: string;
   teamCode: string;
   teamName: string;
@@ -117,7 +129,10 @@ export function generateTeamCode(seed: string): string {
 
 /** Normalize user-typed codes: trim, uppercase, tolerate missing NV- prefix/spaces. */
 export function normalizeTeamCode(raw: string): string {
-  const cleaned = (raw ?? '').trim().toUpperCase().replace(/[\s_]+/g, '');
+  const cleaned = (raw ?? '')
+    .trim()
+    .toUpperCase()
+    .replace(/[\s_]+/g, '');
   if (/^[A-Z0-9]{6}$/.test(cleaned)) return `NV-${cleaned}`;
   return cleaned;
 }
@@ -138,19 +153,20 @@ export interface TeamInput {
 
 export function validateTeamInput(input: TeamInput): string[] {
   const errors: string[] = [];
-  if (!input.name || input.name.trim().length < 2) errors.push('Team name is required (at least 2 characters).');
-  if (input.name && input.name.trim().length > 60) errors.push('Team name must be 60 characters or fewer.');
-  if (!input.university || input.university.trim().length < 2) errors.push('University / college is required.');
-  if (input.university && input.university.trim().length > 80) errors.push('University must be 80 characters or fewer.');
-  if (!input.memberName || input.memberName.trim().length < 2) errors.push('Your name is required (at least 2 characters).');
+  if (!input.name || input.name.trim().length < 2)
+    errors.push('Team name is required (at least 2 characters).');
+  if (input.name && input.name.trim().length > 60)
+    errors.push('Team name must be 60 characters or fewer.');
+  if (!input.university || input.university.trim().length < 2)
+    errors.push('University / college is required.');
+  if (input.university && input.university.trim().length > 80)
+    errors.push('University must be 80 characters or fewer.');
+  if (!input.memberName || input.memberName.trim().length < 2)
+    errors.push('Your name is required (at least 2 characters).');
   return errors;
 }
 
-export function createTeam(
-  input: TeamInput,
-  nowISO: string,
-  seedSuffix = '',
-): CompetitionTeam {
+export function createTeam(input: TeamInput, nowISO: string, seedSuffix = ''): CompetitionTeam {
   const errors = validateTeamInput(input);
   if (errors.length > 0) throw new Error(errors.join(' '));
   const code = generateTeamCode(
@@ -206,10 +222,7 @@ export function joinTeam(
   };
 }
 
-export function addCreatedTeam(
-  state: CompetitionsState,
-  team: CompetitionTeam,
-): CompetitionsState {
+export function addCreatedTeam(state: CompetitionsState, team: CompetitionTeam): CompetitionsState {
   const teams = state.teams.some((t) => t.code === team.code)
     ? state.teams
     : [...state.teams, team];
@@ -230,8 +243,9 @@ export function selectRoundQuestions(
   teamCode: string,
   dateISODate: string,
   count = ROUND_QUESTION_COUNT,
+  mode: RoundMode = 'classic',
 ): DiagnosticQuestion[] {
-  const rand = seededRandom(`${normalizeTeamCode(teamCode)}|${dateISODate}`);
+  const rand = seededRandom(`${normalizeTeamCode(teamCode)}|${dateISODate}|${mode}`);
   const shuffled = [...bank];
   for (let i = shuffled.length - 1; i > 0; i -= 1) {
     const j = Math.floor(rand() * (i + 1));
@@ -279,9 +293,12 @@ export function buildRoundResult(
   answers: Record<string, number>,
   secondsUsed: number,
   finishedAtISO: string,
+  mode: RoundMode = 'classic',
 ): RoundResult {
-  const score = scoreRound(questions, answers, secondsUsed);
+  const timeLimit = ROUND_MODES[mode].questions * ROUND_MODES[mode].secondsPerQuestion;
+  const score = scoreRound(questions, answers, secondsUsed, timeLimit);
   return {
+    mode,
     id: `round-${team.code}-${finishedAtISO}`,
     teamCode: team.code,
     teamName: team.name,
@@ -297,10 +314,7 @@ export function buildRoundResult(
   };
 }
 
-export function recordResult(
-  state: CompetitionsState,
-  result: RoundResult,
-): CompetitionsState {
+export function recordResult(state: CompetitionsState, result: RoundResult): CompetitionsState {
   if (state.results.some((r) => r.id === result.id)) return state;
   return { ...state, results: [...state.results, result] };
 }
@@ -377,9 +391,7 @@ export function mergeLeaderboards(
       rounds: Math.max(current.rounds, row.rounds),
       bestPct: Math.max(current.bestPct, row.bestPct),
       lastPlayedISO:
-        current.lastPlayedISO > row.lastPlayedISO
-          ? current.lastPlayedISO
-          : row.lastPlayedISO,
+        current.lastPlayedISO > row.lastPlayedISO ? current.lastPlayedISO : row.lastPlayedISO,
     });
   }
   return Array.from(byCode.values()).sort(
@@ -430,7 +442,7 @@ export function parseCompetitionsState(raw: string | null): CompetitionsState {
     const activeTeamCode =
       typeof p.activeTeamCode === 'string' && teams.some((t) => t.code === p.activeTeamCode)
         ? p.activeTeamCode
-        : teams[0]?.code ?? null;
+        : (teams[0]?.code ?? null);
     return { teams, activeTeamCode, results };
   } catch {
     return EMPTY_COMPETITIONS_STATE;
@@ -439,7 +451,6 @@ export function parseCompetitionsState(raw: string | null): CompetitionsState {
 
 export async function loadCompetitionsState(): Promise<CompetitionsState> {
   try {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
     const AsyncStorage = require('@react-native-async-storage/async-storage').default;
     return parseCompetitionsState(await AsyncStorage.getItem(COMPETITIONS_STORAGE_KEY));
   } catch {
@@ -449,10 +460,111 @@ export async function loadCompetitionsState(): Promise<CompetitionsState> {
 
 export async function saveCompetitionsState(state: CompetitionsState): Promise<void> {
   try {
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
     const AsyncStorage = require('@react-native-async-storage/async-storage').default;
     await AsyncStorage.setItem(COMPETITIONS_STORAGE_KEY, JSON.stringify(state));
   } catch {
     // Storage unavailable — state stays in memory for this session.
   }
+}
+
+/* ------------------------------------------------------------------ */
+/* Seasons, team stats, member contributions — recorded results only  */
+/* ------------------------------------------------------------------ */
+
+export type LeaderboardPeriod = 'week' | 'month' | 'all';
+
+/** Monday (UTC) of the week containing an ISO timestamp's date. */
+export function periodStartISO(period: LeaderboardPeriod, now: Date): string | null {
+  if (period === 'all') return null;
+  if (period === 'month') {
+    return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString();
+  }
+  const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const back = (d.getUTCDay() + 6) % 7;
+  return new Date(d.getTime() - back * 86400000).toISOString();
+}
+
+export function resultsInPeriod(
+  results: RoundResult[],
+  period: LeaderboardPeriod,
+  now: Date,
+): RoundResult[] {
+  const start = periodStartISO(period, now);
+  if (!start) return results;
+  return results.filter((r) => r.finishedAtISO >= start);
+}
+
+export function leaderboardForPeriod(
+  results: RoundResult[],
+  period: LeaderboardPeriod,
+  now: Date,
+): LeaderboardRow[] {
+  return computeLeaderboard(resultsInPeriod(results, period, now));
+}
+
+export interface TeamStats {
+  rounds: number;
+  totalPoints: number;
+  avgPct: number;
+  bestPct: number;
+  bestPoints: number;
+  fastestSeconds: number | null;
+  lastPlayedISO: string | null;
+  byMode: Record<RoundMode, number>;
+}
+
+export function teamStats(results: RoundResult[], teamCode: string): TeamStats {
+  const mine = results.filter((r) => r.teamCode === teamCode);
+  const byMode: Record<RoundMode, number> = { sprint: 0, classic: 0, marathon: 0 };
+  mine.forEach((r) => {
+    byMode[r.mode ?? 'classic'] += 1;
+  });
+  return {
+    rounds: mine.length,
+    totalPoints: mine.reduce((s, r) => s + r.points, 0),
+    avgPct: mine.length ? Math.round(mine.reduce((s, r) => s + r.pct, 0) / mine.length) : 0,
+    bestPct: mine.reduce((m, r) => Math.max(m, r.pct), 0),
+    bestPoints: mine.reduce((m, r) => Math.max(m, r.points), 0),
+    fastestSeconds: mine.length ? Math.min(...mine.map((r) => r.secondsUsed)) : null,
+    lastPlayedISO: mine.reduce<string | null>(
+      (m, r) => (!m || r.finishedAtISO > m ? r.finishedAtISO : m),
+      null,
+    ),
+    byMode,
+  };
+}
+
+export interface MemberContribution {
+  memberName: string;
+  rounds: number;
+  totalPoints: number;
+  bestPct: number;
+}
+
+export function memberContributions(
+  results: RoundResult[],
+  teamCode: string,
+): MemberContribution[] {
+  const byName = new Map<string, MemberContribution>();
+  for (const r of results.filter((x) => x.teamCode === teamCode)) {
+    const row = byName.get(r.memberName) ?? {
+      memberName: r.memberName,
+      rounds: 0,
+      totalPoints: 0,
+      bestPct: 0,
+    };
+    row.rounds += 1;
+    row.totalPoints += r.points;
+    row.bestPct = Math.max(row.bestPct, r.pct);
+    byName.set(r.memberName, row);
+  }
+  return Array.from(byName.values()).sort((a, b) => b.totalPoints - a.totalPoints);
+}
+
+/** Next points milestone for a team total (real recorded points only). */
+export function nextPointsMilestone(totalPoints: number): { target: number; remaining: number } {
+  const milestones = [500, 1000, 2500, 5000, 10000, 25000, 50000];
+  const target =
+    milestones.find((m) => totalPoints < m) ?? Math.ceil((totalPoints + 1) / 50000) * 50000;
+  return { target, remaining: target - totalPoints };
 }

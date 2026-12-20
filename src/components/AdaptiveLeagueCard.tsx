@@ -109,10 +109,7 @@ export default function AdaptiveLeagueCard({
       >
         <View style={styles.weekDots}>
           {weekly.days.map((d) => (
-            <View
-              key={d.day}
-              style={[styles.weekDot, d.active ? styles.weekDotActive : null]}
-            />
+            <View key={d.day} style={[styles.weekDot, d.active ? styles.weekDotActive : null]} />
           ))}
         </View>
         <Text style={styles.rowMeta}>
@@ -123,9 +120,7 @@ export default function AdaptiveLeagueCard({
         </Text>
         <Text style={styles.rowMetaAr}>
           {`نشط ${weekly.activeDays}/7 أيام · الهدف المقترح ${weekly.goalDays}${weekly.goalMet ? ' · تحقق الهدف ✓' : ''}`}
-          {daysToNextFreeze !== null
-            ? ` · باقي ${daysToNextFreeze} أيام سلسلة لكسب تجميد`
-            : ''}
+          {daysToNextFreeze !== null ? ` · باقي ${daysToNextFreeze} أيام سلسلة لكسب تجميد` : ''}
         </Text>
       </View>
 
@@ -192,8 +187,9 @@ const styles = StyleSheet.create({
   titleAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   row: {
@@ -222,9 +218,10 @@ const styles = StyleSheet.create({
   rowTextAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   rowMeta: {
     color: COLORS.muted,
@@ -235,9 +232,10 @@ const styles = StyleSheet.create({
   rowMetaAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   weekBlock: {
     marginTop: SPACING.md,
@@ -284,9 +282,10 @@ const styles = StyleSheet.create({
   soloNoteAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.xs,
-    lineHeight: 18,
+    lineHeight: 20,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   button: {
     marginTop: SPACING.lg,

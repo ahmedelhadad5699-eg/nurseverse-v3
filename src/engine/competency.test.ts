@@ -25,9 +25,7 @@ describe('competency engine — mapping', () => {
 
   it('maps every core competency to real lessons and quiz sets', () => {
     for (const id of COMPETENCY_IDS) {
-      const lessons = LESSON_INDEX.filter((lesson) =>
-        competenciesForLesson(lesson).includes(id),
-      );
+      const lessons = LESSON_INDEX.filter((lesson) => competenciesForLesson(lesson).includes(id));
       const sets = QUIZ_INDEX.filter((quiz) => competenciesForSet(quiz.id).includes(id));
       expect({ id, lessons: lessons.length > 0, sets: sets.length > 0 }).toEqual({
         id,
@@ -81,7 +79,9 @@ describe('competency engine — profile', () => {
   });
 
   it('scores accuracy from the attempts of sets mapped to the competency', () => {
-    const set = QUIZ_INDEX.find((quiz) => competenciesForSet(quiz.id).includes('medication-safety'))!;
+    const set = QUIZ_INDEX.find((quiz) =>
+      competenciesForSet(quiz.id).includes('medication-safety'),
+    )!;
     const profile = competencyProfile({
       completedLessonIds: new Set(),
       quizAttempts: { [set.id]: { setId: set.id, score: 18, total: 20 } },

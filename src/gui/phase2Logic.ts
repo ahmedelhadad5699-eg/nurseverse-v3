@@ -9,7 +9,7 @@
  * module only describes what is real and where it leads.
  */
 
-import type { LessonMeta, QuizSetMeta } from '../data/catalog-index';
+import type { LessonMeta, QuizSetMeta } from '../data/lessonIndex';
 import type { Disease } from '../data/types';
 import type { DiagnosticQuestion } from '../diagnostic/questions';
 
@@ -26,12 +26,7 @@ export interface GuiRoute {
 // Skill Galaxy — 18 level nodes lit by real completion + quiz evidence
 // ---------------------------------------------------------------------
 
-export type GalaxyNodeStatus =
-  | 'mastered'
-  | 'lit'
-  | 'current'
-  | 'recommended-later'
-  | 'open';
+export type GalaxyNodeStatus = 'mastered' | 'lit' | 'current' | 'recommended-later' | 'open';
 
 export interface GalaxyLevelInput {
   /** Display (teaching-order) level number, 1..18. */
@@ -127,8 +122,7 @@ export function buildGalaxyNodes(input: {
       : Math.round(100 * (0.4 * coverage + 0.6 * accuracy));
 
     const nextLesson = lessons.find((l) => !input.completedLessonIds.has(l.id));
-    const nextQuiz =
-      quizzes.find((q) => input.quizAttempts[q.id] === undefined) ?? quizzes[0];
+    const nextQuiz = quizzes.find((q) => input.quizAttempts[q.id] === undefined) ?? quizzes[0];
 
     return {
       level: level.number,
@@ -159,7 +153,10 @@ export function buildGalaxyNodes(input: {
       previous.completionPct < GALAXY_RECOMMENDED_AFTER_PCT &&
       node.level !== currentLevel;
     const status: GalaxyNodeStatus =
-      node.lessonsTotal > 0 && node.lessonsDone >= node.lessonsTotal && !node.unproven && node.masteryPct >= 80
+      node.lessonsTotal > 0 &&
+      node.lessonsDone >= node.lessonsTotal &&
+      !node.unproven &&
+      node.masteryPct >= 80
         ? 'mastered'
         : node.level === currentLevel
           ? 'current'
@@ -439,7 +436,10 @@ export function buildMicroChallenges(input: {
 
   // Guarantee a mix of right and wrong proposals when the set allows it,
   // so "always swipe right" is never a winning strategy.
-  if (challenges.length > 1 && challenges.every((c) => c.proposedIsCorrect === challenges[0].proposedIsCorrect)) {
+  if (
+    challenges.length > 1 &&
+    challenges.every((c) => c.proposedIsCorrect === challenges[0].proposedIsCorrect)
+  ) {
     const last = challenges[challenges.length - 1];
     const flipped = last.proposedIsCorrect
       ? last.question.options.findIndex((_, index) => index !== last.question.correctIndex)
@@ -476,7 +476,17 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Cardiovascular',
     titleAr: 'القلب والأوعية الدموية',
     icon: 'heart-outline',
-    keywords: ['cardiovascular', 'cardiac', 'heart', 'coronary', 'hypertension', 'arrhythmia', 'ecg', 'angina', 'myocardial'],
+    keywords: [
+      'cardiovascular',
+      'cardiac',
+      'heart',
+      'coronary',
+      'hypertension',
+      'arrhythmia',
+      'ecg',
+      'angina',
+      'myocardial',
+    ],
     organ: { x: 61, y: 31, label: 'Heart' },
   },
   {
@@ -484,7 +494,17 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Respiratory',
     titleAr: 'الجهاز التنفسي',
     icon: 'fitness-outline',
-    keywords: ['respiratory', 'lung', 'asthma', 'copd', 'pneumonia', 'airway', 'ventilation', 'breathing', 'oxygen therapy'],
+    keywords: [
+      'respiratory',
+      'lung',
+      'asthma',
+      'copd',
+      'pneumonia',
+      'airway',
+      'ventilation',
+      'breathing',
+      'oxygen therapy',
+    ],
     organ: { x: 35, y: 31, label: 'Lungs' },
   },
   {
@@ -492,7 +512,19 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Endocrine & Metabolic',
     titleAr: 'الغدد الصماء والأيض',
     icon: 'flask-outline',
-    keywords: ['endocrine', 'diabetes', 'diabetic', 'thyroid', 'insulin', 'glucose', 'adrenal', 'pituitary', 'metabolic', 'dka', 'ketoacidosis'],
+    keywords: [
+      'endocrine',
+      'diabetes',
+      'diabetic',
+      'thyroid',
+      'insulin',
+      'glucose',
+      'adrenal',
+      'pituitary',
+      'metabolic',
+      'dka',
+      'ketoacidosis',
+    ],
     organ: { x: 50, y: 18, label: 'Thyroid' },
   },
   {
@@ -500,7 +532,19 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Gastrointestinal & Liver',
     titleAr: 'الجهاز الهضمي والكبد',
     icon: 'nutrition-outline',
-    keywords: ['gastrointestinal', 'digestive', 'liver', 'hepatic', 'hepatitis', 'cirrhosis', 'bowel', 'abdominal', 'ostomy', 'gastric', 'pancrea'],
+    keywords: [
+      'gastrointestinal',
+      'digestive',
+      'liver',
+      'hepatic',
+      'hepatitis',
+      'cirrhosis',
+      'bowel',
+      'abdominal',
+      'ostomy',
+      'gastric',
+      'pancrea',
+    ],
     organ: { x: 38, y: 45, label: 'Liver & gut' },
   },
   {
@@ -508,7 +552,16 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Renal & Urinary',
     titleAr: 'الكلى والمسالك البولية',
     icon: 'water-outline',
-    keywords: ['renal', 'kidney', 'urinary', 'dialysis', 'bladder', 'nephr', 'urine output', 'catheter'],
+    keywords: [
+      'renal',
+      'kidney',
+      'urinary',
+      'dialysis',
+      'bladder',
+      'nephr',
+      'urine output',
+      'catheter',
+    ],
     organ: { x: 64, y: 45, label: 'Kidneys' },
   },
   {
@@ -516,7 +569,17 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Neurology',
     titleAr: 'الجهاز العصبي',
     icon: 'bulb-outline',
-    keywords: ['neurolog', 'brain', 'stroke', 'seizure', 'dementia', 'spinal', 'consciousness', 'neuro', 'delirium'],
+    keywords: [
+      'neurolog',
+      'brain',
+      'stroke',
+      'seizure',
+      'dementia',
+      'spinal',
+      'consciousness',
+      'neuro',
+      'delirium',
+    ],
     organ: { x: 50, y: 7, label: 'Brain' },
   },
   {
@@ -524,21 +587,60 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Hematology, Immunity & Rheumatology',
     titleAr: 'الدم والمناعة والروماتيزم',
     icon: 'shield-half-outline',
-    keywords: ['hematolog', 'haematolog', 'anemia', 'anaemia', 'immune', 'immunity', 'rheumat', 'arthritis', 'transfusion', 'platelet', 'leukemia', 'leukaemia', 'blood'],
+    keywords: [
+      'hematolog',
+      'haematolog',
+      'anemia',
+      'anaemia',
+      'immune',
+      'immunity',
+      'rheumat',
+      'arthritis',
+      'transfusion',
+      'platelet',
+      'leukemia',
+      'leukaemia',
+      'blood',
+    ],
   },
   {
     id: 'infectious',
     title: 'Infectious Diseases',
     titleAr: 'الأمراض المعدية',
     icon: 'bug-outline',
-    keywords: ['infection', 'infectious', 'sepsis', 'microbiolog', 'pathogen', 'antibiotic', 'isolation', 'vaccin', 'immunisation', 'immunization', 'asepsis'],
+    keywords: [
+      'infection',
+      'infectious',
+      'sepsis',
+      'microbiolog',
+      'pathogen',
+      'antibiotic',
+      'isolation',
+      'vaccin',
+      'immunisation',
+      'immunization',
+      'asepsis',
+    ],
   },
   {
     id: 'musculoskeletal',
     title: 'Musculoskeletal, Skin, Eye & ENT',
     titleAr: 'العضلات والعظام والجلد والعين والأذن',
     icon: 'body-outline',
-    keywords: ['musculoskeletal', 'fracture', 'bone', 'skin', 'wound', 'pressure injury', 'eye', 'ear', 'orthopedic', 'orthopaedic', 'joint', 'mobility'],
+    keywords: [
+      'musculoskeletal',
+      'fracture',
+      'bone',
+      'skin',
+      'wound',
+      'pressure injury',
+      'eye',
+      'ear',
+      'orthopedic',
+      'orthopaedic',
+      'joint',
+      'mobility',
+    ],
     organ: { x: 27, y: 72, label: 'Muscles & skin' },
   },
   {
@@ -546,14 +648,39 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Psychiatry',
     titleAr: 'الصحة النفسية',
     icon: 'people-outline',
-    keywords: ['mental health', 'psychiatric', 'psychiatry', 'depression', 'anxiety', 'schizophrenia', 'therapeutic communication', 'suicide', 'bipolar'],
+    keywords: [
+      'mental health',
+      'psychiatric',
+      'psychiatry',
+      'depression',
+      'anxiety',
+      'schizophrenia',
+      'therapeutic communication',
+      'suicide',
+      'bipolar',
+    ],
   },
   {
     id: 'obstetrics-pediatrics',
     title: 'Obstetrics, Gynecology & Pediatrics',
     titleAr: 'النساء والتوليد والأطفال',
     icon: 'woman-outline',
-    keywords: ['maternal', 'obstetric', 'pregnancy', 'pregnant', 'newborn', 'pediatric', 'paediatric', 'adolescent', 'reproductive', 'gynecolog', 'gynaecolog', 'postpartum', 'labour', 'child health'],
+    keywords: [
+      'maternal',
+      'obstetric',
+      'pregnancy',
+      'pregnant',
+      'newborn',
+      'pediatric',
+      'paediatric',
+      'adolescent',
+      'reproductive',
+      'gynecolog',
+      'gynaecolog',
+      'postpartum',
+      'labour',
+      'child health',
+    ],
     organ: { x: 52, y: 60, label: 'Maternal & child' },
   },
   {
@@ -561,7 +688,19 @@ export const BODY_SYSTEMS: BodySystemDefinition[] = [
     title: 'Emergencies, Shock & Toxicology',
     titleAr: 'الطوارئ والصدمة والسموم',
     icon: 'flash-outline',
-    keywords: ['emergency', 'trauma', 'shock', 'toxicology', 'poisoning', 'resuscitation', 'triage', 'critical care', 'deterioration', 'code blue', 'anaphylaxis'],
+    keywords: [
+      'emergency',
+      'trauma',
+      'shock',
+      'toxicology',
+      'poisoning',
+      'resuscitation',
+      'triage',
+      'critical care',
+      'deterioration',
+      'code blue',
+      'anaphylaxis',
+    ],
   },
 ];
 

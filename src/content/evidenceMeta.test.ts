@@ -1,4 +1,11 @@
-import { coverage, CURRICULUM_VERSION, lessonEvidence, questionEvidence, reviewRequiredItems, stageFromStatus } from './evidenceMeta';
+import {
+  coverage,
+  CURRICULUM_VERSION,
+  lessonEvidence,
+  questionEvidence,
+  reviewRequiredItems,
+  stageFromStatus,
+} from './evidenceMeta';
 import { LESSONS } from '../data/lessons';
 import type { QuizQuestion } from '../data/types';
 
@@ -52,7 +59,11 @@ test('lesson status maps onto the review workflow without skipping a stage', () 
 });
 
 test('coverage counts what the content actually records', () => {
-  const items = [lessonEvidence(lesson), questionEvidence(question, lesson), questionEvidence(question)];
+  const items = [
+    lessonEvidence(lesson),
+    questionEvidence(question, lesson),
+    questionEvidence(question),
+  ];
   const report = coverage(items);
   expect(report.total).toBe(3);
   expect(report.withSource).toBeLessThanOrEqual(3);

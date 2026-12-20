@@ -25,6 +25,8 @@ export type RootStackParamList = {
   DiseaseDetail: { diseaseId: string };
   DKACarePlan: undefined;
   Diseases: undefined;
+  /** Drug Reference: live RxNorm names + openFDA label summaries (free APIs, no key). */
+  DrugReference: undefined;
   /** Instructor mode: own cohort, assignments, student competency records. */
   Instructor: undefined;
   Store: undefined;
@@ -59,6 +61,8 @@ export type RootStackParamList = {
   Exam: { mode?: 'learning' | 'practice' | 'timed' | 'specialty' | 'comprehensive' } | undefined;
   /** NCLEX readiness diagnostic: 30 questions, weakness breakdown, study plan, local waitlist. */
   NclexDiagnostic: undefined;
+  /** Exam courses: NCLEX-RN/PN, SCFHS, DHA, DOH, MOHAP, Gulf Prometric. */
+  ExamCourses: undefined;
   /** Skill Galaxy: 18-level competency map lit by real progress/mastery. */
   SkillGalaxy: undefined;
   /** Body-map explorer: organ/system entry to real lessons, questions, diseases. */
@@ -103,8 +107,6 @@ export type RootStackParamList = {
   Community: undefined;
   /** Searchable index of all real learning content (count computed live). */
   Library: undefined;
-  /** Owner-only console: stats, users, data and security. PIN gated. */
-  Owner: undefined;
   /** Privacy / Terms / Data Deletion (EN first, AR underneath). */
   Legal: { doc: 'privacy' | 'terms' | 'data-deletion' };
 };

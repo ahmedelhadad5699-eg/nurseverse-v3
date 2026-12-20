@@ -26,7 +26,8 @@ export type WardEventKind =
   | 'interruption'
   | 'emergency';
 
-export type BedStateName = 'stable' | 'improving' | 'deteriorating' | 'critical' | 'discharged' | 'admitted';
+export type BedStateName =
+  'stable' | 'improving' | 'deteriorating' | 'critical' | 'discharged' | 'admitted';
 
 export interface WardEffect {
   /** Omit to affect the whole ward. */
@@ -122,7 +123,15 @@ export interface WardRun {
 }
 
 export interface WardReportCategory {
-  id: 'time' | 'safety' | 'prioritisation' | 'communication' | 'documentation' | 'reasoning' | 'missedCare' | 'escalation';
+  id:
+    | 'time'
+    | 'safety'
+    | 'prioritisation'
+    | 'communication'
+    | 'documentation'
+    | 'reasoning'
+    | 'missedCare'
+    | 'escalation';
   label: string;
   pct: number;
   note: string;
@@ -150,9 +159,26 @@ const CATEGORY_LABELS: Record<WardReportCategory['id'], string> = {
 export function startWard(def: WardDefinition): WardRun {
   const beds: Record<string, WardBedState> = {};
   for (const bed of def.beds) {
-    beds[bed.id] = { ...bed, vitals: { ...bed.vitals }, state: 'stable', seen: false, documented: false, minutesWith: 0, risks: [] };
+    beds[bed.id] = {
+      ...bed,
+      vitals: { ...bed.vitals },
+      state: 'stable',
+      seen: false,
+      documented: false,
+      minutesWith: 0,
+      risks: [],
+    };
   }
-  return { wardId: def.id, clockMin: 0, beds, handled: [], delegated: [], missed: [], log: [], finished: false };
+  return {
+    wardId: def.id,
+    clockMin: 0,
+    beds,
+    handled: [],
+    delegated: [],
+    missed: [],
+    log: [],
+    finished: false,
+  };
 }
 
 export function dueEvents(def: WardDefinition, run: WardRun): WardEvent[] {
@@ -181,7 +207,13 @@ function applyEffects(run: WardRun, effects: WardEffect[]): WardRun {
       if (effect.state) bed.state = effect.state;
     }
     // A note describes one thing that happened, not one thing per bed: log it once.
-    if (effect.note) log.push({ atMin: run.clockMin, kind: 'care', patientId: effect.patientId, text: effect.note });
+    if (effect.note)
+      log.push({
+        atMin: run.clockMin,
+        kind: 'care',
+        patientId: effect.patientId,
+        text: effect.note,
+      });
   }
   return { ...run, beds, log };
 }
@@ -200,15 +232,37 @@ export function tick(run: WardRun, def: WardDefinition, minutes: number): WardRu
     next = applyEffects(next, event.unhandled);
     next = {
       ...next,
-      missed: [...next.missed, { eventId: event.id, atMin: event.atMin, kind: event.kind, title: event.title, patientId: event.patientId }],
-      log: [...next.log, { atMin: next.clockMin, kind: event.kind, patientId: event.patientId, text: `Missed: ${event.title}` }],
+      missed: [
+        ...next.missed,
+        {
+          eventId: event.id,
+          atMin: event.atMin,
+          kind: event.kind,
+          title: event.title,
+          patientId: event.patientId,
+        },
+      ],
+      log: [
+        ...next.log,
+        {
+          atMin: next.clockMin,
+          kind: event.kind,
+          patientId: event.patientId,
+          text: `Missed: ${event.title}`,
+        },
+      ],
     };
   }
   return next;
 }
 
 /** Handle an event at the bedside. Costs the choice's minutes for the whole ward. */
-export function handle(run: WardRun, def: WardDefinition, eventId: string, choiceId: string): WardRun {
+export function handle(
+  run: WardRun,
+  def: WardDefinition,
+  eventId: string,
+  choiceId: string,
+): WardRun {
   if (run.finished) return run;
   const event = def.events.find((item) => item.id === eventId);
   const choice = event?.choices.find((item) => item.id === choiceId);
@@ -219,7 +273,13 @@ export function handle(run: WardRun, def: WardDefinition, eventId: string, choic
       handled: [...run.handled, event.id],
       log: [
         ...run.log,
-        { atMin: run.clockMin, kind: event.kind, patientId: event.patientId, text: `${event.title} → ${choice.label}`, correct: choice.correct },
+        {
+          atMin: run.clockMin,
+          kind: event.kind,
+          patientId: event.patientId,
+          text: `${event.title} → ${choice.label}`,
+          correct: choice.correct,
+        },
       ],
     },
     choice.effects,
@@ -245,7 +305,15 @@ export function delegate(run: WardRun, def: WardDefinition, eventId: string): Wa
   const next: WardRun = {
     ...run,
     delegated: [...run.delegated, eventId],
-    log: [...run.log, { atMin: run.clockMin, kind: 'delegation', patientId: event.patientId, text: `Delegated: ${event.title}` }],
+    log: [
+      ...run.log,
+      {
+        atMin: run.clockMin,
+        kind: 'delegation',
+        patientId: event.patientId,
+        text: `Delegated: ${event.title}`,
+      },
+    ],
   };
   return tick(next, def, 2);
 }
@@ -257,7 +325,10 @@ export function documentBed(run: WardRun, def: WardDefinition, patientId: string
   const next: WardRun = {
     ...run,
     beds: { ...run.beds, [patientId]: { ...bed, documented: true, seen: true } },
-    log: [...run.log, { atMin: run.clockMin, kind: 'documentation', patientId, text: `Documented ${bed.bed}` }],
+    log: [
+      ...run.log,
+      { atMin: run.clockMin, kind: 'documentation', patientId, text: `Documented ${bed.bed}` },
+    ],
   };
   return tick(next, def, 2);
 }
@@ -269,31 +340,92 @@ export function endOfShift(run: WardRun, def: WardDefinition): WardReport {
   const seenHigh = highAcuity.filter((bed) => bed.seen);
   const urgent = def.events.filter((event) => event.urgency === 1);
   const urgentHandled = urgent.filter((event) => run.handled.includes(event.id));
-  const missedUrgent = run.missed.filter((item) => urgent.some((event) => event.id === item.eventId));
+  const missedUrgent = run.missed.filter((item) =>
+    urgent.some((event) => event.id === item.eventId),
+  );
   const documented = beds.filter((bed) => bed.documented);
   const escalations = def.events.filter((event) => event.kind === 'escalation');
   const escalationsDone = escalations.filter((event) => run.handled.includes(event.id));
   const decisions = run.log.filter((entry) => typeof entry.correct === 'boolean');
   const correct = decisions.filter((entry) => entry.correct).length;
 
-  const pct = (part: number, whole: number) => (whole === 0 ? 100 : Math.round((100 * part) / whole));
+  const pct = (part: number, whole: number) =>
+    whole === 0 ? 100 : Math.round((100 * part) / whole);
 
   const categories: WardReportCategory[] = [
-    { id: 'time', label: CATEGORY_LABELS.time, pct: run.clockMin <= def.minutes ? 100 : Math.max(0, Math.round((100 * def.minutes) / run.clockMin)), note: `${run.clockMin} of ${def.minutes} shift minutes used.` },
-    { id: 'safety', label: CATEGORY_LABELS.safety, pct: Math.round(pct(seenHigh.length, highAcuity.length) * (missedUrgent.length ? 0.6 : 1)), note: `${seenHigh.length} of ${highAcuity.length} highest-acuity beds seen; ${missedUrgent.length} urgent event(s) missed.` },
-    { id: 'prioritisation', label: CATEGORY_LABELS.prioritisation, pct: Math.round(pct(urgentHandled.length, urgent.length) * 0.7 + pct(beds.filter((bed) => bed.seen).length, beds.length) * 0.3), note: `${urgentHandled.length} of ${urgent.length} urgency-1 events handled in time.` },
-    { id: 'communication', label: CATEGORY_LABELS.communication, pct: pct(run.delegated.length + escalationsDone.length, Math.max(1, run.delegated.length + escalations.length)), note: `${run.delegated.length} delegated, ${escalationsDone.length} of ${escalations.length} escalations made.` },
-    { id: 'documentation', label: CATEGORY_LABELS.documentation, pct: pct(documented.length, beds.length), note: `${documented.length} of ${beds.length} beds documented.` },
-    { id: 'reasoning', label: CATEGORY_LABELS.reasoning, pct: pct(correct, decisions.length), note: `${correct} of ${decisions.length} clinical choices were the right call.` },
-    { id: 'missedCare', label: CATEGORY_LABELS.missedCare, pct: Math.max(0, 100 - run.missed.length * 20), note: run.missed.length ? `Missed: ${run.missed.map((item) => item.title).join('; ')}` : 'Nothing was missed.' },
-    { id: 'escalation', label: CATEGORY_LABELS.escalation, pct: pct(escalationsDone.length, escalations.length), note: `${escalationsDone.length} of ${escalations.length} escalation points taken.` },
+    {
+      id: 'time',
+      label: CATEGORY_LABELS.time,
+      pct:
+        run.clockMin <= def.minutes
+          ? 100
+          : Math.max(0, Math.round((100 * def.minutes) / run.clockMin)),
+      note: `${run.clockMin} of ${def.minutes} shift minutes used.`,
+    },
+    {
+      id: 'safety',
+      label: CATEGORY_LABELS.safety,
+      pct: Math.round(pct(seenHigh.length, highAcuity.length) * (missedUrgent.length ? 0.6 : 1)),
+      note: `${seenHigh.length} of ${highAcuity.length} highest-acuity beds seen; ${missedUrgent.length} urgent event(s) missed.`,
+    },
+    {
+      id: 'prioritisation',
+      label: CATEGORY_LABELS.prioritisation,
+      pct: Math.round(
+        pct(urgentHandled.length, urgent.length) * 0.7 +
+          pct(beds.filter((bed) => bed.seen).length, beds.length) * 0.3,
+      ),
+      note: `${urgentHandled.length} of ${urgent.length} urgency-1 events handled in time.`,
+    },
+    {
+      id: 'communication',
+      label: CATEGORY_LABELS.communication,
+      pct: pct(
+        run.delegated.length + escalationsDone.length,
+        Math.max(1, run.delegated.length + escalations.length),
+      ),
+      note: `${run.delegated.length} delegated, ${escalationsDone.length} of ${escalations.length} escalations made.`,
+    },
+    {
+      id: 'documentation',
+      label: CATEGORY_LABELS.documentation,
+      pct: pct(documented.length, beds.length),
+      note: `${documented.length} of ${beds.length} beds documented.`,
+    },
+    {
+      id: 'reasoning',
+      label: CATEGORY_LABELS.reasoning,
+      pct: pct(correct, decisions.length),
+      note: `${correct} of ${decisions.length} clinical choices were the right call.`,
+    },
+    {
+      id: 'missedCare',
+      label: CATEGORY_LABELS.missedCare,
+      pct: Math.max(0, 100 - run.missed.length * 20),
+      note: run.missed.length
+        ? `Missed: ${run.missed.map((item) => item.title).join('; ')}`
+        : 'Nothing was missed.',
+    },
+    {
+      id: 'escalation',
+      label: CATEGORY_LABELS.escalation,
+      pct: pct(escalationsDone.length, escalations.length),
+      note: `${escalationsDone.length} of ${escalations.length} escalation points taken.`,
+    },
   ];
 
-  const overall = Math.round(categories.reduce((sum, item) => sum + item.pct, 0) / categories.length);
+  const overall = Math.round(
+    categories.reduce((sum, item) => sum + item.pct, 0) / categories.length,
+  );
   const lines = [
     `${def.title}: ${run.clockMin} of ${def.minutes} minutes used, ${run.handled.length} events handled, ${run.missed.length} missed.`,
-    ...beds.map((bed) => `${bed.bed} (${bed.label}): ${bed.state}, ${bed.seen ? 'seen' : 'never seen'}, ${bed.documented ? 'documented' : 'not documented'}${bed.risks.length ? `, risks: ${bed.risks.join('; ')}` : ''}`),
-    run.missed.length ? `Missed care: ${run.missed.map((item) => `${item.title} (${item.atMin} min)`).join(' · ')}` : 'No missed care.',
+    ...beds.map(
+      (bed) =>
+        `${bed.bed} (${bed.label}): ${bed.state}, ${bed.seen ? 'seen' : 'never seen'}, ${bed.documented ? 'documented' : 'not documented'}${bed.risks.length ? `, risks: ${bed.risks.join('; ')}` : ''}`,
+    ),
+    run.missed.length
+      ? `Missed care: ${run.missed.map((item) => `${item.title} (${item.atMin} min)`).join(' · ')}`
+      : 'No missed care.',
     'This is a training shift, not a protocol for real care. Local policy and the treating clinician decide.',
   ];
 
@@ -302,6 +434,10 @@ export function endOfShift(run: WardRun, def: WardDefinition): WardReport {
     categories,
     lines,
     missed: run.missed,
-    evidence: def.competencyIds.map((competencyId) => ({ competencyId, score: overall, note: `ward shift v2 ${def.id}` })),
+    evidence: def.competencyIds.map((competencyId) => ({
+      competencyId,
+      score: overall,
+      note: `ward shift v2 ${def.id}`,
+    })),
   };
 }

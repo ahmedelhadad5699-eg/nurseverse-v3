@@ -84,15 +84,25 @@ function trendOf(records: EvidenceRecord[], nowISO: string): Trend {
 }
 
 /** Confidence grows with separate results and variety, and falls when they disagree. */
-function confidenceOf(records: EvidenceRecord[], nowISO: string, requirement: EvidenceRequirement): number {
+function confidenceOf(
+  records: EvidenceRecord[],
+  nowISO: string,
+  requirement: EvidenceRequirement,
+): number {
   if (records.length === 0) return 0;
   const sources = new Set(records.map((record) => record.source));
   const volume = Math.min(1, records.length / Math.max(1, requirement.minEvidence));
   const variety = Math.min(1, sources.size / Math.max(1, requirement.minSources));
   const mean = records.reduce((sum, record) => sum + record.score * 100, 0) / records.length;
-  const spread = Math.sqrt(records.reduce((sum, record) => sum + Math.pow(record.score * 100 - mean, 2), 0) / records.length);
+  const spread = Math.sqrt(
+    records.reduce((sum, record) => sum + Math.pow(record.score * 100 - mean, 2), 0) /
+      records.length,
+  );
   const consistency = Math.max(0, 1 - spread / 50);
-  const newest = records.reduce((latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest), records[0].atISO);
+  const newest = records.reduce(
+    (latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest),
+    records[0].atISO,
+  );
   const freshness = Math.min(1, weightFor(newest, nowISO) + 0.35);
   return Math.round(100 * (0.4 * volume + 0.3 * variety + 0.2 * consistency + 0.1 * freshness));
 }
@@ -110,19 +120,31 @@ export function competencyView(
   const confidence = confidenceOf(fresh, nowISO, requirement);
   const trend = trendOf(fresh, nowISO);
   const lastAt = mine.length
-    ? mine.reduce((latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest), mine[0].atISO)
+    ? mine.reduce(
+        (latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest),
+        mine[0].atISO,
+      )
     : null;
 
   const missing: string[] = [];
   if (fresh.length < requirement.minEvidence)
-    missing.push(`${requirement.minEvidence - fresh.length} more recorded result${requirement.minEvidence - fresh.length === 1 ? '' : 's'}`);
+    missing.push(
+      `${requirement.minEvidence - fresh.length} more recorded result${requirement.minEvidence - fresh.length === 1 ? '' : 's'}`,
+    );
   if (sources.length < requirement.minSources)
-    missing.push(`evidence from ${requirement.minSources - sources.length} more kind${requirement.minSources - sources.length === 1 ? '' : 's'} of activity`);
-  if (fresh.length > 0 && score < requirement.minScore) missing.push(`a score of at least ${requirement.minScore}% (now ${score}%)`);
+    missing.push(
+      `evidence from ${requirement.minSources - sources.length} more kind${requirement.minSources - sources.length === 1 ? '' : 's'} of activity`,
+    );
+  if (fresh.length > 0 && score < requirement.minScore)
+    missing.push(`a score of at least ${requirement.minScore}% (now ${score}%)`);
 
   let state: MasteryState = 'not-started';
   if (fresh.length > 0) state = 'developing';
-  if (fresh.length >= requirement.minEvidence && sources.length >= requirement.minSources && score >= requirement.minScore) {
+  if (
+    fresh.length >= requirement.minEvidence &&
+    sources.length >= requirement.minSources &&
+    score >= requirement.minScore
+  ) {
     state = score >= requirement.strongScore && confidence >= 60 ? 'strong' : 'competent';
   }
 
@@ -174,7 +196,9 @@ export function explainCompetency(
 ): { view: CompetencyView; rows: ExplanationRow[]; summary: string } {
   const view = competencyView(competencyId, records, nowISO, requirement);
   const mine = records.filter(
-    (record) => record.competencyId === competencyId && ageDays(record.atISO, nowISO) <= requirement.maxAgeDays,
+    (record) =>
+      record.competencyId === competencyId &&
+      ageDays(record.atISO, nowISO) <= requirement.maxAgeDays,
   );
   const weights = mine.map((record) => weightFor(record.atISO, nowISO) * (record.weight || 1));
   const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
@@ -187,7 +211,8 @@ export function explainCompetency(
       atISO: record.atISO,
       ageDays: Math.round(ageDays(record.atISO, nowISO)),
       weight: Math.round(weights[index] * 100) / 100,
-      contribution: totalWeight === 0 ? 0 : Math.round((record.score * 100 * weights[index]) / totalWeight),
+      contribution:
+        totalWeight === 0 ? 0 : Math.round((record.score * 100 * weights[index]) / totalWeight),
     }))
     .sort((a, b) => Date.parse(b.atISO) - Date.parse(a.atISO));
 
@@ -200,7 +225,6 @@ export function explainCompetency(
 
   return { view, rows, summary };
 }
-
 
 const SOURCE_WORD: Record<string, string> = {
   exam: 'exam',
@@ -218,14 +242,19 @@ const SOURCE_WORD: Record<string, string> = {
 export function gapSummary(records: EvidenceRecord[], view: CompetencyView): string {
   const mine = records.filter((record) => record.competencyId === view.competencyId);
   const done = view.sources.map((source) => SOURCE_WORD[source] ?? source);
-  const did = done.length === 0 ? 'no evidence yet' : `${view.evidenceCount} ${done.join(' + ')} result${view.evidenceCount === 1 ? '' : 's'}`;
+  const did =
+    done.length === 0
+      ? 'no evidence yet'
+      : `${view.evidenceCount} ${done.join(' + ')} result${view.evidenceCount === 1 ? '' : 's'}`;
   const neededKinds = ['question', 'skill', 'simulation', 'hospital', 'exam']
     .filter((source) => !view.sources.includes(source as never))
     .slice(0, 2)
     .map((source) => SOURCE_WORD[source]);
   const parts: string[] = [`${view.title}: ${view.score}% from ${did}`];
   if (view.missing.length === 0) {
-    parts.push(view.trend === 'unknown' ? 'requirement met' : `requirement met, trend ${view.trend}`);
+    parts.push(
+      view.trend === 'unknown' ? 'requirement met' : `requirement met, trend ${view.trend}`,
+    );
   } else {
     const more = Math.max(0, view.requirement.minEvidence - view.evidenceCount);
     if (more > 0) parts.push(`${more} more result${more === 1 ? '' : 's'}`);
@@ -236,8 +265,15 @@ export function gapSummary(records: EvidenceRecord[], view: CompetencyView): str
       parts.push(`a different kind of activity (${neededKinds.join(' or ')})`);
     }
   }
-  const last = mine.length ? mine.reduce((latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest), mine[0].atISO) : null;
-  const age = last ? Math.round((Date.parse(view.lastAt ?? last) - Date.parse(last)) / 86400000) : 0;
+  const last = mine.length
+    ? mine.reduce(
+        (latest, record) => (Date.parse(record.atISO) > Date.parse(latest) ? record.atISO : latest),
+        mine[0].atISO,
+      )
+    : null;
+  const age = last
+    ? Math.round((Date.parse(view.lastAt ?? last) - Date.parse(last)) / 86400000)
+    : 0;
   return `${parts.join('; ')}.${age > 0 ? ` Last evidence ${age} day${age === 1 ? '' : 's'} ago.` : ''}`;
 }
 
@@ -254,10 +290,14 @@ export interface Recommendation {
 export function recommendNext(
   records: EvidenceRecord[],
   nowISO: string,
-  pathFor: (competencyId: CompetencyId) => { kind: string; id: string; label: string; action: string }[],
+  pathFor: (
+    competencyId: CompetencyId,
+  ) => { kind: string; id: string; label: string; action: string }[],
   requirement: EvidenceRequirement = DEFAULT_REQUIREMENT,
 ): Recommendation[] {
-  const views = competencyViews(records, nowISO, requirement).filter((view) => view.state !== 'strong');
+  const views = competencyViews(records, nowISO, requirement).filter(
+    (view) => view.state !== 'strong',
+  );
   return views
     .filter((view) => view.state !== 'not-started' || records.length === 0)
     .slice(0, 3)

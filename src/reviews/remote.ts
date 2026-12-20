@@ -18,6 +18,21 @@
 // the access token.
 import type { ClinicalStage, ReviewerRole } from '../engine/clinicalReview';
 import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../backend/config';
+import {
+  checkAuthThrottle,
+  normalizeEmail,
+  recordAuthFailure,
+  recordAuthSuccess,
+} from '../security/authHardening';
+import { fetchWithTimeout } from '../reliability/fetchWithRetry';
+/** v94: every request here carries a 15s deadline, single attempt.
+ *  No retry — several of these are writes (issue certificate, record
+ *  review, invite/assign) and a blind retry could double-apply them.
+ *  A timeout throws into the existing honest catch in each caller. */
+const REMOTE_TIMEOUT_MS = 15_000;
+function timedFetch(fetchImpl: typeof fetch, url: string, init?: RequestInit): Promise<Response> {
+  return fetchWithTimeout(url, init, { fetchImpl, timeoutMs: REMOTE_TIMEOUT_MS });
+}
 
 export interface ReviewRow {
   id: string;
@@ -118,7 +133,8 @@ export async function fetchReviewRows(
 ): Promise<ReviewRow[]> {
   if (!config.url || !config.key) return [];
   try {
-    const res = await fetchImpl(
+    const res = await timedFetch(
+      fetchImpl,
       `${config.url}/rest/v1/clinical_reviews?select=${SELECT}&order=decided_at.asc&limit=1000`,
       { headers: { apikey: config.key, Authorization: `Bearer ${config.key}` } },
     );
@@ -149,13 +165,15 @@ export async function signInReviewer(
   if (!email.trim() || !password) {
     return { ok: false, reason: 'Enter the reviewer email and password.' };
   }
+  const throttle = checkAuthThrottle('sign-in', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string };
   let tokenBody: unknown;
   let tokenRes: Response;
   try {
-    tokenRes = await fetchImpl(`${config.url}/auth/v1/token?grant_type=password`, {
+    tokenRes = await timedFetch(fetchImpl, `${config.url}/auth/v1/token?grant_type=password`, {
       method: 'POST',
       headers: { apikey: config.key, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: email.trim(), password }),
+      body: JSON.stringify({ email: normalizeEmail(email), password }),
     });
     tokenBody = await bodyOf(tokenRes);
   } catch {
@@ -163,17 +181,22 @@ export async function signInReviewer(
   }
   const token = tokenBody as { access_token?: string; user?: { id?: string } } | null;
   if (!tokenRes.ok || !token?.access_token || !token.user?.id) {
+    recordAuthFailure('sign-in', email);
     return { ok: false, reason: 'Wrong email or password.' };
   }
+  recordAuthSuccess('sign-in', email);
   const userId = token.user.id;
   try {
-    const roleRes = await fetchImpl(
+    const roleRes = await timedFetch(
+      fetchImpl,
       `${config.url}/rest/v1/reviewer_roles?select=role,display_name,credentials,organisation&user_id=eq.${userId}`,
       { headers: { apikey: config.key, Authorization: `Bearer ${token.access_token}` } },
     );
     const roles = await bodyOf(roleRes);
     const row = Array.isArray(roles)
-      ? (roles[0] as { role?: string; display_name?: string; credentials?: string; organisation?: string } | undefined)
+      ? (roles[0] as
+          | { role?: string; display_name?: string; credentials?: string; organisation?: string }
+          | undefined)
       : undefined;
     if (!row?.role) {
       await signOutReviewer(token.access_token, fetchImpl, config);
@@ -203,7 +226,7 @@ export async function signOutReviewer(
 ): Promise<void> {
   if (!config.url || !config.key || !accessToken) return;
   try {
-    await fetchImpl(`${config.url}/auth/v1/logout`, {
+    await timedFetch(fetchImpl, `${config.url}/auth/v1/logout`, {
       method: 'POST',
       headers: { apikey: config.key, Authorization: `Bearer ${accessToken}` },
     });
@@ -216,7 +239,9 @@ function refusal(status: number, body: unknown): string {
   if (status === 401) return 'Your reviewer session has expired. Sign in again.';
   if (status === 403) return 'The review server refused this decision for your role.';
   const message = (body as { message?: string } | null)?.message;
-  return message ? `The review server refused this decision: ${message}` : 'The review server refused this decision.';
+  return message
+    ? `The review server refused this decision: ${message}`
+    : 'The review server refused this decision.';
 }
 
 /** Append one decision. This is the only write path in the app. */
@@ -232,7 +257,7 @@ export async function postDecision(
   let res: Response;
   let body: unknown;
   try {
-    res = await fetchImpl(`${config.url}/rest/v1/clinical_reviews`, {
+    res = await timedFetch(fetchImpl, `${config.url}/rest/v1/clinical_reviews`, {
       method: 'POST',
       headers: {
         apikey: config.key,

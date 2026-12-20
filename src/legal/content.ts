@@ -42,6 +42,14 @@ export const LEGAL_DOCS: Record<LegalDocId, LegalDoc> = {
           'بيانات ملفك المحلي وإعداداتك وسلة ومكتبة ومسودة طلب المتجر وملاحظاتك وإنجازات التحديات وسجل ساعات التطوير ونتيجة التشخيص وخطة المذاكرة محفوظة على هذا الجهاز فقط.',
       },
       {
+        titleEn: 'Crash (error) log',
+        titleAr: 'سجل الأعطال',
+        bodyEn:
+          'When the app crashes, a short record (time, app build, error type, and a message/stack with emails, tokens and link queries removed) is kept in a capped log on this device only. It contains no name, email, account or device identifier, and nothing is sent anywhere by default. In Settings → Error log you can export or clear it, and only if you switch it on there and supply your own HTTPS endpoint will future scrubbed records be sent to that endpoint.',
+        bodyAr:
+          'عند حدوث عطل يُحفظ سجل قصير (الوقت ونوع الخطأ ورسالة بعد حذف الإيميلات والرموز) على هذا الجهاز فقط، بلا اسم أو بريد أو معرّف حساب أو جهاز، ولا يُرسَل شيء افتراضياً. من الإعدادات ← سجل الأعطال يمكنك تصديره أو مسحه، ولن تُرسَل السجلات إلا إذا فعّلت ذلك بنفسك وأدخلت نقطة HTTPS خاصة بك.',
+      },
+      {
         titleEn: 'What syncs with an account',
         titleAr: 'ما تتم مزامنته مع الحساب',
         bodyEn:
@@ -149,7 +157,7 @@ export const LEGAL_DOCS: Record<LegalDocId, LegalDoc> = {
         titleEn: 'Erase this device',
         titleAr: 'مسح هذا الجهاز',
         bodyEn:
-          'Settings → Reset all local data erases everything the app stores on this device: profile, progress, evidence, settings, store data and order draft, community activity, competitions, challenges, CPD log, notes, diagnostic and pathway data, partner interest, authoring drafts, owner protection and stored sessions. It also revokes server sessions on this device. It does not delete your server account or synced records, and it cannot be undone.',
+          'Settings → Reset all local data erases everything the app stores on this device: profile, progress, evidence, settings, store data and order draft, community activity, competitions, challenges, CPD log, notes, diagnostic and pathway data, partner interest, authoring drafts, owner protection, the on-device error log and its reporting opt-in, and stored sessions. It also revokes server sessions on this device. It does not delete your server account or synced records, and it cannot be undone.',
         bodyAr:
           'إعدادات ← مسح كل البيانات المحلية يمسح كل ما يحفظه التطبيق على هذا الجهاز ويلغي جلسات الخادم عليه، لكنه لا يحذف حساب الخادم أو البيانات المزامنة، ولا يمكن التراجع عنه.',
       },

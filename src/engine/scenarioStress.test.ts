@@ -75,7 +75,11 @@ test('a malformed scenario is reported by the validator, not run silently', () =
 test('a scenario whose rule points at an action it does not define is reported', () => {
   const broken = clone(SCENARIOS[0]);
   broken.rules = [
-    { id: 'bad-rule', label: 'x', category: 'assessment' } as unknown as (typeof broken.rules)[number],
+    {
+      id: 'bad-rule',
+      label: 'x',
+      category: 'assessment',
+    } as unknown as (typeof broken.rules)[number],
   ];
   const problems = validateScenario(broken);
   expect(problems.join(' ')).toMatch(/no test function/);

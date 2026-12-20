@@ -86,7 +86,10 @@ const WEAK = 60;
  * score under the bar; "recurring" needs two results from the same activity
  * family, because one bad run is not a pattern.
  */
-export function analyseEvidence(records: readonly EvidenceRecord[], nowISO = new Date().toISOString()): CoachAnalysis {
+export function analyseEvidence(
+  records: readonly EvidenceRecord[],
+  nowISO = new Date().toISOString(),
+): CoachAnalysis {
   const patterns: ErrorPattern[] = [];
   const strengths: CoachAnalysis['strengths'] = [];
 
@@ -94,12 +97,18 @@ export function analyseEvidence(records: readonly EvidenceRecord[], nowISO = new
     const state = stateFor(definition.id, records, nowISO);
     if (state.scoredCount === 0) continue;
     if (state.mastery >= 80) {
-      strengths.push({ competencyId: definition.id, title: definition.title, score: state.mastery });
+      strengths.push({
+        competencyId: definition.id,
+        title: definition.title,
+        score: state.mastery,
+      });
       continue;
     }
     if (state.mastery >= WEAK) continue;
 
-    const mine = records.filter((record) => record.competencyId === definition.id && record.weight > 0);
+    const mine = records.filter(
+      (record) => record.competencyId === definition.id && record.weight > 0,
+    );
     const sources = [...new Set(mine.map((record) => record.source))];
     const reasoning = mine.some((record) => REASONING_SOURCES.includes(record.source));
     const repeated = sources.some(
@@ -192,7 +201,9 @@ export function debriefFor(run: RunSummary): Debrief {
     total === 0
       ? `You completed ${run.title} without recording a decision.`
       : `You made ${total} ${total === 1 ? 'decision' : 'decisions'} in ${run.title} and scored ${Math.round(run.score)}%. ${
-          wrong.length === 0 ? 'Every recorded decision matched the case.' : `${wrong.length} did not match the case.`
+          wrong.length === 0
+            ? 'Every recorded decision matched the case.'
+            : `${wrong.length} did not match the case.`
         }`;
 
   const whyItMattered = firstWrong
@@ -200,7 +211,9 @@ export function debriefFor(run: RunSummary): Debrief {
     : `The sequence held together: each action followed from what the patient was doing at the time.`;
 
   const risk = firstWrong
-    ? firstWrong.risk ?? firstWrong.consequence ?? 'The case records a worse patient state after that action.'
+    ? (firstWrong.risk ??
+      firstWrong.consequence ??
+      'The case records a worse patient state after that action.')
     : 'No avoidable risk was created in this run.';
 
   const improve = firstWrong
@@ -246,7 +259,10 @@ export function coachMessage(mode: CoachingMode, analysis: CoachAnalysis): Coach
     };
   }
   if (mode === 'simulation' || mode === 'hospital') {
-    return { allowed: true, text: 'Coaching stays out of the way until the run ends; the debrief follows the last decision.' };
+    return {
+      allowed: true,
+      text: 'Coaching stays out of the way until the run ends; the debrief follows the last decision.',
+    };
   }
   return { allowed: true, text: analysis.summary };
 }

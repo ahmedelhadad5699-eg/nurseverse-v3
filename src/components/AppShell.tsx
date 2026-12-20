@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Text } from 'react-native';
 import { Box, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from './DesignCanvas';
 import { useShellCounts } from '../state/useShellCounts';
-import { COLORS, SHELL, cyanAlpha } from '../theme';
+import { COLORS, SHELL, cyanAlpha, RADIUS } from '../theme';
 
 /**
  * The design's permanent left sidebar + bottom tab bar, as touch targets
@@ -83,7 +83,9 @@ const TAB_TARGETS: Record<string, Target> = {
   Community: { stack: 'Community' },
   More: { tab: 'More' },
 };
-const ITEM_TARGETS: Record<string, Target> = Object.fromEntries(SIDEBAR_ITEMS.map((i) => [i.label, i.target])) as Record<string, Target>;
+const ITEM_TARGETS: Record<string, Target> = Object.fromEntries(
+  SIDEBAR_ITEMS.map((i) => [i.label, i.target]),
+) as Record<string, Target>;
 ITEM_TARGETS['Study Plan'] = { stack: 'StudyPlan' };
 
 export const STORE_LAYOUT: ShellLayout = {
@@ -105,10 +107,20 @@ export const STORE_LAYOUT: ShellLayout = {
 /** Design 04 (Notifications): compact sidebar, no Challenges item, Community tab. */
 export const NOTIF_LAYOUT: ShellLayout = {
   items: [
-    ['Home', 163], ['Learning Path', 205], ['Levels & Courses', 245], ['Exams & Quizzes', 285],
-    ['Clinical Cases', 325], ['Simulation Lab', 365], ['Store', 406], ['Forum', 447],
-    ['Doctor Channels', 489], ['Community', 532], ['Library & Resources', 576],
-    ['Messages', 620], ['Notifications', 668], ['Settings', 716],
+    ['Home', 163],
+    ['Learning Path', 205],
+    ['Levels & Courses', 245],
+    ['Exams & Quizzes', 285],
+    ['Clinical Cases', 325],
+    ['Simulation Lab', 365],
+    ['Store', 406],
+    ['Forum', 447],
+    ['Doctor Channels', 489],
+    ['Community', 532],
+    ['Library & Resources', 576],
+    ['Messages', 620],
+    ['Notifications', 668],
+    ['Settings', 716],
   ].map(([label, y]) => ({ label: label as string, y: y as number })),
   itemW: 172,
   badges: [{ y: 620 }, { y: 668 }],
@@ -120,7 +132,14 @@ export const NOTIF_LAYOUT: ShellLayout = {
   role: { y: 909, size: 9 },
   card: { x: 12, y: 880, w: 150, h: 54 },
   logout: { x: 12, y: 947, w: 100, h: 36 },
-  tabs: [['Home', 229], ['Learn', 323], ['Store', 413], ['Forum', 500], ['Community', 600], ['More', 700]].map(([label, x]) => ({ label: label as string, x: x as number })),
+  tabs: [
+    ['Home', 229],
+    ['Learn', 323],
+    ['Store', 413],
+    ['Forum', 500],
+    ['Community', 600],
+    ['More', 700],
+  ].map(([label, x]) => ({ label: label as string, x: x as number })),
   tabY: 1410,
 };
 
@@ -130,16 +149,52 @@ interface Nav {
   getParent?: () => { setOptions?: (o: object) => void } | undefined;
 }
 
-function go(nav: Nav | undefined, t: Target, current?: string) {
-  if (!nav) return;
+function go(nav: Nav | undefined, t: Target | undefined, current?: string) {
+  // Unknown artwork tab labels must be a no-op, never a crash on `'tab' in t`.
+  if (!nav || !t) return;
   if ('tab' in t) nav.navigate('Main', { screen: t.tab });
   else if (t.stack !== current) nav.navigate(t.stack);
 }
 
-export default function AppShell({ navigation, current, hideTabBar = false, layout = STORE_LAYOUT }: { navigation?: Nav; current?: string; hideTabBar?: boolean; layout?: ShellLayout }) {
+/** Viewer-space width of the design artwork the shell overlays. */
+export const ARTWORK_WIDTH = 758;
+
+/**
+ * Unread badge pill geometry in artwork space: grows with the count
+ * ("99+" widest) but is clamped inside the artwork so it can never push
+ * past the right edge on any viewport (the canvas scales it from here).
+ */
+export function appShellBadgeLayout(args: {
+  unread: number;
+  moreTabX: number;
+  badgeSize: number;
+  badgeFont: number;
+}): { label: string; width: number; x: number } {
+  const label = args.unread > 99 ? '99+' : String(Math.max(0, Math.floor(args.unread) || 0));
+  const width = Math.max(args.badgeSize, args.badgeFont * (0.9 + 0.62 * label.length) + 6);
+  const x = Math.max(0, Math.min(args.moreTabX + 14, ARTWORK_WIDTH - width - 4));
+  return { label, width, x };
+}
+
+export default function AppShell({
+  navigation,
+  current,
+  hideTabBar = false,
+  layout = STORE_LAYOUT,
+}: {
+  navigation?: Nav;
+  current?: string;
+  hideTabBar?: boolean;
+  layout?: ShellLayout;
+}) {
   const { u } = useDesign();
   const { unread } = useShellCounts();
-  useRegisterShell({ edge: SIDEBAR_EDGE[current ?? ''] ?? 0, cropBottom: current === 'Home' ? 132 : undefined, navigation, current });
+  useRegisterShell({
+    edge: SIDEBAR_EDGE[current ?? ''] ?? 0,
+    cropBottom: current === 'Home' ? 132 : undefined,
+    navigation,
+    current,
+  });
   useEffect(() => {
     navigation?.setOptions?.({ headerShown: false });
     if (hideTabBar) {
@@ -155,10 +210,15 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
   // that leads to Notifications). Wider counts grow into a pill centred
   // near the tab's top-right corner; hidden entirely at 0.
   const moreTab = L.tabs.find((t) => t.label === 'More');
-  const badgeLabel = unread > 99 ? '99+' : String(unread);
-  const badgeW = Math.max(L.badgeSize, L.badgeFont * (0.9 + 0.62 * badgeLabel.length) + 6);
-  // Keep the pill inside the 758-wide artwork space even for "99+".
-  const badgeX = moreTab ? Math.min(moreTab.x + 14, 758 - badgeW - 4) : 0;
+  const badge = appShellBadgeLayout({
+    unread,
+    moreTabX: moreTab?.x ?? 0,
+    badgeSize: L.badgeSize,
+    badgeFont: L.badgeFont,
+  });
+  const badgeLabel = badge.label;
+  const badgeW = badge.width;
+  const badgeX = badge.x;
   return (
     <>
       {L.tabs.map((t) =>
@@ -170,7 +230,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
             w={72}
             h={56}
             style={{
-              borderRadius: 20,
+              borderRadius: RADIUS.xl,
               backgroundColor: cyanAlpha(0.14),
               borderWidth: 1,
               borderColor: cyanAlpha(0.45),
@@ -187,7 +247,11 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
           w={88}
           h={68}
           onPress={() => go(navigation, TAB_TARGETS[t.label], current)}
-          label={t.label === 'More' && unread > 0 ? `More tab, ${unread} unread notifications` : `${t.label} tab`}
+          label={
+            t.label === 'More' && unread > 0
+              ? `More tab, ${unread} unread notifications`
+              : `${t.label} tab`
+          }
           selected={current === t.label}
         />
       ))}
@@ -198,7 +262,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
           w={badgeW}
           h={L.badgeSize}
           style={{
-            borderRadius: 999,
+            borderRadius: RADIUS.pill,
             backgroundColor: SHELL.badge,
             borderWidth: 1,
             borderColor: cyanAlpha(0.55),
@@ -208,6 +272,7 @@ export default function AppShell({ navigation, current, hideTabBar = false, layo
           }}
         >
           <Text
+            maxFontSizeMultiplier={1}
             accessible={false}
             importantForAccessibility="no-hide-descendants"
             style={{ color: COLORS.white, fontSize: u(L.badgeFont), fontWeight: '800' }}

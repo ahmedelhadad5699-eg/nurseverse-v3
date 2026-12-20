@@ -1,6 +1,6 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import { COLORS, FONT_SIZE, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, RADIUS } from '../theme';
 import Card from './Card';
 import SectionHeader from './SectionHeader';
 import type { Contributor } from '../utils/community';
@@ -25,7 +25,10 @@ export default function TopContributors({ contributors }: TopContributorsProps) 
         Ranked by posts, replies and likes from activity on this device. Authors marked Demo are
         sample posts from the reference design, not real members.
       </Text>
-      <Text style={styles.noteAr}>مرتبة حسب المنشورات والردود والإعجابات على هذا الجهاز. الكتّاب بعلامة «Demo» منشورات تجريبية وليسوا أعضاء حقيقيين.</Text>
+      <Text style={styles.noteAr}>
+        مرتبة حسب المنشورات والردود والإعجابات على هذا الجهاز. الكتّاب بعلامة «Demo» منشورات تجريبية
+        وليسوا أعضاء حقيقيين.
+      </Text>
       {contributors.map((c, index) => (
         <Card key={c.author} style={styles.card}>
           <View style={styles.row}>
@@ -34,7 +37,11 @@ export default function TopContributors({ contributors }: TopContributorsProps) 
             </View>
             <View style={styles.avatar}>
               <Text style={styles.avatarText}>
-                {c.author.split(' ').map((w) => w[0]).join('').slice(0, 2)}
+                {c.author
+                  .split(' ')
+                  .map((w) => w[0])
+                  .join('')
+                  .slice(0, 2)}
               </Text>
             </View>
             <View style={styles.textWrap}>
@@ -45,8 +52,9 @@ export default function TopContributors({ contributors }: TopContributorsProps) 
               </Text>
               <Text style={styles.role}>{c.role}</Text>
               <Text style={styles.stats}>
-                {c.posts} post{c.posts === 1 ? '' : 's'} · {c.replies} repl{c.replies === 1 ? 'y' : 'ies'} ·{' '}
-                {c.likesReceived} like{c.likesReceived === 1 ? '' : 's'}
+                {c.posts} post{c.posts === 1 ? '' : 's'} · {c.replies} repl
+                {c.replies === 1 ? 'y' : 'ies'} · {c.likesReceived} like
+                {c.likesReceived === 1 ? '' : 's'}
                 {c.isYou && c.likesGiven > 0 ? ` · ${c.likesGiven} liked by you` : ''}
               </Text>
             </View>
@@ -68,8 +76,9 @@ const styles = StyleSheet.create({
   noteAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginBottom: SPACING.md,
   },
   card: {
@@ -98,7 +107,7 @@ const styles = StyleSheet.create({
   avatar: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: RADIUS.xl,
     backgroundColor: COLORS.surface3,
     borderWidth: 1,
     borderColor: COLORS.border,
@@ -132,12 +141,12 @@ const styles = StyleSheet.create({
   role: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   stats: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   score: {
     color: COLORS.cyan,

@@ -60,12 +60,21 @@ describe('adaptive curriculum — mastery needs evidence', () => {
   it('separates competent from strong using score and confidence', () => {
     const competent = competencyView(
       'assessment',
-      [record({ score: 0.72 }), record({ score: 0.74, source: 'skill' }), record({ score: 0.7, source: 'simulation' })],
+      [
+        record({ score: 0.72 }),
+        record({ score: 0.74, source: 'skill' }),
+        record({ score: 0.7, source: 'simulation' }),
+      ],
       now,
     );
     const strong = competencyView(
       'assessment',
-      [record({ score: 0.95 }), record({ score: 0.94, source: 'skill' }), record({ score: 0.96, source: 'simulation' }), record({ score: 0.93, source: 'hospital' })],
+      [
+        record({ score: 0.95 }),
+        record({ score: 0.94, source: 'skill' }),
+        record({ score: 0.96, source: 'simulation' }),
+        record({ score: 0.93, source: 'hospital' }),
+      ],
       now,
     );
     expect(competent.state).toBe('competent');
@@ -163,7 +172,10 @@ describe('adaptive curriculum — recommendations and reassessment', () => {
 
   it('compares before and after a remediation block', () => {
     const before = [record({ competencyId: 'medication-safety', score: 0.4 })];
-    const after = [...before, record({ competencyId: 'medication-safety', score: 0.85, source: 'skill' })];
+    const after = [
+      ...before,
+      record({ competencyId: 'medication-safety', score: 0.85, source: 'skill' }),
+    ];
     const compared = compareReassessment(before, after, 'medication-safety', now);
     expect(compared.verdict).toBe('improved');
     expect(compared.delta).toBeGreaterThan(5);

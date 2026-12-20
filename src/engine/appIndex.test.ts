@@ -1,4 +1,9 @@
-import { appQuestionIndex, indexedByQuestionId, questionIndexFrom, resetQuestionIndex } from './appIndex';
+import {
+  appQuestionIndex,
+  indexedByQuestionId,
+  questionIndexFrom,
+  resetQuestionIndex,
+} from './appIndex';
 import { registerLevel, resetContentCache } from '../content/repository';
 import type { QuizSet } from '../data/types';
 

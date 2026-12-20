@@ -27,10 +27,7 @@
  */
 
 export type PartnerProgramId =
-  | 'b2b-sponsorship'
-  | 'jobs-board'
-  | 'insurance-legal'
-  | 'live-workshops';
+  'b2b-sponsorship' | 'jobs-board' | 'insurance-legal' | 'live-workshops';
 
 /**
  * A real organisation licensed for one program in one jurisdiction.

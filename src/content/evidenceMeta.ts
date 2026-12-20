@@ -46,9 +46,10 @@ export function stageFromStatus(status?: string): ClinicalStage {
 }
 
 function labelFor(evidence: Omit<ContentEvidence, 'label'>): string {
-  const base = evidence.stage === 'approved' || evidence.stage === 'published'
-    ? `${evidence.stage} v${evidence.version}`
-    : `${REVIEW_REQUIRED_LABEL} · ${evidence.stage} v${evidence.version}`;
+  const base =
+    evidence.stage === 'approved' || evidence.stage === 'published'
+      ? `${evidence.stage} v${evidence.version}`
+      : `${REVIEW_REQUIRED_LABEL} · ${evidence.stage} v${evidence.version}`;
   return evidence.source ? `${base} · source: ${evidence.source}` : `${base} · source not recorded`;
 }
 
@@ -103,7 +104,9 @@ export function coverage(items: ContentEvidence[]): Coverage {
   const withSource = items.filter((item) => item.source.length > 0).length;
   const withObjective = items.filter((item) => (item.objective ?? '').trim().length > 0).length;
   const withCompetency = items.filter((item) => item.competencyIds.length > 0).length;
-  const approved = items.filter((item) => item.stage === 'approved' || item.stage === 'published').length;
+  const approved = items.filter(
+    (item) => item.stage === 'approved' || item.stage === 'published',
+  ).length;
   return {
     total,
     withSource,

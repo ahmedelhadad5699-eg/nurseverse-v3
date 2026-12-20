@@ -139,12 +139,66 @@ export const FEATURE_FLAGS = {
    */
   asthmaSimulation: true,
   /**
+   * Hypoglycaemia 2D simulation (Phase 19). ON: ABCDE + stay with
+   * the patient, capillary glucose, fast-acting carbohydrate per
+   * local protocol only while awake/swallowing safely, recheck,
+   * SBAR escalation, longer-acting carbohydrate once recovered,
+   * cause review and safety education; results in learner
+   * progress and analytics. Educational only — no doses modelled.
+   */
+  hypoglycemiaSimulation: true,
+  /**
+   * Opioid overdose 2D simulation (Phase 20). ON: ABCDE + call for
+   * help, airway, bag-valve ventilation with oxygen, naloxone per
+   * local protocol titrated to adequate breathing, reassessment,
+   * SBAR escalation, continued observation for recurrence, cause
+   * review/referral; results in learner progress and analytics.
+   * Educational only — no doses modelled.
+   */
+  opioidSimulation: true,
+  /**
+   * Upper GI bleed 2D simulation (Phase 23). ON: ABCDE + call for
+   * help, two large-bore cannulae and bloods incl.
+   * group-and-crossmatch, early SBAR escalation to the endoscopy
+   * pathway, fluids/blood only as prescribed with transfusion
+   * checks, nil by mouth with airway watch, oxygen to the
+   * prescribed target with monitoring, medicines review,
+   * reassessment, endoscopy preparation; results in learner
+   * progress and analytics. Educational only — no doses modelled.
+   */
+  giBleedSimulation: true,
+  /**
+   * Status epilepticus 2D simulation (Phase 24). ON: protect and
+   * time the seizure, airway care with oxygen to the prescribed
+   * target, capillary glucose, IV access, SBAR escalation,
+   * prescribed emergency anti-seizure medicine exactly as
+   * prescribed, reassessment, recovery position with post-ictal
+   * monitoring, cause review; results in learner progress and
+   * analytics. Educational only — no doses modelled.
+   */
+  statusEpilepticusSimulation: true,
+  /**
    * Live workshops / practical training for hospitals (goal 13,
    * foundation). OFF: no verified hospital/training partner, venue,
    * instructor or date exists, so no workshop may render or be
    * booked (src/partners/). Opens only behind the partner gate.
    */
   liveWorkshops: false,
+  /**
+   * Local study-plan reminders (Phase 22). ON: the daily reminder the
+   * learner sets in Settings fires as a real system notification
+   * through the Web Notifications API — permission-gated, on-device
+   * only, no push server (src/reminders/). It shows while NurseVerse
+   * is open; the UI states that limit plainly.
+   */
+  studyReminders: true,
+  /**
+   * First-run onboarding checklist on Home (Phase 22). ON: four real
+   * first steps (diagnostic, first lesson, study plan, reminders)
+   * derived from actual progress, dismissible, self-hiding when done
+   * (src/onboarding/).
+   */
+  onboardingChecklist: true,
 } as const;
 
 export type FeatureFlag = keyof typeof FEATURE_FLAGS;

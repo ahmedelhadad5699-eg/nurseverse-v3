@@ -154,7 +154,11 @@ export interface SimRun {
 export function createRun(scenario: Scenario): SimRun {
   return {
     scenarioId: scenario.id,
-    snapshot: { ...scenario.initial, numbers: { ...scenario.initial.numbers }, findings: [...scenario.initial.findings] },
+    snapshot: {
+      ...scenario.initial,
+      numbers: { ...scenario.initial.numbers },
+      findings: [...scenario.initial.findings],
+    },
     trace: [],
     finished: false,
   };
@@ -274,18 +278,18 @@ export function finishRun(run: SimRun, scenario: Scenario): SimResult {
     perCategory.set(rule.category, row);
   }
 
-  const categories: CategoryScore[] = SCORE_CATEGORIES.filter((entry) => perCategory.has(entry.id)).map(
-    (entry) => {
-      const row = perCategory.get(entry.id)!;
-      return {
-        id: entry.id,
-        label: entry.label,
-        total: row.total,
-        passed: row.passed,
-        pct: row.total === 0 ? 0 : Math.round((row.passed / row.total) * 100),
-      };
-    },
-  );
+  const categories: CategoryScore[] = SCORE_CATEGORIES.filter((entry) =>
+    perCategory.has(entry.id),
+  ).map((entry) => {
+    const row = perCategory.get(entry.id)!;
+    return {
+      id: entry.id,
+      label: entry.label,
+      total: row.total,
+      passed: row.passed,
+      pct: row.total === 0 ? 0 : Math.round((row.passed / row.total) * 100),
+    };
+  });
 
   const score =
     categories.length === 0

@@ -49,12 +49,21 @@ class MockAudio {
 }
 
 const INDEX: NarrationIndex = {
-  'NV-L01-001': { en: 'NV-L01-001-en.mp3', ar: 'NV-L01-001-ar.mp3', durationEn: 125, durationAr: 140 },
+  'NV-L01-001': {
+    en: 'NV-L01-001-en.mp3',
+    ar: 'NV-L01-001-ar.mp3',
+    durationEn: 125,
+    durationAr: 140,
+  },
   'NV-L01-002': { en: 'audio/NV-L01-002-en.mp3', durationEn: 60 },
 };
 
 function mockFetchIndex(index: NarrationIndex = INDEX) {
-  const fetchMock = jest.fn(async (_url: string) => ({ ok: true, status: 200, json: async () => index }));
+  const fetchMock = jest.fn(async (_url: string) => ({
+    ok: true,
+    status: 200,
+    json: async () => index,
+  }));
   (globalThis as { fetch?: unknown }).fetch = fetchMock;
   return fetchMock;
 }
@@ -125,7 +134,9 @@ describe('NarrationPlayer', () => {
   it('plays, reports progress with Nura teaching, pauses, and resets on ended', async () => {
     mockFetchIndex();
     const r = await renderPlayer('NV-L01-001');
-    expect(r.root.findByProps({ testID: 'narration-nura' }).props.accessibilityLabel).toContain('ready to read');
+    expect(r.root.findByProps({ testID: 'narration-nura' }).props.accessibilityLabel).toContain(
+      'ready to read',
+    );
 
     await TestRenderer.act(async () => {
       r.root.findByProps({ testID: 'narration-play-en' }).props.onPress();
@@ -136,7 +147,9 @@ describe('NarrationPlayer', () => {
     expect(r.root.findByProps({ testID: 'narration-play-en' }).props.accessibilityLabel).toBe(
       'Pause English narration',
     );
-    expect(r.root.findByProps({ testID: 'narration-nura' }).props.accessibilityLabel).toContain('teaching');
+    expect(r.root.findByProps({ testID: 'narration-nura' }).props.accessibilityLabel).toContain(
+      'teaching',
+    );
 
     const audio = MockAudio.instances[0];
     await TestRenderer.act(async () => {
@@ -190,6 +203,50 @@ describe('NarrationPlayer', () => {
     await TestRenderer.act(async () => r.unmount());
     // Unmount never leaves narration playing behind.
     expect(MockAudio.instances[1].pause).toHaveBeenCalled();
+  });
+
+  it('.b64 track: duplicate tap does not refetch, and a download finishing after unmount never plays', async () => {
+    const b64 = Buffer.from('fake-mp3').toString('base64');
+    let resolveAudio: ((v: unknown) => void) | undefined;
+    const fetchMock = jest.fn(async (url: string) => {
+      if (String(url).includes('audio/index.json')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({ 'NV-L01-001': { en: 'NV-L01-001-en.mp3.b64', durationEn: 10 } }),
+        };
+      }
+      return new Promise((res) => {
+        resolveAudio = res;
+      });
+    });
+    (globalThis as { fetch?: unknown }).fetch = fetchMock;
+    const createObjectURL = jest.fn(() => 'blob:mock');
+    const revokeObjectURL = jest.fn();
+    (globalThis as any).URL.createObjectURL = createObjectURL;
+    (globalThis as any).URL.revokeObjectURL = revokeObjectURL;
+
+    const r = await renderPlayer('NV-L01-001');
+    await TestRenderer.act(async () => {
+      r.root.findByProps({ testID: 'narration-play-en' }).props.onPress();
+    });
+    expect(r.root.findByProps({ testID: 'narration-play-en' }).props.accessibilityLabel).toBe(
+      'Loading English narration',
+    );
+    await TestRenderer.act(async () => {
+      r.root.findByProps({ testID: 'narration-play-en' }).props.onPress();
+    });
+    const audioFetches = fetchMock.mock.calls.filter((c) => String(c[0]).includes('.b64'));
+    expect(audioFetches).toHaveLength(1);
+
+    await TestRenderer.act(async () => r.unmount());
+    await TestRenderer.act(async () => {
+      resolveAudio?.({ ok: true, status: 200, text: async () => b64 });
+      await Promise.resolve();
+      await Promise.resolve();
+    });
+    expect(MockAudio.instances).toHaveLength(0);
+    expect(createObjectURL).not.toHaveBeenCalled();
   });
 
   it('shows only the available track plus an honest note for the missing one', async () => {

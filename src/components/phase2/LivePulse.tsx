@@ -9,42 +9,80 @@
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import {
-  AccessibilityInfo,
-  Animated,
-  PanResponder,
-  Pressable,
-  Text,
-  View,
-} from 'react-native';
+import { AccessibilityInfo, Animated, PanResponder, Pressable, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import Svg, { Path } from 'react-native-svg';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../../theme';
+import { ecgStripPath } from '../../utils/ecgWaveform';
 import type { DailyMission, GuiRoute, MicroChallenge } from '../../gui/phase2Logic';
 
 type IconName = keyof typeof Ionicons.glyphMap;
 
-/** True when the OS asks for reduced motion; decorative animation stops. */
+/** True when the OS/browser asks for reduced motion; decorative animation stops. */
 export function useReducedMotion(): boolean {
-  const [reduced, setReduced] = useState(false);
+  // Seed synchronously from the browser setting (web) so reduced-motion
+  // learners never see a first frame of ECG/galaxy animation while the
+  // async AccessibilityInfo check is still in flight.
+  const [reduced, setReduced] = useState<boolean>(() => {
+    try {
+      const mm = (globalThis as { matchMedia?: (q: string) => { matches: boolean } }).matchMedia;
+      return typeof mm === 'function' && mm('(prefers-reduced-motion: reduce)').matches;
+    } catch {
+      return false;
+    }
+  });
   useEffect(() => {
     let alive = true;
     AccessibilityInfo.isReduceMotionEnabled()
       .then((enabled) => {
-        if (alive) setReduced(enabled);
+        if (alive && enabled) setReduced(true);
       })
       .catch(() => undefined);
     const subscription = AccessibilityInfo.addEventListener(
       'reduceMotionChanged',
       (enabled: boolean) => setReduced(enabled),
     );
+    let media:
+      | {
+          matches: boolean;
+          addEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void;
+          removeEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void;
+        }
+      | undefined;
+    const onMedia = (e: { matches: boolean }) => setReduced(e.matches);
+    try {
+      const mm = (globalThis as { matchMedia?: (q: string) => typeof media }).matchMedia;
+      if (typeof mm === 'function') {
+        media = mm('(prefers-reduced-motion: reduce)');
+        if (media?.matches) setReduced(true);
+        media?.addEventListener?.('change', onMedia);
+      }
+    } catch {
+      media = undefined;
+    }
     return () => {
       alive = false;
       subscription?.remove?.();
+      media?.removeEventListener?.('change', onMedia);
     };
   }, []);
   return reduced;
 }
+
+/**
+ * Two whole normal-sinus beats (rounded P, flat PR, small Q, tall
+ * narrow R, S below baseline, flat ST, rounded broader T) from the
+ * shared morphology in src/utils/ecgWaveform.ts — the same P-QRS-T
+ * shape taught in the ECG lessons, stroked in identity cyan.
+ * 200 units/s, beats 0.8 s apart (~75/min), baseline at y=32.
+ */
+const ECG_PATH = ecgStripPath({
+  width: 340,
+  baselineY: 32,
+  amplitude: 24,
+  beatStartXs: [28, 188],
+  pxPerSecond: 200,
+});
 
 /**
  * Animated ECG trace with a travelling pulse dot. Decorative only:
@@ -85,10 +123,11 @@ export function EcgPulse({ height = 46 }: { height?: number }) {
     >
       <Svg width="100%" height={height} viewBox="0 0 340 46" preserveAspectRatio="none">
         <Path
-          d="M0 26 L52 26 L64 14 L76 38 L88 6 L100 26 L150 26 L162 14 L174 38 L186 6 L198 26 L248 26 L260 14 L272 38 L284 6 L296 26 L340 26"
+          d={ECG_PATH}
           stroke={COLORS.cyan}
           strokeWidth={2}
           fill="none"
+          strokeLinecap="round"
           strokeLinejoin="round"
           opacity={0.75}
         />
@@ -97,10 +136,11 @@ export function EcgPulse({ height = 46 }: { height?: number }) {
         style={{
           position: 'absolute',
           left: 0,
-          top: height / 2 - 6,
+          // Dot rides the ECG baseline (y=32 of the 46-unit viewBox).
+          top: height * (32 / 46) - 6,
           width: 12,
           height: 12,
-          borderRadius: 6,
+          borderRadius: RADIUS.xs,
           backgroundColor: COLORS.cyanSoft,
           opacity: reducedMotion ? 0.9 : 1,
           transform: [{ translateX: reducedMotion ? 8 : dotX }],
@@ -179,7 +219,9 @@ export function DailyMissions({
                     color: done ? COLORS.success : COLORS.cyan,
                     fontSize: FONT_SIZE.xs,
                     fontWeight: '800',
-                  }} accessibilityLiveRegion="polite">
+                  }}
+                  accessibilityLiveRegion="polite"
+                >
                   {mission.progressLabel}
                 </Text>
               </View>
@@ -242,10 +284,7 @@ export function SwipeChallenge({
   const [right, setRight] = useState(0);
   const translateX = useRef(new Animated.Value(0)).current;
 
-  const setKey = useMemo(
-    () => challenges.map((c) => c.question.id).join(','),
-    [challenges],
-  );
+  const setKey = useMemo(() => challenges.map((c) => c.question.id).join(','), [challenges]);
   useEffect(() => {
     setIndex(0);
     setAnswer(null);
@@ -343,7 +382,9 @@ export function SwipeChallenge({
         <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm }}>
           Session practice only — this does not change your diagnostic result.
         </Text>
-        <View style={{ flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md, flexWrap: 'wrap' }}>
+        <View
+          style={{ flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md, flexWrap: 'wrap' }}
+        >
           <Pressable
             onPress={() => {
               setIndex(0);
@@ -373,7 +414,9 @@ export function SwipeChallenge({
   const correctText = challenge.question.options[challenge.question.correctIndex];
 
   return (
-    <View style={[sharedStyles.card, { borderColor: COLORS.border, padding: 0, overflow: 'hidden' }]}>
+    <View
+      style={[sharedStyles.card, { borderColor: COLORS.border, padding: 0, overflow: 'hidden' }]}
+    >
       <View style={{ padding: SPACING.lg, paddingBottom: 0 }}>
         <View
           style={{
@@ -407,16 +450,14 @@ export function SwipeChallenge({
           padding: SPACING.lg,
           borderRadius: RADIUS.lg,
           borderWidth: 1,
-          borderColor: answer
-            ? answer.wasRight
-              ? COLORS.success
-              : COLORS.danger
-            : COLORS.border,
+          borderColor: answer ? (answer.wasRight ? COLORS.success : COLORS.danger) : COLORS.border,
           backgroundColor: COLORS.surface2,
           transform: [{ translateX }],
         }}
       >
-        <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22, fontWeight: '700' }}>
+        <Text
+          style={{ color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22, fontWeight: '700' }}
+        >
           {challenge.question.stem}
         </Text>
         <Text
@@ -429,7 +470,14 @@ export function SwipeChallenge({
         >
           PROPOSED ANSWER
         </Text>
-        <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22, marginTop: SPACING.xs }}>
+        <Text
+          style={{
+            color: COLORS.text,
+            fontSize: FONT_SIZE.md,
+            lineHeight: 22,
+            marginTop: SPACING.xs,
+          }}
+        >
           {challenge.proposedText}
         </Text>
         <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.md }}>
@@ -493,15 +541,31 @@ export function SwipeChallenge({
                 color: answer.wasRight ? COLORS.success : COLORS.dangerText,
                 fontSize: FONT_SIZE.md,
                 fontWeight: '800',
-              }} accessibilityLiveRegion="polite">
+              }}
+              accessibilityLiveRegion="polite"
+            >
               {answer.wasRight ? 'Correct call' : 'Not quite'}
             </Text>
-            <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.xs }}>
+            <Text
+              style={{
+                color: COLORS.text,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 20,
+                marginTop: SPACING.xs,
+              }}
+            >
               {challenge.proposedIsCorrect
                 ? 'The proposed answer is the correct one.'
                 : `The proposed answer is wrong. Correct answer: ${correctText}`}
             </Text>
-            <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.sm }}>
+            <Text
+              style={{
+                color: COLORS.muted,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 20,
+                marginTop: SPACING.sm,
+              }}
+            >
               {challenge.question.rationale}
             </Text>
             <Text style={[sharedStyles.arabicText, { marginTop: SPACING.xs }]}>
@@ -532,7 +596,9 @@ export function SwipeChallenge({
               }}
               accessibilityRole="button"
               accessibilityLabel={
-                index + 1 >= challenges.length ? 'See micro-challenge result' : 'Next micro-challenge'
+                index + 1 >= challenges.length
+                  ? 'See micro-challenge result'
+                  : 'Next micro-challenge'
               }
               style={sharedStyles.primaryButton}
             >

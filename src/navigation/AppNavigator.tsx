@@ -13,71 +13,95 @@
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import React from 'react';
-import { View } from 'react-native';
+import { Platform, Pressable, View, useWindowDimensions } from 'react-native';
 import { DarkTheme, NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { enableScreens } from 'react-native-screens';
 import type { RootStackParamList, TabParamList } from './types';
-import HomeScreen from '../screens/HomeScreen';
-import MoreScreen from '../screens/MoreScreen';
-import WelcomeScreen from '../screens/WelcomeScreen';
-import PublicCertificateScreen from '../screens/PublicCertificateScreen';
+import {
+  HomeScreen,
+  MoreScreen,
+  WelcomeScreen,
+  PublicCertificateScreen,
+  SkillGalaxyScreen,
+  BodyMapScreen,
+  PartnersScreen,
+  CodeBlueSimScreen,
+  ClinicalCasesScreen,
+  SimulationLabScreen,
+  ExamScreen,
+  NclexDiagnosticScreen,
+  ExamCoursesScreen,
+  CompetencyScreen,
+  TutorScreen,
+  VirtualPatientScreen,
+  SkillsLabScreen,
+  HospitalScreen,
+  AnalyticsScreen,
+  InstructorScreen,
+  ClinicalCoachScreen,
+  GeneratedCaseScreen,
+  WardV2Screen,
+  CurriculumScreen,
+  PassportScreen,
+  AuthoringScreen,
+  CertificateScreen,
+  LearningPathScreen,
+  QuizzesScreen,
+  FlashcardsScreen,
+  ToolsScreen,
+  LessonDetailScreen,
+  QuizRunnerScreen,
+  FlashcardDeckScreen,
+  CalculatorScreen,
+  DKACarePlanScreen,
+  DiseasesScreen,
+  DrugReferenceScreen,
+  DiseaseDetailScreen,
+  StoreScreen,
+  ForumScreen,
+  SpecialtiesScreen,
+  SpecialtyDetailScreen,
+  SignInScreen,
+  CreateAccountScreen,
+  ProfileScreen,
+  SettingsScreen,
+  StudyPlanScreen,
+  MessagesScreen,
+  NotificationsScreen,
+  ChallengesScreen,
+  ReviewScreen,
+  DoctorChannelsScreen,
+  CommunityScreen,
+  LibraryScreen,
+  ResetPasswordScreen,
+  LegalScreen,
+} from './screens';
 import { parseVerifyHash } from '../engine/certificate';
-import SkillGalaxyScreen from '../screens/SkillGalaxyScreen';
-import BodyMapScreen from '../screens/BodyMapScreen';
-import PartnersScreen from '../screens/PartnersScreen';
-import CodeBlueSimScreen from '../screens/CodeBlueSimScreen';
-import ClinicalCasesScreen from '../screens/ClinicalCasesScreen';
-import SimulationLabScreen from '../screens/SimulationLabScreen';
-import OwnerScreen from '../screens/OwnerScreen';
-import ExamScreen from '../screens/ExamScreen';
-import NclexDiagnosticScreen from '../screens/NclexDiagnosticScreen';
-import CompetencyScreen from '../screens/CompetencyScreen';
-import TutorScreen from '../screens/TutorScreen';
-import VirtualPatientScreen from '../screens/VirtualPatientScreen';
-import SkillsLabScreen from '../screens/SkillsLabScreen';
-import HospitalScreen from '../screens/HospitalScreen';
-import AnalyticsScreen from '../screens/AnalyticsScreen';
-import InstructorScreen from '../screens/InstructorScreen';
-import ClinicalCoachScreen from '../screens/ClinicalCoachScreen';
-import GeneratedCaseScreen from '../screens/GeneratedCaseScreen';
-import WardV2Screen from '../screens/WardV2Screen';
-import CurriculumScreen from '../screens/CurriculumScreen';
-import PassportScreen from '../screens/PassportScreen';
-import AuthoringScreen from '../screens/AuthoringScreen';
-import CertificateScreen from '../screens/CertificateScreen';
-import LearningPathScreen from '../screens/LearningPathScreen';
-import QuizzesScreen from '../screens/QuizzesScreen';
-import FlashcardsScreen from '../screens/FlashcardsScreen';
-import ToolsScreen from '../screens/ToolsScreen';
-import LessonDetailScreen from '../screens/LessonDetailScreen';
-import QuizRunnerScreen from '../screens/QuizRunnerScreen';
-import FlashcardDeckScreen from '../screens/FlashcardDeckScreen';
-import CalculatorScreen from '../screens/CalculatorScreen';
-import DKACarePlanScreen from '../screens/DKACarePlanScreen';
-import DiseasesScreen from '../screens/DiseasesScreen';
-import DiseaseDetailScreen from '../screens/DiseaseDetailScreen';
-import StoreScreen from '../screens/StoreScreen';
-import ForumScreen from '../screens/ForumScreen';
-import SpecialtiesScreen from '../screens/SpecialtiesScreen';
-import SpecialtyDetailScreen from '../screens/SpecialtyDetailScreen';
-import SignInScreen from '../screens/SignInScreen';
-import CreateAccountScreen from '../screens/CreateAccountScreen';
-import ProfileScreen from '../screens/ProfileScreen';
-import SettingsScreen from '../screens/SettingsScreen';
-import StudyPlanScreen from '../screens/StudyPlanScreen';
-import MessagesScreen from '../screens/MessagesScreen';
-import NotificationsScreen from '../screens/NotificationsScreen';
-import ChallengesScreen from '../screens/ChallengesScreen';
-import ReviewScreen from '../screens/ReviewScreen';
-import DoctorChannelsScreen from '../screens/DoctorChannelsScreen';
-import CommunityScreen from '../screens/CommunityScreen';
-import LibraryScreen from '../screens/LibraryScreen';
-import ResetPasswordScreen from '../screens/ResetPasswordScreen';
-import LegalScreen from '../screens/LegalScreen';
-import { COLORS as THEME } from '../theme';
-
+import {
+  WebBackHistorySync,
+  canGoBackFromState,
+  type NavStateLike as BackNavState,
+} from './webBackHistory';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import {
+  COLORS as THEME,
+  RADIUS,
+  TOUCH,
+  focusBorder,
+  pressFeedback,
+  tabBarLayoutForWidth,
+} from '../theme';
+import { useReducedMotion } from '../hooks/useReducedMotion';
+import { tabBarSafeLayout } from '../ui/safeArea';
+import { PersistentSidebar } from '../components/SideDrawer';
+import {
+  contentAreaWidth,
+  showPersistentSidebar,
+  sidebarCurrentForRoute,
+  sidebarHiddenForRoute,
+} from '../components/shellLayout';
 
 // react-native-screens safe defaults (native-stack enables screens
 // itself, but calling this explicitly is harmless on all platforms).
@@ -129,6 +153,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return DKACarePlanScreen;
     case 'Diseases':
       return DiseasesScreen;
+    case 'DrugReference':
+      return DrugReferenceScreen;
     case 'Store':
       return StoreScreen;
     case 'Forum':
@@ -167,12 +193,12 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return CommunityScreen;
     case 'Library':
       return LibraryScreen;
-    case 'Owner':
-      return OwnerScreen;
     case 'Exam':
       return ExamScreen;
     case 'NclexDiagnostic':
       return NclexDiagnosticScreen;
+    case 'ExamCourses':
+      return ExamCoursesScreen;
     case 'SkillGalaxy':
       return SkillGalaxyScreen;
     case 'BodyMap':
@@ -229,25 +255,223 @@ const TAB_ICONS: Record<string, [string, string]> = {
   More: ['grid', 'grid-outline'],
 };
 
+/**
+ * Stack-header back button for any screen that keeps the native header.
+ * The library default measured
+ * 30x30dp in the built web app — under the 44pt guardrail (§8) — and
+ * had no visible keyboard focus. Same chevron, full-size target.
+ */
+function HeaderBack({ onPress }: { onPress?: () => void }) {
+  const [focused, setFocused] = React.useState(false);
+  if (!onPress) return null;
+  return (
+    <Pressable
+      onPress={onPress}
+      onFocus={() => setFocused(true)}
+      onBlur={() => setFocused(false)}
+      accessibilityRole="button"
+      accessibilityLabel="Go back"
+      hitSlop={4}
+      style={({ pressed }) => [
+        {
+          width: TOUCH.min,
+          height: TOUCH.min,
+          alignItems: 'center',
+          justifyContent: 'center',
+          borderRadius: RADIUS.md,
+          marginLeft: -8,
+        },
+        focusBorder(focused),
+        pressFeedback(pressed, { small: true }),
+      ]}
+    >
+      <Ionicons name="chevron-back" size={24} color={COLORS.accent} />
+    </Pressable>
+  );
+}
+
+/**
+ * Browser tab title per route (web only). Screens render their own
+ * in-app header (headerShown: false), so without this the tab kept the
+ * static index.html title on every route. Titles mirror the screens'
+ * own headings; unknown routes fall back to a humanised route name.
+ */
+const ROUTE_TITLES: Record<string, string> = {
+  Main: 'Home',
+  Home: 'Home',
+  Learn: 'Learn',
+  Quizzes: 'Quizzes',
+  Flashcards: 'Flashcards',
+  Tools: 'Tools',
+  More: 'More',
+  Welcome: 'Welcome',
+  SignIn: 'Sign in',
+  CreateAccount: 'Create account',
+  Profile: 'Profile',
+  Settings: 'Settings',
+  StudyPlan: 'Study Plan',
+  Messages: 'Messages',
+  Notifications: 'Notifications',
+  LessonDetail: 'Lesson',
+  QuizRunner: 'Quiz',
+  FlashcardDeck: 'Flashcards',
+  Calculator: 'Calculator',
+  DiseaseDetail: 'Disease',
+  DKACarePlan: 'DKA Care Plan',
+  Diseases: 'Diseases',
+  DrugReference: 'Drug Reference',
+  Store: 'Store',
+  Forum: 'Forum',
+  Specialties: 'Specialties',
+  SpecialtyDetail: 'Specialty',
+  Analytics: 'Analytics',
+  Review: 'Smart Review',
+  Exam: 'Exam',
+  NclexDiagnostic: 'NCLEX Diagnostic',
+  ExamCourses: 'Exam Courses',
+  SkillGalaxy: 'Skill Galaxy',
+  BodyMap: 'Body Map',
+  Partners: 'Partners',
+  CodeBlueSim: 'Code Blue Simulation',
+  Competency: 'Competency',
+  Tutor: 'Tutor',
+  VirtualPatient: 'Virtual Patient',
+  SkillsLab: 'Skills Lab',
+  Hospital: 'Hospital',
+  Instructor: 'Instructor',
+  ClinicalCoach: 'Clinical Coach',
+  GeneratedCase: 'Clinical Case',
+  WardV2: 'Ward',
+  Curriculum: 'Curriculum',
+  Passport: 'Passport',
+  Authoring: 'Authoring',
+  Certificates: 'Certificates',
+  PublicCertificate: 'Certificate',
+  ResetPassword: 'Reset password',
+  ClinicalCases: 'Clinical Cases',
+  SimulationLab: 'Simulation Lab',
+  Challenges: 'Challenges',
+  DoctorChannels: 'Doctor Channels',
+  Community: 'Community',
+  Library: 'Library',
+  Legal: 'Legal',
+};
+
+type NavStateLike = {
+  index?: number;
+  routes: ReadonlyArray<{ name: string; state?: NavStateLike }>;
+};
+
+/** Deepest focused route name (stack route, or its focused tab). */
+function currentRouteName(state?: NavStateLike): string | undefined {
+  if (!state || state.routes.length === 0) return undefined;
+  const route = state.routes[state.index ?? state.routes.length - 1] ?? state.routes[0];
+  return route.state ? (currentRouteName(route.state) ?? route.name) : route.name;
+}
+
+function updateDocumentTitle(routeName?: string) {
+  if (Platform.OS !== 'web' || typeof document === 'undefined') return;
+  const label = routeName
+    ? (ROUTE_TITLES[routeName] ?? routeName.replace(/([a-z0-9])([A-Z])/g, '$1 $2'))
+    : undefined;
+  document.title = label ? `${label} · NurseVerse` : 'NurseVerse';
+}
+
 function TabNavigator() {
+  // Responsive tab bar (320dp phone -> ultrawide): pill/label shrink on
+  // narrow phones instead of clipping, the bar grows taller with system
+  // font scale, and past the content cap it stays a centred column
+  // aligned with the shells. Geometry is pure in theme.ts and unit-tested.
+  const { width, fontScale } = useWindowDimensions();
+  // Desktop: the persistent sidebar takes DESKTOP_SIDEBAR_WIDTH off the
+  // left, so the tab bar is laid out in the remaining content area.
+  // Tabs stay visible on desktop: Flashcards/Tools/More have no sidebar
+  // entry, so hiding the bar would orphan them.
+  const bar = tabBarLayoutForWidth(contentAreaWidth(width), fontScale, 6);
+  // tabBarStyle below is applied after the library's own inset padding,
+  // so it must carry the home-indicator / landscape-notch insets itself:
+  // height grows by insets.bottom, labels sit above the indicator.
+  const insets = useSafeAreaInsets();
+  const safeBar = tabBarSafeLayout(bar.minHeight, bar.paddingHorizontal, insets);
   return (
     <Tab.Navigator
+      // Phone/browser back walks the tabs actually visited, then the
+      // stack (webBackHistory bridge), instead of jumping to Home.
+      backBehavior="history"
       screenOptions={({ route }) => ({
         // v5 shell: the active tab's icon sits in a cyan pill.
         tabBarIcon: ({ color, focused }: { color: string; focused: boolean }) => {
           const pair = TAB_ICONS[route.name] ?? ['ellipse', 'ellipse-outline'];
           return (
-            <View style={{ width: 46, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: focused ? COLORS.accent : 'transparent' }}>
-              <Ionicons name={(focused ? pair[0] : pair[1]) as never} size={20} color={focused ? COLORS.background : color} />
+            <View
+              style={{
+                width: bar.iconPillWidth,
+                height: bar.iconPillHeight,
+                borderRadius: bar.iconPillHeight / 2,
+                alignItems: 'center',
+                justifyContent: 'center',
+                backgroundColor: focused ? COLORS.accent : 'transparent',
+              }}
+            >
+              <Ionicons
+                name={(focused ? pair[0] : pair[1]) as never}
+                size={bar.iconSize}
+                color={focused ? COLORS.background : color}
+              />
             </View>
           );
         },
-        tabBarLabelStyle: { fontSize: 10.5, fontWeight: '700' as const },
+        tabBarAccessibilityLabel: `${route.name} tab`,
+        // Keep label under icon at every width; RN web otherwise switches
+        // to beside-icon on desktop and the active pill clips the label.
+        tabBarLabelPosition: 'below-icon' as const,
+        tabBarLabelStyle: {
+          fontSize: bar.labelSize,
+          lineHeight: bar.labelLineHeight,
+          letterSpacing: bar.labelLetterSpacing,
+          fontWeight: '700' as const,
+        },
+        tabBarItemStyle: {
+          flex: 1,
+          minWidth: 0,
+          minHeight: bar.itemMinHeight,
+          paddingTop: 6,
+          paddingBottom: 4,
+          paddingHorizontal: 2,
+        },
         headerShown: false,
+        // Phase 20 perf: freeze blurred tabs so background screens
+        // (timers, animations) stop re-rendering on phones.
+        freezeOnBlur: true,
         headerStyle: { backgroundColor: COLORS.background },
         headerTitleStyle: { color: COLORS.text },
         headerTintColor: COLORS.accent,
-        tabBarStyle: { backgroundColor: COLORS.surface, borderTopWidth: 1, borderTopColor: THEME.borderSoft },
+        tabBarStyle: {
+          backgroundColor: COLORS.surface,
+          borderTopWidth: 1,
+          borderTopColor: THEME.border,
+          height: safeBar.height,
+          minHeight: safeBar.height,
+          paddingTop: 4,
+          paddingBottom: safeBar.paddingBottom,
+          paddingLeft: safeBar.paddingLeft,
+          paddingRight: safeBar.paddingRight,
+          width: '100%',
+          maxWidth: bar.maxWidth,
+          alignSelf: 'center',
+          // Centred column on desktop/ultrawide reads as a deliberate
+          // dock, not a bar that forgot to stretch.
+          ...(bar.isFloatingColumn
+            ? {
+                borderLeftWidth: 1,
+                borderRightWidth: 1,
+                borderLeftColor: THEME.border,
+                borderRightColor: THEME.border,
+                borderTopLeftRadius: RADIUS.xl,
+                borderTopRightRadius: RADIUS.xl,
+              }
+            : null),
+        },
         tabBarActiveTintColor: COLORS.accent,
         tabBarInactiveTintColor: COLORS.inactive,
       })}
@@ -293,271 +517,391 @@ export default function AppNavigator({
   initialLessonId = null,
 }: AppNavigatorProps) {
   const verifyId = bootVerifyId ?? verifyIdFromLocation();
+  const reducedMotion = useReducedMotion();
+  const { width } = useWindowDimensions();
+  // Deepest focused route, tracked for the desktop persistent sidebar's
+  // active item + auth-route hiding. Seeded from the boot route so the
+  // sidebar never flashes on Welcome/SignIn before onReady fires.
+  const [currentRoute, setCurrentRoute] = React.useState<string | undefined>(
+    verifyId
+      ? 'PublicCertificate'
+      : recoveryToken
+        ? 'ResetPassword'
+        : initialRouteName === 'Welcome'
+          ? 'Welcome'
+          : 'Home',
+  );
+  const desktopSidebar = showPersistentSidebar(width) && !sidebarHiddenForRoute(currentRoute);
   // A shared lesson link opens the lesson on top of the tabs, so Back still works.
-  const navRef = React.useRef<{ navigate: (name: string, params?: object) => void } | null>(null);
+  const navRef = React.useRef<{
+    navigate: (name: string, params?: object) => void;
+    goBack?: () => void;
+    getCurrentRoute?: () => { name: string } | undefined;
+    getRootState?: () => BackNavState | undefined;
+  } | null>(null);
+  // Browser/phone back bridge (web only): without it the hardware
+  // back button left the platform from any detail screen. See
+  // webBackHistory.ts — URL, auth gate and boot links are untouched.
+  const lastNavStateRef = React.useRef<BackNavState | undefined>(undefined);
+  const webBackRef = React.useRef<WebBackHistorySync | null>(null);
+  if (
+    webBackRef.current === null &&
+    Platform.OS === 'web' &&
+    typeof window !== 'undefined' &&
+    window.history
+  ) {
+    webBackRef.current = new WebBackHistorySync({
+      history: window.history,
+      canGoBack: () => canGoBackFromState(lastNavStateRef.current),
+      goBack: () => navRef.current?.goBack?.(),
+    });
+  }
+  React.useEffect(() => {
+    const sync = webBackRef.current;
+    if (!sync || typeof window === 'undefined') return undefined;
+    const onPopState = () => sync.handlePopState();
+    const onPageShow = (event: PageTransitionEvent) => sync.handlePageShow(event.persisted);
+    window.addEventListener('popstate', onPopState);
+    window.addEventListener('pageshow', onPageShow);
+    return () => {
+      window.removeEventListener('popstate', onPopState);
+      window.removeEventListener('pageshow', onPageShow);
+    };
+  }, []);
   React.useEffect(() => {
     if (!initialLessonId || verifyId || recoveryToken) return;
-    const t = setTimeout(() => navRef.current?.navigate('LessonDetail', { lessonId: initialLessonId }), 0);
+    const t = setTimeout(
+      () => navRef.current?.navigate('LessonDetail', { lessonId: initialLessonId }),
+      0,
+    );
     return () => clearTimeout(t);
   }, [initialLessonId, verifyId, recoveryToken]);
+  const sidebarNav = React.useMemo(
+    () => ({ navigate: (name: string, params?: object) => navRef.current?.navigate(name, params) }),
+    [],
+  );
   return (
-    <NavigationContainer
-      ref={navRef as never}
-      theme={{
-        ...DarkTheme,
-        colors: {
-          ...DarkTheme.colors,
-          primary: COLORS.accent,
-          background: COLORS.background,
-          card: COLORS.background,
-          text: COLORS.text,
-          border: THEME.borderSoft,
-          notification: COLORS.accent,
-        },
-      }}
-    >
-      <Stack.Navigator
-        initialRouteName={(verifyId ? 'PublicCertificate' : recoveryToken ? 'ResetPassword' : initialRouteName) as 'Main' | 'Welcome'}
-        screenOptions={{
-          headerStyle: { backgroundColor: COLORS.background },
-          headerTitleStyle: { color: COLORS.text },
-          headerTintColor: COLORS.accent,
-          contentStyle: { backgroundColor: COLORS.background },
-        }}
-      >
-        <Stack.Screen
-          name="Main"
-          component={TabNavigator}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Exam"
-          component={resolveScreen('Exam')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="NclexDiagnostic"
-          component={resolveScreen('NclexDiagnostic')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="SkillGalaxy"
-          component={resolveScreen('SkillGalaxy')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="BodyMap"
-          component={resolveScreen('BodyMap')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Partners"
-          component={resolveScreen('Partners')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="CodeBlueSim"
-          component={resolveScreen('CodeBlueSim')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Competency"
-          component={resolveScreen('Competency')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Tutor"
-          component={resolveScreen('Tutor')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="VirtualPatient"
-          component={resolveScreen('VirtualPatient')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="SkillsLab"
-          component={resolveScreen('SkillsLab')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Hospital"
-          component={resolveScreen('Hospital')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Analytics"
-          component={resolveScreen('Analytics')}
-        />
-        <Stack.Screen
-          name="Instructor"
-          component={resolveScreen('Instructor')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="ClinicalCoach"
-          component={resolveScreen('ClinicalCoach')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="GeneratedCase"
-          component={resolveScreen('GeneratedCase')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="WardV2"
-          component={resolveScreen('WardV2')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Curriculum"
-          component={resolveScreen('Curriculum')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Passport"
-          component={resolveScreen('Passport')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Authoring"
-          component={resolveScreen('Authoring')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Certificates"
-          component={resolveScreen('Certificates')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="PublicCertificate"
-          component={resolveScreen('PublicCertificate')}
-          initialParams={verifyId ? { publicId: verifyId } : undefined}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="ResetPassword"
-          component={resolveScreen('ResetPassword')}
-          initialParams={recoveryToken ? { accessToken: recoveryToken } : undefined}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Welcome"
-          component={resolveScreen('Welcome')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="SignIn"
-          component={resolveScreen('SignIn')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="CreateAccount"
-          component={resolveScreen('CreateAccount')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Profile"
-          component={resolveScreen('Profile')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Settings"
-          component={resolveScreen('Settings')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="StudyPlan"
-          component={resolveScreen('StudyPlan')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Messages"
-          component={resolveScreen('Messages')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Notifications"
-          component={resolveScreen('Notifications')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="ClinicalCases"
-          component={resolveScreen('ClinicalCases')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="SimulationLab"
-          component={resolveScreen('SimulationLab')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Challenges"
-          component={resolveScreen('Challenges')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="DoctorChannels"
-          component={resolveScreen('DoctorChannels')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Community"
-          component={resolveScreen('Community')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Library"
-          component={resolveScreen('Library')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Owner"
-          component={resolveScreen('Owner')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Legal"
-          component={resolveScreen('Legal')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Review"
-          component={resolveScreen('Review')}
-          options={{ title: 'Smart Review' }}
-        />
-        <Stack.Screen name="LessonDetail" component={resolveScreen('LessonDetail')} options={{ headerShown: false }} />
-        <Stack.Screen name="QuizRunner" component={resolveScreen('QuizRunner')} options={{ headerShown: false }} />
-        <Stack.Screen name="FlashcardDeck" component={resolveScreen('FlashcardDeck')} />
-        <Stack.Screen name="Calculator" component={resolveScreen('Calculator')} />
-        <Stack.Screen name="DiseaseDetail" component={resolveScreen('DiseaseDetail')} />
-        <Stack.Screen
-          name="DKACarePlan"
-          component={resolveScreen('DKACarePlan')}
-          options={{ title: 'DKA Care Plan' }}
-        />
-        <Stack.Screen name="Diseases" component={resolveScreen('Diseases')} />
-        <Stack.Screen
-          name="Store"
-          component={resolveScreen('Store')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Forum"
-          component={resolveScreen('Forum')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="Specialties"
-          component={resolveScreen('Specialties')}
-          options={{ headerShown: false }}
-        />
-        <Stack.Screen
-          name="SpecialtyDetail"
-          component={resolveScreen('SpecialtyDetail')}
-          options={{ title: 'Specialty' }}
-        />
-      </Stack.Navigator>
-    </NavigationContainer>
+    <View style={{ flex: 1, flexDirection: 'row', backgroundColor: COLORS.background }}>
+      {desktopSidebar ? (
+        <PersistentSidebar navigation={sidebarNav} current={sidebarCurrentForRoute(currentRoute)} />
+      ) : null}
+      <View style={{ flex: 1, minWidth: 0 }}>
+        <NavigationContainer
+          ref={navRef as never}
+          onReady={() => {
+            const name = navRef.current?.getCurrentRoute?.()?.name;
+            if (name) setCurrentRoute(name);
+            updateDocumentTitle(name);
+            lastNavStateRef.current = navRef.current?.getRootState?.();
+            webBackRef.current?.sync();
+          }}
+          onStateChange={(state) => {
+            const name = currentRouteName(state as NavStateLike | undefined);
+            if (name) setCurrentRoute(name);
+            updateDocumentTitle(name);
+            lastNavStateRef.current = state as BackNavState | undefined;
+            webBackRef.current?.sync();
+          }}
+          theme={{
+            ...DarkTheme,
+            colors: {
+              ...DarkTheme.colors,
+              primary: COLORS.accent,
+              background: COLORS.background,
+              card: COLORS.background,
+              text: COLORS.text,
+              border: THEME.borderSoft,
+              notification: COLORS.accent,
+            },
+          }}
+        >
+          <Stack.Navigator
+            initialRouteName={
+              (verifyId
+                ? 'PublicCertificate'
+                : recoveryToken
+                  ? 'ResetPassword'
+                  : initialRouteName) as 'Main' | 'Welcome'
+            }
+            screenOptions={{
+              // Phase 20 perf: freeze blurred stack screens (see tabs).
+              freezeOnBlur: true,
+              headerStyle: { backgroundColor: COLORS.background },
+              headerTitleStyle: { color: COLORS.text },
+              headerTintColor: COLORS.accent,
+              headerLeft: ({
+                canGoBack,
+                onPress,
+              }: {
+                canGoBack?: boolean;
+                onPress?: () => void;
+              }) => (canGoBack ? <HeaderBack onPress={onPress} /> : null),
+              // Reduced motion: screens swap instantly, never slide/fade.
+              animation: reducedMotion ? 'none' : 'default',
+              contentStyle: { backgroundColor: COLORS.background },
+            }}
+          >
+            <Stack.Screen name="Main" component={TabNavigator} options={{ headerShown: false }} />
+            <Stack.Screen
+              name="Exam"
+              component={resolveScreen('Exam')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="NclexDiagnostic"
+              component={resolveScreen('NclexDiagnostic')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="ExamCourses"
+              component={resolveScreen('ExamCourses')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="SkillGalaxy"
+              component={resolveScreen('SkillGalaxy')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="BodyMap"
+              component={resolveScreen('BodyMap')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Partners"
+              component={resolveScreen('Partners')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="CodeBlueSim"
+              component={resolveScreen('CodeBlueSim')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Competency"
+              component={resolveScreen('Competency')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Tutor"
+              component={resolveScreen('Tutor')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="VirtualPatient"
+              component={resolveScreen('VirtualPatient')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="SkillsLab"
+              component={resolveScreen('SkillsLab')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Hospital"
+              component={resolveScreen('Hospital')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Analytics"
+              component={resolveScreen('Analytics')}
+              options={{ headerShown: false, title: 'Analytics' }}
+            />
+            <Stack.Screen
+              name="Instructor"
+              component={resolveScreen('Instructor')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="ClinicalCoach"
+              component={resolveScreen('ClinicalCoach')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="GeneratedCase"
+              component={resolveScreen('GeneratedCase')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="WardV2"
+              component={resolveScreen('WardV2')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Curriculum"
+              component={resolveScreen('Curriculum')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Passport"
+              component={resolveScreen('Passport')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Authoring"
+              component={resolveScreen('Authoring')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Certificates"
+              component={resolveScreen('Certificates')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="PublicCertificate"
+              component={resolveScreen('PublicCertificate')}
+              initialParams={verifyId ? { publicId: verifyId } : undefined}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="ResetPassword"
+              component={resolveScreen('ResetPassword')}
+              initialParams={recoveryToken ? { accessToken: recoveryToken } : undefined}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Welcome"
+              component={resolveScreen('Welcome')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="SignIn"
+              component={resolveScreen('SignIn')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="CreateAccount"
+              component={resolveScreen('CreateAccount')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Profile"
+              component={resolveScreen('Profile')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Settings"
+              component={resolveScreen('Settings')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="StudyPlan"
+              component={resolveScreen('StudyPlan')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Messages"
+              component={resolveScreen('Messages')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Notifications"
+              component={resolveScreen('Notifications')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="ClinicalCases"
+              component={resolveScreen('ClinicalCases')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="SimulationLab"
+              component={resolveScreen('SimulationLab')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Challenges"
+              component={resolveScreen('Challenges')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="DoctorChannels"
+              component={resolveScreen('DoctorChannels')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Community"
+              component={resolveScreen('Community')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Library"
+              component={resolveScreen('Library')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Legal"
+              component={resolveScreen('Legal')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Review"
+              component={resolveScreen('Review')}
+              options={{ headerShown: false, title: 'Smart Review' }}
+            />
+            <Stack.Screen
+              name="LessonDetail"
+              component={resolveScreen('LessonDetail')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="QuizRunner"
+              component={resolveScreen('QuizRunner')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="FlashcardDeck"
+              component={resolveScreen('FlashcardDeck')}
+              options={{ headerShown: false, title: 'Flashcards' }}
+            />
+            <Stack.Screen
+              name="Calculator"
+              component={resolveScreen('Calculator')}
+              options={{ headerShown: false, title: 'Calculator' }}
+            />
+            <Stack.Screen
+              name="DiseaseDetail"
+              component={resolveScreen('DiseaseDetail')}
+              options={{ headerShown: false, title: 'Disease' }}
+            />
+            <Stack.Screen
+              name="DKACarePlan"
+              component={resolveScreen('DKACarePlan')}
+              options={{ headerShown: false, title: 'DKA Care Plan' }}
+            />
+            <Stack.Screen
+              name="Diseases"
+              component={resolveScreen('Diseases')}
+              options={{ headerShown: false, title: 'Diseases' }}
+            />
+            <Stack.Screen
+              name="DrugReference"
+              component={resolveScreen('DrugReference')}
+              options={{ headerShown: false, title: 'Drug Reference' }}
+            />
+            <Stack.Screen
+              name="Store"
+              component={resolveScreen('Store')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Forum"
+              component={resolveScreen('Forum')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Specialties"
+              component={resolveScreen('Specialties')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="SpecialtyDetail"
+              component={resolveScreen('SpecialtyDetail')}
+              options={{ headerShown: false, title: 'Specialty' }}
+            />
+          </Stack.Navigator>
+        </NavigationContainer>
+      </View>
+    </View>
   );
 }

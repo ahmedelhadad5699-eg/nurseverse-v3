@@ -122,11 +122,41 @@ export function lessonPoolForCategory(
 }
 
 /**
- * Build the multi-week plan. Weeks rotate through the weakness
- * categories weakest-first (perfect categories only appear when every
- * category is perfect, as maintenance). When a category's lesson pool
- * runs out, later weeks revisit its lessons as explicit review tasks
- * instead of inventing new content.
+ * Which category each week goes to. Weeks follow the size of the gap,
+ * not a plain round-robin: a category at 0% needs more of the runway
+ * than one at 80%, which a round-robin would treat as equals. Each
+ * week goes to the category with the highest
+ * `(60 + deficit) / (weeks already assigned + 1)`, where the deficit
+ * is `100 - pct`. The base 60 keeps every weak category in the
+ * rotation and spaces repeats out instead of blocking them together;
+ * ties keep the diagnostic's weakest-first order, and equal gaps
+ * (including an all-perfect maintenance plan) still alternate evenly.
+ * This is a study-scheduling choice, not a statistic about any exam.
+ */
+function categoryForWeek(
+  rotation: DiagnosticResult['weakestFirst'],
+  assigned: Map<DiagnosticCategoryId, number>,
+): DiagnosticResult['weakestFirst'][number] {
+  let best = rotation[0];
+  let bestScore = -Infinity;
+  for (const score of rotation) {
+    const weight = 60 + Math.max(0, 100 - score.pct);
+    const value = weight / ((assigned.get(score.category) ?? 0) + 1);
+    if (value > bestScore) {
+      best = score;
+      bestScore = value;
+    }
+  }
+  assigned.set(best.category, (assigned.get(best.category) ?? 0) + 1);
+  return best;
+}
+
+/**
+ * Build the multi-week plan. Weeks are allocated to the weakness
+ * categories by gap size (see `categoryForWeek`; perfect categories
+ * only appear when every category is perfect, as maintenance). When a
+ * category's lesson pool runs out, later weeks revisit its lessons as
+ * explicit review tasks instead of inventing new content.
  */
 export function buildPathwayPlan(
   result: DiagnosticResult,
@@ -138,16 +168,13 @@ export function buildPathwayPlan(
   const weak = result.weakestFirst.filter((score) => score.pct < 100);
   const rotation = weak.length > 0 ? weak : result.weakestFirst;
   const usedByCategory = new Map<DiagnosticCategoryId, number>();
+  const assignedWeeks = new Map<DiagnosticCategoryId, number>();
 
   const weeks: PathwayWeek[] = [];
   for (let index = 0; index < weekCount; index += 1) {
-    const score = rotation[index % rotation.length];
+    const score = categoryForWeek(rotation, assignedWeeks);
     const category = DIAGNOSTIC_CATEGORIES.find((c) => c.id === score.category);
-    const pool = lessonPoolForCategory(
-      score.category,
-      result.missedQuestionIds,
-      options.questions,
-    );
+    const pool = lessonPoolForCategory(score.category, result.missedQuestionIds, options.questions);
     const used = usedByCategory.get(score.category) ?? 0;
     const tasks: PathwayTask[] = [];
     for (let slot = 0; slot < LESSONS_PER_WEEK && pool.length > 0; slot += 1) {
@@ -219,11 +246,7 @@ export function pathwayProgress(plan: PathwayPlan): PathwayProgress {
 }
 
 /** Pure toggle: returns a new plan, unknown task ids are ignored. */
-export function togglePathwayTask(
-  plan: PathwayPlan,
-  taskId: string,
-  done: boolean,
-): PathwayPlan {
+export function togglePathwayTask(plan: PathwayPlan, taskId: string, done: boolean): PathwayPlan {
   if (!pathwayTaskIds(plan).includes(taskId)) return plan;
   const completed = new Set(plan.completedTaskIds);
   if (done) completed.add(taskId);
@@ -244,6 +267,227 @@ export function retestStatus(plan: PathwayPlan, now: Date = new Date()): RetestS
 }
 
 // ---------------------------------------------------------------------
+// Adapting after a re-test, and surfacing overdue work
+// ---------------------------------------------------------------------
+
+export interface CategoryMovement {
+  category: DiagnosticCategoryId;
+  /** Category score when the previous plan was built. */
+  previousPct: number;
+  /** Category score in the new diagnostic. */
+  currentPct: number;
+  /** currentPct - previousPct, in percentage points. */
+  deltaPct: number;
+}
+
+export interface PathwayAdaptation {
+  plan: PathwayPlan;
+  /** New-plan task ids ticked because the lesson was already completed
+   *  and its category is now perfect, so re-doing it would be busywork. */
+  carriedTaskIds: string[];
+  /** Lessons completed under the previous plan that are scheduled again
+   *  as explicit review because their category is still below 100%. */
+  reviewLessonIds: string[];
+  /** Only categories the previous plan actually scheduled: a category
+   *  with no recorded baseline is never given an invented one. */
+  categoryMovement: CategoryMovement[];
+  /** English first, Arabic underneath; every number is the learner's own. */
+  explanation: string;
+  explanationAr: string;
+}
+
+/**
+ * Rebuild the plan from a fresh diagnostic without throwing away what
+ * the learner already did. A plain `buildPathwayPlan` on a re-test
+ * resets every tick and re-schedules finished lessons as if they were
+ * new; this keeps the honest middle ground:
+ *
+ * - a completed lesson whose category is now perfect stays ticked
+ *   (first occurrence only — a later repeat is a spaced revisit);
+ * - a completed lesson whose category is still weak comes back as an
+ *   unticked `review-lesson`, because the new result says the first
+ *   pass did not close the gap yet;
+ * - the re-test tick never carries: the new plan has a new re-test.
+ */
+export function adaptPathwayPlan(
+  previous: PathwayPlan | null,
+  result: DiagnosticResult,
+  options: { startDate?: Date; questions?: DiagnosticQuestion[] } = {},
+): PathwayAdaptation {
+  const built = buildPathwayPlan(result, options);
+  if (!previous) {
+    return {
+      plan: built,
+      carriedTaskIds: [],
+      reviewLessonIds: [],
+      categoryMovement: [],
+      explanation: `New plan built from this diagnostic (${result.correct}/${result.total}, ${result.pct}%).`,
+      explanationAr: `خطة جديدة مبنية على هذا الاختبار التشخيصي (${result.correct}/${result.total}، ${result.pct}٪).`,
+    };
+  }
+
+  const completedBefore = new Set(
+    previous.weeks
+      .flatMap((week) => week.tasks)
+      .filter((task) => previous.completedTaskIds.includes(task.id) && task.lessonId)
+      .map((task) => task.lessonId as string),
+  );
+  const pctByCategory = new Map(result.byCategory.map((score) => [score.category, score.pct]));
+
+  const carriedTaskIds: string[] = [];
+  const reviewLessonIds: string[] = [];
+  const carriedLessons = new Set<string>();
+  const weeks = built.weeks.map((week) => ({
+    ...week,
+    tasks: week.tasks.map((task) => {
+      if (!task.lessonId || !completedBefore.has(task.lessonId)) return task;
+      const categoryPerfect = (pctByCategory.get(week.category) ?? 0) >= 100;
+      if (categoryPerfect && !carriedLessons.has(task.lessonId)) {
+        carriedLessons.add(task.lessonId);
+        carriedTaskIds.push(task.id);
+        return task;
+      }
+      if (!reviewLessonIds.includes(task.lessonId)) reviewLessonIds.push(task.lessonId);
+      return { ...task, kind: 'review-lesson' as const };
+    }),
+  }));
+  const plan: PathwayPlan = { ...built, weeks, completedTaskIds: [...carriedTaskIds] };
+
+  const previousPctByCategory = new Map<DiagnosticCategoryId, number>();
+  for (const week of previous.weeks) {
+    if (!previousPctByCategory.has(week.category)) {
+      previousPctByCategory.set(week.category, week.categoryPct);
+    }
+  }
+  const categoryMovement: CategoryMovement[] = [];
+  for (const [category, previousPct] of previousPctByCategory) {
+    const currentPct = pctByCategory.get(category);
+    if (currentPct === undefined) continue;
+    categoryMovement.push({
+      category,
+      previousPct,
+      currentPct,
+      deltaPct: currentPct - previousPct,
+    });
+  }
+
+  const delta = result.pct - previous.basedOnPct;
+  const movementEn =
+    delta === 0
+      ? `Your diagnostic score is unchanged at ${result.pct}%.`
+      : `Your diagnostic moved from ${previous.basedOnPct}% to ${result.pct}% (${delta > 0 ? '+' : ''}${delta} points).`;
+  const movementAr =
+    delta === 0
+      ? `نتيجة اختبارك التشخيصي ثابتة عند ${result.pct}٪.`
+      : `تحركت نتيجة اختبارك التشخيصي من ${previous.basedOnPct}٪ إلى ${result.pct}٪ (${delta > 0 ? '+' : ''}${delta} نقطة).`;
+  const carriedEn =
+    carriedTaskIds.length > 0
+      ? ` ${carriedTaskIds.length} completed lesson${carriedTaskIds.length === 1 ? '' : 's'} carried over as done because ${carriedTaskIds.length === 1 ? 'its' : 'their'} category is now perfect.`
+      : '';
+  const carriedAr =
+    carriedTaskIds.length > 0
+      ? ` وتم ترحيل ${carriedTaskIds.length} درس مكتمل كمُنجز لأن فئته أصبحت كاملة الآن.`
+      : '';
+  const reviewEn =
+    reviewLessonIds.length > 0
+      ? ` ${reviewLessonIds.length} lesson${reviewLessonIds.length === 1 ? '' : 's'} you completed before ${reviewLessonIds.length === 1 ? 'is' : 'are'} scheduled again as review, because that category is still below 100%.`
+      : '';
+  const reviewAr =
+    reviewLessonIds.length > 0
+      ? ` وتمت جدولة ${reviewLessonIds.length} درس أكملته من قبل مرة أخرى كمراجعة، لأن تلك الفئة ما زالت دون 100٪.`
+      : '';
+
+  return {
+    plan,
+    carriedTaskIds,
+    reviewLessonIds,
+    categoryMovement,
+    explanation: `${movementEn}${carriedEn}${reviewEn}`,
+    explanationAr: `${movementAr}${carriedAr}${reviewAr}`,
+  };
+}
+
+export interface PathwayCatchUp {
+  status: 'not-started' | 'on-track' | 'behind' | 'lessons-complete';
+  /** Week containing today (1-based), or null outside the plan dates. */
+  currentWeek: number | null;
+  /** Incomplete lesson tasks from weeks that have already ended. */
+  overdueTasks: PathwayTask[];
+  /** Earliest incomplete lesson task in plan order, overdue first. */
+  nextTask: PathwayTask | null;
+  /** Days since the earliest overdue week ended; 0 when not behind. */
+  behindByDays: number;
+  /** Lesson tasks still open anywhere in the plan (re-test excluded). */
+  remainingLessons: number;
+  /** English first, Arabic underneath; every number is the learner's own. */
+  headline: string;
+  headlineAr: string;
+}
+
+/**
+ * Where the learner actually stands against the plan dates.
+ * `pathwayProgress` alone cannot tell "half done, on schedule" from
+ * "half done, three weeks late" — both read as the same percentage —
+ * so overdue work and the single next task are surfaced explicitly.
+ * Plan dates never move silently: being behind is stated, not hidden
+ * by re-dating the plan.
+ */
+export function pathwayCatchUp(plan: PathwayPlan, now: Date = new Date()): PathwayCatchUp {
+  const today = toDateOnly(now);
+  const done = new Set(plan.completedTaskIds);
+  const lessonTasks = plan.weeks.flatMap((week) => week.tasks.map((task) => ({ task, week })));
+  const open = lessonTasks.filter(({ task }) => !done.has(task.id));
+  const overdue = open.filter(({ week }) => daysBetween(week.endDate, today) > 0);
+  const current = plan.weeks.find(
+    (week) => daysBetween(week.startDate, today) >= 0 && daysBetween(today, week.endDate) >= 0,
+  );
+  const nextTask = open[0]?.task ?? null;
+  const behindByDays = overdue.length > 0 ? daysBetween(overdue[0].week.endDate, today) : 0;
+
+  const status: PathwayCatchUp['status'] =
+    open.length === 0
+      ? 'lessons-complete'
+      : overdue.length > 0
+        ? 'behind'
+        : daysBetween(today, plan.startDate) > 0
+          ? 'not-started'
+          : 'on-track';
+
+  const totalLessons = lessonTasks.length;
+  let headline: string;
+  let headlineAr: string;
+  if (status === 'lessons-complete') {
+    const retestDone = done.has('retest');
+    headline = retestDone
+      ? `All ${totalLessons} lesson tasks are done and the re-test is marked done.`
+      : `All ${totalLessons} lesson tasks are done. The re-test is scheduled for ${plan.retestDate}.`;
+    headlineAr = retestDone
+      ? `كل مهام الدروس (${totalLessons}) مُنجزة وإعادة الاختبار مُعلّمة كمُنجزة.`
+      : `كل مهام الدروس (${totalLessons}) مُنجزة. إعادة الاختبار مقررة في ${plan.retestDate}.`;
+  } else if (status === 'behind') {
+    headline = `${overdue.length} lesson task${overdue.length === 1 ? '' : 's'} from earlier weeks ${overdue.length === 1 ? 'is' : 'are'} still open. Start with the oldest one; the plan dates have not moved.`;
+    headlineAr = `${overdue.length} مهمة درس من أسابيع سابقة ما زالت مفتوحة. ابدأ بالأقدم؛ تواريخ الخطة لم تتغير.`;
+  } else if (status === 'not-started') {
+    headline = `Your plan starts on ${plan.startDate}. ${open.length} lesson tasks are scheduled.`;
+    headlineAr = `خطتك تبدأ في ${plan.startDate}. وهناك ${open.length} مهمة درس مجدولة.`;
+  } else {
+    headline = `You are on track: no earlier-week tasks are open. ${open.length} lesson task${open.length === 1 ? '' : 's'} remain in this plan.`;
+    headlineAr = `أنت على المسار: لا مهام مفتوحة من أسابيع سابقة. تبقّى ${open.length} مهمة درس في هذه الخطة.`;
+  }
+
+  return {
+    status,
+    currentWeek: current?.week ?? null,
+    overdueTasks: overdue.map(({ task }) => task),
+    nextTask,
+    behindByDays,
+    remainingLessons: open.length,
+    headline,
+    headlineAr,
+  };
+}
+
+// ---------------------------------------------------------------------
 // Local persistence (on this device only)
 // ---------------------------------------------------------------------
 
@@ -253,7 +497,6 @@ type AsyncStorageLike = {
 };
 
 function getStorage(): AsyncStorageLike {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const mod = require('@react-native-async-storage/async-storage');
   return (mod.default ?? mod) as AsyncStorageLike;
 }

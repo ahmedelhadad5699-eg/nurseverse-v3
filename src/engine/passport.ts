@@ -63,9 +63,14 @@ export interface Passport {
 const DISCLAIMER =
   'Platform-issued record from NurseVerse. It is not a nursing licence and not a regulatory credential, and it does not certify fitness to practise. A recognised institution or regulator would have to co-issue or accredit it before it could be represented as anything else.';
 
-function nextActionFor(block: { missing: string[]; state: CompetencyView['state']; title: string }): string {
+function nextActionFor(block: {
+  missing: string[];
+  state: CompetencyView['state'];
+  title: string;
+}): string {
   if (block.state === 'not-started') return `Start ${block.title}: nothing is recorded yet.`;
-  if (block.state === 'strong') return `Keep ${block.title} current with an occasional simulation or shift.`;
+  if (block.state === 'strong')
+    return `Keep ${block.title} current with an occasional simulation or shift.`;
   if (block.missing.length === 0) return `Reassess ${block.title} to confirm it holds.`;
   return `Work on ${block.title}: ${block.missing.join('; ')}.`;
 }
@@ -95,7 +100,11 @@ export function buildPassport(
   learnerName: string,
   records: EvidenceRecord[],
   nowISO: string,
-  options: { requirement?: EvidenceRequirement; include?: CompetencyId[]; nextActions?: Partial<Record<CompetencyId, string>> } = {},
+  options: {
+    requirement?: EvidenceRequirement;
+    include?: CompetencyId[];
+    nextActions?: Partial<Record<CompetencyId, string>>;
+  } = {},
 ): Passport {
   const requirement = options.requirement ?? DEFAULT_REQUIREMENT;
   const ids = new Set<CompetencyId>(options.include ?? []);
@@ -122,9 +131,16 @@ export function buildPassport(
     })
     .sort((a, b) => a.score - b.score);
 
-  const met = blocks.filter((block) => block.state === 'competent' || block.state === 'strong').map((block) => block.competencyId);
-  const unmet = blocks.filter((block) => block.state !== 'competent' && block.state !== 'strong').map((block) => block.competencyId);
-  const overall = blocks.length === 0 ? 0 : Math.round(blocks.reduce((sum, block) => sum + block.score, 0) / blocks.length);
+  const met = blocks
+    .filter((block) => block.state === 'competent' || block.state === 'strong')
+    .map((block) => block.competencyId);
+  const unmet = blocks
+    .filter((block) => block.state !== 'competent' && block.state !== 'strong')
+    .map((block) => block.competencyId);
+  const overall =
+    blocks.length === 0
+      ? 0
+      : Math.round(blocks.reduce((sum, block) => sum + block.score, 0) / blocks.length);
 
   const statement =
     blocks.length === 0
@@ -133,7 +149,17 @@ export function buildPassport(
         ? `Not clinically competent: none of the ${blocks.length} competencies with evidence meets the configured requirement yet. ${unmet.length} still developing.`
         : `${met.length} of ${blocks.length} competencies with evidence meet the configured requirement; ${unmet.length} do not. Meeting the requirement is a platform record of practice, not a judgement of fitness to practise.`;
 
-  return { learnerName, generatedAt: nowISO, requirement, blocks, met, unmet, overall, statement, disclaimer: DISCLAIMER };
+  return {
+    learnerName,
+    generatedAt: nowISO,
+    requirement,
+    blocks,
+    met,
+    unmet,
+    overall,
+    statement,
+    disclaimer: DISCLAIMER,
+  };
 }
 
 /** A single line per competency, for a report or a copy-paste summary. */

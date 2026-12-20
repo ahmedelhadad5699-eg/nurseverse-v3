@@ -8,13 +8,19 @@
  * system totals overlap and are never summed into a fake grand total.
  */
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import Svg, { Circle, Path } from 'react-native-svg';
 import PageShell from '../ui/PageShell';
+import Button from '../components/Button';
 import { EcgPulse } from '../components/phase2/LivePulse';
-import { LESSON_INDEX, QUIZ_INDEX } from '../data/catalog-index';
+import { LESSON_INDEX, QUIZ_INDEX } from '../data/lessonIndex';
+import {
+  loadLessonIndexWithSummaries,
+  loadedLessonIndexWithSummaries,
+  type LessonMetaWithSummary,
+} from '../content/lessonSummaries';
 import { DISEASES } from '../data/diseases';
 import { buildBodySystems } from '../gui/phase2Logic';
 import type { BodySystemResult } from '../gui/phase2Logic';
@@ -43,15 +49,32 @@ export default function BodyMapScreen({
   const [filter, setFilter] = useState<Filter>('all');
   const [showAll, setShowAll] = useState(false);
 
+  // Body-system matching reads lesson summaries, which are split out of
+  // the entry bundle: render from the light index immediately, then
+  // re-match with summaries once the async chunk lands (same counts as
+  // before the split). If the chunk fails, the light match stands.
+  const [matchIndex, setMatchIndex] = useState<LessonMetaWithSummary[]>(
+    () => loadedLessonIndexWithSummaries() ?? LESSON_INDEX,
+  );
+  useEffect(() => {
+    if (loadedLessonIndexWithSummaries()) return;
+    let live = true;
+    void loadLessonIndexWithSummaries().then((merged) => {
+      if (live) setMatchIndex(merged);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
   const systems = useMemo(
     () =>
       buildBodySystems({
-        lessons: LESSON_INDEX,
+        lessons: matchIndex,
         quizzes: QUIZ_INDEX,
         diseases: DISEASES,
         completedLessonIds,
       }),
-    [completedLessonIds],
+    [matchIndex, completedLessonIds],
   );
   const selected: BodySystemResult =
     systems.find((system) => system.definition.id === pickedId) ?? systems[0];
@@ -109,11 +132,38 @@ export default function BodyMapScreen({
           preserveAspectRatio="xMidYMid meet"
           style={{ position: 'absolute', top: 0, left: 0 }}
         >
-          <Circle cx="170" cy="42" r="31" fill={COLORS.surface2} stroke={COLORS.border} strokeWidth="2" />
-          <Path d="M132 112 L78 224" stroke={COLORS.surface3} strokeWidth="30" strokeLinecap="round" />
-          <Path d="M208 112 L262 224" stroke={COLORS.surface3} strokeWidth="30" strokeLinecap="round" />
-          <Path d="M150 252 L124 398" stroke={COLORS.surface3} strokeWidth="34" strokeLinecap="round" />
-          <Path d="M190 252 L216 398" stroke={COLORS.surface3} strokeWidth="34" strokeLinecap="round" />
+          <Circle
+            cx="170"
+            cy="42"
+            r="31"
+            fill={COLORS.surface2}
+            stroke={COLORS.border}
+            strokeWidth="2"
+          />
+          <Path
+            d="M132 112 L78 224"
+            stroke={COLORS.surface3}
+            strokeWidth="30"
+            strokeLinecap="round"
+          />
+          <Path
+            d="M208 112 L262 224"
+            stroke={COLORS.surface3}
+            strokeWidth="30"
+            strokeLinecap="round"
+          />
+          <Path
+            d="M150 252 L124 398"
+            stroke={COLORS.surface3}
+            strokeWidth="34"
+            strokeLinecap="round"
+          />
+          <Path
+            d="M190 252 L216 398"
+            stroke={COLORS.surface3}
+            strokeWidth="34"
+            strokeLinecap="round"
+          />
           <Path
             d="M128 84 Q170 66 212 84 L202 258 Q170 274 138 258 Z"
             fill={COLORS.surface2}
@@ -191,7 +241,10 @@ export default function BodyMapScreen({
       </View>
 
       {/* All 12 systems */}
-      <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
+      <Text
+        style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}
+        accessibilityRole="header"
+      >
         All body systems
       </Text>
       <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.sm, marginBottom: SPACING.sm }]}>
@@ -220,11 +273,7 @@ export default function BodyMapScreen({
                 },
               ]}
             >
-              <Ionicons
-                name={system.definition.icon as IconName}
-                size={22}
-                color={COLORS.cyan}
-              />
+              <Ionicons name={system.definition.icon as IconName} size={22} color={COLORS.cyan} />
               <Text
                 numberOfLines={2}
                 style={{
@@ -241,7 +290,14 @@ export default function BodyMapScreen({
               <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.xs }]}>
                 {system.definition.titleAr}
               </Text>
-              <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16, marginTop: SPACING.sm }}>
+              <Text
+                style={{
+                  color: COLORS.muted,
+                  fontSize: FONT_SIZE.xs,
+                  lineHeight: 16,
+                  marginTop: SPACING.sm,
+                }}
+              >
                 {`${system.lessons.length} lessons · ${system.questionCount} questions`}
               </Text>
               <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 }}>
@@ -257,17 +313,33 @@ export default function BodyMapScreen({
         <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800' }}>
           SELECTED SYSTEM
         </Text>
-        <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.xl, fontWeight: '800', marginTop: SPACING.xs }}>
+        <Text
+          style={{
+            color: COLORS.text,
+            fontSize: FONT_SIZE.xl,
+            fontWeight: '800',
+            marginTop: SPACING.xs,
+          }}
+        >
           {selected.definition.title}
         </Text>
         <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.sm }]}>
           {selected.definition.titleAr}
         </Text>
-        <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, marginTop: SPACING.sm }}>
+        <Text
+          style={{
+            color: COLORS.muted,
+            fontSize: FONT_SIZE.sm,
+            lineHeight: 19,
+            marginTop: SPACING.sm,
+          }}
+        >
           {`${selected.lessons.length} matched lessons (${selected.lessonsDone} completed) · ${selected.quizSets.length} quiz sets · ${selected.questionCount} questions · ${selected.diseases.length} diseases`}
         </Text>
 
-        <View style={{ flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md, flexWrap: 'wrap' }}>
+        <View
+          style={{ flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md, flexWrap: 'wrap' }}
+        >
           {FILTERS.map((item) => {
             const active = filter === item.id;
             return (
@@ -294,7 +366,10 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'lessons') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
+          <Text
+            style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}
+            accessibilityRole="header"
+          >
             {`Lessons · ${selected.lessons.length}`}
           </Text>
           <View style={{ gap: SPACING.sm }}>
@@ -330,7 +405,14 @@ export default function BodyMapScreen({
                       color={done ? COLORS.success : COLORS.cyan}
                     />
                     <View style={{ flex: 1, minWidth: 0 }}>
-                      <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 20 }}>
+                      <Text
+                        style={{
+                          color: COLORS.text,
+                          fontSize: FONT_SIZE.md,
+                          fontWeight: '700',
+                          lineHeight: 20,
+                        }}
+                      >
                         {lesson.title}
                       </Text>
                       <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 }}>
@@ -341,7 +423,13 @@ export default function BodyMapScreen({
                           {lesson.subtitleAr}
                         </Text>
                       ) : null}
-                      <Text style={{ color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: SPACING.xs }}>
+                      <Text
+                        style={{
+                          color: COLORS.mutedDark,
+                          fontSize: FONT_SIZE.xs,
+                          marginTop: SPACING.xs,
+                        }}
+                      >
                         {`Level ${lesson.level} · ${lesson.levelName} · ${lesson.durationMin} min${done ? ' · Completed' : ''}`}
                       </Text>
                     </View>
@@ -356,7 +444,10 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'questions') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
+          <Text
+            style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}
+            accessibilityRole="header"
+          >
             {`Questions · ${selected.questionCount} in ${selected.quizSets.length} sets`}
           </Text>
           <View style={{ gap: SPACING.sm }}>
@@ -386,7 +477,14 @@ export default function BodyMapScreen({
                 >
                   <Ionicons name="help-circle-outline" size={22} color={COLORS.cyan} />
                   <View style={{ flex: 1, minWidth: 0 }}>
-                    <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 20 }}>
+                    <Text
+                      style={{
+                        color: COLORS.text,
+                        fontSize: FONT_SIZE.md,
+                        fontWeight: '700',
+                        lineHeight: 20,
+                      }}
+                    >
                       {quiz.title}
                     </Text>
                     {quiz.titleAr ? (
@@ -397,7 +495,13 @@ export default function BodyMapScreen({
                     <Text style={{ color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 }}>
                       {quiz.description}
                     </Text>
-                    <Text style={{ color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: SPACING.xs }}>
+                    <Text
+                      style={{
+                        color: COLORS.mutedDark,
+                        fontSize: FONT_SIZE.xs,
+                        marginTop: SPACING.xs,
+                      }}
+                    >
                       {`${quiz.questionCount} questions · ${quiz.category}${quiz.level !== undefined && quiz.level > 0 ? ` · Level ${quiz.level}` : ''}`}
                     </Text>
                   </View>
@@ -411,7 +515,10 @@ export default function BodyMapScreen({
 
       {(filter === 'all' || filter === 'diseases') && (
         <>
-          <Text style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]} accessibilityRole="header">
+          <Text
+            style={[sharedStyles.sectionTitle, { marginTop: SPACING.xl }]}
+            accessibilityRole="header"
+          >
             {`Diseases · ${selected.diseases.length}`}
           </Text>
           <View style={{ gap: SPACING.sm }}>
@@ -441,7 +548,14 @@ export default function BodyMapScreen({
                 >
                   <Ionicons name="medkit-outline" size={22} color={COLORS.cyan} />
                   <View style={{ flex: 1, minWidth: 0 }}>
-                    <Text style={{ color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 20 }}>
+                    <Text
+                      style={{
+                        color: COLORS.text,
+                        fontSize: FONT_SIZE.md,
+                        fontWeight: '700',
+                        lineHeight: 20,
+                      }}
+                    >
                       {disease.name}
                     </Text>
                     <Text style={[sharedStyles.arabicText, { fontSize: FONT_SIZE.xs }]}>
@@ -463,20 +577,19 @@ export default function BodyMapScreen({
       )}
 
       {hasMore ? (
-        <Pressable
+        <Button
+          variant="secondary"
+          fullWidth
+          label={showAll ? 'Show fewer results' : 'Show all results'}
           onPress={() => setShowAll((value) => !value)}
-          accessibilityRole="button"
           accessibilityLabel={
             showAll
               ? `Show fewer ${selected.definition.title} results`
               : `Show all ${selected.definition.title} results`
           }
-          style={[sharedStyles.outlineButton, { marginTop: SPACING.lg }]}
-        >
-          <Text style={sharedStyles.outlineButtonText}>
-            {showAll ? 'Show fewer results' : 'Show all results'}
-          </Text>
-        </Pressable>
+          accessibilityState={{ expanded: showAll }}
+          style={{ marginTop: SPACING.lg }}
+        />
       ) : null}
     </PageShell>
   );

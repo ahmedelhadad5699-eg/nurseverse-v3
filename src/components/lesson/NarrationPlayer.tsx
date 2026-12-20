@@ -2,9 +2,10 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { COLORS, RADIUS, SPACING, cyanAlpha, whiteAlpha } from '../../theme';
+import { COLORS, RADIUS, SPACING, cyanAlpha, whiteAlpha, FONT_SIZE } from '../../theme';
 import { UI } from '../../ui/kit2';
 import { Nura } from '../../ui/Nura';
+import { fetchWithTimeout } from '../../reliability/fetchWithRetry';
 
 /**
  * Lesson narration player (owner-approved 2026-12-07).
@@ -90,7 +91,11 @@ export function loadNarrationIndex(): Promise<NarrationIndex> {
   if (!indexPromise) {
     indexPromise = (async () => {
       try {
-        const res = await fetch(resolveAsset('audio/index.json'));
+        // Deadline (v92): a stalled index fetch left every lesson's
+        // narration state unresolved for the whole session.
+        const res = await fetchWithTimeout(resolveAsset('audio/index.json'), undefined, {
+          timeoutMs: 10_000,
+        });
         // 404 simply means no audio has been published yet.
         if (!res.ok) return {};
         const data = (await res.json()) as unknown;
@@ -132,10 +137,28 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
   const [position, setPosition] = useState(0);
   const [duration, setDuration] = useState(0);
   const [playError, setPlayError] = useState(false);
+  const [loadingLang, setLoadingLang] = useState<NarrationLang | null>(null);
   const audioRef = useRef<AudioLike | null>(null);
-  const listenersRef = useRef<{ audio: AudioLike; handlers: Record<string, () => void> } | null>(null);
+  const blobUrlRef = useRef<string | null>(null);
+  // Generation token: bumped whenever playback is stopped, so a slow
+  // .b64 download that finishes after unmount / lesson change / a newer
+  // tap is discarded instead of starting audio nobody asked for.
+  const pendingTokenRef = useRef(0);
+  const listenersRef = useRef<{ audio: AudioLike; handlers: Record<string, () => void> } | null>(
+    null,
+  );
 
   const stopAudio = useCallback(() => {
+    pendingTokenRef.current += 1;
+    setLoadingLang(null);
+    if (blobUrlRef.current) {
+      try {
+        URL.revokeObjectURL(blobUrlRef.current);
+      } catch {
+        /* already gone */
+      }
+      blobUrlRef.current = null;
+    }
     const attached = listenersRef.current;
     if (attached) {
       Object.entries(attached.handlers).forEach(([type, handler]) =>
@@ -178,6 +201,7 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
       const file = entry?.[lang];
       const Ctor = audioCtor();
       if (!file || !Ctor) return;
+      if (loadingLang === lang) return; // already downloading this track
       setPlayError(false);
 
       // Same track: pause / resume in place.
@@ -203,57 +227,73 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
       // pipeline is UTF-8 only; decode lazily on first play.
       stopAudio();
       const startWith = (src: string) => {
-      const audio = new Ctor(src);
-      audio.preload = 'metadata';
-      const knownDuration = lang === 'en' ? entry?.durationEn : entry?.durationAr;
-      const handlers: Record<string, () => void> = {
-        timeupdate: () => setPosition(audio.currentTime || 0),
-        loadedmetadata: () => {
-          if (Number.isFinite(audio.duration) && audio.duration > 0) setDuration(audio.duration);
-        },
-        durationchange: () => {
-          if (Number.isFinite(audio.duration) && audio.duration > 0) setDuration(audio.duration);
-        },
-        ended: () => {
-          setPlaying(false);
-          setPosition(Number.isFinite(audio.duration) ? audio.duration : 0);
-        },
-        error: () => {
-          setPlaying(false);
-          setPlayError(true);
-        },
-      };
-      Object.entries(handlers).forEach(([type, handler]) => audio.addEventListener?.(type, handler));
-      listenersRef.current = { audio, handlers };
-      audioRef.current = audio;
-      setActiveLang(lang);
-      setPosition(0);
-      setDuration(knownDuration && knownDuration > 0 ? knownDuration : 0);
-      const result = audio.play();
-      if (result && typeof result.catch === 'function') {
-        result.catch(() => {
-          setPlaying(false);
-          setPlayError(true);
-        });
-      }
-      setPlaying(true);
+        const audio = new Ctor(src);
+        audio.preload = 'metadata';
+        const knownDuration = lang === 'en' ? entry?.durationEn : entry?.durationAr;
+        const handlers: Record<string, () => void> = {
+          timeupdate: () => setPosition(audio.currentTime || 0),
+          loadedmetadata: () => {
+            if (Number.isFinite(audio.duration) && audio.duration > 0) setDuration(audio.duration);
+          },
+          durationchange: () => {
+            if (Number.isFinite(audio.duration) && audio.duration > 0) setDuration(audio.duration);
+          },
+          ended: () => {
+            setPlaying(false);
+            setPosition(Number.isFinite(audio.duration) ? audio.duration : 0);
+          },
+          error: () => {
+            setPlaying(false);
+            setPlayError(true);
+          },
+        };
+        Object.entries(handlers).forEach(([type, handler]) =>
+          audio.addEventListener?.(type, handler),
+        );
+        listenersRef.current = { audio, handlers };
+        audioRef.current = audio;
+        setActiveLang(lang);
+        setPosition(0);
+        setDuration(knownDuration && knownDuration > 0 ? knownDuration : 0);
+        const result = audio.play();
+        if (result && typeof result.catch === 'function') {
+          result.catch(() => {
+            setPlaying(false);
+            setPlayError(true);
+          });
+        }
+        setPlaying(true);
       };
       if (file.endsWith('.b64')) {
-        setPlaying(true);
-        fetch(trackUrl(file))
-          .then((r) => r.text())
+        const token = pendingTokenRef.current;
+        setLoadingLang(lang);
+        setActiveLang(lang);
+        fetchWithTimeout(trackUrl(file), undefined, { timeoutMs: 60_000 })
+          .then((r) => {
+            if (!r.ok) throw new Error(`audio ${r.status}`);
+            return r.text();
+          })
           .then((b64) => {
+            if (token !== pendingTokenRef.current) return; // superseded / unmounted
             const bin = atob(b64.trim());
             const bytes = new Uint8Array(bin.length);
             for (let i = 0; i < bin.length; i += 1) bytes[i] = bin.charCodeAt(i);
-            startWith(URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' })));
+            const url = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+            blobUrlRef.current = url;
+            setLoadingLang(null);
+            startWith(url);
           })
-          .catch(() => { setPlaying(false); setPlayError(true); });
+          .catch(() => {
+            if (token !== pendingTokenRef.current) return;
+            setLoadingLang(null);
+            setPlaying(false);
+            setPlayError(true);
+          });
       } else {
         startWith(trackUrl(file));
       }
     },
-    [activeLang, entry, playing, stopAudio],
+    [activeLang, entry, loadingLang, playing, stopAudio],
   );
 
   const hasEn = !!entry?.en;
@@ -264,6 +304,7 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
 
   const renderTrackButton = (lang: NarrationLang) => {
     const isActive = activeLang === lang;
+    const isLoading = loadingLang === lang;
     const isPlaying = isActive && playing;
     const knownDuration = lang === 'en' ? entry?.durationEn : entry?.durationAr;
     const label = LANG_LABEL[lang];
@@ -273,7 +314,11 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
         testID={`narration-play-${lang}`}
         onPress={() => toggle(lang)}
         accessibilityRole="button"
-        accessibilityLabel={`${isPlaying ? 'Pause' : 'Play'} ${label.name} narration`}
+        accessibilityLabel={
+          isLoading
+            ? `Loading ${label.name} narration`
+            : `${isPlaying ? 'Pause' : 'Play'} ${label.name} narration`
+        }
         accessibilityState={{ selected: isActive }}
         style={({ pressed }) => ({
           flex: 1,
@@ -291,18 +336,27 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
         })}
       >
         <Ionicons
-          name={isPlaying ? 'pause-circle' : 'play-circle'}
+          name={isLoading ? 'hourglass-outline' : isPlaying ? 'pause-circle' : 'play-circle'}
           size={30}
           color={COLORS.cyan}
           accessible={false}
           importantForAccessibility="no-hide-descendants"
         />
         <View style={{ flex: 1 }}>
-          <Text style={{ color: UI.text, fontSize: 14, fontWeight: '800' }}>
+          <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' }}>
             {label.en}
             {knownDuration && knownDuration > 0 ? ` · ${formatTime(knownDuration)}` : ''}
           </Text>
-          <Text style={{ color: UI.muted, fontSize: 12, textAlign: 'right' }}>{label.ar}</Text>
+          <Text
+            style={{
+              color: UI.muted,
+              fontSize: FONT_SIZE.sm,
+              textAlign: 'right',
+              writingDirection: 'rtl',
+            }}
+          >
+            {label.ar}
+          </Text>
         </View>
       </Pressable>
     );
@@ -328,13 +382,25 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
           testID="narration-nura"
           size={56}
           state={playing ? 'teaching' : 'reading'}
-          accessibilityLabel={playing ? 'Nura is teaching you' : 'Nura is ready to read this lesson with you'}
+          accessibilityLabel={
+            playing ? 'Nura is teaching you' : 'Nura is ready to read this lesson with you'
+          }
         />
         <View style={{ flex: 1 }}>
-          <Text style={{ color: UI.text, fontSize: 15.5, fontWeight: '800' }} accessibilityRole="header">
+          <Text
+            style={{ color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' }}
+            accessibilityRole="header"
+          >
             Listen to this lesson
           </Text>
-          <Text style={{ color: UI.muted, fontSize: 12.5, textAlign: 'right', marginTop: 2 }}>
+          <Text
+            style={{
+              color: UI.muted,
+              fontSize: FONT_SIZE.sm,
+              textAlign: 'right',
+              marginTop: SPACING.xxs,
+            }}
+          >
             استمع إلى هذا الدرس
           </Text>
         </View>
@@ -342,27 +408,45 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
 
       {!indexReady ? (
         <Text
-          style={{ color: UI.muted, fontSize: 13, marginTop: SPACING.sm }}
+          style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm }}
           accessibilityLiveRegion="polite"
         >
           Checking for lesson audio…{'\n'}
-          <Text style={{ textAlign: 'right' }}>جارٍ التحقق من صوت الدرس…</Text>
+          <Text style={{ textAlign: 'right', writingDirection: 'rtl' }}>
+            جارٍ التحقق من صوت الدرس…
+          </Text>
         </Text>
       ) : !hasAudio ? (
         <View style={{ marginTop: SPACING.sm }}>
-          <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 20 }}>
+          <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
             Audio coming soon for this lesson — narration is being recorded.
           </Text>
-          <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 20, textAlign: 'right', marginTop: 2 }}>
+          <Text
+            style={{
+              color: UI.muted,
+              fontSize: FONT_SIZE.sm,
+              lineHeight: 20,
+              textAlign: 'right',
+              marginTop: SPACING.xxs,
+            }}
+          >
             الصوت قريباً لهذا الدرس — جارٍ تسجيل الشرح الصوتي.
           </Text>
         </View>
       ) : !canPlay ? (
         <View style={{ marginTop: SPACING.sm }}>
-          <Text style={{ color: UI.muted, fontSize: 13.5, lineHeight: 20 }}>
+          <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
             Narration for this lesson is available in the NurseVerse web app.
           </Text>
-          <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 20, textAlign: 'right', marginTop: 2 }}>
+          <Text
+            style={{
+              color: UI.muted,
+              fontSize: FONT_SIZE.sm,
+              lineHeight: 20,
+              textAlign: 'right',
+              marginTop: SPACING.xxs,
+            }}
+          >
             الشرح الصوتي لهذا الدرس متاح في نسخة الويب من NurseVerse.
           </Text>
         </View>
@@ -373,8 +457,10 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
             {hasAr ? renderTrackButton('ar') : null}
           </View>
           {!hasEn || !hasAr ? (
-            <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: SPACING.sm }}>
-              {!hasAr ? 'Arabic audio coming soon. · الصوت بالعربية قريباً.' : 'English audio coming soon. · الصوت بالإنجليزية قريباً.'}
+            <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm }}>
+              {!hasAr
+                ? 'Arabic audio coming soon. · الصوت بالعربية قريباً.'
+                : 'English audio coming soon. · الصوت بالإنجليزية قريباً.'}
             </Text>
           ) : null}
           {activeLang ? (
@@ -385,21 +471,36 @@ export function NarrationPlayer({ lessonId, style }: NarrationPlayerProps) {
                 accessibilityRole="progressbar"
                 accessibilityLabel={`${LANG_LABEL[activeLang].name} narration progress`}
                 accessibilityValue={{ min: 0, max: 100, now: Math.round(progressPct) }}
-                style={{ height: 6, borderRadius: 3, backgroundColor: COLORS.track, overflow: 'hidden' }}
+                style={{
+                  height: 6,
+                  borderRadius: 3,
+                  backgroundColor: COLORS.track,
+                  overflow: 'hidden',
+                }}
               >
-                <View style={{ width: `${progressPct}%`, height: '100%', backgroundColor: COLORS.cyan }} />
+                <View
+                  style={{ width: `${progressPct}%`, height: '100%', backgroundColor: COLORS.cyan }}
+                />
               </View>
-              <Text style={{ color: UI.muted, fontSize: 12, marginTop: 6 }}>
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm }}>
                 {`${formatTime(position)} / ${formatTime(duration)}`}
               </Text>
             </View>
           ) : null}
           {playError ? (
             <View style={{ marginTop: SPACING.sm }} accessibilityLiveRegion="polite">
-              <Text style={{ color: COLORS.dangerText, fontSize: 13, lineHeight: 19 }}>
+              <Text style={{ color: COLORS.dangerText, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>
                 Couldn’t play the audio. Check your connection and tap play again.
               </Text>
-              <Text style={{ color: COLORS.dangerText, fontSize: 12.5, lineHeight: 19, textAlign: 'right', marginTop: 2 }}>
+              <Text
+                style={{
+                  color: COLORS.dangerText,
+                  fontSize: FONT_SIZE.sm,
+                  lineHeight: 19,
+                  textAlign: 'right',
+                  marginTop: SPACING.xxs,
+                }}
+              >
                 تعذر تشغيل الصوت. تحقق من الاتصال واضغط تشغيل مجدداً.
               </Text>
             </View>

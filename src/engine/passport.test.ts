@@ -50,7 +50,11 @@ describe('competency passport', () => {
   });
 
   it('carries the evidence trail for each competency', () => {
-    const passport = buildPassport('Ahmed', [record({ score: 0.72, sourceId: 'dka-deep-dive' })], now);
+    const passport = buildPassport(
+      'Ahmed',
+      [record({ score: 0.72, sourceId: 'dka-deep-dive' })],
+      now,
+    );
     const block = passport.blocks[0];
     expect(block.recent).toHaveLength(1);
     expect(block.recent[0].sourceId).toBe('dka-deep-dive');
@@ -71,7 +75,10 @@ describe('competency passport', () => {
   it('gives each competency its own next action rather than one shared line', () => {
     const passport = buildPassport(
       'Ahmed',
-      [record({ competencyId: 'assessment', score: 0.4 }), record({ competencyId: 'medication-safety', score: 0.4, source: 'skill' })],
+      [
+        record({ competencyId: 'assessment', score: 0.4 }),
+        record({ competencyId: 'medication-safety', score: 0.4, source: 'skill' }),
+      ],
       now,
     );
     const actions = passport.blocks.map((block) => block.nextAction);
@@ -87,9 +94,15 @@ describe('competency passport', () => {
   });
 
   it('honours a stricter configured requirement', () => {
-    const records = [record({ score: 0.9 }), record({ score: 0.9, source: 'skill' }), record({ score: 0.9, source: 'simulation' })];
+    const records = [
+      record({ score: 0.9 }),
+      record({ score: 0.9, source: 'skill' }),
+      record({ score: 0.9, source: 'simulation' }),
+    ];
     const normal = buildPassport('Ahmed', records, now);
-    const strict = buildPassport('Ahmed', records, now, { requirement: { minEvidence: 6, minSources: 4, minScore: 90, maxAgeDays: 45, strongScore: 95 } });
+    const strict = buildPassport('Ahmed', records, now, {
+      requirement: { minEvidence: 6, minSources: 4, minScore: 90, maxAgeDays: 45, strongScore: 95 },
+    });
     expect(normal.met).toContain('assessment');
     expect(strict.met).toEqual([]);
     expect(strict.statement).toContain('Not clinically competent');

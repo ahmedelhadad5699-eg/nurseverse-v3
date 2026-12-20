@@ -170,8 +170,13 @@ describe('streakWithFreeze', () => {
 describe('freezesEarned / bestStreakDays', () => {
   it('earns one freeze per full 7-day run, capped at 3', () => {
     const week = [
-      '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27',
-      '2026-11-28', '2026-11-29', '2026-11-30',
+      '2026-11-24',
+      '2026-11-25',
+      '2026-11-26',
+      '2026-11-27',
+      '2026-11-28',
+      '2026-11-29',
+      '2026-11-30',
     ];
     expect(bestStreakDays(week, TODAY)).toBe(7);
     expect(freezesEarned(week, TODAY)).toBe(1);
@@ -250,12 +255,25 @@ describe('weeklyActivity / daysToNextFreeze (Phase 15)', () => {
 
   it('counts real active days in the last 7, oldest first, goal labelled', () => {
     const w = weeklyActivity(
-      ['2026-12-02', '2026-12-04', '2026-12-05', '2026-12-07', '2026-12-08', '2026-11-20', '2026-12-09'],
+      [
+        '2026-12-02',
+        '2026-12-04',
+        '2026-12-05',
+        '2026-12-07',
+        '2026-12-08',
+        '2026-11-20',
+        '2026-12-09',
+      ],
       today,
     );
     expect(w.days.map((d) => d.day)).toEqual([
-      '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05',
-      '2026-12-06', '2026-12-07', '2026-12-08',
+      '2026-12-02',
+      '2026-12-03',
+      '2026-12-04',
+      '2026-12-05',
+      '2026-12-06',
+      '2026-12-07',
+      '2026-12-08',
     ]);
     expect(w.activeDays).toBe(5);
     expect(w.goalDays).toBe(5);

@@ -36,6 +36,10 @@ describe('feature flags', () => {
     expect(isFeatureEnabled('miSimulation')).toBe(true);
     expect(isFeatureEnabled('dkaSimulation')).toBe(true);
     expect(isFeatureEnabled('asthmaSimulation')).toBe(true);
+    expect(isFeatureEnabled('hypoglycemiaSimulation')).toBe(true);
+    expect(isFeatureEnabled('opioidSimulation')).toBe(true);
+    expect(isFeatureEnabled('giBleedSimulation')).toBe(true);
+    expect(isFeatureEnabled('statusEpilepticusSimulation')).toBe(true);
     expect(isFeatureEnabled('vrSimulation')).toBe(false);
   });
 

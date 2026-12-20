@@ -14,10 +14,7 @@
  *   anywhere, and the copy in the screen says so plainly.
  */
 
-import {
-  DIAGNOSTIC_CATEGORIES,
-  DIAGNOSTIC_QUESTIONS,
-} from './questions';
+import { DIAGNOSTIC_BANK_VERSION, DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from './questions';
 import type { DiagnosticCategoryId, DiagnosticQuestion } from './questions';
 
 export const DIAGNOSTIC_RESULT_KEY = '@nurseverse/nclex-diagnostic/result/v1';
@@ -127,9 +124,7 @@ export function scoreDiagnostic(
   const correct = questions.filter((q) => answers[q.id] === q.correctIndex).length;
   const total = questions.length;
   const pct = total === 0 ? 0 : Math.round((correct / total) * 100);
-  const weakestFirst = [...byCategory].sort(
-    (a, b) => a.pct - b.pct || a.correct - b.correct,
-  );
+  const weakestFirst = [...byCategory].sort((a, b) => a.pct - b.pct || a.correct - b.correct);
 
   return {
     correct,
@@ -137,9 +132,7 @@ export function scoreDiagnostic(
     pct,
     byCategory,
     weakestFirst,
-    missedQuestionIds: questions
-      .filter((q) => answers[q.id] !== q.correctIndex)
-      .map((q) => q.id),
+    missedQuestionIds: questions.filter((q) => answers[q.id] !== q.correctIndex).map((q) => q.id),
     band: readinessBandFor(pct),
   };
 }
@@ -171,9 +164,10 @@ export function buildStudyPlan(
     const missedLessons = questions
       .filter((q) => q.category === score.category && missed.has(q.id))
       .map((q) => q.lessonId);
-    const lessonIds = Array.from(
-      new Set([...missedLessons, ...(category?.lessonIds ?? [])]),
-    ).slice(0, 3);
+    const lessonIds = Array.from(new Set([...missedLessons, ...(category?.lessonIds ?? [])])).slice(
+      0,
+      3,
+    );
     const perfect = score.pct === 100;
     return {
       category: score.category,
@@ -249,7 +243,8 @@ export function validateWaitlist(input: WaitlistInput): {
   const yearsText = input.yearsExperience.trim();
   const years = Number(yearsText);
   if (yearsText === '' || !Number.isInteger(years) || years < 0 || years > 60) {
-    errors.yearsExperience = 'Enter your years of nursing experience (0–60). Use 0 if you are still a student.';
+    errors.yearsExperience =
+      'Enter your years of nursing experience (0–60). Use 0 if you are still a student.';
   }
   if (!(ENGLISH_LEVELS as readonly string[]).includes(input.englishLevel)) {
     errors.englishLevel = 'Choose your English level.';
@@ -277,6 +272,10 @@ export function validateWaitlist(input: WaitlistInput): {
 // ---------------------------------------------------------------------
 
 export interface StoredDiagnosticResult {
+  /** Question-bank version the answers were recorded against. Answers
+   * are option indexes, so a result from an older bank (different
+   * option order) must never be re-graded against the current bank. */
+  bankVersion: number;
   correct: number;
   total: number;
   pct: number;
@@ -287,10 +286,10 @@ export interface StoredDiagnosticResult {
 type AsyncStorageLike = {
   getItem(key: string): Promise<string | null>;
   setItem(key: string, value: string): Promise<void>;
+  removeItem?(key: string): Promise<void>;
 };
 
 function getStorage(): AsyncStorageLike {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const mod = require('@react-native-async-storage/async-storage');
   return (mod.default ?? mod) as AsyncStorageLike;
 }
@@ -302,6 +301,7 @@ export async function saveDiagnosticResult(
   now: Date = new Date(),
 ): Promise<StoredDiagnosticResult> {
   const stored: StoredDiagnosticResult = {
+    bankVersion: DIAGNOSTIC_BANK_VERSION,
     correct: result.correct,
     total: result.total,
     pct: result.pct,
@@ -319,6 +319,13 @@ export async function loadDiagnosticResult(
     const raw = await storage.getItem(DIAGNOSTIC_RESULT_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<StoredDiagnosticResult>;
+    // Version gate: results saved before bank v2 have no bankVersion
+    // and their option indexes point at different options now.
+    // Discard them honestly instead of misgrading the learner.
+    if (parsed.bankVersion !== DIAGNOSTIC_BANK_VERSION) {
+      await storage.removeItem?.(DIAGNOSTIC_RESULT_KEY).catch(() => undefined);
+      return null;
+    }
     if (
       typeof parsed.correct !== 'number' ||
       typeof parsed.total !== 'number' ||
@@ -328,6 +335,18 @@ export async function loadDiagnosticResult(
       typeof parsed.answers !== 'object'
     ) {
       return null;
+    }
+    // Answer indexes must point at real options in the current bank.
+    const validIds = new Set(DIAGNOSTIC_QUESTIONS.map((q) => q.id));
+    for (const [questionId, optionIndex] of Object.entries(parsed.answers)) {
+      if (
+        !validIds.has(questionId) ||
+        !Number.isInteger(optionIndex) ||
+        optionIndex < 0 ||
+        optionIndex > 3
+      ) {
+        return null;
+      }
     }
     return parsed as StoredDiagnosticResult;
   } catch {

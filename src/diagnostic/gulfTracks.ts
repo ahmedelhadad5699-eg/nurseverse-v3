@@ -141,8 +141,7 @@ export const GULF_EXAM_TRACKS: GulfExamTrack[] = [
           'Create your account in Mumaris Plus, the official SCFHS system, and submit ' +
           'your qualification and experience documents there.',
         detailAr:
-          'أنشئ حسابك في ممارس بلس، النظام الرسمي للهيئة، وقدّم مستندات مؤهلك ' +
-          'وخبرتك من خلاله.',
+          'أنشئ حسابك في ممارس بلس، النظام الرسمي للهيئة، وقدّم مستندات مؤهلك ' + 'وخبرتك من خلاله.',
       },
       {
         title: 'Credential verification',

@@ -1,4 +1,10 @@
-import { CASE_BRIDGE, MAX_OBJECTIVES, MIN_OBJECTIVES, hasTeaching, lessonObjectives } from './lessonFlow';
+import {
+  CASE_BRIDGE,
+  MAX_OBJECTIVES,
+  MIN_OBJECTIVES,
+  hasTeaching,
+  lessonObjectives,
+} from './lessonFlow';
 import type { Lesson, LessonCase } from '../data/types';
 
 const cs: LessonCase = {
@@ -10,7 +16,14 @@ const cs: LessonCase = {
   steps: [{ en: 'Explain the procedure.', ar: 'اشرح الإجراء.' }],
   mistakes: [{ en: 'Bending the hip past 90 degrees.', ar: 'ثني الورك أكثر من 90 درجة.' }],
   escalate: [{ en: 'Temperature above 38 °C.', ar: 'حرارة أعلى من 38.' }],
-  selfCheck: [{ q: 'Why a bed bath?', qAr: 'لماذا حمام على السرير؟', a: 'Hip precautions.', aAr: 'احتياطات الورك.' }],
+  selfCheck: [
+    {
+      q: 'Why a bed bath?',
+      qAr: 'لماذا حمام على السرير؟',
+      a: 'Hip precautions.',
+      aAr: 'احتياطات الورك.',
+    },
+  ],
 } as LessonCase;
 
 const lesson = (over: Partial<Lesson> = {}): Lesson => ({
@@ -22,17 +35,44 @@ const lesson = (over: Partial<Lesson> = {}): Lesson => ({
   subtitle: 'Personal hygiene as assessment',
   durationMin: 20,
   sections: [
-    { title: 'What hygiene care is', titleAr: 'ما هي رعاية النظافة', bodyEn: 'Body.', bodyAr: 'جسم.', keyPoints: ['Hygiene is part of the assessment'], keyPointsAr: [] },
-    { title: 'Why it matters', titleAr: 'لماذا يهم', bodyEn: 'Body.', bodyAr: 'جسم.', keyPoints: ['Infection prevention'], keyPointsAr: [] },
-    { title: 'How to do it, in order', titleAr: 'كيف تفعلها بالترتيب', bodyEn: 'Body.', bodyAr: 'جسم.', keyPoints: ['Prepare first'], keyPointsAr: [] },
+    {
+      title: 'What hygiene care is',
+      titleAr: 'ما هي رعاية النظافة',
+      bodyEn: 'Body.',
+      bodyAr: 'جسم.',
+      keyPoints: ['Hygiene is part of the assessment'],
+      keyPointsAr: [],
+    },
+    {
+      title: 'Why it matters',
+      titleAr: 'لماذا يهم',
+      bodyEn: 'Body.',
+      bodyAr: 'جسم.',
+      keyPoints: ['Infection prevention'],
+      keyPointsAr: [],
+    },
+    {
+      title: 'How to do it, in order',
+      titleAr: 'كيف تفعلها بالترتيب',
+      bodyEn: 'Body.',
+      bodyAr: 'جسم.',
+      keyPoints: ['Prepare first'],
+      keyPointsAr: [],
+    },
   ],
   caseStudy: cs,
   ...over,
 });
 
 test('written objectives are used when the lesson has them', () => {
-  const l = lesson({ learningObjectives: ['Explain hygiene care', 'Carry out a bed bath', 'Spot the risks'] });
-  expect(lessonObjectives(l).map((o) => o.en)).toEqual(['Explain hygiene care', 'Carry out a bed bath', 'Spot the risks']);
+  const l = lesson({
+    learningObjectives: ['Explain hygiene care', 'Carry out a bed bath', 'Spot the risks'],
+  });
+  expect(lessonObjectives(l).map((o) => o.en)).toEqual([
+    'Explain hygiene care',
+    'Carry out a bed bath',
+    'Spot the risks',
+  ]);
 });
 
 test('objectives are derived from the lesson own sections when none are written', () => {

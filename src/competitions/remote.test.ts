@@ -6,7 +6,12 @@
 // preserves local scores.
 
 import type { SupabaseClient } from '@supabase/supabase-js';
-import { computeLeaderboard, mergeLeaderboards, type CompetitionTeam, type RoundResult } from './logic';
+import {
+  computeLeaderboard,
+  mergeLeaderboards,
+  type CompetitionTeam,
+  type RoundResult,
+} from './logic';
 import {
   createRemoteTeam,
   fetchRemoteLeaderboard,
@@ -25,7 +30,10 @@ interface Call {
   filters: [string, unknown][];
 }
 
-type Handler = (call: Call) => { data?: unknown; error?: { code?: string; message: string } | null };
+type Handler = (call: Call) => {
+  data?: unknown;
+  error?: { code?: string; message: string } | null;
+};
 
 function mockClient(handler: Handler, sessionUserId: string | null = USER_ID) {
   const calls: Call[] = [];
@@ -118,7 +126,12 @@ describe('competitions remote: success mapping', () => {
     expect(calls[0]).toMatchObject({
       table: 'competition_teams',
       op: 'insert',
-      payload: { code: team.code, name: team.name, university: team.university, created_by: USER_ID },
+      payload: {
+        code: team.code,
+        name: team.name,
+        university: team.university,
+        created_by: USER_ID,
+      },
     });
     expect(calls[1]).toMatchObject({
       table: 'competition_members',

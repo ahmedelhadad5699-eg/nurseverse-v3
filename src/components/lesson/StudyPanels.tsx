@@ -10,7 +10,12 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../../theme';
-import type { AtAGlanceRow, BilingualLine, KeyPointGroup, Mnemonic } from '../../content/lessonStudy';
+import type {
+  AtAGlanceRow,
+  BilingualLine,
+  KeyPointGroup,
+  Mnemonic,
+} from '../../content/lessonStudy';
 
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
 
@@ -218,9 +223,23 @@ export function MnemonicsBox({ mnemonics }: { mnemonics: Mnemonic[] }) {
 export function ReferencesBox({
   references,
   evidenceLabel,
+  verifiedCitation,
+  verifiedLabelEn,
+  verifiedLabelAr,
+  textbookCitation,
+  textbookLabelEn,
+  textbookLabelAr,
 }: {
   references?: string[];
   evidenceLabel?: string;
+  /** Citation from the verified registry (src/content/referenceRegistry.ts). */
+  verifiedCitation?: string;
+  verifiedLabelEn?: string;
+  verifiedLabelAr?: string;
+  /** OpenStax background textbook — labelled separately, never as verified. */
+  textbookCitation?: string;
+  textbookLabelEn?: string;
+  textbookLabelAr?: string;
 }) {
   const lines = (references ?? []).filter((line) => line.trim().length > 0);
   return (
@@ -228,9 +247,25 @@ export function ReferencesBox({
       icon="book-outline"
       title="REFERENCES & REVIEW STATUS"
       titleAr="المراجع وحالة المراجعة"
-      accent={COLORS.muted}
+      accent={COLORS.cyan}
       testID="references-box"
     >
+      {verifiedLabelEn ? <Text style={styles.verifiedLabel}>{verifiedLabelEn}</Text> : null}
+      {verifiedLabelAr ? <Text style={styles.verifiedLabelAr}>{verifiedLabelAr}</Text> : null}
+      {verifiedCitation ? (
+        <Text style={styles.verifiedCitation} testID="verified-citation">
+          {verifiedCitation}
+        </Text>
+      ) : null}
+      {textbookCitation ? (
+        <>
+          {textbookLabelEn ? <Text style={styles.textbookLabel}>{textbookLabelEn}</Text> : null}
+          {textbookLabelAr ? <Text style={styles.verifiedLabelAr}>{textbookLabelAr}</Text> : null}
+          <Text style={styles.referenceLine} testID="textbook-citation">
+            {textbookCitation}
+          </Text>
+        </>
+      ) : null}
       {lines.length > 0 ? (
         lines.map((line) => (
           <Text key={line} style={styles.referenceLine}>
@@ -272,18 +307,47 @@ const styles = StyleSheet.create({
   bullet: { fontSize: FONT_SIZE.md, lineHeight: 22, fontWeight: '800' },
   lineText: { flex: 1 },
   en: { color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22 },
-  ar: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 21, textAlign: 'right', marginTop: 2 },
+  ar: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
+  },
   group: { gap: SPACING.xs, marginTop: SPACING.xs },
   groupTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '800' },
-  groupTitleAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, textAlign: 'right' },
+  groupTitleAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
   footnote: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 17, marginTop: SPACING.xs },
-  footnoteAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 17, textAlign: 'right' },
+  footnoteAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    lineHeight: 17,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
   tableRow: { flexDirection: 'row', gap: SPACING.md, paddingVertical: SPACING.sm },
   tableRowBorder: { borderTopWidth: 1, borderTopColor: COLORS.borderSoft },
   tableSection: { flex: 2 },
   tablePoint: { flex: 3 },
-  tableSectionText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 19 },
-  tableSectionAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, textAlign: 'right', marginTop: 2 },
+  tableSectionText: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    lineHeight: 19,
+  },
+  tableSectionAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
+  },
   mnemonicRow: { flexDirection: 'row', gap: SPACING.md, alignItems: 'flex-start' },
   mnemonicAbbr: {
     color: COLORS.onCyan,
@@ -292,12 +356,24 @@ const styles = StyleSheet.create({
     fontWeight: '800',
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 3,
+    paddingVertical: SPACING.xs,
     overflow: 'hidden',
     minWidth: 64,
     textAlign: 'center',
   },
   referenceLine: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 },
+  verifiedLabel: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },
+  verifiedLabelAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  verifiedCitation: { color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 20 },
+  // Textbook layer is muted, not cyan: cyan is reserved for the verified
+  // document citation so the two can never be read as the same claim.
+  textbookLabel: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },
   honestBox: {
     borderTopWidth: 1,
     borderTopColor: COLORS.borderSoft,
@@ -305,6 +381,12 @@ const styles = StyleSheet.create({
     gap: SPACING.xs,
   },
   honestEn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '600' },
-  honestAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, textAlign: 'right' },
+  honestAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
   evidenceLabel: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
 });

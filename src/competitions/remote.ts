@@ -41,8 +41,7 @@ export type CompetitionFailureReason =
   | 'invalid';
 
 export type CompetitionResult<T> =
-  | { ok: true; data: T }
-  | { ok: false; reason: CompetitionFailureReason; message: string };
+  { ok: true; data: T } | { ok: false; reason: CompetitionFailureReason; message: string };
 
 export interface CompetitionRemoteDeps {
   /** undefined = real client from getSupabase(); null = not configured. */
@@ -101,7 +100,7 @@ type Resolved =
   | { ok: false; reason: CompetitionFailureReason; message: string };
 
 async function resolve(deps: CompetitionRemoteDeps): Promise<Resolved> {
-  const client = deps.client === undefined ? getSupabase() : deps.client;
+  const client = deps.client === undefined ? await getSupabase() : deps.client;
   if (!client) {
     return {
       ok: false,
@@ -195,6 +194,23 @@ export async function fetchRemoteTeam(
   const code = validCode(rawCode);
   if (!code) return fail('invalid', 'Enter a valid team code, for example NV-7K2QX9.');
   return guarded(deps, async (client, userId) => {
+    // Security hardening (2026-12-11): prefer lookup_team_by_code, an
+    // exact-code RPC, so authenticated users never need table-wide
+    // SELECT on competition_teams (which exposed every team's code).
+    // The RPC ships in the hardened SQL Ahmed runs himself; until then
+    // it errors (PGRST202/42883), so any RPC failure falls back to the
+    // previous direct read and live behaviour is unchanged pre-SQL.
+    if (typeof client.rpc === 'function') {
+      try {
+        const { data, error } = await client.rpc('lookup_team_by_code', { p_code: code });
+        if (!error) {
+          const row = Array.isArray(data) ? (data[0] as TeamRow | undefined) : undefined;
+          return { ok: true, data: row ? mapTeam(row, userId) : null };
+        }
+      } catch {
+        // Fall through to the direct read below.
+      }
+    }
     const { data, error } = await client
       .from('competition_teams')
       .select(TEAM_SELECT)

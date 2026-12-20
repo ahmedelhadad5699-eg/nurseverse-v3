@@ -12,10 +12,12 @@ import type { DiagnosticAnswers } from './logic';
 import {
   LESSONS_PER_WEEK,
   PATHWAY_PLAN_KEY,
+  adaptPathwayPlan,
   buildPathwayPlan,
   daysBetween,
   lessonPoolForCategory,
   loadPathwayPlan,
+  pathwayCatchUp,
   pathwayProgress,
   pathwayTaskIds,
   pathwayWeeksFor,
@@ -89,10 +91,7 @@ describe('pathway plan generation', () => {
     // Both categories are 0%, so rotation follows the diagnostic's own
     // weakest-first order and alternates between the two weak categories.
     const [first, second] = result.weakestFirst;
-    expect([first.category, second.category].sort()).toEqual([
-      'pharmacology',
-      'psychosocial',
-    ]);
+    expect([first.category, second.category].sort()).toEqual(['pharmacology', 'psychosocial']);
     expect(plan.weeks.map((week) => week.category)).toEqual([
       first.category,
       second.category,
@@ -126,10 +125,7 @@ describe('pathway plan generation', () => {
     const scheduled = plan.weeks
       .filter((week) => week.category === 'pharmacology')
       .flatMap((week) => week.tasks);
-    const pool = lessonPoolForCategory(
-      'pharmacology',
-      scoreDiagnostic(answers).missedQuestionIds,
-    );
+    const pool = lessonPoolForCategory('pharmacology', scoreDiagnostic(answers).missedQuestionIds);
     const firstPass = scheduled.slice(0, pool.length);
     expect(new Set(firstPass.map((task) => task.lessonId)).size).toBe(firstPass.length);
     for (const task of firstPass) expect(task.kind).toBe('lesson');
@@ -216,7 +212,10 @@ describe('pathway progress and persistence', () => {
       ...plan,
       weeks: plan.weeks.map((week, i) =>
         i === 0
-          ? { ...week, tasks: [{ id: 'x', kind: 'lesson', category: week.category, lessonId: 'FAKE-1' }] }
+          ? {
+              ...week,
+              tasks: [{ id: 'x', kind: 'lesson', category: week.category, lessonId: 'FAKE-1' }],
+            }
           : week,
       ),
     };
@@ -247,6 +246,149 @@ describe('pathway progress and persistence', () => {
     expect(retestStatus(plan, new Date(2026, 11, 25)).state).toBe('due');
     const done = togglePathwayTask(plan, 'retest', true);
     expect(retestStatus(done, new Date(2026, 11, 25)).state).toBe('done');
+  });
+});
+
+describe('gap-weighted week allocation', () => {
+  it('gives more weeks to the bigger gap, not an equal round-robin share', () => {
+    // 15-question sample: pharmacology 0/5, psychosocial 4/5,
+    // safe care 5/5 -> 9/15 = 60% -> 4 weeks over two weak categories.
+    const bank = DIAGNOSTIC_QUESTIONS.filter((q) =>
+      ['pharmacology', 'psychosocial', 'safe-effective-care'].includes(q.category),
+    );
+    const answers: DiagnosticAnswers = {};
+    for (const q of bank) answers[q.id] = q.correctIndex;
+    for (const q of bank.filter((item) => item.category === 'pharmacology')) {
+      answers[q.id] = (q.correctIndex + 1) % 4;
+    }
+    const firstPsychosocial = bank.find((q) => q.category === 'psychosocial')!;
+    answers[firstPsychosocial.id] = (firstPsychosocial.correctIndex + 1) % 4;
+
+    const result = scoreDiagnostic(answers, bank);
+    expect(result.pct).toBe(60);
+    const plan = buildPathwayPlan(result, { startDate: START, questions: bank });
+    expect(plan.weeks).toHaveLength(4);
+    // Round-robin would split 2/2; the 0% category earns 3 of 4 weeks,
+    // with the 80% category's week spaced in between, not dropped.
+    expect(plan.weeks.map((week) => week.category)).toEqual([
+      'pharmacology',
+      'pharmacology',
+      'psychosocial',
+      'pharmacology',
+    ]);
+  });
+
+  it('equal gaps still alternate, including perfect maintenance weeks', () => {
+    const plan = buildPathwayPlan(scoreDiagnostic(allCorrect()), { startDate: START });
+    expect(plan.weeks).toHaveLength(2);
+    expect(plan.weeks[0].category).not.toBe(plan.weeks[1].category);
+  });
+});
+
+describe('adapting the plan after a re-test', () => {
+  it('with no previous plan it is a plain build with no invented baseline', () => {
+    const result = scoreDiagnostic(missCategory(allCorrect(), 'pharmacology'));
+    const adapted = adaptPathwayPlan(null, result, { startDate: START });
+    expect(adapted.plan).toEqual(buildPathwayPlan(result, { startDate: START }));
+    expect(adapted.carriedTaskIds).toEqual([]);
+    expect(adapted.categoryMovement).toEqual([]);
+    expect(adapted.explanation).toContain('25/30');
+    expect(adapted.explanationAr).toMatch(ARABIC);
+  });
+
+  it('carries a completed lesson only when its category is now perfect, never the re-test', () => {
+    let previous = buildPathwayPlan(scoreDiagnostic(allCorrect()), { startDate: START });
+    const firstTask = previous.weeks[0].tasks[0];
+    previous = togglePathwayTask(previous, firstTask.id, true);
+    previous = togglePathwayTask(previous, 'retest', true);
+
+    const adapted = adaptPathwayPlan(previous, scoreDiagnostic(allCorrect()), {
+      startDate: START,
+    });
+    expect(adapted.carriedTaskIds).toEqual([firstTask.id]);
+    expect(adapted.plan.completedTaskIds).toEqual([firstTask.id]);
+    expect(adapted.reviewLessonIds).toEqual([]);
+    expect(adapted.explanation).toContain('unchanged at 100%');
+    expect(adapted.explanationAr).toMatch(ARABIC);
+  });
+
+  it('a completed lesson in a still-weak category returns as unticked review', () => {
+    let previous = buildPathwayPlan(scoreDiagnostic(missCategory(allCorrect(), 'pharmacology')), {
+      startDate: START,
+    });
+    const completedLessons = previous.weeks.flatMap((week) => week.tasks);
+    for (const task of completedLessons) previous = togglePathwayTask(previous, task.id, true);
+
+    // Re-test: pharmacology improves 0% -> 60% but is not closed yet.
+    const answers = allCorrect();
+    const pharmacology = DIAGNOSTIC_QUESTIONS.filter((q) => q.category === 'pharmacology');
+    for (const q of pharmacology.slice(0, 2)) answers[q.id] = (q.correctIndex + 1) % 4;
+    const adapted = adaptPathwayPlan(previous, scoreDiagnostic(answers), {
+      startDate: START,
+    });
+
+    expect(adapted.carriedTaskIds).toEqual([]);
+    expect(adapted.plan.completedTaskIds).toEqual([]);
+    expect(adapted.reviewLessonIds.length).toBeGreaterThan(0);
+    const completedIds = new Set(completedLessons.map((task) => task.lessonId));
+    for (const week of adapted.plan.weeks) {
+      for (const task of week.tasks) {
+        if (completedIds.has(task.lessonId)) expect(task.kind).toBe('review-lesson');
+      }
+    }
+    expect(adapted.categoryMovement).toEqual([
+      { category: 'pharmacology', previousPct: 0, currentPct: 60, deltaPct: 60 },
+    ]);
+    expect(adapted.explanation).toContain('83% to 93%');
+    expect(adapted.explanation).toContain('scheduled again as review');
+    expect(adapted.explanationAr).toMatch(ARABIC);
+  });
+});
+
+describe('catch-up surfacing against the plan dates', () => {
+  it('distinguishes not-started, on-track and behind with the oldest task first', () => {
+    const plan = buildPathwayPlan(scoreDiagnostic({}), { startDate: START });
+
+    const before = pathwayCatchUp(plan, new Date(2026, 11, 6));
+    expect(before.status).toBe('not-started');
+    expect(before.currentWeek).toBeNull();
+    expect(before.overdueTasks).toEqual([]);
+    expect(before.nextTask?.id).toBe(plan.weeks[0].tasks[0].id);
+    expect(before.headline).toContain('2026-12-07');
+    expect(before.headlineAr).toMatch(ARABIC);
+
+    const during = pathwayCatchUp(plan, new Date(2026, 11, 10));
+    expect(during.status).toBe('on-track');
+    expect(during.currentWeek).toBe(1);
+    expect(during.behindByDays).toBe(0);
+
+    // Week 1 ticked, week 2 left open, now in week 3.
+    let ticked = plan;
+    for (const task of plan.weeks[0].tasks) ticked = togglePathwayTask(ticked, task.id, true);
+    const behind = pathwayCatchUp(ticked, new Date(2026, 11, 21));
+    expect(behind.status).toBe('behind');
+    expect(behind.currentWeek).toBe(3);
+    expect(behind.overdueTasks.map((task) => task.id)).toEqual(
+      plan.weeks[1].tasks.map((task) => task.id),
+    );
+    expect(behind.nextTask?.id).toBe(plan.weeks[1].tasks[0].id);
+    expect(behind.behindByDays).toBe(1);
+    expect(behind.headline).toContain('3 lesson tasks');
+    expect(behind.headlineAr).toMatch(ARABIC);
+  });
+
+  it('all lessons done reads complete even after the plan dates pass', () => {
+    let plan = buildPathwayPlan(scoreDiagnostic(allCorrect()), { startDate: START });
+    for (const week of plan.weeks) {
+      for (const task of week.tasks) plan = togglePathwayTask(plan, task.id, true);
+    }
+    const done = pathwayCatchUp(plan, new Date(2027, 0, 15));
+    expect(done.status).toBe('lessons-complete');
+    expect(done.nextTask).toBeNull();
+    expect(done.overdueTasks).toEqual([]);
+    expect(done.remainingLessons).toBe(0);
+    expect(done.headline).toContain(plan.retestDate);
+    expect(done.headlineAr).toMatch(ARABIC);
   });
 });
 
@@ -304,14 +446,14 @@ describe('Gulf exam tracks — honest information only', () => {
       expect(all).not.toContain(banned);
     }
     // The only "guarantee" wording allowed is the explicit negation.
-    const withoutNegations = all
-      .replace(/does not guarantee/g, '')
-      .replace(/لا تضمن/g, '');
+    const withoutNegations = all.replace(/does not guarantee/g, '').replace(/لا تضمن/g, '');
     expect(withoutNegations).not.toContain('guarantee');
     // No money amounts in any currency, no calendar dates.
     expect(all).not.toMatch(/\b(sar|aed|usd|eur|gbp)\s?\d/);
     expect(all).not.toMatch(/\$\s?\d/);
     expect(all).not.toMatch(/\b\d{4}-\d{2}-\d{2}\b/);
-    expect(all).not.toMatch(/\b(january|february|march|april|may|june|july|august|september|october|november|december)\b/);
+    expect(all).not.toMatch(
+      /\b(january|february|march|april|may|june|july|august|september|october|november|december)\b/,
+    );
   });
 });

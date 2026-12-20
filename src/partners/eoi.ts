@@ -99,9 +99,7 @@ export function createExpressionOfInterest(
 ): ExpressionOfInterest {
   const check = validateExpressionOfInterest(input);
   if (!check.valid) {
-    throw new Error(
-      `Invalid expression of interest: ${Object.keys(check.errors).join(', ')}`,
-    );
+    throw new Error(`Invalid expression of interest: ${Object.keys(check.errors).join(', ')}`);
   }
   const years = (input.yearsExperience ?? '').trim();
   const optional = (value?: string) => {
@@ -131,7 +129,6 @@ export interface EoiStorageAdapter {
 }
 
 function getStorage(): EoiStorageAdapter {
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
   const mod = require('@react-native-async-storage/async-storage');
   return (mod.default ?? mod) as EoiStorageAdapter;
 }

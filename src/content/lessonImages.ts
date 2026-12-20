@@ -10,42 +10,43 @@ export interface LessonImage {
   credit: string;
 }
 
-const AI_CREDIT = 'Illustration: AI-generated for NurseVerse. Illustrative only, not a clinical reference.';
+const AI_CREDIT =
+  'Illustration: AI-generated for NurseVerse. Illustrative only, not a clinical reference.';
 
 export const LESSON_IMAGES: Record<string, LessonImage> = {
   'NV-L05-001': {
     src: require('../../assets/lesson-illustrations/NV-L05-001.jpg'),
-    alt: "A nurse in gloves helps an older woman with a bed bath in a hospital bed, privacy curtain drawn.",
+    alt: 'A nurse in gloves helps an older woman with a bed bath in a hospital bed, privacy curtain drawn.',
     credit: AI_CREDIT,
   },
   'NV-L05-002': {
     src: require('../../assets/lesson-illustrations/NV-L05-002.jpg'),
-    alt: "A nurse in gloves gives mouth care with a soft toothbrush to an older man sitting up in bed.",
+    alt: 'A nurse in gloves gives mouth care with a soft toothbrush to an older man sitting up in bed.',
     credit: AI_CREDIT,
   },
   'NV-L05-003': {
     src: require('../../assets/lesson-illustrations/NV-L05-003.jpg'),
-    alt: "Two nurses turn a patient onto their side in bed, with a pillow supporting the legs and a pressure-relieving mattress.",
+    alt: 'Two nurses turn a patient onto their side in bed, with a pillow supporting the legs and a pressure-relieving mattress.',
     credit: AI_CREDIT,
   },
   'NV-L05-004': {
     src: require('../../assets/lesson-illustrations/NV-L05-004.jpg'),
-    alt: "Two nurses turn a patient onto their side in bed, one supporting the shoulders and one the hips, a pillow ready between the knees.",
+    alt: 'Two nurses turn a patient onto their side in bed, one supporting the shoulders and one the hips, a pillow ready between the knees.',
     credit: AI_CREDIT,
   },
   'NV-L05-005': {
     src: require('../../assets/lesson-illustrations/NV-L05-005.jpg'),
-    alt: "Two staff use a ceiling hoist and sling to lift a patient from the bed, one guiding the sling, the other holding the control.",
+    alt: 'Two staff use a ceiling hoist and sling to lift a patient from the bed, one guiding the sling, the other holding the control.',
     credit: AI_CREDIT,
   },
   'NV-L05-006': {
     src: require('../../assets/lesson-illustrations/NV-L05-006.jpg'),
-    alt: "A nurse walks beside an older patient using a walking frame down a bright hospital corridor.",
+    alt: 'A nurse walks beside an older patient using a walking frame down a bright hospital corridor.',
     credit: AI_CREDIT,
   },
   'NV-L05-007': {
     src: require('../../assets/lesson-illustrations/NV-L05-007.jpg'),
-    alt: "A nurse supports an older patient standing up from the edge of the bed for a transfer to the chair, a walking frame within reach.",
+    alt: 'A nurse supports an older patient standing up from the edge of the bed for a transfer to the chair, a walking frame within reach.',
     credit: AI_CREDIT,
   },
   'NV-L05-008': {
@@ -60,7 +61,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-010': {
     src: require('../../assets/lesson-illustrations/NV-L05-010.jpg'),
-    alt: "Two staff change the linen of an occupied bed, one supporting the patient on their side while the other smooths the sheet.",
+    alt: 'Two staff change the linen of an occupied bed, one supporting the patient on their side while the other smooths the sheet.',
     credit: AI_CREDIT,
   },
   'NV-L05-011': {
@@ -70,27 +71,27 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-012': {
     src: require('../../assets/lesson-illustrations/NV-L05-012.jpg'),
-    alt: "A nurse feeds a patient in bed from a tray, offering a spoonful while the patient sits propped up.",
+    alt: 'A nurse feeds a patient in bed from a tray, offering a spoonful while the patient sits propped up.',
     credit: AI_CREDIT,
   },
   'NV-L05-013': {
     src: require('../../assets/lesson-illustrations/NV-L05-013.jpg'),
-    alt: "A nurse helps an older patient with a commode behind a pulled privacy screen in a shared ward.",
+    alt: 'A nurse helps an older patient with a commode behind a pulled privacy screen in a shared ward.',
     credit: AI_CREDIT,
   },
   'NV-L05-014': {
     src: require('../../assets/lesson-illustrations/NV-L05-014.jpg'),
-    alt: "A nurse washes her hands at a ward sink with a wall dispenser, paper towels ready, a patient resting in the background.",
+    alt: 'A nurse washes her hands at a ward sink with a wall dispenser, paper towels ready, a patient resting in the background.',
     credit: AI_CREDIT,
   },
   'NV-L05-015': {
     src: require('../../assets/lesson-illustrations/NV-L05-015.jpg'),
-    alt: "Three nurses put on gowns, gloves and masks beside a trolley of protective equipment before entering a ward.",
+    alt: 'Three nurses put on gowns, gloves and masks beside a trolley of protective equipment before entering a ward.',
     credit: AI_CREDIT,
   },
   'NV-L05-016': {
     src: require('../../assets/lesson-illustrations/NV-L05-016.jpg'),
-    alt: "A nurse in mask and gloves stands at the doorway of an isolation room with a trolley of supplies, a patient inside.",
+    alt: 'A nurse in mask and gloves stands at the doorway of an isolation room with a trolley of supplies, a patient inside.',
     credit: AI_CREDIT,
   },
   'NV-L05-017': {
@@ -100,17 +101,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-018': {
     src: require('../../assets/lesson-illustrations/NV-L05-018.jpg'),
-    alt: "A nurse walks behind an older patient using a walking frame, guiding them toward the bathroom.",
+    alt: 'A nurse walks behind an older patient using a walking frame, guiding them toward the bathroom.',
     credit: AI_CREDIT,
   },
   'NV-L05-019': {
     src: require('../../assets/lesson-illustrations/NV-L05-019.jpg'),
-    alt: "A nurse positions a patient on their side with a pillow supporting the chest and back, helping them breathe and drain secretions.",
+    alt: 'A nurse positions a patient on their side with a pillow supporting the chest and back, helping them breathe and drain secretions.',
     credit: AI_CREDIT,
   },
   'NV-L05-020': {
     src: require('../../assets/lesson-illustrations/NV-L05-020.jpg'),
-    alt: "A nurse walks beside an older patient using a walking frame down a hospital corridor.",
+    alt: 'A nurse walks beside an older patient using a walking frame down a hospital corridor.',
     credit: AI_CREDIT,
   },
   'NV-L05-021': {
@@ -135,12 +136,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-025': {
     src: require('../../assets/lesson-illustrations/NV-L05-025.jpg'),
-    alt: "A nurse holds a specimen container while the patient in bed steadies the lid.",
+    alt: 'A nurse holds a specimen container while the patient in bed steadies the lid.',
     credit: AI_CREDIT,
   },
   'NV-L05-026': {
     src: require('../../assets/lesson-illustrations/NV-L05-026.jpg'),
-    alt: "A nurse holds a specimen pot beside a patient lying in bed.",
+    alt: 'A nurse holds a specimen pot beside a patient lying in bed.',
     credit: AI_CREDIT,
   },
   'NV-L05-027': {
@@ -150,7 +151,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-029': {
     src: require('../../assets/lesson-illustrations/NV-L05-029.jpg'),
-    alt: "A nurse stands beside a bed with a small scanner trolley while the patient lies back.",
+    alt: 'A nurse stands beside a bed with a small scanner trolley while the patient lies back.',
     credit: AI_CREDIT,
   },
   'NV-L05-030': {
@@ -165,7 +166,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-032': {
     src: require('../../assets/lesson-illustrations/NV-L05-032.jpg'),
-    alt: "A nurse fits a nasal cannula on a patient sitting up in bed.",
+    alt: 'A nurse fits a nasal cannula on a patient sitting up in bed.',
     credit: AI_CREDIT,
   },
   'NV-L05-033': {
@@ -175,7 +176,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-034': {
     src: require('../../assets/lesson-illustrations/NV-L05-034.jpg'),
-    alt: "A nurse holds a feeding container beside a patient who has a nasogastric tube.",
+    alt: 'A nurse holds a feeding container beside a patient who has a nasogastric tube.',
     credit: AI_CREDIT,
   },
   'NV-L05-035': {
@@ -200,17 +201,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-039': {
     src: require('../../assets/lesson-illustrations/NV-L05-039.jpg'),
-    alt: "A nurse reviews a chart with a patient sitting up in bed after surgery.",
+    alt: 'A nurse reviews a chart with a patient sitting up in bed after surgery.',
     credit: AI_CREDIT,
   },
   'NV-L05-040': {
     src: require('../../assets/lesson-illustrations/NV-L05-040.jpg'),
-    alt: "A nurse holds the hand of a dying patient while a family member sits close beside the bed.",
+    alt: 'A nurse holds the hand of a dying patient while a family member sits close beside the bed.',
     credit: AI_CREDIT,
   },
   'NV-L05-041': {
     src: require('../../assets/lesson-illustrations/NV-L05-041.jpg'),
-    alt: "A nurse in a sterile gown and gloves works at a procedure trolley in theatre.",
+    alt: 'A nurse in a sterile gown and gloves works at a procedure trolley in theatre.',
     credit: AI_CREDIT,
   },
   'NV-L05-042': {
@@ -225,12 +226,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L05-044': {
     src: require('../../assets/lesson-illustrations/NV-L05-044.jpg'),
-    alt: "Nursing students study together around a laptop and open books.",
+    alt: 'Nursing students study together around a laptop and open books.',
     credit: AI_CREDIT,
   },
   'found-01': {
     src: require('../../assets/lesson-illustrations/found-01.jpg'),
-    alt: "A senior nurse in teal scrubs hands a stethoscope to a newly graduated nurse in the hospital entrance at shift change.",
+    alt: 'A senior nurse in teal scrubs hands a stethoscope to a newly graduated nurse in the hospital entrance at shift change.',
     credit: AI_CREDIT,
   },
   'found-02': {
@@ -240,37 +241,37 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-001': {
     src: require('../../assets/lesson-illustrations/NV-L01-001.jpg'),
-    alt: "An ancient Egyptian caregiver supports a frail older person on a woven mat, while a modern nurse watches from the foreground.",
+    alt: 'An ancient Egyptian caregiver supports a frail older person on a woven mat, while a modern nurse watches from the foreground.',
     credit: AI_CREDIT,
   },
   'NV-L01-002': {
     src: require('../../assets/lesson-illustrations/NV-L01-002.jpg'),
-    alt: "A nurse in nineteenth-century dress carries a lamp between rows of hospital beds at night.",
+    alt: 'A nurse in nineteenth-century dress carries a lamp between rows of hospital beds at night.',
     credit: AI_CREDIT,
   },
   'NV-L01-003': {
     src: require('../../assets/lesson-illustrations/NV-L01-003.jpg'),
-    alt: "A nurse stands at the centre of a ward surrounded by soft echoes of herself as clinician, educator, advocate and leader.",
+    alt: 'A nurse stands at the centre of a ward surrounded by soft echoes of herself as clinician, educator, advocate and leader.',
     credit: AI_CREDIT,
   },
   'NV-L01-004': {
     src: require('../../assets/lesson-illustrations/NV-L01-004.jpg'),
-    alt: "Four nurses in one ward: checking a pulse, explaining care to a patient, supporting a patient beside a doctor, and leading a huddle.",
+    alt: 'Four nurses in one ward: checking a pulse, explaining care to a patient, supporting a patient beside a doctor, and leading a huddle.',
     credit: AI_CREDIT,
   },
   'NV-L01-005': {
     src: require('../../assets/lesson-illustrations/NV-L01-005.jpg'),
-    alt: "Two nurses talk in a corridor doorway about what a nurse may and may not do, with a patient walking past.",
+    alt: 'Two nurses talk in a corridor doorway about what a nurse may and may not do, with a patient walking past.',
     credit: AI_CREDIT,
   },
   'NV-L01-006': {
     src: require('../../assets/lesson-illustrations/NV-L01-006.jpg'),
-    alt: "A nurse in formal uniform receives a folder from an official across a desk in a bright office.",
+    alt: 'A nurse in formal uniform receives a folder from an official across a desk in a bright office.',
     credit: AI_CREDIT,
   },
   'NV-L01-007': {
     src: require('../../assets/lesson-illustrations/NV-L01-007.jpg'),
-    alt: "A nurse reviews a patient chart alone at a desk at night, thinking.",
+    alt: 'A nurse reviews a patient chart alone at a desk at night, thinking.',
     credit: AI_CREDIT,
   },
   'NV-L01-008': {
@@ -280,7 +281,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-009': {
     src: require('../../assets/lesson-illustrations/NV-L01-009.jpg'),
-    alt: "A nursing student in new scrubs adjusts a stethoscope in front of a locker-room mirror.",
+    alt: 'A nursing student in new scrubs adjusts a stethoscope in front of a locker-room mirror.',
     credit: AI_CREDIT,
   },
   'NV-L01-010': {
@@ -290,7 +291,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-011': {
     src: require('../../assets/lesson-illustrations/NV-L01-011.jpg'),
-    alt: "A nurse sits in a study nook sketching connected circles in a notebook.",
+    alt: 'A nurse sits in a study nook sketching connected circles in a notebook.',
     credit: AI_CREDIT,
   },
   'NV-L01-012': {
@@ -305,7 +306,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-014': {
     src: require('../../assets/lesson-illustrations/NV-L01-014.jpg'),
-    alt: "A patient walks down a bright corridor with a walking frame while a nurse steadies them.",
+    alt: 'A patient walks down a bright corridor with a walking frame while a nurse steadies them.',
     credit: AI_CREDIT,
   },
   'NV-L01-015': {
@@ -315,7 +316,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-016': {
     src: require('../../assets/lesson-illustrations/NV-L01-016.jpg'),
-    alt: "Five nurses at different stages of confidence climb a wide sunlit staircase in a hospital atrium.",
+    alt: 'Five nurses at different stages of confidence climb a wide sunlit staircase in a hospital atrium.',
     credit: AI_CREDIT,
   },
   'NV-L01-017': {
@@ -325,22 +326,22 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-018': {
     src: require('../../assets/lesson-illustrations/NV-L01-018.jpg'),
-    alt: "A nursing student sits an exam at a desk in a bright hall, chin on hand, a laptop with a blank screen in front of her.",
+    alt: 'A nursing student sits an exam at a desk in a bright hall, chin on hand, a laptop with a blank screen in front of her.',
     credit: AI_CREDIT,
   },
   'NV-L01-019': {
     src: require('../../assets/lesson-illustrations/NV-L01-019.jpg'),
-    alt: "A nurse at a bedside makes a decision, one hand on an infusion line, eyes on a monitor, the patient watching her.",
+    alt: 'A nurse at a bedside makes a decision, one hand on an infusion line, eyes on a monitor, the patient watching her.',
     credit: AI_CREDIT,
   },
   'NV-L01-020': {
     src: require('../../assets/lesson-illustrations/NV-L01-020.jpg'),
-    alt: "A large Egyptian hospital at dusk: lit windows, an ambulance bay, people walking in, a small pharmacy beside the entrance.",
+    alt: 'A large Egyptian hospital at dusk: lit windows, an ambulance bay, people walking in, a small pharmacy beside the entrance.',
     credit: AI_CREDIT,
   },
   'NV-L01-021': {
     src: require('../../assets/lesson-illustrations/NV-L01-021.jpg'),
-    alt: "A community nurse with a shoulder bag knocks on an apartment door, a clinic and hospital visible down the street.",
+    alt: 'A community nurse with a shoulder bag knocks on an apartment door, a clinic and hospital visible down the street.',
     credit: AI_CREDIT,
   },
   'NV-L01-022': {
@@ -350,12 +351,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-023': {
     src: require('../../assets/lesson-illustrations/NV-L01-023.jpg'),
-    alt: "A calm clinic waiting area with patients of different ages and backgrounds; a nurse at the doorway calls the next person forward.",
+    alt: 'A calm clinic waiting area with patients of different ages and backgrounds; a nurse at the doorway calls the next person forward.',
     credit: AI_CREDIT,
   },
   'NV-L01-024': {
     src: require('../../assets/lesson-illustrations/NV-L01-024.jpg'),
-    alt: "Four clinicians sit around a table in discussion, blank papers and a blank board behind them.",
+    alt: 'Four clinicians sit around a table in discussion, blank papers and a blank board behind them.',
     credit: AI_CREDIT,
   },
   'NV-L01-025': {
@@ -365,7 +366,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-026': {
     src: require('../../assets/lesson-illustrations/NV-L01-026.jpg'),
-    alt: "A patient holds a pen over a blank form while a nurse explains beside the bed and a doctor stands at the foot of it.",
+    alt: 'A patient holds a pen over a blank form while a nurse explains beside the bed and a doctor stands at the foot of it.',
     credit: AI_CREDIT,
   },
   'NV-L01-027': {
@@ -380,17 +381,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L01-029': {
     src: require('../../assets/lesson-illustrations/NV-L01-029.jpg'),
-    alt: "A nurse presents a patient case to a small team beside a blank board, the team leaning in.",
+    alt: 'A nurse presents a patient case to a small team beside a blank board, the team leaning in.',
     credit: AI_CREDIT,
   },
   'NV-L01-030': {
     src: require('../../assets/lesson-illustrations/NV-L01-030.jpg'),
-    alt: "Three nursing students study together at a library table in the evening, books open and a pot of tea between them.",
+    alt: 'Three nursing students study together at a library table in the evening, books open and a pot of tea between them.',
     credit: AI_CREDIT,
   },
   'anat-01': {
     src: require('../../assets/lesson-illustrations/anat-01.jpg'),
-    alt: "Four nursing students in an anatomy lab around a standing skeleton and a torso model, one pointing at the collarbone, another taking notes.",
+    alt: 'Four nursing students in an anatomy lab around a standing skeleton and a torso model, one pointing at the collarbone, another taking notes.',
     credit: AI_CREDIT,
   },
   'anat-02': {
@@ -400,7 +401,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-001': {
     src: require('../../assets/lesson-illustrations/NV-L02-001.jpg'),
-    alt: "Two students peer into microscopes in a university lab, notebooks and slides on the bench.",
+    alt: 'Two students peer into microscopes in a university lab, notebooks and slides on the bench.',
     credit: AI_CREDIT,
   },
   'NV-L02-002': {
@@ -410,7 +411,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-003': {
     src: require('../../assets/lesson-illustrations/NV-L02-003.jpg'),
-    alt: "A student holds a slide up to the window light while a lecturer in a lab coat explains, others at microscopes.",
+    alt: 'A student holds a slide up to the window light while a lecturer in a lab coat explains, others at microscopes.',
     credit: AI_CREDIT,
   },
   'NV-L02-004': {
@@ -430,12 +431,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-007': {
     src: require('../../assets/lesson-illustrations/NV-L02-007.jpg'),
-    alt: "A physiotherapist and a nurse help an older woman take a step between parallel bars in a rehabilitation gym.",
+    alt: 'A physiotherapist and a nurse help an older woman take a step between parallel bars in a rehabilitation gym.',
     credit: AI_CREDIT,
   },
   'NV-L02-008': {
     src: require('../../assets/lesson-illustrations/NV-L02-008.jpg'),
-    alt: "A patient on the edge of a bed does a straight-leg exercise while a physiotherapist supports the ankle.",
+    alt: 'A patient on the edge of a bed does a straight-leg exercise while a physiotherapist supports the ankle.',
     credit: AI_CREDIT,
   },
   'NV-L02-009': {
@@ -445,7 +446,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-010': {
     src: require('../../assets/lesson-illustrations/NV-L02-010.jpg'),
-    alt: "A nursing student studies at night with abstract branching light patterns floating above the open book.",
+    alt: 'A nursing student studies at night with abstract branching light patterns floating above the open book.',
     credit: AI_CREDIT,
   },
   'NV-L02-011': {
@@ -460,17 +461,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-013': {
     src: require('../../assets/lesson-illustrations/NV-L02-013.jpg'),
-    alt: "A nurse asks a patient to squeeze her two fingers to test grip strength.",
+    alt: 'A nurse asks a patient to squeeze her two fingers to test grip strength.',
     credit: AI_CREDIT,
   },
   'NV-L02-014': {
     src: require('../../assets/lesson-illustrations/NV-L02-014.jpg'),
-    alt: "A nurse sits beside an anxious patient and speaks calmly, a monitor behind them showing soft abstract lines.",
+    alt: 'A nurse sits beside an anxious patient and speaks calmly, a monitor behind them showing soft abstract lines.',
     credit: AI_CREDIT,
   },
   'NV-L02-015': {
     src: require('../../assets/lesson-illustrations/NV-L02-015.jpg'),
-    alt: "A nurse stands behind a seated patient who covers one ear while the nurse whispers a test phrase.",
+    alt: 'A nurse stands behind a seated patient who covers one ear while the nurse whispers a test phrase.',
     credit: AI_CREDIT,
   },
   'NV-L02-016': {
@@ -490,22 +491,22 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-019': {
     src: require('../../assets/lesson-illustrations/NV-L02-019.jpg'),
-    alt: "A nurse coaches a patient breathing through an incentive spirometer.",
+    alt: 'A nurse coaches a patient breathing through an incentive spirometer.',
     credit: AI_CREDIT,
   },
   'NV-L02-020': {
     src: require('../../assets/lesson-illustrations/NV-L02-020.jpg'),
-    alt: "A patient practices slow pursed-lip breathing while a nurse sits beside the bed, the window open.",
+    alt: 'A patient practices slow pursed-lip breathing while a nurse sits beside the bed, the window open.',
     credit: AI_CREDIT,
   },
   'NV-L02-021': {
     src: require('../../assets/lesson-illustrations/NV-L02-021.jpg'),
-    alt: "A nurse holds a blood gas syringe and studies a monitor with abstract glowing waves, a doctor beside her at night.",
+    alt: 'A nurse holds a blood gas syringe and studies a monitor with abstract glowing waves, a doctor beside her at night.',
     credit: AI_CREDIT,
   },
   'NV-L02-022': {
     src: require('../../assets/lesson-illustrations/NV-L02-022.jpg'),
-    alt: "A dialysis unit: a patient reclines in a chair with lines to a machine, a nurse checking the connection.",
+    alt: 'A dialysis unit: a patient reclines in a chair with lines to a machine, a nurse checking the connection.',
     credit: AI_CREDIT,
   },
   'NV-L02-023': {
@@ -515,12 +516,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-024': {
     src: require('../../assets/lesson-illustrations/NV-L02-024.jpg'),
-    alt: "A nurse helps a patient in bed eat from a tray, guiding the spoon.",
+    alt: 'A nurse helps a patient in bed eat from a tray, guiding the spoon.',
     credit: AI_CREDIT,
   },
   'NV-L02-025': {
     src: require('../../assets/lesson-illustrations/NV-L02-025.jpg'),
-    alt: "A nurse and a patient sit at a table with plates of vegetables, bread and fruit, talking about the food.",
+    alt: 'A nurse and a patient sit at a table with plates of vegetables, bread and fruit, talking about the food.',
     credit: AI_CREDIT,
   },
   'NV-L02-026': {
@@ -530,12 +531,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-027': {
     src: require('../../assets/lesson-illustrations/NV-L02-027.jpg'),
-    alt: "A patient pricks their fingertip and holds a small glucose meter while a nurse guides their hand.",
+    alt: 'A patient pricks their fingertip and holds a small glucose meter while a nurse guides their hand.',
     credit: AI_CREDIT,
   },
   'NV-L02-028': {
     src: require('../../assets/lesson-illustrations/NV-L02-028.jpg'),
-    alt: "A midwife and an expectant mother look together at an ultrasound screen showing only soft abstract shapes.",
+    alt: 'A midwife and an expectant mother look together at an ultrasound screen showing only soft abstract shapes.',
     credit: AI_CREDIT,
   },
   'NV-L02-029': {
@@ -545,7 +546,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-030': {
     src: require('../../assets/lesson-illustrations/NV-L02-030.jpg'),
-    alt: "A nurse adjusts an IV line while watching a monitor, a patient asleep in the bed at night.",
+    alt: 'A nurse adjusts an IV line while watching a monitor, a patient asleep in the bed at night.',
     credit: AI_CREDIT,
   },
   'NV-L02-031': {
@@ -555,42 +556,42 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L02-032': {
     src: require('../../assets/lesson-illustrations/NV-L02-032.jpg'),
-    alt: "Four nursing students revise together at a table of books and notes, one explaining with a pencil in the air.",
+    alt: 'Four nursing students revise together at a table of books and notes, one explaining with a pencil in the air.',
     credit: AI_CREDIT,
   },
   'micro-01': {
     src: require('../../assets/lesson-illustrations/micro-01.jpg'),
-    alt: "A nurse in a corridor explains to two colleagues how an infection passes from one place to another, a soft trail of glowing dots behind her.",
+    alt: 'A nurse in a corridor explains to two colleagues how an infection passes from one place to another, a soft trail of glowing dots behind her.',
     credit: AI_CREDIT,
   },
   'micro-02': {
     src: require('../../assets/lesson-illustrations/micro-02.jpg'),
-    alt: "A nurse washes her hands at a ward sink with a foot-pedal tap, paper towels beside her, another nurse waiting.",
+    alt: 'A nurse washes her hands at a ward sink with a foot-pedal tap, paper towels beside her, another nurse waiting.',
     credit: AI_CREDIT,
   },
   'NV-L03-001': {
     src: require('../../assets/lesson-illustrations/NV-L03-001.jpg'),
-    alt: "Three nursing students look at closed petri dishes in a microbiology lab, one holding a dish to the light.",
+    alt: 'Three nursing students look at closed petri dishes in a microbiology lab, one holding a dish to the light.',
     credit: AI_CREDIT,
   },
   'NV-L03-002': {
     src: require('../../assets/lesson-illustrations/NV-L03-002.jpg'),
-    alt: "A lecturer in a lab coat points at a petri dish while two students lean in, another student at a microscope.",
+    alt: 'A lecturer in a lab coat points at a petri dish while two students lean in, another student at a microscope.',
     credit: AI_CREDIT,
   },
   'NV-L03-003': {
     src: require('../../assets/lesson-illustrations/NV-L03-003.jpg'),
-    alt: "A laboratory technician in gloves holds a petri dish with bacterial colonies up to the light, racks of tubes behind her.",
+    alt: 'A laboratory technician in gloves holds a petri dish with bacterial colonies up to the light, racks of tubes behind her.',
     credit: AI_CREDIT,
   },
   'NV-L03-004': {
     src: require('../../assets/lesson-illustrations/NV-L03-004.jpg'),
-    alt: "A nurse in full protective equipment leans over a very ill patient and adjusts an oxygen mask.",
+    alt: 'A nurse in full protective equipment leans over a very ill patient and adjusts an oxygen mask.',
     credit: AI_CREDIT,
   },
   'NV-L03-005': {
     src: require('../../assets/lesson-illustrations/NV-L03-005.jpg'),
-    alt: "A researcher in a lab coat and gloves works at a biosafety cabinet with racks of sealed tubes.",
+    alt: 'A researcher in a lab coat and gloves works at a biosafety cabinet with racks of sealed tubes.',
     credit: AI_CREDIT,
   },
   'NV-L03-006': {
@@ -600,12 +601,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-007': {
     src: require('../../assets/lesson-illustrations/NV-L03-007.jpg'),
-    alt: "A community nurse talks with a mother holding her small child in a village doorway, a covered water container beside them.",
+    alt: 'A community nurse talks with a mother holding her small child in a village doorway, a covered water container beside them.',
     credit: AI_CREDIT,
   },
   'NV-L03-008': {
     src: require('../../assets/lesson-illustrations/NV-L03-008.jpg'),
-    alt: "A mother breastfeeds her baby in a warm room while a nurse quietly arranges a blanket.",
+    alt: 'A mother breastfeeds her baby in a warm room while a nurse quietly arranges a blanket.',
     credit: AI_CREDIT,
   },
   'NV-L03-009': {
@@ -620,12 +621,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-011': {
     src: require('../../assets/lesson-illustrations/NV-L03-011.jpg'),
-    alt: "A nurse prepares an antibiotic infusion, holding a vial and syringe over a tray with a bag of fluid.",
+    alt: 'A nurse prepares an antibiotic infusion, holding a vial and syringe over a tray with a bag of fluid.',
     credit: AI_CREDIT,
   },
   'NV-L03-012': {
     src: require('../../assets/lesson-illustrations/NV-L03-012.jpg'),
-    alt: "A nurse in gloves seals a specimen container with a blank label and places it in a rack.",
+    alt: 'A nurse in gloves seals a specimen container with a blank label and places it in a rack.',
     credit: AI_CREDIT,
   },
   'NV-L03-013': {
@@ -635,7 +636,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-014': {
     src: require('../../assets/lesson-illustrations/NV-L03-014.jpg'),
-    alt: "A nurse wearing a mask stands in a shared ward where a patient coughs into a tissue, a window open.",
+    alt: 'A nurse wearing a mask stands in a shared ward where a patient coughs into a tissue, a window open.',
     credit: AI_CREDIT,
   },
   'NV-L03-015': {
@@ -645,7 +646,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-016': {
     src: require('../../assets/lesson-illustrations/NV-L03-016.jpg'),
-    alt: "A nurse in full protective equipment steps through the doorway of a single room with a blank notice on the door.",
+    alt: 'A nurse in full protective equipment steps through the doorway of a single room with a blank notice on the door.',
     credit: AI_CREDIT,
   },
   'NV-L03-017': {
@@ -655,27 +656,27 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-018': {
     src: require('../../assets/lesson-illustrations/NV-L03-018.jpg'),
-    alt: "A nurse peels off a protective gown and drops it into a bin while a colleague guides her.",
+    alt: 'A nurse peels off a protective gown and drops it into a bin while a colleague guides her.',
     credit: AI_CREDIT,
   },
   'NV-L03-019': {
     src: require('../../assets/lesson-illustrations/NV-L03-019.jpg'),
-    alt: "A nurse in sterile gloves arranges instruments on a sterile drape over a trolley, an assistant standing back.",
+    alt: 'A nurse in sterile gloves arranges instruments on a sterile drape over a trolley, an assistant standing back.',
     credit: AI_CREDIT,
   },
   'NV-L03-020': {
     src: require('../../assets/lesson-illustrations/NV-L03-020.jpg'),
-    alt: "A nurse in sterile gloves performs a dressing change while an assistant holds open a sterile pack.",
+    alt: 'A nurse in sterile gloves performs a dressing change while an assistant holds open a sterile pack.',
     credit: AI_CREDIT,
   },
   'NV-L03-021': {
     src: require('../../assets/lesson-illustrations/NV-L03-021.jpg'),
-    alt: "A technician in gloves loads trays of instruments into a large autoclave in a sterile services room.",
+    alt: 'A technician in gloves loads trays of instruments into a large autoclave in a sterile services room.',
     credit: AI_CREDIT,
   },
   'NV-L03-022': {
     src: require('../../assets/lesson-illustrations/NV-L03-022.jpg'),
-    alt: "A cleaner mops a ward floor while a nurse wipes a bed rail and a patient sits up smiling.",
+    alt: 'A cleaner mops a ward floor while a nurse wipes a bed rail and a patient sits up smiling.',
     credit: AI_CREDIT,
   },
   'NV-L03-023': {
@@ -685,7 +686,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-024': {
     src: require('../../assets/lesson-illustrations/NV-L03-024.jpg'),
-    alt: "A nurse in protective equipment talks through the glass door of an isolation room to a patient inside, one hand raised in greeting.",
+    alt: 'A nurse in protective equipment talks through the glass door of an isolation room to a patient inside, one hand raised in greeting.',
     credit: AI_CREDIT,
   },
   'NV-L03-025': {
@@ -700,7 +701,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-027': {
     src: require('../../assets/lesson-illustrations/NV-L03-027.jpg'),
-    alt: "A young researcher at a microscope with soft glowing abstract cell-like shapes floating around her.",
+    alt: 'A young researcher at a microscope with soft glowing abstract cell-like shapes floating around her.',
     credit: AI_CREDIT,
   },
   'NV-L03-028': {
@@ -710,12 +711,12 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-029': {
     src: require('../../assets/lesson-illustrations/NV-L03-029.jpg'),
-    alt: "A laboratory technician holds a sealed test tube up to the light with a rack of tubes in front of her.",
+    alt: 'A laboratory technician holds a sealed test tube up to the light with a rack of tubes in front of her.',
     credit: AI_CREDIT,
   },
   'NV-L03-030': {
     src: require('../../assets/lesson-illustrations/NV-L03-030.jpg'),
-    alt: "A lecturer beside a blank board explains to four students, abstract glowing circles drifting around them.",
+    alt: 'A lecturer beside a blank board explains to four students, abstract glowing circles drifting around them.',
     credit: AI_CREDIT,
   },
   'NV-L03-031': {
@@ -725,17 +726,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-032': {
     src: require('../../assets/lesson-illustrations/NV-L03-032.jpg'),
-    alt: "A nurse opens a small vaccine fridge and checks a thermometer, trays of vials inside.",
+    alt: 'A nurse opens a small vaccine fridge and checks a thermometer, trays of vials inside.',
     credit: AI_CREDIT,
   },
   'NV-L03-033': {
     src: require('../../assets/lesson-illustrations/NV-L03-033.jpg'),
-    alt: "An emergency: a nurse and a doctor attend a patient who has collapsed in a chair with a rash on the arm, the nurse holding a syringe.",
+    alt: 'An emergency: a nurse and a doctor attend a patient who has collapsed in a chair with a rash on the arm, the nurse holding a syringe.',
     credit: AI_CREDIT,
   },
   'NV-L03-034': {
     src: require('../../assets/lesson-illustrations/NV-L03-034.jpg'),
-    alt: "A nurse in protective equipment cares for a frail patient alone in a single room, adjusting a blanket.",
+    alt: 'A nurse in protective equipment cares for a frail patient alone in a single room, adjusting a blanket.',
     credit: AI_CREDIT,
   },
   'NV-L03-035': {
@@ -745,17 +746,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L03-036': {
     src: require('../../assets/lesson-illustrations/NV-L03-036.jpg'),
-    alt: "Four nursing students revise around a table of books and tea, one holding up a petri dish, all laughing.",
+    alt: 'Four nursing students revise around a table of books and tea, one holding up a petri dish, all laughing.',
     credit: AI_CREDIT,
   },
   'NV-L04-001': {
     src: require('../../assets/lesson-illustrations/NV-L04-001.jpg'),
-    alt: "A nurse sits at a small table with a seated patient, leaning forward and listening, a blank notepad in her hand.",
+    alt: 'A nurse sits at a small table with a seated patient, leaning forward and listening, a blank notepad in her hand.',
     credit: AI_CREDIT,
   },
   'NV-L04-002': {
     src: require('../../assets/lesson-illustrations/NV-L04-002.jpg'),
-    alt: "A nurse with a clipboard asks a patient in bed about symptoms while the patient gestures toward their chest.",
+    alt: 'A nurse with a clipboard asks a patient in bed about symptoms while the patient gestures toward their chest.',
     credit: AI_CREDIT,
   },
   'NV-L04-003': {
@@ -770,17 +771,17 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L04-005': {
     src: require('../../assets/lesson-illustrations/NV-L04-005.jpg'),
-    alt: "A nurse charts beside a monitor showing abstract glowing trend lines rising, her brow drawn, the patient resting behind her at night.",
+    alt: 'A nurse charts beside a monitor showing abstract glowing trend lines rising, her brow drawn, the patient resting behind her at night.',
     credit: AI_CREDIT,
   },
   'NV-L04-006': {
     src: require('../../assets/lesson-illustrations/NV-L04-006.jpg'),
-    alt: "A nurse sits beside a patient who gestures toward their lower back while describing pain, the nurse listening with a pen over a blank page.",
+    alt: 'A nurse sits beside a patient who gestures toward their lower back while describing pain, the nurse listening with a pen over a blank page.',
     credit: AI_CREDIT,
   },
   'NV-L04-007': {
     src: require('../../assets/lesson-illustrations/NV-L04-007.jpg'),
-    alt: "A nurse shows a patient a set of blank pain scale cards and the patient points at one.",
+    alt: 'A nurse shows a patient a set of blank pain scale cards and the patient points at one.',
     credit: AI_CREDIT,
   },
   'NV-L04-008': {
@@ -805,7 +806,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'cardio-02': {
     src: require('../../assets/lesson-illustrations/cardio-02.jpg'),
-    alt: "A nurse studies an ECG trace on a monitor while a doctor leans in beside her, urgent focus, dim ward at night.",
+    alt: 'A nurse studies an ECG trace on a monitor while a doctor leans in beside her, urgent focus, dim ward at night.',
     credit: AI_CREDIT,
   },
   'NV-L04-011': {
@@ -825,7 +826,7 @@ export const LESSON_IMAGES: Record<string, LessonImage> = {
   },
   'NV-L04-014': {
     src: require('../../assets/lesson-illustrations/NV-L04-014.jpg'),
-    alt: "A nurse asks a patient to follow her finger with their eyes, a small penlight in her hand.",
+    alt: 'A nurse asks a patient to follow her finger with their eyes, a small penlight in her hand.',
     credit: AI_CREDIT,
   },
 };

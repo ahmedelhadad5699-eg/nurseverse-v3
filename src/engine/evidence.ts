@@ -99,7 +99,10 @@ export interface EvidenceInput {
 }
 
 /** Append evidence, keeping the newest records and normalising the score. */
-export function addEvidence(records: readonly EvidenceRecord[], input: EvidenceInput): EvidenceRecord[] {
+export function addEvidence(
+  records: readonly EvidenceRecord[],
+  input: EvidenceInput,
+): EvidenceRecord[] {
   const atISO = input.atISO ?? new Date().toISOString();
   const raw = Math.max(0, Math.min(100, input.score));
   const score = raw > 1 ? raw / 100 : raw;
@@ -130,7 +133,10 @@ function trendFor(scored: EvidenceRecord[], nowISO: string): 'up' | 'down' | 'fl
   const ordered = [...scored].sort((a, b) => Date.parse(a.atISO) - Date.parse(b.atISO));
   const half = Math.floor(ordered.length / 2);
   const mean = (items: EvidenceRecord[]) => {
-    const total = items.reduce((sum, item) => sum + item.score * recencyWeight(item.atISO, nowISO), 0);
+    const total = items.reduce(
+      (sum, item) => sum + item.score * recencyWeight(item.atISO, nowISO),
+      0,
+    );
     const weight = items.reduce((sum, item) => sum + recencyWeight(item.atISO, nowISO), 0);
     return weight ? total / weight : 0;
   };
@@ -165,7 +171,9 @@ export function stateFor(
 
   const reasons: string[] = [];
   if (scored.length === 0) {
-    reasons.push('No scored evidence yet — practice questions, a skill run or a simulation will start this.');
+    reasons.push(
+      'No scored evidence yet — practice questions, a skill run or a simulation will start this.',
+    );
   } else {
     reasons.push(
       `${scored.length} scored ${scored.length === 1 ? 'result' : 'results'}, weighted by source and recency (30-day half-life).`,
@@ -180,10 +188,15 @@ export function stateFor(
     const strong = scored.filter((record) => record.score >= 0.8).length;
     const weak = scored.filter((record) => record.score < 0.6).length;
     if (strong) reasons.push(`${strong} result${strong === 1 ? '' : 's'} at 80% or above.`);
-    if (weak) reasons.push(`${weak} result${weak === 1 ? '' : 's'} below 60% — this is what pulls the score down.`);
+    if (weak)
+      reasons.push(
+        `${weak} result${weak === 1 ? '' : 's'} below 60% — this is what pulls the score down.`,
+      );
   }
   if (lessonsRead) {
-    reasons.push(`${lessonsRead} lesson${lessonsRead === 1 ? '' : 's'} read: exposure only, it does not raise mastery.`);
+    reasons.push(
+      `${lessonsRead} lesson${lessonsRead === 1 ? '' : 's'} read: exposure only, it does not raise mastery.`,
+    );
   }
 
   return {
@@ -211,14 +224,19 @@ export function allStates(
 }
 
 /** Weak competencies: scored evidence exists and mastery is under the bar. */
-export function weakCompetencies(states: readonly CompetencyEvidenceState[], threshold = 60): CompetencyEvidenceState[] {
+export function weakCompetencies(
+  states: readonly CompetencyEvidenceState[],
+  threshold = 60,
+): CompetencyEvidenceState[] {
   return states
     .filter((state) => state.scoredCount > 0 && state.mastery < threshold)
     .sort((a, b) => a.mastery - b.mastery);
 }
 
 /** Competencies with no evidence at all, so the UI can prompt a first assessment. */
-export function unprovenCompetencies(states: readonly CompetencyEvidenceState[]): CompetencyEvidenceState[] {
+export function unprovenCompetencies(
+  states: readonly CompetencyEvidenceState[],
+): CompetencyEvidenceState[] {
   return states.filter((state) => state.scoredCount === 0);
 }
 
@@ -229,7 +247,10 @@ export function overallMastery(states: readonly CompetencyEvidenceState[]): numb
 }
 
 /** One line that says exactly what moved a competency, for the analytics screen. */
-export function explainChange(before: CompetencyEvidenceState, after: CompetencyEvidenceState): string {
+export function explainChange(
+  before: CompetencyEvidenceState,
+  after: CompetencyEvidenceState,
+): string {
   const delta = after.mastery - before.mastery;
   if (delta === 0) {
     return after.lastSource

@@ -1,4 +1,11 @@
-import { applyAction, createRun, debriefLines, endRun, finishRun, happenedBefore } from './simulation';
+import {
+  applyAction,
+  createRun,
+  debriefLines,
+  endRun,
+  finishRun,
+  happenedBefore,
+} from './simulation';
 import { DKA_VIRTUAL_PATIENT, scenarioById } from '../data/virtualPatients';
 
 const scenario = DKA_VIRTUAL_PATIENT;
@@ -64,7 +71,12 @@ describe('virtual patient — scoring', () => {
   });
 
   it('flags insulin before potassium as a safety error', () => {
-    const run = runSequence(['assess-abcde', 'check-glucose-ketones', 'start-fluids', 'start-insulin']);
+    const run = runSequence([
+      'assess-abcde',
+      'check-glucose-ketones',
+      'start-fluids',
+      'start-insulin',
+    ]);
     const result = finishRun(run, scenario);
     expect(result.errors.join(' ')).toMatch(/potassium/i);
     expect(result.score).toBeLessThan(100);

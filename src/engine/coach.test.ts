@@ -1,4 +1,10 @@
-import { analyseEvidence, coachingAllowed, coachMessage, debriefFor, remediationPlan } from './coach';
+import {
+  analyseEvidence,
+  coachingAllowed,
+  coachMessage,
+  debriefFor,
+  remediationPlan,
+} from './coach';
 import type { EvidenceRecord } from './evidence';
 
 const now = '2026-12-05T12:00:00.000Z';
@@ -19,7 +25,10 @@ function record(overrides: Partial<EvidenceRecord>): EvidenceRecord {
 
 describe('clinical coach — error patterns', () => {
   it('calls weak question evidence a knowledge gap', () => {
-    const analysis = analyseEvidence([record({ competencyId: 'medication-safety', source: 'question', score: 0.3 })], now);
+    const analysis = analyseEvidence(
+      [record({ competencyId: 'medication-safety', source: 'question', score: 0.3 })],
+      now,
+    );
     expect(analysis.patterns).toHaveLength(1);
     expect(analysis.patterns[0].kind).toBe('knowledge');
     expect(analysis.focus?.competencyId).toBe('medication-safety');
@@ -69,7 +78,11 @@ describe('clinical coach — debrief', () => {
     score: 45,
     competencyIds: ['clinical-judgment' as const],
     decisions: [
-      { label: 'Give 1 L sodium chloride 0.9% over 1 hour', correct: true, rationale: 'Fluid first in DKA.' },
+      {
+        label: 'Give 1 L sodium chloride 0.9% over 1 hour',
+        correct: true,
+        rationale: 'Fluid first in DKA.',
+      },
       {
         label: 'Give 20 units insulin IV bolus',
         correct: false,
@@ -116,7 +129,10 @@ describe('clinical coach — mode rules', () => {
 
 describe('clinical coach — remediation plan', () => {
   it('turns the focus into the full loop', () => {
-    const analysis = analyseEvidence([record({ competencyId: 'assessment', source: 'question', score: 0.3 })], now);
+    const analysis = analyseEvidence(
+      [record({ competencyId: 'assessment', source: 'question', score: 0.3 })],
+      now,
+    );
     const plan = remediationPlan(analysis, () => [
       { kind: 'lesson', label: 'Focused assessment', id: 'found-01' },
       { kind: 'question-set', label: 'Assessment questions', id: 'q-1' },
@@ -124,7 +140,13 @@ describe('clinical coach — remediation plan', () => {
       { kind: 'scenario', label: 'Deteriorating patient', id: 'vp-dka-deterioration' },
       { kind: 'reassess', label: 'Reassess', id: 'q-2' },
     ]);
-    expect(plan.map((step) => step.kind)).toEqual(['lesson', 'practice', 'skill', 'simulation', 'reassess']);
+    expect(plan.map((step) => step.kind)).toEqual([
+      'lesson',
+      'practice',
+      'skill',
+      'simulation',
+      'reassess',
+    ]);
     expect(plan[0].why).toContain('Patient assessment');
   });
 

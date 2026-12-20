@@ -15,6 +15,7 @@
  * flags and registry. That is the honest state, not a placeholder.
  */
 import { FEATURE_FLAGS } from '../config/featureFlags';
+import { isSafePublicHttpsUrl } from '../security/urlSafety';
 import type {
   InsuranceLegalInfo,
   JobPosting,
@@ -196,12 +197,12 @@ export function canRenderLiveWorkshop(
     workshop.summaryEn.trim().length > 0 &&
     workshop.summaryAr.trim().length > 0 &&
     workshop.jurisdiction.trim().length > 0 &&
-    (workshop.deliveryMode === 'live-online' ||
-      (workshop.venueCity ?? '').trim().length > 0) &&
+    (workshop.deliveryMode === 'live-online' || (workshop.venueCity ?? '').trim().length > 0) &&
     (workshop.capacity === undefined ||
       (Number.isInteger(workshop.capacity) && workshop.capacity > 0)) &&
-    (workshop.registrationUrl === undefined ||
-      workshop.registrationUrl.startsWith('https://')) &&
+    // Safe https only: startsWith('https://') would accept a
+    // credential-spoof URL like https://partner.example@evil.example/.
+    (workshop.registrationUrl === undefined || isSafePublicHttpsUrl(workshop.registrationUrl)) &&
     accreditationOk &&
     isLicensedPartner(workshop.partnerId, 'live-workshops', registry)
   );

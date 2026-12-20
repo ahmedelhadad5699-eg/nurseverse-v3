@@ -49,7 +49,11 @@ export default function LessonOutline({ items, current, visited, onJump }: Props
         <View style={[styles.fill, { width: `${pct}%` }]} />
       </View>
 
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={styles.chips}
+      >
         {items.map((item, index) => {
           const isCurrent = index === current;
           const isRead = visited.has(index);
@@ -69,7 +73,9 @@ export default function LessonOutline({ items, current, visited, onJump }: Props
               {isRead && !isCurrent ? (
                 <Ionicons name="checkmark" size={13} color={COLORS.successBright} />
               ) : null}
-              <Text style={[styles.chipText, isCurrent && styles.chipTextCurrent]}>{item.shortLabel}</Text>
+              <Text style={[styles.chipText, isCurrent && styles.chipTextCurrent]}>
+                {item.shortLabel}
+              </Text>
             </Pressable>
           );
         })}
@@ -111,7 +117,10 @@ export default function LessonOutline({ items, current, visited, onJump }: Props
                   color={isCurrent ? COLORS.cyan : isRead ? COLORS.successBright : COLORS.mutedDark}
                 />
                 <View style={styles.rowText}>
-                  <Text style={[styles.rowLabel, isCurrent && styles.rowLabelCurrent]} numberOfLines={2}>
+                  <Text
+                    style={[styles.rowLabel, isCurrent && styles.rowLabelCurrent]}
+                    numberOfLines={2}
+                  >
                     {item.label}
                   </Text>
                   {item.sublabel ? <Text style={styles.rowSub}>{item.sublabel}</Text> : null}
@@ -136,18 +145,33 @@ const styles = StyleSheet.create({
     padding: SPACING.md,
     gap: SPACING.sm,
   },
-  headerRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: SPACING.sm },
-  eyebrow: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.6 },
-  eyebrowAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, textAlign: 'right' },
-  pct: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
-  track: { height: 8, borderRadius: RADIUS.pill, backgroundColor: COLORS.track, overflow: 'hidden' },
-  fill: { height: '100%', borderRadius: RADIUS.pill, backgroundColor: COLORS.cyan },
-  chips: { gap: SPACING.sm, paddingVertical: 2 },
-  chip: {
-    minHeight: 40,
+  headerRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 4,
+    justifyContent: 'space-between',
+    gap: SPACING.sm,
+  },
+  eyebrow: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.6 },
+  eyebrowAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  pct: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  track: {
+    height: 8,
+    borderRadius: RADIUS.pill,
+    backgroundColor: COLORS.track,
+    overflow: 'hidden',
+  },
+  fill: { height: '100%', borderRadius: RADIUS.pill, backgroundColor: COLORS.cyan },
+  chips: { gap: SPACING.sm, paddingVertical: SPACING.xxs },
+  chip: {
+    minHeight: 44,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.xs,
     paddingHorizontal: SPACING.md,
     borderRadius: RADIUS.pill,
     borderWidth: 1,
@@ -166,7 +190,7 @@ const styles = StyleSheet.create({
   },
   toggleText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   toggleAr: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginLeft: 'auto' },
-  checklist: { gap: 2 },
+  checklist: { gap: SPACING.xxs },
   row: {
     minHeight: 48,
     flexDirection: 'row',
@@ -181,6 +205,12 @@ const styles = StyleSheet.create({
   rowLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   rowLabelCurrent: { fontWeight: '800' },
   rowSub: { color: COLORS.muted, fontSize: FONT_SIZE.xs, textAlign: 'right' },
-  rowState: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', minWidth: 32, textAlign: 'right' },
+  rowState: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '800',
+    minWidth: 32,
+    textAlign: 'right',
+  },
   pressed: { opacity: 0.82 },
 });

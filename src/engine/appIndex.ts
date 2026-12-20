@@ -21,9 +21,7 @@ export function questionIndexFrom(
   sets: QuizSet[],
   lessons: Lesson[] = [],
 ): Map<string, IndexedQuestion> {
-  return new Map(
-    buildQuestionIndex(sets, lessons).map((entry) => [entry.question.id, entry]),
-  );
+  return new Map(buildQuestionIndex(sets, lessons).map((entry) => [entry.question.id, entry]));
 }
 
 /** Build the whole-library index once, loading every content chunk. */

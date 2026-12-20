@@ -11,10 +11,12 @@
  *   first, as built by src/agents/reviewQueue.ts) while avoiding two
  *   same-topic items in a row whenever the counts allow it.
  * - Graded retrieval practice: flashcards are graded Again / Hard /
- *   Good / Easy (SM-2 quality), not just knew-it / still-learning, so
- *   the schedule reacts to how hard recall actually was. The binary
- *   path in src/agents/studyCoach.ts stays untouched for compatibility;
- *   `nextReviewForGrade` writes the same CardReview shape.
+ *   Good / Easy, not just knew-it / still-learning, so the schedule
+ *   reacts to how hard recall actually was. Scheduling is FSRS
+ *   (src/engine/fsrsScheduler.ts, ts-fsrs, retention 0.9, no fuzz).
+ *   The binary path in src/agents/studyCoach.ts stays untouched for
+ *   compatibility; `nextReviewForGrade` writes the same CardReview
+ *   shape, so persisted progress needs no migration.
  * - Mastery gates per level: a level counts as "ready to move on"
  *   only from real learner evidence — lessons completed, quiz sets
  *   attempted, and the mean of the learner's last attempt per set.
@@ -31,8 +33,9 @@
  * debrief scoring (simulation/*Engine score functions).
  */
 
-import { addDays } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
+import { nextReviewWithFsrs } from './fsrsScheduler';
+import type { FsrsGrade } from './fsrsScheduler';
 
 // ---------------------------------------------------------------------------
 // Interleaving
@@ -58,11 +61,18 @@ export function interleaveByTopic<T>(items: readonly T[], topicOf: (item: T) => 
       firstSeen.push(topic);
     }
   }
+  // Index cursors, not Array.shift(): shift() is O(queue length), which
+  // made interleaving a large due queue quadratic on a phone.
+  const cursors = new Map<string, number>(firstSeen.map((topic) => [topic, 0]));
   const out: T[] = [];
   while (out.length < items.length) {
     for (const topic of firstSeen) {
-      const next = queues.get(topic)?.shift();
-      if (next !== undefined) out.push(next);
+      const queue = queues.get(topic)!;
+      const cursor = cursors.get(topic)!;
+      if (cursor < queue.length) {
+        out.push(queue[cursor]);
+        cursors.set(topic, cursor + 1);
+      }
     }
   }
   return out;
@@ -74,7 +84,7 @@ export function topicCount<T>(items: readonly T[], topicOf: (item: T) => string)
 }
 
 // ---------------------------------------------------------------------------
-// Graded retrieval practice (SM-2 quality grades for flashcards)
+// Graded retrieval practice (FSRS grades for flashcards)
 // ---------------------------------------------------------------------------
 
 /**
@@ -82,29 +92,19 @@ export function topicCount<T>(items: readonly T[], topicOf: (item: T) => string)
  * again = could not recall, hard = recalled with real effort,
  * good = recalled normally, easy = instant recall.
  */
-export type RecallGrade = 'again' | 'hard' | 'good' | 'easy';
+export type RecallGrade = FsrsGrade;
 
 export const RECALL_GRADES: readonly RecallGrade[] = ['again', 'hard', 'good', 'easy'];
 
-const EASE_MIN = 1.3;
-const EASE_MAX = 2.8;
-const INTERVAL_CAP_DAYS = 180;
-
-function clampEase(ease: number): number {
-  return Math.min(EASE_MAX, Math.max(EASE_MIN, ease));
-}
-
-function capInterval(days: number): number {
-  return Math.min(INTERVAL_CAP_DAYS, Math.max(0, Math.round(days)));
-}
-
 /**
- * Next card schedule after a graded recall. Same CardReview shape as
- * the binary scheduler, so persisted progress needs no migration:
- * - again: lapse — repetitions reset, due again today, ease drops.
- * - hard:  ease drops a little, interval grows slowly (×1.2).
- * - good:  ease unchanged, interval grows by the ease factor.
- * - easy:  ease rises, interval grows by ease × 1.3 (4 days first time).
+ * Next card schedule after a graded recall, computed by FSRS
+ * (src/engine/fsrsScheduler.ts) and returned in the same CardReview
+ * shape as the binary scheduler, so persisted progress needs no
+ * migration:
+ * - again: lapse — repetitions reset, due again today, ease drops
+ *   (re-derived from the raised FSRS difficulty).
+ * - hard / good / easy: FSRS interval for that rating at 0.9 target
+ *   retention — hard shortest, easy longest — capped at 180 days.
  */
 export function nextReviewForGrade(
   prev: CardReview | undefined,
@@ -112,48 +112,7 @@ export function nextReviewForGrade(
   grade: RecallGrade,
   today: string,
 ): CardReview {
-  const prevEase = prev?.ease ?? 2.5;
-  const prevInterval = prev?.intervalDays ?? 0;
-  const prevReps = prev?.repetitions ?? 0;
-
-  if (grade === 'again') {
-    return {
-      cardId,
-      ease: clampEase(prevEase - 0.2),
-      intervalDays: 0,
-      repetitions: 0,
-      nextReviewDay: today,
-      lastReviewedDay: today,
-    };
-  }
-
-  const ease =
-    grade === 'hard'
-      ? clampEase(prevEase - 0.15)
-      : grade === 'easy'
-        ? clampEase(prevEase + 0.15)
-        : clampEase(prevEase);
-
-  let intervalDays: number;
-  if (prevReps === 0 || prevInterval === 0) {
-    intervalDays = grade === 'easy' ? 4 : 1;
-  } else if (grade === 'hard') {
-    intervalDays = Math.max(1, prevInterval * 1.2);
-  } else if (grade === 'easy') {
-    intervalDays = Math.max(3, prevInterval * ease * 1.3);
-  } else {
-    intervalDays = Math.max(2, prevInterval * ease);
-  }
-  intervalDays = capInterval(intervalDays);
-
-  return {
-    cardId,
-    ease,
-    intervalDays,
-    repetitions: prevReps + 1,
-    nextReviewDay: addDays(today, intervalDays),
-    lastReviewedDay: today,
-  };
+  return nextReviewWithFsrs(prev, cardId, grade, today);
 }
 
 // ---------------------------------------------------------------------------
@@ -228,7 +187,9 @@ export interface MasteryGateInput {
 }
 
 function pctOf(part: number, total: number): number {
-  return total <= 0 ? 0 : Math.round((part / total) * 100);
+  // Floor, never round: 79.6% of lessons must not read as 80% and pass
+  // the 80% mastery gate. Displayed percentages never overstate.
+  return total <= 0 ? 0 : Math.floor((part / total) * 100);
 }
 
 /**
@@ -241,7 +202,11 @@ export function levelMasteryGates(input: MasteryGateInput): LevelMasteryGate[] {
     input.completedLessonIds instanceof Set
       ? input.completedLessonIds
       : new Set(input.completedLessonIds);
-  const attemptBySet = new Map(input.quizAttempts.map((a) => [a.setId, a.pct]));
+  // Clamp corrupt/out-of-range stored percentages: a pct of 150 must not
+  // inflate the mastery mean past the gate.
+  const attemptBySet = new Map(
+    input.quizAttempts.map((a) => [a.setId, Math.min(100, Math.max(0, a.pct))]),
+  );
   const setLevel = new Map<string, number>();
   for (const set of input.quizSets) {
     if (typeof set.level === 'number') setLevel.set(set.id, set.level);
@@ -257,10 +222,13 @@ export function levelMasteryGates(input: MasteryGateInput): LevelMasteryGate[] {
   return Array.from(levels.entries())
     .sort((a, b) => a[0] - b[0])
     .map(([level, { levelName, lessons }]) => {
-      const lessonsCompleted = lessons.filter((l) => completed.has(l.id)).length;
-      const lessonCompletionPct = pctOf(lessonsCompleted, lessons.length);
+      const uniqueLessons = Array.from(new Map(lessons.map((l) => [l.id, l])).values());
+      const lessonsCompleted = uniqueLessons.filter((l) => completed.has(l.id)).length;
+      const lessonCompletionPct = pctOf(lessonsCompleted, uniqueLessons.length);
 
-      const levelSets = input.quizSets.filter((s) => s.level === level);
+      const levelSets = Array.from(
+        new Map(input.quizSets.filter((s) => s.level === level).map((s) => [s.id, s])).values(),
+      );
       const attemptedPcts = levelSets
         .map((s) => attemptBySet.get(s.id))
         .filter((pct): pct is number => typeof pct === 'number' && Number.isFinite(pct));
@@ -268,7 +236,7 @@ export function levelMasteryGates(input: MasteryGateInput): LevelMasteryGate[] {
       const quizMeanPct =
         attemptedPcts.length === 0
           ? null
-          : Math.round(attemptedPcts.reduce((sum, pct) => sum + pct, 0) / attemptedPcts.length);
+          : Math.floor(attemptedPcts.reduce((sum, pct) => sum + pct, 0) / attemptedPcts.length);
 
       const dueReviewCount = input.reviewItems.filter(
         (item) => setLevel.get(item.setId) === level && item.dueDay <= input.today,
@@ -280,13 +248,17 @@ export function levelMasteryGates(input: MasteryGateInput): LevelMasteryGate[] {
         missing.push(
           `Complete ${MASTERY_GATE.lessonCompletionPct}% of lessons (now ${lessonCompletionPct}%)`,
         );
-        missingAr.push(`أكمل ${MASTERY_GATE.lessonCompletionPct}٪ من الدروس (حالياً ${lessonCompletionPct}٪)`);
+        missingAr.push(
+          `أكمل ${MASTERY_GATE.lessonCompletionPct}٪ من الدروس (حالياً ${lessonCompletionPct}٪)`,
+        );
       }
       if (levelSets.length > 0 && quizCoveragePct < MASTERY_GATE.quizCoveragePct) {
         missing.push(
           `Attempt ${MASTERY_GATE.quizCoveragePct}% of quiz sets (now ${quizCoveragePct}%)`,
         );
-        missingAr.push(`حاول ${MASTERY_GATE.quizCoveragePct}٪ من مجموعات الاختبار (حالياً ${quizCoveragePct}٪)`);
+        missingAr.push(
+          `حاول ${MASTERY_GATE.quizCoveragePct}٪ من مجموعات الاختبار (حالياً ${quizCoveragePct}٪)`,
+        );
       }
       if (quizMeanPct === null) {
         if (levelSets.length > 0) {
@@ -294,21 +266,20 @@ export function levelMasteryGates(input: MasteryGateInput): LevelMasteryGate[] {
           missingAr.push('حل اختباراً في هذا المستوى لقياس الإتقان');
         }
       } else if (quizMeanPct < MASTERY_GATE.quizMeanPct) {
-        missing.push(
-          `Raise quiz average to ${MASTERY_GATE.quizMeanPct}% (now ${quizMeanPct}%)`,
+        missing.push(`Raise quiz average to ${MASTERY_GATE.quizMeanPct}% (now ${quizMeanPct}%)`);
+        missingAr.push(
+          `ارفع متوسط الاختبارات إلى ${MASTERY_GATE.quizMeanPct}٪ (حالياً ${quizMeanPct}٪)`,
         );
-        missingAr.push(`ارفع متوسط الاختبارات إلى ${MASTERY_GATE.quizMeanPct}٪ (حالياً ${quizMeanPct}٪)`);
       }
 
-      const started =
-        lessonsCompleted > 0 || attemptedPcts.length > 0 || dueReviewCount > 0;
+      const started = lessonsCompleted > 0 || attemptedPcts.length > 0 || dueReviewCount > 0;
       const status: MasteryGateStatus =
         missing.length === 0 ? 'ready' : started ? 'building' : 'not-started';
 
       return {
         level,
         levelName,
-        lessonsTotal: lessons.length,
+        lessonsTotal: uniqueLessons.length,
         lessonsCompleted,
         lessonCompletionPct,
         quizSetsTotal: levelSets.length,

@@ -13,6 +13,7 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { CTA, Glass, Ring } from '../ui/kit2';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import {
@@ -29,11 +30,30 @@ import { recommendFor } from '../data/graph';
 import { SKILLS } from '../data/skills';
 import { CLINICAL_REGISTRY, registrySummary } from '../data/clinicalRegistry';
 import { clinicalLabel, clinicalLine, stageCounts } from '../engine/clinicalReview';
-import { recordDecision, requiredRole, storeFromRows, withDecisions } from '../state/clinicalReviews';
+import {
+  recordDecision,
+  requiredRole,
+  storeFromRows,
+  withDecisions,
+} from '../state/clinicalReviews';
 import type { Store } from '../state/clinicalReviews';
-import { fetchReviewRows, reviewsConfigured, signInReviewer, signOutReviewer } from '../reviews/remote';
+import {
+  fetchReviewRows,
+  reviewsConfigured,
+  signInReviewer,
+  signOutReviewer,
+} from '../reviews/remote';
 import type { ReviewerSession } from '../reviews/remote';
-import { changeMyPassword, fetchMyProfile, fetchMyRecords, pushAllCompetencies, resendConfirmation, saveStudentProfile, signInStudent, signUpStudent } from '../student/remote';
+import {
+  changeMyPassword,
+  fetchMyProfile,
+  fetchMyRecords,
+  pushAllCompetencies,
+  resendConfirmation,
+  saveStudentProfile,
+  signInStudent,
+  signUpStudent,
+} from '../student/remote';
 import { loadValidStudentSession, saveStudentSession } from '../student/account';
 import type { StudentSession } from '../student/remote';
 import type { CompetencyRecord } from '../instructor/remote';
@@ -48,7 +68,12 @@ import { isFeatureEnabled } from '../config/featureFlags';
 
 type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Analytics'>['navigation'] };
 
-const TREND_ICON: Record<string, string> = { up: 'trending-up', down: 'trending-down', flat: 'remove', new: 'sparkles' };
+const TREND_ICON: Record<string, string> = {
+  up: 'trending-up',
+  down: 'trending-down',
+  flat: 'remove',
+  new: 'sparkles',
+};
 const CONFIDENCE_LABEL: Record<string, string> = {
   none: 'no evidence',
   low: 'low confidence',
@@ -72,12 +97,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
     () => buildSimulationAnalytics(simulationProgress),
     [simulationProgress],
   );
-  const enabledSimulationNames = [
-    ...(isFeatureEnabled('codeBlueSimulation') ? ['Code Blue'] : []),
-    ...(isFeatureEnabled('sepsisSimulation') ? ['Sepsis'] : []),
-    ...(isFeatureEnabled('anaphylaxisSimulation') ? ['Anaphylaxis'] : []),
-  ];
-  const simulationEnabled = enabledSimulationNames.length > 0;
+  // Counts audit 2026-12-12: all clinical scenarios, derived from
+  // the real scenario list — not the first three that shipped.
+  const simulationEnabled = isFeatureEnabled('codeBlueSimulation');
   const [records, setRecords] = useState<EvidenceRecord[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -96,7 +118,15 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const weak = useMemo(() => weakCompetencies(states), [states]);
   const unproven = useMemo(() => unprovenCompetencies(states), [states]);
   const recommendations = useMemo(
-    () => recommendFor(weak.map((state) => ({ id: state.id, mastery: state.mastery, title: state.title, reasons: state.reasons }))),
+    () =>
+      recommendFor(
+        weak.map((state) => ({
+          id: state.id,
+          mastery: state.mastery,
+          title: state.title,
+          reasons: state.reasons,
+        })),
+      ),
     [weak],
   );
   const recent = useMemo(() => recentEvidence(records, 8), [records]);
@@ -160,7 +190,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
   }, []);
 
   const evidenceCount = useCallback(
-    (competencyId: string) => records.filter((record) => record.competencyId === competencyId).length,
+    (competencyId: string) =>
+      records.filter((record) => record.competencyId === competencyId).length,
     [records],
   );
 
@@ -171,7 +202,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
         .filter((record) => record.competencyId === competencyId)
         .sort((a, b) => (a.atISO < b.atISO ? 1 : -1));
       const latest = mine[0];
-      return latest ? { source: latest.source, sourceId: latest.sourceId, atISO: latest.atISO } : {};
+      return latest
+        ? { source: latest.source, sourceId: latest.sourceId, atISO: latest.atISO }
+        : {};
     },
     [records],
   );
@@ -233,7 +266,12 @@ export default function AnalyticsScreen({ navigation }: Props) {
     setSyncing(true);
     const summary = await pushAllCompetencies(
       student,
-      states.map((state) => ({ id: state.id, mastery: state.mastery, evidenceCount: evidenceCount(state.id), ...provenanceFor(state.id) })),
+      states.map((state) => ({
+        id: state.id,
+        mastery: state.mastery,
+        evidenceCount: evidenceCount(state.id),
+        ...provenanceFor(state.id),
+      })),
     );
     await pullRecords(student);
     setSyncing(false);
@@ -254,7 +292,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
     }
     setPassword('');
     setSession(result.session);
-    setReviewMessage(`Signed in as ${result.session.displayName} (${result.session.role.replace('_', ' ')}).`);
+    setReviewMessage(
+      `Signed in as ${result.session.displayName} (${result.session.role.replace('_', ' ')}).`,
+    );
     void refreshReviews();
   };
 
@@ -266,7 +306,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
 
   const signReview = async (id: string) => {
     if (!session) {
-      setReviewMessage('Sign in as a reviewer first. A decision recorded in this browser alone would not be an audit trail.');
+      setReviewMessage(
+        'Sign in as a reviewer first. A decision recorded in this browser alone would not be an audit trail.',
+      );
       return;
     }
     const result = await recordDecision(session, decisions, id, { at: reviewDate });
@@ -281,9 +323,11 @@ export default function AnalyticsScreen({ navigation }: Props) {
   const openStep = (step: { kind: string; id?: string }) => {
     if (!step.id) return;
     if (step.kind === 'lesson') navigation?.navigate('LessonDetail', { lessonId: step.id });
-    else if (step.kind === 'practice' || step.kind === 'reassess') navigation?.navigate('QuizRunner', { setId: step.id });
+    else if (step.kind === 'practice' || step.kind === 'reassess')
+      navigation?.navigate('QuizRunner', { setId: step.id });
     else if (step.kind === 'skill') navigation?.navigate('SkillsLab', { skillId: step.id });
-    else if (step.kind === 'simulation') navigation?.navigate('VirtualPatient', { scenarioId: step.id });
+    else if (step.kind === 'simulation')
+      navigation?.navigate('VirtualPatient', { scenarioId: step.id });
   };
 
   return (
@@ -292,9 +336,13 @@ export default function AnalyticsScreen({ navigation }: Props) {
         <Glass glow style={styles.card}>
           <View style={styles.rowBetween}>
             <Ring pct={overall} size={92} label="mastery" />
-            <View style={{ flex: 1, marginLeft: SPACING.md, gap: 4 }}>
+            <View style={{ flex: 1, marginLeft: SPACING.md, gap: SPACING.xs }}>
               <Text style={styles.cardTitle}>
-                {loading ? 'Loading evidence…' : records.length === 0 ? 'No evidence recorded yet' : `${overall}% overall mastery`}
+                {loading
+                  ? 'Loading evidence…'
+                  : records.length === 0
+                    ? 'No evidence recorded yet'
+                    : `${overall}% overall mastery`}
               </Text>
               <Text style={styles.cardSub}>
                 {`${records.filter((record) => record.weight > 0).length} scored results · ${weak.length} weak · ${unproven.length} unproven`}
@@ -302,8 +350,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
             </View>
           </View>
           <Text style={styles.note}>
-            Mastery is a weighted average of demonstrated results, faded with a 30-day half-life. Reading a lesson is
-            exposure and never raises a score.
+            Mastery is a weighted average of demonstrated results, faded with a 30-day half-life.
+            Reading a lesson is exposure and never raises a score.
           </Text>
           <CTA label="Refresh" icon="refresh" ghost onPress={() => void refresh()} />
         </Glass>
@@ -317,10 +365,23 @@ export default function AnalyticsScreen({ navigation }: Props) {
                 <Text style={styles.pct}>{`${state.mastery}%`}</Text>
               </View>
             </View>
-            <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${state.title} mastery`} accessibilityValue={{ min: 0, max: 100, now: state.mastery, text: `${state.mastery}%` }}>
+            <View
+              style={styles.barTrack}
+              accessible
+              accessibilityRole="progressbar"
+              accessibilityLabel={`${state.title} mastery`}
+              accessibilityValue={{
+                min: 0,
+                max: 100,
+                now: state.mastery,
+                text: `${state.mastery}%`,
+              }}
+            >
               <View style={[styles.barFill, { width: `${state.mastery}%` }]} />
             </View>
-            <Text style={styles.note}>{`${CONFIDENCE_LABEL[state.confidence]} · ${state.scoredCount} scored · ${state.evidenceCount} total`}</Text>
+            <Text
+              style={styles.note}
+            >{`${CONFIDENCE_LABEL[state.confidence]} · ${state.scoredCount} scored · ${state.evidenceCount} total`}</Text>
             {state.reasons.slice(0, 2).map((reason, index) => (
               <Text key={index} style={styles.reason}>{`• ${reason}`}</Text>
             ))}
@@ -332,7 +393,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
             <Text style={styles.cardTitle}>What to do next</Text>
             {recommendations.map((recommendation) => (
               <View key={recommendation.competencyId} style={styles.recBlock}>
-                <Text style={styles.recTitle}>{`${recommendation.title} — ${recommendation.mastery}%`}</Text>
+                <Text
+                  style={styles.recTitle}
+                >{`${recommendation.title} — ${recommendation.mastery}%`}</Text>
                 <Text style={styles.note}>{recommendation.why}</Text>
                 {recommendation.steps.map((step, index) => (
                   <Pressable
@@ -359,7 +422,8 @@ export default function AnalyticsScreen({ navigation }: Props) {
           <Text style={styles.cardTitle}>Recent evidence</Text>
           {recent.length === 0 ? (
             <Text style={styles.cardSub}>
-              Nothing scored yet. A practice set, a skill run, a virtual patient or a hospital shift starts the record.
+              Nothing scored yet. A practice set, a skill run, a virtual patient or a hospital shift
+              starts the record.
             </Text>
           ) : (
             recent.map((record) => (
@@ -381,7 +445,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
           {!simulation.hasAttempts ? (
             <>
               <Text style={styles.cardSub}>
-                {`No simulation attempts recorded yet on this device. Complete a ${enabledSimulationNames.join(', ')} run and its real score will appear here — attempts, best and latest per scenario.`}
+                {`No simulation attempts recorded yet on this device. Complete any of the ${simulation.totalScenarios} clinical simulation scenarios and its real score will appear here — attempts, best and latest per scenario.`}
               </Text>
               <Text style={styles.arabicSub}>
                 لا توجد محاولات محاكاة مسجلة بعد على هذا الجهاز. أكمل محاولة محاكاة وستظهر نتيجتك
@@ -442,11 +506,14 @@ export default function AnalyticsScreen({ navigation }: Props) {
           </Text>
           {!reviewsConfigured() ? (
             <Text style={styles.note}>
-              The review server is not configured in this build, so no decision can be recorded here.
+              The review server is not configured in this build, so no decision can be recorded
+              here.
             </Text>
           ) : session ? (
-            <View style={{ gap: 6 }}>
-              <Text style={styles.note}>{`Signed in: ${session.displayName} · ${session.role.replace('_', ' ')}`}</Text>
+            <View style={{ gap: SPACING.sm }}>
+              <Text
+                style={styles.note}
+              >{`Signed in: ${session.displayName} · ${session.role.replace('_', ' ')}`}</Text>
               <Text style={styles.note}>
                 {session.credentials
                   ? `Credentials on file: ${session.credentials}${session.organisation ? ` · ${session.organisation}` : ''}`
@@ -458,17 +525,23 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholder="YYYY-MM-DD"
                   placeholderTextColor={COLORS.muted}
                   value={reviewDate}
-                  onChangeText={setReviewDate} accessibilityLabel="YYYY-MM-DD" />
-                <Pressable onPress={() => void signOut()} style={styles.reviewButton} accessibilityRole="button">
-                  <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
-                </Pressable>
+                  onChangeText={setReviewDate}
+                  accessibilityLabel="YYYY-MM-DD"
+                />
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  label="Sign out"
+                  onPress={() => void signOut()}
+                  style={{ alignSelf: 'flex-start' }}
+                />
               </View>
             </View>
           ) : (
-            <View style={{ gap: 6 }}>
+            <View style={{ gap: SPACING.sm }}>
               <Text style={styles.note}>
-                Reviewer sign-in. Decisions are written to the review server against the signed-in account; this browser
-                only reads them.
+                Reviewer sign-in. Decisions are written to the review server against the signed-in
+                account; this browser only reads them.
               </Text>
               <View style={styles.reviewForm}>
                 <TextInput
@@ -477,7 +550,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   autoCapitalize="none"
                   value={email}
-                  onChangeText={setEmail} accessibilityLabel="Reviewer email" />
+                  onChangeText={setEmail}
+                  accessibilityLabel="Reviewer email"
+                />
               </View>
               <View style={styles.reviewForm}>
                 <TextInput
@@ -486,10 +561,16 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={password}
-                  onChangeText={setPassword} accessibilityLabel="Password" />
-                <Pressable onPress={() => void signIn()} style={styles.reviewButton} accessibilityRole="button">
-                  <Text style={styles.reviewButtonText}>{signingIn ? 'Signing in…' : 'Sign in'}</Text>
-                </Pressable>
+                  onChangeText={setPassword}
+                  accessibilityLabel="Password"
+                />
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  label={signingIn ? 'Signing in…' : 'Sign in'}
+                  onPress={() => void signIn()}
+                  style={{ alignSelf: 'flex-start' }}
+                />
               </View>
             </View>
           )}
@@ -497,7 +578,7 @@ export default function AnalyticsScreen({ navigation }: Props) {
           {clinicalRecords.map((record) => {
             const role = requiredRole(record);
             return (
-              <View key={record.id} style={{ gap: 4 }}>
+              <View key={record.id} style={{ gap: SPACING.xs }}>
                 <Text style={styles.note}>{`• ${record.id} — ${clinicalLabel(record)}`}</Text>
                 <Text style={styles.reason}>{clinicalLine(record)}</Text>
                 {record.history.length > 0 ? (
@@ -511,12 +592,14 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   </Text>
                 ) : null}
                 {role ? (
-                  <Pressable
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    label={`Record ${role.replace('_', ' ')} decision`}
                     onPress={() => void signReview(record.id)}
                     disabled={!session}
-                    style={[styles.reviewButton, !session && { opacity: 0.45 }]} accessibilityRole="button" accessibilityState={{ disabled: !!(!session) }}>
-                    <Text style={styles.reviewButtonText}>{`Record ${role.replace('_', ' ')} decision`}</Text>
-                  </Pressable>
+                    style={{ alignSelf: 'flex-start' }}
+                  />
                 ) : null}
               </View>
             );
@@ -526,17 +609,21 @@ export default function AnalyticsScreen({ navigation }: Props) {
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{'Your account'}</Text>
           <Text style={styles.cardSub}>
-            Signed in, your competency record is written to your account, so your instructor can read it and it follows
-            you to a new browser.
+            Signed in, your competency record is written to your account, so your instructor can
+            read it and it follows you to a new browser.
           </Text>
           {!reviewsConfigured() ? (
             <Text style={styles.note}>{'Accounts are not configured in this build.'}</Text>
           ) : student ? (
-            <View style={{ gap: 6 }}>
+            <View style={{ gap: SPACING.sm }}>
               <Text style={styles.note}>{`Synced as ${student.email}`}</Text>
-              <Pressable onPress={() => void syncNow()} style={styles.reviewButton} accessibilityRole="button">
-                <Text style={styles.reviewButtonText}>{syncing ? 'Syncing…' : 'Sync now'}</Text>
-              </Pressable>
+              <Button
+                variant="secondary"
+                size="sm"
+                label={syncing ? 'Syncing…' : 'Sync now'}
+                onPress={() => void syncNow()}
+                style={{ alignSelf: 'flex-start' }}
+              />
               {synced.length === 0 ? (
                 <Text style={styles.note}>{'No competency record on the server yet.'}</Text>
               ) : (
@@ -546,19 +633,21 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   </Text>
                 ))
               )}
-              <Pressable
+              <Button
+                variant="secondary"
+                size="sm"
+                label="Sign out"
                 onPress={() => {
                   setStudent(null);
                   setSynced([]);
                   void saveStudentSession(null);
                   setStudentMessage('Signed out. Progress stays on this device only.');
                 }}
-                style={styles.reviewButton} accessibilityRole="button">
-                <Text style={styles.reviewButtonText}>{'Sign out'}</Text>
-              </Pressable>
+                style={{ alignSelf: 'flex-start' }}
+              />
             </View>
           ) : (
-            <View style={{ gap: 6 }}>
+            <View style={{ gap: SPACING.sm }}>
               <View style={styles.reviewForm}>
                 <TextInput
                   style={styles.reviewInput}
@@ -566,7 +655,9 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   autoCapitalize="none"
                   value={studentEmail}
-                  onChangeText={setStudentEmail} accessibilityLabel="Email" />
+                  onChangeText={setStudentEmail}
+                  accessibilityLabel="Email"
+                />
               </View>
               <View style={styles.reviewForm}>
                 <TextInput
@@ -575,19 +666,29 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={studentPassword}
-                  onChangeText={setStudentPassword} accessibilityLabel="Password" />
-                <Pressable onPress={() => void studentSignIn()} style={styles.reviewButton} accessibilityRole="button">
-                  <Text style={styles.reviewButtonText}>{'Sign in'}</Text>
-                </Pressable>
+                  onChangeText={setStudentPassword}
+                  accessibilityLabel="Password"
+                />
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  label="Sign in"
+                  onPress={() => void studentSignIn()}
+                  style={{ alignSelf: 'flex-start' }}
+                />
               </View>
-              <Pressable onPress={() => void studentSignUp()} style={styles.reviewButton} accessibilityRole="button">
-                <Text style={styles.reviewButtonText}>{'Create an account'}</Text>
-              </Pressable>
+              <Button
+                variant="secondary"
+                size="sm"
+                label="Create an account"
+                onPress={() => void studentSignUp()}
+                style={{ alignSelf: 'flex-start' }}
+              />
             </View>
           )}
           {studentMessage ? <Text style={styles.note}>{studentMessage}</Text> : null}
           {student && needsNewPassword ? (
-            <View style={{ gap: 6 }}>
+            <View style={{ gap: SPACING.sm }}>
               <Text style={styles.note}>
                 {'Your instructor gave you a temporary password. Set your own before you continue.'}
               </Text>
@@ -598,33 +699,49 @@ export default function AnalyticsScreen({ navigation }: Props) {
                   placeholderTextColor={COLORS.muted}
                   secureTextEntry
                   value={newPasswordValue}
-                  onChangeText={setNewPasswordValue} accessibilityLabel="New password (8+ characters)" />
-                <Pressable onPress={() => void saveNewPassword()} style={styles.reviewButton} accessibilityRole="button">
-                  <Text style={styles.reviewButtonText}>{'Set password'}</Text>
-                </Pressable>
+                  onChangeText={setNewPasswordValue}
+                  accessibilityLabel="New password (8+ characters)"
+                />
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  label="Set password"
+                  onPress={() => void saveNewPassword()}
+                  style={{ alignSelf: 'flex-start' }}
+                />
               </View>
             </View>
           ) : null}
           {pendingEmail && !student ? (
-            <Pressable
+            <Button
+              variant="secondary"
+              size="sm"
+              label="Resend confirmation email"
               onPress={() => {
                 void resendConfirmation(pendingEmail).then((result) =>
-                  setStudentMessage(result.ok ? `Confirmation sent again to ${pendingEmail}.` : result.reason ?? 'Could not send it.'),
+                  setStudentMessage(
+                    result.ok
+                      ? `Confirmation sent again to ${pendingEmail}.`
+                      : (result.reason ?? 'Could not send it.'),
+                  ),
                 );
               }}
-              style={styles.reviewButton} accessibilityRole="button">
-              <Text style={styles.reviewButtonText}>{'Resend confirmation email'}</Text>
-            </Pressable>
+              style={{ alignSelf: 'flex-start' }}
+            />
           ) : null}
         </Glass>
 
         <Glass style={styles.card}>
           <Text style={styles.cardTitle}>{`Review queue — ${queue.length} items`}</Text>
           <Text style={styles.cardSub}>
-            Clinical content that still needs a named clinician before it can be presented as validated.
+            Clinical content that still needs a named clinician before it can be presented as
+            validated.
           </Text>
           {queue.slice(0, 6).map((item) => (
-            <Text key={item.id} style={styles.note}>{`• ${item.title} — ${governanceBadge(item.governance)}`}</Text>
+            <Text
+              key={item.id}
+              style={styles.note}
+            >{`• ${item.title} — ${governanceBadge(item.governance)}`}</Text>
           ))}
         </Glass>
       </ScrollView>
@@ -641,41 +758,40 @@ const styles = StyleSheet.create({
     borderColor: COLORS.border,
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 8,
+    paddingVertical: SPACING.sm,
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
   },
   reviewInputDate: { flex: 0, width: 116 },
-  reviewButton: {
-    minHeight: 44,
-    justifyContent: 'center',
-    alignSelf: 'flex-start',
-    borderWidth: 1,
-    borderColor: COLORS.cyan,
-    borderRadius: RADIUS.sm,
-    paddingHorizontal: SPACING.sm,
-    paddingVertical: 6,
-  },
-  reviewButtonText: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '600' },
   scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
-  card: { padding: SPACING.lg, gap: 6 },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
   reason: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  rowBetween: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: SPACING.sm },
-  rowTight: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  rowBetween: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: SPACING.sm,
+  },
+  rowTight: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
   pct: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' },
   barTrack: { height: 6, borderRadius: 3, backgroundColor: whiteAlpha(0.08), overflow: 'hidden' },
   barFill: { height: 6, borderRadius: 3, backgroundColor: COLORS.cyan },
-  recBlock: { gap: 6, paddingTop: SPACING.sm, borderTopWidth: 1, borderTopColor: COLORS.borderGlass },
+  recBlock: {
+    gap: SPACING.sm,
+    paddingTop: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderGlass,
+  },
   recTitle: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   step: {
     minHeight: 44,
     flexDirection: 'row',
     alignItems: 'center',
     gap: SPACING.sm,
-    paddingVertical: 8,
+    paddingVertical: SPACING.sm,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
     backgroundColor: COLORS.glass1,
@@ -683,16 +799,27 @@ const styles = StyleSheet.create({
   stepIndex: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', width: 14 },
   stepAction: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   stepLabel: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
-  arabicSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, textAlign: 'right' },
+  arabicSub: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 19,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
   simRow: {
     minHeight: 44,
     flexDirection: 'row',
     alignItems: 'center',
     gap: SPACING.sm,
-    paddingVertical: 8,
+    paddingVertical: SPACING.sm,
     borderTopWidth: 1,
     borderTopColor: COLORS.borderSoft,
   },
-  evidenceRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm, paddingVertical: 6 },
+  evidenceRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingVertical: SPACING.sm,
+  },
   evidenceScore: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800', width: 42 },
 });

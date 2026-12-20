@@ -4,7 +4,14 @@
 // comes from the server, never from the form, and a refusal is reported as a
 // refusal instead of being swallowed.
 
-import { fetchReviewRows, postDecision, reviewsConfigured, signInReviewer, type ReviewApi, type ReviewerSession } from './remote';
+import {
+  fetchReviewRows,
+  postDecision,
+  reviewsConfigured,
+  signInReviewer,
+  type ReviewApi,
+  type ReviewerSession,
+} from './remote';
 
 const CONFIG: ReviewApi = { url: 'https://project.test', key: 'client-key' };
 
@@ -45,7 +52,9 @@ test('with no env vars the client falls back to the public project config', asyn
   // Email auth, social auth and progress sync must agree on one project:
   // a build without EXPO_PUBLIC_* vars is still configured.
   expect(reviewsConfigured()).toBe(true);
-  expect(await fetchReviewRows(fetchImpl as unknown as typeof fetch, { url: '', key: '' })).toEqual([]);
+  expect(await fetchReviewRows(fetchImpl as unknown as typeof fetch, { url: '', key: '' })).toEqual(
+    [],
+  );
   expect(fetchImpl).not.toHaveBeenCalled();
 });
 
@@ -70,7 +79,12 @@ test('sign-in returns the name and role the server holds, not the typed email', 
       ? reply(200, { access_token: 'token-abc', user: { id: 'user-1' } })
       : reply(200, [{ role: 'clinical_reviewer', display_name: 'Server Side Name' }]),
   );
-  const result = await signInReviewer('typed@example.test', 'secret', fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await signInReviewer(
+    'typed@example.test',
+    'secret',
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(true);
   if (result.ok) {
     expect(result.session.displayName).toBe('Server Side Name');
@@ -86,7 +100,12 @@ test('an account with no reviewer role is signed back out', async () => {
         ? reply(204, null)
         : reply(200, []),
   );
-  const result = await signInReviewer('nobody@example.test', 'secret', fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await signInReviewer(
+    'nobody@example.test',
+    'secret',
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(false);
   if (!result.ok) expect(result.reason).toContain('no reviewer role');
   const called = fetchImpl.mock.calls.map((call) => String(call[0]));
@@ -95,13 +114,25 @@ test('an account with no reviewer role is signed back out', async () => {
 
 test('a wrong password is reported as a wrong password', async () => {
   const fetchImpl = jest.fn(async () => reply(400, { error: 'invalid_grant' }));
-  const result = await signInReviewer('reviewer@example.test', 'nope', fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await signInReviewer(
+    'reviewer@example.test',
+    'nope',
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result).toEqual({ ok: false, reason: 'Wrong email or password.' });
 });
 
 test('a decision is posted with the session identity attached', async () => {
-  const fetchImpl = jest.fn(async () => reply(201, [{ ...decision, id: 'row-1', reviewer_name: 'Server Side Name' }]));
-  const result = await postDecision(session, { ...decision, notes: 'checked' }, fetchImpl as unknown as typeof fetch, CONFIG);
+  const fetchImpl = jest.fn(async () =>
+    reply(201, [{ ...decision, id: 'row-1', reviewer_name: 'Server Side Name' }]),
+  );
+  const result = await postDecision(
+    session,
+    { ...decision, notes: 'checked' },
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(true);
   const [, init] = fetchImpl.mock.calls[0] as unknown as [string, RequestInit];
   const body = JSON.parse(String(init.body)) as Record<string, string>;
@@ -113,14 +144,24 @@ test('a decision is posted with the session identity attached', async () => {
 
 test('a role refusal from the server is reported, not hidden', async () => {
   const fetchImpl = jest.fn(async () => reply(403, { code: '42501' }));
-  const result = await postDecision(session, decision, fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await postDecision(
+    session,
+    decision,
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(false);
   if (!result.ok) expect(result.reason).toContain('refused this decision for your role');
 });
 
 test('an expired session is reported as an expired session', async () => {
   const fetchImpl = jest.fn(async () => reply(401, { message: 'JWT expired' }));
-  const result = await postDecision(session, decision, fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await postDecision(
+    session,
+    decision,
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(false);
   if (!result.ok) expect(result.reason).toContain('expired');
 });
@@ -129,7 +170,12 @@ test('a network failure says nothing was recorded', async () => {
   const fetchImpl = jest.fn(async () => {
     throw new Error('offline');
   });
-  const result = await postDecision(session, decision, fetchImpl as unknown as typeof fetch, CONFIG);
+  const result = await postDecision(
+    session,
+    decision,
+    fetchImpl as unknown as typeof fetch,
+    CONFIG,
+  );
   expect(result.ok).toBe(false);
   if (!result.ok) expect(result.reason).toContain('Nothing was recorded');
 });

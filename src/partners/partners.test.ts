@@ -148,7 +148,9 @@ describe('licensed-partner gate', () => {
 
   it('an unverified partner cannot render anything', () => {
     const unverifiedJob = { ...job, partnerId: unverifiedRecruiter.id };
-    expect(isLicensedPartner(unverifiedRecruiter.id, 'jobs-board', [unverifiedRecruiter])).toBe(false);
+    expect(isLicensedPartner(unverifiedRecruiter.id, 'jobs-board', [unverifiedRecruiter])).toBe(
+      false,
+    );
     expect(canRenderJobPosting(unverifiedJob, ALL_ON, [unverifiedRecruiter], NOW)).toBe(false);
   });
 
@@ -172,16 +174,37 @@ describe('licensed-partner gate', () => {
   });
 
   it('draft, closed and expired items do not render', () => {
-    expect(canRenderJobPosting({ ...job, status: 'draft' }, ALL_ON, [verifiedRecruiter], NOW)).toBe(false);
-    expect(canRenderJobPosting({ ...job, status: 'closed' }, ALL_ON, [verifiedRecruiter], NOW)).toBe(false);
-    expect(canRenderJobPosting({ ...job, expiresAt: '2026-12-05' }, ALL_ON, [verifiedRecruiter], NOW)).toBe(false);
-    expect(canRenderSponsorPlacement({ ...placement, status: 'ended' }, ALL_ON, [verifiedSponsor], NOW)).toBe(false);
-    expect(canRenderInsuranceLegalInfo({ ...insuranceInfo, status: 'withdrawn' }, ALL_ON, [verifiedInsurer])).toBe(false);
+    expect(canRenderJobPosting({ ...job, status: 'draft' }, ALL_ON, [verifiedRecruiter], NOW)).toBe(
+      false,
+    );
+    expect(
+      canRenderJobPosting({ ...job, status: 'closed' }, ALL_ON, [verifiedRecruiter], NOW),
+    ).toBe(false);
+    expect(
+      canRenderJobPosting({ ...job, expiresAt: '2026-12-05' }, ALL_ON, [verifiedRecruiter], NOW),
+    ).toBe(false);
+    expect(
+      canRenderSponsorPlacement({ ...placement, status: 'ended' }, ALL_ON, [verifiedSponsor], NOW),
+    ).toBe(false);
+    expect(
+      canRenderInsuranceLegalInfo({ ...insuranceInfo, status: 'withdrawn' }, ALL_ON, [
+        verifiedInsurer,
+      ]),
+    ).toBe(false);
   });
 
   it('a sponsor placement without bilingual disclosure does not render', () => {
-    expect(canRenderSponsorPlacement({ ...placement, disclosureEn: ' ' }, ALL_ON, [verifiedSponsor], NOW)).toBe(false);
-    expect(canRenderSponsorPlacement({ ...placement, disclosureAr: '' }, ALL_ON, [verifiedSponsor], NOW)).toBe(false);
+    expect(
+      canRenderSponsorPlacement(
+        { ...placement, disclosureEn: ' ' },
+        ALL_ON,
+        [verifiedSponsor],
+        NOW,
+      ),
+    ).toBe(false);
+    expect(
+      canRenderSponsorPlacement({ ...placement, disclosureAr: '' }, ALL_ON, [verifiedSponsor], NOW),
+    ).toBe(false);
   });
 });
 

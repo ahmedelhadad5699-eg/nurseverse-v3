@@ -27,7 +27,9 @@ export const CASE_BRIDGE: Objective = {
 
 /** A lesson has teaching text when at least one section carries a body. */
 export function hasTeaching(lesson: Lesson): boolean {
-  return lesson.sections.some((section) => section.bodyEn.trim().length > 0 || section.bodyAr.trim().length > 0);
+  return lesson.sections.some(
+    (section) => section.bodyEn.trim().length > 0 || section.bodyAr.trim().length > 0,
+  );
 }
 
 function writtenObjectives(lesson: Lesson): Objective[] {
