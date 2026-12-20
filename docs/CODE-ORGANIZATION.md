@@ -83,3 +83,14 @@ approval, full test suite + typecheck evidenced green on the committed tree.
 - TODO/FIXME triage: **zero** TODO/FIXME comments in hand-written code.
   The earlier "32" count was regex false positives (tests asserting
   content has no TODO/placeholder, and the placeholder detector itself).
+- Live v100 source committed to `main` in reviewed batches (docs/config,
+  src, curriculum data; head fff19e96). Excluded: `.github/workflows`
+  (GitHub App lacks workflows permission — owner must sync those two
+  files), binary assets already on main, deleted-locally illustration
+  files (kept on main, not deleted).
+- Rating after this pass: **9/10**. Not yet 10: 245 lint warnings
+  (any/ts-ignore/unused) to burn down, workflows unsynced, and a full
+  jest run evidenced green end-to-end on the committed tree (this pass:
+  tsc clean, eslint 0 errors, prettier clean, jest partial — one
+  formatting-broken registry regex found and fixed, suite timed out
+  under shared CPU before completing).
