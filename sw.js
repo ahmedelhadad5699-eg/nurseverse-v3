@@ -76,9 +76,9 @@
 // for the session, so verified audio appears when it returns.
 // v102 (2026-12-21): composer drafts keep post type + poll options, so a
 // resumed poll/clinical-case draft restores as what it was.
-// v103 (2026-12-21): owner-only gate — every non-owner account is stopped
+// v104 (2026-12-21): owner-only gate — every non-owner account is stopped
 // with 'The platform is currently under development.' (Ahmed's order).
-const SHELL_CACHE = 'nurseverse-v3-shell-v103';
+const SHELL_CACHE = 'nurseverse-v3-shell-v104';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
