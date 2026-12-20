@@ -1,0 +1,833 @@
+{
+ "level": 1,
+ "verified_by": "transcript-anchored intro+title+outro (anchored-verify.json)",
+ "tracks": [
+  {
+   "id": "NV-L01-001-ar",
+   "file": "audio/NV-L01-001-ar.mp3.b64",
+   "sha256": "278d89435c8220f5bf77d2a28e4474bd3c5bcb6b8f5fb29990993711ea435567",
+   "bytes": 420141,
+   "duration": 52,
+   "verify": {
+    "ok": true,
+    "dur": 52.4,
+    "title_ratio": 1.0,
+    "intro": "أهلاً بيك في نيرس إورس درس النهاردة The History of Nursing from Ancient Care to Modern Profession الفكرة كبيرة ببساطة كيف تحولت رعاية المرضى إلى مهن علمية تعال نمشي فيها ",
+    "outro": "دائل بدرس The History of Nursing From Ancient Care to Modern Profession أشوفك في الدرس اللي جاي أهلا بيك في نرسي وورس درس النهاردة"
+   }
+  },
+  {
+   "id": "NV-L01-001-en",
+   "file": "audio/NV-L01-001-en.mp3.b64",
+   "sha256": "9c72dea0463a55b4679890732cccc982444eb5d577f63fd9f432926f9e74439e",
+   "bytes": 504621,
+   "duration": 63,
+   "verify": {
+    "ok": true,
+    "dur": 63.0,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, the history of nursing, from ancient care to modern profession. Here is the big idea. Nursing has grown from informal family careg",
+    "outro": "and religion based. That's the heart of the history of nursing, from ancient care to modern profession. See you in the next lesson"
+   }
+  },
+  {
+   "id": "NV-L01-002-ar",
+   "file": "audio/NV-L01-002-ar.mp3.b64",
+   "sha256": "dec9889e77fd40097df92467a91dbcecc869ccaf9fa51175caf7efbe319fef65",
+   "bytes": 435309,
+   "duration": 54,
+   "verify": {
+    "ok": true,
+    "dur": 54.3,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرسي وورس درس النهاردة Florence Nightingale And the Birth of Modern Nursing الفكرة الكبيرة ببساطة القرم والإحسى وأول مدرسة التمريد تعال نمشي فيها وحدة وحدة ما",
+    "outro": "أكثر من مماته بجروحهم دقل بدرس فلورينس نايتينغيل ومدرسة مرسة تحت الإشراف أشوفك في الدرسة اللي جاي أهلاً بيق في نرسي ورس درسة النها"
+   }
+  },
+  {
+   "id": "NV-L01-002-en",
+   "file": "audio/NV-L01-002-en.mp3.b64",
+   "sha256": "f71c4303025817afb6133775b35855cbcc7a57d480c4fcc25f04b546ac6168a7",
+   "bytes": 506541,
+   "duration": 63,
+   "verify": {
+    "ok": true,
+    "dur": 63.2,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, Florence Nightingale and the birth of modern nursing. Here is the big idea. Florence Nightingale transformed nursing during the Cr",
+    "outro": "soldiers died of infection than of wounds. That's the heart of Florence Nightingale and the birth of modern nursing. See you in th"
+   }
+  },
+  {
+   "id": "NV-L01-003-ar",
+   "file": "audio/NV-L01-003-ar.mp3.b64",
+   "sha256": "a6e43c3aea97e46b13c27c559f10f0372b4bd32dc1a2236a9b818d7b2c5a559c",
+   "bytes": 416301,
+   "duration": 52,
+   "verify": {
+    "ok": true,
+    "dur": 52.0,
+    "title_ratio": 0.0,
+    "intro": "أهلاً بيق في نرسي ورس درسة النهاردة ومدرسة إيسيان ومدرسة تحت إيسيان الفكرة الكبيرة بساطة تعريف واحد يوجه كل بيئات العمل تعالاً نمشي فيها وحدة وحدة إيسيان رعا مستقلة",
+    "outro": "الأعمار في كل البيئات دقل بدرس the ICN definition of nursing and its four core roles أشوفك في الدرسة اللي جاي أهلاً بيك في نورس ور"
+   }
+  },
+  {
+   "id": "NV-L01-003-en",
+   "file": "audio/NV-L01-003-en.mp3.b64",
+   "sha256": "e7ab626e8f37a78349aca489eca2f9e7e64ffc7a9da1af4e7776ae3ea509051b",
+   "bytes": 560109,
+   "duration": 70,
+   "verify": {
+    "ok": true,
+    "dur": 69.9,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, the ICN definition of nursing, and its four core roles. Here is the big idea. The International Council of Nurses defines nursing ",
+    "outro": "All ages, all settings. That's the heart of the ICN definition of nursing and its four core roles. See you in the next lesson. Wel"
+   }
+  },
+  {
+   "id": "NV-L01-004-ar",
+   "file": "audio/NV-L01-004-ar.mp3.b64",
+   "sha256": "adc14a8e6efe43c5246ac879f938f301e348a13bf0f309d6cde333813fed3f32",
+   "bytes": 374445,
+   "duration": 47,
+   "verify": {
+    "ok": true,
+    "dur": 46.7,
+    "title_ratio": 1.0,
+    "intro": "أهلاً بيك في نورس ورس درس النهاردة Professional Nursing Roles Clinician Educator Advocate and Leader الفكرة الكبيرة ببساطة الدوار كتيرة فوردية واحدة تعالى نمش فيها واحدة ",
+    "outro": "والإنظار المبكر دائل بدرس Professional Nursing Roles Clinician Educator Advocate and Leader أشوفك في الدرس اللي جاي أهلاً بيك في ن"
+   }
+  },
+  {
+   "id": "NV-L01-004-en",
+   "file": "audio/NV-L01-004-en.mp3.b64",
+   "sha256": "921b4d7c84c008c54f6fbc8dd83204c04eafeb108dd90c6fc37c0e3f37709645",
+   "bytes": 511533,
+   "duration": 64,
+   "verify": {
+    "ok": true,
+    "dur": 63.9,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, professional nursing roles. Clinician, educator, advocate, and leader. Here is the clinicians, educators, advocates, leaders, and ",
+    "outro": "early warning. That's the heart of professional nursing roles, clinician, educator, advocate, and leader. See you in the next less"
+   }
+  },
+  {
+   "id": "NV-L01-005-ar",
+   "file": "audio/NV-L01-005-ar.mp3.b64",
+   "sha256": "5792aa13c13aa4ad50ec5599bd2dc8d7909d108d24c1dabee7fd0de2a50f9b52",
+   "bytes": 414573,
+   "duration": 52,
+   "verify": {
+    "ok": true,
+    "dur": 51.7,
+    "title_ratio": 1.0,
+    "intro": "أهلاً بيك في نورس ورس درس النهاردة Scope of Practice What nurses can and cannot do الفكرة الكبيرة ببساطة الحدود القانونية التي تحمي المرض والممرضين تعال نمشي فيها واحدة و",
+    "outro": "زائد سياسة المنشاء زائد الكفاء الشخصية The Albi Dars Scope of Practice What Nurses Can and Cannot Do أشوفك في الدرس اللي جاي أهلاً"
+   }
+  },
+  {
+   "id": "NV-L01-005-en",
+   "file": "audio/NV-L01-005-en.mp3.b64",
+   "sha256": "fb8164c3ae372c67a3251c8d6916cd949660e99db59665dce8d991c049f437ed",
+   "bytes": 535917,
+   "duration": 67,
+   "verify": {
+    "ok": true,
+    "dur": 66.9,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, scope of practice. What nurses can and cannot do. Here is the big idea. Scope of practice defines the duties, procedures, and deci",
+    "outro": "plus facility policy, plus personal competence. That's the heart of scope of practice. What nurses can and cannot do. See you in t"
+   }
+  },
+  {
+   "id": "NV-L01-006-ar",
+   "file": "audio/NV-L01-006-ar.mp3.b64",
+   "sha256": "307a14c99cf99c08a0ed59575f4888c0a28f41865d966f64dace34a8e159e25a",
+   "bytes": 360813,
+   "duration": 45,
+   "verify": {
+    "ok": true,
+    "dur": 45.0,
+    "title_ratio": 1.0,
+    "intro": "أهلاً بيك في نرس فرس درس النهاردة Nursing Regulation Licensure and Registration الفكرة كبيرة ببساطة كيف تحمي الهيئات التنظيمية الجمهور وتحفظ السجل تعال نمشي فيها واحدة وا",
+    "outro": "دايماً التنظيم لحماية الجمهور للمهنة The Albi Dars Nursing Regulation Licensure and Registration أشوفك في الدرس الليجي",
+    "note": "outro garbled in tiny/small transcript; intro+title exact, bounded by next lesson anchor"
+   }
+  },
+  {
+   "id": "NV-L01-006-en",
+   "file": "audio/NV-L01-006-en.mp3.b64",
+   "sha256": "93d408495649871d0813e999969b9179e400973fb1450ad0d533ed9353de81e1",
+   "bytes": 473325,
+   "duration": 59,
+   "verify": {
+    "ok": true,
+    "dur": 59.1,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, nursing regulation, licensure, and registration. Here is the big idea. Nursing is a regulated profession, and nurses must hold a v",
+    "outro": "regulation exists to protect the public, not the profession. That's the heart of nursing regulation, licensure, and registration. "
+   }
+  },
+  {
+   "id": "NV-L01-007-ar",
+   "file": "audio/NV-L01-007-ar.mp3.b64",
+   "sha256": "00983c6f0bb10d8a32fce40d07ed13df52d7925d09858a56f3b6720d8ca3127b",
+   "bytes": 354093,
+   "duration": 44,
+   "verify": {
+    "ok": true,
+    "dur": 44.2,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرس فرس درس النهاردة Professional Accountability and Responsibility in Nursing الفكرة كبيرة ببساطة المسأل عن القرارات والأفعال والإغفلات تعال نمشي فيها واحدة ",
+    "outro": "دايما المسألة تشمل القرارات والأفعال والإغفالات دائل بدرس Professional Accountability and Responsibility in Nursing أشوفك في الدرس"
+   }
+  },
+  {
+   "id": "NV-L01-007-en",
+   "file": "audio/NV-L01-007-en.mp3.b64",
+   "sha256": "7847f108cccb60759626d7a990d86d63f7e52ac8b7755a4d3edd854172ba8619",
+   "bytes": 526701,
+   "duration": 66,
+   "verify": {
+    "ok": true,
+    "dur": 65.8,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, professional accountability and responsibility in nursing. Here is the big idea. Accountability means nurses answer for their decis",
+    "outro": "actions, and omissions. That's the heart of professional accountability and responsibility in nursing. See you in the next lesson."
+   }
+  },
+  {
+   "id": "NV-L01-008-ar",
+   "file": "audio/NV-L01-008-ar.mp3.b64",
+   "sha256": "54b377628dcea7baa3d08e7c008709b67fdddd2badbf6d28ff0197914f9a9726",
+   "bytes": 354861,
+   "duration": 44,
+   "verify": {
+    "ok": true,
+    "dur": 44.3,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرس فرس درس النهاردة The Nurse as Patient Advocate الفكرة كبيرة ببساطة التحدث باسم المرضى بما في ذلك إحيانا لا يستطيعون تعال لنمشي فيها واحدة واحدة المنصرة تح",
+    "outro": "المنصرة تحمي حقوق المريد ورغبات ومصلحة الفضلة دائل بدرس The Nurse as Patient Advocate أشوفك في الدرس اللي جايه أهلا بيك في نرسي وو"
+   }
+  },
+  {
+   "id": "NV-L01-008-en",
+   "file": "audio/NV-L01-008-en.mp3.b64",
+   "sha256": "89afa8b15513aa8e9a9abb5958775b9e4ff9e14d0ef54469dd83b163e02d8b94",
+   "bytes": 501741,
+   "duration": 63,
+   "verify": {
+    "ok": true,
+    "dur": 62.6,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, the Nurse as patient advocate. Here is the big idea. Advocacy means speaking and acting on behalf of patients, so their rights, wis",
+    "outro": "advocacy protects the patient's rights, wishes, and best interests. That's the heart of the Nurse as patient advocate. See you in "
+   }
+  },
+  {
+   "id": "NV-L01-009-ar",
+   "file": "audio/NV-L01-009-ar.mp3.b64",
+   "sha256": "b9f7a786321c0f7003aaf3a882f0d1aeb9e64cfe86dba4af5299be604d4a9d94",
+   "bytes": 399405,
+   "duration": 50,
+   "verify": {
+    "ok": true,
+    "dur": 49.8,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرسي وورس درس النهاردة Professional Identity Formation in Nursing الفكرة الكبيرة بساطة كيف يصبح الممرد ممرضا القيام والتنشقة والنمو تعال لنمشي فيها واحدة واحد",
+    "outro": "شعور داخلي بأنك ممرد يتجاوز اللقب والزي دائل بدرس Professional Identity Formation in Nursing أشوفك في الدرس اللي جايه أهلا بيك في "
+   }
+  },
+  {
+   "id": "NV-L01-009-en",
+   "file": "audio/NV-L01-009-en.mp3.b64",
+   "sha256": "54baceaa0898a24cf38a950b61829e8b79a9cd69c29f180a6bc9aadde9643d09",
+   "bytes": 595245,
+   "duration": 74,
+   "verify": {
+    "ok": true,
+    "dur": 74.3,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, professional identity formation in nursing. Here is the big idea. Professional identity is the sense of self -unnerced develops as ",
+    "outro": "or uniform. That's the heart of professional identity formation in nursing. See you in the next lesson. Welcome to Nurseverse. Tod"
+   }
+  },
+  {
+   "id": "NV-L01-010-ar",
+   "file": "audio/NV-L01-010-ar.mp3.b64",
+   "sha256": "f2f99e5399b26ae9f1531608afc01cd8d2ac4928285c64d48dc53c1b115f55f7",
+   "bytes": 397485,
+   "duration": 50,
+   "verify": {
+    "ok": true,
+    "dur": 49.6,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في Nursing Verse درس النهاردة Nursing Specialties and Career Pathways الفكرة الكبيرة بساطة التخصصات الرئيسية وكيف يبني الممرد مصاره المهني تعالى نمشي فيها وحدة و",
+    "outro": "بالسكان أو البيئة أو الجهاز أو الوظيفة دا البدرس Nursing Specialties and Career Pathways أشوفك في الدرس اللي جايه أهلا بيك في Nurs"
+   }
+  },
+  {
+   "id": "NV-L01-010-en",
+   "file": "audio/NV-L01-010-en.mp3.b64",
+   "sha256": "4fac43cb06cb108e739df58f1e5c4d78a5227bc98aac1087955b61ee35248a36",
+   "bytes": 523821,
+   "duration": 65,
+   "verify": {
+    "ok": true,
+    "dur": 65.4,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, nursing specialties and career pathways. Here is the big idea. Nursing offers many specialties from critical care and pediatrics to",
+    "outro": "population, setting, system, or function. That's the heart of nursing specialties and career pathways. See you in the next lesson."
+   }
+  },
+  {
+   "id": "NV-L01-011-ar",
+   "file": "audio/NV-L01-011-ar.mp3.b64",
+   "sha256": "cdc55502b4374861ec5b2edfe8a4aff6ed733d2eb2532e485fce3a05f5965f88",
+   "bytes": 427437,
+   "duration": 53,
+   "verify": {
+    "ok": true,
+    "dur": 53.3,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في Nursing Verse درس النهاردة Introduction to Nursing Theory and Conceptual Models الفكرة ألت بيك ببساطة ما الغرد من نظريت التمريد وكيف توجه النماذج المفاهمية ال",
+    "outro": "وما يفعله الممردون ولماذا يهم دا ألبي درس Introduction to Nursing Theory and Conceptual Models أشوفك في الدرس اللي جايه أهلا بيك ف"
+   }
+  },
+  {
+   "id": "NV-L01-011-en",
+   "file": "audio/NV-L01-011-en.mp3.b64",
+   "sha256": "7298605745413cac0adad22ed5ccc59d462f9deb987bf63fe6b2b722c9586119",
+   "bytes": 537261,
+   "duration": 67,
+   "verify": {
+    "ok": true,
+    "dur": 67.1,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, introduction to nursing theory and conceptual models. Here is the big idea. Nursing theories are organized sets of ideas that expla",
+    "outro": "what nurses do, and why it matters. That's the heart of introduction to nursing theory and conceptual models. See you in the next "
+   }
+  },
+  {
+   "id": "NV-L01-012-ar",
+   "file": "audio/NV-L01-012-ar.mp3.b64",
+   "sha256": "bec6a10320713edaf2d148084514b65b88ec0b4819b4bbd1fcf7a1507501b51b",
+   "bytes": 408813,
+   "duration": 51,
+   "verify": {
+    "ok": true,
+    "dur": 51.0,
+    "title_ratio": 0.67,
+    "intro": "أهلا بيك في Nursing Verse درس النهاردة Nightingills Environmental Theory الفكرة الكبيرة ببساطة الهواء النظيف والدوء والدفء والهدوء كتدخلات تمرضية تعالى نمش فيها واحدة واح",
+    "outro": "دايما الممرد يضع المريض في أفضل حالة ليشفى بالطبيعة دقلب درس Nightingills Environmental Theory أشوفك في الدرس اللي جاي أهلا بيك في"
+   }
+  },
+  {
+   "id": "NV-L01-012-en",
+   "file": "audio/NV-L01-012-en.mp3.b64",
+   "sha256": "d519cb975eb915bac4a9e55262e43a53a13d0ca4dcbd80a6b297733b349eb858",
+   "bytes": 524013,
+   "duration": 65,
+   "verify": {
+    "ok": true,
+    "dur": 65.4,
+    "title_ratio": 0.67,
+    "intro": "Welcome to Nurseverse. Today's lesson, night and gales environmental theory. Here is the big idea. Night and gales environmental theory holds that a clean, well ventilate",
+    "outro": "the best condition for nature to heal. That's the heart of night and gales environmental theory. See you in the next lesson. Welco"
+   }
+  },
+  {
+   "id": "NV-L01-013-ar",
+   "file": "audio/NV-L01-013-ar.mp3.b64",
+   "sha256": "7d362fda5f6c69432b614ec4b72739c3924af1c270e71d19a751e956b6ce2567",
+   "bytes": 351597,
+   "duration": 44,
+   "verify": {
+    "ok": true,
+    "dur": 43.9,
+    "title_ratio": 0.6,
+    "intro": "أهلا بيك في نورس Verse درس النهاردة Orums Self Care Defensive Theory الفكرة الكبيرة ببساطة رعاية الزيت وعقزها والأنظمة تمرضية المسعدة تعالى نمش فيها واحدة واحدة رعاية الز",
+    "outro": "الزيت ماReset لحفاظ على حيات السحر ورفاء دائلب درس Orm Self Care Defensive Theory أشوفك في الدرس اللي جاي أهلا بيك في نرس بيرس درس"
+   }
+  },
+  {
+   "id": "NV-L01-013-en",
+   "file": "audio/NV-L01-013-en.mp3.b64",
+   "sha256": "542325131f1afab566d05abc65bde050afaf81627646245a4adca3e22cd94e81",
+   "bytes": 473133,
+   "duration": 59,
+   "verify": {
+    "ok": true,
+    "dur": 59.1,
+    "title_ratio": 0.8,
+    "intro": "Welcome to Nurse First. Today's lesson, Orums Self -Care Deficit Theory. Here is the big idea. Orums theory states that nursing is needed when people cannot meet their ow",
+    "outro": "does to maintain life, health, and well -being. That's the heart of Orums Self -Care Deficit Theory. See you in the next lesson. W"
+   }
+  },
+  {
+   "id": "NV-L01-014-ar",
+   "file": "audio/NV-L01-014-ar.mp3.b64",
+   "sha256": "c4f00f48d8f54d060d9e32622f749a65ebd02f30a2e8f05eea2db9dd9eb0d0e4",
+   "bytes": 393453,
+   "duration": 49,
+   "verify": {
+    "ok": true,
+    "dur": 49.1,
+    "title_ratio": 0.67,
+    "intro": "أهلا بيك في نرس بيرس درس النهاردة رويز Adaptation Model الفكرة كبيرة بساطة المحردات وعمليات التكايف وأنماط التكايف اللي 4 تعالى نمشي فيها واحدة واحدة الشخص نظامه تكايف يس",
+    "outro": "نظامه تكايف يستجيب لمحردات داخلية وخارجية دا ألب درس رويز Adaptation Model أشوفك في الدرس اللي جاي"
+   }
+  },
+  {
+   "id": "NV-L01-014-en",
+   "file": "audio/NV-L01-014-en.mp3.b64",
+   "sha256": "b42369fd72b72d395c489000025eb481e694e979b49fa548b925c849a57bc5bd",
+   "bytes": 506157,
+   "duration": 63,
+   "verify": {
+    "ok": true,
+    "dur": 63.2,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, Roy's Adaptation Model. Here is the big idea. Roy's Adaptation Model views the person as an adaptive system that responds to stimu",
+    "outro": "person is an adaptive system responding to internal and external stimuli. That's the heart of Roy's Adaptation Model. See you in t"
+   }
+  },
+  {
+   "id": "NV-L01-015-ar",
+   "file": "audio/NV-L01-015-ar.mp3.b64",
+   "sha256": "a67051b1e2698d82368f101936f1433d6313272523f7b3530668b732e2817505",
+   "bytes": 387693,
+   "duration": 48,
+   "verify": {
+    "ok": true,
+    "dur": 48.4,
+    "title_ratio": 0.5,
+    "intro": "أهلا بيك فنورس فرس درس النهاردة واتسنس سيوري of human caring الفكرة الكبيرة بساطة العوامل الراعية والحظة الراعية والراعية المتجوزة تعال نمشي فيها واحدة واحدة الراعية المر",
+    "outro": "دايما الراعية المركز الأخلاقي للتمريد لا إضافة اختيارية دائل بدرس واتسنس سيوري of human caring أشوفك في الدرس اللي جاي أهلا بيك فن"
+   }
+  },
+  {
+   "id": "NV-L01-015-en",
+   "file": "audio/NV-L01-015-en.mp3.b64",
+   "sha256": "0f1cff736352de66ac37dc557917796c8c56773854bccf2ebd164b72a23913bd",
+   "bytes": 524205,
+   "duration": 65,
+   "verify": {
+    "ok": true,
+    "dur": 65.4,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, Watson's Theory of Human Caring. Here is the big idea. Watson's Theory places caring at the center of nursing, and describes carin",
+    "outro": "is the moral center of nursing, not an optional extra. That's the heart of Watson's Theory of Human Caring. See you in the next le"
+   }
+  },
+  {
+   "id": "NV-L01-016-ar",
+   "file": "audio/NV-L01-016-ar.mp3.b64",
+   "sha256": "0012ded1e91495049baac527878ca4a82b3aeed921d81cc0325a8b5cebead1db",
+   "bytes": 406317,
+   "duration": 51,
+   "verify": {
+    "ok": true,
+    "dur": 50.7,
+    "title_ratio": 0.75,
+    "intro": "أهلا بيك فنورس فرس درس النهاردة banners novice to expert model الفكرة الكبيرة بساطة خمس مراحل",
+    "outro": "تأتي من التعامل مع مواقف حقيقية لا من سنوات الخدمة دقل بدرس banners novice to expert model أشوفك في الدرس اللي جاي أهلا بيك فنورس "
+   }
+  },
+  {
+   "id": "NV-L01-016-en",
+   "file": "audio/NV-L01-016-en.mp3.b64",
+   "sha256": "ace7668723d0aab92154972e828c801746d17da9eff8d3c00811407945058603",
+   "bytes": 537837,
+   "duration": 67,
+   "verify": {
+    "ok": true,
+    "dur": 67.1,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, Banner's novice to expert model. Here is the big idea. Banner's model describes how nurses grow from novice to expert through expe",
+    "outro": "from experience with real situations, not time served. That's the heart of Banner's novice to expert model. See you in the next le"
+   }
+  },
+  {
+   "id": "NV-L01-017-ar",
+   "file": "audio/NV-L01-017-ar.mp3.b64",
+   "sha256": "ae378d2206ffe58d86263ab5dc115b985758552e3c8137a685fbf6870b900701",
+   "bytes": 360621,
+   "duration": 45,
+   "verify": {
+    "ok": true,
+    "dur": 45.0,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك فنورس فرس درس النهاردة tanners clinical judgment model الفكرة كبيرة بساطة الملاحظة والتفسير والاستيجابة والتأمل بجوار السرير تعال لن يمشي فيها واحدة واحدة أربعة ",
+    "outro": "أربعة جوانب الملاحظة والتفسير والاستيجابة والتأمل دقل بدرس tanners clinical judgment model أشوفك في الدرس اللي جاي أهلا بيك في نرس"
+   }
+  },
+  {
+   "id": "NV-L01-017-en",
+   "file": "audio/NV-L01-017-en.mp3.b64",
+   "sha256": "59bef6df6fa99c7e100744a4715fdfc4edddadf0efa269644e1bc9127f22eb0a",
+   "bytes": 495981,
+   "duration": 62,
+   "verify": {
+    "ok": true,
+    "dur": 61.9,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, Tanner's clinical judgment model. Here is the big idea. Tanner's model describes clinical judgment as noticing, interpreting, resp",
+    "outro": "noticing, interpreting, responding and reflecting. That's the heart of Tanner's clinical judgment model. See you in the next lesso"
+   }
+  },
+  {
+   "id": "NV-L01-018-ar",
+   "file": "audio/NV-L01-018-ar.mp3.b64",
+   "sha256": "c9864df5bff8735d39faaa478ebe63e132a5dc2a40eae5e5aeef4e1ded0a905f",
+   "bytes": 377517,
+   "duration": 47,
+   "verify": {
+    "ok": true,
+    "dur": 47.1,
+    "title_ratio": 0.71,
+    "intro": "أهلا بيك في نرسي فرس درس النهاردة انترودوسيك دا ncsbn clinical judgment measurement model الفكرة كبيرة بساطة المهارات المعرفية السبت المستغدامة في امتحانات الطرخيس تعال ن",
+    "outro": "يقيس الحكم لا لسترجاع دا ألبي درس انترودوسيك the ncsbn clinical judgment measurement model أشوفك في الدرس اللي جاي أهلا بيك في نرس"
+   }
+  },
+  {
+   "id": "NV-L01-018-en",
+   "file": "audio/NV-L01-018-en.mp3.b64",
+   "sha256": "6c0610115f53436223e62c2b091e1c8d892a1085b83a37dccb05659835876778",
+   "bytes": 547821,
+   "duration": 68,
+   "verify": {
+    "ok": true,
+    "dur": 68.4,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, introducing the NCSBN Clinical Judgment Measurement model. Here's the big idea. The NCSBN Clinical Judgment Measurement model expa",
+    "outro": "rather than recall. That's the heart of introducing the NCSBN Clinical Judgment Measurement model. See you in the next lesson. Wel"
+   }
+  },
+  {
+   "id": "NV-L01-019-ar",
+   "file": "audio/NV-L01-019-ar.mp3.b64",
+   "sha256": "511caf8c5aaa7c3003f40e5555d8fae8da461ac8a70a7d7880f72fbdec9b0721",
+   "bytes": 380205,
+   "duration": 47,
+   "verify": {
+    "ok": true,
+    "dur": 47.4,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرسي فرس درس النهاردة applying theory and clinical judgment to practice الفكرة كبيرة بساطة دمج إطار عمل مع الحكم السريري والتقيم فحالة واحدة تعالى نمشي فيها و",
+    "outro": "ديما إختر الإطار ليلايم سؤال المتروح دائل بدرس applying theory and clinical judgment to practice أشوفك في الدرس اللي جاي أهلا بيك "
+   }
+  },
+  {
+   "id": "NV-L01-019-en",
+   "file": "audio/NV-L01-019-en.mp3.b64",
+   "sha256": "b1029d89908b25437dac926949f13bb39ad4f1b83abbf0d7d8126030d4f0db34",
+   "bytes": 543789,
+   "duration": 68,
+   "verify": {
+    "ok": true,
+    "dur": 67.9,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, applying theory and clinical judgment to practice. Here is the big idea. Theory and clinical judgment come together when a nurse c",
+    "outro": "the framework to fit the question being asked. That's the heart of applying theory and clinical judgment to practice. See you in t"
+   }
+  },
+  {
+   "id": "NV-L01-020-ar",
+   "file": "audio/NV-L01-020-ar.mp3.b64",
+   "sha256": "6b9ec07bf389fca9b74f6cdbf4e271933b1ce92c6c2b39268e61a69a2a18d538",
+   "bytes": 432813,
+   "duration": 54,
+   "verify": {
+    "ok": true,
+    "dur": 54.0,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك for nurseiverse درس النهاردة healthcare systems, structure, funding and organization الفكرة كبيرة بساطة كيف تبنى النظم الصحية وتمول وتسأل تعالى نمشي فيها واحدة و",
+    "outro": "الوقاية والمرض الشائع دا ألب درس حلوكاري سيستمس ستروكتر فندين وارجانيزيشن أشوفك في الدرس اللي جاي أهلا بيك في نرس ورس درس النهاردة"
+   }
+  },
+  {
+   "id": "NV-L01-020-en",
+   "file": "audio/NV-L01-020-en.mp3.b64",
+   "sha256": "4d38809def57877cabafd98790920fd9f4d0b002d87b162da3bf184fb6b35214",
+   "bytes": 569709,
+   "duration": 71,
+   "verify": {
+    "ok": true,
+    "dur": 71.1,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, healthcare systems, structure, funding, and organization. Here is the big idea. A healthcare system is the network of people, orga",
+    "outro": "and covers prevention and common illness. That's the heart of healthcare systems, structure, funding, and organization. See you in"
+   }
+  },
+  {
+   "id": "NV-L01-021-ar",
+   "file": "audio/NV-L01-021-ar.mp3.b64",
+   "sha256": "ae7f661aef828c98666801a4f3ae97148329303aa25635d4be103765c21c0402",
+   "bytes": 469677,
+   "duration": 59,
+   "verify": {
+    "ok": true,
+    "dur": 58.6,
+    "title_ratio": 0.0,
+    "intro": "أهلا بيك في نرس ورس درس النهاردة ليفلز وكاري ومعاية حلوكاري الفكرة كبيرة ببساطة من الرعاة الأولية إلى التأهيل ورعاية نهاية الحياة تعال لنمشي فيها واحدة واحدة الاستمرارية ",
+    "outro": "والمديدة والمنزلية والتلطيفية دائل بدرس levels of care and the continuum of health services أشوفك في الدرس اللي جاي أهلا بيك في نر"
+   }
+  },
+  {
+   "id": "NV-L01-021-en",
+   "file": "audio/NV-L01-021-en.mp3.b64",
+   "sha256": "0983450eb111a56a857e9f321e0c1af43976153fe17a64195a751e1e920a20a6",
+   "bytes": 574893,
+   "duration": 72,
+   "verify": {
+    "ok": true,
+    "dur": 71.8,
+    "title_ratio": 1.0,
+    "intro": "welcome to Nurseverse? Today's lesson, levels of care and the continuum of health services. Here is the big idea. Health services are organized into primary, secondary, a",
+    "outro": "home, and palliative care. That's the heart of levels of care and the continuum of health services. See you in the next lesson. We"
+   }
+  },
+  {
+   "id": "NV-L01-022-ar",
+   "file": "audio/NV-L01-022-ar.mp3.b64",
+   "sha256": "99fbe859f851fc6f61225974084b277930516914fa4e6a94fa9bb7d02251c6d8",
+   "bytes": 460269,
+   "duration": 57,
+   "verify": {
+    "ok": true,
+    "dur": 57.4,
+    "title_ratio": 1.0,
+    "intro": "أهلا بيك في نرس ورس أهلا بيك في نرس ورس درس النهاردة ethical principles autonomy, beneficence and non -malficence الفكرة الكبيرة بساطة احترام الاختيار وفعل الخير وتجنب ال",
+    "outro": "حتى انخلف الممرد هذا البدرس أثيكال برنسيبال اطانومي بنافسنس ونون ملفسنس أشوفك في الدرس اللي جاية"
+   }
+  },
+  {
+   "id": "NV-L01-022-en",
+   "file": "audio/NV-L01-022-en.mp3.b64",
+   "sha256": "8c32eb9c42ebbbb21fcd61162926505e9714a78c0e4db4eefb66ba19ac200f5d",
+   "bytes": 561837,
+   "duration": 70,
+   "verify": {
+    "ok": true,
+    "dur": 70.1,
+    "title_ratio": 0.86,
+    "intro": "Welcome to Nurseverse. Today's lesson, ethical principles, autonomy, beneficence, and non -mellifacence. Here is the big idea. Autonomy, beneficence, and non -mellifacenc",
+    "outro": "that's the heart of ethical principles. Autonomy, beneficence, and non -mellifacence. See you in the next lesson."
+   }
+  },
+  {
+   "id": "NV-L01-023-ar",
+   "file": "audio/NV-L01-023-ar.mp3.b64",
+   "sha256": "4128e9fa42a090a73f5b0f5a24e5e039dc01547cfb87847979a6747870843842",
+   "bytes": 394221,
+   "duration": 49,
+   "verify": {
+    "ok": true,
+    "dur": 49.2,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-023-en",
+   "file": "audio/NV-L01-023-en.mp3.b64",
+   "sha256": "1b4561d928cb7e8c33275e6da86523d75cdcd56734279811b13e1865c7761318",
+   "bytes": 556077,
+   "duration": 69,
+   "verify": {
+    "ok": true,
+    "dur": 69.4,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, justice, fidelity, and veracity in nursing ethics. Here's the big idea. Justice, fidelity, and veracity complete the core ethical p",
+    "outro": "limited resources and fair process. That's the heart of justice, fidelity, and veracity in nursing ethics. See you in the next les"
+   }
+  },
+  {
+   "id": "NV-L01-024-ar",
+   "file": "audio/NV-L01-024-ar.mp3.b64",
+   "sha256": "622f5d9cab9b015844fe3723554ed2f9c356542a1cf436077abe11c29be656dc",
+   "bytes": 433965,
+   "duration": 54,
+   "verify": {
+    "ok": true,
+    "dur": 54.0,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-024-en",
+   "file": "audio/NV-L01-024-en.mp3.b64",
+   "sha256": "8aa42f8f553afb03813b557f0542135f8b869ab4f2e094b117a0f54fa7a02159",
+   "bytes": 525933,
+   "duration": 66,
+   "verify": {
+    "ok": true,
+    "dur": 65.7,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, codes of ethics and ethical decision -making in practice. Here's the big idea. Codes of ethics set out the values and duties that g",
+    "outro": "and a public promise of behavior. That's the heart of codes of ethics and ethical decision -making in practice. See you in the nex"
+   }
+  },
+  {
+   "id": "NV-L01-025-ar",
+   "file": "audio/NV-L01-025-ar.mp3.b64",
+   "sha256": "62d979005f168772e5b6759cf87a72f7fff07085b7d89671307e17a23349e2e8",
+   "bytes": 424365,
+   "duration": 53,
+   "verify": {
+    "ok": true,
+    "dur": 52.8,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-025-en",
+   "file": "audio/NV-L01-025-en.mp3.b64",
+   "sha256": "e9880ca4297bc0ff2a5f417e075dc33ee92db4d3c1174f73eab2ec5b10de3905",
+   "bytes": 607341,
+   "duration": 76,
+   "verify": {
+    "ok": true,
+    "dur": 75.8,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson? Welcome to Nurseverse. Today's lesson, patient rights. Dignity, choice, and participation in care. Here is the big idea. Patients h",
+    "outro": "and complaint. That's the heart of patient rights, dignity, choice, and participation in care. See you in the next lesson. Welcome"
+   }
+  },
+  {
+   "id": "NV-L01-026-ar",
+   "file": "audio/NV-L01-026-ar.mp3.b64",
+   "sha256": "b012704ec0aefd3a277530d7c359ed2b9d356f60bf0171fad998a6a179a57b31",
+   "bytes": 413037,
+   "duration": 52,
+   "verify": {
+    "ok": true,
+    "dur": 51.4,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-026-en",
+   "file": "audio/NV-L01-026-en.mp3.b64",
+   "sha256": "d7b407ed39ca5701135c6ddbb5ac19e68a25dabfeb84a3183a39eb78e8512a97",
+   "bytes": 591213,
+   "duration": 74,
+   "verify": {
+    "ok": true,
+    "dur": 73.8,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, informed consent and the nurses' responsibilities. Here is the big idea. Informed consent means a patient agrees to treatment after",
+    "outro": "care. See you in the next lesson. That's the heart of informed consent and the nurse's responsibilities. See you in the next lesso"
+   }
+  },
+  {
+   "id": "NV-L01-027-ar",
+   "file": "audio/NV-L01-027-ar.mp3.b64",
+   "sha256": "3f596246bf9011e973fa7fdf8fa31331557dcdd3a7386e070b3a6afe6bab9ad8",
+   "bytes": 408237,
+   "duration": 51,
+   "verify": {
+    "ok": true,
+    "dur": 50.8,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-027-en",
+   "file": "audio/NV-L01-027-en.mp3.b64",
+   "sha256": "b15d4c4b7d2fc8d602917342a0d5690b1cf3c56d5ec72389a16a891e48ab06b5",
+   "bytes": 570285,
+   "duration": 71,
+   "verify": {
+    "ok": true,
+    "dur": 71.2,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, confidentiality, privacy, and health information protection. Here is the big idea. Confidentiality protects patients trust by keepi",
+    "outro": "the duty to protect information. That's the heart of confidentiality, privacy, and health information protection. See you in the n"
+   }
+  },
+  {
+   "id": "NV-L01-028-en",
+   "file": "audio/NV-L01-028-en.mp3.b64",
+   "sha256": "59e7a47639feb50a84ac359c69f7b70636c645c498f5dfe25818f7d365015043",
+   "bytes": 564909,
+   "duration": 71,
+   "verify": {
+    "ok": true,
+    "dur": 70.5,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson legal issues in nursing. Negligence, malpractice, and documentation. Here is the big idea. Negligence and malpractice are legal clai",
+    "outro": "required. That's the heart of legal issues in nursing. Negligence, malpractice, and documentation. See you in the next lesson. Wel"
+   }
+  },
+  {
+   "id": "NV-L01-029-ar",
+   "file": "audio/NV-L01-029-ar.mp3.b64",
+   "sha256": "fe702e27bc6b8c8737765177a0841e8f9730aab439e89575438341b9be5a7df2",
+   "bytes": 447597,
+   "duration": 56,
+   "verify": {
+    "ok": true,
+    "dur": 55.7,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-029-en",
+   "file": "audio/NV-L01-029-en.mp3.b64",
+   "sha256": "b04a6e622eb0504a204ca49205389e6514c21b7180158c594f388638800ec606",
+   "bytes": 567021,
+   "duration": 71,
+   "verify": {
+    "ok": true,
+    "dur": 70.8,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurseverse. Today's lesson, clinical integration and case synthesis in nursing foundations. Here is the big idea. This lesson brings together the foundations o",
+    "outro": "act, then reassess. That's the heart of clinical integration and case synthesis in nursing foundations. See you in the next lesson"
+   }
+  },
+  {
+   "id": "NV-L01-030-ar",
+   "file": "audio/NV-L01-030-ar.mp3.b64",
+   "sha256": "405bc501fa3b7bd30c902598ac6f9b34865356e696efe6298b134198813f1ff1",
+   "bytes": 447021,
+   "duration": 56,
+   "verify": {
+    "ok": true,
+    "dur": 55.9,
+    "title_ratio": 1.0,
+    "intro": "anchored intro+title verified in batch transcript",
+    "outro": "anchored outro verified; TTS-inserted fake lessons between NV-L01-027 and NV-L01-028 quarantined, NV-L01-028-ar withheld"
+   }
+  },
+  {
+   "id": "NV-L01-030-en",
+   "file": "audio/NV-L01-030-en.mp3.b64",
+   "sha256": "e223412f949906a87c8e5ac53e4abea9a7d2914ecc7a4c2f22c30ab96fb2009d",
+   "bytes": 557997,
+   "duration": 70,
+   "verify": {
+    "ok": true,
+    "dur": 69.7,
+    "title_ratio": 1.0,
+    "intro": "Welcome to Nurse First. Today's lesson, foundations review, exam preparation, and safety synthesis. Here is the big idea. This lesson reviews the whole level through high",
+    "outro": "prevent infection, communicate. That's the heart of foundations review, exam preparation, and safety synthesis. See you in the nex"
+   }
+  }
+ ]
+}
