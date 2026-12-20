@@ -19,16 +19,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which question is open-ended?",
         questionAr: "أي سؤال من الأسئلة التالية مفتوح؟",
         options: [
-          "Is the pain sharp or dull?",
+          "Is the pain you feel sharp or dull in nature?",
           "Tell me what brought you to hospital today.",
-          "Have you ever had surgery?",
-          "Do you take any medicines at home?"
+          "Have you ever had surgery in your life before?",
+          "Do you take any specific medicines at home?"
         ],
         optionsAr: [
-          "هل الألم حاد أم خفيف؟",
+          "هل الألم الذي تشعر به حاد أم خفيف في طبيعته؟",
           "أخبرني بما أتى بك إلى المستشفى اليوم.",
-          "هل أجريت أي جراحة من قبل؟",
-          "هل تتناول أي أدوية في البيت؟"
+          "هل أجريت أي عملية جراحية في حياتك من قبل؟",
+          "هل تتناول أي أدوية محددة في المنزل؟"
         ],
         correctIndex: 1,
         explanation: "An open-ended question invites the patient to describe the problem in their own words; the other three can be answered with one word or a yes or no.",
@@ -39,16 +39,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The chief complaint is recorded in the patient’s own words mainly to:",
         questionAr: "تُسجَّل الشكوى الرئيسية بكلمات المريض أساساً من أجل:",
         options: [
-          "keep the record shorter",
-          "avoid writing objective data",
+          "keep the medical record entry shorter by omitting descriptive details",
+          "avoid writing objective data in the chart to save documentation time",
           "preserve the meaning and emphasis the patient intended",
-          "satisfy the pharmacy request"
+          "satisfy the pharmacy request for medication history with a brief list"
         ],
         optionsAr: [
-          "إبقاء السجل أقصر",
-          "تجنب كتابة البيانات الموضوعية",
+          "إبقاء إدخال السجل الطبي أقصر بإغفال التفاصيل الوصفية",
+          "تجنب كتابة البيانات الموضوعية في الرسم البياني لتوفير وقت التوثيق",
           "الحفاظ على المعنى والتركيز اللذين قصدهما المريض",
-          "تلبية طلب الصيدلية"
+          "تلبية طلب الصيدلية لتاريخ الأدوية بقائمة موجزة"
         ],
         correctIndex: 2,
         explanation: "Verbatim wording keeps the patient’s emphasis and choice of words, which a paraphrase can lose; objective data is documented separately, not instead.",
@@ -59,15 +59,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient says only \"I feel awful\". The nurse’s best next response is:",
         questionAr: "مريض يقول فقط \"أشعر بأنني سيئ جداً\". أفضل رد للممرض هو:",
         options: [
-          "You should not use that word.",
-          "When did you last eat?",
-          "I will call the doctor now.",
+          "You should not use that kind of language while you are here",
+          "When did you last eat a solid meal before feeling this way",
+          "I will call the doctor right now to come and see you",
           "Tell me more about how it feels awful."
         ],
         optionsAr: [
-          "يجب ألا تستخدم هذه الكلمة.",
-          "متى أكلت آخر مرة؟",
-          "سأتصل بالطبيب الآن.",
+          "يجب ألا تستخدم هذا النوع من اللغة بينما أنت هنا",
+          "متى أكلت آخر وجبة صلبة قبل أن تشعر بهذا الشكل",
+          "سأستدعي الطبيب الآن ليأتي ويراك",
           "أخبرني المزيد عن شعورك بهذا السوء."
         ],
         correctIndex: 3,
@@ -99,16 +99,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A trained interpreter is helping with the history of a patient who speaks little English. The nurse should:",
         questionAr: "يساعد مترجم مدرب في أخذ تاريخ مريض لا يتحدث الإنجليزية جيداً. على الممرض أن:",
         options: [
-          "ask the interpreter to judge whether the patient is reliable",
+          "ask the interpreter to judge if the patient is reliable historian",
           "speak to the patient directly and let the interpreter translate",
-          "use the patient’s young child to save time",
-          "address all remarks to the interpreter in the third person"
+          "use the patient's young child to save time during the visit today",
+          "address all remarks to the interpreter in the third person form"
         ],
         optionsAr: [
-          "طلب تقييم المترجم عما إذا كان المريض موثوقاً",
+          "اطلب من المترجم الحكم على ما إذا كان المريض مؤرخاً موثوقاً",
           "التحدث إلى المريض مباشرة والسماح للمترجم بالترجمة",
-          "استخدام طفل المريض الصغير لتوفير الوقت",
-          "توجيه جميع الملاحظات إلى المترجم بصيغة الغائب"
+          "استخدم طفل المريض الصغير لتوفير الوقت خلال الزيارة اليوم",
+          "وجّه جميع الملاحظات للمترجم بصيغة الغائب الرسمية"
         ],
         correctIndex: 1,
         explanation: "Speaking to the patient keeps the relationship and the accuracy of the exchange with the person receiving care; judging reliability and using a child both distort or harm it.",
@@ -119,16 +119,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient one hour after surgery is in severe pain and cannot finish the history. The nurse should:",
         questionAr: "مريض بعد ساعة من الجراحة يعاني ألماً شديداً ولا يستطيع إكمال التاريخ. على الممرض أن:",
         options: [
-          "postpone the whole history until discharge",
-          "document that the patient was uncooperative",
+          "postpone the whole history until the patient is discharged home later",
+          "document that the patient was uncooperative during the assessment now",
           "take the essential history now and complete the rest after analgesia",
-          "ask a relative to answer for the patient"
+          "ask a relative to answer for the patient about the symptoms present"
         ],
         optionsAr: [
-          "تأجيل التاريخ بأكمله حتى خروج المريض",
-          "توثيق أن المريض لم يكن متعاوناً",
+          "أجل التاريخ الكامل حتى يتم خروج المريض للمنزل لاحقاً",
+          "وثق أن المريض كان غير متعاون أثناء التقييم الآن",
           "أخذ التاريخ الأساسي الآن وإكمال الباقي بعد مسكنات الألم",
-          "طلب الإجابة من قريب للمريض نيابة عنه"
+          "اطلب من أحد الأقارب الإجابة عن المريض حول الأعراض الموجودة"
         ],
         correctIndex: 2,
         explanation: "The urgent items can be obtained briefly, and analgesia restores the ability to give an accurate account; labelling the patient uncooperative is both wrong and unsafe.",
@@ -139,15 +139,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which question is leading?",
         questionAr: "أي سؤال من التالية يعد سؤالاً موجِّهاً؟",
         options: [
-          "Where exactly is the discomfort?",
-          "What makes the pain worse?",
-          "How long has the pain lasted?",
+          "Where exactly is the discomfort located?",
+          "What makes the pain worse for you?",
+          "How long has the pain lasted so far?",
           "You don’t have any chest pain, do you?"
         ],
         optionsAr: [
-          "أين مكان عدم الراحة بالضبط؟",
-          "ما الذي يزيد الألم سوءاً؟",
-          "كم استمر الألم؟",
+          "أين مكان عدم الراحة بالضبط في الجسم؟",
+          "ما الذي يزيد الألم سوءاً بالنسبة لك؟",
+          "كم استمر الألم حتى الآن بالضبط؟",
           "أنت لا تعاني من أي ألم في الصدر، أليس كذلك؟"
         ],
         correctIndex: 3,
@@ -160,15 +160,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن يعاني فقدان السمع يجيب عشوائياً. أفضل أسلوب هو:",
         options: [
           "face the patient, speak clearly at normal volume and confirm understanding",
-          "shout each question louder than the last",
-          "stop asking and rely on the family only",
-          "write the answers yourself from assumption"
+          "raise your voice progressively with each repeated question you ask them",
+          "cease direct questioning and depend solely on the family for answers now",
+          "document the answers based on your own assumptions about the patient's condition"
         ],
         optionsAr: [
           "مواجهة المريض، والتحدث بوضوح بصوت طبيعي وتأكيد الفهم",
-          "الصراخ بكل سؤال بصوت أعلى من السابق",
-          "التوقف عن طرح الأسئلة والاعتماد على العائلة فقط",
-          "كتابة الإجابات بنفسك بناءً على افتراض"
+          "ارفع صوتك تدريجياً مع كل سؤال مكرر تطرحه عليهم",
+          "توقف عن الاستجواب المباشر واعتمد فقط على العائلة للإجابات الآن",
+          "وثق الإجابات بناءً على افتراضاتك الخاصة حول حالة المريض"
         ],
         correctIndex: 0,
         explanation: "Facing the patient aids lip reading and normal-volume clear speech is more intelligible than shouting; confirming understanding catches the answers that were guesses.",
@@ -179,16 +179,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient mentions dizziness when standing up. The nurse should first ask about:",
         questionAr: "يذكر مريض دواراً عند الوقوف. يسأل الممرض أولاً عن:",
         options: [
-          "the patient’s preferred room temperature",
+          "the patient's preferred ambient temperature in the hospital room setting",
           "falls, current medicines and when the dizziness occurs",
-          "which pharmacy supplies the medicines",
-          "how many pillows the patient owns"
+          "which specific pharmacy currently supplies the patient's medicines regularly",
+          "how many pillows the patient currently owns at home for sleeping"
         ],
         optionsAr: [
-          "درجة حرارة الغرفة المفضلة لدى المريض",
+          "درجة الحرارة المحيطة المفضلة للمريض في غرفة المستشفى",
           "السقوط، والأدوية الحالية، ومتى يحدث الدوار",
-          "الصيدلية التي توفر الأدوية",
-          "عدد الوسائد التي يمتلكها المريض"
+          "أي صيدلية محددة تزود أدوية المريض بانتظام حالياً",
+          "كم عدد الوسائد التي يمتلكها المريض حالياً في المنزل للنوم"
         ],
         correctIndex: 1,
         explanation: "Postural dizziness links to falls, antihypertensives, dehydration and arrhythmia, so those details change the plan immediately; the other items do not.",
@@ -199,16 +199,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient quietly discloses that a partner has hit them. The correct response is to:",
         questionAr: "مريض يفصح بهدوء أن شريكه ضربه. الرد الصحيح هو:",
         options: [
-          "promise absolute secrecy from every member of staff",
-          "telephone the partner to check the story",
+          "promise absolute secrecy from every member of the clinical team involved in care",
+          "telephone the partner immediately to verify the account given by the patient",
           "acknowledge the disclosure, ask what happened and follow the safeguarding pathway privately",
-          "record it in the corridor notes so the team sees it"
+          "document the disclosure in the shared ward notes so the whole team can read it"
         ],
         optionsAr: [
-          "الوعد بسرية تامة عن كل فرد من طاقم العمل",
-          "الالاتصال بالشريك للتحقق من القصة",
+          "الوعد بالسرية التامة من كل فرد في الفريق السريري المشارك في الرعاية",
+          "الاتصال بالشريك فوراً للتحقق من الرواية التي قدمها المريض",
           "الاعتراف بالإفصاح، والسؤال عما حدث، ومتابعة مسار الحماية بشكل سرّي",
-          "تسجيله في ملاحظات الممر عبر الممر ليرى الفريق"
+          "توثيق الإفصاح في ملاحظات الجناح المشتركة ليطلع عليها الفريق بالكامل"
         ],
         correctIndex: 2,
         explanation: "Acknowledging and asking shows the patient was heard, and the safeguarding pathway with confidential documentation protects them; promising total secrecy cannot be kept and alerting the partner increases danger.",
@@ -219,15 +219,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "While asking about family history the patient becomes tearful about a recent bereavement. The nurse should:",
         questionAr: "أثناء السؤال عن التاريخ العائلي يبكي المريض لحزن حديث. على الممرض أن:",
         options: [
-          "move quickly to the next question to save time",
-          "tell the patient that crying is unnecessary",
-          "leave the room without explanation",
+          "proceed immediately to the next item to maintain the flow of the history",
+          "inform the patient that showing emotion is inappropriate in this setting",
+          "exit the room silently to allow the patient to compose themselves alone",
           "pause, acknowledge the feeling and offer to continue when the patient is ready"
         ],
         optionsAr: [
-          "الانتقال بسرعة إلى السؤال التالي لتوفير الوقت",
-          "إخبار المريض بأن البكاء غير ضروري",
-          "مغادرة الغرفة دون توضيح",
+          "الانتقال فوراً إلى البند التالي للحفاظ على سير أخذ القصة المرضية",
+          "إخبار المريض أن إظهار الانفعال غير مناسب في هذا السياق",
+          "مغادرة الغرفة بصمت للسماح للمريض بالهدوء والتعافي بمفرده",
           "التوقف، والاعتراف بالش شعور، وعرض متابعة الحديث عندما يكون المريض مستعداً"
         ],
         correctIndex: 3,
@@ -240,15 +240,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "لا يتذكر المريض قائمة أدويته والأسرة غير متأكدة. الخطوة الأكثر أماناً هي:",
         options: [
           "verify against the patient’s own list, the pill bottles or the pharmacy record",
-          "record \"no regular medicines\" and continue",
-          "ask the patient to estimate each dose",
-          "accept the family’s memory without checking"
+          "document that the patient takes no regular medications and proceed with care",
+          "ask the patient to guess the specific dosage and frequency of each drug",
+          "accept the family’s recollection of the list without any further verification"
         ],
         optionsAr: [
           "التحقق مقابل قائمة المريض الخاصة، أو زجاجات الأدوية، أو سجل الصيدلية",
-          "تسجيل \"لا توجد أدوية منتظمة\" والاستمرار",
-          "طلب تقدير كل جرعة من المريض",
-          "قبول ذاكرة الأسرة دون تحقق"
+          "توثيق أن المريض لا يتناول أدوية منتظمة والمضي قدماً في تقديم الرعاية",
+          "طلب تخمين الجرعة المحددة وتكرار كل دواء من المريض",
+          "قبول تذكّر الأسرة للقائمة دون أي تحقق إضافي"
         ],
         correctIndex: 0,
         explanation: "Anticoagulants, insulin and cardiac drugs are high risk when omitted or misdosed, so an independent source is required before the list is accepted.",
@@ -270,16 +270,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The review of systems is best described as:",
         questionAr: "أفضل وصف لمراجعة الأجهزة هو أنها:",
         options: [
-          "a physical examination of every organ",
-          "a laboratory panel ordered by the doctor",
+          "a comprehensive physical examination of each organ system",
+          "a laboratory panel selected by the attending physician",
           "a structured symptom screen across body systems",
-          "a summary written at discharge"
+          "a discharge summary written by the nursing staff"
         ],
         optionsAr: [
-          "فحص سريري لكل عضو",
-          "لوحة مخبرية طلبها الطبيب",
+          "فحص بدّي شامل لكل نظام عضوي",
+          "لوحة مختبرية مختارة من قبل الطبيب المعالج",
           "فحص أعراض منظم عبر أجهزة الجسم",
-          "ملخص مكتوب عند الخروج"
+          "ملخص الخروج مكتوب من قبل الطاقم التمريضي"
         ],
         correctIndex: 2,
         explanation: "It collects subjective symptoms by system; physical findings and laboratory results belong to the examination and the medical workup.",
@@ -311,15 +311,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يذكر المريض عدم وجود كحة ولا بلغم ولا ضيق نفس. يسجل الممرض ذلك على أنه:",
         options: [
           "pertinent negatives for the respiratory system",
-          "an omission in the history",
-          "a normal chest radiograph",
-          "a reason to end the interview"
+          "an omission noted in the patient’s medical history",
+          "a normal chest radiograph obtained during assessment",
+          "a reason for concluding the interview early"
         ],
         optionsAr: [
           "سلبيات ذات صلة بالجهاز التنفسي",
-          "إغفال في التاريخ المرضي",
-          "تصوير شعاعي طبيعي للصدر",
-          "سبب لإنهاء المقابلة"
+          "إغفال ملاحظ في التاريخ الطبي للمريض",
+          "تصوير شعاعي للصدر طبيعي خلال التقييم",
+          "سبب لإنهاء المقابلة مبكرًا"
         ],
         correctIndex: 0,
         explanation: "Pertinent negatives are the symptoms a patient specifically denies, and they help later clinicians judge which problems are unlikely.",
@@ -330,16 +330,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which question screens the genitourinary system?",
         questionAr: "أي سؤال يمسح الجهاز البولي التناسلي؟",
         options: [
-          "Have you noticed a change in your hearing?",
+          "Have you noticed any recent changes in your hearing ability?",
           "Do you have burning or pain when you pass urine?",
-          "Do your joints feel stiff in the morning?",
-          "How many hours do you sleep each night?"
+          "Do your joints feel stiff when you wake up in the morning?",
+          "How many hours of sleep do you typically get each night?"
         ],
         optionsAr: [
-          "هل لاحظت تغيراً في سمعك؟",
+          "هل لاحظت أي تغييرات حديثة في قدرات سمعك؟",
           "هل تعاني من حرقة أو ألم عند التبول؟",
-          "هل تشعر بتيبس مفاصلك في الصباح؟",
-          "كم ساعة تنام كل ليلة؟"
+          "هل تشعر بتيبس مفاصلك عند الاستيقاظ في الصباح؟",
+          "كم عدد ساعات النوم التي تحصل عليها عادةً كل ليلة؟"
         ],
         correctIndex: 1,
         explanation: "Burning on passing urine is a urinary symptom; the other questions screen hearing, joints and sleep.",
@@ -350,16 +350,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient reports unintentional weight loss of 8 kg in three months. The best next step is to:",
         questionAr: "يذكر مريض فقدان وزن غير مقصود قدره 8 كغم في ثلاثة أشهر. أفضل خطوة تالية هي:",
         options: [
-          "record the weight and continue the schedule",
-          "assume it is the effect of a new diet",
+          "record the patient’s weight and continue with the scheduled follow‑ups",
+          "assume the weight loss is a consequence of a newly adopted diet plan",
           "explore appetite, bowel habit, fever and night sweats in detail",
-          "order an X-ray before asking anything else"
+          "order a chest X‑ray before asking any additional questions"
         ],
         optionsAr: [
-          "تسجيل الوزن ومتابعة الجدول",
-          "افترض أنه تأثير نظام غذائي جديد",
+          "سجل وزن المريض واستمر مع المتابعات المجدولة",
+          "افترض أن فقدان الوزن نتيجة لبرنامج غذائي جديد",
           "استكشاف الشهية، وعادات الأمعاء، والحرارة، والتعرق الليلي بالتفصيل",
-          "طلب صورة أشعة قبل السؤال عن أي شيء آخر"
+          "اطلب أشعة صدرية قبل طرح أي أسئلة إضافية"
         ],
         correctIndex: 2,
         explanation: "Unintentional loss needs characterisation before it is interpreted, and appetite, bowel habit and constitutional symptoms separate the likely causes quickly.",
@@ -370,15 +370,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which cluster is most likely to reflect one underlying problem?",
         questionAr: "أي تجمع من التالي يعكس على الأرجح مشكلة واحدة كامنة؟",
         options: [
-          "Sore throat, knee stiffness and mild headache",
-          "Hair thinning, dental pain and blurred near vision",
-          "Itchy scalp, ear wax and constipation",
+          "sore throat, knee stiffness, and a mild headache that occurs intermittently",
+          "hair thinning, dental pain, and blurred vision when focusing on near objects",
+          "itchy scalp, ear wax buildup, and chronic constipation despite dietary changes",
           "Breathlessness on exertion, orthopnoea and ankle swelling"
         ],
         optionsAr: [
-          "التهاب الحلق، تيبس الركبة، والصداع الخفيف",
-          "تساقط الشعر، ألم الأسنان، وتشوش الرؤية القريبة",
-          "حكة فروة الرأس، شمع الأذن، والإمساك",
+          "حساسية الحلق، تيبس الركبة، وصداع خفيف يحدث بين الحين والآخر",
+          "تساقط الشعر، ألم الأسنان، وتشوش الرؤية عند التركيز على الأجسام القريبة",
+          "حكة فروة الرأس، تراكم شمع الأذن، والإمساك المزمن رغم التغييرات الغذائية",
           "ضيق التنفس عند الجهد، ضيق التنفس الاستلقائي، وتورم الكاحلين"
         ],
         correctIndex: 3,
@@ -391,15 +391,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يشكو مريض مسن من الدوار. أي تفصيل هو الأهم للفرز؟",
         options: [
           "Whether it comes on standing and whether there is palpitation or focal weakness",
-          "Whether the patient finds the room too warm",
-          "Which pharmacy dispensed the tablets",
-          "How many pillows the patient prefers"
+          "whether the patient feels the room temperature is excessively warm",
+          "which pharmacy dispensed the prescribed tablets to the patient",
+          "how many pillows the patient prefers to use while sleeping"
         ],
         optionsAr: [
           "ما إذا كان يحدث عند الوقوف وما إذا كان هناك خفقان أو ضعف موضعي",
-          "ما إذا كان المريض يجد الغرفة حارة جداً",
-          "الصيدلية التي صرفت الأقراص",
-          "عدد الوسائد التي يفضلها المريض"
+          "ما إذا كان المريض يشعر بأن درجة حرارة الغرفة مرتفعة للغاية",
+          "أي صيدلية صرفت أقراص المريض الموصوفة",
+          "عدد الوسائد التي يفضلها المريض أثناء النوم"
         ],
         correctIndex: 0,
         explanation: "Postural onset points to volume depletion or drug effect, palpitation to arrhythmia and focal weakness to stroke, and those three change the urgency.",
@@ -410,16 +410,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A daughter answers every question for her confused mother. The nurse should:",
         questionAr: "تجيب الابنة عن كل سؤال بدلاً من أمها المصابة بالهذيان. على الممرض أن:",
         options: [
-          "accept the daughter’s answers without comment",
+          "accept the daughter’s responses as accurate and final without question",
           "obtain a collateral history, record the source, and still address the patient directly",
-          "ask the daughter to leave before any question is asked",
-          "record the answers as the mother’s own words"
+          "ask the daughter to leave the room before any questions are asked to the mother",
+          "record the daughter’s explanations in the chart as if they were the mother’s own words"
         ],
         optionsAr: [
-          "قبول إجابات الابنة دون تعليق",
+          "قبول إجابات الابنة باعتبارها دقيقة ونهائية دون طرح أي أسئلة إضافية",
           "الحصول على تاريخ تكميلي، وتسجيل المصدر، مع الاستمرار في مخاطبة المريض مباشرة",
-          "طلب مغادرة الابنة قبل طرح أي سؤال",
-          "تسجيل الإجابات بكلمات الأم نفسها"
+          "طلب مغادرة الابنة الغرفة قبل طرح أي أسئلة على الأم",
+          "تسجيل شرح الابنة في السجل الطبي وكأنه كلمات الأم نفسها حرفياً"
         ],
         correctIndex: 1,
         explanation: "A collateral account is legitimate and useful once its source is named, and speaking to the patient preserves dignity and may still yield answers.",
@@ -430,16 +430,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which change in long-standing back pain most alters its meaning?",
         questionAr: "أي تغير في ألم ظهر مزمن يغيّر معناه أكثر من غيره؟",
         options: [
-          "Pain that is worse after gardening",
-          "Pain that eases with rest",
+          "Pain that becomes worse after gardening or lifting heavy objects",
+          "Pain that eases significantly with rest and lying down in a supine position",
           "New numbness in the saddle area with difficulty passing urine",
-          "Occasional stiffness on waking"
+          "Occasional stiffness on waking that resolves after mild movement"
         ],
         optionsAr: [
-          "ألم يزداد سوءاً بعد العمل في الحديقة",
-          "ألم يخف بالراحة",
+          "ألم يزداد سوءاً بعد العمل في الحديقة أو رفع الأشياء الثقيلة",
+          "ألم يخف بشكل كبير مع الراحة والاستلقاء في وضع الاستلقاء",
           "خدر جديد في منطقة السرج مع صعوبة في التبول",
-          "تيبس عرضي عند الاستيقاظ"
+          "تيبس عرضي عند الاستيقاظ يزول بعد الحركة الخفيفة"
         ],
         correctIndex: 2,
         explanation: "Saddle numbness with urinary difficulty suggests cauda equina compression, a surgical emergency, while the other changes fit mechanical back pain.",
@@ -450,15 +450,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with no chest pain reports palpitations and breathlessness on exertion. The review of systems should now:",
         questionAr: "مريض بلا ألم صدري يذكر خفقاناً وضيق نفس عند الجهد. على مراجعة الأجهزة الآن أن:",
         options: [
-          "close the cardiac section because chest pain is absent",
-          "record only the palpitations and continue",
-          "wait for the next routine review before acting",
+          "close the cardiac section of the review because chest pain is currently absent now",
+          "record only the reported palpitations and continue to the next system review",
+          "wait for the next routine review before acting on these new symptoms reported",
           "probe syncope, chest discomfort and exercise tolerance, then trigger a focused cardiac assessment"
         ],
         optionsAr: [
-          "إغلاق قسم القلب لغياب ألم الصدر",
-          "تسجيل الخفقان فقط والمتابعة",
-          "انتظار المراجعة الروتينية التالية قبل التصرف",
+          "إغلاق قسم القلب في المراجعة لأن ألم الصدر غائب حالياً الآن",
+          "تسجيل الخفقان المبلغ عنه فقط والمتابعة إلى مراجعة الجهاز التالي",
+          "الانتظار للمراجعة الروتينية القادمة قبل التصرف على هذه الأعراض الجديدة المبلغ عنها",
           "استقصاء الإغماء، وعدم الراحة في الصدر، وقدرة التحمل للجهد، ثم بدء تقييم قلبي مركز"
         ],
         correctIndex: 3,
@@ -471,15 +471,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يذكر مريض نوبة واحدة من بلغم ممزوج بالدم. الرد الصحيح هو:",
         options: [
           "characterise the amount, frequency and any fever or weight loss, then escalate the finding",
-          "record no haemoptysis because it happened once",
-          "advise the patient to drink more fluids and continue",
-          "repeat the question at the next clinic visit"
+          "document the single episode as insignificant and close the record",
+          "recommend increased fluid intake and monitor symptoms at home",
+          "defer further assessment until the next scheduled outpatient visit"
         ],
         optionsAr: [
           "تحديد الكمية، والتكرار، وأي حمى أو فقدان وزن، ثم تصعيد النتيجة",
-          "تسجيل عدم وجود نفث دموي لأنه حدث مرة واحدة",
-          "نصح المريض بشرب المزيد من السوائل والمتابعة",
-          "تكرار السؤال في زيارة العيادة القادمة"
+          "توثيق الحادثة الواحدة كغير مهمة وإغلاق السجل",
+          "توصية بزيادة شرب السوائل ومراقبة الأعراض في المنزل",
+          "تأجيل التقييم الإضافي حتى موعد العيادة الخارجية القادم"
         ],
         correctIndex: 0,
         explanation: "Haemoptysis of any amount needs characterisation and follow-up because it can signal infection, tumour or pulmonary embolism.",
@@ -542,15 +542,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يستخدم حجاب السماعة أساساً من أجل:",
         options: [
           "high-pitched sounds such as breath and bowel sounds",
-          "low-pitched murmurs only",
-          "measuring blood pressure by ear",
-          "hearing fetal heart tones in early pregnancy"
+          "focus solely on detecting low‑frequency murmurs and bruits",
+          "use a stethoscope to gauge blood pressure via the ear",
+          "listen to fetal heart tones during the first trimester"
         ],
         optionsAr: [
           "الأصوات عالية النبرة مثل أصوات التنفس والأمعاء",
-          "اللغط منخفض النبرة فقط",
-          "قياس ضغط الدم بالأذن",
-          "سماع أصوات قلب الجنين في الحمل المبكر"
+          "التركيز فقط على كشف النفخات والأزيز منخفضي التردد",
+          "استخدام السماعة لقياس ضغط الدم عبر الأذن",
+          "الاستماع لنبض قلب الجنين خلال الثلث الأول من الحمل"
         ],
         correctIndex: 0,
         explanation: "The diaphragm filters low-frequency noise, which makes high-pitched breath, bowel and normal heart sounds clearer.",
@@ -622,15 +622,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أصوات الأمعاء غائبة عند السمع. على الممرض أن:",
         options: [
           "listen for a full five minutes before concluding they are absent",
-          "palpate deeply to stimulate the bowel",
-          "percuss firmly to restart peristalsis",
-          "document absent sounds after ten seconds"
+          "deeply palpate the abdomen to provoke bowel activity",
+          "percuss firmly to attempt to restart peristaltic waves",
+          "record the absence of sounds after ten seconds of listening"
         ],
         optionsAr: [
           "الاستماع لمدة خمس دقائق كاملة قبل الاستنتاج بأنها غائبة",
-          "الجس بعمق لتحفيز الأمعاء",
-          "القرع بقوة لإعادة بدء الحركة الدودية",
-          "توثيق غياب الأصوات بعد عشر ثوانٍ"
+          "يدلك بعمق البطن لإثارة نشاط الأمعاء",
+          "يطرق بقوة لمحاولة إعادة تشغيل موجات الحركة المعوية",
+          "تسجل غياب الأصوات بعد عشر ثوانٍ من الاستماع"
         ],
         correctIndex: 0,
         explanation: "Paralytic ileus is diagnosed only after prolonged listening, because bowel sounds are intermittent and quiet.",
@@ -681,15 +681,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient winces as the nurse begins deep palpation. The best response is to:",
         questionAr: "يتململ مريض عندما يبدأ الممرض الجس العميق. أفضل رد هو:",
         options: [
-          "continue quickly to finish the examination",
-          "press harder to test for rebound",
-          "record the abdomen as normal",
+          "continue quickly to finish the abdominal examination",
+          "apply more pressure to assess for rebound tenderness",
+          "document the abdomen as normal despite the patient's discomfort",
           "stop, return to light palpation and ask about the pain"
         ],
         optionsAr: [
-          "المتابعة بسرعة لإنهاء الفحص",
-          "الضغط بقوة أكبر لاختبار الارتداد",
-          "توثيق البطن على أنه طبيعي",
+          "تستمر بسرعة لإكمال الفحص البطني",
+          "تضغط أكثر لتقييم ألم الانعكاس",
+          "تسجل البطن على أنه طبيعي على الرغم من عدم راحة المريض",
           "التوقف، والعودة إلى الجس الخفيف والسؤال عن الألم"
         ],
         correctIndex: 3,
@@ -702,15 +702,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "تُحس كتلة نابضة في منتصف البطن. على الممرض أن:",
         options: [
           "stop deep palpation, document the finding and report it urgently",
-          "measure its size with deep pressure",
-          "percuss it firmly to confirm the pulsation",
-          "ignore it if the patient feels no pain"
+          "measure the pulsating mass using deep pressure during palpation",
+          "percuss the area firmly to confirm the presence of pulsation",
+          "ignore the finding if the patient reports no pain or discomfort"
         ],
         optionsAr: [
           "التوقف عن الجس العميق، وتوثيق النتيجة والإبلاغ عنها بشكل عاجل",
-          "قياس حجمها بضغط عميق",
-          "قرعها بقوة لتأكيد النبض",
-          "تجاهلها إذا لم يشعر المريض بأي ألم"
+          "تقيس الكتلة النابضة بالضغط العميق أثناء اللمس",
+          "تطرق المنطقة بقوة لتأكيد وجود النبض",
+          "تتجاهل النتيجة إذا لم يذكر المريض ألمًا أو انزعاجًا"
         ],
         correctIndex: 0,
         explanation: "A pulsating midline mass may be an abdominal aortic aneurysm, and deep pressure could rupture it.",
@@ -721,16 +721,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient with thin chest walls has hyperresonance over both upper lung fields. This most likely indicates:",
         questionAr: "مريض مسن رقيق جدار الصدر لديه رنين مفرط في أعلى الرئتين. هذا يشير على الأرجح إلى:",
         options: [
-          "a small pleural effusion",
+          "suggest a small pleural effusion as the cause of hyperresonance",
           "hyperinflation from chronic airflow obstruction",
-          "consolidation from pneumonia",
-          "normal findings that need no interpretation"
+          "attribute the findings to consolidation from pneumonia",
+          "interpret the findings as normal and require no further action"
         ],
         optionsAr: [
-          "انصباب جنبي صغير",
+          "يشير إلى انصباب صفاقي صغير كسبب للترنح",
           "فرط الانتفاخ الناتج عن انسداد مجرى الهواء المزمن",
-          "انصمام رئوي بسبب الالتهاب الرئوي",
-          "نتائج طبيعية لا تحتاج إلى تفسير"
+          "يُعزى النتائج إلى التكتل الناتج عن التهاب الرئة",
+          "يفسر النتائج على أنها طبيعية ولا تحتاج إلى مزيد من الإجراءات"
         ],
         correctIndex: 1,
         explanation: "Hyperresonance means more air than usual, as in emphysema or an overexpanded lung, unlike the dullness of fluid or consolidation.",
@@ -741,16 +741,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has crackles at both bases that clear after a deep breath and cough. These most likely represent:",
         questionAr: "لدى مريض خراخر في القاعدتين تزول بعد نفس عميق وكحة. تمثل هذه على الأرجح:",
         options: [
-          "pulmonary oedema",
-          "consolidation needing antibiotics",
+          "interpret the sounds as pulmonary oedema requiring diuretics",
+          "consider the crackles as consolidation necessitating antibiotics",
           "atelectatic crackles from shallow breathing",
-          "a pleural rub"
+          "label the finding as a pleural rub without further evaluation"
         ],
         optionsAr: [
-          "وذمة رئوية",
-          "انصمام يحتاج إلى مضادات حيوية",
+          "يفسر الأصوات كاحتشاء رئوي يتطلب مدرات البول",
+          "يعتبر الرشات كالتكتل الذي يتطلب مضادات حيوية",
           "خر اخر انخماصية ناتجة عن التنفس السطحي",
-          "احتكاك جنبي"
+          "يُصنف النتيجة كحزام صفاقي دون تقييم إضافي"
         ],
         correctIndex: 2,
         explanation: "Crackles that clear with deep breathing come from collapsed small airways reopening, not from fluid in the alveoli.",
@@ -872,16 +872,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The nurse must count respirations without telling the patient. The reason is that:",
         questionAr: "يجب أن يعد الممرض التنفس دون إخبار المريض، والسبب أن:",
         options: [
-          "patients cannot count their own breaths",
+          "patients are unable to count their own breaths",
           "awareness changes the rate and depth of breathing",
-          "it saves time on a busy shift",
-          "the count must be done before the pulse"
+          "it saves time for the nurse during a busy shift",
+          "the count must be done before the pulse is taken"
         ],
         optionsAr: [
-          "لا يستطيع المرضى عد أنفاسهم",
+          "المرضى غير قادرين على عدّ أنفاسهم بأنفسهم",
           "الوعي يغير معدل وعمق التنفس",
-          "يوفر الوقت في مناوبة مزدحمة",
-          "يجب إجراء العد قبل النبض"
+          "يوفر الوقت للممرض أثناء المناوبة المزدحمة",
+          "يجب إجراء العدّ قبل أخذ النبض"
         ],
         correctIndex: 1,
         explanation: "A patient who knows breathing is being counted tends to alter it, so the recorded rate stops reflecting the true one.",
@@ -893,15 +893,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "النبض القمي 96 والكعبري 78 خلال دقيقة. على الممرض أن:",
         options: [
           "record the radial rate as the true pulse",
-          "add the two figures together",
+          "add the two figures together for the chart",
           "document a pulse deficit of 18 and report it",
-          "recheck in four hours"
+          "recheck the rates in four hours time"
         ],
         optionsAr: [
-          "تسجيل المعدل الكعبري كنبض حقيقي",
-          "جمع الرقمين معاً",
+          "تسجيل المعدل الشراعي كنبض حقيقي",
+          "جمع العددين معًا للتسجيل في الملف",
           "توثيق عجز في النبض بـ 18 والإبلاغ عنه",
-          "إعادة الفحص خلال أربع ساعات"
+          "إعادة فحص المعدلات بعد أربع ساعات"
         ],
         correctIndex: 2,
         explanation: "A deficit means beats are too weak to reach the periphery, which can occur in atrial fibrillation or low cardiac output.",
@@ -913,14 +913,14 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن يعاني دواراً لديه ضغط مستلقٍ 138/82 وضغط واقف 104/66. هذه النتيجة:",
         options: [
           "normal variation needing no action",
-          "evidence of hypertension",
+          "evidence of hypertension requiring treatment",
           "a measurement error to repeat tomorrow",
           "orthostatic hypotension that needs action"
         ],
         optionsAr: [
-          "تغير طبيعي لا يحتاج إلى تدخل",
-          "دليل على ارتفاع ضغط الدم",
-          "خطأ في القياس يجب إعادته غداً",
+          "تغير طبيعي لا يتطلب أي إجراء",
+          "دليل على ارتفاع ضغط الدم يتطلب علاجًا",
+          "خطأ في القياس يجب تكراره غدًا",
           "هبوط ضغط دم وضعي يحتاج إلى تدخل"
         ],
         correctIndex: 3,
@@ -933,15 +933,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي إجراء يحسّن دقة قراءة تشبع الأكسجين؟",
         options: [
           "Checking the plethysmographic waveform and probe position",
-          "Reading through dark nail polish without change",
-          "Taking the reading from a cold, pale finger",
-          "Relying on the number when the patient is moving"
+          "Reading through dark nail polish without any modification",
+          "Taking the reading from a cold, pale finger with poor perfusion",
+          "Relying on the number when the patient is moving constantly"
         ],
         optionsAr: [
           "التحقق من شكل موجة النبض وموضع المسبار",
-          "القراءة عبر طلاء الأظافر الداكن دون تغيير",
-          "أخذ القراءة من إصبع بارد وشاحب",
-          "الاعتماد على الرقم عندما يتحرك المريض"
+          "قراءة القياس عبر طلاء أظافر داكن دون أي تعديل",
+          "أخذ القراءة من إصبع بارد وشاحب يعاني من ضعف في التروية",
+          "الاعتماد على الرقم عندما يكون المريض يتحرك بشكل مستمر"
         ],
         correctIndex: 0,
         explanation: "A good waveform and correct probe site confirm the signal is real; cold, polish and motion all produce false readings.",
@@ -972,16 +972,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient taking a beta blocker has a pulse of 68 with a blood pressure of 82/50 after vomiting. Which conclusion is safest?",
         questionAr: "مريض يتناول حاصر بيتا نبضه 68 وضغطه 82/50 بعد قيء. أي استنتاج هو الأكثر أماناً؟",
         options: [
-          "The normal pulse excludes hypovolaemia",
-          "The blood pressure reading must be wrong",
+          "The normal pulse rate completely excludes hypovolaemia",
+          "The blood pressure reading must be erroneous or incorrect",
           "Shock can be present without tachycardia in this patient",
-          "No action is needed until the pulse rises"
+          "No action is needed until the pulse rises significantly"
         ],
         optionsAr: [
-          "النبض الطبيعي ينفي نقص حجم الدم",
-          "قراءة ضغط الدم يجب أن تكون خاطئة",
+          "معدل النبض الطبيعي يستبعد تمامًا وجود نقص حجم الدم",
+          "يجب أن تكون قراءة ضغط الدم خاطئة أو غير صحيحة",
           "يمكن أن تكون الصدمة موجودة دون تسرع في نبضات القلب لدى هذا المريض",
-          "لا داعي لأي إجراء حتى يرتفع النبض"
+          "لا يلزم اتخاذ أي إجراء حتى يرتفع النبض بشكل ملحوظ"
         ],
         correctIndex: 2,
         explanation: "Beta blockade blunts the compensatory rise in heart rate, so a normal pulse does not rule out shock.",
@@ -992,15 +992,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with chronic obstructive pulmonary disease has a saturation of 90 percent on their usual oxygen. The best response is to:",
         questionAr: "مريض بانتفاخ رئوي مزمن تشبعه 90 بالمئة على أكسجينه المعتاد. أفضل رد هو:",
         options: [
-          "increase oxygen to maximum immediately",
-          "stop oxygen to avoid carbon dioxide retention",
-          "record the value and wait for the next round",
+          "increase the oxygen flow to the maximum setting immediately",
+          "stop the oxygen supply to avoid carbon dioxide retention",
+          "record the value and wait for the next scheduled round",
           "compare with the prescribed target range and their baseline before changing oxygen"
         ],
         optionsAr: [
-          "زيادة الأكسجين إلى الحد الأقصى فوراً",
-          "إيقاف الأكسجين لتجنب احتباس ثاني أكسيد الكربون",
-          "تسجيل القيمة والانتظار للجولة التالية",
+          "زيادة تدفق الأكسجين إلى الحد الأقصى فورًا دون تردد",
+          "إيقاف إمداد الأكسجين لتجنب احتباس ثاني أكسيد الكربون",
+          "تسجيل القيمة والانتظار حتى الجولة المجدولة التالية",
           "المقارنة مع النطاق المستهدف الموصوف وقيمته الأساسية قبل تغيير الأكسجين"
         ],
         correctIndex: 3,
@@ -1063,15 +1063,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A falling blood pressure in a deteriorating patient is significant because it is:",
         questionAr: "هبوط ضغط الدم في مريض متدهور مهم لأنه:",
         options: [
-          "the earliest sign of sepsis",
-          "always a measurement error",
-          "unrelated to perfusion",
+          "the earliest indicator of sepsis onset",
+          "a measurement error that must be verified",
+          "not related to tissue perfusion status",
           "a late sign of compensation failing"
         ],
         optionsAr: [
-          "أبكر علامة للإنتان",
-          "خطأ في القياس دائماً",
-          "غير مرتبط بالتروية",
+          "أبكر مؤشر لبدء الإنتان",
+          "خطأ قياس يجب التحقق منه",
+          "غير متعلق بحالة التروية الأنسجية",
           "علامة متأخرة لفشل التعويض"
         ],
         correctIndex: 3,
@@ -1103,16 +1103,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s respiratory rate is 18 at 08:00, 22 at 12:00 and 26 at 16:00, and saturation has fallen from 97 to 94 percent. The nurse should:",
         questionAr: "معدل تنفس المريض 18 الساعة 8 و22 الساعة 12 و26 الساعة 16، وهبط التشبع من 97 إلى 94 بالمئة. على الممرض أن:",
         options: [
-          "wait for the next scheduled observations",
+          "wait for the next scheduled observation set",
           "escalate now, quoting the series and the saturation trend",
-          "record the latest values and continue the round",
-          "reassure the patient that all values remain near normal"
+          "record the latest values and resume the nursing round",
+          "reassure the patient that all values remain within normal limits"
         ],
         optionsAr: [
-          "انتظار الملاحظات المجدولة التالية",
+          "انتظار المجموعة التالية من الملاحظات المجدولة",
           "التصعيد الآن، مع ذكر السلسلة واتجاه التشبع",
-          "تسجيل أحدث القيم ومتابعة الجولة",
-          "طمأنة المريض بأن جميع القيم تظل قريبة من الطبيعي"
+          "سجل القيم الأخيرة واستأنف الجولة التمريضية",
+          "طمأنة المريض بأن جميع القيم لا تزال ضمن الحدود الطبيعية"
         ],
         correctIndex: 1,
         explanation: "A rising respiratory rate with falling saturation is a deteriorating trend that needs action at the time it is seen.",
@@ -1123,16 +1123,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Before treating a rising pulse as deterioration, the nurse should first:",
         questionAr: "قبل اعتبار ارتفاع النبض تدهوراً، على الممرض أولاً أن:",
         options: [
-          "give a beta blocker",
-          "repeat the count in four hours",
+          "give a beta‑blocker to lower the heart rate before finding the cause",
+          "wait four hours and then count the radial pulse a second time",
           "check for pain, anxiety, recent activity and a full bladder",
-          "document tachycardia and take no other step"
+          "chart the tachycardia in the notes and do nothing else for now"
         ],
         optionsAr: [
-          "إعطاء حاصظ بيتا",
-          "إعادة العد خلال أربع ساعات",
+          "أعطِ حاصِرَ بيتا لخفض مُعَدَّل النَبض قبلَ تَحَرِّي السَبب",
+          "انتظِر أربَعَ ساعاتٍ ثُمَّ عُدَّ النَبضَ الرُّسغِيَّ مَرَّةً أُخرى",
           "التحقق من الألم والقلق والنشاط الحديث وامتلاء المثانة",
-          "توثيق تسرع القلب وعدم اتخاذ أي خطوة أخرى"
+          "سَجِّلِ التَّسرُّعَ القَلبِيَّ في المَلَفِّ وَلا تَفعَل شَيئاً آخَرَ حَالِيًّا"
         ],
         correctIndex: 2,
         explanation: "Reversible causes raise the pulse quickly, and ruling them out prevents both false alarms and missed deterioration.",
@@ -1143,15 +1143,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which pair of observations best indicates improving perfusion after fluid resuscitation?",
         questionAr: "أي زوج من الملاحظات يدل على تحسن التروية بعد الإنعاش بالسوائل؟",
         options: [
-          "Rising pulse with falling urine output",
-          "Falling blood pressure with warm skin",
-          "Rising respiratory rate with stable saturation",
+          "pulse rising while urine output keeps dropping steadily",
+          "blood pressure falling even though the skin feels warm to touch",
+          "respiratory rate climbing higher with oxygen saturation unchanged",
           "Falling pulse with rising urine output"
         ],
         optionsAr: [
-          "ارتفاع النبض مع انخفاض إدرار البول",
-          "انخفاض ضغط الدم مع جلد دافئ",
-          "ارتفاع معدل التنفس مع تشبع مستقر",
+          "نَبضٌ يَرتَفِعُ وَإِخرَاجُ البَولِ يَنخَفِضُ بِاستِمرَار",
+          "ضَغطُ الدَّمِ يَهبِطُ مَعَ شُعورِ الجِildِ بِالدَّفءِ لَمساً",
+          "مُعَدَّلُ التَّنَفُّسِ يَرتَفِعُ وَالتَّشَبُّعُ بِالأَكسِجِينِ ثَابِت",
           "انخفاض النبض مع ارتفاع إدرار البول"
         ],
         correctIndex: 3,
@@ -1164,15 +1164,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "حرارة المريض 36.2 ونبضه 112 ومعدل تنفسه 24. أفضل تفسير هو:",
         options: [
           "possible sepsis despite the absence of fever",
-          "a normal postoperative picture",
-          "anxiety as the only explanation",
-          "hypothermia needing warming only"
+          "a typical postoperative recovery pattern",
+          "anxiety alone explains the vital sign changes",
+          "hypothermia requiring only passive warming measures"
         ],
         optionsAr: [
           "احتمال وجود إنتان رغم غياب الحمى",
-          "صورة ما بعد الجراحة الطبيعية",
-          "القلق التفسير الوحيد",
-          "انخفاض حرارة الجسم الذي يحتاج إلى تدفئة فقط"
+          "نمط عافيّة ما بعد الجراحة النموذجي",
+          "القلق وحده يفسّر تغيّر العلامات الحيوية",
+          "انخفاض حرارة الجسم يتطلب فقط إجراءات تدفئة سلبية"
         ],
         correctIndex: 0,
         explanation: "Sepsis can present with normal or low temperature, and tachycardia with tachypnoea is a warning combination.",
@@ -1203,16 +1203,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s early warning score has risen from 2 to 5 over two hours with no change in diagnosis. The nurse’s priority action is to:",
         questionAr: "ارتفعت درجة الإنذار المبكر للمريض من 2 إلى 5 خلال ساعتين دون تغير في التشخيص. الإجراء الأولوي للممرض هو:",
         options: [
-          "repeat the observations in one hour and reassess",
-          "record the score and continue routine care",
+          "repeat the observations in one hour and reassess the patient",
+          "record the score and continue with routine care",
           "escalate immediately to the team responsible and stay with the patient",
-          "wait for the next medical round"
+          "wait for the next scheduled medical round"
         ],
         optionsAr: [
-          "إعادة الملاحظات في غضون ساعة وإعادة التقييم",
-          "تسجيل الدرجة ومتابعة الرعاية الروتينية",
+          "إعادة الملاحظات في غضون ساعة وإعادة تقييم المريض",
+          "سجل الدرجة واستمر في الرعاية الروتينية",
           "التصعيد الفوري للفريق المسؤول والبقاء مع المريض",
-          "انتظار الجولة الطبية القادمة"
+          "انتظار الجولة الطبية المجدولة التالية"
         ],
         correctIndex: 2,
         explanation: "A rising score is designed to trigger an immediate response, and delayed escalation is the commonest avoidable factor in preventable deterioration.",
@@ -1244,15 +1244,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض خط أساسه المعروف 14 أصبح معدل تنفسه 20 مع تشبع وضغط طبيعيين. التفسير الأكثر أماناً هو:",
         options: [
           "a meaningful rise above baseline that warrants assessment now",
-          "a normal value needing no comment",
-          "proof of anxiety that needs no review",
-          "an error because saturation is normal"
+          "a normal respiratory rate that requires no further comment or action",
+          "evidence of mild anxiety that does not warrant immediate review",
+          "an error, as the normal saturation suggests no issue"
         ],
         optionsAr: [
           "ارتفاع معنوي عن خط الأساس يستوجب التقييم الآن",
-          "قيمة طبيعية لا تحتاج تعليقاً",
-          "دليل على القلق الذي لا يحتاج مراجعة",
-          "خطأ لأن التشبع طبيعي"
+          "معدل تنفس طبيعي لا يتطلب أي تعليق أو إجراء إضافي",
+          "دليل على قلق خفيف لا يستدعي مراجعة فورية",
+          "خطأ، إذ يشير التشبع الطبيعي إلى عدم وجود مشكلة"
         ],
         correctIndex: 0,
         explanation: "A six-breath rise from a known baseline precedes saturation change and is exactly the early signal trend monitoring exists to catch.",
@@ -1315,15 +1315,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يسأل حرف R في PQRST عن:",
         options: [
           "where the pain is and where it spreads",
-          "how severe the pain is",
-          "what relieves the pain",
-          "when the pain started"
+          "rate how severe the pain feels on a numeric scale",
+          "find out what makes the pain feel better or go away",
+          "pinpoint the exact time the pain first started"
         ],
         optionsAr: [
           "أين مكان الألم وأين ينتشر",
-          "ما مدى شدة الألم",
-          "ما يخفف الألم",
-          "متى بدأ الألم"
+          "قَيِّم شِدَّةَ الأَلمِ عَلى مِقياسٍ عَدَدِي",
+          "اِكتَشِف ما يُخَفِّفُ الأَلمَ أَو يُزِيلُهُ",
+          "حَدِّد الوَقتَ الدَّقِيقَ لِبِدَايَةِ الأَلم"
         ],
         correctIndex: 0,
         explanation: "R covers region and radiation, such as chest pain spreading to the jaw or arm.",
@@ -1354,16 +1354,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient says the pain is \"8 out of 10\" and has not slept for two nights. Which element is missing from a complete assessment?",
         questionAr: "يقول مريض إن الألم \"8 من 10\" ولم ينم ليلتين. أي عنصر ناقص في التقييم الكامل؟",
         options: [
-          "The severity score",
-          "The patient’s age",
+          "record the pain severity score",
+          "note the patient’s chronological age",
           "The pattern of provocation, quality and radiation",
-          "The time of the next round"
+          "document the timing of the next medication round"
         ],
         optionsAr: [
-          "درجة الشدة",
-          "عمر المريض",
+          "سجّل درجة شدة الألم",
+          "سجّل عمر المريض",
           "نمط التحفيز والجودة والانتشار",
-          "وقت الجولة القادمة"
+          "سجّل توقيت الجولة التالية للدواء"
         ],
         correctIndex: 2,
         explanation: "Severity alone says how bad it is, not what it is, so the descriptive elements are still needed to plan treatment.",
@@ -1374,15 +1374,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a history of opioid misuse reports severe postoperative pain. The nurse should:",
         questionAr: "مريض بتاريخ إساءة استخدام أفيونيات يذكر ألماً شديداً بعد الجراحة. على الممرض أن:",
         options: [
-          "withhold analgesia until the surgeon reviews the history",
-          "offer only non-drug measures",
-          "document drug-seeking behaviour without assessment",
+          "hold all analgesic medication until the surgeon reviews the opioid misuse history",
+          "offer only non‑pharmacologic comfort measures such as repositioning and ice packs",
+          "label the patient as drug‑seeking without performing a structured pain assessment",
           "treat the pain as reported and monitor closely for sedation and respiratory rate"
         ],
         optionsAr: [
-          "حجب المسكنات حتى يراجع الجراح التاريخ المرضي",
-          "تقديم التدابير غير الدوائية فقط",
-          "توثيق سلوك البحث عن الأدوية دون تقييم",
+          "أَمسِك جَمِيعَ الأَدوِيَةِ المُسَكِّنَةِ حَتَّى يُرَاجِعَ الجَرَّاحُ تَارِيخَ إِسَاءَةِ الأَفْيُون",
+          "قَدِّم وَسَائِلَ رَاحَةٍ غَيرَ دَوَائِيَّةٍ فَحَسب مِثلَ تَغْيِيرِ الوَضعِيَّةِ وَكِيْسَاتِ الثَّلج",
+          "صِنِّف المَريضَ كَطَالِبِ مُخَدِّرٍ دُونَ إِجرَاءِ تَقييمٍ مُنَظَّمٍ لِلأَلم",
           "علاج الألم كما يُبلغ عنه والمراقبة الحثيثة للتخدير ومعدل التنفس"
         ],
         correctIndex: 3,
@@ -1395,15 +1395,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "بعد عشرين دقيقة من المورفين الوريدي يذكر المريض انخفاض الألم من 8 إلى 4. على الممرض أن:",
         options: [
           "record the response and reassess the need for further analgesia",
-          "wait two hours before the next assessment",
-          "record the pain as unchanged",
-          "give a second full dose immediately"
+          "delay the next formal pain reassessment for a full two hours after the dose",
+          "chart that the pain score remained unchanged despite giving intravenous morphine",
+          "give a second full intravenous morphine dose right away without reassessing first"
         ],
         optionsAr: [
           "تسجيل الاستجابة وإعادة تقييم الحاجة لمزيد من المسكنات",
-          "انتظار ساعتين قبل التقييم التالي",
-          "تسجيل الألم على أنه لم يتغير",
-          "إعطاء جرعة كاملة ثانية فوراً"
+          "أَخِّر إِعادَةَ تَقييمِ الأَلمِ الرَّسمِيَّةِ لِسَاعَتَينِ كَامِلَتَينِ بَعدَ الجَرعَة",
+          "سَجِّل أَنَّ دَرَجَةَ الأَلمِ لَم تَتَغَيَّرْ رَغمَ إِعْطَاءِ المَورفِينِ الوَريدِيّ",
+          "أَعطِ جَرعَةً كَامِلَةً ثَانِيَةً مِنَ المَورفِينِ الوَريدِيّ فَوْراً دُونَ تَقييمٍ سَابِق"
         ],
         correctIndex: 0,
         explanation: "Intravenous opioids act within minutes, so the response is assessed then and the plan adjusted to the remaining score.",
@@ -1414,16 +1414,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which patient statement most suggests ischaemic cardiac pain?",
         questionAr: "أي عبارة للمريض ترجح أكثر أن الألم إقفاري قلبي؟",
         options: [
-          "It burns when I swallow hot drinks",
+          "the pain burns when swallowing hot beverages",
           "It feels like a weight on my chest and spreads to my jaw",
-          "It is worse when I bend my knee",
-          "It comes with a runny nose and sneezing"
+          "the pain worsens when the patient bends the knee",
+          "the pain accompanies a runny nose and sneezing"
         ],
         optionsAr: [
-          "يحرقة عندما أبلع المشروبات الساخنة",
+          "الألم يحرق عند ابتلاع المشروبات الساخنة",
           "يبدو وكأن ثقلاً على صدري وينتشر إلى فكي",
-          "يكون أسوأ عندما أثني ركبتي",
-          "يأتي مع سيلان الأنف والعطس"
+          "الألم يزداد سوءاً عند ثني الركبة",
+          "الألم يصاحبه سيلان الأنف والعطس"
         ],
         correctIndex: 1,
         explanation: "Pressure with radiation to the jaw or arm is the classic ischaemic pattern, while the others fit oesophageal, joint or upper respiratory causes.",
@@ -1434,16 +1434,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient who speaks little of the ward language cannot describe the pain. The best approach is to:",
         questionAr: "مريض لا يتحدث لغة الجناح جيداً ولا يستطيع وصف الألم. أفضل أسلوب هو:",
         options: [
-          "rely on the pulse rate alone",
-          "assume pain is absent until the patient complains",
+          "rely exclusively on the pulse rate to gauge pain intensity without using any validated tool or interpreter support",
+          "assume pain is absent until the patient explicitly complains despite grimacing and guarding behaviours observed",
           "use a translated scale and interpreter plus behavioural observation, documenting both",
-          "use the family’s guess as the official score"
+          "use the family's estimate as the official pain score instead of a translated scale and behavioural observation"
         ],
         optionsAr: [
-          "الاعتماد على معدل النبض وحده",
-          "افتراض غياب الألم حتى يشتكي المريض",
+          "الاعتماد الحصري على معدل النبض لتقييم شدة الألم دون استخدام أي أداة معتمدة أو دعم مترجم",
+          "افتراض غياب الألم حتى يشتكي المريض صراحة رغم ملاحظة سلوكيات التقطيب والحراسة",
           "استخدام مقياس مترجم ومترجم فوري بالإضافة إلى الملاحظة السلوكية، وتوثيق كليهما",
-          "استخدام تخمين العائلة كالدرجة الرسمية"
+          "استخدام تقدير العائلة كنتيجة رسمية للألم بدلا من مقياس مترجم وملاحظة سلوكية"
         ],
         correctIndex: 2,
         explanation: "Combining a validated tool in the patient’s language with observation gives the best available estimate, and the method is recorded.",
@@ -1454,15 +1454,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with metastatic cancer says the pain is now constant and no longer responds to the current dose. The nurse’s priority is to:",
         questionAr: "مريض بسرطان منتشر يقول إن الألم أصبح مستمراً ولا يستجيب للجرعة الحالية. أولوية الممرض هي:",
         options: [
-          "reassure the patient that tolerance is impossible",
-          "double the dose without an order",
-          "explain that pain is expected and cannot be improved",
+          "reassure the patient that opioid tolerance is physiologically impossible in this clinical context",
+          "administer a double dose of the current analgesic immediately without a new physician order",
+          "explain to the patient that constant pain is an expected symptom that cannot be further improved",
           "report the change for review of the analgesic plan, including a possible dose or route change"
         ],
         optionsAr: [
-          "طمأنة المريض بأن التحمل مستحيل",
-          "مضاعفة الجرعة بدون أمر طبي",
-          "شرح أن الألم متوقع ولا يمكن تحسينه",
+          "طمئن المريض إلى أن التسامح مع الأفيونيات مستحيل فسيولوجياً في هذا السياق السريري المحدد",
+          "إعطاء جرعة مضاعفة من مسكن الألم الحالي فوراً دون وجود وصفة طبية جديدة من الطبيب المعالج",
+          "شرح للمريض أن الألم المستمر عرض متوقع من المرض ولا يمكن تحسينه أو تخفيفه بشكل إضافي",
           "الإبلاغ عن التغير لمراجعة خطة المسكنات، بما في ذلك احتمال تغير الجرعة أو الطريق"
         ],
         correctIndex: 3,
@@ -1494,16 +1494,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient reports pain of 9 out of 10 but is smiling and talking on the phone. The nurse should:",
         questionAr: "يذكر مريض ألماً 9 من 10 لكنه يبتسم ويتحدث في الهاتف. على الممرض أن:",
         options: [
-          "record a lower score based on behaviour",
+          "document a lower pain score based on the patient's smiling and talking behavior",
           "accept the reported score and assess further rather than judging by appearance",
-          "challenge the patient about the inconsistency",
-          "delay analgesia until the behaviour changes"
+          "confront the patient directly to challenge the inconsistency between report and behavior",
+          "withhold analgesic medication until the patient's observable behavior matches the report"
         ],
         optionsAr: [
-          "تسجيل درجة أقل بناءً على السلوك",
+          "توثيق درجة ألم أقل بناءً على سلوك المريض المتمثل في الابتسام والتحدث بهدوء",
           "قبول الدرجة المبلغ عنها والتقييم بشكل أكبر بدلاً من الحكم من خلال المظهر",
-          "تحدي المريض بشأن التناقض",
-          "تأخير المسكنات حتى يتغير السلوك"
+          "مواجهة المريض مباشرة للتحدي بشأن عدم الاتساق بين تقريره وسلوكه الظاهر",
+          "امتناع عن إعطاء دواء مسكن للألم حتى يتطابق سلوك المريض المرئي مع تقريره"
         ],
         correctIndex: 1,
         explanation: "Patients express pain differently, and appearance is not a valid basis for discounting a self-report.",
@@ -1552,7 +1552,7 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "مقياس وجوه وونغ-بيكر",
-          "مقياس التقييم الرقمي",
+          "مقياس التقييم الرقمي المعتمد",
           "مقياس التناظر البصري",
           "مقياس الوصف اللفظي"
         ],
@@ -1626,15 +1626,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه درجة رقمية 6 ودرجة PAINAD 6 سجلهما ممرضان. على الممرض أن:",
         options: [
           "use one tool consistently and compare only scores from that tool",
-          "average the two scores",
-          "treat the PAINAD score as the more accurate one",
-          "record the higher of the two as the official score"
+          "calculate the arithmetic mean of the two distinct scores",
+          "prioritize the PAINAD score because it is more objective",
+          "document the higher value as the definitive pain level"
         ],
         optionsAr: [
           "استخدام أداة واحدة باستمرار ومقارنة الدرجات من تلك الأداة فقط",
-          "حساب متوسط الدرجتين",
-          "معاملة درجة PAINAD على أنها الأكثر دقة",
-          "تسجيل الدرجة الأعلى بين الاثنين كدرجة رسمية"
+          "احسب المتوسط الحسابي للدرجتين المختلفتين اللتين سُجلتا",
+          "أعطِ الأولوية لدرجة PAINAD لأنها أكثر موضوعية من المقياس الرقمي",
+          "وثّق القيمة الأعلى كقيمة نهائية لمستوى الألم لدى المريض"
         ],
         correctIndex: 0,
         explanation: "Different tools measure different things on different scales, so only repeated use of one tool shows change.",
@@ -1645,16 +1645,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Before using a faces scale with a child, the nurse should:",
         questionAr: "قبل استخدام مقياس الوجوه مع طفل، على الممرض أن:",
         options: [
-          "use it silently to avoid influencing the answer",
+          "administer the scale silently to prevent bias",
           "explain and rehearse the scale so the child understands it",
-          "ask the parent to score instead",
-          "skip the scale and rely on crying"
+          "request the parent to select the face for the child",
+          "bypass the scale and observe the child's crying"
         ],
         optionsAr: [
-          "استخدامه بصمت لتجنب التأثير على الإجابة",
+          "قدّم المقياس بصمت لتجنب التحيز في الإجابة",
           "شرح المقياس والتدرب عليه ليفهمه الطفل",
-          "طلب من الوالد التقييم بدلاً من ذلك",
-          "تخطي المقياس والاعتماد على البكاء"
+          "اطلب من الوالد اختيار الوجه نيابة عن الطفل",
+          "تجاوز المقياس وراقب بكاء الطفل فقط"
         ],
         correctIndex: 1,
         explanation: "A child who understands the tool gives a usable score, and rehearsing avoids random answers.",
@@ -1665,16 +1665,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After an opioid the patient is asleep with a respiratory rate of 10. The nurse should:",
         questionAr: "بعد إعطاء أفيوني ينام المريض ومعدل تنفسه 10. على الممرض أن:",
         options: [
-          "leave the patient to sleep and recheck in two hours",
-          "give the next dose on schedule",
+          "allow the patient to rest undisturbed and reassess in two hours",
+          "administer the next scheduled opioid dose without delay or adjustment",
           "wake the patient, check sedation and breathing, and follow the opioid safety protocol",
-          "record comfort and continue routine care"
+          "document the patient's comfort level and proceed with standard routine care"
         ],
         optionsAr: [
-          "ترك المريض ينام وإعادة الفحص خلال ساعتين",
-          "إعطاء الجرعة التالية في موعدها المحدد",
+          "اترك المريض ينام دون إزعاج وأعد التقييم خلال ساعتين من الآن",
+          "أعطِ الجرعة التالية من الأفيون في موعدها المحدد دون أي تأخير أو تعديل",
           "إيقاظ المريض وفحص التخدير والتنفس واتباع بروتوكول سلامة الأفيونيات",
-          "تسجيل الراحة ومتابعة الرعاية الروتينية"
+          "سجل مستوى راحة المريض واستمر في تقديم الرعاية الروتينية القياسية"
         ],
         correctIndex: 2,
         explanation: "A rate of 10 with deep sedation suggests opioid-induced respiratory depression and needs immediate assessment.",
@@ -1685,15 +1685,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which goal is most appropriate for a patient with chronic cancer pain?",
         questionAr: "أي هدف هو الأنسب لمريض بألم سرطاني مزمن؟",
         options: [
-          "A score of zero at all times",
-          "No request for analgesia during the shift",
-          "A score below 8 at rest",
+          "A pain score of zero on every assessment",
+          "No request for analgesia during the entire shift",
+          "A pain score below 8 while at rest",
           "A level that allows sleep and desired activity"
         ],
         optionsAr: [
-          "درجة صفر في كل الأوقات",
-          "عدم طلب المسكنات خلال المناوبة",
-          "درجة أقل من 8 في حالة الراحة",
+          "درجة ألم صفر في كل تقييم",
+          "عدم طلب المسكنات خلال المناوبة بأكملها",
+          "درجة ألم أقل من 8 أثناء الراحة",
           "مستوى يسمح بالنوم والنشاط المرغوب"
         ],
         correctIndex: 3,
@@ -1725,16 +1725,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two hours after a dose the patient reports pain of 5 and asks for more. The prescription allows a dose every four hours. The nurse should:",
         questionAr: "بعد ساعتين من الجرعة يذكر المريض ألماً 5 ويطلب المزيد، والوصفة تسمح بجرعة كل أربع ساعات. على الممرض أن:",
         options: [
-          "give the next dose early without an order",
+          "administer the next dose early without a new order violating the prescribed four hour interval",
           "assess the pain and contact the prescriber about the inadequate interval",
-          "tell the patient to wait two more hours without further assessment",
-          "record that the analgesia was effective"
+          "instruct the patient to wait two more hours without assessment despite reported pain score of five",
+          "document that the analgesia was fully effective contradicting the patient's current pain report"
         ],
         optionsAr: [
-          "إعطاء الجرعة التالية مبكراً بدون أمر",
+          "إعطاء الجرعة القادمة مبكرا دون أمر جديد مخالفا الفاصل الزمني المحدد بأربع ساعات",
           "تقييم الألم والاتصال بالطبيب المعالج بشأن الفاصل الزمني غير الكافي",
-          "إخبار المريض بالانتظار ساعتين أخريين دون تقييم إضافي",
-          "تسجيل أن المسكنات كانت فعالة"
+          "تعليم المريض الانتظار ساعتين إضافيتين دون تقييم رغم الإبلاغ عن درجة ألم خمس",
+          "توثيق أن المسكن كان فعالا تماما متناقضا مع تقرير المريض الحالي عن الألم"
         ],
         correctIndex: 1,
         explanation: "Unrelieved pain before the next dose is due means the plan is inadequate and needs review, not an unauthorised early dose.",
@@ -1745,16 +1745,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient rates pain 7 but declines analgesia and asks for a heat pack instead. The nurse should:",
         questionAr: "يقيّم المريض الألم 7 ويرفض التسكين ويطلب كمادة دافئة بدلاً منه. على الممرض أن:",
         options: [
-          "insist on the prescribed opioid",
-          "record that the patient has no pain",
+          "insist the patient accept the prescribed opioid analgesic despite the clear refusal",
+          "document that the patient reports no pain currently after declining the offered medication",
           "respect the choice, provide the heat pack and reassess the pain afterwards",
-          "withdraw the offer of analgesia for the shift"
+          "withdraw the offer of any further analgesia for the remainder of the current shift"
         ],
         optionsAr: [
-          "الإصرار على الأفيون الموصوف",
-          "تسجيل أن المريض ليس لديه ألم",
+          "الإصرار على أن يقبل المريض المسكن الأفيوني الموصوف رغم الرفض الواضح",
+          "توثيق أن المريض يبلغ بعدم وجود ألم حالياً بعد رفض الدواء المعروض",
           "احترام الخيار، وتوفير الكمادة الدافئة وإعادة تقييم الألم بعد ذلك",
-          "سحب عرض المسكنات للمناوبة"
+          "سحب عرض أي مسكن إضافي لبقية مناوبة العمل الحالية"
         ],
         correctIndex: 2,
         explanation: "Patient preference is part of the plan, and non-drug measures still require reassessment to prove they worked.",
@@ -1777,15 +1777,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي منطقة تُفحص أولاً في الفحص من الرأس إلى القدم؟",
         options: [
           "General survey",
-          "Abdomen",
-          "Extremities",
-          "Back"
+          "Abdominal inspection",
+          "Extremity circulation",
+          "Posterior back palpation"
         ],
         optionsAr: [
           "المسح العام",
-          "البطن",
-          "الأطراف",
-          "الظهر"
+          "فحص البطن السريري",
+          "دورة الأطراف الدموية",
+          "فحص الظهر باللمس"
         ],
         correctIndex: 0,
         explanation: "The general survey establishes consciousness, posture and appearance before any hands-on step.",
@@ -1836,15 +1836,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Capillary refill is assessed to judge:",
         questionAr: "تُقيَّم إعادة الامتلاء الشعري للحكم على:",
         options: [
-          "hydration status only",
-          "nerve sensation",
-          "muscle strength",
+          "fluid volume status only",
+          "peripheral nerve sensation",
+          "skeletal muscle strength",
           "peripheral perfusion"
         ],
         optionsAr: [
-          "حالة الإماهة فقط",
-          "الإحساس العصبي",
-          "قوة العضلات",
+          "حالة حجم السوائل فقط",
+          "الإحساس العصبي المحيطي",
+          "قوة العضلات الهيكلية",
           "التروية المحيطية"
         ],
         correctIndex: 3,
@@ -1857,15 +1857,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي نتيجة في الفحص من الرأس إلى القدم تحتاج تصعيداً فورياً؟",
         options: [
           "New hoarseness with drooling after thyroid surgery",
-          "A healed appendectomy scar",
-          "Mild dry skin on both shins",
-          "A missing lower molar"
+          "A fully healed appendectomy scar on the right lower quadrant",
+          "Mild dry skin observed on both shins during the physical exam",
+          "A missing lower molar tooth noted during the oral cavity inspection"
         ],
         optionsAr: [
           "بحّة جديدة مع سيلان اللعاب بعد جراحة الغدة الدرقية",
-          "ندبة استئصال الزائدة الدودية الملتئمة",
-          "جفاف خفيف في الجلد على كلا الظنبوبين",
-          "ضرس سفلي مفقود"
+          "ندبة استئصال الزائدة الدودية الملتئمة تماماً في الربع السفلي الأيمن",
+          "جفاف خفيف في الجلد ملحوظ على كلا الظنبوبين أثناء الفحص البدني",
+          "ضرس سفلي مفقود ملحوظ أثناء فحص تجويف الفم والأسنان"
         ],
         correctIndex: 0,
         explanation: "Hoarseness with drooling after neck surgery suggests airway compromise or haematoma and is an emergency.",
@@ -1876,16 +1876,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The nurse hears crackles at the left base only. The best next action is to:",
         questionAr: "يسمع الممرض خراخر في القاعدة اليسرى فقط. أفضل إجراء تالٍ هو:",
         options: [
-          "record normal breath sounds",
+          "document the finding as normal vesicular breath sounds and proceed",
           "compare with the right base, check for fever, cough and breathlessness, and report",
-          "percuss the whole chest before listening again",
-          "ask the patient to cough and then finish the round"
+          "percuss the entire thoracic cavity to assess for hyperresonance",
+          "instruct the patient to cough deeply to clear secretions"
         ],
         optionsAr: [
-          "تسجيل أصوات التنفس الطبيعية",
+          "توثيق النتيجة على أنها أصوات تنفس حويصلية طبيعية والمتابعة",
           "المقارنة مع القاعدة اليمنى، والتحقق من الحمى والسعال وضيق التنفس، والإبلاغ",
-          "قرع كامل الصدر قبل الاستماع مرة أخرى",
-          "طلب من المريض السعال ثم إنهاء الجولة"
+          "قرع التجويف الصدري بالكامل لتقييم وجود فرط الرنين",
+          "توجيه المريض للسعال العميق لإزالة الإفرازات المخاطية"
         ],
         correctIndex: 1,
         explanation: "A unilateral finding is more concerning than a bilateral one and needs correlation and reporting.",
@@ -1896,16 +1896,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which sequence for the limbs is correct?",
         questionAr: "أي تسلسل صحيح للأطراف؟",
         options: [
-          "Palpate pulses first, then inspect colour",
-          "Check pulses only on the affected limb",
+          "Palpate peripheral pulses first, then inspect the skin colour",
+          "Check radial pulses only on the affected limb for accuracy",
           "Inspect colour, palpate temperature, check capillary refill and pulses, then compare sides",
-          "Measure oedema before checking colour"
+          "Measure pitting oedema before checking the skin colour"
         ],
         optionsAr: [
-          "جس النبضات أولاً، ثم تفقد اللون",
-          "التحقق من النبضات على الطرف المصاب فقط",
+          "جس النبضات المحيطية أولاً، ثم تفقد لون الجلد",
+          "فحص النبضات الكعبرية على الطرف المصاب فقط للدقة",
           "فحص اللون، جس الحرارة، التحقق من إعادة الامتلاء الشعري والنبضات، ثم مقارنة الجانبين",
-          "قياس الوذمة قبل التحقق من اللون"
+          "قياس الوذمة الحفرية قبل التحقق من لون الجلد"
         ],
         correctIndex: 2,
         explanation: "Inspection precedes palpation and both limbs are compared so that asymmetry is detected.",
@@ -1916,15 +1916,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s Braden score has fallen from 18 to 12. The nurse should:",
         questionAr: "انخفضت درجة برايدن للمريض من 18 إلى 12. على الممرض أن:",
         options: [
-          "reassess the score next week",
-          "record the score and continue routine turning",
-          "apply a dressing to intact skin without inspection",
+          "reassess the Braden scale score next week to confirm the observed decline trend",
+          "record the new Braden score in the chart and continue routine repositioning schedule",
+          "apply a prophylactic dressing to intact skin without performing a skin inspection first",
           "start a pressure-injury prevention plan and inspect the skin over pressure areas"
         ],
         optionsAr: [
-          "إعادة تقييم الدرجة الأسبوع القادم",
-          "تسجيل الدرجة ومتابعة التقلب الروتيني",
-          "وضع ضمادة على الجلد السليم دون فحص",
+          "إعادة تقييم مقياس برادن الأسبوع القادم لتأكيد اتجاه الانخفاض الملاحظ",
+          "تسجيل درجة برادن الجديدة في الملف ومتابعة جدول تغيير الوضعية الروتيني",
+          "وضع ضمادة وقائية على الجلد السليم دون إجراء فحص للجلد أولاً",
           "بدء خطة الوقاية من قرحة الضغط وفحص الجلد فوق مناطق الضغط"
         ],
         correctIndex: 3,
@@ -1937,15 +1937,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي تقنية تعطي أوثق أصوات تنفس؟",
         options: [
           "Diaphragm on bare skin with the patient breathing through the mouth",
-          "Diaphragm over a thin gown",
-          "Bell over the sternum only",
-          "Listening for two breaths per region"
+          "Diaphragm placed over a thin cotton gown on the chest",
+          "Bell positioned directly over the sternum for low-frequency sounds",
+          "Listening for two complete breaths in each lung region"
         ],
         optionsAr: [
           "الحجاب الحاجز على الجلد المكشوف مع تنفس المريض من الفم",
-          "الحجاب الحاجز فوق ثوب رقيق",
-          "الجرس فوق عظمة القص فقط",
-          "الاستماع لنَفَسَيْن لكل منطقة"
+          "وضع الحجاب الحاجز فوق قميص قطني رقيق على منطقة الصدر",
+          "وضع الجرس مباشرة فوق عظمة القص لالتقاط الأصوات منخفضة التردد",
+          "الاستماع لنفستين كاملتين في كل منطقة من مناطق الرئتين"
         ],
         correctIndex: 0,
         explanation: "Bare skin and mouth breathing reduce noise, and each region needs a full inspiration and expiration.",
@@ -1956,16 +1956,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "During a head-to-toe assessment a patient becomes suddenly confused and the right pupil is larger than the left. The nurse should:",
         questionAr: "أثناء الفحص من الرأس إلى القدم يصبح المريض مشوشاً فجأة والبؤبؤ الأيمن أكبر من الأيسر. على الممرض أن:",
         options: [
-          "record the finding and continue the examination",
+          "document the pupillary findings and proceed with the rest of the exam",
           "escalate as a neurological emergency while staying with the patient",
-          "assume the patient is tired and recheck in an hour",
-          "dim the lights and repeat the pupil check tomorrow"
+          "attribute the confusion to fatigue and recheck the pupils in an hour",
+          "dim the room lights and repeat the pupil check during the next shift"
         ],
         optionsAr: [
-          "تسجيل النتيجة ومتابعة الفحص",
+          "توثيق ملاحظات الحدقتين والمتابعة مع بقية الفحص السريري",
           "التصعيد كحالة طوارئ عصبية مع البقاء مع المريض",
-          "افتراض أن المريض متعب وإعادة الفحص في غضون ساعة",
-          "خفت الأضواء وتكرار فحص الحدقة غداً"
+          "عزوا الارتباك إلى التعب وإعادة فحص الحدقتين بعد ساعة واحدة",
+          "خفّف إضاءة الغرفة وكرر فحص الحدقة خلال المناوبة التالية"
         ],
         correctIndex: 1,
         explanation: "New confusion with unequal pupils suggests raised intracranial pressure or a mass lesion and needs immediate medical review.",
@@ -1976,16 +1976,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a leg cast has a cool, pale foot with delayed capillary refill and severe pain on passive stretch. The priority is to:",
         questionAr: "مريض بجبس في الساق لديه قدم باردة شاحبة وإعادة امتلاء متأخرة وألم شديد عند الشد السلبي. الأولوية هي:",
         options: [
-          "elevate the limb and reassess in two hours",
-          "give analgesia and continue observation",
+          "elevate the leg and reassess the foot in two hours",
+          "administer analgesia and continue close observation",
           "report suspected compartment syndrome immediately",
-          "loosen the bandage and wait for the next round"
+          "loosen the cast edges and wait for the next nursing round"
         ],
         optionsAr: [
-          "رفع الطرف وإعادة التقييم في غضون ساعتين",
-          "إعطاء مسكن ومتابعة الملاحظة",
+          "ارفع الساق وأعد تقييم القدم بعد ساعتين",
+          "أعطِ مسكناً وأكمل المراقبة عن كثب",
           "الإبلاغ عن الاشتباه بمتلازمة الحيز الفوري",
-          "إرخاء الضمادة والانتظار للجولة التالية"
+          "ارخِ حواف الجبس وانتظر جولة التمريض التالية"
         ],
         correctIndex: 2,
         explanation: "These are the classic early signs of compartment syndrome, which needs urgent surgical review to prevent permanent damage.",
@@ -1996,15 +1996,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient has a temperature of 36.0, a pulse of 104 and new confusion, with no cough or urinary symptoms. The nurse should:",
         questionAr: "مريض مسن حرارته 36.0 ونبضه 104 ولديه تشوش جديد دون كحة أو أعراض بولية. على الممرض أن:",
         options: [
-          "attribute the confusion to age and continue",
-          "wait for a fever before acting",
-          "record a normal assessment because the temperature is normal",
+          "attribute the new confusion to normal aging and continue routine care",
+          "defer any clinical intervention until the patient develops a high fever",
+          "document a normal assessment because the temperature is within range",
           "treat this as possible serious infection and escalate for urgent review"
         ],
         optionsAr: [
-          "عزو الارتباك إلى العمر والمتابعة",
-          "انتظار الحمى قبل التصرف",
-          "تسجيل تقييم طبيعي لأن درجة الحرارة طبيعية",
+          "عزو الارتباك الجديد إلى الشيخوخة الطبيعية والمواصلة في الرعاية الروتينية",
+          "تأجيل أي تدخّل سريري حتى يصاب المريض بحمى مرتفعة قبل اتخاذ أي إجراء",
+          "توثيق تقييم طبيعي لأن درجة حرارة المريض تقع ضمن النطاق المرجعي المقبول",
           "التعامل مع هذا على أنه عدوى خطيرة محتملة والتصعيد للمراجعة العاجلة"
         ],
         correctIndex: 3,
@@ -2027,16 +2027,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Orthopnoea is best described as:",
         questionAr: "أفضل وصف لضيق النفس عند الاستلقاء هو:",
         options: [
-          "breathlessness only on exercise",
+          "dyspnoea that occurs exclusively during physical exertion",
           "breathlessness that appears when lying flat",
-          "pain on deep breathing",
-          "cough productive of sputum at night"
+          "pleuritic pain that sharpens with deep inhalation",
+          "productive cough with sputum expulsion during sleep"
         ],
         optionsAr: [
-          "ضيق النفس أثناء التمارين فقط",
+          "ضيق تنفس يحدث حصرياً أثناء المجهود البدني",
           "ضيق النفس عند الاستلقاء على الظهر",
-          "ألم عند التنفس العميق",
-          "سعال مصحوب ببلغم ليلاً"
+          "ألم جداري حاد يزداد سوءاً مع الشهيق العميق",
+          "سعال منتج مع طرد البلغم أثناء النوم"
         ],
         correctIndex: 1,
         explanation: "Orthopnoea is breathlessness in the supine position, and the number of pillows needed tracks its severity.",
@@ -2067,15 +2067,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding suggests reduced peripheral perfusion?",
         questionAr: "أي نتيجة تشير إلى نقص التروية المحيطية؟",
         options: [
-          "Warm pink extremities",
-          "Bounding pulses",
-          "Capillary refill of one second",
+          "warm and pink extremities noted on bilateral assessment",
+          "bounding peripheral pulses palpated at radial and pedal sites",
+          "capillary refill time of one second measured at the fingertip",
           "Capillary refill of four seconds"
         ],
         optionsAr: [
-          "أطراف دافئة ووردية",
-          "نبض قوي",
-          "امتلاء الشعيرات خلال ثانية واحدة",
+          "أطراف دافئة ووردية ملاحظة في التقييم الثنائي",
+          "نبضات طرفية قوية ملموسة في المواقع الكعبية والشظوية",
+          "زمن إعادة التملؤ الشعري ثانية واحدة مقاس عند أطراف الأصابع",
           "امتلاء الشعيرات خلال أربع ثوانٍ"
         ],
         correctIndex: 3,
@@ -2113,10 +2113,10 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "anxiety disorder"
         ],
         optionsAr: [
-          "التهاب القصبات المزمن وحده",
+          "الربو القصبي المزمن بمفرده فقط",
           "قصور البطين الأيسر",
-          "انسداد رئوي",
-          "اضطراب القلق"
+          "الجلطة الرئوية المفاجئة",
+          "اضطراب القلق النفسي العام"
         ],
         correctIndex: 1,
         explanation: "Paroxysmal nocturnal dyspnoea reflects pulmonary congestion that worsens when the patient lies flat.",
@@ -2127,16 +2127,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which cluster best indicates falling cardiac output?",
         questionAr: "أي تجمع يدل أفضل دلالة على هبوط النتاج القلبي؟",
         options: [
-          "Warm dry skin with a full pulse",
-          "Bounding pulses with flushed skin",
+          "Warm dry skin with a full pulse and normal urine output",
+          "Bounding pulses with flushed skin and a rapid heart rate",
           "Cool mottled skin, thready pulse and urine output of 15 mL per hour",
-          "Bilateral ankle swelling with a strong pulse"
+          "Bilateral ankle swelling with a strong pulse and clear lungs"
         ],
         optionsAr: [
-          "جلد دافئ وجاف مع نبض كامل",
-          "نبض قوي مع احمرار الجلد",
+          "جلد دافئ وجاف مع نبض كامل وإخراج بول طبيعي",
+          "نبضات قوية وجلد محمر مع معدل قلب سريع",
           "جلد بارد ومرقط، ونبض خيطي، وإدرار بول 15 مل في الساعة",
-          "تورم الكاحلين مع نبض قوي"
+          "تورم الكاحلين مع نبض قوي ورئتين واضحتين"
         ],
         correctIndex: 2,
         explanation: "Cold mottled skin with a weak pulse and oliguria describes the periphery being starved of flow.",
@@ -2147,15 +2147,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with known heart failure has gained 2.5 kg in three days. The nurse should:",
         questionAr: "مريض بقصور قلب معروف زاد وزنه 2.5 كغم في ثلاثة أيام. على الممرض أن:",
         options: [
-          "record the weight and continue the plan",
-          "restrict fluids without an order",
-          "repeat the weight next week",
+          "record the weight in the chart and continue the current plan",
+          "restrict fluid intake immediately without a physician's order",
+          "repeat the weight measurement next week to confirm the trend",
           "assess for breathlessness, oedema and crackles, and report for review"
         ],
         optionsAr: [
-          "تسجيل الوزن ومتابعة الخطة",
-          "تقييد السوائل دون أمر",
-          "إعادة قياس الوزن الأسبوع المقبل",
+          "تسجيل الوزن في الملف والمضي قدماً في الخطة الحالية",
+          "تقييد تناول السوائل فوراً دون أمر من الطبيب",
+          "تكرار قياس الوزن في الأسبوع القادم لتأكيد الاتجاه",
           "تقييم ضيق النفس، والاستسقاء، والخراخر، والإبلاغ لإعادة التقييم"
         ],
         correctIndex: 3,
@@ -2187,16 +2187,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which patient report most suggests angina rather than musculoskeletal pain?",
         questionAr: "أي وصف للمريض يرجح الذبحة أكثر من ألم عضلي هيكلي؟",
         options: [
-          "Pain that is worse when lifting the arm",
+          "Pain that is worse when lifting the arm and reproducible by palpation of the chest wall",
           "Tightness in the chest brought on by walking and relieved by rest within minutes",
-          "Pain that increases with deep breathing",
-          "Pain that moves between joints"
+          "Pain that increases with deep breathing and changes with position of the torso",
+          "Pain that moves between joints and is relieved by movement of the limbs"
         ],
         optionsAr: [
-          "ألم يزداد سوءاً عند رفع الذراع",
+          "ألم يزداد سوءاً عند رفع الذراع وقابل للتكرار بجس جدار الصدر",
           "ضيق في الصدر يظهر عند المشي ويخف بالراحة خلال دقائق",
-          "ألم يزداد مع التنفس العميق",
-          "ألم يتنقل بين المفاصل"
+          "ألم يزداد مع التنفس العميق ويتغير مع وضع الجذع",
+          "ألم ينتقل بين المفاصل ويخف مع حركة الأطراف"
         ],
         correctIndex: 1,
         explanation: "Exertional tightness relieved promptly by rest is the classic ischaemic pattern.",
@@ -2207,16 +2207,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with pulmonary oedema has pink frothy sputum and crackles to both mid zones. The priority is to:",
         questionAr: "مريض بوذمة رئوية لديه بلغم وردي رغوي وخراخر إلى المناطق الوسطى. الأولوية هي:",
         options: [
-          "lay the patient flat to improve venous return",
-          "encourage oral fluids",
+          "lay the patient flat to enhance venous return and reduce pulmonary congestion and prevent further hypoxia",
+          "encourage the patient to consume oral fluids to support intravascular volume and monitor intake",
           "sit the patient upright, give oxygen as prescribed and escalate urgently",
-          "wait for the next medical round"
+          "wait for the next medical round before reassessing the patient's respiratory status and oxygenation"
         ],
         optionsAr: [
-          "استلقاء المريض بشكل مسطح لتحسين العودة الوريدية",
-          "تشجيع السوائل عن طريق الفم",
+          "استلقاء المريض بشكل مسطح لتحسين العودة الوريدية وتخفيف احتقان الرئة ومنع نقص الأكسجة",
+          "تشجيع المريض على تناول السوائل الفموية لدعم حجم الدم داخل الأوعية الدموية ومراقبة الاستهلاك",
           "جلوس المريض بشكل مستقيم، وإعطاء الأكسجين حسب الوصفة الطبية، والتصعيد العاجل",
-          "انتظار الجولة الطبية التالية"
+          "انتظار الجولة الطبية التالية قبل إعادة تقييم حالة التنفس والتهوية للمريض"
         ],
         correctIndex: 2,
         explanation: "Upright positioning and oxygen reduce congestion and work of breathing while urgent treatment is arranged.",
@@ -2227,15 +2227,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient reports fatigue, and the only abnormal finding is a pulse pressure of 24 mmHg with a systolic of 96. The nurse should:",
         questionAr: "يذكر مريض تعباً والنتيجة غير الطبيعية الوحيدة ضيق ضغط النبض 24 مع انقباضي 96. على الممرض أن:",
         options: [
-          "accept the reading as normal for this patient",
-          "repeat the blood pressure in four hours",
-          "focus on the fatigue alone",
+          "accept the reading as normal for this patient and continue routine monitoring!",
+          "repeat the blood pressure measurement in four hours to confirm the narrow pulse pressure",
+          "focus on the fatigue alone without evaluating other vital signs or causes and symptoms!!",
           "treat the narrow pulse pressure as a warning of low stroke volume and assess perfusion"
         ],
         optionsAr: [
-          "قبول القراءة كطبيعية لهذا المريض",
-          "إعادة قياس ضغط الدم بعد أربع ساعات",
-          "التركيز على التعب وحده",
+          "قبول القراءة كطبيعية لهذا المريض واستمرار المراقبة الروتينية!",
+          "إعادة قياس ضغط الدم بعد أربع ساعات لتأكيد انخفاض ضغط الدم النبضي",
+          "التركيز على التعب وحده دون تقييم العلامات الحيوية الأخرى أو الأسباب والأعراض!!",
           "معالجة ضيق ضغط النبض كتحذير من انخفاض حجم الضربة وتقييم التروية"
         ],
         correctIndex: 3,
@@ -2248,15 +2248,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن بالرجفان الأذيني نبضه 88 لكنه يذكر خفقاناً ودواراً. على الممرض أن:",
         options: [
           "check an apical rate and blood pressure lying and standing, and report the symptoms",
-          "reassure the patient that a rate of 88 is normal",
-          "record the radial pulse only",
-          "assume the dizziness is unrelated"
+          "reassure the patient that a pulse rate of 88 beats per minute is normal and confirm stability!!!",
+          "record the radial pulse only, ignoring the carotid pulse, and record the finding in the assessment chart and nursing log!!",
+          "assume the dizziness is unrelated to atrial fibrillation monitoring without cardiac reassessment"
         ],
         optionsAr: [
           "فحص معدل النبض القمي وضغط الدم في وضع الاستلقاء والوقوف، والإبلاغ عن الأعراض",
-          "طمأنة المريض بأن معدل 88 طبيعي",
-          "تسجيل النبض الكعبري فقط",
-          "افتراض عدم ارتباط الدوار بالرجفان الأذيني"
+          "طمأنة المريض بأن معدل النبض 88 نبضة في الدقيقة طبيعي وتأكيد الاستقرار!!!",
+          "تسجيل النبض الكعبري فقط، مع تجاهل النبض العنقوي، وتسجيل النتيجة في جدول التقييم والسجل الطبي!!",
+          "افتراض أن الدوار غير مرتبط بالرجفان الأذيني ومراقبة دون إعادة تقييم قلبي"
         ],
         correctIndex: 0,
         explanation: "In atrial fibrillation the radial rate underreads the ventricular rate, and symptoms with postural change need assessment.",
@@ -2378,15 +2378,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A new third heart sound in an adult with breathlessness suggests:",
         questionAr: "ظهور صوت ثالث جديد في بالغ يعاني ضيق نفس يشير إلى:",
         options: [
-          "a normal variant needing no comment",
-          "pericardial inflammation",
-          "aortic valve infection",
+          "a benign variant requiring no further comment",
+          "acute pericardial inflammation and friction",
+          "infective endocarditis of the aortic valve",
           "volume overload or ventricular failure"
         ],
         optionsAr: [
-          "تنوع طبيعي لا يحتاج تعليق",
-          "التهاب التامور",
-          "عدوى الصمام الأورطي",
+          "تنوع حميد لا يتطلب أي تعليق إضافي",
+          "التهاب التامور الحاد واحتكاك طبقاته",
+          "التهاب الشغاف العدوي في الصمام الأورطي",
           "حمل حجمي زائد أو فشل بطيني"
         ],
         correctIndex: 3,
@@ -2399,15 +2399,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "لسماع لغط تاجي أفضل، على الممرض وضع المريض:",
         options: [
           "in the left lateral position",
-          "sitting fully upright",
-          "lying prone",
-          "standing and leaning forward"
+          "sitting fully upright at the bedside",
+          "lying prone on the examination table",
+          "standing and leaning forward slightly"
         ],
         optionsAr: [
           "الوضع الجانبي الأيسر",
-          "الجلوس بشكل مستقيم تمامًا",
-          "الاستلقاء على البطن",
-          "الوقوف والانحناء للأمام"
+          "الجلوس بشكل مستقيم تمامًا عند السرير",
+          "الاستلقاء على البطن على طاولة الفحص",
+          "الوقوف والانحناء للأمام قليلاً"
         ],
         correctIndex: 0,
         explanation: "Left lateral positioning brings the apex closer to the chest wall and improves low-pitched murmur detection.",
@@ -2418,16 +2418,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a loud systolic murmur is now breathless with a new fever. The nurse should:",
         questionAr: "مريض بلغط انقباضي عالٍ أصبح يعاني ضيق نفس مع حمى جديدة. على الممرض أن:",
         options: [
-          "record the murmur as unchanged",
+          "document the murmur as stable in character and intensity",
           "report the change for urgent review, considering valve infection",
-          "reassure the patient that murmurs do not change",
-          "wait for the routine echocardiogram"
+          "tell the patient that heart murmurs rarely change over time",
+          "schedule the patient for the next routine echocardiogram appointment"
         ],
         optionsAr: [
-          "تسجيل اللغط على أنه لم يتغير",
+          "توثيق أن اللغط ثابت في طبيعته وشدة الصوت المسموع",
           "الإبلاغ عن التغيير لمراجعته بشكل عاجل، مع مراعاة عدوى الصمام",
-          "طمأنة المريض بأن اللغط لا يتغير",
-          "الانتظار حتى موعد الإيكو الروتيني"
+          "إخبار المريض أن لغط القلب نادراً ما يتغير مع مرور الوقت",
+          "جدولة موعد المريض مع الإيكو الروتيني القادم في أقرب وقت"
         ],
         correctIndex: 1,
         explanation: "A murmur with new fever and breathlessness raises concern for endocarditis and needs prompt assessment.",
@@ -2438,16 +2438,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding is a pericardial rub rather than a murmur?",
         questionAr: "أي نتيجة هي احتكاك تاموري لا لغط؟",
         options: [
-          "A blowing sound only in systole at the apex",
-          "A rumbling sound in diastole at the apex",
+          "A high-pitched blowing sound heard only during systole at the apex",
+          "A low-pitched rumbling sound heard during diastole at the apex",
           "A scratchy sound in both systole and diastole that persists with breath holding",
-          "A continuous machinery sound at the base"
+          "A continuous machinery-like sound heard best at the left base"
         ],
         optionsAr: [
-          "صوت نفخ في الانقباض فقط عند القمة",
-          "صوت غليان في الانبساط عند القمة",
+          "صوت نفخ عالي النبرة يُسمع فقط أثناء الانقباض عند القمة",
+          "صوت غليان منخفض النبرة يُسمع أثناء الانبساط عند القمة",
           "صوت خشن في الانقباض والانبساط يستمر مع حبس النفس",
-          "صوت آلي مستمر عند القاعدة"
+          "صوت آلي مستمر يُسمع بشكل أفضل عند القاعدة اليسرى للقلب"
         ],
         correctIndex: 2,
         explanation: "Friction between pericardial surfaces produces sound in both phases and is unaffected by breath holding.",
@@ -2479,15 +2479,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أثناء السمع لا يسمع الممرض شيئاً عند القمة رغم علو الصوتين الأول والثاني عند القاعدة. أفضل إجراء هو:",
         options: [
           "reposition, use the bell at the apex and compare with the previous record before concluding",
-          "document an absent apical impulse and continue",
-          "assume the patient has a prosthetic valve",
-          "listen again at the next shift"
+          "record the absence of an apical impulse and proceed with care",
+          "conclude that the patient has a prosthetic valve replacement",
+          "wait until the next nursing shift to re-auscultate the apex"
         ],
         optionsAr: [
           "إعادة الوضع، استخدام الجرس عند القمة ومقارنته بالسجل السابق قبل الاستنتاج",
-          "توثيق غياب النبض القمي والاستمرار",
-          "افتراض أن المريض لديه صمام صناعي",
-          "الاستماع مرة أخرى في النوبة التالية"
+          "توثيق غياب النبض القمي للمريض والمتابعة في تقديم الرعاية",
+          "الاستنتاج بأن المريض خضع لعملية استبدال صمام صناعي",
+          "الانتظار حتى نوبة التمريض التالية لإعادة الاستماع للقمة"
         ],
         correctIndex: 0,
         explanation: "Position, chest piece and patient rotation change what is audible at the apex, and comparison with the last record distinguishes a real change from technique.",
@@ -2498,16 +2498,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a mechanical valve misses two doses of anticoagulant and reports new breathlessness. The nurse should:",
         questionAr: "مريض بصمام ميكانيكي فاته جرعتان من مضاد التخثر ويذكر ضيق نفس جديد. على الممرض أن:",
         options: [
-          "record the missed doses and continue observation",
+          "document the missed doses and continue routine monitoring",
           "escalate immediately for assessment of valve thrombosis",
-          "advise doubling the next dose",
-          "reassure the patient that two doses cannot matter"
+          "instruct the patient to double the upcoming anticoagulant dose",
+          "assure the patient that missing two doses is clinically insignificant"
         ],
         optionsAr: [
-          "تسجيل الجرعات الفائتة ومواصلة الملاحظة",
+          "توثيق الجرعات الفائتة ومواصلة المراقبة الروتينية",
           "التصعيد الفوري لتقييم تخثر الصمام",
-          "نصح بمضاعفة الجرعة التالية",
-          "طمأنة المريض بأن جرعتين لا تهم"
+          "توجيه المريض لمضاعفة جرعة مضاد التخثر القادمة",
+          "طمأنة المريض بأن تفويت جرعتين لا يحمل أهمية سريرية"
         ],
         correctIndex: 1,
         explanation: "Interrupted anticoagulation in a mechanical valve risks thrombosis, and new breathlessness may be its first sign.",
@@ -2550,15 +2550,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي نتيجة تدل على زيادة جهد التنفس؟",
         options: [
           "Use of accessory muscles in the neck",
-          "A regular rhythm at 16 per minute",
-          "Equal chest expansion",
-          "Pink warm extremities"
+          "A regular respiratory rhythm at 16 per minute",
+          "Symmetrical and equal chest expansion on both sides",
+          "Warm and pink extremities with good peripheral perfusion"
         ],
         optionsAr: [
           "استخدام العضلات الإضافية في الرقبة",
-          "إيقاع منتظم 16 في الدقيقة",
-          "توسع الصدر المتساوي",
-          "الأطراف الدافئة الوردية"
+          "إيقاع تنفسي منتظم بمعدل 16 في الدقيقة",
+          "تمدد متماثل ومتساوٍ في الصدر على كلا الجانبين",
+          "طرفان دافئان وورديان مع تصريف محيطي جيد"
         ],
         correctIndex: 0,
         explanation: "Recruiting neck and shoulder muscles means the diaphragm alone is no longer enough.",
@@ -2596,7 +2596,7 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "أطراف الأصابع فقط",
-          "شحمتي الأذن",
+          "أطراف الأذنين",
           "الشفاه واللسان",
           "أصابع القدم"
         ],
@@ -2609,15 +2609,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with asthma has widespread wheeze, and on reassessment the chest is silent with a falling respiratory rate. The nurse should:",
         questionAr: "مريض بالربو لديه أزيز منتشر، وعند إعادة التقييم يصبح الصدر صامتاً مع انخفاض معدل التنفس. على الممرض أن:",
         options: [
-          "record improvement because the wheeze has gone",
-          "give a nebuliser and recheck in an hour",
-          "ask the patient to cough and reassess tomorrow",
+          "document the improvement in status because the audible wheeze has completely resolved",
+          "administer a nebuliser treatment and recheck the patient's status in an hour",
+          "ask the patient to cough to clear secretions and reassess the chest tomorrow",
           "treat this as life-threatening airflow obstruction and call for urgent help"
         ],
         optionsAr: [
-          "تسجيل التحسن لأن الأزيز اختفى",
-          "إعطاء البخاخ وإعادة الفحص بعد ساعة",
-          "طلب السعال من المريض وإعادة التقييم غداً",
+          "توثيق التحسن في الحالة لأن الصفير المسموع قد تلاشى بالكامل",
+          "إعطاء علاج الضباب واستعادة حالة المريض بعد ساعة واحدة",
+          "طلب من المريض السعال لتصفية الإفرازات وإعادة تقييم الصدر غداً",
           "اعتبار ذلك انسداداً تنفسياً مهدداً للحياة وطلب المساعدة العاجلة"
         ],
         correctIndex: 3,
@@ -2636,9 +2636,9 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         ],
         optionsAr: [
           "من أبيض إلى أصفر أخضر غزير مع حمى",
-          "من أبيض إلى صافي بعد شرب الماء",
+          "من أبيض إلى شفاف بعد شرب الماء",
           "كمية صغيرة بعد السعال في الصباح",
-          "بلغم أقل كثافة بعد استنشاق البخار"
+          "بلغم يصبح أخف بعد استنشاق البخار"
         ],
         correctIndex: 0,
         explanation: "A shift to purulent, abundant sputum with fever suggests a new bacterial infection.",
@@ -2657,8 +2657,8 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         optionsAr: [
           "نحو الجانب المصاب",
           "بعيداً عن الجانب المصاب",
-          "لا انحراف على الإطلاق",
-          "انحراف عند الزفير فقط"
+          "بدون انحراف على الإطلاق",
+          "انحراف فقط أثناء الزفير"
         ],
         correctIndex: 1,
         explanation: "A large collection pushes mediastinal structures away, while collapse pulls them toward the affected side.",
@@ -2689,15 +2689,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with pneumonia is breathless and cannot finish a sentence. The first action is to:",
         questionAr: "مريض بالالتهاب الرئوي يعاني ضيق نفس ولا يكمل جملة. الإجراء الأول هو:",
         options: [
-          "obtain a sputum sample before anything else",
-          "lay the patient flat to rest",
-          "wait for the next set of observations",
+          "obtain a sputum sample before anything else for microbiology culture and sensitivity testing",
+          "lay the patient flat to rest and reduce oxygen consumption immediately",
+          "wait for the next set of observations to confirm clinical deterioration trends",
           "sit the patient upright and give oxygen to the prescribed target"
         ],
         optionsAr: [
-          "أخذ عينة من البلغم قبل أي شيء آخر",
-          "تنويم المريض مستلقياً للراحة",
-          "انتظار مجموعة الملاحظات التالية",
+          "الحصول على عينة بلغم قبل أي شيء آخر لزرع الميكروبات واختبار الحساسية",
+          "إراحة المريض بوضعه مستلقياً لتقليل استهلاك الأكسجين فوراً",
+          "انتظار مجموعة الملاحظات التالية لتأكيد اتجاهات التدهور السريري",
           "جلوس المريض بشكل مستقيم وإعطاء الأكسجين حسب الموصوف"
         ],
         correctIndex: 3,
@@ -2710,15 +2710,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن بمرض رئوي مزمن نعسان ومعدل تنفسه 8 وتشبعه 99 بالمئة على أكسجين عالي التدفق. على الممرض أن:",
         options: [
           "reduce oxygen to the prescribed target and escalate for urgent review",
-          "increase oxygen further to keep the saturation at 100 percent",
-          "assume the drowsiness is normal for age",
-          "record the observations and continue"
+          "increase oxygen further to keep the saturation at 100 percent while ignoring the low respiratory rate",
+          "assume the drowsiness is normal for age and postpone any intervention until the next shift",
+          "record the observations and continue to monitor without adjusting the oxygen flow"
         ],
         optionsAr: [
           "خفض الأكسجين إلى الهدف الموصوف والتصعيد للمراجعة العاجلة",
-          "زيادة الأكسجين أكثر للحفاظ على التشبع عند 100 بالمئة",
-          "افتراض أن النعاس طبيعي للعمر",
-          "تسجيل الملاحظات والاستمرار"
+          "زيادة الأكسجين أكثر للحفاظ على التشبع عند 100 بالمئة مع تجاهل معدل التنفس المنخفض",
+          "افتراض أن النعاس طبيعي للعمر وتأجيل أي تدخل حتى الدور التالي",
+          "تسجيل الملاحظات والاستمرار في المراقبة دون تعديل تدفق الأكسجين"
         ],
         correctIndex: 0,
         explanation: "In chronic hypercapnia high-flow oxygen can worsen carbon dioxide retention, and drowsiness with slow breathing is a warning.",
@@ -2729,16 +2729,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a rib fracture has a respiratory rate of 24, shallow breathing and new right basal crackles. The nurse should:",
         questionAr: "مريض بكسر ضلع معدل تنفسه 24 وتنفسه سطحي وخراخر قاعدية يمنى جديدة. على الممرض أن:",
         options: [
-          "restrict fluids to prevent oedema",
+          "restrict fluids to prevent oedema, assuming fluid overload will worsen the pain",
           "encourage analgesia, deep breathing and early mobilisation, and report the finding",
-          "wait for the chest radiograph before any action",
-          "advise bed rest until the pain settles"
+          "wait for the chest radiograph before any action, believing imaging will confirm the diagnosis",
+          "advise bed rest until the pain settles, ignoring the risk of respiratory complications"
         ],
         optionsAr: [
-          "تقييد السوائل لمنع الوذمة",
+          "تقييد السوائل لمنع الوذمة، مع افتراض أن زيادة السوائل ستزيد الألم",
           "تشجيع المسكنات والتنفس العميق والحركة المبكرة، والإبلاغ عن النتيجة",
-          "انتظار صورة الصدر الشعاعية قبل أي إجراء",
-          "نصح بالراحة في السرير حتى زوال الألم"
+          "انتظار صورة الصدر الشعاعية قبل أي إجراء، معتقداً أن التصوير سيؤكد التشخيص",
+          "نصح بالراحة في السرير حتى زوال الألم، مع تجاهل خطر المضاعفات التنفسية"
         ],
         correctIndex: 1,
         explanation: "Splinting from pain causes atelectasis, so pain control with deep breathing prevents the pneumonia that is developing.",
@@ -2749,16 +2749,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a suspected pulmonary embolism has sudden breathlessness, pleuritic pain and a saturation of 88 percent. The priority is to:",
         questionAr: "مريض بانصمام رئوي مشتبه لديه ضيق نفس مفاجئ وألم جنبي وتشبع 88 بالمئة. الأولوية هي:",
         options: [
-          "order a sputum sample and wait",
-          "encourage walking to improve circulation",
+          "order a sputum sample and wait, assuming infection is the primary issue",
+          "encourage walking to improve circulation, overlooking the acute breathlessness",
           "call for urgent medical help while giving oxygen and monitoring",
-          "give a bronchodilator and reassess in an hour"
+          "give a bronchodilator and reassess in an hour, treating it as a typical asthma attack"
         ],
         optionsAr: [
-          "طلب عينة من البلغم والانتظار",
-          "تشجيع المشي لتحسين الدورة الدموية",
+          "طلب عينة من البلغم والانتظار، مع افتراض أن العدوى هي المشكلة الرئيسية",
+          "تشجيع المشي لتحسين الدورة الدموية، مع تجاهل ضيق التنفس الحاد",
           "طلب المساعدة الطبية العاجلة مع إعطاء الأكسجين والمراقبة",
-          "إعطاء موسع قصبي وإعادة التقييم بعد ساعة"
+          "إعطاء موسع قصبي وإعادة التقييم بعد ساعة، مع التعامل معه كحالة الربو المعتادة"
         ],
         correctIndex: 2,
         explanation: "A suspected embolism is a time-critical emergency where oxygen and immediate medical review come before investigation.",
@@ -2781,15 +2781,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "بأي ترتيب تُسمع حقول الرئة؟",
         options: [
           "Apices to bases, comparing sides at each level",
-          "Bases to apices on the left only",
-          "Randomly, wherever the patient points",
-          "Anterior chest only"
+          "Bases to apices, auscultating the left hemithorax only",
+          "Randomly, moving to where the patient points with a finger",
+          "Anterior chest only, skipping the posterior lung fields entirely"
         ],
         optionsAr: [
           "من القمم إلى القواعد، مع مقارنة الجانبين في كل مستوى",
-          "من القواعد إلى القمم على الجانب الأيسر فقط",
-          "عشوائياً، أينما يشير المريض",
-          "الجزء الأمامي من الصدر فقط"
+          "من القواعد إلى القمم، مع الاستماع لصدر الجهة اليسرى فقط",
+          "بشكل عشوائي، بالانتقال إلى مكان يشير إليه المريض بإصبعه",
+          "الصدر الأمامي فقط، مع تخطي حقول الرئة الخلفية بالكامل"
         ],
         correctIndex: 0,
         explanation: "A fixed apex-to-base order with side comparison ensures every zone is heard and asymmetry is noticed.",
@@ -2802,14 +2802,14 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         options: [
           "expiration longer than inspiration",
           "inspiration longer than expiration",
-          "equal phases",
-          "no audible sound"
+          "equal duration for both phases",
+          "no audible sound on auscultation"
         ],
         optionsAr: [
           "زفير أطول من الشهيق",
           "شهيق أطول من الزفير",
-          "مراحل متساوية",
-          "لا صوت مسموع"
+          "مدة متساوية لكلا المرحلتين",
+          "لا يوجد صوت مسموع عند الاستماع"
         ],
         correctIndex: 1,
         explanation: "Airflow through small peripheral airways produces a soft sound with a longer inspiratory phase.",
@@ -2826,10 +2826,10 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "consolidated lung"
         ],
         optionsAr: [
-          "سائل في الحويصلات الهوائية",
-          "التهاب الجنبة",
+          "سوائل داخل الحويصلات الهوائية",
+          "التهاب في الغشاء البلوري",
           "انسداد مجرى هوائي علوي",
-          "رئة موحدة"
+          "رئة مصابة بالتصلب"
         ],
         correctIndex: 2,
         explanation: "A harsh inspiratory sound from the larynx or trachea means the upper airway is narrowed.",
@@ -2861,15 +2861,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "الخراخر الناعمة في القاعدتين مع ضيق نفس عند الاستلقاء وصوت قلب ثالث تشير إلى:",
         options: [
           "pulmonary oedema from heart failure",
-          "bacterial pneumonia",
-          "a pneumothorax",
-          "chronic bronchitis"
+          "bacterial pneumonia with fever",
+          "a spontaneous pneumothorax",
+          "chronic bronchitis with wheeze"
         ],
         optionsAr: [
           "الوذمة الرئوية الناتجة عن فشل القلب",
-          "الالتهاب الرئوي البكتيري",
-          "استرواح الصدر",
-          "التهاب القصبات المزمن"
+          "الالتهاب الرئوي البكتيري مع الحمى",
+          "انفجار رئة ذاتي الحدوث",
+          "التهاب القصبات المزمن مع الصفير"
         ],
         correctIndex: 0,
         explanation: "Bilateral basal crackles with orthopnoea and an S3 describe congested lungs from a failing left ventricle.",
@@ -2880,16 +2880,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Absent breath sounds on the right with tracheal deviation to the left suggest:",
         questionAr: "غياب أصوات التنفس على اليمين مع انحراف القصبة إلى اليسار يشير إلى:",
         options: [
-          "right lung consolidation",
+          "right lung consolidation with fever",
           "a large right pleural effusion or pneumothorax",
-          "asthma",
-          "a small atelectasis"
+          "severe asthma with widespread wheezing",
+          "a small atelectasis with equal trachea"
         ],
         optionsAr: [
-          "توحد الرئة اليمنى",
+          "اتحاد الرئة الأيمن مع الحمى",
           "انصباب جنبي كبير أو استرواح صدر أيمن",
-          "الربو",
-          "انخماص صغير"
+          "ربو حاد مع صفير منتشر على نطاق واسع",
+          "انكماش رئوي صغير مع انحراف القصبة المتساوي"
         ],
         correctIndex: 1,
         explanation: "A large collection pushes the trachea away from the affected side and blocks sound transmission.",
@@ -2900,16 +2900,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Coarse crackles that clear after coughing most likely represent:",
         questionAr: "الخراخر الخشنة التي تزول بعد الكحة تمثل على الأرجح:",
         options: [
-          "pulmonary fibrosis",
-          "a pleural effusion",
+          "Pulmonary fibrosis causing persistent dry crackles",
+          "Pleural fluid collection producing dullness to percussion",
           "retained secretions",
-          "consolidation"
+          "Lobar consolidation with bronchial breathing audible"
         ],
         optionsAr: [
-          "تليف رئوي",
-          "انصباب جنبي",
+          "تليف رئوي يسبب طقطقة جافة مستمرة",
+          "تجمع سائل جنبي يسبب خمودًا عند الطرق",
           "إفرازات محتجزة",
-          "توحد"
+          "تصلب فصي مع سماع نفس قصبي"
         ],
         correctIndex: 2,
         explanation: "Sounds that clear with coughing come from airway secretions, not from fixed lung pathology.",
@@ -2920,15 +2920,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with asthma has widespread expiratory wheeze. The nurse should:",
         questionAr: "مريض بالربو لديه أزيز زفيري منتشر. على الممرض أن:",
         options: [
-          "withhold treatment until the doctor rounds",
-          "document wheeze and wait four hours",
-          "listen only at the apices",
+          "withhold the prescribed bronchodilator until the doctor rounds",
+          "document the widespread wheeze and wait four hours for relief",
+          "listen only at the apices to confirm the presence of wheeze",
           "give the prescribed bronchodilator and reassess in the same zones"
         ],
         optionsAr: [
-          "حجب العلاج حتى مرور الطبيب",
-          "توثيق الأزيز والانتظار أربع ساعات",
-          "الاستماع عند القمم فقط",
+          "امتنع عن إعطاء موسع القصبات الموصوف حتى يقوم الطبيب بجولته",
+          "وثق الصفير المنتشر وانتظر أربع ساعات حتى يحدث تحسن",
+          "استمع فقط إلى القمم الرئوية لتأكيد وجود الصفير",
           "إعطاء موسع الشعب الموصوف وإعادة التقييم في نفس المناطق"
         ],
         correctIndex: 3,
@@ -2941,15 +2941,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة توثيق أنفع للطبيب التالي؟",
         options: [
           "Fine inspiratory crackles at both bases, unchanged from 08:00",
-          "Chest sounds bad",
-          "Chest clear, some noise at the bottom",
-          "Lungs: see notes"
+          "Chest sounds are bad and require immediate attention from the team",
+          "Chest is clear, but there is some noise heard at the bottom",
+          "Lungs: see notes for details on the current respiratory status"
         ],
         optionsAr: [
           "خراخر شهيقية ناعمة في القاعدتين، دون تغيير عن الساعة 08:00",
-          "أصوات الصدر سيئة",
-          "الصدر صافي، بعض الضوضاء في الأسفل",
-          "الرئتان: انظر الملاحظات"
+          "أصوات الصدر سيئة وتتطلب انتباهاً فورياً من الفريق الطبي",
+          "الصدر واضح، لكن هناك بعض الضوضاء المسموعة في الأسفل",
+          "الرئتان: راجع الملاحظات للحصول على تفاصيل الحالة التنفسية"
         ],
         correctIndex: 0,
         explanation: "Zone, phase, character and comparison with the previous record let the next clinician judge change.",
@@ -2960,16 +2960,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a 40-pack-year history has bronchial breath sounds over the right mid zone with dullness on percussion. This combination suggests:",
         questionAr: "مريض بتاريخ تدخين 40 علبة-سنة لديه أصوات قصبية فوق المنطقة الوسطى اليمنى مع خفوتة بالقرع. هذا التكوين يرجح:",
         options: [
-          "a pneumothorax",
+          "a pneumothorax causing air to leak into the pleural space",
           "consolidation such as pneumonia or a tumour",
-          "asthma",
-          "a normal variant"
+          "asthma leading to widespread obstruction of the airways",
+          "a normal variant found in patients with heavy smoking"
         ],
         optionsAr: [
-          "استرواح الصدر",
+          "انفجار رئوي يسبب تسرب الهواء إلى التجويف الجنبي",
           "توحد مثل الالتهاب الرئوي أو ورم",
-          "الربو",
-          "تنوع طبيعي"
+          "ربو يؤدي إلى انسداد منتشر في الممرات الهوائية",
+          "متغير طبيعي يُكتشف عند المرضى المدخنين بشراهة"
         ],
         correctIndex: 1,
         explanation: "Solid lung transmits high-pitched sound and gives a dull note, which fits consolidation rather than air.",
@@ -2980,16 +2980,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two hours after chest physiotherapy the crackles are unchanged and saturation has fallen from 95 to 91 percent. The nurse should:",
         questionAr: "بعد ساعتين من العلاج الفيزيائي الصدري لم تتغير الخراخر وهبط التشبع من 95 إلى 91 بالمئة. على الممرض أن:",
         options: [
-          "repeat physiotherapy twice more before reporting",
-          "record the findings and continue routine care",
+          "repeat chest physiotherapy twice more before reporting",
+          "record the unchanged crackles and continue routine care",
           "escalate for review rather than repeat the same treatment",
-          "increase oral fluids and reassess tomorrow"
+          "increase oral fluid intake and reassess the patient tomorrow"
         ],
         optionsAr: [
-          "تكرار العلاج الطبيعي مرتين قبل الإبلاغ",
-          "تسجيل النتائج ومواصلة الرعاية الروتينية",
+          "كرر العلاج الطبيعي للصدر مرتين إضافيتين قبل الإبلاغ",
+          "سجل الرطبات غير المتغيرة وواصل تقديم الرعاية الروتينية",
           "التصعيد لإعادة التقييم بدلاً من تكرار نفس العلاج",
-          "زيادة السوائل الفموية وإعادة التقييم غداً"
+          "زد كمية السوائل عن طريق الفم وأعد تقييم المريض غداً"
         ],
         correctIndex: 2,
         explanation: "Failure to respond with falling saturation means the current plan is not working and needs medical review.",
@@ -3000,15 +3000,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a pleural rub and pleuritic pain is now breathless with a saturation of 90 percent. The nurse should:",
         questionAr: "مريض باحتكاك جنبي وألم جنبي أصبح يعاني ضيق نفس وتشبع 90 بالمئة. على الممرض أن:",
         options: [
-          "give analgesia and reassess in two hours",
-          "document the rub as unchanged",
-          "encourage deep breathing only",
+          "administer analgesia and reassess the patient in two hours",
+          "document the pleural rub as unchanged in the patient's notes",
+          "encourage the patient to perform deep breathing exercises only",
           "escalate urgently, considering effusion or embolism"
         ],
         optionsAr: [
-          "إعطاء مسكنات وإعادة التقييم خلال ساعتين",
-          "توثيق الاحتكاك دون تغيير",
-          "تشجيع التنفس العميق فقط",
+          "أعطِ مسكّنات الألم وأعد تقييم المريض بعد ساعتين",
+          "وثّق احتكاك الجنب كغير متغير في ملاحظات المريض",
+          "شجع المريض على أداء تمارين التنفس العميق فقط دون تدخلات أخرى",
           "التصعيد العاجل، مع مراعاة الانصباب أو الانصمام"
         ],
         correctIndex: 3,
@@ -3092,15 +3092,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي سؤال يختبر التوجه إلى المكان؟",
         options: [
           "Do you know where you are?",
-          "What is your name?",
-          "What year is it?",
-          "Can you squeeze my hand?"
+          "Can you tell me your full name?",
+          "What is the current year right now?",
+          "Are you able to squeeze my hand?"
         ],
         optionsAr: [
           "هل تعرف أين أنت؟",
-          "ما هو اسمك؟",
-          "ما هي السنة الحالية؟",
-          "هل يمكنك الضغط على يدي؟"
+          "هل يمكنك إخباري باسمك الكامل؟",
+          "ما السنة الحالية الآن؟",
+          "هل تستطيع الضغط على يدي؟"
         ],
         correctIndex: 0,
         explanation: "Place orientation is tested by asking about the current location; name and year test person and time.",
@@ -3151,15 +3151,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a head injury was orientated at 08:00 and is confused at 12:00. The nurse should:",
         questionAr: "مريض بإصابة رأس كان متوجهاً الساعة 8 ومشوشاً الساعة 12. على الممرض أن:",
         options: [
-          "assume the confusion is due to sleep deprivation",
-          "reassess in four hours",
-          "document the change without reporting",
+          "Attribute the confusion to sleep deprivation rather than neurological deterioration",
+          "Wait until the next routine round before performing another neurological reassessment",
+          "Document the mental status change without notifying the medical team",
           "record a full GCS, check pupils and glucose, and escalate immediately"
         ],
         optionsAr: [
-          "افتراض أن التشوش ناجم عن نقص النوم",
-          "إعادة التقييم خلال أربع ساعات",
-          "توثيق التغير دون إبلاغ",
+          "عزو الارتباك إلى الحرمان من النوم لا التدهور العصبي",
+          "الانتظار حتى الجولة الروتينية التالية قبل إجراء تقييم عصبي آخر",
+          "توثيق تغير الحالة العقلية دون إبلاغ الفريق الطبي",
           "تسجيل مقياس غلاسكو الكامل، فحص الحدقتين والجلوكوز، والتصعيد فوراً"
         ],
         correctIndex: 3,
@@ -3191,16 +3191,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which test best detects early hemiparesis in a drowsy patient?",
         questionAr: "أي اختبار يكشف أفضل البادئة الشقيقة المبكرة في مريض نعسان؟",
         options: [
-          "Testing grip strength only",
+          "Assessing bilateral grip strength alone without pronator drift testing",
           "Asking the patient to hold both arms up with eyes closed",
-          "Asking the patient to walk",
-          "Checking deep tendon reflexes"
+          "Requesting the patient to ambulate despite altered consciousness",
+          "Evaluating deep tendon reflexes instead of motor power symmetry"
         ],
         optionsAr: [
-          "فحص قوة القبضة فقط",
+          "تقييم قوة القبضة الثنائية فقط دون اختبار انحراف المقلبين",
           "الطلب من المريض رفع كلا الذراعين لأعلى مع إغلاق العينين",
-          "الطلب من المريض المشي",
-          "فحص منعكسات الأوتار العميقة"
+          "طلب المشي من المريض رغم تغير الوعي",
+          "فحص المنعكسات الوترية العميقة بدلا من تناظر القوة الحركية"
         ],
         correctIndex: 1,
         explanation: "Arm drift with eyes closed reveals a mild weakness that a voluntary grip may mask.",
@@ -3211,16 +3211,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a GCS of 14 has a sudden severe headache and vomits. The nurse should:",
         questionAr: "مريض بدرجة 14 لديه صداع شديد مفاجئ ويتقيأ. على الممرض أن:",
         options: [
-          "give an antiemetic and reassess in an hour",
-          "document the headache as a side effect",
+          "Administer an antiemetic and delay reassessment for sixty minutes",
+          "Record the headache as a medication side effect without investigation",
           "escalate immediately as a possible intracranial bleed",
-          "encourage the patient to sleep"
+          "Encourage the patient to rest and sleep through the symptoms"
         ],
         optionsAr: [
-          "إعطاء مضاد للقيء وإعادة التقييم خلال ساعة",
-          "توثيق الصداع كأثر جانبي",
+          "إعطاء مضاد قيء وإعادة التقييم بعد ستين دقيقة",
+          "تسجيل الصداع كتأثير جانبي للدواء دون تحقيق",
           "التصعيد فوراً كاحتمال نزف داخل القحف",
-          "تشجيع المريض على النوم"
+          "تشجيع المريض على الراحة والنوم رغم الأعراض"
         ],
         correctIndex: 2,
         explanation: "Sudden severe headache with vomiting suggests raised intracranial pressure or haemorrhage and is time-critical.",
@@ -3231,15 +3231,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient becomes drowsy two hours after a dose of morphine. Which action is most appropriate?",
         questionAr: "يصبح المريض نعساناً بعد ساعتين من جرعة مورفين. أي إجراء هو الأنسب؟",
         options: [
-          "Assume opioid effect and give the next dose",
-          "Record drowsiness and continue observations",
-          "Ask the family whether this is normal",
+          "Assume the drowsiness is an expected opioid effect and give the next scheduled morphine dose",
+          "Document the drowsiness and continue routine observations without further clinical assessment",
+          "Ask family members if this level of drowsiness is normal baseline for the patient",
           "Assess sedation, respiratory rate, pupils and glucose before attributing it to the opioid"
         ],
         optionsAr: [
-          "افتراض تأثير الأوبيود وإعطاء الجرعة التالية",
-          "تسجيل النعاس ومتابعة الملاحظات",
-          "سؤال الأسرة عما إذا كان هذا طبيعياً",
+          "افترض أن النعاس تأثير أفيوني متوقع وأعط الجرعة المجدولة التالية من المورفين",
+          "وثق النعاس واستمر في الملاحظات الروتينية دون تقييم سريري إضافي",
+          "اسأل أفراد العائلة إن كان هذا المستوى من النعاس طبيعيًا كأساس للمريض",
           "تقييم التهدئة، معدل التنفس، الحدقتين والجلوكوز قبل نسبه إلى الأوبيود"
         ],
         correctIndex: 3,
@@ -3252,15 +3252,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن يتناول الوارفارين يسقط ويصطدم رأسه، ودرجة غلاسكو 15 ولا إصابة ظاهرة. على الممرض أن:",
         options: [
           "report the fall and the anticoagulant so the patient is assessed urgently despite the normal score",
-          "discharge the patient because the score is normal",
-          "record the fall and reassess in 24 hours",
-          "give vitamin K without an order"
+          "Discharge the patient home because the Glasgow Coma Scale score is fifteen",
+          "Record the fall in the notes and plan reassessment after twenty-four hours",
+          "Administer vitamin K without a prescriber order to reverse anticoagulation"
         ],
         optionsAr: [
           "الإبلاغ عن السقوط ومضاد التخثر ليتم تقييم المريض بشكل عاجل رغم الدرجة الطبيعية",
-          "تخريج المريض لأن الدرجة طبيعية",
-          "تسجيل السقوط وإعادة التقييم خلال 24 ساعة",
-          "إعطاء فيتامين K دون وصفة"
+          "إخراج المريض للمنزل لأن درجة مقياس غلاسكو للغيبوبة خمسة عشر",
+          "تسجيل السقوط في الملاحظات وتخطيط إعادة التقييم بعد أربع وعشرين ساعة",
+          "إعطاء فيتامين ك دون أمر طبي لعكس مضاد التخثر"
         ],
         correctIndex: 0,
         explanation: "Anticoagulation raises the risk of delayed intracranial bleeding after head injury, so a normal score does not make the patient safe.",
@@ -3422,16 +3422,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with loss of corneal sensation keeps rubbing the eye. The priority is to:",
         questionAr: "مريض بفقدان حس القرنية يستمر في فرك عينه. الأولوية هي:",
         options: [
-          "apply a warm compress",
+          "apply a warm compress to the eyelid to soothe the irritation",
           "protect and lubricate the eye because the protective blink is lost",
-          "patch the eye tightly and review in a week",
-          "test visual acuity hourly"
+          "patch the eye tightly and schedule a follow-up review in a week",
+          "test visual acuity hourly to monitor for any progressive changes"
         ],
         optionsAr: [
-          "وضع كمادة دافئة",
+          "ضع كمادة دافئة على الجفن لتهدئة التهيج",
           "حماية وتزييت العين لأن رمش الحماية مفقود",
-          "تغطية العين بإحكام والمراجعة خلال أسبوع",
-          "فحص حدة البصر كل ساعة"
+          "غطِّ العين بإحكام وحدد موعد مراجعة بعد أسبوع",
+          "اختبر حدة البصر كل ساعة لمراقبة أي تغييرات تدريجية"
         ],
         correctIndex: 1,
         explanation: "Without corneal sensation the eye cannot protect itself, so protection and lubrication prevent ulceration.",
@@ -3442,16 +3442,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After a stroke a patient coughs when drinking water. The nurse should:",
         questionAr: "بعد سكتة دماغية يسعل المريض عند شرب الماء. على الممرض أن:",
         options: [
-          "thicken all fluids and continue feeding",
-          "give small sips with a straw",
+          "thicken all fluids and continue feeding without further evaluation",
+          "give small sips with a straw to minimize the risk of aspiration",
           "keep the patient nil by mouth and request a swallow assessment",
-          "encourage fluids to prevent dehydration"
+          "encourage fluids to prevent dehydration despite the coughing"
         ],
         optionsAr: [
-          "تثخين جميع السوائل ومتابعة التغذية",
-          "إعطاء رشفات صغيرة باستخدام القشة",
+          "كثّف جميع السوائل وواصل التغذية دون مزيد من التقييم",
+          "قدم رشفات صغيرة بمصاصة لتقليل خطر الاستنشاق",
           "إبقاء المريض صائماً تماماً عن طريق الفم وطلب تقييم البلوع",
-          "تشجيع السوائل لمنع الجفاف"
+          "شجّع على السوائل لمنع الجفاف رغم السعال"
         ],
         correctIndex: 2,
         explanation: "Coughing on fluids signals possible aspiration from IX and X involvement, and a formal assessment must come first.",
@@ -3462,15 +3462,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient reports sudden double vision and has a dilated pupil that does not react to light. The nurse should:",
         questionAr: "مريض يذكر رؤية مزدوجة مفاجئة ولديه بؤبؤ متسع لا يتفاعل مع الضوء. على الممرض أن:",
         options: [
-          "reassure the patient that double vision is common",
-          "cover one eye and continue the assessment tomorrow",
-          "record the finding and wait for the routine round",
+          "reassure the patient that double vision is common after a stroke",
+          "cover one eye and continue the assessment tomorrow morning",
+          "record the finding and wait for the routine round to report",
           "escalate immediately as a possible third nerve compression"
         ],
         optionsAr: [
-          "طمأنة المريض بأن الرؤية المزدوجة شائعة",
-          "تغطية عين واحدة ومتابعة التقييم غداً",
-          "تسجيل النتيجة والانتظار للجولة الروتينية",
+          "طمئن المريض أن ازدواج الرؤية شائع بعد السكتة",
+          "غطِّ عينًا واحدة وواصل التقييم صباح الغد",
+          "سجّل الملاحظة وانتظر الجولة الروتينية للإبلاغ",
           "التصعيد فوراً كاحتمال انضغط العصب الثالث"
         ],
         correctIndex: 3,
@@ -3483,15 +3483,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "ينحرف لسان المريض إلى اليسار وضعف الجانب الأيسر من وجهه. أفضل تفسير لهذا النمط:",
         options: [
           "a left-sided lower motor neuron lesion affecting VII and XII",
-          "a bilateral cortical lesion",
-          "an isolated trigeminal lesion",
-          "a cerebellar lesion only"
+          "a bilateral cortical lesion affecting both motor hemispheres",
+          "an isolated trigeminal nerve lesion sparing the facial muscles",
+          "a cerebellar lesion causing ataxia without cranial nerve palsy"
         ],
         optionsAr: [
           "آفة العصب المحيطي السفلي في الجانب الأيسر تؤثر على VII و XII",
-          "آفة قشرية ثنائية الجانب",
-          "آفة عصبية توأمية معزولة",
-          "آفة مخيخية فقط"
+          "إصابة قشرية ثنائية الجانب تؤثر على كلا نصفي الكرة الدماغية",
+          "إصابة معزولة في العصب الثلاثي التوائم دون التأثير على عضلات الوجه",
+          "إصابة في الجسيم تسبب رعشة دون حدوث شلل في الأعصاب القحفية"
         ],
         correctIndex: 0,
         explanation: "Ipsilateral facial and tongue weakness with deviation toward the weak side fits a lower motor neuron lesion on that side.",
@@ -3502,16 +3502,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After neck surgery a patient has a nasal voice and the uvula deviates to the right. The nurse should:",
         questionAr: "بعد جراحة رقبة أصبح صوت المريض أنفياً واللهاة تنحرف إلى اليمين. على الممرض أن:",
         options: [
-          "offer water to test swallowing",
+          "offer small sips of water to assess the patient's swallowing ability",
           "keep the patient nil by mouth and escalate for airway and swallow assessment",
-          "reassure that voice change is expected after surgery",
-          "give ice chips and observe for an hour"
+          "reassure the patient that voice changes are a normal postoperative finding",
+          "give the patient ice chips and monitor them for the next hour"
         ],
         optionsAr: [
-          "تقديم الماء لاختبار البلوع",
+          "تقديم رشفات صغيرة من الماء لتقييم قدرة المريض على البلع بشكل صحيح",
           "إبقاء المريض صائماً تماماً عن طريق الفم والتصعيد لتقييم مجرى الهواء والبلوع",
-          "الطمأنة بأن تغير الصوت متوقع بعد الجراحة",
-          "إعطاء قطع الثلج والمراقبة لمدة ساعة"
+          "طمأنة المريض بأن تغيرات الصوت تعتبر عرضاً طبيعياً بعد العملية الجراحية",
+          "إعطاء المريض مكعبات ثلج ومراقبته عن كثب لمدة ساعة كاملة للتأكد من استقرار حالته"
         ],
         correctIndex: 1,
         explanation: "Uvular deviation with a nasal voice suggests vagal injury, which threatens swallowing and the airway and must be assessed before anything is given by mouth.",
@@ -3533,15 +3533,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "In abdominal assessment auscultation is performed:",
         questionAr: "في تقييم البطن يُجرى السمع:",
         options: [
-          "after deep palpation",
-          "after percussion only",
-          "only when pain is present",
+          "after deep palpation of the abdomen",
+          "after percussion of the abdomen",
+          "only when abdominal pain is present",
           "before percussion and palpation"
         ],
         optionsAr: [
-          "بعد الجس العميقة",
-          "بعد القرع فقط",
-          "فقط عند وجود ألم",
+          "بعد الإحساس العميق للبطن",
+          "بعد الطرق على جدار البطن",
+          "فقط عند وجود ألم في البطن",
           "قبل القرع والجس"
         ],
         correctIndex: 3,
@@ -3554,15 +3554,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي وضعية ترخي جدار البطن أكثر؟",
         options: [
           "Supine with knees slightly bent",
-          "Standing upright",
-          "Lying prone",
-          "Sitting fully forward"
+          "Standing upright with arms crossed",
+          "Lying prone with the head turned",
+          "Sitting fully forward on the edge"
         ],
         optionsAr: [
           "الاستلقاء مع ثني الركبتين قليلاً",
-          "الوقوف بشيء مستقيم",
-          "الاستلقاء على البطن",
-          "الجلوس للأمام تماماً"
+          "الوقوف بشكل مستقيم مع تقاطع الذراعين أمام الصدر",
+          "الاستلقاء على البطن مع تدوير الرأس إلى الجانب",
+          "الجلوس بشكل مستقيم على حافة السرير"
         ],
         correctIndex: 0,
         explanation: "Bending the knees releases tension in the rectus muscles and makes palpation more reliable.",
@@ -3573,16 +3573,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Tympany on abdominal percussion indicates:",
         questionAr: "تدل الطبلية في قرع البطن على:",
         options: [
-          "a solid organ",
+          "a solid organ such as the liver or spleen",
           "gas in the bowel",
-          "free fluid",
-          "a full bladder"
+          "free fluid within the peritoneal cavity",
+          "a full urinary bladder distended with urine"
         ],
         optionsAr: [
-          "عضو صلب",
+          "عضو صلب مثل الكبد أو الطحال",
           "وجود غاز في الأمعاء",
-          "سائل حر",
-          "مثانة ممتلئة"
+          "سائل حر داخل التجويف البريتوني",
+          "مثانة بولية ممتلئة منتفخة بالبول"
         ],
         correctIndex: 1,
         explanation: "Air in a hollow viscus produces the drum-like tympanic note. Solid organs and fluid give a dull note instead, so tympany helps map where gas-filled bowel lies.",
@@ -3593,16 +3593,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding is normal in the right upper quadrant on percussion?",
         questionAr: "أي نتيجة طبيعية في الربع العلوي الأيمن عند القرع؟",
         options: [
-          "Tympany over the liver",
-          "A fluid wave",
+          "tympany heard over the liver during percussion",
+          "a fluid wave detected across the abdomen",
           "Dullness over the liver",
-          "Shifting dullness"
+          "shifting dullness noted with position change"
         ],
         optionsAr: [
-          "الطبلية فوق الكبد",
-          "موجة سائل",
+          "طبلية تُسمع فوق الكبد أثناء الطرق",
+          "موجة سائلة تُكتشف عبر البطن",
           "الخفوتة فوق الكبد",
-          "الخفوتة المتحركة"
+          "كثافة متحركة تُلاحظ مع تغيير الوضعية"
         ],
         correctIndex: 2,
         explanation: "The liver is solid and gives a dull note, while gas in the stomach gives tympany on the left.",
@@ -3619,9 +3619,9 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "bowel obstruction"
         ],
         optionsAr: [
-          "علوج شللي (علج شللي)",
+          "إمساك معوي شلل",
           "هضم طبيعي",
-          "التهاب البريتون",
+          "التهاب الصفاق",
           "انسداد معوي"
         ],
         correctIndex: 3,
@@ -3634,15 +3634,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه بطن منتفخ ولا أصوات معوية بعد خمس دقائق من الاستماع. على الممرض أن:",
         options: [
           "report the finding and withhold oral intake pending review",
-          "give a laxative",
-          "encourage a large meal to stimulate the bowel",
-          "document normal findings"
+          "administer a stimulant laxative to promote immediate bowel evacuation",
+          "encourage the patient to consume a large meal to stimulate peristalsis",
+          "document the findings as normal and continue with routine care"
         ],
         optionsAr: [
           "إبلاغ النتيجة وحجب التناول بالفم بانتظار المراجعة",
-          "إعطاء ملين",
-          "تشجيع وجبة كبيرة لتحفيز الأمعاء",
-          "توثيق النتائج الطبيعية"
+          "عطائي ملين منبه لتسريع حركة الأمعاء",
+          "شجعي المريض على تناول وجبة كبيرة لتحفيز الحركة",
+          "وثقي النتائج كطبيعية وواصلي الرعاية الروتينية"
         ],
         correctIndex: 0,
         explanation: "A silent distended abdomen suggests ileus or obstruction, and feeding would worsen it.",
@@ -3693,15 +3693,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient reports pain in the right lower quadrant, and palpating the left lower quadrant causes pain there. This is:",
         questionAr: "مريض يذكر ألماً في الربع السفلي الأيمن، وجس الربع السفلي الأيسر يسبب ألماً هناك. هذا:",
         options: [
-          "a normal finding",
-          "evidence of constipation",
-          "a sign of a hernia",
+          "expected finding during routine abdominal assessment",
+          "indication of fecal impaction in the descending colon",
+          "manifestation of an incarcerated inguinal hernia",
           "rebound tenderness suggesting peritoneal irritation"
         ],
         optionsAr: [
-          "نتيجة طبيعية",
-          "دليل على الإمساك",
-          "علامة على فتق",
+          "نتيجة متوقعة أثناء تقييم البطن الروتيني",
+          "دليل على انحشار البراز في القولون النازل",
+          "ظهور فتق أربي محتجز مع أعراض",
           "إيلام ارتدادي يشير إلى تهيج بريتوني"
         ],
         correctIndex: 3,
@@ -3714,15 +3714,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض ببطن متخشب ونبض 118 ينتظر المراجعة. أولوية الممرض هي:",
         options: [
           "keep the patient nil by mouth, start monitoring and escalate immediately",
-          "give a large drink to test tolerance",
-          "give oral analgesia and reassess in an hour",
-          "palpate deeply again to confirm the finding"
+          "offer a full glass of water to evaluate gastric tolerance",
+          "administer prescribed oral analgesic then reassess after sixty minutes",
+          "perform deep palpation once more to verify abdominal rigidity"
         ],
         optionsAr: [
           "إبقاء المريض صائماً عن طريق الفم، وبدء المراقبة والتصعيد فوراً",
-          "إعطاء شراب كبير لاختبار التحمل",
-          "إعطاء مسكنات فموية وإعادة التقييم خلال ساعة",
-          "الجس العميق مرة أخرى لتأكيد النتيجة"
+          "تقديم كوب ماء كامل لتقييم تحمل المعدة",
+          "إعطاء مسكن فموي موصوف ثم إعادة التقييم بعد ستين دقيقة",
+          "إجراء جس عميق مرة أخرى للتحقق من تيبس البطن"
         ],
         correctIndex: 0,
         explanation: "Rigidity with tachycardia suggests peritonitis or a perforation, and oral intake or delay worsens the outcome.",
@@ -3733,16 +3733,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient has mild abdominal discomfort but a rigid lower abdomen and a temperature of 37.9. The nurse should:",
         questionAr: "مريض مسن لديه انزعاج بطني خفيف لكن بطنه السفلي متصلب وحرارته 37.9. على الممرض أن:",
         options: [
-          "accept the mild pain as reassurance",
+          "consider the low pain score as a reassuring clinical indicator",
           "treat the rigidity as significant and escalate despite mild symptoms",
-          "wait for a higher temperature before acting",
-          "give an enema for presumed constipation"
+          "delay intervention until the fever rises above thirty-eight degrees",
+          "insert a rectal enema to relieve suspected constipation"
         ],
         optionsAr: [
-          "تقبل الألم الخفيف كاطمئنان",
+          "اعتبار درجة الألم المنخفضة مؤشراً سريرياً مطمئناً",
           "التعامل مع التصلب كأمر مهم والتصعيد على الرغم من الأعراض الخفيفة",
-          "انتظار حرارة أعلى قبل التصرف",
-          "إعطاء حقنة شرجية للاشتباه بالإمساك"
+          "تأخير التدخل حتى ترتفع الحرارة فوق ثماني وثلاثين درجة",
+          "إدخال حقنة شرجية لتخفيف الإمساك المشتبه به"
         ],
         correctIndex: 1,
         explanation: "Older adults often report less pain than the pathology warrants, and rigidity is a reliable danger sign.",
@@ -3753,16 +3753,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two hours after abdominal surgery the abdomen is distended with no bowel sounds and the patient has vomited twice. The nurse should:",
         questionAr: "بعد ساعتين من جراحة بطنية يكون البطن منتفخاً بلا أصوات معوية وقد تقيأ المريض مرتين. على الممرض أن:",
         options: [
-          "encourage sips of water",
-          "ambulate the patient immediately to stimulate the bowel",
+          "offer small sips of clear fluids to relieve thirst and nausea",
+          "mobilize the patient promptly to activate bowel motility and function",
           "keep the patient nil by mouth, place a nasogastric tube if prescribed and report",
-          "document expected postoperative findings and continue"
+          "record findings as normal postoperative ileus and continue monitoring"
         ],
         optionsAr: [
-          "تشجيع رشفات من الماء",
-          "إجبار المريض على المشي فوراً لتحفيز الأمعاء",
+          "تقديم رشفات صغيرة من السوائل الصافية لتخفيف العطش والغثيان",
+          "تحريك المريض فوراً لتنشيط حركة الأمعاء ووظيفتها",
           "إبقاء المريض صائماً عن طريق الفم، ووضع أنبوب أنبوبي معدي إذا وصف والإبلاغ",
-          "توثيق النتائج بعد الجراحة المتوقعة والمتابعة"
+          "توثيق النتائج على أنها شلل معوي طبيعي بعد الجراحة ومتابعة المراقبة"
         ],
         correctIndex: 2,
         explanation: "Distension with vomiting and silence after surgery needs decompression and review rather than oral intake.",
@@ -3785,15 +3785,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "درجة قوة عضلية 5 تعني:",
         options: [
           "normal movement against full resistance",
-          "movement with gravity eliminated",
-          "no contraction at all",
-          "movement against gravity only"
+          "movement with gravity completely eliminated",
+          "no muscle contraction detected at all",
+          "movement against the force of gravity only"
         ],
         optionsAr: [
           "حركة طبيعية ضد مقاومة كاملة",
-          "حركة مع إلغاء الجاذبية",
-          "لا تقلص على الإطلاق",
-          "حركة ضد الجاذبية فقط"
+          "حركة مع إلغاء الجاذبية بالكامل",
+          "لا يوجد أي انقباض عضلي على الإطلاق",
+          "حركة ضد قوة الجاذبية فقط"
         ],
         correctIndex: 0,
         explanation: "Five is full strength against resistance, while three is antigravity movement only.",
@@ -3844,15 +3844,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which gait suggests foot drop?",
         questionAr: "أي مشية تشير إلى تدلي القدم؟",
         options: [
-          "Antalgic gait with a short stance",
-          "Wide-based unsteady gait",
-          "Shuffling small steps",
+          "Antalgic gait with a markedly shortened stance phase",
+          "Wide-based unsteady gait with lateral swaying",
+          "Shuffling gait with small hesitant steps forward",
           "Steppage gait with a high foot lift"
         ],
         optionsAr: [
-          "مشية مؤلمة مع وقفة قصيرة",
-          "مشية غير مستقرة واسعة القاعدة",
-          "خطوات صغيرة متجعفرة",
+          "مشية مضادة للألم مع طور وقوف مختصر",
+          "مشية واسعة القاعدة غير مستقرة مع تمايل",
+          "مشية متثاقلة بخطوات صغيرة مترددة",
           "مشية الخطو مع رفع عالٍ للقدم"
         ],
         correctIndex: 3,
@@ -3865,15 +3865,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مدى الحركة السلبي أكبر بكثير من النشط في الكتف. هذا يشير إلى:",
         options: [
           "a tendon or muscle problem",
-          "a joint surface problem",
-          "a normal finding in every adult",
-          "nerve damage only"
+          "a joint surface or cartilage problem",
+          "a normal finding in every healthy adult",
+          "isolated nerve damage without muscle involvement"
         ],
         optionsAr: [
           "مدى الحركة السلبي أكبر بكثير من النشط في الكتف",
-          "مشكلة في سطح المفصل",
-          "نتيجة طبيعية في كل بالغ",
-          "تلف الأعصاب فقط"
+          "مشكلة في السطح المفصلي أو الغضروف",
+          "اكتشاف طبيعي في كل بالغ سليم",
+          "تلف عصبي معزول دون إصابة عضلية"
         ],
         correctIndex: 0,
         explanation: "When the joint itself moves well but the patient cannot move it, the limitation lies in the muscle or tendon.",
@@ -3884,16 +3884,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s knee is warm, red, swollen and extremely painful with a fever. The nurse should:",
         questionAr: "ركبة المريض دافئة حمراء متورمة وشديدة الألم مع حمى. على الممرض أن:",
         options: [
-          "apply heat and mobilise the joint",
+          "apply warm compresses and mobilise the inflamed septic joint immediately",
           "escalate urgently for joint aspiration and antibiotics",
-          "massage the joint to reduce swelling",
-          "wait for the pain to settle"
+          "massage the swollen septic joint to reduce the inflammatory swelling",
+          "wait for the severe septic pain to settle spontaneously without treatment"
         ],
         optionsAr: [
-          "تطبيق الحرارة وتحريك المفصل",
+          "تطبيق كمادات دافئة وتحريك المفصل الملتهب الملوث فوراً",
           "التصعيد العاجل لبزل المفصل والمضادات الحيوية",
-          "تدليك المفصل لتقليل الورم",
-          "انتظار زوال الألم"
+          "تدليك المفصل المتورم الملوث لتقليل التورم الالتهابي",
+          "انتظار زوال الألم الشديد الملوث تلقائياً دون علاج"
         ],
         correctIndex: 1,
         explanation: "A hot swollen joint with fever suggests septic arthritis, which destroys cartilage within days without treatment.",
@@ -3904,16 +3904,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient has had two falls in six months. The nurse should:",
         questionAr: "مريض مسن سقط مرتين في ستة أشهر. على الممرض أن:",
         options: [
-          "advise bed rest to prevent further falls",
-          "assess only the injured limb",
+          "advise strict bed rest to prevent any further falls",
+          "assess only the specific injured limb thoroughly",
           "assess strength, balance, vision, medicines and home hazards",
-          "reassure the patient that falls are normal with age"
+          "reassure the patient that falls are normal with ageing"
         ],
         optionsAr: [
-          "نصح بالراحة في السرير لمنع السقوط اللاحق",
-          "تقييم الطرف المصاب فقط",
+          "نصيحة بالراحة التامة في الفراش لمنع السقوط",
+          "تقييم الطرف المصاب المحدد فقط بدقة",
           "تقييم القوة والتوازن والرؤية والأدوية ومخاطر المنزل",
-          "طمأنة المريض بأن السقوط طبيعي مع التقدم في السن"
+          "طمأنة المريض أن السقوط طبيعي مع الشيخوخة"
         ],
         correctIndex: 2,
         explanation: "Recurrent falls need a multifactorial assessment because strength, vision, medicines and environment all contribute.",
@@ -3924,15 +3924,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Before helping a patient to walk for the first time after surgery, the nurse must check:",
         questionAr: "قبل مساعدة المريض على المشي لأول مرة بعد الجراحة يجب على الممرض التحقق من:",
         options: [
-          "the patient’s weight only",
-          "the time of the last meal",
-          "the colour of the dressing",
+          "check the patient's body weight only before ambulation",
+          "check the time of the last meal eaten by the patient",
+          "check the colour of the surgical dressing applied",
           "strength, balance, prescribed assistance, footwear and environment"
         ],
         optionsAr: [
-          "وزن المريض فقط",
-          "وقت الوجبة الأخيرة",
-          "لون الضمادة",
+          "فحص وزن جسم المريض فقط قبل المشي",
+          "فحص وقت آخر وجبة تناولها المريض",
+          "فحص لون الضماد الجراحي المطبق",
           "القوة والتوازن والمساعدة الموصوفة والأحذية والبيئة"
         ],
         correctIndex: 3,
@@ -3945,15 +3945,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بالتهاب المفاصل الرثوي لديه تيبس يستمر ساعتين كل صباح. على الممرض أن:",
         options: [
           "report the duration and plan activity for later in the day",
-          "encourage vigorous exercise first thing in the morning",
-          "record the stiffness as expected osteoarthritis",
-          "apply ice to all joints before activity"
+          "encourage vigorous exercise immediately after the morning assessment to reduce stiffness",
+          "record the stiffness as a normal finding for osteoarthritis and reassure the patient",
+          "apply ice to all affected joints before any activity to control inflammation"
         ],
         optionsAr: [
           "الإبلاغ عن المدة والتخطيط للنشاط في وقت لاحق من اليوم",
-          "تشجيع التمارين القوية أول شيء في الصباح",
-          "تسجيل التيبس كفصال عظمي متوقع",
-          "تطبيق الثلج على جميع المفاصل قبل النشاط"
+          "تشجيع التمارين القوية فور تقييم الصباح لتقليل التيبس",
+          "سجل التيبس كحالة طبيعية لالتهاب المفاصل العظمي وطمئن المريض",
+          "ضع الثلج على جميع المفاصل المتأثرة قبل أي نشاط للسيطرة على الالتهاب"
         ],
         correctIndex: 0,
         explanation: "Prolonged morning stiffness suggests active inflammation and should guide timing of activity and medical review.",
@@ -3964,16 +3964,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a below-knee cast reports severe pain and cannot move the toes, and the foot is pale. The nurse should:",
         questionAr: "مريض بجبس تحت الركبة يذكر ألماً شديداً ولا يستطيع تحريك الأصابع والقدم شاحبة. على الممرض أن:",
         options: [
-          "elevate the limb above the head and wait",
+          "elevate the limb above the head and wait for symptoms to resolve before taking further action",
           "report suspected compartment syndrome immediately and keep the limb at heart level",
-          "give analgesia and reassess in two hours",
-          "encourage toe exercises to improve circulation"
+          "give analgesia and reassess the foot in two hours to monitor for changes",
+          "encourage toe exercises to improve circulation, assuming the cast is not too tight"
         ],
         optionsAr: [
-          "رفع الطرف فوق الرأس والانتظار",
+          "رفع الطرف فوق الرأس والانتظار حتى يختفي الأعراض قبل اتخاذ أي إجراء آخر",
           "الإبلاغ عن الاشتباه بمتلازمة الحيز فوراً وإبقاء الطرف في مستوى القلب",
-          "إعطاء المسكنات وإعادة التقييم خلال ساعتين",
-          "تشجيع تمارين الأصابع لتحسين الدورة الدموية"
+          "إعطاء مسكن الألم وإعادة تقييم القدم بعد ساعتين لمراقبة التغيرات",
+          "تشجيع تمارين الأصابع لتحسين الدورة الدموية، مع افتراض أن القفاز غير ضيق جدًا"
         ],
         correctIndex: 1,
         explanation: "Severe pain with loss of movement and pallor after casting suggests compartment syndrome, which needs immediate surgical assessment.",
@@ -3984,16 +3984,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a hip replacement reports a sudden pop in the hip with shortening and external rotation of the leg. The nurse should:",
         questionAr: "مريض بمفصل ورك صناعي يذكر صوت فرقعة مفاجئ في الورك مع قصر الساق ودوران خارجي. على الممرض أن:",
         options: [
-          "help the patient walk to test the joint",
-          "perform passive range of motion to check",
+          "help the patient walk to test the joint, hoping it will reduce the dislocation",
+          "perform passive range of motion to check for any residual instability",
           "keep the patient still and escalate for suspected dislocation",
-          "apply traction to reduce the joint"
+          "apply traction to reduce the joint, assuming the dislocation is reducible"
         ],
         optionsAr: [
-          "مساعدة المريض على المشي لاختبار المفصل",
-          "إجراء مدى حركي سلبي للتحقق",
+          "مساعدة المريض على المشي لاختبار المفصل، على أمل أن يقلل ذلك من الانحراف",
+          "إجراء مدى حركي سلبي للتحقق من أي عدم استقرار متبقي",
           "إبقاء المريض ثابتاً والتصعيد للاشتباه بخلع",
-          "تطبيق الشد لرد المفصل"
+          "تطبيق الشد لتقليل المفصل، مع افتراض أن الانحراف قابل للتقليل"
         ],
         correctIndex: 2,
         explanation: "A pop with shortening and external rotation after arthroplasty suggests dislocation, and movement could cause further damage.",
@@ -4004,15 +4004,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient with osteoporosis is being mobilised and reports sudden severe back pain after lifting. The nurse should:",
         questionAr: "مريض مسن بهشاشة عظام يُحرَّك ويذكر ألماً ظهرياً شديداً مفاجئاً بعد الرفع. على الممرض أن:",
         options: [
-          "encourage walking to stretch the back",
-          "apply heat and continue the mobility plan",
-          "give analgesia and document the pain",
+          "encourage walking to stretch the back, believing gentle movement will alleviate pain",
+          "apply heat and continue the mobility plan, assuming the pain is mild and transient",
+          "give analgesia and document the pain, planning a follow‑up assessment later",
           "stop mobilisation, keep the spine still and arrange urgent assessment"
         ],
         optionsAr: [
-          "تشجيع المشي لتمديد الظهر",
-          "تطبيق الحرارة ومتابعة خطة الحركة",
-          "إعطاء المسكنات وتوثيق الألم",
+          "تشجيع المشي لتمديد الظهر، معتقدًا أن الحركة اللطيفة ستخفف الألم",
+          "تطبيق الحرارة ومتابعة خطة الحركة، مع افتراض أن الألم خفيف ومؤقت",
+          "إعطاء مسكن الألم وتوثيق الألم، مع تخطيط لتقييم لاحق",
           "إيقاف التحريك، وإبقاء العمود الفقري ثابتاً وترتيب تقييم عاجل"
         ],
         correctIndex: 3,
@@ -4035,16 +4035,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The first sign of a pressure injury is:",
         questionAr: "أول علامة على قرحة الضغط هي:",
         options: [
-          "a deep open wound",
+          "a deep open wound with necrotic tissue exposing underlying fascia",
           "non-blanchable erythema over a bony prominence",
-          "black eschar",
-          "purulent discharge"
+          "black eschar covering the wound bed preventing accurate staging",
+          "purulent discharge indicating established wound infection present"
         ],
         optionsAr: [
-          "جرح عميق مفتوح",
+          "جروح عميقة مفتوحة مع نسيج ناخر يكشف اللفافة الكامنة",
           "حمامى لا تبيض بالضغط فوق بروز عظمي",
-          "قشرة سوداء",
-          "إفرازات صديدية"
+          "إسشار أسود يغطي قاعدة الجرح ويمنع التصنيف الدقيق",
+          "إفرازات صديدية تدل على وجود عدوى جرحية ثابتة"
         ],
         correctIndex: 1,
         explanation: "Redness that does not fade on pressure marks tissue that has already been damaged by pressure.",
@@ -4055,16 +4055,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A macule is best described as:",
         questionAr: "أفضل وصف للبقعة هو:",
         options: [
-          "a raised fluid blister",
-          "a pus-filled lesion",
+          "a raised fluid blister on the skin surface",
+          "a pus-filled lesion indicating active infection",
           "a flat coloured lesion",
-          "a deep nodule"
+          "a deep nodule palpable beneath the epidermis"
         ],
         optionsAr: [
-          "بثور مملوءة بالسائل مرتفعة",
-          "آفة مملوءة بالقيح",
+          "بثرة مرتفعة مليئة بالسوائل على سطح الجلد",
+          "آفة مليئة بالصديد تشير إلى عدوى نشطة",
           "آفة ملونة مسطحة",
-          "عقدة عميقة"
+          "عقيدة عميقة يمكن جسها تحت البشرة"
         ],
         correctIndex: 2,
         explanation: "Macules are flat and change colour only, without elevation. A raised fluid lesion is a vesicle or bulla and a pus lesion is a pustule, so palpation separates them.",
@@ -4096,15 +4096,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "تحتوي الحويصلة على:",
         options: [
           "clear fluid",
-          "pus",
-          "blood only",
-          "keratin"
+          "pus filling the lesion cavity completely",
+          "blood only within the blister fluid",
+          "keratin material inside the small vesicle"
         ],
         optionsAr: [
           "سائل صافٍ",
-          "قيح",
-          "دم فقط",
-          "كيراتين"
+          "صديد يملأ تجويف الآفة بالكامل",
+          "دم فقط داخل سائل البثرة",
+          "مادة كيراتين داخل الحويصلة الصغيرة"
         ],
         correctIndex: 0,
         explanation: "A vesicle is a small blister filled with serous fluid, as in herpes or a friction burn.",
@@ -4155,15 +4155,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which action prevents pressure injury in a high-risk patient?",
         questionAr: "أي إجراء يمنع قرح الضغط في مريض عالي الخطر؟",
         options: [
-          "Massaging reddened heels",
-          "Keeping the skin moist with soap and water",
-          "Raising the head of the bed to 90 degrees for long periods",
+          "Massaging reddened heels vigorously to stimulate circulation",
+          "Keeping the skin moist with frequent soap and water washing",
+          "Raising the head of the bed to ninety degrees for extended periods",
           "Repositioning on a set schedule with a suitable support surface"
         ],
         optionsAr: [
-          "تدليك الكعبين المحمرين",
-          "إبقاء الجلد رطباً بالماء والصابون",
-          "رفع رأس السرير إلى 90 درجة لفترات طويلة",
+          "تدليك الكعبين المحمرين بقوة لتحفيز الدورة الدموية",
+          "إبقاء الجلد رطباً بالغسيل المتكرر بالصابون والماء",
+          "رفع رأس السرير لتسعين درجة لفترات ممتدة",
           "إعادة وضعية المريض وفق جدول محدد مع سطح دعم مناسب"
         ],
         correctIndex: 3,
@@ -4176,15 +4176,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه احمرار وتنقع في ثنية المغبن بعد إسهال. هذا على الأرجح:",
         options: [
           "moisture-associated skin damage",
-          "a stage 2 pressure injury",
-          "a deep tissue injury",
-          "cellulitis of the thigh"
+          "a stage two pressure injury on the groin area",
+          "a deep tissue injury beneath intact skin surface",
+          "cellulitis of the thigh spreading from the groin"
         ],
         optionsAr: [
           "تلف الجلد المرتبط بالرطوبة",
-          "قرحة ضغط من المرحلة 2",
-          "إصابة أنسجة عميقة",
-          "تهلل (التهاب نسيج خلوي) في الفخذ"
+          "إصابة ضغط من الدرجة الثانية في منطقة الأربية",
+          "إصابة نسيج عميق تحت سطح الجلد السليم",
+          "التهاب خلوي في الفخذ ينتشر من الأربية"
         ],
         correctIndex: 0,
         explanation: "Moisture and friction in a skin fold cause damage that is described separately from pressure injury.",
@@ -4195,16 +4195,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s Braden score falls from 17 to 11. The nurse should:",
         questionAr: "تنخفض درجة برايدن للمريض من 17 إلى 11. على الممرض أن:",
         options: [
-          "document the score and continue the current plan",
+          "document the score and continue the current plan unchanged",
           "increase prevention measures and inspect all pressure areas",
-          "reduce repositioning to allow rest",
-          "apply a single dressing to the sacrum"
+          "reduce repositioning frequency to allow patient rest periods",
+          "apply a single dressing to the sacrum for protection"
         ],
         optionsAr: [
-          "توثيق الدرجة ومتابعة الخطة الحالية",
+          "توثيق الدرجة ومواصلة الخطة الحالية دون تغيير",
           "زيادة إجراءات الوقاية وفحص جميع مناطق الضغط",
-          "تقليل إعادة التموضع للسماح بالراحة",
-          "وضع ضمادة واحدة على العجز"
+          "تقليل تكرار تغيير الوضعية للسماح بفترات راحة",
+          "وضع ضمادة واحدة على العجز للحماية"
         ],
         correctIndex: 1,
         explanation: "A falling score means rising risk, so prevention must escalate immediately.",
@@ -4215,16 +4215,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A pressure injury has spreading redness, warmth and a foul smell. The nurse should:",
         questionAr: "قرحة ضغط لديها احمرار منتشر ودفء ورائحة كريهة. على الممرض أن:",
         options: [
-          "clean the wound and reassess in three days",
-          "increase the dressing change interval",
+          "clean the wound with saline and schedule a follow-up assessment in three days",
+          "extend the time between dressing changes to allow the wound bed to rest",
           "escalate for assessment of infection and obtain wound cultures as ordered",
-          "massage the surrounding skin"
+          "gently massage the periwound skin to improve local circulation and flow"
         ],
         optionsAr: [
-          "تنظيف الجرح وإعادة تقييمه خلال ثلاثة أيام",
-          "زيادة الفاصل الزمني لتغيير الضمادات",
+          "نظف الجرح بالمحلول الملحي وحدد موعداً لتقييم متابعة بعد ثلاثة أيام",
+          "طوّل الفترة بين تغييرات الضمادة للسماح لسرير الجرح بالراحة التامة",
           "التصعيد لتقييم العدوى والحصول على مزرعة جرح حسب الوصفة الطبية",
-          "تدليك الجلد المحيط"
+          "ادلكي برفق الجلد المحيط بالجرح لتحسين الدورة الدموية المحلية"
         ],
         correctIndex: 2,
         explanation: "Spreading inflammation with odour suggests infection, possibly deeper tissue involvement, and needs prompt review.",
@@ -4241,9 +4241,9 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "deep tissue pressure injury"
         ],
         optionsAr: [
-          "تصبغ طبيعي",
-          "إصابة المرحلة 1 فقط",
-          "كدمة لا تتطلب إجراءً",
+          "تلون طبيعي",
+          "إصابة من المرحلة الأولى فقط",
+          "كدمات لا تتطلب أي إجراء",
           "إصابة ضغط الأنسجة العميقة"
         ],
         correctIndex: 3,
@@ -4256,15 +4256,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض محدود الحركة لديه قرحة عجزية من المرحلة الثالثة بقشرة سوداء دون علامات عدوى. على الممرض أن:",
         options: [
           "leave the eschar intact, keep the area dry and refer to the tissue-viability service",
-          "debride the eschar at the bedside",
-          "massage the eschar with cream",
-          "cover it tightly and stop repositioning"
+          "debride the eschar at the bedside using sharp instruments immediately",
+          "massage the eschar with emollient cream to soften the hard tissue layer",
+          "cover the area tightly with an occlusive bandage and stop repositioning"
         ],
         optionsAr: [
           "ترك القشرة سليمة، إبقاء المنطقة جافة والإحالة إلى خدمة سلامة الأنسجة",
-          "تنضير القشرة عند السرير",
-          "تدليك القشرة بالكريم",
-          "تغطيتها بإحكام وإيقاف إعادة التموضع"
+          "أزل القشور في سرير المريض باستخدام أدوات حادة على الفور",
+          "ادلك القشور بكريم مرطب لتليين طبقة الأنسجة الصلبة",
+          "غطِّ المنطقة بإحكام بضمادة حاجزة للرطوبة وتوقف عن إعادة الوضع"
         ],
         correctIndex: 0,
         explanation: "Stable dry eschar on a heel or sacrum is usually left intact and referred, since removal without expertise risks infection.",
@@ -4286,16 +4286,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which pulse is palpated behind the medial malleolus?",
         questionAr: "أي نبض يُجس خلف الكعب الإنسي؟",
         options: [
-          "Dorsalis pedis",
-          "Popliteal",
+          "Dorsalis pedis artery on the dorsum",
+          "Popliteal pulse in the popliteal fossa",
           "Posterior tibial",
-          "Femoral"
+          "Femoral pulse in the inguinal region"
         ],
         optionsAr: [
-          "ظهر القدم",
-          "المأبضي",
+          "نبض الشريان الظهري للقدم",
+          "نبض الشريان المأبضي في الحفرة المأبضية",
           "الظنبي الخلفي",
-          "الفخذي"
+          "نبض الشريان الفخذي في المنطقة الأربية"
         ],
         correctIndex: 2,
         explanation: "The posterior tibial artery runs behind the medial malleolus and is a key check of foot perfusion.",
@@ -4306,15 +4306,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A pulse graded 4+ is described as:",
         questionAr: "النبض المدرج 4+ يوصف بأنه:",
         options: [
-          "absent",
-          "thready",
-          "normal",
+          "Absent pulse grade zero",
+          "Thready weak pulse grade one plus",
+          "Normal pulse grade two plus",
           "bounding"
         ],
         optionsAr: [
-          "غائب",
-          "خيطي ضعيف",
-          "طبيعي",
+          "نبض معدوم مصنف درجة صفر",
+          "نبض خيطي ضعيف درجة زائد واحد",
+          "نبض طبيعي درجة زائد اثنان",
           "نابض بقوة"
         ],
         correctIndex: 3,
@@ -4346,16 +4346,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding is typical of chronic venous insufficiency?",
         questionAr: "أي نتيجة نموذجية للقصور الوريدي المزمن؟",
         options: [
-          "Shiny hairless skin with absent pulses",
+          "Shiny hairless skin with absent pedal pulses indicates arterial disease",
           "Brown pigmentation near the medial malleolus",
-          "A bounding pulse in the foot",
-          "Pale cool toes"
+          "A bounding pedal pulse suggests high output or AV fistula",
+          "Pale cool toes signal acute arterial occlusion"
         ],
         optionsAr: [
-          "جلد لامع خالي من الشعر مع غياب النبضات",
+          "جلد لامع بلا شعر مع نبضات قدم معدومة يدل على مرض شرياني",
           "تصبغ بني قرب الكعب الإنسي",
-          "نبض قوي نابض في القدم",
-          "أصابع شاحبة باردة"
+          "نبض قدم نابض بقوة يشير إلى مخرجات عالية أو ناسور وريدي شرياني",
+          "أصابع قدم شاحبة باردة تشير إلى انسداد شرياني حاد"
         ],
         correctIndex: 1,
         explanation: "Haemosiderin staining from red cell breakdown is a classic sign of long-standing venous hypertension.",
@@ -4366,16 +4366,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has a swollen, warm, tender right calf three days after surgery. The nurse should:",
         questionAr: "مريض لديه سمانة يمنى متورمة دافئة مؤلمة بعد ثلاثة أيام من الجراحة. على الممرض أن:",
         options: [
-          "massage the calf to relieve the swelling",
-          "apply compression stockings immediately",
+          "Massage the swollen calf to relieve the swelling and discomfort",
+          "Apply compression stockings immediately to the affected leg",
           "report suspected deep vein thrombosis and avoid massage or compression",
-          "encourage vigorous exercise of the leg"
+          "Encourage vigorous exercise of the leg to promote circulation"
         ],
         optionsAr: [
-          "تدليك السمانة لتخفيف التورم",
-          "تطبيق جوارب ضغط فوراً",
+          "تدليك الساق المتورمة لتخفيف التورم وعدم الراحة",
+          "وضع جوارب ضاغطة فوراً على الساق المصابة",
           "الإبلاغ عن الاشتباه بتخثر الأوردة العميقة وتجنب التدليك أو الضغط",
-          "تشجيع التمرين القوي للساق"
+          "تشجيع تمارين قوية للساق لتحسين الدورة الدموية"
         ],
         correctIndex: 2,
         explanation: "Massage and compression risk dislodging a clot, so the finding is reported and the limb left alone until assessed.",
@@ -4407,15 +4407,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "لا يمكن جس نبض القدم. أفضل خطوة تالية هي:",
         options: [
           "use a handheld Doppler to confirm flow",
-          "record the pulse as absent and move on",
-          "massage the foot to stimulate flow",
-          "apply a warm pack and recheck tomorrow"
+          "Record the pedal pulse as absent and continue the assessment",
+          "Massage the foot to stimulate arterial flow",
+          "Apply a warm pack to the foot and recheck tomorrow"
         ],
         optionsAr: [
           "استخدام دوبلر محمول باليد لتأكيد التدفق",
-          "تسجيل النبض كغائب والانتقال لشيء آخر",
-          "تدليك القدم لتحفيز التدفق",
-          "وضع كمادة دافئة وإعادة الفحص غداً"
+          "توثيق نبض القدم كمعدوم ومتابعة التقييم",
+          "تدليك القدم لتحفيز التدفق الشرياني",
+          "وضع كمادة دافئة على القدم وإعادة الفحص غداً"
         ],
         correctIndex: 0,
         explanation: "Doppler detects flow that fingers cannot feel, and only then is absence documented accurately.",
@@ -4426,16 +4426,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has 3+ oedema to mid-shin with a calf 3 cm larger than the other side. The nurse should:",
         questionAr: "مريض لديه وذمة 3+ إلى منتصف الساق والسمانة أكبر 3 سم من الأخرى. على الممرض أن:",
         options: [
-          "record the oedema without measurement",
+          "Record the oedema severity without objective measurement",
           "measure at a marked point, compare sides, and report the asymmetry",
-          "elevate the limb and ignore the asymmetry",
-          "apply compression to both legs"
+          "Elevate the limb and disregard the calf asymmetry",
+          "Apply compression bandages to both lower extremities"
         ],
         optionsAr: [
-          "تسجيل الوذمة بدون قياس",
+          "تسجيل شدة الوذمة دون قياس موضوعي",
           "القياس عند نقطة معلمة، ومقارنة الجانبين، والإبلاغ عن عدم التناظر",
-          "رفع الطرف وتجاهل عدم التناظر",
-          "تطبيق الضغط على الساقين"
+          "رفع الطرف وتجاهل عدم تناظر الساق",
+          "وضع ضمادات ضاغطة على الطرفين السفليين"
         ],
         correctIndex: 1,
         explanation: "A three-centimetre difference is significant and suggests a unilateral cause such as thrombosis.",
@@ -4466,15 +4466,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a suspected deep vein thrombosis becomes suddenly breathless with pleuritic pain. The nurse should:",
         questionAr: "مريض بخثار وريدي عميق مشتبه يصبح فجأة قصير النفس بألم جنبي. على الممرض أن:",
         options: [
-          "walk the patient to improve circulation",
-          "massage the leg to relieve pressure",
-          "give analgesia and reassess in an hour",
+          "walk the patient to improve circulation and risk dislodging the clot",
+          "massage the affected leg to relieve pressure and risk embolism",
+          "give analgesia and reassess in an hour delaying urgent treatment",
           "call for urgent help, give oxygen as prescribed and keep the patient still"
         ],
         optionsAr: [
-          "جعل المريض يمشي لتحسين الدورة الدموية",
-          "تدليك الساق لتخفيف الضغط",
-          "إعطاء مسكن وإعادة التيقم خلال ساعة",
+          "المشي بالمريض لتحسين الدورة الدموية مع خطر إزاحة الخثرة",
+          "تدليك الساق المصابة لتخفيف الضغط مع خطر حدوث انصمام",
+          "إعطاء مسكن وإعادة التقييم بعد ساعة مما يؤخر العلاج العاجل",
           "طلب المساعدة العاجلة، إعطاء الأكسجين حسب الوصفة والحفاظ على المريض هادئاً"
         ],
         correctIndex: 3,
@@ -4487,15 +4487,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بمرض شرايين محيطية لديه ساق متورمة. الرفع على الأرجح سوف:",
         options: [
           "worsen ischaemic pain by reducing arterial inflow",
-          "improve arterial flow",
-          "have no effect either way",
-          "cure the swelling permanently"
+          "improve arterial flow by reducing gravitational resistance",
+          "have no effect either way on the ischaemic limb perfusion",
+          "cure the swelling permanently by enhancing venous drainage"
         ],
         optionsAr: [
           "تفاقم الألم الإقصامي (نقص التروية) عن طريق تقليل تدفق الدم الشرياني",
-          "تحسين التدفق الشرياني",
-          "عدم وجود تأثير بأي اتجاه",
-          "شفاء التورم بشكل دائم"
+          "تحسين التدفق الشرياني عن طريق تقليل مقاومة الجاذبية",
+          "ليس له أي تأثير في كلا الاتجاهين على تروية الطرف الإقفاري",
+          "علاج التورم بشكل دائم عن طريق تعزيز التصريف الوريدي"
         ],
         correctIndex: 0,
         explanation: "Elevation helps venous oedema but reduces perfusion pressure in arterial disease, worsening pain.",
@@ -4506,16 +4506,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient on a calcium channel blocker develops marked bilateral ankle oedema with no breathlessness. The nurse should:",
         questionAr: "مريض مسن على حاصر قنوات كالسيوم يصاب بوذمة كاحلين ثنائية واضحة دون ضيق نفس. على الممرض أن:",
         options: [
-          "treat it as heart failure without further assessment",
+          "treat it as heart failure without further clinical assessment",
           "record the finding and report it for review of the medicine",
-          "apply compression without assessment",
-          "ignore it because it is bilateral"
+          "apply compression bandaging without prior vascular assessment",
+          "ignore it because it is bilateral and likely medication related"
         ],
         optionsAr: [
-          "معاملته كفشل قلبي دون تقييم إضافي",
+          "علاجه على أنه فشل قلبي دون تقييم سريري إضافي",
           "تسجيل النتيجة والإبلاغ عنها لمراجعة الدواء",
-          "تطبيق الضغط دون تقييم",
-          "تجاهله لأنه ثنائي"
+          "تطبيق الضماد الضاغط دون تقييم وعائي مسبق",
+          "تجاهله لأنه ثنائي الجانب ومن المحتمل أنه متعلق بالدواء"
         ],
         correctIndex: 1,
         explanation: "Calcium channel blockers commonly cause dependent oedema, and review of the drug is the appropriate response.",
@@ -4537,15 +4537,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A comprehensive assessment is performed:",
         questionAr: "يُجرى التقييم الشامل:",
         options: [
-          "only when the patient asks",
-          "at every medicine round",
-          "only in intensive care",
+          "only when the patient specifically requests an assessment",
+          "at every scheduled medication administration round",
+          "only when the patient is admitted to intensive care",
           "on admission and when the patient is unstable"
         ],
         optionsAr: [
-          "فقط عندما يسأل المريض",
-          "في كل جولة أدوية",
-          "فقط في العناية المركزة",
+          "فقط عندما يطلب المريض تحديداً إجراء تقييم",
+          "في كل جولة إعطاء أدوية مجدولة",
+          "فقط عند دخول المريض وحدة العناية المركزة",
           "عند القبول وعندما يكون المريض غير مستقر"
         ],
         correctIndex: 3,
@@ -4558,15 +4558,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "التقييم المركّز يفحص:",
         options: [
           "one system or problem in depth",
-          "every system briefly",
-          "only the vital signs",
-          "the patient’s home environment"
+          "every body system is examined briefly",
+          "only the vital signs are measured",
+          "the patient's home environment is reviewed"
         ],
         optionsAr: [
           "جهاز واحد أو مشكلة واحدة بعمق",
-          "كل جهاز باختصار",
-          "العلامات الحيوية فقط",
-          "بيئة منزل المريض"
+          "يتم فحص كل أجهزة الجسم بإيجاز",
+          "يتم قياس العلامات الحيوية فقط",
+          "تتم مراجعة بيئة منزل المريض"
         ],
         correctIndex: 0,
         explanation: "It targets the system the presenting problem points to and records relevant negatives around it.",
@@ -4577,16 +4577,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An emergency assessment begins with:",
         questionAr: "يبدأ التقييم الطارئ بـ:",
         options: [
-          "a full skin inspection",
+          "a full skin inspection is performed first",
           "airway, breathing and circulation",
-          "the medication history",
-          "a nutritional screen"
+          "the medication history is obtained first",
+          "a nutritional screen is completed first"
         ],
         optionsAr: [
-          "فحص شامل للجلد",
+          "يتم إجراء فحص كامل للجلد أولاً",
           "المجرى الهوائي، التنفس والدورة الدموية",
-          "التاريخ الدوائي",
-          "مسح تغذوي"
+          "يتم الحصول على التاريخ الدوائي أولاً",
+          "يتم إكمال الفحص الغذائي أولاً"
         ],
         correctIndex: 1,
         explanation: "Life threats are addressed first, and the rest of the assessment follows once the patient is stable.",
@@ -4597,16 +4597,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which patient needs an ongoing assessment at set intervals?",
         questionAr: "أي مريض يحتاج تقييماً مستمراً على فترات محددة؟",
         options: [
-          "A patient attending for a repeat prescription",
-          "A patient with a healed wound",
+          "A patient attending clinic for a repeat prescription",
+          "A patient with a fully healed surgical wound",
           "A patient after major surgery with an epidural",
-          "A patient requesting health advice"
+          "A patient requesting general health advice"
         ],
         optionsAr: [
-          "مريض يحضر لوصفة طبية متكررة",
-          "مريض بجرح ملتئم",
+          "مريض يحضر العيادة لوصفة طبية مكررة",
+          "مريض لديه جرح جراحي ملتئم بالكامل",
           "مريض بعد جراحة كبرى مع قسطرة فوق الجافية",
-          "مريض يطلب نصيحة صحية"
+          "مريض يطلب نصيحة صحية عامة"
         ],
         correctIndex: 2,
         explanation: "Postoperative patients with epidural analgesia have changing risks that need scheduled reassessment.",
@@ -4617,15 +4617,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient arrives with chest pain. The best approach is to:",
         questionAr: "مريض يصل بألم في الصدر. أفضل أسلوب هو:",
         options: [
-          "do only a comprehensive assessment",
-          "wait for the medical team before assessing",
-          "assess the chest only and nothing else",
+          "Perform a full comprehensive head-to-toe assessment immediately despite instability",
+          "Delay all nursing assessment until the medical team arrives at bedside",
+          "Limit the assessment strictly to the chest area and ignore other systems",
           "do a focused cardiac assessment now and a comprehensive one when stable"
         ],
         optionsAr: [
-          "إجراء تقييم شامل فقط",
-          "انتظار الفريق الطبي قبل التقييم",
-          "تقييم الصدر فقط ولا شيء غيره",
+          "إجراء تقييم شامل من الرأس إلى القدم فوراً رغم عدم الاستقرار",
+          "تأخير كل تقييم تمريضي حتى وصول الفريق الطبي لجانب السرير",
+          "حصر التقييم بمنطقة الصدر فقط وتجاهل الأجهزة الأخرى",
           "إجراء تقييم قلبي مركّز الآن وتقييم شامل عندما يستقر"
         ],
         correctIndex: 3,
@@ -4638,15 +4638,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي إضافة تجعل تقييم الجرح المركّز كاملاً؟",
         options: [
           "Distal circulation, temperature and pain",
-          "The patient’s dietary likes",
-          "The number of visitors",
-          "The time of the last bath"
+          "The patient's dietary preferences are documented",
+          "The number of visitors is recorded in notes",
+          "The time of the last bath is noted in chart"
         ],
         optionsAr: [
           "الدورة الدموية البعيدة، درجة الحرارة والألم",
-          "تفضيلات المريض الغذائية",
-          "عدد الزوار",
-          "وقت آخر حمام"
+          "توثيق تفضيلات المريض الغذائية",
+          "تسجيل عدد الزوار في الملاحظات",
+          "تدوين وقت آخر استحمام في الرسم البياني"
         ],
         correctIndex: 0,
         explanation: "A wound can compromise distal perfusion or signal systemic infection, so both are part of the focused check.",
@@ -4657,16 +4657,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with an ankle injury in an urgent care clinic needs:",
         questionAr: "مريض بإصابة كاحل في عيادة رعاية عاجلة يحتاج:",
         options: [
-          "a comprehensive head-to-toe assessment",
+          "a comprehensive head-to-toe physical examination",
           "a focused musculoskeletal and neurovascular assessment",
-          "a full nutritional screen",
-          "a complete medication review before assessment"
+          "a full nutritional screening evaluation",
+          "a complete medication reconciliation prior to assessment"
         ],
         optionsAr: [
-          "تقييم شامل من الرأس إلى القدمين",
+          "فحص بدني شامل من الرأس إلى القدمين",
           "تقييم عضلية هيكلية وعصبية وعائية مركّز",
-          "مسح تغذوي كامل",
-          "مراجعة كاملة للأدوية قبل التقييم"
+          "تقييم فحص تغذوي كامل",
+          "مراجعة دوائية كاملة قبل التقييم"
         ],
         correctIndex: 1,
         explanation: "The focused examination answers the clinical question without delaying care.",
@@ -4677,16 +4677,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "During a focused respiratory assessment the patient reports new chest pain. The nurse should:",
         questionAr: "أثناء تقييم تنفسي مركّز يذكر المريض ألماً صدرياً جديداً. على الممرض أن:",
         options: [
-          "finish the respiratory check and ignore the pain",
-          "record the pain for the next shift",
+          "complete the respiratory examination and disregard the chest pain",
+          "document the chest pain for review during the next shift handover",
           "widen the assessment to include cardiac and perfusion checks",
-          "repeat the same respiratory assessment"
+          "perform the identical respiratory assessment again"
         ],
         optionsAr: [
-          "إنهاء فحص التنفس وتجاهل الألم",
-          "تسجيل الألم للوردية القادمة",
+          "إكمال الفحص التنفسي وتجاهل ألم الصدر",
+          "توثيق ألم الصدر للمراجعة في تسليم الوردية القادمة",
           "توسيع التقييم ليشمل فحوصات القلب والتروية",
-          "تكرار نفس تقييم التنفس"
+          "إجراء نفس التقييم التنفسي مرة أخرى"
         ],
         correctIndex: 2,
         explanation: "A new symptom outside the original focus changes the question the assessment must answer.",
@@ -4697,15 +4697,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which record entry best documents the scope of an assessment?",
         questionAr: "أي عبارة توثيق تصف نطاق التقييم أفضل وصف؟",
         options: [
-          "Patient assessed",
-          "Full check done",
-          "Nothing abnormal found",
+          "Assessment of the patient completed without further detail",
+          "A full comprehensive check was performed and documented",
+          "No abnormal findings were identified during the examination",
           "Focused cardiac assessment for chest pain; respiratory and neurovascular also checked"
         ],
         optionsAr: [
-          "تم تقييم المريض",
-          "تم إجراء فحص كامل",
-          "لم يتم العثور على شيء غير طبيعي",
+          "تم تقييم المريض دون أي تفاصيل إضافية",
+          "تم إجراء وتوثيق فحص شامل كامل",
+          "لم يتم تحديد أي نتائج غير طبيعية أثناء الفحص",
           "تقييم قلبي مركّز لألم الصدر؛ وتم فحص الجهاز التنفسي والأوعية العصبية أيضاً"
         ],
         correctIndex: 3,
@@ -4718,15 +4718,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض كان تقييمه المركّز طبيعياً قبل ساعة أصبح مشوشاً مع ارتفاع درجة الإنذار المبكر. على الممرض أن:",
         options: [
           "switch to a comprehensive assessment and escalate",
-          "repeat the same focused assessment",
-          "wait for the next scheduled round",
-          "record the confusion as anxiety"
+          "repeat the identical focused assessment previously performed",
+          "delay action until the next scheduled rounding interval",
+          "document the new confusion as an anxiety response"
         ],
         optionsAr: [
           "التحول إلى تقييم شامل والتصعيد",
-          "تكرار نفس التقييم المركّز",
-          "انتظار الجولة المجدولة التالية",
-          "تسجيل التشوش كقلق"
+          "تكرار نفس التقييم المركز السابق",
+          "تأخير الإجراء حتى جولة المراجعة المجدولة التالية",
+          "توثيق الارتباك الجديد كاستجابة قلق"
         ],
         correctIndex: 0,
         explanation: "A new score and a change in consciousness mean the narrow assessment no longer explains the patient.",
@@ -4737,16 +4737,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient with a hip fracture has a focused assessment of the leg only. Which omission carries the greatest immediate risk?",
         questionAr: "مريض مسن بكسر ورك أُجري له تقييم مركّز للساق فقط. أي إغفال يحمل أكبر خطر فوري؟",
         options: [
-          "Not measuring shoe size",
+          "Failing to measure the patient's shoe size accurately",
           "Not assessing delirium, hydration and pressure areas",
-          "Not reviewing hobbies",
-          "Not checking the family history"
+          "Failing to review the patient's hobbies and interests",
+          "Failing to check the patient's family medical history"
         ],
         optionsAr: [
-          "عدم قياس مقاس الحذاء",
+          "الإخفاق في قياس مقاس حذاء المريض بدقة",
           "عدم تقييم الهذيان، الترطيب ومناطق الضغط",
-          "عدم مراجعة الهوايات",
-          "عدم التحقق من التاريخ العائلي"
+          "الإخفاق في مراجعة هوايات المريض واهتماماته",
+          "الإخفاق في فحص التاريخ الطبي العائلي للمريض"
         ],
         correctIndex: 1,
         explanation: "Hip fracture patients commonly develop delirium, dehydration and pressure injury, so the whole patient must be assessed.",
@@ -4757,16 +4757,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a chronic leg ulcer has had a focused wound check each shift for two weeks with no change, and has lost 4 kg. The nurse should:",
         questionAr: "مريض بقرحة ساق مزمنة يجري له فحص جرح مركّز كل وردية منذ أسبوعين دون تغير، وقد فقد 4 كغم. على الممرض أن:",
         options: [
-          "continue the same wound check without change",
-          "increase the dressing change frequency only",
+          "continue the unchanged focused wound check each shift",
+          "increase only the frequency of dressing changes",
           "broaden the assessment to nutrition and systemic disease that impede healing",
-          "record the wound as stable and stop assessing"
+          "document the wound as stable and discontinue assessment"
         ],
         optionsAr: [
-          "الاستمرار في نفس فحص الجرح دون تغيير",
+          "مواصلة فحص الجرح المركز دون تغيير كل وردية",
           "زيادة تكرار تغيير الضمادات فقط",
           "توسيع التقييم ليشمل التغذية والأمراض الجهازية التي تعيق الشفاء",
-          "تسجيل الجرح كـ مستقر والتوقف عن التقييم"
+          "توثيق الجرح كحالة مستقرة وإيقاف التقييم"
         ],
         correctIndex: 2,
         explanation: "A wound that will not heal while weight falls points to a systemic problem, so the assessment must widen beyond the wound.",
@@ -4808,16 +4808,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Delirium is best described as:",
         questionAr: "أفضل وصف للهذيان هو:",
         options: [
-          "a chronic progressive memory loss",
+          "a chronic progressive memory loss affecting daily function",
           "an acute fluctuating change in attention and awareness",
-          "a persistent low mood",
-          "a normal part of ageing"
+          "a persistent low mood with loss of interest in usual activities",
+          "a normal part of ageing that requires no clinical assessment"
         ],
         optionsAr: [
-          "فقدان ذاكرة تدريجي مزمن",
+          "فقدان ذاكرة مزمن متقدم يؤثر على الوظيفة اليومية",
           "تغير حاد متقلب في الانتباه والوعي",
-          "مزاج منخفض مستمر",
-          "جزء طبيعي من الشيخوخة"
+          "مزاج منخفض مستمر مع فقدان الاهتمام بالأنشطة المعتادة",
+          "جزء طبيعي من الشيخوخة لا يتطلب تقييماً سريرياً"
         ],
         correctIndex: 1,
         explanation: "Delirium develops over hours to days and fluctuates, unlike the slow decline of dementia.",
@@ -4828,16 +4828,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which measurement is routine in an older patient with dizziness?",
         questionAr: "أي قياس روتيني في مسن يعاني دواراً؟",
         options: [
-          "Blood pressure sitting only",
-          "Pulse after exercise",
+          "Blood pressure sitting only without positional changes",
+          "Pulse after exercise without orthostatic comparison",
           "Blood pressure lying and standing",
-          "Temperature at night"
+          "Temperature at night instead of postural blood pressure"
         ],
         optionsAr: [
-          "ضغط الدم في وضعية الجلوس فقط",
-          "النبض بعد التمرين",
+          "ضغط الدم في وضع الجلوس فقط دون تغييرات الوضعية",
+          "النبض بعد التمرين دون مقارنة انتصابية",
           "ضغط الدم في وضعية الاستلقاء والوقوف",
-          "درجة الحرارة في الليل"
+          "درجة الحرارة ليلاً بدلاً من ضغط الدم الانتصابي"
         ],
         correctIndex: 2,
         explanation: "A postural drop explains dizziness and falls risk in this group and is missed if only sitting pressure is taken.",
@@ -4848,15 +4848,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why is a collateral history important in an older patient?",
         questionAr: "لماذا التاريخ البديل مهم في المسن؟",
         options: [
-          "It replaces the patient’s own account entirely",
-          "It is legally required in every case",
-          "It avoids the need to examine the patient",
+          "It replaces the patient's own account entirely without verification",
+          "It is legally required in every case regardless of clinical need",
+          "It avoids the need to examine the patient thoroughly",
           "It shows whether confusion and decline are new"
         ],
         optionsAr: [
-          "يستبدل رواية المريض الخاصة بالكامل",
-          "مطلوب قانونياً في كل حالة",
-          "يتجنب الحاجة لفحص المريض",
+          "يحل محل رواية المريض بالكامل دون تحقق",
+          "مطلوب قانونياً في كل حالة بغض النظر عن الحاجة السريرية",
+          "يتجنب الحاجة لفحص المريض بدقة",
           "يوضح ما إذا كان التشوش والتدهور جديدين"
         ],
         correctIndex: 3,
@@ -4869,15 +4869,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض مسن أُدخل بعد سقوط حرارته 36.4 ونبضه 96. على الممرض أن:",
         options: [
           "assess for infection, dehydration and delirium rather than relying on the temperature",
-          "exclude infection because there is no fever",
-          "wait for a fever before investigating",
-          "attribute the fall to age alone"
+          "exclude infection because there is no fever despite hypothermia risk",
+          "wait for a fever before investigating the cause of the fall",
+          "attribute the fall to age alone without assessing acute illness"
         ],
         optionsAr: [
           "التقييم بحثاً عن العدوى والجفاف والهذيان بدلاً من الاعتماد على درجة الحرارة",
-          "استبعاد العدوى لعدم وجود حمى",
-          "انتظار الحمى قبل التحقيق",
-          "عزو السقطة للعمر وحده"
+          "استبعاد العدوى لأن لا يوجد حمى رغم خطر انخفاض الحرارة",
+          "انتظار الحمى قبل التحقيق في سبب السقوط",
+          "عزو السقوط للسن وحده دون تقييم المرض الحاد"
         ],
         correctIndex: 0,
         explanation: "Fever is a poor screening tool in older adults, and a fall may be the presenting sign of infection.",
@@ -4888,16 +4888,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with known dementia becomes suddenly more confused and agitated overnight. The nurse should:",
         questionAr: "مريض بخرف معروف يصبح فجأة أكثر تشوشاً وهياجاً خلال الليل. على الممرض أن:",
         options: [
-          "record it as expected dementia progression",
+          "document the change as expected dementia progression without further clinical review or assessment",
           "treat it as delirium and look for a cause such as pain, infection or retention",
-          "restrain the patient to prevent falls",
-          "give a sedative without assessment"
+          "apply physical restraints to prevent falls before identifying the underlying cause of agitation",
+          "administer a sedative medication without first assessing for an underlying delirium cause"
         ],
         optionsAr: [
-          "تسجيله كتقدم متوقع للخرف",
+          "توثيق التغير كتطور متوقع للخرف دون مراجعة سريرية أو تقييم إضافي",
           "التعامل معه كهذيان والبحث عن سبب مثل الألم، العدوى أو الاحتباس",
-          "تقييد المريض لمنع السقوط",
-          "إعطاء مهدئ دون تقييم"
+          "تطبيق القيود البدنية لمنع السقوط قبل تحديد السبب الكامن للهياج",
+          "إعطاء دواء مهدئ دون تقييم مسبق للسبب الكامن للهذيان"
         ],
         correctIndex: 1,
         explanation: "A sudden change on top of dementia is delirium until a cause is found, and restraint or sedation hides it.",
@@ -4908,16 +4908,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which medicine review finding is most likely to explain a new fall?",
         questionAr: "أي نتيجة في مراجعة الأدوية تفسر سقوطاً جديداً أكثر من غيرها؟",
         options: [
-          "A stable inhaled bronchodilator",
-          "A topical emollient cream",
+          "A stable inhaled bronchodilator used for chronic lung disease",
+          "A topical emollient cream applied for dry skin management",
           "A newly started antihypertensive with a postural drop",
-          "A vitamin D supplement"
+          "A vitamin D supplement prescribed for bone health maintenance"
         ],
         optionsAr: [
-          "موسع قصبي استنشاقي مستقر",
-          "كريم ملطف موضعي",
+          "موسع قصبي مستنشق مستقر يستخدم لمرض رئوي مزمن",
+          "كريم مرطب موضعي يطبق لإدارة جفاف الجلد",
           "خافض ضغط دم تم بدءใชؤه حديثاً مع هبوط وضعي",
-          "مكمل فيتامين د"
+          "مكمل فيتامين د موصوف للحفاظ على صحة العظام"
         ],
         correctIndex: 2,
         explanation: "A new antihypertensive can cause orthostatic hypotension, which is a common and reversible cause of falls.",
@@ -4928,15 +4928,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient refuses a recommended investigation. The nurse should:",
         questionAr: "مريض مسن يرفض فحصاً موصى به. على الممرض أن:",
         options: [
-          "ask the family to overrule the patient",
-          "proceed because the doctor ordered it",
-          "record non-compliance and take no further step",
+          "request that relatives override the patient's informed refusal",
+          "continue the investigation solely because the physician ordered it",
+          "document the refusal as non-compliance and take no further action",
           "explain the reasons, explore concerns and respect the decision if capacity is intact"
         ],
         optionsAr: [
-          "طلب من العائلة تجاوز المريض",
-          "المتابعة لأن الطبيب أمر بذلك",
-          "تسجيل عدم الامتثال وعدم اتخاذ أي خطوة أخرى",
+          "اطلب من الأقارب تجاوز رفض المريض المستنير",
+          "استمر في الفحص لمجرد أن الطبيب أمر به",
+          "سجل الرفض على أنه عدم امتثال ولا تتخذ أي إجراء آخر",
           "شرح الأسباب، استكشاف المخاوف واحترام القرار إذا كانت الأهلية سليمة"
         ],
         correctIndex: 3,
@@ -4949,15 +4949,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي مجموعة فحوص تعكس أفضل مسحاً شيخوخياً؟",
         options: [
           "Function, cognition, nutrition, continence and falls risk",
-          "Height, weight and blood group",
-          "Visual acuity and dental history only",
-          "Cardiac enzymes and chest radiograph"
+          "measure height, weight and determine the blood group type",
+          "assess visual acuity and review dental history exclusively",
+          "order cardiac enzyme tests and obtain a chest radiograph"
         ],
         optionsAr: [
           "الوظيفة، الإدراك، التغذية، التحكم بالإخراج وخطر السقوط",
-          "الطول، الوزن وفصيلة الدم",
-          "حدة البصر والتاريخ الأسنان فقط",
-          "إنزيمات القلب وتصوير الصدر بالأشعة السينية"
+          "قم بقياس الطول والوزن وتحديد فصيلة الدم",
+          "قيم حدة البصر وراجع تاريخ الأسنان حصريًا",
+          "اطلب فحوصات إنزيمات القلب واحصل على صورة صدر شعاعية"
         ],
         correctIndex: 0,
         explanation: "These five domains capture the syndromes that predict decline in older adults.",
@@ -4968,16 +4968,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient has a urinary tract infection and becomes drowsy and inattentive. The nurse should:",
         questionAr: "مريض مسن لديه التهاب مسالك بولية ويصبح نعساناً وقليل الانتباه. على الممرض أن:",
         options: [
-          "accept drowsiness as part of ageing",
+          "assume drowsiness and inattention are expected changes associated with normal ageing process",
           "treat this as delirium, treat the infection and address hydration, pain and constipation",
-          "restrict fluids to reduce urinary frequency",
-          "give a sedative at night for sleep"
+          "limit fluid intake to decrease the frequency of urination episodes during the shift",
+          "administer a sedative medication at bedtime to promote sleep without treating infection"
         ],
         optionsAr: [
-          "قبول النعاس كجزء من الشيخوخة",
+          "افتراض أن النعاس وقلة الانتباه تغيرات متوقعة مع عملية الشيخوخة الطبيعية",
           "التعامل مع هذا كهذيان، علاج العدوى ومعالجة الترطيب، الألم والإمساك",
-          "تقييد السوائل لتقليل تكرار التبول",
-          "إعطاء مهدئ ليلاً للنوم"
+          "تقييد تناول السوائل لتقليل تكرار نوبات التبول خلال الوردية",
+          "إعطاء دواء مهدئ عند النوم لتعزيز النوم دون علاج العدوى"
         ],
         correctIndex: 1,
         explanation: "Delirium in infection is multifactorial, and treating the cause with attention to hydration and comfort is the priority.",
@@ -4988,16 +4988,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient is frail with multiple conditions and a limited prognosis. Which assessment question matters most for planning care?",
         questionAr: "مريض مسن وهن بأمراض متعددة وتوقّع محدود. أي سؤال تقييمي أهم لتخطيط الرعاية؟",
         options: [
-          "Which clinic appointment comes first",
-          "What the family prefers without asking the patient",
+          "identify which clinic appointment is scheduled earliest for the patient this week",
+          "follow family preferences without consulting the patient's own wishes or values",
           "What matters most to the patient and what they would want if they deteriorated",
-          "Which ward has the shortest waiting list"
+          "determine which ward currently has the shortest admission waiting list today"
         ],
         optionsAr: [
-          "أي موعد عيادة يأتي أولاً",
-          "ما تفضله العائلة دون سؤال المريض",
+          "تحديد موعد العيادة المجدول الأسبق للمريض هذا الأسبوع",
+          "اتباع تفضيلات الأسرة دون استشارة رغبات المريض أو قيمه",
           "ما يهم المريض أكثر وما يريده إذا تدهورت حالته",
-          "أي جناح لديه أقصر قائمة انتظار"
+          "تحديد الجناح الذي لديه أقصر قائمة انتظار للقبول اليوم"
         ],
         correctIndex: 2,
         explanation: "Goals and preferences shape every later decision, especially when the prognosis is limited.",
@@ -5008,15 +5008,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "On day two after a hip fracture repair an older patient becomes acutely confused. Which action best reduces harm?",
         questionAr: "في اليوم الثاني بعد إصلاح كسر ورك يصبح مريض مسن مشوشاً بشكل حاد. أي إجراء يقلل الضرر أكثر؟",
         options: [
-          "Apply wrist restraints at night to prevent falls",
-          "Reduce fluids to limit night-time toilet visits",
-          "Give a benzodiazepine to help the patient sleep",
+          "apply bilateral wrist restraints during night hours to prevent falls",
+          "decrease fluid administration to minimize nocturnal toileting needs",
+          "prescribe a benzodiazepine at bedtime to induce sleep in the patient",
           "Look for pain, constipation, urinary retention, hypoxia and new drugs, and use non-drug measures"
         ],
         optionsAr: [
-          "تطبيق قيود المعصم ليلاً لمنع السقوط",
-          "تقليل السوائل للحد من زيارات المرحاض الليلية",
-          "إعطاء بنزوديازepin لمساعدة المريض على النوم",
+          "ضع قيودًا على المعصمين ليلاً لمنع السقوط",
+          "قلل إعطاء السوائل لتقليل احتياجات التبول الليلي",
+          "صف بنزوديازيبين عند النوم لحث المريض على النوم",
           "البحث عن الألم، الإمساك، احتباس البول، نقص الأكسجين والأدوية الجديدة، واستخدام التدابير غير الدوائية"
         ],
         correctIndex: 3,
@@ -5039,16 +5039,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which is the correct order of the nursing process?",
         questionAr: "أي ترتيب صحيح لعملية التمريض؟",
         options: [
-          "Diagnosis, assessment, planning, evaluation, implementation",
+          "Diagnosis, assessment, planning, evaluation, and implementation",
           "Assessment, diagnosis, planning, implementation, evaluation",
-          "Planning, assessment, diagnosis, implementation, evaluation",
-          "Assessment, planning, diagnosis, evaluation, implementation"
+          "Planning, assessment, diagnosis, implementation, and evaluation",
+          "Assessment, planning, diagnosis, evaluation, and implementation"
         ],
         optionsAr: [
-          "التشخيص، التقييم، التخطيط، التقويم، التنفيذ",
+          "التشخيص، التقييم، التخطيط، التقييم، والتنفيذ",
           "التقييم، التشخيص، التخطيط، التنفيذ، التقويم",
-          "التخطيط، التقييم، التشخيص، التنفيذ، التقويم",
-          "التقييم، التخطيط، التشخيص، التقويم، التنفيذ"
+          "التخطيط، التقييم، التشخيص، التنفيذ، والتقييم",
+          "التقييم، التخطيط، التشخيص، التقييم، والتنفيذ"
         ],
         correctIndex: 1,
         explanation: "Data comes first, then the named response, then the plan, the action and the judgment of the result.",
@@ -5059,16 +5059,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The nursing diagnosis describes:",
         questionAr: "يصف التشخيص التمريضي:",
         options: [
-          "the medical disease process",
-          "the prescribed treatment",
+          "the underlying medical disease process causing the admission",
+          "the prescribed pharmacological treatment plan for the condition",
           "the patient response to a health problem",
-          "the equipment in use"
+          "the clinical equipment currently in use at the bedside"
         ],
         optionsAr: [
-          "عملية المرض الطبي",
-          "العلاج الموصوف",
+          "العملية المرضية الطبية الكامنة المسببة للقبول",
+          "خطة العلاج الدوائي الموصوفة للحالة",
           "استجابة المريض لمشكلة صحية",
-          "المعدات قيد الاستخدام"
+          "المعدات السريرية المستخدمة حالياً بجانب السرير"
         ],
         correctIndex: 2,
         explanation: "Nursing diagnoses name human responses that nursing interventions can address.",
@@ -5139,16 +5139,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding is a cluster that supports a single nursing diagnosis?",
         questionAr: "أي نتيجة تجمع يدعم تشخيصاً تمريضياً واحداً؟",
         options: [
-          "A healed scar, a healthy appetite and a normal pulse",
-          "A favourite television programme and a stable mood",
+          "A healed surgical scar, a healthy appetite and a normal pulse",
+          "A favourite television programme and a stable mood throughout the day",
           "Tachypnoea, use of accessory muscles and a saturation of 91 percent",
-          "A family visit and a request for a newspaper"
+          "A family visit and a request for a newspaper from the nurses"
         ],
         optionsAr: [
-          "ندبة ملتئمة، شهية صحية، ونبض طبيعي",
-          "برنامج تلفزيوني مفضل ومزاج مستقر",
+          "ندبة جراحية متعافية، شهية صحية سليمة ونبض قلب طبيعي",
+          "برنامج تلفزيوني مفضل للمريض ومزاج مستقر طوال اليوم",
           "سرعة التنفس، استخدام العضلات الإضافية، وتشبع الأكسجين بنسبة 91 بالمئة",
-          "زيارة عائلية وطلب صحيفة"
+          "زيارة عائلية للمريض وطلب جريدة يومية من الممرضين"
         ],
         correctIndex: 2,
         explanation: "The three findings all describe impaired gas exchange and reinforce each other.",
@@ -5180,15 +5180,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "بعد تنفيذ تدخل يجد الممرض الهدف غير محقق. أول سؤال يجب أن يكون:",
         options: [
           "Was the diagnosis accurate and the goal realistic?",
-          "Who is to blame for the failure?",
-          "Should the documentation be changed?",
-          "Can the goal be removed from the plan?"
+          "Who is to blame for the failure of the care plan?",
+          "Should the documentation be changed to reflect this?",
+          "Can the goal be removed from the plan of care now?"
         ],
         optionsAr: [
           "هل كان التشخيص دقيقاً والهدف واقعياً؟",
-          "من المسؤول عن الفشل؟",
-          "هل ينبغي تغيير توثيق السجلات؟",
-          "هل يمكن إزالة الهدف من الخطة؟"
+          "من هو المسؤول عن فشل خطة الرعاية المقدمة؟",
+          "هل يجب تعديل التوثيق ليعكس هذا الوضع؟",
+          "هل يمكن إزالة الهدف من خطة الرعاية الآن؟"
         ],
         correctIndex: 0,
         explanation: "Reviewing the diagnosis, goal and intervention keeps the revision evidence-based rather than defensive.",
@@ -5199,16 +5199,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which action belongs in implementation rather than planning?",
         questionAr: "أي إجراء ينتمي إلى التنفيذ لا التخطيط؟",
         options: [
-          "Writing a measurable goal",
+          "Writing a measurable goal for the patient's recovery",
           "Teaching the patient how to use an inhaler",
-          "Selecting an intervention with a rationale",
-          "Ranking the diagnoses"
+          "Selecting an intervention with a clinical rationale",
+          "Ranking the diagnoses by priority for the team"
         ],
         optionsAr: [
-          "كتابة هدف قابل للقياس",
+          "كتابة هدف قابل للقياس لتعافي المريض",
           "تعليم المريض كيفية استخدام جهاز الاستنشاق",
-          "اختيار تدخل مع مبرر علمي",
-          "ترتيب التشخيصات حسب الأولوية"
+          "اختيار تدخلاً مع مبرر سريري واضح",
+          "ترتيب التشخيصات حسب الأولوية للفريق"
         ],
         correctIndex: 1,
         explanation: "Teaching is carried out with the patient, while goals, selection and ranking are planning steps.",
@@ -5219,16 +5219,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "During implementation a patient develops new breathlessness that the current plan does not address. The nurse should:",
         questionAr: "أثناء التنفيذ يصاب المريض بضيق نفس جديد لا تعالجه الخطة الحالية. على الممرض أن:",
         options: [
-          "complete the planned tasks first",
-          "record the symptom for the next shift",
+          "finish all scheduled interventions before reassessing the patient's respiratory status",
+          "document the new dyspnea in the chart for the oncoming shift to address later",
           "return to assessment, gather data and escalate before continuing the plan",
-          "increase the frequency of the existing intervention"
+          "raise the rate of the current oxygen therapy without a new clinical assessment"
         ],
         optionsAr: [
-          "إكمال المهام المخططة أولاً",
-          "تسجيل الأعراض للوردية التالية",
+          "أكمل جميع التدخلات المجدولة قبل إعادة تقييم الحالة التنفسية للمريض",
+          "سجل ضيق التنفس الجديد في الملف ليتعامل معه الوردية القادمة",
           "العودة إلى التقييم، جمع البيانات، والتصعيد قبل متابعة الخطة",
-          "زيادة تكرار التدخل الحالي"
+          "ارفع معدل علاج الأكسجين الحالي دون تقييم سريري جديد"
         ],
         correctIndex: 2,
         explanation: "New data makes the current plan obsolete, and the cycle restarts with assessment.",
@@ -5239,15 +5239,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nursing diagnosis reads \"risk for infection related to poor hand hygiene\". What is wrong with it?",
         questionAr: "تشخيص تمريضي نصه \"خطر عدوى مرتبط بسوء نظافة اليدين\". ما الخطأ فيه؟",
         options: [
-          "Risk diagnoses cannot be used at all",
-          "It needs an as evidenced by clause",
-          "It should name a medical diagnosis instead",
+          "risk diagnoses are never appropriate for use in any clinical care plan",
+          "the statement must include an as evidenced by phrase with defining signs",
+          "the label should reference a physician's medical diagnosis instead of a nursing one",
           "The related factor blames a behaviour that the nurse can control in the plan"
         ],
         optionsAr: [
-          "لا يمكن استخدام تشخيصات الخطر نهائياً",
-          "يحتاج إلى عبارة \"كما يتضح من\"",
-          "يجب أن يذكر تشخيصاً طبياً بدلاً من ذلك",
+          "التشخيصات الخطرة غير مناسبة أبداً لأي خطة رعاية سريرية",
+          "يجب أن تتضمن العبارة عبارة كما يتضح من مع علامات مميزة",
+          "يجب أن يشير العنوان إلى تشخيص طبي للطبيب بدلاً من تشخيص تمريضي",
           "العامل المرتبط يلوم سلوكاً يمكن للممرض التحكم به في الخطة"
         ],
         correctIndex: 3,
@@ -5260,15 +5260,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بفغر قولون جديد يقول إنه لن يستطيع التعامل مع الكيس أبداً. أي خطة تعكس أفضل تعكس عملية التمريض؟",
         options: [
           "Assess knowledge and fears, set a small achievable self-care goal and teach in steps",
-          "Take over all pouch changes and record non-compliance",
-          "Set a goal of independent care by tomorrow",
-          "Refer to the surgeon and end nursing involvement"
+          "perform every pouch change yourself and chart the patient as non-adherent",
+          "establish a target of full independent ostomy management by the next morning",
+          "transfer responsibility to the surgeon and discontinue nursing care for the stoma"
         ],
         optionsAr: [
           "تقييم المعارف والمخاوف، وضع هدف رعاية ذاتية صغير وممكن تحقيقه، والتعليم على خطوات",
-          "تولّي جميع تغييرات الكيس وتسجيل عدم الامتثال",
-          "وضع هدف للرعاية المستقلة بحلول الغد",
-          "التحويل إلى الجراح وإنهاء دور التمريض"
+          "قم بتغيير الكيس بنفسك في كل مرة وسجل المريض على أنه غير ملتزم",
+          "ضع هدفاً للإدارة الذاتية الكاملة للفغرة بحلول صباح الغد",
+          "انقل المسؤولية للجراح وأوقف الرعاية التمريضية للفغرة"
         ],
         correctIndex: 0,
         explanation: "Assessment of knowledge and fear leads to a realistic goal and staged teaching that builds capability.",
@@ -5290,16 +5290,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nursing diagnosis names:",
         questionAr: "يسمي التشخيص التمريضي:",
         options: [
-          "a disease process",
-          "a medical treatment",
+          "a disease process the nurse cannot independently treat",
+          "a medical treatment prescribed by the physician",
           "a patient response that nursing can treat",
-          "a nursing intervention"
+          "a nursing intervention the nurse plans to implement"
         ],
         optionsAr: [
-          "عملية مرضية",
-          "علاج طبي",
+          "عملية مرضية لا يستطيع الممرض علاجها بشكل مستقل",
+          "علاج طبي يصفه الطبيب المعالج",
           "استجابة مريض يمكن للتمريض علاجها",
-          "تدخل تمريضي"
+          "تدخل تمريضي يخطط الممرض لتنفيذه"
         ],
         correctIndex: 2,
         explanation: "The label describes a response, which is what nursing interventions act on.",
@@ -5310,15 +5310,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which three parts make up a complete nursing diagnosis?",
         questionAr: "أي ثلاثة أجزاء تشكل تشخيصاً تمريضياً كاملاً؟",
         options: [
-          "Problem, goal, intervention",
-          "Diagnosis, treatment, evaluation",
-          "Assessment, planning, evaluation",
+          "Problem, goal, and intervention written together as one statement",
+          "Diagnosis, treatment, and evaluation listed as sequential steps",
+          "Assessment, planning, and evaluation phases of the nursing process",
           "Problem, related factor, defining characteristics"
         ],
         optionsAr: [
-          "المشكلة، الهدف، التدخل",
-          "التشخيص، العلاج، التقويم",
-          "التقييم، التخطيط، التقويم",
+          "مشكلة، هدف، وتدخل مكتوبون معاً كعبارة واحدة",
+          "تشخيص، علاج، وتقييم مدرجون كخطوات متسلسلة",
+          "مراحل التقييم، التخطيط، والتقييم في عملية التمريض",
           "المشكلة، العامل المرتبط، الخصائص المميزة"
         ],
         correctIndex: 3,
@@ -5331,15 +5331,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يُكتب تشخيص الخطر بـ:",
         options: [
           "two parts, without defining characteristics",
-          "three parts, including as evidenced by",
-          "one part only",
-          "four parts including a goal"
+          "three parts including as evidenced by phrase",
+          "one part only without a related factor",
+          "four parts including a measurable goal"
         ],
         optionsAr: [
           "جزأين، بدون خصائص مميزة",
-          "ثلاثة أجزاء، تتضمن كما يتضح من",
-          "جزء واحد فقط",
-          "أربعة أجزاء تتضمن هدفاً"
+          "ثلاثة أجزاء تتضمن عبارة كما يتضح بـ",
+          "جزء واحد فقط بدون عامل مرتبط",
+          "أربعة أجزاء تتضمن هدفاً قابلاً للقياس"
         ],
         correctIndex: 0,
         explanation: "Because the problem has not occurred, there are no defining characteristics to cite.",
@@ -5350,16 +5350,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which phrase introduces the defining characteristics?",
         questionAr: "أي عبارة تقدم الخصائص المميزة؟",
         options: [
-          "Related to",
+          "Related to the cause of the problem",
           "As evidenced by",
-          "Secondary to",
-          "In order to"
+          "Secondary to the medical diagnosis",
+          "In order to achieve the outcome"
         ],
         optionsAr: [
-          "مرتبط بـ",
+          "متعلق بسبب المشكلة",
           "كما يتضح من",
-          "ثانوي لـ",
-          "من أجل"
+          "ثانوي للتشخيص الطبي",
+          "من أجل تحقيق النتيجة"
         ],
         correctIndex: 1,
         explanation: "The cues that justify the label follow \"as evidenced by\", while the cause follows \"related to\".",
@@ -5390,15 +5390,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has guarding, a pain score of 7 and refuses to move after surgery. The best diagnosis is:",
         questionAr: "مريض لديه تحفظ حركي ودرجة ألم 7 ويرفض الحركة بعد الجراحة. أفضل تشخيص هو:",
         options: [
-          "Risk for acute pain related to surgery",
-          "Impaired mobility related to the ward routine",
-          "Anxiety related to being anxious",
+          "Risk for acute pain related to surgical procedure",
+          "Impaired mobility related to postoperative pain",
+          "Anxiety related to unfamiliar hospital setting",
           "Acute pain related to surgical incision as evidenced by guarding and a score of 7"
         ],
         optionsAr: [
-          "خطر الألم الحاد المرتبط بالجراحة",
-          "ضعف الحركة المرتبط بروتين الجناح",
-          "القلق المرتبط بالشعور بالقلق",
+          "خطر الألم الحاد المرتبط بالإجراء الجراحي",
+          "ضعف الحركة المرتبط بالألم بعد الجراحة",
+          "القلق المرتبط ببيئة المستشفى غير المألوفة",
           "الألم الحاد المرتبط بالشق الجراحي كما يتضح من التحفظ الحركي ودرجة 7"
         ],
         correctIndex: 3,
@@ -5410,14 +5410,14 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which diagnosis is circular?",
         questionAr: "أي تشخيص دائري؟",
         options: [
-          "Anxiety related to uncertainty about the biopsy result",
           "Anxiety related to anxiety",
+          "Anxiety related to uncertainty about the biopsy result",
           "Fear related to pending surgery",
           "Ineffective coping related to new diagnosis"
         ],
         optionsAr: [
-          "القلق المرتبط بعدم اليقين بشأن نتيجة الخزعة",
           "القلق المرتبط بالقلق",
+          "القلق المرتبط بعدم اليقين بشأن نتيجة الخزعة",
           "الخوف المرتبط بجراحة قادمة",
           "التكيف غير الفعال المرتبط بتشخيص جديد"
         ],
@@ -5430,16 +5430,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a new ileostomy is anxious about managing the pouch but has no current skin problem. The most useful diagnosis is:",
         questionAr: "مريض بفغر لفائفي جديد قلق بشأن التعامل مع الكيس ولا يعاني مشكلة جلدية حالية. أنفع تشخيص هو:",
         options: [
-          "Risk for impaired skin integrity as evidenced by anxiety",
+          "Risk for impaired skin integrity related to appliance",
           "Anxiety related to unfamiliar self-care demands as evidenced by questions and avoidance",
-          "Disturbed body image related to ileostomy as evidenced by a healed abdomen",
-          "Ineffective coping related to the hospital"
+          "Disturbed body image related to stoma presence",
+          "Ineffective coping related to lifestyle changes"
         ],
         optionsAr: [
-          "خطر ضعف سلامة الجلد كما يتضح من القلق",
+          "خطر ضعف سلامة الجلد المرتبط بالجهاز",
           "القلق المرتبط بمتطلبات الرعاية الذاتية غير المألوفة كما يتضح من الأسئلة والتجنب",
-          "اضطراب صورة الجسم المرتبط بالفغر اللفائفي كما يتضح من بطن ملتئم",
-          "التكيف غير الفعال المرتبط بالمستشفى"
+          "اضطراب صورة الجسم المرتبط بوجود الفغرة",
+          "التكيف غير الفعال المرتبط بتغييرات نمط الحياة"
         ],
         correctIndex: 1,
         explanation: "The cues point to anxiety about self-care, which is treatable with teaching and support.",
@@ -5450,16 +5450,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which practice keeps a diagnosis accurate over time?",
         questionAr: "أي ممارسة تحفظ دقة التشخيص مع الوقت؟",
         options: [
-          "Keeping it until discharge for continuity",
-          "Adding a new diagnosis each shift",
+          "Maintaining the diagnosis unchanged until discharge to ensure continuity of care",
+          "Creating an additional nursing diagnosis every shift regardless of patient status",
           "Reviewing it whenever the data change and retiring it when resolved",
-          "Replacing it with the medical diagnosis"
+          "Substituting the nursing diagnosis with the physician's medical diagnosis"
         ],
         optionsAr: [
-          "الاحتفاظ به حتى الخروج لضمان استمرارية الرعاية",
-          "إضافة تشخيص جديد في كل وردية",
+          "الإبقاء على التشخيص دون تغيير حتى الخروج لضمان استمرارية الرعاية",
+          "إنشاء تشخيص تمريضي إضافي كل وردية بغض النظر عن حالة المريض",
           "مراجعته كلما تغيرت البيانات وإلغاؤه عند حل المشكلة",
-          "استبداله بالتشخيص الطبي"
+          "استبدال التشخيص التمريضي بالتشخيص الطبي للطبيب"
         ],
         correctIndex: 2,
         explanation: "A diagnosis that no longer matches the data keeps unnecessary interventions alive.",
@@ -5470,15 +5470,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient is on bed rest with a low albumin and a Braden score of 10. Which diagnosis is best supported?",
         questionAr: "مريض في راحة تامة بألبومين منخفض ودرجة برايدن 10. أي تشخيص يدعمه الدليل أفضل؟",
         options: [
-          "Impaired skin integrity as evidenced by a Braden score of 10",
-          "Risk for infection related to bed rest",
-          "Impaired physical mobility as evidenced by low albumin",
+          "Documenting impaired skin integrity using the Braden score of 10 as evidence",
+          "Identifying risk for infection attributed to prolonged bed rest immobility",
+          "Stating impaired physical mobility evidenced by the low serum albumin level",
           "Risk for pressure injury related to immobility and malnutrition"
         ],
         optionsAr: [
-          "ضعف سلامة الجلد كما يتضح من درجة برايدن 10",
-          "خطر العدوى المرتبط بالراحة في السرير",
-          "ضعف الحركة الجسدية كما يتضح من انخفاض الألبومين",
+          "توثيق سلامة الجلد المتغيرة باستخدام درجة برادن 10 كدليل",
+          "تحديد خطر العدوى المنسوبة إلى عدم الحركة من الراحة الطويلة في الفراش",
+          "ذكر الحركة البدنية المتغيرة المدعومة بمستوى الألبومين المصل المنخفض",
           "خطر الإصابة بقرحة الضغْط المرتبط بقصور الحركة سوء التغذية"
         ],
         correctIndex: 3,
@@ -5491,15 +5491,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يكتب ممرض \"عدم فعالية تنظيف المجرى الهوائي مرتبط بالالتهاب الرئوي\". ما المشكلة الأساسية في العبارة؟",
         options: [
           "A medical diagnosis is used as the related factor",
-          "It needs a third part",
-          "It uses a NANDA label",
-          "It has no defining characteristics"
+          "The statement requires a third component to be complete",
+          "The statement uses a NANDA-approved diagnostic label",
+          "The statement lacks defining characteristics for the diagnosis"
         ],
         optionsAr: [
           "تم استخدام تشخيص طبي كعامل مرتبط",
-          "يحتاج إلى جزء ثالث",
-          "يستخدم تصنيف NANDA",
-          "ليس له خصائص مميزة"
+          "العبارة تتطلب مكوناً ثالثاً لتكون مكتملة",
+          "العبارة تستخدم تسمية تشخيصية معتمدة من ناندا",
+          "العبارة تفتقر للخصائص المميزة للتشخيص"
         ],
         correctIndex: 0,
         explanation: "The related factor should be a factor nursing can change, such as retained secretions, not a medical diagnosis.",
@@ -5510,16 +5510,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with severe lung disease says they cannot manage the stairs at home any more. Which diagnosis is best supported by that statement?",
         questionAr: "مريض بمرض رئوي شديد يقول إنه لم يعد يستطيع صعود السلالم في منزله. أي تشخيص يدعمه هذا القول أفضل؟",
         options: [
-          "Risk for infection related to chronic lung disease",
+          "Risk for infection related to the underlying chronic lung disease process",
           "Activity intolerance related to imbalance between oxygen supply and demand",
-          "Ineffective coping related to chronic illness",
-          "Impaired memory related to hypoxia"
+          "Ineffective coping related to the burden of chronic respiratory illness",
+          "Impaired memory related to cerebral hypoxia from severe lung disease"
         ],
         optionsAr: [
-          "خطر العدوى المرتبط بمرض الرئة المزمن",
+          "خطر العدوى المرتبط بعملية مرض الرئة المزمن الأساسي",
           "عدم تحمل النشاط المرتبط بعدم التوازن بين إمدادات الأكسجين والطلب عليه",
-          "التكيف غير الفعال المرتبط بالمرض المزمن",
-          "ضعف الذاكرة المرتبط بنقص الأكسجة"
+          "التكيف غير الفعال المرتبط بعبء المرض التنفسي المزمن",
+          "الذاكرة المتغيرة المرتبطة بنقص أكسجة الدماغ من مرض الرئة الشديد"
         ],
         correctIndex: 1,
         explanation: "The reported limitation is a reduced tolerance of activity, which is a response nursing can address with pacing, oxygen and conditioning.",
@@ -5541,15 +5541,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which goal is measurable?",
         questionAr: "أي هدف قابل للقياس؟",
         options: [
-          "Patient will feel better soon",
-          "Patient will improve mobility",
-          "Patient will be encouraged to mobilise",
+          "Patient will verbalise feeling more comfortable soon after treatment",
+          "Patient will ambulate further with a walker and standby assistance",
+          "Nurse will encourage the patient to mobilise regularly starting today",
           "Patient will walk 30 metres with one assistant by day three"
         ],
         optionsAr: [
-          "سيشعر المريض بتحسن قريباً",
-          "سيتحسن المريض حركياً",
-          "سيتم تشجيع المريض على الحركة",
+          "سيعبر المريض عن شعوره براحة أكبر بعد العلاج بقليل",
+          "سيمشي المريض مسافة أطول بمساعدة مشاية ومساعد احتياطي",
+          "ستشجع الممرضة المريض على التحرك بانتظام بدءاً من اليوم",
           "سيمشي المريض 30 متراً بمساعدة شخص واحد بحلول اليوم الثالث"
         ],
         correctIndex: 3,
@@ -5562,15 +5562,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي من التالي تدخل لا هدف؟",
         options: [
           "Reposition the patient every two hours",
-          "Skin remains intact over the sacrum",
-          "Patient reports pain below 3 out of 10",
-          "Patient walks to the bathroom unaided"
+          "Sacral skin remains intact without erythema or breakdown",
+          "Patient rates pain intensity at two or less on a zero-to-ten scale",
+          "Patient ambulates to the bathroom independently without assistance"
         ],
         optionsAr: [
           "إعادة وضع المريض كل ساعتين",
-          "يبقى الجلد سليماً فوق العجز",
-          "يبلغ المريض عن ألم أقل من 3 من 10",
-          "يمشي المريض إلى الحمام دون مساعدة"
+          "يظل جلد العجز سليماً دون احمرار أو انهيار",
+          "يقدر المريض شدة الألم باثنين أو أقل على مقياس من صفر إلى عشرة",
+          "يتوجه المريض إلى الحمام مستقلاً دون أي مساعدة"
         ],
         correctIndex: 0,
         explanation: "Repositioning is an action the nurse performs, while the others describe outcomes.",
@@ -5601,16 +5601,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A long-term goal usually describes:",
         questionAr: "الهدف طويل المدى يصف عادة:",
         options: [
-          "the next medicine round",
-          "the action to take this shift",
+          "the immediate outcome expected before the next scheduled medication round",
+          "the specific nursing action planned for completion during this current shift",
           "the outcome expected by discharge or recovery",
-          "the equipment needed"
+          "the specialised equipment required for safe patient handling and mobility"
         ],
         optionsAr: [
-          "جولة الأدوية التالية",
-          "الإجراء الواجب اتخاذه في هذه الوردية",
+          "النتيجة الفورية المتوقعة قبل جولة الأدوية المجدولة التالية",
+          "الإجراء التمريضي المحدد المخطط لإنجازه خلال المناوبة الحالية",
           "النتيجة المتوقعة بحلول الخروج أو التعافي",
-          "المعدات المطلوبة"
+          "المعدات المتخصصة المطلوبة للتعامل الآمن مع المريض وتحركه"
         ],
         correctIndex: 2,
         explanation: "Long-term goals describe the destination, while short-term goals mark progress along the way.",
@@ -5621,15 +5621,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a below-knee amputation is set the goal of walking 50 metres independently by day two. The main problem is that the goal is:",
         questionAr: "مريض ببتر تحت الركبة يوضع له هدف المشي 50 متراً باستقلالية بحلول اليوم الثاني. المشكلة الأساسية أن الهدف:",
         options: [
-          "not measurable",
-          "not specific",
-          "not relevant",
+          "the distance walked cannot be objectively measured or documented",
+          "the goal lacks detail on assistive device type and level of assistance",
+          "the goal does not address the patient's priority rehabilitation needs",
           "not achievable in that time"
         ],
         optionsAr: [
-          "غير قابل للقياس",
-          "غير محدد",
-          "غير ذي صلة",
+          "لا يمكن قياس المسافة المقطوعة أو توثيقها بموضوعية",
+          "الهدف يفتقر لتفاصيل نوع الجهاز المساعد ومستوى المساعدة المطلوبة",
+          "الهدف لا يعالج احتياجات إعادة التأهيل ذات الأولوية للمريض",
           "غير قابل للتحقيق في ذلك الوقت"
         ],
         correctIndex: 3,
@@ -5642,15 +5642,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي هدف هو الأكثر مركزية على المريض؟",
         options: [
           "Patient will attend to the dressing change with the technique they chose by day two",
-          "Nurse will change the dressing twice daily",
-          "Wound will be clean",
-          "Patient will comply with instructions"
+          "Nurse will perform sterile dressing changes using aseptic technique every shift as ordered",
+          "Wound bed will appear clean with granulation tissue and no purulent drainage present",
+          "Patient will follow all wound care instructions given by the nursing staff daily"
         ],
         optionsAr: [
           "سيشارك المريض في تغيير الضماد بالطريقة التي اختارها بحلول اليوم الثاني",
-          "سيقوم الممرض بتغيير الضماد مرتين يومياً",
-          "سيكون الجرح نظيفاً",
-          "سيلتزم المريض بالتعليمات"
+          "ستقوم الممرضة بإجراء تغييرات الضمادات المعقمة باستخدام تقنية معقمة كل وردية كما هو مطلوب",
+          "سيبدو سرير الجرح نظيفا مع نسيج حبيبي وبدون إفرازات صديدية ظاهرة",
+          "سيتبع المريض جميع تعليمات العناية بالجرح المقدمة من طاقم التمريض يوميا"
         ],
         correctIndex: 0,
         explanation: "It gives the patient choice within a measurable outcome and a date.",
@@ -5661,16 +5661,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "At the stated time the patient has met part of the goal. The nurse should record it as:",
         questionAr: "في الوقت المحدد حقق المريض جزءاً من الهدف. على الممرض تسجيله على أنه:",
         options: [
-          "met",
+          "goal met completely with no further action required at this time",
           "partially met and revise the plan",
-          "unmet without comment",
-          "not applicable"
+          "goal unmet and documented without any explanatory clinical note",
+          "goal considered not applicable to the current patient care situation"
         ],
         optionsAr: [
-          "مقق",
+          "تحقق الهدف بالكامل دون الحاجة لإجراء إضافي في هذا الوقت",
           "مقق جزئياً ومراجعة الخطة",
-          "غير محقق دون تعليق",
-          "غير مطبق"
+          "لم يتحقق الهدف وتم توثيقه دون أي ملاحظة سريرية تفسيرية",
+          "يُعتبر الهدف غير قابل للتطبيق على حالة رعاية المريض الحالية"
         ],
         correctIndex: 1,
         explanation: "Partial achievement is recorded as such and prompts a revised goal or intervention.",
@@ -5681,16 +5681,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why should the patient take part in setting the goal?",
         questionAr: "لماذا يجب أن يشارك المريض في وضع الهدف؟",
         options: [
-          "It shortens the documentation",
-          "It removes the need for evaluation",
+          "It only shortens the required charting time for the assigned nurse",
+          "It removes the need for outcome evaluation by the care team",
           "A goal the patient values is more likely to be achieved",
-          "It transfers responsibility to the patient"
+          "It shifts full accountability to the patient for the care outcome"
         ],
         optionsAr: [
-          "يختصر التوثيق",
-          "يزيل الحاجة إلى التقويم",
+          "إنها تقصر فقط وقت التوثيق المطلوب للممرضة المكلفة",
+          "إنها تزيل الحاجة لتقييم النتائج من قبل فريق الرعاية",
           "الهدف الذي يثمنه المريض يُحتمل تحقيقه بشكل أكبر",
-          "ينقل المسؤولية إلى المريض"
+          "إنها تنقل المسؤولية الكاملة للمريض عن نتيجة الرعاية"
         ],
         correctIndex: 2,
         explanation: "Ownership improves engagement and makes the outcome meaningful to the person living with it.",
@@ -5701,15 +5701,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which pair correctly links diagnosis, goal and time frame?",
         questionAr: "أي زوج يربط التشخيص والهدف والإطار الزمني بشكل صحيح؟",
         options: [
-          "Acute pain: will receive analgesia",
-          "Acute pain: will be comfortable eventually",
-          "Acute pain: nurse will reassess",
+          "Acute pain: patient will receive prescribed analgesia promptly",
+          "Acute pain: patient will become comfortable eventually",
+          "Acute pain: nurse will reassess pain level regularly",
           "Acute pain: reports pain below 3 of 10 within 60 minutes of analgesia"
         ],
         optionsAr: [
-          "ألم حاد: سيتلقى مسكناً",
-          "ألم حاد: سيكون مرتاحاً في النهاية",
-          "ألم حاد: سيعيد الممرض التقييم",
+          "ألم حاد: سيتلقى المريض المسكن الموصوف فوراً",
+          "ألم حاد: سيصبح المريض مرتاحاً في النهاية",
+          "ألم حاد: ستعيد الممرضة تقييم مستوى الألم بانتظام",
           "ألم حاد: يبلغ عن ألم أقل من 3 من 10 خلال 60 دقيقة من المسكن"
         ],
         correctIndex: 3,
@@ -5722,15 +5722,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض يعيش وحده يُعطى هدف تغيير ضماد يومي بواسطة ممرض مجتمعي غير متوفر في المنطقة. الخلل أن الهدف:",
         options: [
           "assumes resources that do not exist",
-          "is not measurable",
-          "is not specific enough",
-          "lacks a time frame"
+          "The goal cannot be measured objectively",
+          "The goal lacks sufficient specificity",
+          "The goal omits a defined time frame"
         ],
         optionsAr: [
           "يفترض موارد غير موجودة",
-          "غير قابل للقياس",
-          "غير محدد بدرجة كافية",
-          "يفتقر إلى إطار زمني"
+          "لا يمكن قياس الهدف موضوعياً",
+          "الهدف يفتقر للخصوصية الكافية",
+          "الهدف يغفل إطاراً زمنياً محدداً"
         ],
         correctIndex: 0,
         explanation: "A plan must be achievable with real resources, and discharge without them sets up a preventable failure.",
@@ -5741,16 +5741,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A goal has been copied unchanged into the plan for five consecutive days. The most likely explanation is:",
         questionAr: "هدف نُقل دون تغيير إلى الخطة خمسة أيام متتالية. التفسير الأرجح هو:",
         options: [
-          "the patient is improving slowly",
+          "The patient is showing slow improvement in wound healing status",
           "nobody evaluated the outcome against the goal",
-          "the goal is long term",
-          "the interventions are independent"
+          "The goal is written as long term for the care plan period",
+          "The interventions are nurse independent and do not require evaluation"
         ],
         optionsAr: [
-          "المريض يتحسن ببطء",
+          "يظهر المريض تحسنا بطيئا في حالة التئام الجرح",
           "لم يقيم أحد النتيجة مقابل الهدف",
-          "الهدف طويل المدى",
-          "التدخلات مستقلة"
+          "الهدف مكتوب كهدف طويل الأمد لفترة خطة الرعاية",
+          "التدخلات مستقلة للممرضة ولا تتطلب تقييما"
         ],
         correctIndex: 1,
         explanation: "A goal that is never judged met, partially met or unmet shows evaluation is not happening.",
@@ -5761,16 +5761,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s goal reads \"no falls during admission\". Which revision makes it a usable goal?",
         questionAr: "هدف المريض نصه \"لا سقوط أثناء الإقامة\". أي تعديل يجعله هدفاً قابلاً للاستخدام؟",
         options: [
-          "Nurse will check the bed rails every hour",
-          "Patient will be safe at all times",
+          "Nurse will check bed rails hourly each shift",
+          "Patient will remain safe at all times",
           "Transfers from bed to chair with one assistant and no falls by day two",
-          "Patient will not fall"
+          "Patient will not experience any falls"
         ],
         optionsAr: [
-          "سيتحقق الممرض من حواجز السرير كل ساعة",
-          "سيكون المريض آمناً في جميع الأوقات",
+          "ستتفقد الممرضة قضبان السرير كل ساعة في كل وردية",
+          "سيبقى المريض آمناً في جميع الأوقات",
           "ينتقل من السرير إلى الكرسي بمساعدة شخص واحد وبدون سقوط بحلول اليوم الثاني",
-          "لن يسقط المريض"
+          "لن يتعرض المريض لأي سقوط"
         ],
         correctIndex: 2,
         explanation: "A usable goal names an observable outcome, the level of assistance and a date, so it can be evaluated and revised.",
@@ -5793,15 +5793,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يجب أن تحتوي خطة الرعاية على:",
         options: [
           "diagnoses, goals, interventions and evaluation criteria",
-          "only the medical orders",
-          "only the nursing tasks for the shift",
-          "the patient’s financial details"
+          "a list of physician orders without nursing diagnoses or goals",
+          "shift task checklist that omits outcomes and evaluation steps",
+          "the client's insurance and billing information instead of clinical data"
         ],
         optionsAr: [
           "التشخيصات، الأهداف، التدخلات، ومعايير التقويم",
-          "الأوامر الطبية فقط",
-          "مهام التمريض الخاصة بالوردية فقط",
-          "التفاصيل المالية للمريض"
+          "قائمة بالأوامر الطبية دون تشخيصات تمريضية أو أهداف",
+          "قائمة مهام المناوبة التي تغفل المخرجات وخطوات التقييم",
+          "معلومات التأمين والفوترة الخاصة بالمريض بدلاً من البيانات السريرية"
         ],
         correctIndex: 0,
         explanation: "Those four elements make the plan usable by anyone who reads it.",
@@ -5812,16 +5812,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The main purpose of a written care plan is:",
         questionAr: "الغرض الرئيسي من خطة الرعاية المكتوبة هو:",
         options: [
-          "protecting the nurse legally",
+          "serving as legal protection for the documenting nurse",
           "continuity of care between nurses and shifts",
-          "satisfying the pharmacy",
-          "recording the diagnosis for billing"
+          "meeting pharmacy department documentation requirements",
+          "recording the medical diagnosis to support reimbursement claims"
         ],
         optionsAr: [
-          "حماية الممرض قانونياً",
+          "العمل كحماية قانونية للممرضة الموثقة",
           "استمرارية الرعاية بين الممرضين والوردية",
-          "إرضاء الصيدلية",
-          "تسجيل التشخيص للفوترة"
+          "تلبية متطلبات توثيق قسم الصيدلة",
+          "تسجيل التشخيص الطبي لدعم مطالبات السداد"
         ],
         correctIndex: 1,
         explanation: "It lets the next clinician understand and continue the plan without asking the author.",
@@ -5832,16 +5832,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which item is an evaluation criterion?",
         questionAr: "أي بند هو معيار تقويم؟",
         options: [
-          "Give analgesia as prescribed",
-          "Assess pain every four hours",
+          "administer prescribed analgesic medication on schedule as ordered by provider",
+          "perform pain reassessment at four-hour intervals routinely per unit protocol",
           "Patient reports pain below 3 of 10 within one hour of analgesia",
-          "Patient has a history of back pain"
+          "document the client's chronic back pain history in the record for reference"
         ],
         optionsAr: [
-          "أعط المسكن كما هو موصوف",
-          "قيم الألم كل أربع ساعات",
+          "إعطاء دواء مسكن موصوف حسب الجدول كما أمر به مقدم الرعاية",
+          "إجراء إعادة تقييم الألم كل أربع ساعات روتينيا حسب بروتوكول الوحدة",
           "يبلغ المريض عن ألم أقل من 3 من 10 خلال ساعة من إعطاء المسكن",
-          "لدى المريض تاريخ من آلام الظهر"
+          "توثيق تاريخ آلام الظهر المزمن للعميل في السجل للرجوع إليه"
         ],
         correctIndex: 2,
         explanation: "It states the outcome and the time at which it will be judged.",
@@ -5852,15 +5852,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A standardised care plan still needs:",
         questionAr: "الخطة المعيارية تحتاج مع ذلك إلى:",
         options: [
-          "no goals",
-          "no evaluation",
-          "replacement by medical orders",
+          "omitting measurable goals from the standardised template",
+          "leaving out evaluation criteria in the preprinted plan",
+          "substituting physician orders for the nursing care plan",
           "individualisation for this patient"
         ],
         optionsAr: [
-          "بدون أهداف",
-          "بدون تقويم",
-          "الاستبدال بأوامر طبية",
+          "حذف الأهداف القابلة للقياس من النموذج المعياري",
+          "استبعاد معايير التقييم من الخطة الجاهزة للطباعة",
+          "استبدال أوامر الطبيب بخطة الرعاية التمريضية",
           "التخصيص الفردي لهذا المريض"
         ],
         correctIndex: 3,
@@ -5873,15 +5873,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي اختيار للتدخلات هو الأنسب؟",
         options: [
           "One supported by evidence, within scope, feasible and acceptable to the patient",
-          "The one that takes the least time",
-          "The one the previous patient had",
-          "The one the family requests regardless of evidence"
+          "choosing the intervention that requires the least staff time",
+          "repeating the intervention used for the previous patient",
+          "following family requests even when evidence contradicts them"
         ],
         optionsAr: [
           "تدخل مدعوم بالأدلة، ضمن نطاق الممارسة، قابل للتنفيذ ومقبول للمريض",
-          "التدخل الذي يستغرق وقتاً أقل",
-          "التدخل الذي كان للمريض السابق",
-          "التدخل الذي تطلبه العائلة بغض النظر عن الأدلة"
+          "اختيار التدخل الذي يتطلب أقل وقت من الكادر",
+          "تكرار التدخل المستخدم مع المريض السابق",
+          "اتباع طلبات العائلة حتى عندما يناقضها الدليل"
         ],
         correctIndex: 0,
         explanation: "All four conditions must hold for an intervention to be both safe and likely to be carried out.",
@@ -5892,16 +5892,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient who cannot climb stairs lives on the fourth floor without a lift. The plan should:",
         questionAr: "مريض لا يستطيع صعود السلالم يسكن في الطابق الرابع دون مصعد. على الخطة أن:",
         options: [
-          "ignore the home situation until discharge",
+          "postpone addressing the fourth-floor stair barrier until the actual discharge day arrives",
           "adapt mobilisation and discharge teaching to the real home situation",
-          "set the same goals as for other patients",
-          "record the issue for the social worker only"
+          "use the identical mobility goals applied to other patients without individual adjustment",
+          "refer the stair access problem exclusively to the social worker for resolution"
         ],
         optionsAr: [
-          "تجاهل وضع المنزل حتى الخروج",
+          "تأجيل معالجة حاجز السلالم في الطابق الرابع حتى يوم الخروج الفعلي",
           "ملاءمة الحركة وتعليم الخروج مع وضع المنزل الحقيقي",
-          "وضع نفس الأهداف المطبقة على المرضى الآخرين",
-          "تسجيل المشكلة للأخصائي الاجتماعي فقط"
+          "استخدام أهداف التنقل ذاتها المطبقة على مرضى آخرين دون تعديل فردي",
+          "إحالة مشكلة الوصول عبر السلالم حصرًا إلى الأخصائي الاجتماعي للحل"
         ],
         correctIndex: 1,
         explanation: "A plan that ignores the patient’s environment fails at the point of discharge.",
@@ -5912,16 +5912,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A teaching intervention is best documented as:",
         questionAr: "يُوثق تدخل التعليم أفضل توثيق على أنه:",
         options: [
-          "a statement that the patient was advised",
-          "the number of leaflets given",
+          "a statement noting the patient was verbally advised about the plan",
+          "the quantity of printed leaflets provided to the patient",
           "the method used and the patient’s demonstrated understanding",
-          "the time spent teaching"
+          "the total minutes spent delivering the teaching session"
         ],
         optionsAr: [
-          "بيان يفيد بأن المريض قد أُعطي نصائح",
-          "عدد النشرات المُعطاة",
+          "بيان يفيد بأن المريض أُبلغ شفهياً بالخطة",
+          "عدد المنشورات المطبوعة المقدمة للمريض",
           "الطريقة المستخدمة وفهم المريض المُثبت",
-          "الوقت المستغرق في التعليم"
+          "إجمالي الدقائق المستغرقة في جلسة التعليم"
         ],
         correctIndex: 2,
         explanation: "Understanding must be checked and recorded, or the teaching cannot be evaluated.",
@@ -5932,15 +5932,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "During handover the nurse should describe the care plan as:",
         questionAr: "أثناء التسليم يصف الممرض خطة الرعاية على أنها:",
         options: [
-          "a full reading of every line",
-          "unchanged since admission",
-          "the doctor’s plan only",
+          "reading aloud every single line of the written care plan document verbatim",
+          "stating the plan has remained unchanged since the original admission day",
+          "describing only the physician's documented medical treatment plan details",
           "its current state: what is met, what changed and what is next"
         ],
         optionsAr: [
-          "قراءة كاملة لكل سطر",
-          "بدون تغيير منذ الدخول",
-          "خطة الطبيب فقط",
+          "قراءة كل سطر من وثيقة خطة الرعاية المكتوبة حرفيًا بصوت عالٍ",
+          "القول إن الخطة ظلت دون تغيير منذ يوم القبول الأصلي",
+          "وصف خطة العلاج الطبي الموثقة من الطبيب فقط بتفاصيلها",
           "حالتها الحالية: ما تم تحقيقه، ما تغير، وما هو التالي"
         ],
         correctIndex: 3,
@@ -5953,15 +5953,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي عنصر ينقص خطة تسرد التشخيصات والتدخلات دون تواريخ؟",
         options: [
           "Evaluation criteria and review dates",
-          "Diagnoses",
-          "Interventions",
-          "Patient identifiers"
+          "the nursing diagnoses listed in the care plan document",
+          "the specific interventions planned for each diagnosis",
+          "the patient's name and medical record number on the plan"
         ],
         optionsAr: [
           "معايير التقويم وتواريخ المراجعة",
-          "التشخيصات",
-          "التدخلات",
-          "معرّفات المريض"
+          "التشخيصات التمريضية المدرجة في وثيقة الخطة",
+          "التدخلات المحددة المخططة لكل تشخيص",
+          "اسم المريض ورقم السجل الطبي في الخطة"
         ],
         correctIndex: 0,
         explanation: "Without a date the plan cannot be evaluated or shown to be current.",
@@ -5972,16 +5972,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient refuses the mobility plan and says walking hurts too much. The best response is to:",
         questionAr: "مريض يرفض خطة الحركة ويقول إن المشي مؤلم جداً. أفضل رد هو:",
         options: [
-          "continue the plan as written and record non-compliance",
+          "proceed with the original mobility plan unchanged and chart patient non-compliance",
           "treat the pain, renegotiate a smaller goal and document the agreement",
-          "remove the goal from the plan",
-          "ask the family to insist"
+          "delete the walking goal entirely from the interdisciplinary care plan document",
+          "request family members to pressure the patient into walking despite pain"
         ],
         optionsAr: [
-          "تابع الخطة كما هي مكتوبة وسجل عدم الامتثال",
+          "المضي في خطة التنقل الأصلية دون تغيير وتوثيق عدم امتثال المريض",
           "عالج الألم، أعد التفاوض على هدف أصغر، ووثق الاتفاق",
-          "أزل الهدف من الخطة",
-          "اطلب من العائلة الإصرار"
+          "حذف هدف المشي بالكامل من وثيقة خطة الرعاية متعددة التخصصات",
+          "طلب أفراد الأسرة الضغط على المريض للمشي رغم الألم"
         ],
         correctIndex: 1,
         explanation: "Unrelieved pain is the obstacle, so addressing it and agreeing a realistic goal keeps the patient engaged.",
@@ -5992,16 +5992,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two days after admission a plan still lists a resolved diagnosis of acute pain. The consequence is:",
         questionAr: "بعد يومين من الدخول ما زالت الخطة تسرد تشخيص ألم حاد محلولاً. النتيجة هي:",
         options: [
-          "the plan becomes legally invalid",
-          "the diagnosis becomes a medical diagnosis",
+          "the care plan loses its legal standing and clinical validity entirely",
+          "the resolved nursing diagnosis converts automatically to a medical one",
           "interventions continue for a problem the patient no longer has",
-          "the goals automatically update"
+          "the outcome criteria update themselves automatically without nurse input"
         ],
         optionsAr: [
-          "تصبح الخطة باطلة قانونياً",
-          "يصبح التشخيص تشخيصاً طبياً",
+          "تفقد خطة الرعاية مكانتها القانونية وصلاحيتها السريرية بالكامل",
+          "يتحول التشخيص التمريضي المحول تلقائيًا إلى تشخيص طبي",
           "تستمر التدخلات لمشكلة لم يعد يعاني منها المريض",
-          "تتحدث الأهداف تلقائياً"
+          "تحدث معايير النتائج نفسها تلقائيًا دون تدخل الممرض"
         ],
         correctIndex: 2,
         explanation: "Stale diagnoses keep unnecessary interventions alive and hide the current problem.",
@@ -6012,15 +6012,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A care plan written by the day shift conflicts with the medical plan for fluid restriction. The nurse should:",
         questionAr: "خطة رعاية كتبتها وردية النهار تتعارض مع الخطة الطبية لتقييد السوائل. على الممرض أن:",
         options: [
-          "follow the nursing plan because it is newer",
-          "follow whichever is easier for the patient",
-          "ignore both until the next review",
+          "adhere to the nursing plan since it is the most recent",
+          "choose whichever plan is simpler for the patient to follow",
+          "delay action until the scheduled interdisciplinary review",
           "clarify the discrepancy with the prescriber and update both records"
         ],
         optionsAr: [
-          "اتباع خطة التمريض لأنها أحدث",
-          "اتباع أيهما أسهل للمريض",
-          "تجاهل الاثنين حتى المراجعة التالية",
+          "الالتزام بالخطة التمريضية لأنها الأحدث",
+          "اختيار أي خطة أسهل للمريض في اتباعها",
+          "تأخير الإجراء حتى المراجعة متعددة التخصصات المجدولة",
           "توضيح التعارض مع كاتب الوصفة الطبية وتحديث كلا السجلين"
         ],
         correctIndex: 3,
@@ -6043,16 +6043,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which step comes first in the ABCDE approach?",
         questionAr: "أي خطوة تأتي أولاً في إطار ABCDE؟",
         options: [
-          "Circulation",
+          "Check circulation status",
           "Airway",
-          "Disability",
-          "Exposure"
+          "Assess disability level",
+          "Perform full exposure"
         ],
         optionsAr: [
-          "الدورة الدموية",
+          "فحص حالة الدورة الدموية",
           "المجرى الهوائي",
-          "الإعاقة",
-          "الكشف"
+          "تقييم مستوى الإعاقة العصبية",
+          "إجراء كشف كامل للجسم"
         ],
         correctIndex: 1,
         explanation: "An obstructed airway causes hypoxia and arrest fastest, so it is secured first.",
@@ -6063,16 +6063,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The D in ABCDE refers to:",
         questionAr: "يشير حرف D في ABCDE إلى:",
         options: [
-          "drainage of wounds",
-          "documentation",
+          "Inspect wound drainage characteristics and volume",
+          "Complete required nursing documentation entries",
           "disability, including consciousness and glucose",
-          "drug administration"
+          "Prepare and administer prescribed medications"
         ],
         optionsAr: [
-          "تصريف الجروح",
-          "التوثيق",
+          "فحص خصائص وحجم إفرازات الجروح",
+          "إتمام توثيق التمريض المطلوب",
           "الإعاقة، بما في ذلك الوعي والجلوكوز",
-          "إعطاء الأدوية"
+          "تحضير وإعطاء الأدوية الموصوفة"
         ],
         correctIndex: 2,
         explanation: "Disability covers neurological status, pupils and blood glucose.",
@@ -6083,15 +6083,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which patient needs airway management first?",
         questionAr: "أي مريض يحتاج تأمين المجرى الهوائي أولاً؟",
         options: [
-          "A patient with a blood pressure of 100/60",
-          "A patient with a painful ankle",
-          "A patient with mild nausea",
+          "A patient with stable blood pressure readings",
+          "A patient reporting severe ankle pain only",
+          "A patient experiencing mild nausea only",
           "A patient with stridor and drooling"
         ],
         optionsAr: [
-          "مريض ضغط دم ه 100/60",
-          "مريض مصاب بألم في الكاحل",
-          "مريض يعاني من غثيان خفيف",
+          "مريض بضغط دم مستقر",
+          "مريض يشكو ألم كاحل شديد فقط",
+          "مريض يعاني غثيان خفيف فقط",
           "مريض مصاب بالصرير وسيلان اللعاب"
         ],
         correctIndex: 3,
@@ -6104,15 +6104,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "الكشف في ABCDE يعني:",
         options: [
           "examining the whole body for hidden problems while keeping the patient warm",
-          "removing all clothing and leaving it off",
-          "exposing the patient to light for photographs",
-          "telling the patient the diagnosis"
+          "Remove all garments and leave patient uncovered",
+          "Position patient under bright lights for photos",
+          "Inform the patient of the medical diagnosis"
         ],
         optionsAr: [
           "فحص الجسم بالكامل بحثاً عن مشكلات مخفية مع إبقاء المريض دافئاً",
-          "إزالة جميع الملابس وعدم إعادتها",
-          "تعريض المريض للضوء لالتقاط صور",
-          "إخبار المريض بالتشخيص"
+          "نزع كل الملابس وترك المريض مكشوفا",
+          "وضع المريض تحت أضواء ساطعة للتصوير",
+          "إخبار المريض بالتشخيص الطبي"
         ],
         correctIndex: 0,
         explanation: "The whole body is inspected for injury, bleeding and skin problems, with dignity and warmth maintained.",
@@ -6123,16 +6123,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has a respiratory rate of 32, saturation of 89 percent on air and cannot speak a full sentence. The priority is to:",
         questionAr: "مريض معدل تنفسه 32 وتشبعه 89 بالمئة على هواء الغرفة ولا يستطيع إكمال جملة. الأولوية هي:",
         options: [
-          "take a full history first",
+          "Obtain a comprehensive history before acting",
           "sit the patient up, give oxygen to target and call for urgent help",
-          "give oral fluids",
-          "record the observations and reassess in an hour"
+          "Offer oral fluids to the breathless patient",
+          "Document findings and review in sixty minutes"
         ],
         optionsAr: [
-          "أخذ التاريخ المرضي كاملاً أولاً",
+          "الحصول على قصة مرضية شاملة قبل التدخل",
           "إجلاس المريض وإعطاء الأكسجين للوصول إلى النسبة المستهدفة وطلب المساعدة العاجلة",
-          "إعطاء سوائل عن طريق الفم",
-          "تسجيل العلامات الحيوية وإعادة التقييم خلال ساعة"
+          "تقديم سوائل فموية للمريض ضيق التنفس",
+          "توثيق النتائج وإعادة التقييم بعد ستين دقيقة"
         ],
         correctIndex: 1,
         explanation: "Severe respiratory distress outranks history taking and routine reassessment.",
@@ -6143,16 +6143,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient becomes confused after a hypoglycaemic episode. Under ABCDE this is assessed at:",
         questionAr: "يصبح المريض مشوشاً بعد نوبة نقص سكر. في إطار ABCDE يُقيَّم هذا في:",
         options: [
-          "airway",
-          "breathing",
+          "Check airway patency first",
+          "Assess breathing pattern now",
           "disability",
-          "exposure"
+          "Undress patient for exposure"
         ],
         optionsAr: [
-          "المجرى الهوائي",
-          "التنفس",
+          "فحص سلامة المجرى الهوائي",
+          "تقييم نمط التنفس الآن",
           "الإعاقة",
-          "الكشف"
+          "خلع ملابس المريض للكشف"
         ],
         correctIndex: 2,
         explanation: "Consciousness and glucose belong to disability and are checked after airway, breathing and circulation.",
@@ -6163,15 +6163,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding during circulation assessment is easiest to miss?",
         questionAr: "أي نتيجة أثناء تقييم الدورة أسهل في الإغفال؟",
         options: [
-          "A visible cut on the arm",
-          "A bruise on the shin",
-          "A bloodstained dressing",
+          "A superficial laceration on the forearm",
+          "A small contusion over the tibia",
+          "A saturated gauze pad on the wound",
           "Concealed bleeding into the abdomen"
         ],
         optionsAr: [
-          "جرح مرئي في الذراع",
-          "كدمة في عظمة الساق",
-          "ضمادة ملطخة بالدم",
+          "جروح سطحية على الساعد",
+          "كدمة صغيرة على الساق",
+          "شاش مشبع بالدم على الجرح",
           "النزيف المخفي داخل البطن"
         ],
         correctIndex: 3,
@@ -6184,15 +6184,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "بعد إعطاء 500 مل من السوائل يبقى المريض منخفض الضغط. على الممرض أن:",
         options: [
           "repeat the ABCDE assessment and escalate for senior review",
-          "wait for the next scheduled observation",
-          "assume the fluid was enough",
-          "increase oral fluids"
+          "Await the next routine vital signs round without further action",
+          "Presume the initial bolus has adequately restored perfusion",
+          "Encourage the patient to drink additional water orally"
         ],
         optionsAr: [
           "إعادة تقييم ABCDE والتصعيد لمراجعة الطبيب الأقدم",
-          "انتظار القراءة المجدولة التالية",
-          "افتراض أن السوائل كانت كافية",
-          "زيادة السوائل الفموية"
+          "انتظار الجولة الروتينية القادمة للعلامات الحيوية دون اتخاذ إجراء",
+          "افتراض أن البلعة الأولية أعادت التروية بشكل كافٍ",
+          "تشجيع المريض على شرب ماء إضافي عن طريق الفم"
         ],
         correctIndex: 0,
         explanation: "Lack of response means the cause is not simple hypovolaemia or the treatment is inadequate, and both need senior input.",
@@ -6203,16 +6203,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why is the ABCDE sequence repeated after each intervention?",
         questionAr: "لماذا يُعاد تسلسل ABCDE بعد كل تدخل؟",
         options: [
-          "Because the record requires repetition",
+          "Because documentation standards mandate repeating the full sequence",
           "Because treatment changes the findings and may reveal the next problem",
-          "Because each step takes equal time",
-          "Because the patient expects it"
+          "Because every step in the algorithm demands identical time allocation",
+          "Because the patient anticipates the systematic reassessment process"
         ],
         optionsAr: [
-          "لان السجل يتطلب التكرار",
+          "لأن معايير التوثيق تفرض تكرار التسلسل الكامل",
           "لان العلاج يغير النتائج وقد يكشف المشكلة التالية",
-          "لان كل خطوة تستغرق وقتاً متساوياً",
-          "لان المريض يتوقع ذلك"
+          "لأن كل خطوة في الخوارزمية تتطلب تخصيص وقت متطابق",
+          "لأن المريض يتوقع عملية إعادة التقييم المنهجية"
         ],
         correctIndex: 1,
         explanation: "Fixing breathing can unmask circulation problems, so the sequence restarts to catch them.",
@@ -6223,16 +6223,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a new tracheostomy has noisy breathing and decreasing saturation. Which action is correct?",
         questionAr: "مريض بفغر رغامي جديد لديه تنفس صاخب وتشبع منخفض. أي إجراء صحيح؟",
         options: [
-          "Increase oxygen through the face mask only",
-          "Document the noise and reassess in thirty minutes",
+          "Raise the inspired oxygen concentration via the face mask alone",
+          "Chart the abnormal breath sounds and plan review in half an hour",
           "Assess and clear the airway, suction if needed, and call for urgent help",
-          "Give a nebuliser and wait"
+          "Administer a bronchodilator nebuliser and observe the response"
         ],
         optionsAr: [
-          "زيادة الأكسجين عبر قناع الوجه فقط",
-          "توثيق الضوضاء وإعادة التقييم خلال ثلاثين دقيقة",
+          "رفع تركيز الأكسجين المستنشق عبر قناع الوجه فقط",
+          "توثيق أصوات التنفس غير الطبيعية وتخطيط المراجعة خلال نصف ساعة",
           "تقييم وتنظيف المجرى الهوائي، الشفط إذا لزم الأمر، وطلب المساعدة العاجلة",
-          "إعطاء جلسة استنشاق والانظار"
+          "إعطاء نيبولايزر موسع للشعب ومراقبة الاستجابة"
         ],
         correctIndex: 2,
         explanation: "A tracheostomy can obstruct with secretions or a displaced tube, and the airway must be assessed and cleared first.",
@@ -6243,15 +6243,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has a blood pressure of 84/50, a pulse of 128 and a rigid abdomen after a fall. Under ABCDE the priority is:",
         questionAr: "مريض ضغطه 84/50 ونبضه 128 وبطنه متصلب بعد سقوط. في إطار ABCDE الأولوية هي:",
         options: [
-          "exposure to find bruises",
-          "a full history of the fall",
-          "pain relief before assessment",
+          "Perform full exposure to identify any external bruising patterns on the abdomen",
+          "Obtain a detailed narrative of the fall mechanism and circumstances from witnesses",
+          "Provide analgesic medication prior to completing the primary survey assessment",
           "circulation, with urgent escalation for suspected internal bleeding"
         ],
         optionsAr: [
-          "الكشف للبحث عن كدمات",
-          "أخذ تاريخ مرضى كامل للسقوط",
-          "تسكين الألم قبل التقييم",
+          "أجرِ كشفاً كاملاً لتحديد أي أنماط كدمات خارجية على البطن",
+          "احصل على سرد تفصيلي لآلية السقوط والظروف من الشهود",
+          "قدم دواء مسكناً قبل إكمال تقييم المسح الأولي",
           "الدورة الدموية، مع التصعيد العاجل للاشتباه بنزيف داخلي"
         ],
         correctIndex: 3,
@@ -6264,15 +6264,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض لديه صرير بعد إصابة رقبة وتشبع الأكسجين 94 بالمئة. أي إجراء صحيح؟",
         options: [
           "Treat the airway as the emergency and get urgent help for definitive airway management",
-          "Give oxygen by mask and wait for the saturation to fall",
-          "Position the neck in full flexion to open the airway",
-          "Record the stridor and reassess in fifteen minutes"
+          "Apply high-flow oxygen via non-rebreather mask and monitor for deterioration",
+          "Flex the cervical spine fully forward in an attempt to relieve obstruction",
+          "Note the stridor in the chart and schedule a repeat assessment shortly"
         ],
         optionsAr: [
           "معالجة المجرى الهوائي كحالة طارئة وطلب مساعدة عاجلة لإدارة المجرى الهوائي المتقدمة",
-          "إعطاء الأكسجين بالقناع وانتظار انخفاض التشبع",
-          "وضع الرقبة في وضعية الانثناء التام لفتح المجرى الهوائي",
-          "تسجيل الصرير وإعادة التقييم خلال خمس عشرة دقيقة"
+          "تطبيق أكسجين عالي التدفق عبر قناع عدم إعادة التنفس والمراقبة للتدهور",
+          "ثني العمود الفقري العنقي بالكامل للأمام في محاولة لتخفيف الانسداد",
+          "تدوين الصفير في المخطط وجدولة إعادة تقييم بعد فترة وجيزة"
         ],
         correctIndex: 0,
         explanation: "Stridor after neck trauma signals airway compromise, and a saturation of 94 percent does not make it safe to wait.",
@@ -6294,16 +6294,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which need sits at the base of the hierarchy?",
         questionAr: "أي احتياج في قاعدة الهرم؟",
         options: [
-          "Self-esteem",
-          "Belonging",
+          "Recognition and self-worth concerns",
+          "Social connection and acceptance",
           "Oxygen and fluid balance",
-          "Self-actualisation"
+          "Reaching full personal potential"
         ],
         optionsAr: [
-          "تقدير الذات",
-          "الانتماء",
+          "مخاوف التقدير الذاتي والاعتراف",
+          "التواصل الاجتماعي والقبول",
           "الأكسجين وتوازن السوائل",
-          "تحقيق الذات"
+          "تحقيق الإمكانات الشخصية الكاملة"
         ],
         correctIndex: 2,
         explanation: "Physiological needs come first because survival depends on them.",
@@ -6314,15 +6314,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Safety needs include:",
         questionAr: "تشمل احتياجات السلامة:",
         options: [
-          "achieving personal potential",
-          "feeling respected by peers",
-          "belonging to a group",
+          "Striving toward full personal potential",
+          "Gaining respect and value from peers",
+          "Feeling part of a social group",
           "prevention of falls and infection"
         ],
         optionsAr: [
-          "تحقيق الإمكانات الشخصية",
-          "الشعور بالاحترام من الأقران",
-          "الانتماء إلى مجموعة",
+          "السعي نحو تحقيق الإمكانات الشخصية الكاملة",
+          "اكتساب الاحترام والتقدير من الزملاء",
+          "الشعور بالانتماء إلى مجموعة اجتماعية",
           "الوقاية من السقوط والعدوى"
         ],
         correctIndex: 3,
@@ -6335,15 +6335,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي تشخيص في أعلى مستوى في الهرم؟",
         options: [
           "Readiness for enhanced spiritual wellbeing",
-          "Acute pain",
-          "Impaired gas exchange",
-          "Risk for falls"
+          "Severe acute pain limiting activity",
+          "Inadequate oxygenation of tissues",
+          "Potential for injury from falling"
         ],
         optionsAr: [
           "الاستعداد لتحسين الرفاهية الروحية",
-          "الألم الحاد",
-          "ضعف تبادل الغازات",
-          "خطر السقوط"
+          "ألم حاد شديد يحد من النشاط",
+          "أكسجة غير كافية لأنسجة الجسم",
+          "احتمالية الإصابة نتيجة السقوط"
         ],
         correctIndex: 0,
         explanation: "Growth-oriented and spiritual diagnoses sit above physiological and safety needs.",
@@ -6354,16 +6354,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient struggling to breathe is asked to watch a discharge video. The best explanation for their poor attention is that:",
         questionAr: "يُطلب من مريض يعاني صعوبة التنفس مشاهدة فيديو تعليمي للخروج. أفضل تفسير لضعف انتباهه أن:",
         options: [
-          "the patient is unmotivated",
+          "Acute dyspnea and hypoxia override cognitive processing capacity completely",
           "unmet physiological needs dominate attention",
-          "the video is too long",
-          "discharge teaching is unnecessary"
+          "Respiratory distress creates physiological urgency that supersedes learning ability",
+          "Unmet oxygenation needs consume mental focus required for video comprehension"
         ],
         optionsAr: [
-          "المريض غير متحمس",
+          "يؤدي ضيق التنفس الحاد ونقص الأكسجة إلى تجاوز القدرة المعرفية للمعالجة تماماً",
           "الاحتياجات الفسيولوجية غير الملباة تسيطر على الانتباه",
-          "الفيديو طويل جداً",
-          "تعليم الخروج غير ضروري"
+          "يخلق ضيق التنفس إلحاحاً فسيولوجياً يتجاوز القدرة على التعلم",
+          "تستهلك احتياجات الأكسجة غير الملباة التركيز العقلي اللازم لفهم الفيديو"
         ],
         correctIndex: 1,
         explanation: "Physiological distress occupies attention, so teaching waits until breathing is comfortable.",
@@ -6374,16 +6374,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which ranking follows the hierarchy correctly?",
         questionAr: "أي ترتيب يتبع الهرم بشكل صحيح؟",
         options: [
-          "Anxiety, then impaired gas exchange, then risk for falls",
-          "Risk for falls, then anxiety, then impaired gas exchange",
+          "Anxiety about body image prioritized before impaired gas exchange and fall risk",
+          "Fall risk prevention ranked first ahead of anxiety and impaired gas exchange issues",
           "Impaired gas exchange, then risk for falls, then anxiety about body image",
-          "Anxiety about body image, then impaired gas exchange, then risk for falls"
+          "Body image anxiety placed first before impaired gas exchange then falls risk priority"
         ],
         optionsAr: [
-          "القلق، ثم ضعف تبادل الغازات، ثم خطر السقوط",
-          "خطر السقوط، ثم القلق، ثم ضعف تبادل الغازات",
+          "يتم ترتيب القلق بشأن صورة الجسم قبل ضعف تبادل الغازات وخطر السقوط",
+          "يتم ترتيب منع خطر السقوط أولاً قبل القلق ومشكلات ضعف تبادل الغازات",
           "ضعف تبادل الغازات، ثم خطر السقوط، ثم القلق بشأن صورة الجسم",
-          "القلق بشأن صورة الجسم، ثم ضعف تبادل الغازات، ثم خطر السقوط"
+          "يتم وضع قلق صورة الجسم أولاً قبل ضعف تبادل الغازات ثم أولوية خطر السقوط"
         ],
         correctIndex: 2,
         explanation: "Physiological needs precede safety, which precedes psychosocial needs.",
@@ -6394,15 +6394,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with severe pain refuses to walk after surgery. Pain should be ranked high because:",
         questionAr: "مريض بألم شديد يرفض المشي بعد الجراحة. يجب ترتيب الألم عالياً لأن:",
         options: [
-          "pain is a psychological need",
-          "pain only matters at discharge",
-          "pain relief is a comfort measure of low priority",
+          "Pain categorized incorrectly as psychological need rather than physiological priority",
+          "Pain management deferred incorrectly until discharge planning phase begins",
+          "Pain relief dismissed as low priority comfort measure instead of physiological need",
           "pain is physiological and blocks movement, sleep and breathing"
         ],
         optionsAr: [
-          "الألم احتياج نفسي",
-          "الألم مهم فقط عند الخروج",
-          "تسكين الألم إجراء راحة منخفض الأولوية",
+          "يتم تصنيف الألم بشكل خاطئ كاحتياج نفسي بدلاً من أولوية فسيولوجية",
+          "يتم تأجيل إدارة الألم بشكل خاطئ حتى تبدأ مرحلة تخطيط الخروج",
+          "يتم تجاهل تخفيف الألم كإجراء راحة منخفض الأولوية بدلاً من حاجة فسيولوجية",
           "الألم فسيولوجي ويعيق الحركة والنوم والتنفس"
         ],
         correctIndex: 3,
@@ -6415,15 +6415,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض يرفض التسكين ليبقى متنبهاً لزيارة عائلية. على الممرض أن:",
         options: [
           "explain the risks, explore alternatives and respect the informed choice",
-          "give the analgesia anyway",
-          "record non-compliance and leave",
-          "cancel the family visit"
+          "administer the analgesic despite the patient's clear refusal",
+          "document the refusal as non-adherence and discontinue the intervention",
+          "prohibit the scheduled family visit to ensure medication compliance"
         ],
         optionsAr: [
           "يشرح المخاطر ويستكشف البدائل ويحترم الخيار المستنير",
-          "يعطي المسكن على أي حال",
-          "يسجل عدم الامتثال ويغادر",
-          "يلغي زيارة العائلة"
+          "إعطاء المسكن رغم رفض المريض الواضح",
+          "توثيق الرفض كعدم التزام وإيقاف التدخل",
+          "منع الزيارة العائلية المجدولة لضمان الالتزام بالدواء"
         ],
         correctIndex: 0,
         explanation: "An informed patient may choose differently from the clinical ranking, and the conversation is the nursing action.",
@@ -6434,16 +6434,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which need is often overlooked because it sits high in the hierarchy?",
         questionAr: "أي احتياج يُغفل كثيراً لأنه عالٍ في الهرم؟",
         options: [
-          "Airway patency",
+          "maintaining a patent airway for adequate oxygenation",
           "Fear and anxiety about the diagnosis",
-          "Fluid balance",
-          "Pain control"
+          "monitoring fluid balance to prevent dehydration risks",
+          "providing effective pain control for patient comfort"
         ],
         optionsAr: [
-          "سالكية المجرى الهوائي",
+          "الحفاظ على مجرى هواء سالك للأكسجة الكافية",
           "الخوف والقلق بشأن التشخيص",
-          "توازن السوائل",
-          "التحكم في الألم"
+          "مراقبة توازن السوائل لمنع مخاطر الجفاف",
+          "توفير التحكم الفعال في الألم لراحة المريض"
         ],
         correctIndex: 1,
         explanation: "Psychosocial needs are ranked lower but must be assessed and planned, not dropped.",
@@ -6454,16 +6454,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "How does ABCDE relate to the hierarchy?",
         questionAr: "كيف يرتبط ABCDE بالهرم؟",
         options: [
-          "The hierarchy always overrides ABCDE",
-          "They are identical",
+          "the needs hierarchy always takes precedence over ABCDE assessment",
+          "ABCDE and the hierarchy are identical in clinical priority",
           "ABCDE takes precedence in an emergency regardless of the hierarchy",
-          "ABCDE applies only to children"
+          "ABCDE assessment applies only to paediatric patients"
         ],
         optionsAr: [
-          "الهرم يتجاوز دائماً ABCDE",
-          "هما متطابقان",
+          "هرم الاحتياجات يسبق دائماً تقييم ABCDE",
+          "ABCDE والهرم متطابقان في الأولوية السريرية",
           "ABCDE له الأسبقية في حالات الطوارئ بغض النظر عن الهرم",
-          "ABCDE ينطبق على الأطفال فقط"
+          "تقييم ABCDE ينطبق فقط على مرضى الأطفال"
         ],
         correctIndex: 2,
         explanation: "Immediate life threats are treated first, and the hierarchy guides the rest of the plan.",
@@ -6474,15 +6474,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a new stoma says they cannot face learning about it yet. Which plan best respects both the hierarchy and the patient?",
         questionAr: "مريض بفغر جديد يقول إنه لا يستطيع مواجهة التعلم عنه بعد. أي خطة تحترم الهرم والمريض معاً؟",
         options: [
-          "Insist on teaching today because discharge is soon",
-          "Postpone all stoma care indefinitely",
-          "Ask the family to take over all care",
+          "insist on completing stoma education today because discharge is scheduled soon",
+          "delay all stoma care education indefinitely until the patient initiates it",
+          "transfer full stoma care responsibility to family members immediately",
           "Meet physiological and safety needs now and agree a time to start teaching when the patient is ready"
         ],
         optionsAr: [
-          "يصر على التدريس اليوم لأن الخروج قريب",
-          "يؤجل جميع رعاية الفغر إلى أجل غير مسمى",
-          "يطلب من العائلة تولي كل الرعاية",
+          "الإصرار على إكمال تعليم الفغرة اليوم لأن الخروج مقرر قريباً",
+          "تأجيل كل تعليمات رعاية الفغرة لأجل غير مسمى حتى يطلب المريض",
+          "نقل مسؤولية رعاية الفغرة الكاملة لأفراد العائلة فوراً",
           "يُلبي الاحتياجات الفسيولوجية والسلامة الآن ويتفق على وقت لبدء التدريس عندما يكون المريض مستعداً"
         ],
         correctIndex: 3,
@@ -6495,15 +6495,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض في ضائقة تنفسية يسأل عن نتائج فحوصه. أفضل رد هو:",
         options: [
           "stabilise breathing first and promise to discuss results as soon as they are comfortable",
-          "give a detailed explanation immediately",
-          "say the results are not available",
-          "defer all questions to the doctor without explanation"
+          "provide a detailed explanation of the test results immediately",
+          "inform the patient that the test results are not yet available",
+          "refer all questions to the physician without offering any explanation"
         ],
         optionsAr: [
           "يُثبت التنفس أولاً ويعد بمناقشة النتائج بمجرد أن يكون المريض مرتاحاً",
-          "يقدم شرحاً مفصلاً على الفور",
-          "يقول إن النتائج غير متوفرة",
-          "يؤجل كل الأسئلة للطبيب دون توضيح"
+          "تقديم شرح مفصل لنتائج الفحوصات فوراً",
+          "إبلاغ المريض أن نتائج الفحوصات غير متاحة بعد",
+          "إحالة كل الأسئلة للطبيب دون تقديم أي توضيح"
         ],
         correctIndex: 0,
         explanation: "Addressing the physiological crisis first and naming when the conversation will happen respects both safety and the patient’s need to know.",
@@ -6514,16 +6514,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A dying patient asks whether they can go home. Their breathing is stable but they have no carer at home. Which priority order fits both the hierarchy and safe care?",
         questionAr: "مريض يحتضر يسأل هل يمكنه العودة إلى المنزل. تنفسه مستقر لكن لا يوجد من يرعاه في المنزل. أي ترتيب أولويات يناسب الهرم والرعاية الآمنة معاً؟",
         options: [
-          "Arrange discharge immediately because it is the patient’s wish",
+          "arrange immediate discharge home because it is the patient's expressed wish",
           "Secure physical comfort and safety first, then plan the discharge with the support that makes it safe",
-          "Refuse the request without discussion",
-          "Focus only on medical treatment and ignore the request"
+          "refuse the discharge request without any discussion or alternatives",
+          "focus solely on medical treatment and disregard the discharge request"
         ],
         optionsAr: [
-          "يرتب الخروج فوراً لأنه رغبة المريض",
+          "ترتيب الخروج الفوري للمنزل لأنه رغبة المريض المعلنة",
           "يؤمن الراحة الجسدية والسلامة أولاً، ثم يخطط للخروج مع الدعم الذي يجعله آمناً",
-          "يرفض الطلب دون نقاش",
-          "يركز فقط على العلاج الطبي ويتجاهل الطلب"
+          "رفض طلب الخروج دون أي نقاش أو بدائل",
+          "التركيز فقط على العلاج الطبي وتجاهل طلب الخروج"
         ],
         correctIndex: 1,
         explanation: "Comfort and safety remain the base of the plan, and the wish is met by arranging the support that makes it achievable.",
@@ -6566,15 +6566,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "التأمل بعد الفعل يعني:",
         options: [
           "reviewing afterwards what worked and what to change",
-          "adjusting the action while it is happening",
-          "recording the intervention in the notes",
-          "asking the doctor for an order"
+          "reviewing the action after it is finished to see what worked",
+          "documenting the nursing intervention in the patient record",
+          "requesting a new physician order for the patient"
         ],
         optionsAr: [
           "مراجعة ما نجح وما يجب تغييره بعد الفعل",
-          "ضبط الفعل أثناء حدوثه",
-          "تسجيل التداخل في الملاحظات",
-          "طلب أمر من الطبيب"
+          "مراجعة الإجراء بعد انتهائه لمعرفة ما نجح",
+          "توثيق تدخل التمريض في سجل المريض",
+          "طلب أمر طبي جديد للمريض"
         ],
         correctIndex: 0,
         explanation: "Reflection on action happens after the event; reflection in action happens during it.",
@@ -6585,16 +6585,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Narrative reasoning is best described as:",
         questionAr: "أفضل وصف للاستدلال السردي هو:",
         options: [
-          "applying a rule to a laboratory value",
+          "applying a rule to a single laboratory value",
           "making sense of the patient’s story as a whole",
-          "relying on intuition alone",
-          "following a protocol without question"
+          "relying solely on clinical intuition",
+          "following a protocol without critical thought"
         ],
         optionsAr: [
           "تطبيق قاعدة على قيمة مخبرية",
           "فهم قصة المريض ككل",
-          "الاعتماد على الحدس وحده",
-          "اتباع بروتوكول دون سؤال"
+          "الاعتماد فقط على الحدس السريري",
+          "اتباع بروتوكول دون تفكير نقدي"
         ],
         correctIndex: 1,
         explanation: "It connects the details into the patient’s own account and context. It asks what the illness means in the life of this person, not only which rule the numbers trigger.",
@@ -6605,16 +6605,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A documented baseline helps mainly with:",
         questionAr: "خط الأساس الموثق يساعد أساساً في:",
         options: [
-          "shortening the documentation",
-          "avoiding the need for reassessment",
+          "reducing the amount of documentation required",
+          "eliminating the need for ongoing reassessment",
           "noticing a change from the usual state",
-          "choosing the medicine dose"
+          "selecting the correct medication dosage"
         ],
         optionsAr: [
-          "تقصير التوثيق",
-          "تجنب الحاجة لإعادة التقييم",
+          "تقليل كمية التوثيق المطلوبة",
+          "إلغاء الحاجة لإعادة التقييم المستمر",
           "ملاحظة التغير عن الحالة المعتادة",
-          "اختيار جرعة الدواء"
+          "اختيار جرعة الدواء الصحيحة"
         ],
         correctIndex: 2,
         explanation: "Change is only visible against a known starting point. A small drift in pulse, appetite or alertness is only recognisable when the usual values were recorded first.",
@@ -6625,15 +6625,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nurse notices a respiratory rate of 24 but says nothing because the saturation is normal. The weak phase is:",
         questionAr: "يلاحظ الممرض معدل تنفس 24 لكنه لا يقول شيئاً لأن التشبع طبيعي. المرحلة الضعيفة هي:",
         options: [
-          "noticing",
-          "responding",
-          "reflecting",
+          "noticing the abnormal respiratory rate",
+          "responding to the clinical finding",
+          "reflecting on the clinical situation",
           "interpreting"
         ],
         optionsAr: [
-          "الملاحظة",
-          "الاستجابة",
-          "التأمل",
+          "ملاحظة معدل التنفس غير الطبيعي",
+          "الاستجابة للاكتشاف السريري",
+          "التأمل في الوضع السريري",
           "التفسير"
         ],
         correctIndex: 3,
@@ -6646,15 +6646,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي سلوك يعزز الملاحظة في وردية مزدحمة؟",
         options: [
           "A deliberate structured round at set intervals",
-          "Completing tasks in the order they arrive",
-          "Relying on the monitor alarm only",
-          "Reading the notes once at handover"
+          "completing tasks strictly in the order they arrive",
+          "relying only on the monitor alarm system",
+          "reading the patient notes once at handover"
         ],
         optionsAr: [
           "جولة منظمة متعمدة في فترات زمنية محددة",
-          "إكمال المهام بالترتيب الذي تصل به",
-          "الاعتماد على إنذار الجهاز فقط",
-          "قراءة الملاحظات مرة واحدة عند التسليم والاستلام"
+          "إتمام المهام بترتيب وصولها فقط",
+          "الاعتماد فقط على نظام إنذار المراقب",
+          "قراءة ملاحظات المريض مرة واحدة عند التسليم"
         ],
         correctIndex: 0,
         explanation: "A fixed, deliberate round makes observation intentional rather than incidental.",
@@ -6665,16 +6665,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with an unusual presentation is labelled with the most familiar diagnosis. The reasoning error is:",
         questionAr: "مريض بعرض غير معتاد يُصنف بالتشخيص الأكثر شيوعاً. خطأ الاستدلال هو:",
         options: [
-          "using too many hypotheses",
+          "using too many hypotheses at the same time",
           "forcing the data into a familiar pattern",
-          "reflecting too much",
-          "noticing too early"
+          "reflecting excessively on the clinical data",
+          "noticing the presentation too early"
         ],
         optionsAr: [
-          "استخدام فرضيات أكثر من اللازم",
+          "استخدام فرضيات كثيرة في وقت واحد",
           "فرض البيانات في نمط مألوف",
-          "التأمل أكثر من اللازم",
-          "الملاحظة مبكراً جداً"
+          "التأمل المفرط في البيانات السريرية",
+          "ملاحظة العرض مبكرًا جدًا"
         ],
         correctIndex: 1,
         explanation: "Premature closure on a familiar explanation discards the cues that do not fit.",
@@ -6685,16 +6685,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which question best prompts reflection on action?",
         questionAr: "أي سؤال يحفز أفضل تأمل بعد الفعل؟",
         options: [
-          "Whose fault was the delay?",
-          "Did I finish the checklist?",
+          "Who was responsible for the delay in care delivery?",
+          "Did I complete every item on the safety checklist?",
           "What would I do differently next time and why?",
-          "Should the plan be deleted?"
+          "Should the current care plan be discontinued entirely?"
         ],
         optionsAr: [
-          "من المسؤول عن التأخير؟",
-          "هل أنهيت قائمة التحقق؟",
+          "من كان مسؤولاً عن التأخير في تقديم الرعاية؟",
+          "هل أكملت كل بند في قائمة التحقق من السلامة؟",
           "ما الذي كنت سأفعله بشكل مختلف في المرة القادمة ولماذا؟",
-          "هل يجب حذف الخطة؟"
+          "هل ينبغي إيقاف خطة الرعاية الحالية بالكامل؟"
         ],
         correctIndex: 2,
         explanation: "It focuses on learning from a specific decision rather than assigning blame.",
@@ -6705,15 +6705,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An experienced nurse senses a patient is deteriorating before the observations change. This is best explained by:",
         questionAr: "يشعر ممرض خبير بتدهور المريض قبل تغير الملاحظات. أفضل تفسير لذلك هو:",
         options: [
-          "guessing without evidence",
-          "ignoring the data",
-          "following the protocol",
+          "Making an assumption without supporting clinical evidence",
+          "Disregarding the objective assessment findings entirely",
+          "Adhering strictly to the standard protocol steps",
           "intuitive reasoning built from similar patients"
         ],
         optionsAr: [
-          "التخمين بدون دليل",
-          "تجاهل البيانات",
-          "اتباع البروتوكول",
+          "الافتراض دون دليل سريري يدعمه",
+          "تجاهل نتائج التقييم الموضوعي بالكامل",
+          "الالتزام الصارم بخطوات البروتوكول القياسي",
           "الاستدلال الحدسي المبني من مرضى مشابهين"
         ],
         correctIndex: 3,
@@ -6726,15 +6726,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "كان تفسير الممرض صحيحاً لكن الاستجابة تأخرت بسبب كثرة المهام. أي مرحلة تحتاج اهتماماً أكبر؟",
         options: [
           "Responding, including escalation and workload management",
-          "Noticing",
-          "Interpreting",
-          "Reflecting only"
+          "Failing to detect the subtle change in patient condition during assessment",
+          "Misunderstanding the clinical significance of the data collected",
+          "Reviewing the situation only after the shift ends without action"
         ],
         optionsAr: [
           "الاستجابة، وتشمل التصعيد وإدارة عبء العمل",
-          "الملاحظة",
-          "التفسير",
-          "التأمل فقط"
+          "فشل اكتشاف التغير الدقيق في حالة المريض أثناء التقييم",
+          "سوء فهم الأهمية السريرية للبيانات المجمعة",
+          "مراجعة الموقف فقط بعد انتهاء المناوبة دون اتخاذ إجراء"
         ],
         correctIndex: 0,
         explanation: "The judgment was sound, but the action and the system around it failed, which is where improvement is needed.",
@@ -6745,16 +6745,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A student says \"I would have noticed if I had known that was abnormal\". This illustrates that:",
         questionAr: "يقول طالب \"كنت سألاحظ لو علمت أن ذلك غير طبيعي\". هذا يوضح أن:",
         options: [
-          "noticing is purely visual",
+          "Noticing relies solely on what is visually apparent",
           "noticing depends on prior knowledge and expectations",
-          "reflection is unnecessary",
-          "interpretation always precedes noticing"
+          "Reflecting on the event is not required for learning",
+          "Interpreting data must occur before noticing cues"
         ],
         optionsAr: [
-          "الملاحظة بصرية بحتة",
+          "الملاحظة تعتمد فقط على ما هو ظاهر بصرياً",
           "الملاحظة تعتمد على المعرفة المسبقة والتوقعات",
-          "التأمل غير ضروري",
-          "التفسير يسبق الملاحظة دائماً"
+          "التأمل في الحدث ليس مطلوباً للتعلم",
+          "تفسير البيانات يجب أن يحدث قبل ملاحظة الإشارات"
         ],
         correctIndex: 1,
         explanation: "What is noticed is shaped by what the nurse is prepared to recognise, which is why structured teaching matters.",
@@ -6765,16 +6765,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two nurses disagree about a patient’s change. The most useful action is to:",
         questionAr: "يختلف ممرضان حول تغير حالة المريض. أنفع إجراء هو:",
         options: [
-          "defer to the more senior nurse without assessment",
-          "wait for the next shift to decide",
+          "Accepting the senior nurse opinion without joint assessment",
+          "Delaying the decision until the oncoming shift arrives",
           "return to the patient together, gather data and reflect on both interpretations",
-          "record both opinions without acting"
+          "Documenting both viewpoints without immediate intervention"
         ],
         optionsAr: [
-          "الإذعان للممرض الأقدم دون تقييم",
-          "الانتظار حتى الوردية القادمة للقرر",
+          "قبول رأي الممرضة الأقدم دون تقييم مشترك",
+          "تأجيل القرار حتى وصول المناوبة القادمة",
           "العودة إلى المريض معاً، جمع البيانات والتأمل في كلا التفسيرين",
-          "تسجيل كلا الرأيين دون تصرف"
+          "توثيق وجهتي النظر دون تدخل فوري"
         ],
         correctIndex: 2,
         explanation: "Shared reassessment and explicit reasoning resolve disagreements with evidence rather than hierarchy.",
@@ -6816,16 +6816,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which skill separates a rising respiratory rate from a dry mouth?",
         questionAr: "أي مهارة تفصل ارتفاع معدل التنفس عن جفاف الفم؟",
         options: [
-          "Taking action",
+          "Performing interventions",
           "Recognising cues",
-          "Evaluating outcomes",
-          "Generating solutions"
+          "Assessing patient responses",
+          "Developing care alternatives"
         ],
         optionsAr: [
-          "اتخاذ الإجراء",
+          "تنفيذ التدخلات التمريضية",
           "تمييز القرائن",
-          "تقويم النتائج",
-          "توليد الحلول"
+          "تقييم استجابات المريض",
+          "تطوير بدائل الرعاية"
         ],
         correctIndex: 1,
         explanation: "Recognising cues means judging which findings are relevant to the problem.",
@@ -6836,16 +6836,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Prioritising hypotheses means:",
         questionAr: "ترتيب الفرضيات يعني:",
         options: [
-          "listing every possible diagnosis equally",
-          "choosing the most familiar diagnosis",
+          "listing all possible diagnoses with equal weight",
+          "selecting the diagnosis most familiar to the nurse",
           "ranking possible causes by urgency and likelihood",
-          "waiting for the doctor to decide"
+          "deferring the decision until the physician orders"
         ],
         optionsAr: [
-          "قائمة بكل تشخيص محتمل بالتساوي",
-          "اختيار التشخيص الأكثر ملوفة",
+          "إدراج كل التشخيصات المحتملة بأوزان متساوية",
+          "اختيار التشخيص الأكثر ألفة للممرض",
           "ترتيب الأسباب المحتملة حسب الإلحاح والترجيح",
-          "انتظار الطبيب ليقرر"
+          "تأجيل القرار حتى يصدر الطبيب الأوامر"
         ],
         correctIndex: 2,
         explanation: "The most dangerous treatable cause is addressed first, not the most familiar one.",
@@ -6877,15 +6877,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يتصرف ممرض فوراً على أول فكرة دون النظر في بدائل. أي مهارة أُغفلت؟",
         options: [
           "Generating solutions",
-          "Recognising cues",
-          "Analysing cues",
-          "Evaluating outcomes"
+          "Identifying patient cues",
+          "Interpreting clinical cues",
+          "Judging care results later"
         ],
         optionsAr: [
           "توليد الحلول",
-          "تمييز القرائن",
-          "تحليل القرائن",
-          "تقويم النتائج"
+          "تحديد مؤشرات المريض",
+          "تفسير المؤشرات السريرية",
+          "الحكم على نتائج الرعاية لاحقاً"
         ],
         correctIndex: 0,
         explanation: "Generating solutions requires producing several plausible options before choosing.",
@@ -6916,16 +6916,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with fever and tachycardia also has a wound dressing due. The priority is to:",
         questionAr: "مريض بحمى وتسرع قلب ويحين موعد تضميد الجرح. الأولوية هي:",
         options: [
-          "change the dressing first because it is scheduled",
-          "document the observations and continue",
+          "change the scheduled dressing before assessing infection signs",
+          "document vital signs and continue routine care activities",
           "assess and escalate the possible infection first",
-          "wait for the next round"
+          "delay intervention until the next scheduled nursing round"
         ],
         optionsAr: [
-          "غيير تضميد الجرح أولاً لأنه مجدول",
-          "توثيق الملاحظات والمتابعة",
+          "تغيير الضماد المجدول قبل تقييم علامات العدوى",
+          "توثيق العلامات الحيوية ومتابعة أنشطة الرعاية الروتينية",
           "تقييم وتصعيد العدوى المحتملة أولاً",
-          "انتظار الجولة القادمة"
+          "تأخير التدخل حتى الجولة التمريضية المجدولة التالية"
         ],
         correctIndex: 2,
         explanation: "A possible systemic infection outranks a routine task, and delay worsens outcome.",
@@ -6936,15 +6936,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which action best demonstrates taking action in the right order?",
         questionAr: "أي إجراء يظهر أفضل إظهار التنفيذ بالترتيب الصحيح؟",
         options: [
-          "Start antibiotics before any assessment",
-          "Delegate the assessment to an assistant",
-          "Document the plan before acting",
+          "Initiate antibiotic therapy before completing any patient assessment",
+          "Assign the initial clinical assessment to an unlicensed assistant",
+          "Record the intended care plan in the chart before implementing it",
           "Give oxygen, obtain cultures then start antibiotics as prescribed"
         ],
         optionsAr: [
-          "بدء المضادات الحيوية قبل أي تقييم",
-          "تفويض التقييم إلى مساعد",
-          "توثيق الخطة قبل التصرف",
+          "بدء العلاج بالمضادات الحيوية قبل إكمال أي تقييم للمريض",
+          "إسناد التقييم السريري الأولي لمساعد غير مرخص",
+          "تدوين خطة الرعاية المقصودة في السجل قبل تنفيذها",
           "إعطاء الأكسجين، الحصول على مزرعة ثم بدء المضادات الحيوية كما وصف"
         ],
         correctIndex: 3,
@@ -6957,15 +6957,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يفصل النموذج تحليل القرائن عن تمييزها؟",
         options: [
           "Recognising selects the data; analysing links it to conditions",
-          "They are the same skill",
-          "Analysing comes before any data is collected",
-          "Recognising requires a diagnosis"
+          "Recognising cues and analysing them represent identical cognitive processes in clinical reasoning",
+          "Analysing clinical data occurs before any patient assessment information is gathered",
+          "Recognising relevant cues depends on an established medical diagnosis being present"
         ],
         optionsAr: [
           "التمييز يختار البيانات؛ والتحليل يربطها بالحالات",
-          "هما نفس المهارة",
-          "التحليل يأتي قبل جمع أي بيانات",
-          "التمييز يتطلب تشخيصاً"
+          "التعرف على المؤشرات وتحليلها يمثلان عملية معرفية متطابقة في التفكير السريري",
+          "تحليل البيانات السريرية يحدث قبل جمع أي معلومات تقييم المريض",
+          "التعرف على المؤشرات ذات الصلة يعتمد على وجود تشخيص طبي مؤكد مسبقاً"
         ],
         correctIndex: 0,
         explanation: "Selection and interpretation are different cognitive steps that can fail independently.",
@@ -6982,9 +6982,9 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
           "Generating solutions"
         ],
         optionsAr: [
-          "تمييز القرائن",
+          "التعرف على العلامات",
           "اتخاذ الإجراء",
-          "تحليل القرائن",
+          "تحليل العلامات السريرية",
           "توليد الحلول"
         ],
         correctIndex: 1,
@@ -6996,16 +6996,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After fluids the patient’s pressure remains low and urine output is 10 mL per hour. Evaluation should lead to:",
         questionAr: "بعد السوائل يبقى ضغط المريض منخفضاً وإدرار البول 10 مل في الساعة. يجب أن يؤدي التقويم إلى:",
         options: [
-          "concluding the plan worked",
-          "repeating the same order without review",
+          "concluding the fluid therapy plan was effective",
+          "repeating the same fluid order without clinical review",
           "recognising an inadequate response and escalating again",
-          "waiting for the next shift"
+          "waiting for the next shift to review the patient"
         ],
         optionsAr: [
-          "استنتاج أن الخطة نجحت",
-          "تكرار نفس الأمر بدون مراجعة",
+          "الاستنتاج بأن خطة العلاج بالسوائل كانت فعالة",
+          "تكرار نفس أمر السوائل دون مراجعة سريرية",
           "تمييز الاستجابة غير الكافية والتصعيد مرة أخرى",
-          "انتظار الوردية القادمة"
+          "الانتظار حتى وردية العمل التالية لمراجعة المريض"
         ],
         correctIndex: 2,
         explanation: "An inadequate response is a new cue that restarts the model at escalation.",
@@ -7016,15 +7016,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s saturation is 94 percent but the respiratory rate has risen from 16 to 28 over two hours. Applying the model, the nurse should:",
         questionAr: "تشبع المريض 94 بالمئة لكن معدل تنفسه ارتفع من 16 إلى 28 خلال ساعتين. بتطبيق النموذج على الممرض أن:",
         options: [
-          "accept the saturation as reassuring",
-          "wait for a drop in saturation",
-          "record the rate and continue routine care",
+          "accept the saturation of 94 percent as reassuring and stable",
+          "wait for a further drop in saturation before taking action",
+          "record the respiratory rate and continue routine care",
           "treat the trend as a significant cue and assess and escalate"
         ],
         optionsAr: [
-          "قبول التشبع كمطمئن",
-          "انتظار انخفاض التشبع",
-          "تسجيل المعدل ومتابعة الرعاية الروتينية",
+          "قبول تشبع الأكسجين عند 94 في المئة على أنه مطمئن",
+          "الانتظار حتى انخفاض التشبع بشكل أكبر قبل اتخاذ إجراء",
+          "توثيق معدل التنفس والاستمرار في تقديم الرعاية الروتينية",
           "معاملة الاتجاه كقرن هام والتقييم والتصعيد"
         ],
         correctIndex: 3,
@@ -7087,15 +7087,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "New confusion in a previously alert patient should be treated as:",
         questionAr: "التشوش الجديد في مريض كان متنبهاً يجب أن يُعامل على أنه:",
         options: [
-          "a normal part of hospitalisation",
-          "a reason to sedate the patient",
-          "an issue for the next shift",
+          "an expected outcome of hospital admission itself",
+          "a clinical indication for sedative medication",
+          "a task deferred to the oncoming shift team",
           "a sign of deterioration needing assessment"
         ],
         optionsAr: [
-          "جزء طبيعي من الاستشفاء",
-          "سبب لتخدير المريض",
-          "مشكلة تخص المناوبة التالية",
+          "نتيجة متوقعة من مجرد دخول المستشفى",
+          "دليل سريري لإعطاء دواء مهدئ",
+          "مهمة مؤجلة لفريق الوردية القادمة",
           "علامة على التدهور تستوجب التقييم"
         ],
         correctIndex: 3,
@@ -7108,15 +7108,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي سلوك يزيد خطر إغفال التدهور؟",
         options: [
           "Accepting a value because it is inside the reference range",
-          "Comparing with the baseline",
-          "Reassessing when intuition says something changed",
-          "Reviewing the trend with each observation set"
+          "Comparing the current vital signs with the patient's documented baseline values",
+          "Reassessing the patient immediately when clinical intuition suggests a change",
+          "Reviewing the complete trend pattern with every new observation set recorded"
         ],
         optionsAr: [
           "قبول القيمة لأنها داخل النطاق المرجعي",
-          "المقارنة مع خط الأساس",
-          "إعادة التقييم عندما يخبرك الحدس بتغير شيء ما",
-          "مراجعة الاتجاه مع كل مجموعة ملاحظات"
+          "مقارنة العلامات الحيوية الحالية بقيم الأساس الموثقة للمريض",
+          "إعادة تقييم المريض فوراً عندما يشير الحدس السريري لتغير",
+          "مراجعة نمط الاتجاه الكامل مع كل مجموعة ملاحظات جديدة"
         ],
         correctIndex: 0,
         explanation: "A value can be inside the population range and clearly abnormal for that patient.",
@@ -7127,16 +7127,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s saturation is 96 percent but the respiratory rate has risen from 18 to 26 and the patient is using neck muscles. The nurse should:",
         questionAr: "تشبع المريض 96 بالمئة لكن معدل تنفسه ارتفع من 18 إلى 26 ويستخدم عضلات رقبته. على الممرض أن:",
         options: [
-          "accept the saturation as reassuring",
+          "accept the oxygen saturation reading as clinically reassuring evidence",
           "treat the increased work of breathing as deterioration and escalate",
-          "wait for the saturation to fall",
-          "record the rate and continue"
+          "delay action until the oxygen saturation value drops below the target range",
+          "document the respiratory rate elevation and continue routine monitoring only"
         ],
         optionsAr: [
-          "قبول التشبع كعلامة مطمئنة",
+          "قبول قراءة تشبع الأكسجين كدليل مطمئن سريرياً",
           "التعامل مع زيادة الجهد التنفسي كتدهور والتصعيد",
-          "انتظار انخفاض التشبع",
-          "تسجيل المعدل والمتابعة"
+          "تأخير الإجراء حتى تنخفض قيمة تشبع الأكسجين دون النطاق المستهدف",
+          "توثيق ارتفاع معدل التنفس ومتابعة المراقبة الروتينية فقط"
         ],
         correctIndex: 1,
         explanation: "Increased work of breathing with a rising rate is compensation that precedes desaturation.",
@@ -7147,16 +7147,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient who complained of pain all night is now quiet and drowsy. The nurse should:",
         questionAr: "مريض كان يشكو الألم طوال الليل أصبح هادئاً ونعساناً. على الممرض أن:",
         options: [
-          "assume the pain has resolved",
-          "record comfort and continue",
+          "assume the previous pain has completely resolved without further assessment",
+          "document the patient as comfortable and continue routine observations only",
           "assess consciousness, breathing and pain rather than assuming comfort",
-          "give the next analgesia dose on schedule"
+          "administer the next scheduled analgesic dose without evaluating current status"
         ],
         optionsAr: [
-          "افتراض زوال الألم",
-          "تسجيل الشعور بالراحة والمتابعة",
+          "افتراض زوال الألم السابق تماماً دون تقييم إضافي",
+          "توثيق المريض كمريح ومتابعة الملاحظات الروتينية فقط",
           "تقييم مستوى الوعي والتنفس والألم بدلاً من افتراض الراحة",
-          "إعطاء جرعة المسكن التالية في موعدها المحدد"
+          "إعطاء الجرعة المسكنة المجدولة التالية دون تقييم الحالة الحالية"
         ],
         correctIndex: 2,
         explanation: "A sudden quiet patient may be exhausted, sedated or deteriorating, so assessment is required.",
@@ -7167,15 +7167,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which documentation pattern hides a deteriorating trend?",
         questionAr: "أي نمط توثيق يخفي اتجاهاً متدهوراً؟",
         options: [
-          "Recording each set with its time",
-          "Noting the change from baseline",
-          "Writing the trend in the handover",
+          "Recording each vital sign set accurately with its corresponding time stamp",
+          "Noting the specific deviation from the patient's established baseline values",
+          "Writing the observed trend pattern clearly in the shift handover documentation",
           "Copying the previous entry with minor changes"
         ],
         optionsAr: [
-          "تسجيل كل مجموعة مع وقتها",
-          "ملاحظة التغير عن خط الأساس",
-          "كتابة الاتجاه في التسليم والاستلام",
+          "تسجيل كل مجموعة علامات حيوية بدقة مع طابعها الزمني",
+          "تدوين الانحراف المحدد عن قيم الأساس الثابتة للمريض",
+          "كتابة نمط الاتجاه الملاحظ بوضوح في توثيق تسليم الوردية",
           "نسخ الإدخال السابق مع تغييرات طفيفة"
         ],
         correctIndex: 3,
@@ -7207,16 +7207,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which patient is at highest risk of unrecognised deterioration?",
         questionAr: "أي مريض أكثر عرضة للتدهور غير المكتشف؟",
         options: [
-          "A patient with a visible wound infection",
+          "A patient who has a clearly visible wound infection with obvious purulent drainage",
           "A patient with diabetes and a normal temperature who has become withdrawn",
-          "A patient with a fever of 39 and rigors",
-          "A patient who calls for help repeatedly"
+          "A patient who presents with a high fever of thirty-nine degrees and rigors",
+          "A patient who repeatedly activates the call bell requesting nursing assistance"
         ],
         optionsAr: [
-          "مريض مصاب بالتهاب جرح مرئي",
+          "مريض لديه عدوى جرح واضحة مع صديد ظاهر",
           "مريض مصاب بالسكري ودرجة حرارته طبيعية وأصبح منسحباً",
-          "مريض مصاب بحرارة 39 وقشعريرة",
-          "مريض يطلب المساعدة مراراً وتكراراً"
+          "مريض يعاني من حمى عالية تسع وثلاثين درجة مع رعشة",
+          "مريض يضغط جرس النداء مراراً طالباً مساعدة التمريض"
         ],
         correctIndex: 1,
         explanation: "Withdrawal and a normal temperature in a high-risk patient hide the usual signals.",
@@ -7227,16 +7227,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a suspected deterioration is stable on the monitor but says \"something is not right\". The nurse should:",
         questionAr: "مريض بتدهور مشتبه مستقر على الشاشة لكنه يقول \"هناك شيء غير طبيعي\". على الممرض أن:",
         options: [
-          "reassure the patient and continue the round",
-          "attribute it to anxiety without assessment",
+          "reassure the patient verbally and proceed with the scheduled medication round",
+          "document the complaint as anxiety without a focused clinical assessment",
           "perform a full reassessment including glucose and urine output",
-          "wait for the monitor alarm"
+          "defer action until the cardiac monitor triggers an audible alarm"
         ],
         optionsAr: [
-          "طمأنة المريض ومتابعة الجولة",
-          "عزوه إلى القلق دون تقييم",
+          "طَمْئِنْ المَرِيضَ شَفَاهِيًّا وَأَكْمِلْ جَوْلَةَ الأَدْوِيَةِ الْمُجْدَوَلَةَ",
+          "سَجِّلْ الشَّكْوَى كَقَلَقٍ دُونَ تَقْيِيمٍ سَرِيرِيٍّ مُرَكَّزٍ",
           "إجراء تقييم شامل يشمل الجلوكوز وإدرار البول",
-          "انتظار إنذار الشاشة"
+          "أَجِلْ التَّدَخُّلَ حَتَّى يُطْلِقَ مُرَاقِبُ الْقَلْبِ إِنْذَارًا سَمْعِيًّا"
         ],
         correctIndex: 2,
         explanation: "A patient’s sense that something is wrong is a recognised early warning that deserves a full assessment.",
@@ -7247,15 +7247,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Over four hours a patient’s early warning score rises from 1 to 4 with no change in diagnosis. The most likely explanation is:",
         questionAr: "خلال أربع ساعات ترتفع درجة الإنذار المبكر من 1 إلى 4 دون تغير في التشخيص. التفسير الأرجح هو:",
         options: [
-          "a documentation error",
-          "normal diurnal variation",
-          "anxiety",
+          "assume the score change reflects a charting error in the vital signs record",
+          "interpret the rise as expected circadian fluctuation in vital parameters",
+          "attribute the increase solely to patient anxiety without further evaluation",
           "progressive deterioration that the diagnosis does not yet reflect"
         ],
         optionsAr: [
-          "خطأ في التوثيق",
-          "تباين يومي طبيعي",
-          "قلق",
+          "افْتَرِضْ أَنَّ تَغَيُّرَ النَّقْطَةِ يَعْكِسُ خَطَأَ تَوْثِيقٍ فِي سِجِلِّ الْأَحْيَاءِ",
+          "فَسِّرِ الارْتِفَاعَ كَتَقَلُّبٍ يَوْمِيٍّ مُتَوَقَّعٍ فِي الْمَعْلَمَاتِ الْحَيَوِيَّةِ",
+          "عَزِّ الزِّيَادَةَ لِلْقَلَقِ فَقَطْ دُونَ تَقْيِيمٍ إِضَافِيٍّ",
           "تدهور تدريجي لا يعكسه التشخيص بعد"
         ],
         correctIndex: 3,
@@ -7268,15 +7268,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بالالتهاب الرئوي حرارته تنخفض ونبضه يرتفع ونعاسه يزداد. على الممرض أن:",
         options: [
           "treat this as deterioration rather than improvement and escalate",
-          "record improvement because the fever has settled",
-          "reduce the observation frequency",
-          "wait for the next medical round"
+          "document clinical improvement based solely on the falling temperature reading",
+          "decrease the vital sign monitoring interval because the fever has resolved",
+          "delay escalation until the next scheduled physician ward round occurs"
         ],
         optionsAr: [
           "التعامل مع ذلك كتدهور وليس تحسناً والتصعيد",
-          "تسجيل تحسن لأن الحمى قد هدأت",
-          "تقليل تكرار الملاحظات",
-          "انتظار الجولة الطبية القادمة"
+          "وَثِّقْ التَّحَسُّنَ السَّرِيرِيَّ اعْتِمَادًا عَلَى قِرَاءَةِ انْخِفَاضِ الْحَرَارَةِ وَحْدَهَا",
+          "قَلِّلْ فَتْرَةَ مُرَاقَبَةِ الْأَحْيَاءِ الْحَيَوِيَّةِ لِزَوَالِ الْحُمَّى",
+          "أَخِّرْ التَّصْعِيدَ حَتَّى تَحْدُثَ جَوْلَةُ الطَّبِيبِ الْمُجْدَوَلَةُ الْقَادِمَةُ"
         ],
         correctIndex: 0,
         explanation: "A settling fever with tachycardia and drowsiness suggests the patient can no longer mount a response, which is deterioration.",
@@ -7298,16 +7298,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An early warning score is calculated from:",
         questionAr: "تُحتسب درجة الإنذار المبكر من:",
         options: [
-          "laboratory results only",
-          "the medical diagnosis",
+          "routine laboratory results such as full blood count and electrolytes",
+          "the admitting medical diagnosis recorded in the notes",
           "routine observations such as respiratory rate, pulse and blood pressure",
-          "the nursing care plan"
+          "the current nursing care plan developed for the shift"
         ],
         optionsAr: [
-          "نتائج المختبر فقط",
-          "التشخيص الطبي",
+          "نتائج المختبر الروتينية مثل تعداد الدم الكامل والشوارد",
+          "التشخيص الطبي عند القبول المسجل في الملاحظات",
           "الملاحظات الروتينية مثل معدل التنفس والنبض وضغط الدم",
-          "خطة الرعاية التمريضية"
+          "خطة الرعاية التمريضية الحالية المطورة للوردية"
         ],
         correctIndex: 2,
         explanation: "It aggregates bedside observations, not investigations or diagnoses.",
@@ -7318,15 +7318,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A rising early warning score should lead to:",
         questionAr: "ارتفاع درجة الإنذار المبكر يجب أن يؤدي إلى:",
         options: [
-          "no change until the next shift",
-          "immediate discharge planning",
-          "stopping observations to let the patient rest",
+          "make no change to observations until the next shift handover",
+          "begin immediate discharge planning with the multidisciplinary team",
+          "stop all observations to allow the patient uninterrupted rest",
           "more frequent observation and review at the level the protocol specifies"
         ],
         optionsAr: [
-          "لا توغيير حتى المناوبة التالية",
-          "التخطيط الفوري للخروج",
-          "إيقاف الملاحظات لترك المريض يرتاح",
+          "عدم إجراء أي تغيير على الملاحظات حتى تسليم الوردية القادمة",
+          "بدء تخطيط الخروج الفوري مع الفريق متعدد التخصصات",
+          "إيقاف جميع الملاحظات للسماح للمريض بالراحة دون انقطاع",
           "ملاحظة ومراجعة أكثر تكراراً بالستوى الذي يحدده البروتوكول"
         ],
         correctIndex: 3,
@@ -7358,16 +7358,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The main purpose of a standardised score is to:",
         questionAr: "الغرض الرئيسي من الدرجة المعيارية هو:",
         options: [
-          "replace clinical assessment",
+          "replace thorough clinical assessment by the bedside nurse",
           "make the response consistent regardless of who is on duty",
-          "reduce documentation",
-          "shorten the ward round"
+          "reduce the amount of required nursing documentation",
+          "shorten the duration of the consultant ward round"
         ],
         optionsAr: [
-          "استبدال التقييم السريري",
+          "استبدال التقييم السريري الشامل من قبل ممرض السرير",
           "جعل الاستجابة متسقة بغض النظر عن الشخص المناوب",
-          "تقليل التوثيق",
-          "تقصير جولة القسم"
+          "تقليل كمية توثيق التمريض المطلوبة",
+          "تقليل مدة جولة الاستشاري في الجناح"
         ],
         correctIndex: 1,
         explanation: "It removes reliance on individual confidence and makes escalation predictable.",
@@ -7378,16 +7378,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A young patient with internal bleeding has a score of 2 and a pulse of 118. The nurse should:",
         questionAr: "مريض شاب بنزف داخلي درجته 2 ونبضه 118. على الممرض أن:",
         options: [
-          "reassure because the total score is low",
-          "recheck in four hours",
+          "reassure the patient because the total score remains low despite tachycardia and bleeding",
+          "recheck the observations again in four hours time while the pulse remains elevated at 118",
           "escalate on the clinical picture and the trend despite the low score",
-          "document the score and continue"
+          "document the calculated score and continue routine care ignoring the clinical picture of shock"
         ],
         optionsAr: [
-          "الطمأنة لأن الدرجة الكلية منخفضة",
-          "إعادة الفحص خلال أربع ساعات",
+          "طمأنة المريض لأن الدرجة الإجمالية لا تزال منخفضة على الرغم من تسرع القلب والنزيف",
+          "إعادة فحص الملاحظات مرة أخرى بعد أربع ساعات بينما لا يزال النبض مرتفعا عند 118",
           "التصعيد بناءً على الصورة السريرية والاتجاه على الرغم من انخفاض الدرجة",
-          "توثيق الدرجة والمتابعة"
+          "توثيق الدرجة المحسوبة ومتابعة الرعاية الروتينية متجاهلين الصورة السريرية للصدمة"
         ],
         correctIndex: 2,
         explanation: "Young patients compensate, so a low total can coexist with serious deterioration.",
@@ -7398,15 +7398,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient on a beta blocker has a blood pressure of 86/50 and a pulse of 74. The most important interpretation is:",
         questionAr: "مريض على حاصر بيتا ضغطه 86/50 ونبضه 74. أهم تفسير هو:",
         options: [
-          "the normal pulse excludes shock",
-          "the blood pressure must be wrong",
-          "the score will be accurate",
+          "the normal pulse rate cannot reliably exclude the presence of shock in this patient",
+          "the recorded blood pressure reading may be inaccurate due to cuff size error",
+          "the calculated early warning score will remain accurate despite the beta blocker",
           "the pulse cannot be relied on to show deterioration in this patient"
         ],
         optionsAr: [
-          "النبض الطبيعي يستبعد الصدمة",
-          "يجب أن يكون ضغط الدم خاطئاً",
-          "ستكون الدرجة دقيقة",
+          "معدل النبض الطبيعي لا يستبعد بشكل موثوق وجود صدمة لدى هذا المريض",
+          "قراءة ضغط الدم المسجلة قد تكون غير دقيقة بسبب خطأ في حجم الكفة",
+          "نتيجة نظام الإنذار المبكر المحسوبة ستبقى دقيقة رغم حاصرات بيتا",
           "لا يمكن الاعتماد على النبض لإظهار التدهور لدى هذا المريض"
         ],
         correctIndex: 3,
@@ -7419,15 +7419,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يتصل الممرض لطلب المراجعة ولا يحضر أحد. الإجراء الصحيح هو:",
         options: [
           "call again and escalate up the chain while staying with the patient",
-          "wait until the next round",
-          "record the call and continue other tasks",
-          "reduce the observation frequency"
+          "wait quietly until the next scheduled ward round occurs for medical review",
+          "record the call made and continue with other assigned tasks on the ward",
+          "reduce the frequency of patient observations immediately to save time"
         ],
         optionsAr: [
           "الاتصال مرة أخرى والتصعيد عبر التسلسل مع البقاء مع المريض",
-          "الانتظار حتى الجولة التالية",
-          "تسجيل الاتصال ومتابعة المهام الأخرى",
-          "تقليل تكرار الملاحظات"
+          "انتظر بهدوء حتى تحدث جولة الأجنحة المجدولة التالية للمراجعة الطبية",
+          "سجل المكالمة التي أجريت واستمر في المهام الأخرى المخصصة في الجناح",
+          "قلل تكرار ملاحظات المريض فوراً لتوفير الوقت"
         ],
         correctIndex: 0,
         explanation: "A call without a response is a system failure that must be repeated and raised.",
@@ -7438,16 +7438,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which information matters most when escalating a rising score?",
         questionAr: "أي معلومة تهم أكثر عند تصعيد درجة مرتفعة؟",
         options: [
-          "The total score alone",
+          "The absolute total score viewed in isolation",
           "The trend over time with the individual values",
-          "The patient’s occupation",
-          "The time of the next ward round"
+          "The patient's current job or occupation details",
+          "The scheduled time for the next ward round"
         ],
         optionsAr: [
-          "الدرجة الكلية وحدها",
+          "النتيجة الإجمالية المطلقة بمعزل عن السياق",
           "الاتجاه بمرور الوقت مع القيم الفردية",
-          "مهنة المريض",
-          "وقت الجولة القادمة في القسم"
+          "تفاصيل وظيفة المريض الحالية أو مهنته",
+          "الوقت المحدد للجولة الطبية التالية"
         ],
         correctIndex: 1,
         explanation: "The trend and the individual parameters tell the reviewer what is failing and how fast.",
@@ -7458,16 +7458,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with chronic lung disease has a baseline saturation of 89 percent and a stable score. The nurse should:",
         questionAr: "مريض بمرض رئوي مزمن خط أساس تشبعه 89 بالمئة ودرجته مستقرة. على الممرض أن:",
         options: [
-          "treat the saturation as acute hypoxia",
-          "increase oxygen to 100 percent",
+          "Interpret the saturation reading as acute hypoxia requiring immediate intervention",
+          "Increase supplemental oxygen delivery to one hundred percent concentration",
           "judge the value against the documented baseline rather than the healthy range",
-          "ignore all future saturations"
+          "Discontinue all future saturation monitoring for this patient entirely"
         ],
         optionsAr: [
-          "التعامل مع التشبع نقص توكسية حاد",
-          "زيادة الأكسجين إلى 100 بالمئة",
+          "تفسير قراءة التشبع على أنها نقص أكسجة حادة تستدعي تدخلاً فورياً",
+          "زيادة توصيل الأكسجين التكميلي إلى تركيز مائة بالمائة",
           "تقييم القيمة مقابل خط الأساس الموثق بدلاً من النطاق الصحي",
-          "تجاهل جميع مستويات التشبع المستقبلية"
+          "إيقاف مراقبة التشبع المستقبلية لهذا المريض بالكامل"
         ],
         correctIndex: 2,
         explanation: "Baseline comparison prevents both false alarms and missed change in chronic disease.",
@@ -7478,15 +7478,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient’s score is 6 and the covering doctor says to observe for two hours. The nurse should:",
         questionAr: "درجة المريض 6 ويقول الطبيب المناوب راقب لمدة ساعتين. على الممرض أن:",
         options: [
-          "accept the instruction without comment",
-          "stop recording the score",
-          "wait two hours and then decide",
+          "Accept the medical instruction without raising any clinical concern",
+          "Cease recording the early warning score documentation completely",
+          "Defer clinical decision making until after the two hour period",
           "state the concern clearly and escalate to a more senior clinician"
         ],
         optionsAr: [
-          "قبول التعليمات دون تعليق",
-          "إيقاف تسجيل الدرجة",
-          "انتظار ساعتين ثم القرار",
+          "قبول التوجيه الطبي دون إثارة أي قلق سريري",
+          "التوقف عن توثيق درجة الإنذار المبكر تماماً",
+          "تأجيل اتخاذ القرار السريري حتى بعد فترة الساعتين",
           "توضيح القلق بوضوح والتصعيد إلى طبيب أعلى رتبة"
         ],
         correctIndex: 3,
@@ -7499,15 +7499,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بإنتان درجته 5 انخفضت إلى 3 بعد السوائل. هذا التغير يعني:",
         options: [
           "the response is being monitored but review is still required",
-          "the patient is cured",
-          "observations can stop",
-          "the score was wrong initially"
+          "Assume the patient has been completely cured of the septic condition",
+          "Discontinue all ongoing physiological observations immediately",
+          "Conclude the initial early warning score calculation was inaccurate"
         ],
         optionsAr: [
           "يتم مراقبة الاستجابة ولكن المراجعة لا تزال مطلوبة",
-          "المريض قد شفي",
-          "يمكن إيقاف الملاحظات",
-          "كانت الدرجة خاطئة في البداية"
+          "افتراض شفاء المريض تماماً من الحالة الإنتانية",
+          "إيقاف جميع الملاحظات الفسيولوجية الجارية فوراً",
+          "الاستنتاج بأن حساب درجة الإنذار المبكر الأولية كان غير دقيق"
         ],
         correctIndex: 0,
         explanation: "Improvement lowers the trigger level but the patient remains at risk and needs continued review.",
@@ -7518,16 +7518,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with a normal score becomes suddenly agitated and pale. The best action is to:",
         questionAr: "مريض بدرجة طبيعية يصبح فجأة هياجاً وشاحباً. أفضل إجراء هو:",
         options: [
-          "wait for the next score to confirm",
+          "Delay assessment until the next scheduled early warning score calculation",
           "assess immediately and escalate on the clinical change",
-          "attribute it to anxiety and observe",
-          "document the change for the next shift"
+          "Attribute the sudden change to anxiety and continue routine observation",
+          "Document the clinical deterioration for handover to the oncoming shift"
         ],
         optionsAr: [
-          "انتظار الدرجة التالية للتأكيد",
+          "تأخير التقييم حتى حساب درجة الإنذار المبكر المجدول التالي",
           "التقييم الفوري والتصعيد بناءً على التغير السريري",
-          "عزوه إلى القلق والمراقبة",
-          "توثيق التغير للمناوبة التالية"
+          "نسب التغير المفاجئ للقلق ومواصلة المراقبة الروتينية",
+          "توثيق التدهور السريري لتسليمه للوردية القادمة"
         ],
         correctIndex: 1,
         explanation: "The score is a screening tool and a sudden clinical change outranks it.",
@@ -7549,15 +7549,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "What does the S in SBAR stand for?",
         questionAr: "ماذا يعني حرف S في SBAR؟",
         options: [
-          "Summary",
-          "Symptoms",
-          "Safety",
+          "Summary overview of events",
+          "Presenting symptoms list",
+          "Safety concern statement",
           "Situation"
         ],
         optionsAr: [
-          "الملخص",
-          "الأعراض",
-          "السلامة",
+          "ملخص عام للأحداث",
+          "قائمة الأعراض الظاهرة",
+          "بيان مخاوف السلامة",
           "الوضع"
         ],
         correctIndex: 3,
@@ -7570,15 +7570,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي جزء يذكر ما يعتقد الممرض أنه يحدث؟",
         options: [
           "Assessment",
-          "Background",
-          "Situation",
-          "Recommendation"
+          "Background information given",
+          "Current situation described",
+          "Recommendation action requested"
         ],
         optionsAr: [
           "التقييم",
-          "الخلفية",
-          "الوضع",
-          "التوصية"
+          "معلومات الخلفية المقدمة",
+          "وصف الوضع الحالي",
+          "طلب إجراء التوصية"
         ],
         correctIndex: 0,
         explanation: "The assessment gives the current findings, the trend and the nurse’s interpretation.",
@@ -7589,16 +7589,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The R in SBAR should contain:",
         questionAr: "يجب أن يحتوي حرف R في SBAR على:",
         options: [
-          "the full medical history",
+          "complete medical history details included",
           "a specific request and a time frame",
-          "the patient’s family details",
-          "the discharge plan"
+          "patient family contact details listed",
+          "discharge planning summary provided"
         ],
         optionsAr: [
-          "التاريخ الطبي الكامل",
+          "تفاصيل التاريخ الطبي الكامل",
           "طلب محدد وإطار زمني",
-          "تفاصيل عائلة المريض",
-          "خطة الخروج"
+          "قائمة تفاصيل اتصال العائلة",
+          "تقديم ملخص خطة الخروج"
         ],
         correctIndex: 1,
         explanation: "The recommendation says what is needed and when, so the call produces an action.",
@@ -7609,16 +7609,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "SBAR is used for:",
         questionAr: "يُستخدم SBAR في:",
         options: [
-          "discharge summaries only",
-          "prescription writing",
+          "discharge summary documentation only",
+          "medication prescription writing tasks",
           "escalation calls and handovers",
-          "staff rostering"
+          "staff rostering schedule creation"
         ],
         optionsAr: [
-          "ملخصات الخروج فقط",
-          "كتابة الوصفات",
+          "توثيق ملخص الخروج فقط",
+          "مهام كتابة الوصفات الدوائية",
           "مكالمات التصعيد والتسليم",
-          "جدولة الموظفين"
+          "إنشاء جدول مناوبات الموظفين"
         ],
         correctIndex: 2,
         explanation: "The same four headings structure urgent calls and shift handover.",
@@ -7629,15 +7629,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which opening sentence follows SBAR best?",
         questionAr: "أي جملة افتتاحية تتبع SBAR أفضل؟",
         options: [
-          "I have been busy all morning and the patient in bed six is not himself",
-          "Can you come quickly, we have a problem",
-          "I would like to discuss a long-standing issue with a patient",
+          "I have been extremely busy all morning and the patient in bed six is acting strangely",
+          "Can you please come quickly because we have a serious problem with the patient",
+          "I would like to discuss a long-standing clinical issue regarding a specific patient",
           "This is Sara on ward four about Mr Ali in bed six, who has become breathless in the last hour"
         ],
         optionsAr: [
-          "كنت مشغولة طوال الصباح والمريض في السرير السادس ليس على ما يرام",
-          "هل يمكنك الحضور بسرعة، لدينا مشكلة",
-          "أود مناقشة مشكلة طويلة الأمد مع مريض",
+          "لقد كنت مشغولة للغاية طوال الصباح والمريض في السرير السادس يتصرف بغرابة",
+          "هل يمكنك الحضور بسرعة لأن لدينا مشكلة خطيرة مع المريض",
+          "أود مناقشة قضية سريرية طويلة الأمد تتعلق بمريض محدد",
           "هذه سارة من القسم الرابع بخصوص السيد علي في السرير السادس، الذي أصبح يعاني من ضيق في التنفس في الساعة الأخيرة"
         ],
         correctIndex: 3,
@@ -7650,15 +7650,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي تفصيل خلفي ينتمي إلى SBAR لمريض متدهور؟",
         options: [
           "Admission diagnosis, current treatment and baseline observations",
-          "The patient’s childhood illnesses",
-          "The family’s contact numbers",
-          "The ward’s staffing levels"
+          "The patient's past childhood medical illnesses history",
+          "The family's emergency contact phone numbers list",
+          "The ward's current nursing staffing levels today"
         ],
         optionsAr: [
           "تشخيص الدخول، العلاج الحالي والملاحظات الأساسية",
-          "أمراض الطفولة لدى المريض",
-          "أرقام الاتصال بالعائلة",
-          "مستويات توظيف القسم"
+          "تاريخ الأمراض الطبية في طفولة المريض",
+          "قائمة أرقام هاتف اتصال الطوارئ للعائلة",
+          "مستويات التوظيف التمريضي الحالية في الجناح اليوم"
         ],
         correctIndex: 0,
         explanation: "Background is limited to what helps the listener interpret the current problem.",
@@ -7669,16 +7669,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After receiving advice the nurse should:",
         questionAr: "بعد تلقي النصيحة يجب على الممرض:",
         options: [
-          "end the call quickly",
+          "end the telephone call immediately after speaking",
           "repeat it back and record it with the time",
-          "wait for written confirmation",
-          "tell the patient the doctor refused"
+          "wait for written confirmation before taking action",
+          "inform the patient the doctor refused to attend"
         ],
         optionsAr: [
-          "إنهاء المكالمة بسرعة",
+          "انهاء المكالمة الهاتفية فوراً بعد الحديث",
           "إعادة ذكرها وتسجيلها مع الوقت",
-          "انتظار التأكيد الكتابي",
-          "إخبار المريض بأن الطبيب رفض"
+          "انتظار التأكيد المكتوب قبل اتخاذ الاجراء",
+          "اخبار المريض برفض الطبيب الحضور"
         ],
         correctIndex: 1,
         explanation: "Read-back prevents misunderstanding and the record shows what was agreed and when.",
@@ -7689,16 +7689,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which element is missing when a call says \"he is not right, can you come\"?",
         questionAr: "أي عنصر ناقص في اتصال يقول \"حالته غير طبيعية، هل يمكنك الحضور\"؟",
         options: [
-          "The situation",
-          "The recommendation",
+          "the situation description with patient identifiers",
+          "the recommendation for immediate medical review",
           "The assessment with values and trend",
-          "The caller’s name"
+          "the caller name and professional designation"
         ],
         optionsAr: [
-          "الوضع",
-          "التوصية",
+          "وصف الحالة مع بيانات تعريف المريض",
+          "التوصية بمراجعة طبية فورية",
           "التقييم مع القيم والاتجاه",
-          "اسم المتصل"
+          "اسم المتصل واللقب المهني"
         ],
         correctIndex: 2,
         explanation: "Without values and a trend the listener cannot judge urgency or what to prepare.",
@@ -7709,15 +7709,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why does SBAR improve the assessment itself?",
         questionAr: "لماذا يحسّن SBAR التقييم نفسه؟",
         options: [
-          "It replaces the need for observations",
-          "It removes the need for escalation",
-          "It guarantees a correct diagnosis",
+          "it replaces the need for systematic patient observations",
+          "it removes the requirement for clinical escalation pathways",
+          "it guarantees an accurate medical diagnosis every time",
           "It forces the nurse to organise findings before speaking"
         ],
         optionsAr: [
-          "يستبدل الحاجة إلى الملاحظات",
-          "يزيل الحاجة إلى التصعيد",
-          "يضمن التشخيص الصحيح",
+          "يحل محل الحاجة للملاحظة المنهجية للمريض",
+          "يزيل متطلب مسارات التصعيد السريري",
+          "يضمن تشخيص طبي دقيق في كل مرة",
           "يجبر الممرض على تنظيم النتائج قبل التحدث"
         ],
         correctIndex: 3,
@@ -7730,15 +7730,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يقدم ممرض اتصال SBAR واضحاً ويقول الطبيب \"سآتي لاحقاً\". على الممرض أن:",
         options: [
           "state the concern, ask for a time and escalate if it is not met",
-          "accept the answer and continue routine care",
-          "call the family to apply pressure",
-          "wait until the end of the shift"
+          "accept the delayed response and continue routine observations without escalation",
+          "contact the family to pressure the doctor for attendance at the bedside",
+          "wait until the end of the current nursing shift before taking further action"
         ],
         optionsAr: [
           "ذكر القلق، طلب وقت والتصعيد إذا لم يتم الوفاء به",
-          "قبول الإجابة ومواصلة الرعاية الروتينية",
-          "الاتصال بالعائلة لتطبيق الضغط",
-          "الانتظار حتى نهاية النوبة"
+          "اقبل الاستجابة المتأخرة واستمر في الملاحظات الروتينية دون تصعيد",
+          "اتصل بالعائلة للضغط على الطبيب للحضور إلى جانب السرير",
+          "انتظر حتى نهاية وردية التمريض الحالية قبل اتخاذ إجراء آخر"
         ],
         correctIndex: 0,
         explanation: "A vague commitment needs a time and a fallback escalation route.",
@@ -7749,16 +7749,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "At handover the nurse reads the care plan word for word. A better use of SBAR would be to:",
         questionAr: "في التسليم يقرأ الممرض خطة الرعاية كلمة كلمة. الاستخدام الأفضل لـ SBAR هو:",
         options: [
-          "skip the handover if the notes are complete",
+          "skip the verbal handover entirely if written notes are complete and up to date",
           "summarise the situation, background, current assessment and recommended actions",
-          "describe only the tasks completed",
-          "give the medical history in full"
+          "describe only the nursing tasks completed this shift without clinical assessment",
+          "give the full medical history from admission date instead of current situation"
         ],
         optionsAr: [
-          "تخطي التسليم إذا كانت الملاحظات مكتملة",
+          "تجاوز التسليم اللفظي بالكامل إذا كانت الملاحظات المكتوبة كاملة ومحدثة",
           "تلخيص الوضع، الخلفية، التقييم الحالي والإجراءات الموصى بها",
-          "وصف المهام المكتملة فقط",
-          "إعطاء التاريخ الطبي بالكامل"
+          "صف فقط مهام التمريض المنجزة هذه الوردية دون تقييم سريري",
+          "قدم التاريخ الطبي الكامل من تاريخ القبول بدلاً من الوضع الحالي"
         ],
         correctIndex: 1,
         explanation: "A structured summary transfers what the next shift must act on, which reading the plan does not.",
@@ -7769,16 +7769,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A junior nurse is afraid to call the doctor at night. The best support is to:",
         questionAr: "ممرضة مبتدئة تخشى الاتصال بالطبيب ليلاً. أفضل دعم هو:",
         options: [
-          "tell her to wait until morning",
-          "call on her behalf and take over the case",
+          "tell her to wait until morning before calling the doctor",
+          "call the doctor on her behalf and assume patient care",
           "rehearse the SBAR content with her and confirm the escalation policy",
-          "advise her to document the concern only"
+          "advise her to document the clinical concern only"
         ],
         optionsAr: [
-          "إخبارها بالانتظار حتى الصباح",
-          "الاتصال نيابة عنها وتولي الحالة",
+          "اخبارها بالانتظار حتى الصباح قبل الاتصال بالطبيب",
+          "الاتصال بالطبيب نيابة عنها وتولي رعاية المريض",
           "التدرب على محتوى SBAR معها وتأكيد سياسة التصعيد",
-          "نصحها بتوثيق القلق فقط"
+          "نصحها بتوثيق القلق السريري فقط"
         ],
         correctIndex: 2,
         explanation: "Confidence comes from preparation and a known policy, and the patient still gets a timely call.",
@@ -7801,15 +7801,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي مدخل موضوعي؟",
         options: [
           "Patient declined to turn and reported pain of 8 of 10",
-          "Patient was difficult",
-          "Patient seemed lazy",
-          "Patient behaved badly"
+          "The nurse documented the patient as being uncooperative and difficult to manage during care.",
+          "The nurse described the patient as appearing lazy and unwilling to participate in care activities.",
+          "The nurse recorded that the patient behaved inappropriately and disrupted the care environment."
         ],
         optionsAr: [
           "رفض المريض التقلب وأبلغ عن ألم بمقدار 8 من 10",
-          "كان المريض صعب المراس",
-          "بدا المريض كسولاً",
-          "تصرف المريض بشكل سيء"
+          "سجلت الممرضة المريض على أنه غير متعاون ويصعب التعامل معه أثناء الرعاية.",
+          "وصفت الممرضة المريض بأنه يبدو كسولاً وغير راغب في المشاركة في أنشطة الرعاية.",
+          "سجلت الممرضة أن المريض تصرف بشكل غير لائق وأزعج بيئة الرعاية."
         ],
         correctIndex: 0,
         explanation: "It records what happened and what the patient reported, without judgement. Labels such as difficult or lazy record the feelings of the nurse and cannot be verified or acted on.",
@@ -7820,16 +7820,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Documentation should be written for:",
         questionAr: "يجب أن يُكتب التوثيق لـ:",
         options: [
-          "the nurse’s own memory",
+          "Documentation is written primarily for the nurse's own future reference and recall.",
           "a reader who was not present",
-          "the finance department",
-          "the patient’s family"
+          "Documentation is prepared mainly to satisfy finance department billing requirements.",
+          "Documentation is created chiefly to keep the patient's family fully informed."
         ],
         optionsAr: [
-          "ذاكرة الممرض الخاصة",
+          "التوثيق يُكتب بشكل أساسي لمرجع الممرضة المستقبلي وتذكرها.",
           "قارئ لم يكن حاضراً",
-          "القسم المالي",
-          "عائلة المريض"
+          "يتم إعداد التوثيق بشكل رئيسي لتلبية متطلبات فوترة قسم المالية.",
+          "يتم إنشاء التوثيق بشكل رئيسي لإبقاء عائلة المريض على اطلاع كامل."
         ],
         correctIndex: 1,
         explanation: "The record must stand alone for anyone who needs to continue care.",
@@ -7860,15 +7860,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "How should an error in the record be corrected?",
         questionAr: "كيف يُصحح خطأ في السجل؟",
         options: [
-          "Erase it completely",
-          "Write over it in correction fluid",
-          "Rewrite the whole page",
+          "The nurse completely erases the incorrect entry from the record using an eraser or delete key.",
+          "The nurse applies correction fluid over the error and writes the new information on top.",
+          "The nurse rewrites the entire page of documentation to eliminate the single incorrect entry.",
           "Single line through it, correction, date, time and signature"
         ],
         optionsAr: [
-          "محوه تماماً",
-          "الكتابة فوقه بسائل التصحيح",
-          "إعادة كتابة الصفحة بأكملها",
+          "تمحو الممرضة الإدخال الخاطئ تماماً من السجل باستخدام ممحاة أو مفتاح الحذف.",
+          "تضع الممرضة سائل التصحيح فوق الخطأ وتكتب المعلومات الجديدة أعلاه.",
+          "تعيد الممرضة كتابة صفحة التوثيق بالكامل لإزالة الإدخال الخاطئ الوحيد.",
           "خط واحد فوقه، التصحيح، التاريخ، الوقت والتوقيع"
         ],
         correctIndex: 3,
@@ -7881,15 +7881,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي عادة توثيق تخلق سجلاً كاذباً؟",
         options: [
           "Copying the previous entry without reassessing the patient",
-          "Recording the time of each observation",
-          "Quoting the patient’s own words",
-          "Noting who provided information"
+          "The nurse records the exact time of each vital sign observation in the patient's chart.",
+          "The nurse quotes the patient's exact words regarding symptoms directly in the progress notes.",
+          "The nurse documents the specific source who provided the clinical information for the entry."
         ],
         optionsAr: [
           "نسخ الإدخال السابق دون إعادة تقييم المريض",
-          "تسجيل وقت كل ملاحظة",
-          "اقتباس كلمات المريض نفسها",
-          "ملاحظة من قدم المعلومات"
+          "تسجل الممرضة الوقت الدقيق لكل مراقبة للعلامات الحيوية في رسم المريض.",
+          "تقتبس الممرضة كلمات المريض الدقيقة بخصوص الأعراض مباشرة في ملاحظات التقدم.",
+          "توثق الممرضة المصدر المحدد الذي قدم المعلومات السريرية للإدخال."
         ],
         correctIndex: 0,
         explanation: "Copying forward records care that may not have happened. It is a legal and safety failure, because the next clinician trusts observations that were never taken.",
@@ -7900,16 +7900,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient refuses a prescribed medicine. The record should include:",
         questionAr: "مريض يرفض دواءً موصوفاً. يجب أن يتضمن السجل:",
         options: [
-          "only the word refused",
+          "The nurse documents only the single word refused without any additional clinical context.",
           "the refusal, what the patient was told and who was informed",
-          "a judgement about the patient’s attitude",
-          "nothing, to avoid a conflict"
+          "The nurse includes a subjective judgement about the patient's negative attitude toward care.",
+          "The nurse omits the refusal entirely from the record to prevent potential interpersonal conflict."
         ],
         optionsAr: [
-          "كلمة مرفوض فقط",
+          "توثق الممرضة كلمة رفض فقط دون أي سياق سريري إضافي.",
           "الرفض، ما قيل للمريض ومن تم إبلاغه",
-          "حكم على موقف المريض",
-          "لا شيء، لتجنب النزاع"
+          "تتضمن الممرضة حكماً ذاتياً عن موقف المريض السلبي تجاه الرعاية.",
+          "تغفل الممرضة الرفض بالكامل من السجل لمنع النزاع الشخصي المحتمل."
         ],
         correctIndex: 1,
         explanation: "The context shows informed refusal and that the team was told. Writing only refused leaves unclear whether the patient understood the risk or whether anyone acted on it.",
@@ -7940,15 +7940,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A finding was reported verbally but not written down. The consequence is:",
         questionAr: "أُبلغ عن نتيجة شفهياً ولم تُكتب. النتيجة هي:",
         options: [
-          "the finding becomes unimportant",
-          "the patient is protected legally",
-          "the record becomes more concise",
+          "The verbal report causes the clinical finding to lose its significance for future care decisions.",
+          "The lack of documentation legally protects the patient from any adverse consequences.",
+          "The missing entry makes the health record more concise and easier for clinicians to review.",
           "the next clinician cannot see that a change was identified"
         ],
         optionsAr: [
-          "تصبح النتيجة غير مهمة",
-          "المريض محمي قانونياً",
-          "يصبح السجل أكثر إيجازاً",
+          "يجعل التقرير الشفهي النتيجة السريرية تفقد أهميتها لقرارات الرعاية المستقبلية.",
+          "إن عدم التوثيق يحمي المريض قانونياً من أي عواقب سلبية.",
+          "يجعل الإدخال المفقود السجل الصحي أكثر إيجازاً وأسهل للأطباء للمراجعة.",
           "لا يستطيع السريري التالي رؤية أنه تم تحديد تغير"
         ],
         correctIndex: 3,
@@ -7961,15 +7961,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي تسلسل يظهر أفضل إظهار أن الممرض تصرف على تغير؟",
         options: [
           "Assessment findings, escalation call and time, response received",
-          "The care plan only",
-          "The medicine chart",
-          "A note that the doctor was informed"
+          "Documentation of the nursing care plan alone without escalation details",
+          "Entries on the medication administration record without response times",
+          "A progress note stating the physician was notified of the change"
         ],
         optionsAr: [
           "نتائج التقييم، مكالمة التصعيد ووقتها، الاستجابة المستلمة",
-          "خطة الرعاية فقط",
-          "جدول الأدوية",
-          "ملاحظة بأن الطبيب قد تم إبلاغه"
+          "توثيق خطة الرعاية التمريضية وحدها دون تفاصيل التصعيد",
+          "إدخالات في سجل إعطاء الأدوية دون أوقات الاستجابة",
+          "ملاحظة تقدم تفيد بإبلاغ الطبيب بالتغيير الحاصل"
         ],
         correctIndex: 0,
         explanation: "It links the finding to the action and the outcome with times.",
@@ -7980,16 +7980,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nurse realises at the end of the shift that an observation was never taken. The correct action is to:",
         questionAr: "تدرك الممرضة نهاية الوردية أن ملاحظة لم تُؤخذ. الإجراء الصحيح هو:",
         options: [
-          "write a plausible value",
+          "Enter a fabricated vital sign value to complete the observation chart",
           "record the omission honestly and inform the nurse in charge",
-          "leave the chart blank",
-          "ask a colleague to record a value"
+          "Leave the observation chart blank with no explanation documented",
+          "Request a coworker to document a retrospective observation value"
         ],
         optionsAr: [
-          "كتابة قيمة معقولة",
+          "إدخال قيمة علامات حيوية ملفقة لإكمال رسم المراقبة",
           "تسجيل السهو بصدق وإبلاغ الممرضة المسؤولة",
-          "ترك الرسم البياني فارغاً",
-          "طلب من زميل تسجل قيمة"
+          "ترك رسم المراقبة فارغاً دون أي توثيق للتفسير",
+          "طلب من زميل توثيق قيمة مراقبة بأثر رجعي"
         ],
         correctIndex: 1,
         explanation: "Honest recording of an omission allows the gap to be managed; inventing data is falsification.",
@@ -8000,16 +8000,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient deteriorates and the nurse records the escalation but not the response. The most important missing element is:",
         questionAr: "يتدهور مريض ويسجل الممرض التصعيد دون الاستجابة. أهم عنصر ناقص هو:",
         options: [
-          "the patient’s address",
-          "the nurse’s break times",
+          "The residential address of the patient in the medical record",
+          "The scheduled break periods assigned to the nurse on duty",
           "what advice was received and when",
-          "the ward temperature"
+          "The ambient temperature reading of the ward at that time"
         ],
         optionsAr: [
-          "عنوان المريض",
-          "أوقات استراحة الممرض",
+          "عنوان السكن الخاص بالمريض في السجل الطبي",
+          "فترات الاستراحة المجدولة للممرضة المناوبة",
           "ما هي النصيحة التي تم تلقيها ومتى",
-          "درجة حرارة الجناح"
+          "قراءة درجة حرارة الجناح المحيطة في ذلك الوقت"
         ],
         correctIndex: 2,
         explanation: "The response and its timing show whether escalation produced care.",
@@ -8020,15 +8020,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "After an incident a manager asks the nurse to change the notes to match the incident form. The nurse should:",
         questionAr: "بعد حادث تطلب المديرة من الممرض تغيير الملاحظات لتطابق نموذج الحادث. على الممرض أن:",
         options: [
-          "rewrite the notes as requested",
-          "delete the original entry",
-          "ask another nurse to rewrite them",
+          "Alter the clinical notes to correspond with the incident report form",
+          "Remove the original documentation entry from the patient record",
+          "Have a different nurse rewrite the notes to match the incident form",
           "refuse and add a factual addendum if something was missed"
         ],
         optionsAr: [
-          "إعادة كتابة الملاحظات كما طلبت",
-          "حذف الإدخال الأصلي",
-          "طلب من ممرض آخر إعادة كتابتها",
+          "تعديل الملاحظات السريرية لتطابق نموذج تقرير الحادث",
+          "إزالة إدخال التوثيق الأصلي من سجل المريض",
+          "جعل ممرضة أخرى تعيد كتابة الملاحظات لتطابق نموذج الحادث",
           "الرفض وإضافة ملحق واقعي إذا فات شيء ما"
         ],
         correctIndex: 3,
@@ -8071,16 +8071,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which item is objective data?",
         questionAr: "أي بند بيانات موضوعية؟",
         options: [
-          "The patient’s description of dizziness",
-          "The patient’s fear of surgery",
+          "Patient states feeling dizzy and lightheaded",
+          "Patient expresses anxiety about upcoming surgery",
           "A urine output of 20 mL in the last hour",
-          "The patient’s report of itch"
+          "Patient complains of persistent itching sensation"
         ],
         optionsAr: [
-          "وصف المريض للدوخة",
-          "خوف المريض من الجراحة",
+          "يذكر المريض شعوره بالدوار والدوخة",
+          "يعبر المريض عن قلقه من الجراحة القادمة",
           "مخرج بول بـ 20 مل في الساعة الأخيرة",
-          "بلاغ المريض عن حكة"
+          "يشتكي المريض من إحساس حكة مستمر"
         ],
         correctIndex: 2,
         explanation: "Urine output is measured and can be verified by another nurse.",
@@ -8091,15 +8091,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A pain score of 7 should be recorded as:",
         questionAr: "تُسجل درجة الألم 7 على أنها:",
         options: [
-          "a measured finding like a blood pressure",
-          "an objective sign",
-          "the nurse’s opinion",
+          "A measured finding like a blood pressure",
+          "An objective clinical sign observed",
+          "The nurse's personal clinical opinion",
           "the patient’s reported pain score"
         ],
         optionsAr: [
           "نتيجة مقاسة مثل ضغط الدم",
-          "علامة موضوعية",
-          "رأي الممرض",
+          "علامة سريرية موضوعية مشاهدة",
+          "الرأي السريري الشخصي للممرضة",
           "درجة الألم التي بلغ عنها المريض"
         ],
         correctIndex: 3,
@@ -8151,16 +8151,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which pair combines both data types?",
         questionAr: "أي زوج يجمع نوعي البيانات؟",
         options: [
-          "Reports dizziness and reports nausea",
-          "Has crackles and has a fever",
+          "Patient reports dizziness and also reports nausea without any objective measurement recorded",
+          "Auscultated crackles and measured fever present without any subjective symptom reported by patient",
           "Reports dizziness and has a standing pressure 24 mmHg lower than lying",
-          "Has a rash and has a raised pulse"
+          "Visible rash noted and elevated pulse palpated without any patient reported symptom included"
         ],
         optionsAr: [
-          "يبلغ عن دوخة ويبلغ عن غثيان",
-          "لديه خراخر ولديه حمى",
+          "المريض يبلغ عن دوخة ويبلغ عن غثيان دون تسجيل أي قياس موضوعي",
+          "أزيز مسموع بالسماعة وحمى مقاسة موجودان دون أي عرض ذاتي يبلغ عنه المريض",
           "يبلغ عن دوخة ولديه ضغط وقوف أقل بـ 24 ملم زئبق من الاستلقاء",
-          "لديه طفح ولديه نبض مرتفع"
+          "طفح جلدي مرئي ملاحظ ونبض مرتفع ملموس دون تضمين أي عرض مبلغ عنه من المريض"
         ],
         correctIndex: 2,
         explanation: "One element is reported and the other is measured, and together they form a stronger picture.",
@@ -8171,15 +8171,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A diagnosis built only on objective data risks:",
         questionAr: "التشخيص المبني على بيانات موضوعية فقط يخاطر بـ:",
         options: [
-          "being too detailed",
-          "needing no further assessment",
-          "being legally invalid",
+          "Creating an overly detailed assessment record that still omits the patient's subjective experience",
+          "Eliminating the need for further assessment by relying solely on measurable objective findings",
+          "Rendering the diagnosis legally invalid because the patient's reported symptoms were ignored",
           "missing the problem the patient actually experiences"
         ],
         optionsAr: [
-          "أن يكون مفصلاً أكثر من اللازم",
-          "ألا يحتاج تقييماً إضافياً",
-          "كونه غير صالح قانونياً",
+          "إنشاء سجل تقييم مفصل بشكل مفرط لكنه لا يزال يستبعد تجربة المريض الذاتية",
+          "إلغاء الحاجة لمزيد من التقييم بالاعتماد فقط على النتائج الموضوعية القابلة للقياس",
+          "جعل التشخيص غير صالح قانونا لأن الأعراض المبلغ عنها من المريض تم تجاهلها",
           "فقدان المشكلة التي يعاني منها المريض فعلياً"
         ],
         correctIndex: 3,
@@ -8192,15 +8192,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "كيف يسجل الممرض \"يبدو المريض مرتاحاً\"؟",
         options: [
           "Describe the behaviour observed, such as relaxed posture and undisturbed sleep",
-          "Record it as an objective finding",
-          "Record it as the patient’s own words",
-          "Leave it out entirely"
+          "Document it as an objective clinical finding",
+          "Document it as the patient's own words",
+          "Omit the observation from the record entirely"
         ],
         optionsAr: [
           "وصف السلوك الملاحظ، مثل الوضعية المسترخية والنوم غير المضطرب",
-          "تسجيلها كنتيجة موضوعية",
-          "تسجيلها ككلمات المريض نفسه",
-          "حذفها بالكامل"
+          "سجلها كنتيجة سريرية موضوعية",
+          "سجلها بكلمات المريض الخاصة",
+          "احذف الملاحظة من السجل تماماً"
         ],
         correctIndex: 0,
         explanation: "Replacing the judgement with observable behaviour makes the entry verifiable.",
@@ -8211,16 +8211,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why does the distinction matter legally?",
         questionAr: "لماذا يهم التمييز قانونياً؟",
         options: [
-          "It reduces the length of notes",
+          "It reduces the overall length of documentation by combining subjective and objective data entries",
           "The record must show what was measured and what was reported",
-          "It protects the nurse from complaints",
-          "It replaces the need for consent"
+          "It protects the nurse from formal complaints by showing both measured and reported data clearly",
+          "It replaces the requirement for informed consent by documenting both data types thoroughly"
         ],
         optionsAr: [
-          "إنه يقلل من طول الملاحظات",
+          "تقلل الطول الكلي للتوثيق بدمج البيانات الذاتية والموضوعية في إدخالات واحدة",
           "يجب أن يوضح السجل ما تم قياسه وما تم الإبلاغ عنه",
-          "إنه يحمي الممرض من الشكاوى",
-          "إنه يحل محل الحاجة للموافقة"
+          "تحمي الممرض من الشكاوى الرسمية بإظهار البيانات المقاسة والمبلغ عنها بوضوح",
+          "تستبدل متطلب الموافقة المستنيرة بتوثيق نوعي البيانات بدقة"
         ],
         correctIndex: 1,
         explanation: "A record that blurs the two cannot show what the nurse actually knew and did.",
@@ -8231,16 +8231,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with dementia cannot report pain but grimaces when moved. The best record is:",
         questionAr: "مريض بخرف لا يستطيع الإبلاغ عن الألم لكنه يقطّب وجهه عند تحريكه. أفضل توثيق هو:",
         options: [
-          "Patient is in severe pain",
-          "Patient denies pain",
+          "Document 'patient grimaces and guards right hip during repositioning; behavioural pain score 5'",
+          "Record 'patient states no pain when asked directly during routine assessment'",
           "Grimaces and guards the right hip when repositioned; behavioural pain score 5",
-          "No pain reported"
+          "Chart 'no verbal pain report obtained; patient unable to communicate discomfort verbally'"
         ],
         optionsAr: [
-          "المريض يعاني من ألم شديد",
-          "المريض ينفي وجود ألم",
+          "سجّل 'المريض يتململ ويحرس الورك الأيمن عند تغيير الوضع؛ درجة الألم السلوكية 5'",
+          "دوّن 'المريض ينفي وجود ألم عند سؤاله مباشرة أثناء التقييم الروتيني'",
           "يقطّب وجهه ويحمي الورك الأيمن عند إعادة التموضع؛ درجة ألم سلوكية 5",
-          "لم يُبلغ عن ألم"
+          "أثبت 'لم يتم الحصول على تقرير لفظي عن الألم؛ المريض غير قادر على توصيل الانزعاج لفظياً'"
         ],
         correctIndex: 2,
         explanation: "It records the observed behaviour and the score from a validated behavioural tool.",
@@ -8251,15 +8251,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two nurses record the same patient differently: one writes \"chest clear\", the other documents crackles at the right base. The best resolution is to:",
         questionAr: "يسجل ممرضان المريض بشكل مختلف: أحدهما \"صدر سليم\" والآخر خراخر في القاعدة اليمنى. أفضل حل هو:",
         options: [
-          "keep both entries and let the doctor decide",
-          "delete the earlier entry",
-          "record the more reassuring finding",
+          "Retain both chart entries and request the physician to determine the accurate finding",
+          "Remove the initial documentation and replace it with the most recent assessment note",
+          "Enter only the finding that suggests a stable respiratory status for the patient",
           "reassess together at the bedside and document the agreed finding"
         ],
         optionsAr: [
-          "الاحتفاظ بالمدخلين وترك الطبيب يقرر",
-          "حذف الإدخال الأسبق",
-          "تسجيل النتيجة الأكثر اطمئناناً",
+          "احتفظ بكلتا المدخلتين واطلب من الطبيب تحديد النتيجة الدقيقة",
+          "أزل التوثيق الأولي واستبدله بملاحظة التقييم الأحدث",
+          "سجّل فقط النتيجة التي تشير إلى حالة تنفسية مستقرة للمريض",
           "إعادة التقييم معاً عند السرير وتوثيق النتيجة المتفق عليها"
         ],
         correctIndex: 3,
@@ -8272,15 +8272,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "تقول أسرة المريض إن حالته \"غير طبيعية\" منذ يومين لكن كل القياسات طبيعية. على الممرض أن:",
         options: [
           "treat the report as valid data, compare with baseline and assess further",
-          "dismiss it because the measurements are normal",
-          "record it as objective data",
-          "wait for the next round"
+          "Disregard the family's concern since all current vital signs and measurements are normal",
+          "Document the family's observation as measurable clinical data in the permanent record",
+          "Postpone any further evaluation until the next scheduled nursing assessment round"
         ],
         optionsAr: [
           "معاملة البلاغ كبيانات صحيحة، والمقارنة مع الخط الأساس والتقييم الإضافي",
-          "رفضه لأن القياسات طبيعية",
-          "تسجيله كبيانات موضوعية",
-          "انتظار الجولة التالية"
+          "تجاهل قلق الأسرة لأن جميع العلامات الحيوية والقياسات الحالية طبيعية",
+          "وثّق ملاحظة الأسرة كبيانات سريرية قابلة للقياس في السجل الدائم",
+          "أجل أي تقييم إضافي حتى جولة التقييم التمريضي المجدولة التالية"
         ],
         correctIndex: 0,
         explanation: "A change from usual behaviour reported by those who know the patient is meaningful data that prompts assessment.",
@@ -8302,16 +8302,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Clustering assessment data means:",
         questionAr: "تجميع بيانات التقييم يعني:",
         options: [
-          "listing every finding in order",
-          "recording only abnormal values",
+          "listing every finding in the order they were obtained",
+          "recording only the abnormal values found",
           "grouping findings that point to one underlying process",
-          "averaging the observations"
+          "averaging all the observations together"
         ],
         optionsAr: [
-          "إدراج كل نتيجة بالترتيب",
-          "تسجيل القيم غير الطبيعية فقط",
+          "إدراج كل نتيجة بالترتيب الذي تم الحصول عليه",
+          "تسجيل القيم غير الطبيعية التي تم العثور عليها فقط",
           "تجميع النتائج التي تشير إلى عملية أساسية واحدة",
-          "أخذ متوسط الملاحظات"
+          "احتساب متوسط جميع الملاحظات معاً"
         ],
         correctIndex: 2,
         explanation: "Related findings are grouped so they describe one process rather than several isolated numbers.",
@@ -8322,15 +8322,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which set is a meaningful cluster?",
         questionAr: "أي مجموعة تجمع ذو معنى؟",
         options: [
-          "A dry mouth and a healed scar",
-          "A normal pulse and a request for water",
-          "A stable weight and a family visit",
+          "A dry mouth and a healed surgical scar",
+          "A normal pulse rate and a request for water",
+          "A stable body weight and a scheduled family visit",
           "Fever, tachycardia and new confusion"
         ],
         optionsAr: [
-          "جفاف الفم وندبة ملتئمة",
-          "نبض طبيعي وطلب ماء",
-          "وزن مستقر وزيارة عائلية",
+          "جفاف الفم وندبة جراحية ملتئمة",
+          "معدل نبض طبيعي وطلب للماء",
+          "وزن جسم مستقر وزيارة عائلية مجدولة",
           "حمى، وتسرع نبض، وتشوش جديد"
         ],
         correctIndex: 3,
@@ -8362,16 +8362,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Premature closure means:",
         questionAr: "الإغلاق المبكر يعني:",
         options: [
-          "closing the record early",
+          "closing the patient record before the shift ends",
           "accepting the first explanation as the only one",
-          "ending the assessment too late",
-          "discharging the patient quickly"
+          "ending the assessment later than required",
+          "discharging the patient before review is complete"
         ],
         optionsAr: [
-          "إغلاق السجل مبكراً",
+          "إغلاق سجل المريض قبل نهاية الوردية",
           "قبول التفسير الأول باعتباره الوحيد",
-          "إنهاء التقييم متأخراً جداً",
-          "خروج المريض بسرعة"
+          "إنهاء التقييم لاحقاً مما هو مطلوب",
+          "إخراج المريض قبل اكتمال المراجعة"
         ],
         correctIndex: 1,
         explanation: "It stops the nurse from testing alternatives against the data. The first explanation may be right, but it must survive comparison with at least one alternative.",
@@ -8382,16 +8382,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with fever, tachycardia and confusion could have infection, dehydration or drug toxicity. The most useful next step is to:",
         questionAr: "مريض بحمى وتسرع قلب وتشوش قد يكون لديه عدوى أو جفاف أو سمية دوائية. أنفع خطوة تالية هي:",
         options: [
-          "start antibiotics without further assessment",
-          "wait for the next observation set",
+          "start antibiotics before completing the assessment",
+          "wait for the next scheduled observation set",
           "check urine output, glucose and the timing of new medicines",
-          "record the cluster and continue"
+          "record the cluster findings and continue monitoring"
         ],
         optionsAr: [
-          "بدء المضادات الحيوية دون تقييم إضافي",
-          "انتظار مجموعة الملاحظات التالية",
+          "بدء المضادات الحيوية قبل إكمال التقييم",
+          "الانتظار لمجموعة الملاحظات المجدولة التالية",
           "فحص إخراج البول، والجلوكوز، وتوقيت الأدوية الجديدة",
-          "تسجيل التجمع والاستمرار"
+          "تسجيل نتائج العنقود ومتابعة المراقبة"
         ],
         correctIndex: 2,
         explanation: "Those checks separate the leading hypotheses quickly and change the plan.",
@@ -8423,15 +8423,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "لماذا يكون التجمع أقوى من نتيجة منفردة؟",
         options: [
           "It reduces the number of plausible explanations",
-          "It is easier to document",
-          "It needs no verification",
-          "It avoids the need for a diagnosis"
+          "It is easier to document in the record without extra effort",
+          "It requires no further verification steps after clustering",
+          "It avoids the need for a formal diagnosis entirely"
         ],
         optionsAr: [
           "إنه يقلل من عدد التفسيرات المعقولة",
-          "إنه أسهل للتوثيق",
-          "إنه لا يحتاج تحققاً",
-          "إنه يتجنب الحاجة للتشخيص"
+          "أيسر توثيقاً في السجل دون جهد إضافي",
+          "لا يتطلب خطوات تحقق إضافية بعد التجميع",
+          "يتجنب الحاجة لتشخيص رسمي تماماً"
         ],
         correctIndex: 0,
         explanation: "Findings that co-occur narrow the differential more than one value can.",
@@ -8442,16 +8442,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A cluster of agitation, tremor and sweating appears twelve hours after admission. The nurse should first check:",
         questionAr: "يظهر تجمع من الهياج والرجفة والتعرق بعد اثنتي عشرة ساعة من الدخول. على الممرض أن يفحص أولاً:",
         options: [
-          "the patient’s dietary preferences",
+          "the patient's dietary preferences and allergies on the chart",
           "glucose, alcohol withdrawal history and recent medicines",
-          "the visiting hours",
-          "the wound dressing"
+          "the current visiting hours and policy for the unit",
+          "the wound dressing condition and site for signs of infection"
         ],
         optionsAr: [
-          "تفضيلات المريض الغذائية",
+          "تفضيلات المريض الغذائية والحساسية المدونة في الملف",
           "الجلوكوز، وتاريخ انسحاب الكحول، والأدوية الحديثة",
-          "ساعات الزيارة",
-          "ضمادة الجرح"
+          "ساعات الزيارة الحالية وسياسة الوحدة المعمول بها",
+          "حالة وموقع الضماد الجراحي بحثاً عن علامات العدوى"
         ],
         correctIndex: 1,
         explanation: "Hypoglycaemia, withdrawal and drug effects are the reversible causes of that cluster.",
@@ -8482,15 +8482,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has a normal temperature, a pulse of 108, a respiratory rate of 26 and new confusion two days after surgery. The best cluster is:",
         questionAr: "مريض حرارته طبيعية ونبضه 108 ومعدل تنفسه 26 ولديه تشوش جديد بعد يومين من الجراحة. أفضل تجمع هو:",
         options: [
-          "anxiety after surgery",
-          "expected postoperative fatigue",
-          "a reaction to the anaesthetic",
+          "postoperative anxiety causing transient tachycardia",
+          "normal postoperative fatigue and mild confusion",
+          "residual effects of the anaesthetic agents",
           "possible sepsis despite the normal temperature"
         ],
         optionsAr: [
-          "قلق بعد الجراحة",
-          "إرهاق متوقع ما بعد الجراحة",
-          "رد فعل للمخدر",
+          "قلق ما بعد الجراحة يسبب تسارعًا مؤقتًا في النبض",
+          "إرهاق ما بعد الجراحة الطبيعي مع بعض التشوش",
+          "آثار متبقية من عوامل التخدير المستخدمة",
           "تعفن محتمل رغم الحرارة الطبيعية"
         ],
         correctIndex: 3,
@@ -8503,15 +8503,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يُعالج ضيق نفس المريض وتورم كاحليه كقصور قلب، لكن الضغط الوريدي الوداجي طبيعي والصدر سليم. على الممرض أن:",
         options: [
           "recognise the conflicting cues and look for another explanation such as anaemia",
-          "continue the same plan because the treatment is harmless",
-          "ignore the normal findings",
-          "stop all treatment without review"
+          "continue the current heart failure plan as it is safe",
+          "disregard the normal physical examination findings",
+          "discontinue all medications without further review"
         ],
         optionsAr: [
           "الاعتراف بالقرائن المتناقضة والبحث عن تفسير آخر مثل فقر الدم",
-          "متابعة نفس الخطة لأن العلاج غير ضار",
-          "تجاهل النتائج الطبيعية",
-          "إيقاف كل العلاج دون مراجعة"
+          "مواصلة خطة علاج قصور القلب الحالية لأنها آمنة",
+          "تجاهل نتائج الفحص البدني الطبيعي للمريض",
+          "إيقاف جميع الأدوية دون إجراء مراجعة إضافية"
         ],
         correctIndex: 0,
         explanation: "Cues that do not fit require the hypothesis to be reconsidered rather than explained away.",
@@ -8522,16 +8522,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two clusters fit a patient equally well. The nurse’s best action is to:",
         questionAr: "يتناسب تجمعان مع المريض بالقدر نفسه. أفضل إجراء للممرض هو:",
         options: [
-          "choose the more common one and stop",
+          "select the statistically more common diagnosis and stop",
           "choose the one with the more dangerous treatable cause and investigate both",
-          "wait until one becomes obvious",
-          "record both without acting"
+          "wait passively until one cluster becomes obvious",
+          "document both clusters in the chart without acting"
         ],
         optionsAr: [
-          "اختيار السبب الأكثر شيوعاً والتوقف",
+          "اختيار التشخيص الأكثر شيوعًا إحصائيًا والتوقف",
           "اختيار السبب القابل للعلاج الأكثر خطورة والتحقيق في الاثنين",
-          "الانتظار حتى يصبح أحدها واضحاً",
-          "تسجيل الاثنين دون تصرف"
+          "انتظار بشكل سلبي حتى يصبح أحد المجموعات واضحًا",
+          "توثيق كلا المجموعتين في السجل دون اتخاذ إجراء"
         ],
         correctIndex: 1,
         explanation: "Safety favours addressing the dangerous possibility while gathering data that separates them.",
@@ -8553,15 +8553,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Evaluation compares the outcome with:",
         questionAr: "يقارن التقويم النتيجة بـ:",
         options: [
-          "the ward average",
-          "the previous patient’s outcome",
-          "the textbook range",
+          "the average outcome on this ward",
+          "the outcome of the previous patient",
+          "the standard textbook reference range",
           "the goal set for this patient"
         ],
         optionsAr: [
-          "متوسط الجناح",
+          "متوسط النتائج في هذا الجناح",
           "نتيجة المريض السابق",
-          "نطاق الكتاب المدرسي",
+          "المدى المرجعي في الكتب القياسية",
           "الهدف المحدد لهذا المريض"
         ],
         correctIndex: 3,
@@ -8574,15 +8574,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي حكم يدعمه دليل؟",
         options: [
           "Partially met: pain fell from 8 to 5 and the patient still cannot sleep",
-          "Met: the patient seems better",
-          "Unmet: the nurse was busy",
-          "Met: the family was satisfied"
+          "Met: the patient appears subjectively improved without measured pain scores",
+          "Unmet: the assigned nurse had a heavy workload during the shift",
+          "Met: the family expressed satisfaction with the care provided"
         ],
         optionsAr: [
           "مُحقَّق جزئياً: انخفض الألم من 8 إلى 5 وما زال المريض غير قادر على النوم",
-          "مُحقَّق: يبدو المريض بحالة أفضل",
-          "غير مُحقَّق: كان الممرض مشغولاً",
-          "مُحقَّق: كانت العائلة راضية"
+          "محقق: يبدو المريض متحسناً ذاتياً دون درجات ألم مقاسة",
+          "غير محقق: كانت الممرضة المكلفة بأعباء عمل ثقيلة خلال الوردية",
+          "محقق: عبرت الأسرة عن رضاها عن الرعاية المقدمة"
         ],
         correctIndex: 0,
         explanation: "It states the criterion and the evidence together. Saying the patient seems better gives the next nurse nothing measurable to continue or change.",
@@ -8593,16 +8593,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An honest unmet goal mainly helps:",
         questionAr: "الهدف غير المحقق المسجل بصدق يساعد أساساً:",
         options: [
-          "the nurse avoid criticism",
+          "the nurse avoids criticism from the charge nurse",
           "the next shift to act on the real problem",
-          "the record look complete",
-          "the patient leave sooner"
+          "the documentation appears complete for the audit",
+          "the patient is discharged earlier than planned"
         ],
         optionsAr: [
-          "تجنب الممرض للنقد",
+          "تتجنب الممرضة انتقاد الممرضة المسؤولة",
           "النوبة التالية للعمل على المشكلة الحقيقية",
-          "ظهور السجل مكتملاً",
-          "مغادرة المريض مبكراً"
+          "يبدو التوثيق مكتملاً للتدقيق",
+          "يخرج المريض مبكراً عما كان مخططاً"
         ],
         correctIndex: 1,
         explanation: "It carries accurate information forward so the plan can change. Marking an unmet goal as met hides the problem and repeats the same failing plan.",
@@ -8613,16 +8613,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which outcome is the commonest in practice?",
         questionAr: "أي نتيجة هي الأكثر شيوعاً عملياً؟",
         options: [
-          "Met in full",
-          "Unmet in full",
+          "Fully met the stated criteria",
+          "Completely unmet the goal",
           "Partially met",
-          "Not evaluated"
+          "Not evaluated at all"
         ],
         optionsAr: [
-          "مُحقَّق بالكامل",
-          "غير مُحقَّق بالكامل",
+          "محقق بالكامل المعايير المحددة",
+          "غير محقق بالكامل الهدف",
           "مُحقَّق جزئياً",
-          "لم يُقيَّم"
+          "لم يتم تقييمه على الإطلاق"
         ],
         correctIndex: 2,
         explanation: "Most goals are partly achieved, and recording that accurately guides the next step.",
@@ -8633,15 +8633,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A goal of walking to the bathroom by day three is unmet because the patient has a new fever. The best revision is to:",
         questionAr: "هدف المشي إلى الحمام بحلول اليوم الثالث غير محقق لأن المريض أصيب بحمى جديدة. أفضل تعديل هو:",
         options: [
-          "extend the same goal unchanged",
-          "record the goal as met to avoid a gap",
-          "remove mobility from the plan",
+          "extend the original goal date without any clinical reassessment",
+          "document the goal as met to prevent a care gap in records",
+          "remove the mobility goal from the care plan entirely now",
           "treat the new problem and revise the goal and its date"
         ],
         optionsAr: [
-          "تمديد نفس الهدف دون تغيير",
-          "تسجيل الهدف كمُحقَّق لتجنب الفجوة",
-          "إزالة الحركة من الخطة",
+          "تمديد تاريخ الهدف الأصلي دون أي إعادة تقييم سريري",
+          "توثيق الهدف كمُحقق لمنع فجوة في سجلات الرعاية",
+          "إزالة هدف التنقل من خطة الرعاية بالكامل الآن",
           "علاج المشكلة الجديدة وتعديل الهدف وتاريخه"
         ],
         correctIndex: 3,
@@ -8654,15 +8654,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أُمر بتدخل ولم يُنفذ. يجب أن يحدد التقويم:",
         options: [
           "whether the intervention was actually given",
-          "the patient’s diagnosis again",
-          "the staffing ratio only",
-          "the ward policy"
+          "reassess the patient's medical diagnosis again",
+          "review the nurse-to-patient staffing ratio only",
+          "check the current ward policy manual"
         ],
         optionsAr: [
           "ما إذا كان التدخل قد قُدم فعلياً",
-          "تشخيص المريض مرة أخرى",
-          "نسبة طاقم العمل فقط",
-          "سياسة الجناح"
+          "إعادة تقييم التشخيص الطبي للمريض مجدداً",
+          "مراجعة نسبة التمريض إلى المرضى فقط",
+          "فحص دليل سياسة الجناح الحالي"
         ],
         correctIndex: 0,
         explanation: "Implementation failure is one of the first things to check before blaming the intervention.",
@@ -8693,16 +8693,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why is extending a deadline for a deteriorating patient unsafe?",
         questionAr: "لماذا يكون تمديد الموعد لمريض متدهور غير آمن؟",
         options: [
-          "It makes the record longer",
-          "It changes the diagnosis",
+          "It lengthens the clinical documentation without adding value",
+          "It alters the medical diagnosis recorded in the chart",
           "It delays recognition that the plan is not working",
-          "It confuses the family"
+          "It creates confusion for family members at the bedside"
         ],
         optionsAr: [
-          "إنه يجعل السجل أطول",
-          "إنه يغير التشخيص",
+          "يطيل التوثيق السريري دون إضافة قيمة",
+          "يغير التشخيص الطبي المسجل في الملف",
           "إنه يؤخر إدراك أن الخطة لا تنجح",
-          "إنه يربك الأسرة"
+          "يحدث ارتباكاً لأفراد الأسرة عند السرير"
         ],
         correctIndex: 2,
         explanation: "The deadline becomes a substitute for reassessment at the moment action is needed.",
@@ -8734,15 +8734,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "هدف الألم لمريض غير محقق بعد مسكنين مختلفين. على الممرض أن:",
         options: [
           "reassess the pain, the diagnosis and the analgesic plan with the prescriber",
-          "keep giving the same medicine and record the failure",
-          "set the goal to zero so it can be met",
-          "conclude the patient is exaggerating"
+          "continue administering the identical analgesic and document the lack of effect",
+          "revise the pain target to zero so the goal appears achieved",
+          "decide the patient is magnifying the discomfort reported"
         ],
         optionsAr: [
           "إعادة تقييم الألم والتشخيص وخطة المسكنات مع الوصف",
-          "الاستمرار في إعطاء نفس الدواء وتسجيل الفشل",
-          "ضبط الهدف على صفر ليمكن تحقيقه",
-          "الاستنتاج بأن المريض يبالغ"
+          "الاستمرار في إعطاء المسكن نفسه وتوثيق عدم الفعالية",
+          "تعديل هدف الألم إلى صفر لكي يبدو الهدف محقق",
+          "الاستنتاج بأن المريض يبالغ في الانزعاج المبلغ عنه"
         ],
         correctIndex: 0,
         explanation: "Repeated failure means the pain assessment or the plan is wrong, and both need review.",
@@ -8753,16 +8753,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Across a ward, most mobility goals are unmet after a staffing change. This pattern most likely indicates:",
         questionAr: "في الجناح معظم أهداف الحركة غير محققة بعد تغيير الكوادر. هذا النمط يشير على الأرجح إلى:",
         options: [
-          "that the goals were too easy",
+          "the mobility targets established were not sufficiently challenging",
           "a system problem rather than individual failure",
-          "that patients are unmotivated",
-          "that evaluation should stop"
+          "the patients on the ward lack motivation to participate",
+          "the evaluation process for mobility should be discontinued"
         ],
         optionsAr: [
-          "أن الأهداف كانت سهلة جداً",
+          "أهداف التنقل الموضوعة لم تكن صعبة بما يكفي",
           "مشكلة في النظام وليست فشلاً فردياً",
-          "أن المرضى غير متحمسين",
-          "أن التقويم يجب أن يتوقف"
+          "مرضى القسم يفتقرون للدافع للمشاركة",
+          "يجب إيقاف عملية تقييم التنقل"
         ],
         correctIndex: 1,
         explanation: "Patterns across patients point to resources, staffing or education rather than to individuals.",
@@ -8805,15 +8805,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أفضل وصف للتفكير النقدي في التمريض هو:",
         options: [
           "a set of practised habits of questioning and verifying",
-          "a personality trait some nurses have",
-          "memorising protocols",
-          "following orders without question"
+          "a personality trait that only certain nurses naturally possess",
+          "memorising clinical protocols without understanding rationale",
+          "following prescriber orders without questioning their appropriateness"
         ],
         optionsAr: [
           "مجموعة من العادات الممارَسة للتساؤل والتحقق",
-          "سمة شخصية يمتلكها بعض المرضى",
-          "حفظ البروتوكولات",
-          "اتباع الأوامر دون تساؤل"
+          "سمة شخصية يمتلكها بعض الممرضين فقط بطبيعتهم",
+          "حفظ البروتوكولات السريرية دون فهم المبررات",
+          "اتباع أوامر الواصف دون التشكيك في مدى ملاءمتها"
         ],
         correctIndex: 0,
         explanation: "It is learned and practised, and it shows in everyday verification. It can be taught, observed and improved, which is why students practise it on every placement.",
@@ -8824,16 +8824,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "\"We have always done it this way\" is:",
         questionAr: "عبارة \"فعلناها دائماً بهذه الطريقة\" هي:",
         options: [
-          "a valid rationale",
+          "a valid rationale for continuing current practice",
           "not evidence for practice",
-          "a guideline",
-          "a quality indicator"
+          "a clinical guideline approved by the committee",
+          "a quality indicator of safe patient outcomes"
         ],
         optionsAr: [
-          "مبرراً صالحاً",
+          "مبرر مشروع للاستمرار في الممارسة الحالية",
           "ليست دليلاً للممارسة",
-          "إرشادات",
-          "مؤشراً للجودة"
+          "دليل إكلينيكي معتمد من اللجنة",
+          "مؤشر جودة لنتائج المرضى الآمنة"
         ],
         correctIndex: 1,
         explanation: "Tradition does not establish effectiveness or safety. A habit may be harmless, but it stays a habit until evidence shows it helps patients.",
@@ -8864,15 +8864,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A near miss is valuable because it:",
         questionAr: "الخطأ الكادح قيم لأنه:",
         options: [
-          "proves the nurse was careless",
-          "needs no discussion",
-          "should be removed from the record",
+          "proves the nurse involved was careless and negligent",
+          "needs no discussion since no patient was harmed",
+          "should be removed from the incident reporting record",
           "shows a system weakness before harm occurred"
         ],
         optionsAr: [
-          "يثبت أن الممرض كان مهملاً",
-          "لا يحتاج مناقشة",
-          "يجب إزالته من السجل",
+          "يثبت أن الممرض المعني كان مهملا ومقصرا",
+          "لا يحتاج مناقشة لأن لم يلحق ضرر بالمريض",
+          "يجب إزالته من سجل تقارير الحوادث",
           "يوضح ضعف النظام قبل وقوع الضرر"
         ],
         correctIndex: 3,
@@ -8885,15 +8885,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يُطبق دليل للبالغين على مسن وهن في الثانية والتسعين. على الممرض أن:",
         options: [
           "apply it with judgement, considering frailty and goals of care",
-          "apply it exactly as written",
-          "ignore it completely",
-          "ask the family to choose the treatment"
+          "apply it exactly as written without individualising for frailty",
+          "ignore it completely and create a new plan from scratch",
+          "ask the family to choose the treatment plan themselves"
         ],
         optionsAr: [
           "تطبيقه بحكم مع مراعاة الوهن وأهداف الرعاية",
-          "تطبيقه تماماً كما كتب",
-          "تجاهله بالكامل",
-          "طلب اختيار العلاج من العائلة"
+          "تطبيقه حرفيا كما ورد دون تخصيص للضعف",
+          "تجاهله بالكامل ووضع خطة جديدة من الصفر",
+          "طلب من الأسرة اختيار خطة العلاج بأنفسهم"
         ],
         correctIndex: 0,
         explanation: "Evidence is combined with clinical expertise and the patient’s values rather than applied blindly.",
@@ -8904,16 +8904,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which reasoning error is shown by noticing only findings that confirm a diagnosis?",
         questionAr: "أي خطأ استدلالي يظهر بملاحظة النتائج المؤكدة للتشخيص فقط؟",
         options: [
-          "Overgeneralisation",
+          "Overgeneralisation from a single patient encounter",
           "Selective attention to confirming data",
-          "Confusing sequence with cause",
-          "Reflecting on action"
+          "Confusing temporal sequence with direct causation",
+          "Reflecting on action after the clinical situation ends"
         ],
         optionsAr: [
-          "التعميم المفرط",
+          "التعميم المفرط من مواجهة مريض واحد",
           "الانتباه الانتقائي لبيانات التأكيد",
-          "الخلط بين التسلسل والسبب",
-          "التفكير في الفعل"
+          "الخلط بين التتابع الزمني والسببية المباشرة",
+          "التأمل في الفعل بعد انتهاء الموقف الإكلينيكي"
         ],
         correctIndex: 1,
         explanation: "Ignoring disconfirming cues keeps a wrong hypothesis alive. Deliberately looking for the cue that does not fit is the habit that breaks this error.",
@@ -8924,16 +8924,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nurse checks an unusual medicine order before giving it. This is an example of:",
         questionAr: "يتحقق ممرض من أمر دواء غير معتاد قبل إعطائه. هذا مثال على:",
         options: [
-          "delaying care",
-          "distrusting the doctor",
+          "delaying necessary care while awaiting clarification",
+          "distrusting the prescriber's clinical judgement entirely",
           "verifying an assumption that carries risk",
-          "following the five rights only"
+          "following the five rights checklist without further thought"
         ],
         optionsAr: [
-          "تأخير الرعاية",
-          "عدم ثقة في الطبيب",
+          "تأخير الرعاية اللازمة أثناء انتظار التوضيح",
+          "عدم الثقة في الحكم الإكلينيكي للواصف بالكامل",
           "التحقق من افتراض يحمل خطراً",
-          "اتباع الحقوق الخمسة فقط"
+          "اتباع قائمة التحقق من الحقوق الخمس دون تفكير إضافي"
         ],
         correctIndex: 2,
         explanation: "Checking an order that does not fit is a routine application of critical thinking.",
@@ -8944,15 +8944,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which practice supports learning from an incident?",
         questionAr: "أي ممارسة تدعم التعلم من حادث؟",
         options: [
-          "A private warning to the nurse involved",
-          "Removing the incident from the notes",
-          "Waiting for the annual audit",
+          "Issuing a private verbal warning to the nurse involved only",
+          "Removing the incident documentation from the patient record",
+          "Delaying review until the scheduled annual audit occurs",
           "A team debrief about the conditions that allowed it"
         ],
         optionsAr: [
-          "تحذير خاص للممرض المعني",
-          "إزالة الحادثة من الملاحظات",
-          "انتظار التدقيق السنوي",
+          "إصدار إنذار شفهي خاص للممرضة المعنية فقط",
+          "إزالة توثيق الحادث من سجل المريض الطبي",
+          "تأجيل المراجعة حتى حدوث التدقيق السنوي المجدول",
           "جلسة استخلاص معلومات جماعية للفريق حول الظروف التي سمحت بحدوثه"
         ],
         correctIndex: 3,
@@ -8965,15 +8965,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "تجمع الممارسة المبنية على الدليل البحثَ مع:",
         options: [
           "clinical expertise and patient values",
-          "hospital policy alone",
-          "the nurse’s seniority",
-          "the family’s preference alone"
+          "Relying solely on current hospital policy directives",
+          "Deferring to the nurse’s years of seniority alone",
+          "Following only the family’s stated preference"
         ],
         optionsAr: [
           "الخبرة السريرية وقيم المريض",
-          "سياسة المستشفى وحدها",
-          "أقدمية الممرض",
-          "تفضيل العائلة وحدها"
+          "الاعتماد فقط على سياسات المستشفى الحالية",
+          "الرجوع لسنوات أقدمية الممرضة وحدها",
+          "اتباع تفضيل الأسرة المعلن فقط"
         ],
         correctIndex: 0,
         explanation: "All three elements are needed for a decision that fits this patient.",
@@ -8984,16 +8984,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A colleague says a patient \"looks fine\" while the early warning score has risen. The nurse should:",
         questionAr: "يقول زميل إن المريض \"يبدو بخير\" بينما ارتفعت درجة الإنذار المبكر. على الممرض أن:",
         options: [
-          "accept the colleague’s view because of seniority",
+          "Accepting the colleague’s opinion based on seniority rank",
           "reassess with the colleague and discuss the objective findings",
-          "record both views and wait",
-          "report the colleague for negligence"
+          "Documenting both perspectives and delaying action",
+          "Filing a formal negligence report against the colleague"
         ],
         optionsAr: [
-          "قبول وجهة نظر الزميل بسبب الأقدمية",
+          "قبول رأي الزميل استناداً لرتبة الأقدمية",
           "إعادة التقييم مع الزميل ومناقشة النتائج الموضوعية",
-          "تسجيل وجهتي النظر والانتظار",
-          "الإبلاغ عن الزميل للإهمال"
+          "توثيق المنظورين وتأخير الإجراء اللازم",
+          "تقديم تقرير إهمال رسمي ضد الزميل"
         ],
         correctIndex: 1,
         explanation: "Objective findings and shared reassessment settle the disagreement without blame.",
@@ -9004,16 +9004,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A new practice is introduced with a single small study supporting it. The nurse should:",
         questionAr: "تُدخل ممارسة جديدة بدعم دراسة صغيرة واحدة. على الممرض أن:",
         options: [
-          "adopt it immediately because it is new",
-          "reject all new practices",
+          "Adopting the new practice immediately because it is recent",
+          "Rejecting every newly introduced practice outright",
           "ask about the strength of the evidence and how it applies here",
-          "wait until a colleague uses it first"
+          "Waiting until another colleague implements it first"
         ],
         optionsAr: [
-          "اعتماده فوراً لأنه جديد",
-          "رفض كل الممارسات الجديدة",
+          "تبني الممارسة الجديدة فوراً لحداثتها",
+          "رفض كل ممارسة مقدمة حديثاً تماماً",
           "السؤال عن قوة الدليل وكيف ينطبق هنا",
-          "انتظار استخدام زميل له أولاً"
+          "الانتظار حتى يطبقها زميل آخر أولاً"
         ],
         correctIndex: 2,
         explanation: "Appraising evidence before adopting it protects patients from fashion-driven practice.",
@@ -9024,15 +9024,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nurse realises a decision was wrong after the shift. The most useful response is to:",
         questionAr: "تدرك ممرضة أن قراراً كان خاطئاً بعد الوردية. أنفع استجابة هي:",
         options: [
-          "keep it private to avoid criticism",
-          "change the documentation",
-          "avoid similar patients in future",
+          "Keeping the error private to avoid professional criticism",
+          "Altering the clinical documentation after the shift",
+          "Avoiding future patients with similar presentations",
           "reflect on what cue was missed and share the learning"
         ],
         optionsAr: [
-          "إبقاؤه سراً لتجنب النقد",
-          "تغيير التوثيق",
-          "تجنب المرضى المشابهين مستقبلاً",
+          "إبقاء الخطأ خاصاً لتجنب النقد المهني",
+          "تعديل التوثيق السريري بعد انتهاء الوردية",
+          "تجنب مرضى مستقبليين بعروض سريرية مشابهة",
           "التفكير في القرينة التي فُوتت ومشاركة التعلم"
         ],
         correctIndex: 3,
@@ -9055,16 +9055,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which task should come first on a busy shift?",
         questionAr: "أي مهمة يجب أن تأتي أولاً في وردية مزدحمة؟",
         options: [
-          "Changing a routine dressing",
+          "Replacing a clean dressing on a stable surgical wound site",
           "Reviewing a patient whose early warning score has risen",
-          "Completing discharge paperwork",
-          "Restocking the trolley"
+          "Finalizing the discharge summary for a ready patient",
+          "Replenishing the sterile supplies on the bedside trolley"
         ],
         optionsAr: [
-          "تغيير ضماد روتينيا",
+          "استبدال ضمادة نظيفة على جرح جراحي مستقر في موقعه",
           "تقييم مريض ارتفع تقييم الإنذار المبكر لديه",
-          "إتمام أوراق الخروج",
-          "إعادة تخزين عربة الإسعافات"
+          "إنهاء ملخص الخروج للمريض الذي أصبح جاهزاً للمغادرة",
+          "إعادة تعبئة المستلزمات المعقمة على العربة الجانبية"
         ],
         correctIndex: 1,
         explanation: "Deterioration outranks scheduled and administrative tasks. A rising score signals possible deterioration, so review comes before routine and paperwork tasks.",
@@ -9075,16 +9075,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Delegation requires the right task, circumstance, person, direction and:",
         questionAr: "يتطلب التفويض المهمة والظرف والشخص والتوجيه الصحيح و:",
         options: [
-          "documentation only",
-          "verbal consent",
+          "written documentation",
+          "verbal patient consent",
           "supervision and evaluation",
-          "a written policy"
+          "a signed policy form"
         ],
         optionsAr: [
-          "التوثيق فقط",
-          "الموافقة الشفهية",
+          "التوثيق الكتابي",
+          "موافقة المريض الشفهية",
           "الإشراف والتقييم",
-          "سياسة مكتوبة"
+          "نموذج سياسة موقّع"
         ],
         correctIndex: 2,
         explanation: "Follow-up is the fifth right, without which delegation is unsafe.",
@@ -9116,15 +9116,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "المسؤولية عن مهمة مفوّضة تعود إلى:",
         options: [
           "the nurse who delegated it",
-          "the assistant who performed it",
-          "the ward manager",
-          "the patient"
+          "the aide who performed the task",
+          "the ward manager on duty",
+          "the patient receiving care"
         ],
         optionsAr: [
           "الممرض الذي قام بالتفويض",
-          "المساعد الذي نفذها",
-          "مدير الجناح",
-          "المريض"
+          "المساعد الذي قام بتنفيذ المهمة",
+          "مدير القسم المناوب",
+          "المريض الذي يتلقى الرعاية"
         ],
         correctIndex: 0,
         explanation: "The nurse remains accountable for the outcome of delegated care.",
@@ -9135,16 +9135,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A nurse asks an assistant to check observations and does not follow up. The error is:",
         questionAr: "يطلب ممرض من مساعد فحص الملاحظات ولا يتابع. الخطأ هو:",
         options: [
-          "delegating an inappropriate task",
+          "assigning a task beyond the assistant's scope",
           "delegating without supervision or evaluation",
-          "choosing the wrong person",
-          "giving unclear direction"
+          "selecting a staff member without relevant training",
+          "providing vague instructions without clear parameters"
         ],
         optionsAr: [
-          "تفويض مهمة غير مناسبة",
+          "تفويض مهمة تتجاوز نطاق صلاحيات المساعد",
           "التفويض دون إشراف أو تقييم",
-          "اختيار الشخص الخطأ",
-          "تقديم توجيهات غير واضحة"
+          "اختيار موظف يفتقر إلى التدريب المناسب",
+          "إعطاء تعليمات غامضة تفتقر إلى معايير واضحة"
         ],
         correctIndex: 1,
         explanation: "The fifth right was missing, so the nurse cannot know whether the task was done or what it showed.",
@@ -9155,16 +9155,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which is the best way to start a shift plan?",
         questionAr: "أفضل طريقة لبدء خطة الوردية هي:",
         options: [
-          "Do tasks in the order they are requested",
-          "Start with the easiest tasks",
+          "Execute interventions strictly in the order they are received",
+          "Begin the shift by addressing the least complex clinical duties",
           "Group tasks by patient and time and protect critical observations",
-          "Wait for the ward round before planning"
+          "Delay creating the schedule until the medical team arrives"
         ],
         optionsAr: [
-          "إنجاز المهام بترتيب طلبها",
-          "الابتداد بالمهام الأسهل",
+          "تنفيذ الإجراءات بدقة بالترتيب الذي تم استلامها فيه",
+          "بدء الوردية بمعالجة المهام السريرية الأقل تعقيداً",
           "تجميع المهام حسب المريض والوقت وحماية الملاحظات السريرية الحرجة",
-          "انتظار جولة الجناح قبل التخطيط"
+          "تأجيل إنشاء الجدول حتى وصول الفريق الطبي للعيادة"
         ],
         correctIndex: 2,
         explanation: "Grouping reduces travel and interruptions and protects what must not be missed.",
@@ -9175,15 +9175,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient is deteriorating while a scheduled dressing change is due. The nurse should:",
         questionAr: "مريض يتدهور ويحين موعد تغيير ضماد. على الممرض أن:",
         options: [
-          "complete the dressing first because it is scheduled",
-          "delegate the assessment to an assistant",
-          "do both at once without help",
+          "finish the dressing change because it is already scheduled",
+          "assign the clinical assessment to an unlicensed assistant",
+          "perform the assessment and dressing simultaneously alone",
           "assess and escalate the deterioration and reschedule the dressing"
         ],
         optionsAr: [
-          "إتمام الضماد أولاً لأنه مجدول",
-          "تفويض التقييم لمساعد",
-          "القيام بالأمرين معاً دون مساعدة",
+          "إنهاء تغيير الضمادة لأنها مجدولة مسبقاً",
+          "تفويض التقييم السريري لمساعد غير مرخص",
+          "إجراء التقييم وتغيير الضمادة في وقت واحد بمفردك",
           "تقييم التصعيد والتدهور وإعادة جدولة الضماد"
         ],
         correctIndex: 3,
@@ -9196,15 +9196,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي تعليم لمساعد هو تعليم كامل؟",
         options: [
           "Check Mr Ali’s blood pressure at 14:00 and tell me the reading and his pulse",
-          "Keep an eye on Mr Ali",
-          "Check on bed six when you can",
-          "Do the observations"
+          "Observe Mr Ali closely for any changes in his condition and report them promptly",
+          "Assess the patient in bed six at your earliest convenience and document findings",
+          "Perform the full set of vital sign measurements and record them accurately"
         ],
         optionsAr: [
           "افحص ضغط دم السيد علي الساعة 14:00 وأخبرني بالقرائة ونبضه",
-          "راقب السيد علي",
-          "اطمأن على السرير السادس متى استطعت",
-          "قم بالملاحظات"
+          "راقب السيد علي عن كثب لأي تغيرات في حالته وأبلغ عنها فوراً",
+          "قم بتقييم المريض في السرير السادس في أقرب وقت ممكن وسجل النتائج",
+          "أجرِ مجموعة كاملة من قياسات العلامات الحيوية وسجلها بدقة"
         ],
         correctIndex: 0,
         explanation: "It states the task, the time and what to report back. Vague instructions such as keep an eye on him cannot be checked, timed or handed over safely.",
@@ -9215,16 +9215,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The shift is understaffed and the nurse cannot complete the observations. The nurse should:",
         questionAr: "الوردية تعاني نقص كوادر ولا يستطيع الممرض إكمال الملاحظات. على الممرض أن:",
         options: [
-          "skip the observations silently",
+          "Omit the required observations without informing anyone on the team",
           "report the unsafe workload and ask for help early",
-          "document values from memory later",
-          "leave the tasks for the next shift without telling anyone"
+          "Enter estimated observation values from recall instead of actual measurements",
+          "Transfer all unfinished observation tasks to the oncoming shift without handover"
         ],
         optionsAr: [
-          "تخطي الملاحظات صمتًا",
+          "تجاهل الملاحظات المطلوبة دون إبلاغ أي شخص في الفريق",
           "الإبلاغ عن عبء العمل غير الآمن وطلب المساعدة مبكراً",
-          "توثيق القيم من الذاكرة لاحقاً",
-          "ترك المهام للوردية القادمة دون إخبار أحد"
+          "أدخل قيم الملاحظات المقدرة من الذاكرة بدلاً من القياسات الفعلية",
+          "انقل جميع مهام الملاحظات غير المكتملة للوردية القادمة دون تسليم"
         ],
         correctIndex: 1,
         explanation: "Early reporting allows the team to redistribute work before harm occurs.",
@@ -9235,16 +9235,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An assistant reports that a patient \"seems fine\" but did not record the observations. The nurse should:",
         questionAr: "يقول مساعد إن المريض \"يبدو بخير\" لكنه لم يسجل الملاحظات. على الممرض أن:",
         options: [
-          "accept the report and continue",
-          "record the observations as normal",
+          "Accept the assistant's verbal assurance without verifying the patient's status",
+          "Document the vital signs as within normal limits despite missing data",
           "take the observations personally and assess the patient",
-          "ask the assistant to write a value from memory"
+          "Request the assistant to enter a guessed value for the missing observations"
         ],
         optionsAr: [
-          "قبول التقرير والمتابعة",
-          "تسجيل الملاحظات بشكل طبيعي",
+          "اقبل تأكيد المساعد الشفهي دون التحقق من حالة المريض",
+          "وثق العلامات الحيوية كأنها ضمن الحدود الطبيعية رغم غياب البيانات",
           "أخذ الملاحظات بنفسي وتقييم المريض",
-          "طلب كتابة قيمة من الذاكرة من المساعد"
+          "اطلب من المساعد إدخال قيمة تخمينية للملاحظات المفقودة"
         ],
         correctIndex: 2,
         explanation: "Judgement and verification stay with the nurse, and unrecorded data is no data.",
@@ -9255,15 +9255,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two patients both need attention and one is stable but distressed. The nurse should:",
         questionAr: "مريضان يحتاجان اهتماماً وأحدهما مستقر لكنه متضايق نفسياً. على الممرض أن:",
         options: [
-          "treat the distressed patient first because distress is urgent",
-          "alternate between them",
-          "delegate the unstable patient to an assistant",
+          "attend to the distressed patient first since emotional crisis demands immediate action",
+          "shift attention back and forth between both patients repeatedly",
+          "assign the unstable patient to an unlicensed assistive person",
           "treat the physically unstable patient first and arrange support for the distressed one"
         ],
         optionsAr: [
-          "معالجة المريض المضطرب أولاً لأن الضيق عاجل",
-          "التناوب بينهما",
-          "تفويض المريض غير المستقر لمساعد",
+          "رعاية المريض المضطرب أولاً لأن الأزمة العاطفية تتطلب إجراءً فورياً",
+          "تحويل الانتباه ذهاباً وإياباً بين المريضين بشكل متكرر",
+          "تكليف الشخص المساعد غير المرخص بالمريض غير المستقر",
           "معالجة المريض غير المستقر جسدياً أولاً وترتيب الدعم للمتضايق"
         ],
         correctIndex: 3,
@@ -9276,15 +9276,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "تطلب أسرة من الممرض شرح تشخيص جديد بينما ينتظر ثلاثة مرضى أدويتهم. أفضل رد هو:",
         options: [
           "arrange a specific time soon and address any immediate concern now",
-          "explain in detail immediately",
-          "say there is no time at all",
-          "ask the assistant to explain the diagnosis"
+          "provide a comprehensive explanation of the diagnosis right now",
+          "inform the family no time exists for discussion whatsoever",
+          "request the nursing assistant to clarify the new diagnosis"
         ],
         optionsAr: [
           "ترتيب وقت محدد قريب ومعالجة أي مخاوف فورية الآن",
-          "الشرح بالتفصيل فوراً",
-          "القول بأنه لا توجد فرصة للوقت نهائياً",
-          "طلب شرح التشخيص من المساعد"
+          "تقديم شرح شامل للتشخيص في الوقت الحالي",
+          "إخبار العائلة بعدم وجود وقت للمناقشة على الإطلاق",
+          "طلب مساعد الممرض لتوضيح التشخيص الجديد"
         ],
         correctIndex: 0,
         explanation: "A scheduled time protects both the teaching and the medicine round, and immediate concerns are not deferred.",
@@ -9306,16 +9306,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Sepsis is best defined as:",
         questionAr: "أفضل تعريف للإنتان هو:",
         options: [
-          "any infection with a fever",
-          "bacteria in the bloodstream only",
+          "any infection accompanied by a fever and elevated white count",
+          "bacteria isolated only from the bloodstream cultures",
           "life-threatening organ dysfunction from a dysregulated response to infection",
-          "an allergic reaction to antibiotics"
+          "an allergic reaction triggered by antibiotic therapy"
         ],
         optionsAr: [
-          "أي عدوى مصحوبة بحمى",
-          "البكتيريا في مجرى الدم فقط",
+          "أي عدوى مصحوبة بحمى وارتفاع في عدد الكريات البيض",
+          "بكتيريا معزولة فقط من مزارع مجرى الدم",
           "خلل وظيفي في الأعضاء مهدد للحياة ناتج عن استجابة غير منظمة للعدوى",
-          "رد فعل تحسسي للمضادات الحيوية"
+          "رد فعل تحسسي ناتج عن العلاج بالمضادات الحيوية"
         ],
         correctIndex: 2,
         explanation: "The definition centres on organ dysfunction caused by the response to infection.",
@@ -9347,15 +9347,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي مريض قد يكون لديه إنتان دون حمى؟",
         options: [
           "An older adult with a weakened immune response",
-          "A healthy teenager with a sprained ankle",
-          "A child with chickenpox and a rash",
-          "An adult with a fresh laceration"
+          "A healthy teenager with a sprained ankle injury",
+          "A child with chickenpox and a vesicular rash",
+          "An adult with a fresh laceration on the forearm"
         ],
         optionsAr: [
           "مسن ذو استجابة مناعية ضعيفة",
           "مراهق سليم يعاني من التواء في الكاحل",
-          "طفل مصاب بجدري الماء وطفح جلدي",
-          "بالغ يعاني من جرح طازج"
+          "طفل مصاب بجدري الماء وطفح حويصلي",
+          "بالغ يعاني من جرح طازج في الساعد"
         ],
         correctIndex: 0,
         explanation: "Older and immunocompromised patients often do not mount a fever.",
@@ -9366,16 +9366,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Septic shock is present when the patient needs:",
         questionAr: "توجد الصدمة الإنتانية عندما يحتاج المريض إلى:",
         options: [
-          "oral antibiotics",
+          "oral antibiotics prescribed for the identified organism",
           "vasopressors to maintain blood pressure after fluids",
-          "a wound dressing",
-          "oxygen alone"
+          "a sterile wound dressing applied to the incision site",
+          "oxygen therapy delivered via nasal cannula only"
         ],
         optionsAr: [
-          "المضادات الحيوية الفموية",
+          "مضادات حيوية فموية موصوفة للكائن المحدد",
           "مُقبضات الأوعية الدموية للحفاظ على ضغط الدم بعد السوائل",
-          "ضمادة الجرح",
-          "الأكسجين بمفرده"
+          "ضمادة معقمة توضع على موقع الشق الجراحي",
+          "علاج بالأكسجين عبر قنية أنفية فقط"
         ],
         correctIndex: 1,
         explanation: "Persistent hypotension requiring vasopressors after fluid resuscitation defines septic shock.",
@@ -9386,16 +9386,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with suspected sepsis is due antibiotics. Blood cultures are ordered. The nurse should:",
         questionAr: "مريض بإنتان مشتبه ويحين موعد المضادات، والمزارع مطلوبة. على الممرض أن:",
         options: [
-          "delay antibiotics until cultures return",
-          "give antibiotics and skip cultures",
+          "delay antibiotics until culture results are reported",
+          "give antibiotics and omit the blood culture draw",
           "take cultures promptly and give antibiotics within the protocol time",
-          "wait for the next shift"
+          "wait for the oncoming shift to obtain cultures"
         ],
         optionsAr: [
-          "تأخير المضادات الحيوية حتى تظهر نتائج المزرعة",
-          "إعطاء المضادات الحيوية وتخطي المزارع",
+          "تأخير المضادات الحيوية حتى صدور نتائج المزارع",
+          "إعطاء المضادات الحيوية وتجاهل سحب المزارع الدموية",
           "أخذ المزرعة فوراً وإعطاء المضادات الحيوية ضمن وقت البروتوكول",
-          "انتظار الوردية القادمة"
+          "الانتظار حتى يحضر الوردية القادمة لأخذ المزارع"
         ],
         correctIndex: 2,
         explanation: "Cultures are taken quickly so they do not delay treatment, and treatment time is the priority.",
@@ -9427,15 +9427,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بقسطرة بولية يصاب بإنتان. التحكم بالمصدر يعني:",
         options: [
           "removing or changing the infected device",
-          "increasing the antibiotic dose",
-          "giving more fluids",
-          "monitoring the temperature"
+          "increasing the prescribed antibiotic dose amount",
+          "administering additional intravenous fluid boluses",
+          "monitoring the patient temperature every hour"
         ],
         optionsAr: [
           "إزالة أو تغيير الجهاز المصاب",
-          "زيادة جرعة المضاد الحيوي",
-          "إعطاء المزيد من السوائل",
-          "مراقبة درجة الحرارة"
+          "زيادة جرعة المضاد الحيوي الموصوفة",
+          "إعطاء دفعات إضافية من السوائل الوريدية",
+          "مراقبة حرارة المريض كل ساعة"
         ],
         correctIndex: 0,
         explanation: "An infected device keeps seeding infection until it is removed or replaced.",
@@ -9446,16 +9446,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which response after fluid resuscitation indicates improvement?",
         questionAr: "أي استجابة بعد الإنعاش بالسوائل تدل على التحسن؟",
         options: [
-          "Falling urine output with rising lactate",
+          "Falling urine output with rising lactate levels",
           "Rising urine output with falling lactate",
-          "A stable pulse with mottled skin",
-          "A rising respiratory rate with confusion"
+          "A stable pulse with cool mottled skin appearance",
+          "A rising respiratory rate with new confusion"
         ],
         optionsAr: [
-          "انخفاض إخراج البول مع ارتفاع اللاكتات",
+          "انخفاض مخرجات البول مع ارتفاع مستويات اللاكتات",
           "ارتفاع إخراج البول مع انخفاض اللاكتات",
-          "نبض مستقر مع جلد متبقع",
-          "ارتفاع معدل التنفس مع الارتباك"
+          "نبض مستقر مع مظهر جلد بارد مرقش",
+          "ارتفاع معدل التنفس مع ارتباك جديد"
         ],
         correctIndex: 1,
         explanation: "Better perfusion shows in urine output and lactate clearance.",
@@ -9466,16 +9466,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Why do the times of recognition and treatment matter?",
         questionAr: "لماذا تهم أوقات التعرف والعلاج؟",
         options: [
-          "They are needed for billing",
-          "They replace the observations",
+          "They are required for accurate billing and reimbursement coding documentation",
+          "They replace the clinical observations recorded during patient assessment",
           "Delay directly affects survival and the times document the response",
-          "They determine the antibiotic choice"
+          "They determine the specific antibiotic choice for the infection source"
         ],
         optionsAr: [
-          "إنه مطلوب للفوترة",
-          "إنها تحل محل الملاحظات",
+          "مطلوبة لترميز الفوترة والتعويض الدقيق في الوثائق",
+          "تحل محل الملاحظات السريرية المسجلة أثناء تقييم المريض",
           "التأخير يؤثر بشكل مباشر على البقاء والأوقات توثق الاستجابة",
-          "تحدد اختيار المضاد الحيوي"
+          "تحدد اختيار المضاد الحيوي المحدد لمصدر العدوى"
         ],
         correctIndex: 2,
         explanation: "Time to antibiotics is a mortality determinant, and the record shows whether care was timely.",
@@ -9486,15 +9486,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A young adult with flu-like symptoms has mottled skin, a lactate of 4 and a blood pressure of 92/60. The nurse should:",
         questionAr: "شاب بأعراض شبيهة بالإنفلونزا لديه جلد متبقع ولاكتات 4 وضغط 92/60. على الممرض أن:",
         options: [
-          "give paracetamol and reassess in four hours",
-          "assume a viral illness and discharge",
-          "wait for the lactate to be repeated",
+          "Administer paracetamol for fever and reassess the patient in four hours",
+          "Assume a viral illness is present and discharge the patient home",
+          "Wait for the lactate level to be repeated before taking action",
           "treat this as possible septic shock and escalate immediately"
         ],
         optionsAr: [
-          "إعطاء الباراسيتامول وإعادة التقييم خلال أربع ساعات",
-          "افتراض وجود مرض فيروسي والخروج",
-          "انتظار تكرار اللاكتات",
+          "إعطاء باراسيتامول للحمى وإعادة تقييم المريض بعد أربع ساعات",
+          "افتراض وجود مرض فيروسي وخروج المريض للمنزل",
+          "انتظار تكرار مستوى اللاكتات قبل اتخاذ إجراء",
           "التعامل مع هذا كصدمة إنتانية محتملة والتصعيد فوراً"
         ],
         correctIndex: 3,
@@ -9507,15 +9507,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بإنتان يتحسن على المضادات لكنه في اليوم الثالث يصبح محموماً بمصدر جديد. على الممرض أن:",
         options: [
           "look for an uncontrolled source such as an abscess or a new line infection",
-          "assume the antibiotic is ineffective and stop it",
-          "continue the same plan without reassessment",
-          "record a relapse and wait"
+          "Assume the antibiotic is ineffective and discontinue the current therapy",
+          "Continue the same management plan without clinical reassessment",
+          "Document a clinical relapse in the notes and wait for review"
         ],
         optionsAr: [
           "البحث عن مصدر غير منضبط مثل الخراج أو عدوى خط جديدة",
-          "افتراض أن المضاد الحيوي غير فعال وإيقافه",
-          "متابعة نفس الخطة دون إعادة تقييم",
-          "تسجيل الانتكاسة والانتظار"
+          "افتراض عدم فعالية المضاد الحيوي وإيقاف العلاج الحالي",
+          "استمرار نفس خطة الإدارة دون إعادة تقييم سريري",
+          "توثيق انتكاسة سريرية في الملاحظات وانتظار المراجعة"
         ],
         correctIndex: 0,
         explanation: "A new fever during treatment suggests a source that has not been controlled or a new infection.",
@@ -9526,16 +9526,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient with pneumonia has a normal temperature, a pulse of 100 and new confusion. The most appropriate action is to:",
         questionAr: "مريض مسن بالالتهاب الرئوي حرارته طبيعية ونبضه 100 ولديه تشوش جديد. أنسب إجراء هو:",
         options: [
-          "record the confusion as age-related",
+          "Record the new confusion as an expected age-related cognitive change",
           "screen for sepsis and escalate for urgent assessment",
-          "wait for a fever before acting",
-          "reduce the observation frequency"
+          "Wait for a fever to develop before initiating any clinical action",
+          "Reduce the frequency of routine vital sign observations for comfort"
         ],
         optionsAr: [
-          "تسجيل التشوش كأمر متعلق بالعمر",
+          "تسجيل الارتباك الجديد كتغير معرفي متوقع مرتبط بالعمر",
           "فحص الإنتان والتصعيد للتقييم العاجل",
-          "انتظار الحمى قبل التصرف",
-          "تقليل وتيرة الملاحظة"
+          "انتظار تطور الحمى قبل بدء أي إجراء سريري",
+          "تقليل تكرار مراقبة العلامات الحيوية الروتينية للراحة"
         ],
         correctIndex: 1,
         explanation: "Confusion and tachycardia without fever are a recognised sepsis presentation in older adults.",
@@ -9557,15 +9557,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Falls risk should be reassessed:",
         questionAr: "يجب إعادة تقييم خطر السقوط:",
         options: [
-          "only on admission",
-          "only after a fall",
-          "once a week",
+          "only during the initial admission assessment period",
+          "only after the patient has already fallen",
+          "on a fixed weekly schedule regardless of status",
           "after any change in condition or medicines"
         ],
         optionsAr: [
-          "فقط عند القبول",
-          "فقط بعد السقوط",
-          "مرة في الأسبوع",
+          "فقط أثناء تقييم القبول المبدئي",
+          "فقط بعد أن يسقط المريض فعليًا",
+          "وفق جدول أسبوعي ثابت بغض النظر عن الحالة",
           "بعد أي تغير في الحالة أو الأدوية"
         ],
         correctIndex: 3,
@@ -9578,15 +9578,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي عامل خارجي لخطر السقوط؟",
         options: [
           "A wet bathroom floor",
-          "Muscle weakness",
-          "Low vision",
-          "Postural hypotension"
+          "Generalized muscle weakness",
+          "Uncorrected low vision impairment",
+          "Symptomatic postural hypotension episodes"
         ],
         optionsAr: [
           "أرضية حمام مبللة",
-          "ضعف العضلات",
-          "ضعف الرؤية",
-          "انخفاض ضغط الدم الانتصابي"
+          "ضعف عضلي معمّم",
+          "ضعف بصر غير مصحح",
+          "نوبات هبوط ضغط انتصابي عرضية"
         ],
         correctIndex: 0,
         explanation: "It belongs to the environment rather than to the patient. Extrinsic factors can often be fixed at once by drying the floor and improving lighting and footwear.",
@@ -9597,16 +9597,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which intervention reduces falls risk?",
         questionAr: "أي تدخل يقلل خطر السقوط؟",
         options: [
-          "Restraining the patient at night",
+          "Applying physical restraints to the patient overnight",
           "Keeping the call bell within reach and the bed at its lowest height",
-          "Leaving the bathroom light off to encourage sleep",
-          "Removing the walking aid to encourage independence"
+          "Turning off the bathroom light to promote sleep",
+          "Taking away the walking aid to foster independence"
         ],
         optionsAr: [
-          "تقييد المريض ليلاً",
+          "تطبيق قيود بدنية على المريض ليلًا",
           "إبقاء جرس الاستدعاء في المتناول والسرير في أدنى ارتفاع له",
           "إطفاء ضوء الحمام لتشجيع النوم",
-          "إزالة مساعدة المشي لتشجيع الاستقلالية"
+          "إزالة وسيلة المشي لتعزيز الاستقلالية"
         ],
         correctIndex: 1,
         explanation: "Those measures reduce the chance of an unassisted attempt and the height of any fall.",
@@ -9617,16 +9617,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Restraints are avoided in confused patients because they:",
         questionAr: "يُتجنب التقييد في المرضى المشوشين لأنه:",
         options: [
-          "cost too much",
-          "need no supervision",
+          "incur excessive material and staffing costs",
+          "eliminate the need for close supervision",
           "increase injury and agitation",
-          "are never documented"
+          "require no formal documentation at all"
         ],
         optionsAr: [
-          "تكلف الكثير",
-          "لا تحتاج إلى إشراف",
+          "تتسبب في تكاليف مادية وبشرية باهظة",
+          "تلغي الحاجة إلى إشراف وثيق",
           "تزيد الإصابات والاضطراب",
-          "لا توثق أبداً"
+          "لا تتطلب أي توثيق رسمي على الإطلاق"
         ],
         correctIndex: 2,
         explanation: "Restraints raise the risk of injury, delirium and deconditioning.",
@@ -9637,15 +9637,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient on a diuretic becomes dizzy on standing. The nurse should:",
         questionAr: "مريض على مدر بول يصبح دائراً عند الوقوف. على الممرض أن:",
         options: [
-          "advise the patient to walk more quickly",
-          "stop the diuretic without an order",
-          "record the dizziness only",
+          "encourage the patient to ambulate more rapidly",
+          "discontinue the diuretic without a prescriber order",
+          "document the dizziness without further action",
           "check lying and standing blood pressure and plan toileting assistance"
         ],
         optionsAr: [
-          "نصح المريض بالمشي بشكل أسرع",
-          "إيقاف مدر البول بدون أمر طبي",
-          "تسجيل الدوار فقط",
+          "تشجيع المريض على المشي بسرعة أكبر",
+          "إيقاف مدر البول دون أمر من الواصف",
+          "توثيق الدوخة دون اتخاذ إجراء إضافي",
           "فحص ضغط الدم في وضعية الاستلقاء والوقوف والتخطيط لمساعدة الذهاب للحمام"
         ],
         correctIndex: 3,
@@ -9658,15 +9658,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي مريض لديه أعلى خطر سقوط؟",
         options: [
           "A patient with confusion, a previous fall and a sedative at night",
-          "A patient with a healed ankle sprain",
-          "A patient awaiting a blood test",
-          "A patient with a stable chronic illness and no aids"
+          "A patient recovering from a healed ankle sprain",
+          "A patient waiting for a routine blood test",
+          "A patient with stable chronic disease and no aids"
         ],
         optionsAr: [
           "مريض يعاني من تشوش، وسقوط سابق، ومهدئ ليلاً",
-          "مريض يعاني من التواء كاحل ملتئم",
-          "مريض ينتظر إجراء تحليل دم",
-          "مريض يعاني من مرض مزمن مستقر وبدون مساعدات"
+          "مريض يتعافى من التواء كاحل شُفي",
+          "مريض ينتظر فحص دم روتيني",
+          "مريض بمرض مزمن مستقر دون وسائل مساعدة"
         ],
         correctIndex: 0,
         explanation: "Multiple intrinsic and treatment factors together produce the highest risk.",
@@ -9677,16 +9677,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient is found on the floor after an unwitnessed fall. The first action is to:",
         questionAr: "يُوجد مريض على الأرض بعد سقوط غير مشهود. الإجراء الأول هو:",
         options: [
-          "help the patient up immediately",
+          "Assess the patient for injury and consciousness without moving them, then call for help immediately",
           "assess for injury and consciousness without moving them, and call for help",
-          "document the fall before assessment",
-          "ask the patient why they got up"
+          "Complete the fall incident documentation thoroughly before performing any clinical assessment",
+          "Question the patient about their reason for getting up before checking for injuries"
         ],
         optionsAr: [
-          "مساعدة المريض على النهوض فوراً",
+          "تقييم المريض للإصابات والوعي دون تحريكه، ثم طلب المساعدة فوراً",
           "تقييم الإصابة والوعي دون تحريك المريض، وطلب المساعدة",
-          "توثيق السقوط قبل التقييم",
-          "سؤال المريض عن سبب نهوضه"
+          "إكمال توثيق حادث السقوط بدقة قبل إجراء أي تقييم سريري",
+          "سؤال المريض عن سبب نهوضه قبل فحص الإصابات"
         ],
         correctIndex: 1,
         explanation: "Moving a patient with a possible fracture or spinal injury can cause further harm.",
@@ -9697,16 +9697,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding after a fall needs the most urgent attention?",
         questionAr: "أي نتيجة بعد السقوط تحتاج أسرع اهتمام؟",
         options: [
-          "A small bruise on the forearm",
-          "A complaint of mild knee soreness",
+          "A small bruise noted on the forearm during the post-fall skin inspection",
+          "A complaint of mild knee soreness reported by the patient after the fall",
           "A headache and drowsiness in a patient on warfarin",
-          "A request for a different pillow"
+          "A request for a different pillow to improve comfort while resting in bed"
         ],
         optionsAr: [
-          "كدمة صغيرة على الساعد",
-          "شكوى من ألم خفيف في الركبة",
+          "كدمة صغيرة ملاحظة على الساعد أثناء فحص ما بعد السقوط",
+          "شكوى من ألم خفيف في الركبة أبلغ عنها المريض بعد السقوط",
           "صداع ونعاس لدى مريض يتناول الوارفارين",
-          "طلب وسادة مختلفة"
+          "طلب وسادة مختلفة لتحسين الراحة أثناء الاستلقاء في السرير"
         ],
         correctIndex: 2,
         explanation: "Anticoagulation with a head strike risks intracranial bleeding, and drowsiness is a warning sign.",
@@ -9717,15 +9717,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A confused patient keeps trying to climb out of bed. The best initial approach is to:",
         questionAr: "مريض مشوش يحاول الخروج من السرير باستمرار. أفضل نهج أولي هو:",
         options: [
-          "apply wrist restraints",
-          "raise all four side rails",
-          "give a sedative every night",
+          "Apply bilateral wrist restraints to prevent the patient from climbing out of bed",
+          "Raise all four side rails to create a physical barrier against bed exit attempts",
+          "Administer a scheduled nightly sedative medication to reduce agitation and wandering",
           "address the cause of agitation and use a sensor with closer supervision"
         ],
         optionsAr: [
-          "تطبيق قيود الرسغ",
-          "رفع جوانب السرير الأربعة",
-          "إعطاء مهدئ كل ليلة",
+          "تطبيق قيود على المعصمين لمنع المريض من تسلق السرير",
+          "رفع القضبان الجانبية الأربعة لإنشاء حاجز مادي ضد محاولات الخروج",
+          "إعطاء دواء مهدئ ليلي مجدول لتقليل الهياج والتجول",
           "معالجة سبب الاضطراب واستخدام مستشعر مع إشراف أقرب"
         ],
         correctIndex: 3,
@@ -9738,15 +9738,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض بمفصل ورك صناعي يسقط ويذكر ألماً شديداً في الورك مع قصر الساق. على الممرض أن:",
         options: [
           "keep the patient still and escalate for suspected fracture or dislocation",
-          "help the patient walk to check the joint",
-          "apply traction to straighten the leg",
-          "give analgesia and reassess tomorrow"
+          "Assist the patient to ambulate briefly to evaluate hip joint stability and weight-bearing",
+          "Apply manual traction to the affected leg to correct the apparent shortening deformity",
+          "Administer prescribed analgesia and defer further clinical reassessment until tomorrow"
         ],
         optionsAr: [
           "إبقاء المريض ساكناً وإبلاغ الفريق الطبي للاشتباه في حدوث كسر أو خلع",
-          "مساعدة المريض على المشي لفحص المفصل",
-          "تطبيق الشد لتعديل الساق",
-          "إعطاء مسكن وإعادة التقييم غداً"
+          "مساعدة المريض على المشي لفترة وجيزة لتقييم ثبات مفصل الورك وتحمل الوزن",
+          "تطبيق شد يدوي على الساق المصابة لتصحيح تشوه التقصير الظاهري",
+          "إعطاء مسكنات الألم الموصوفة وتأجيل إعادة التقييم السريري حتى الغد"
         ],
         correctIndex: 0,
         explanation: "Shortening with severe pain after arthroplasty suggests fracture or dislocation, and movement could worsen it.",
@@ -9757,16 +9757,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A fall occurs at night and the nurse had documented \"high falls risk, call bell in reach\". The review should ask:",
         questionAr: "يحدث سقوط ليلاً وقد سجل الممرض \"خطر سقوط عالٍ والجرس في المتناول\". يجب أن تسأل المراجعة:",
         options: [
-          "who should be disciplined",
+          "Identify which specific staff member should face disciplinary action for the fall incident",
           "whether the documented plan was actually carried out and what was missing",
-          "whether the documentation was necessary",
-          "whether the patient should be moved to another ward"
+          "Determine if the high-risk documentation entry was clinically justified and necessary",
+          "Decide whether the patient requires transfer to a different ward for closer monitoring"
         ],
         optionsAr: [
-          "من الذي يجب تأديبه",
+          "تحديد عضو الطاقم المحدد الذي يجب أن يواجه إجراء تأديبياً بسبب حادث السقوط",
           "ما إذا كانت الخطة الموثقة قد نُفذت بالفعل وما الذي كان مفقوداً",
-          "ما إذا كان التوثيق ضرورياً",
-          "ما إذا كان يجب نقل المريض إلى جناح آخر"
+          "تحديد ما إذا كان إدخال التوثيق عالي الخطورة مبرراً سريرياً وضرورياً",
+          "اتخاذ قرار بشأن حاجة المريض للنقل إلى جناح مختلف للمراقبة الأقرب"
         ],
         correctIndex: 1,
         explanation: "A gap between the documented plan and the delivered care is the commonest system finding.",
@@ -9777,16 +9777,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "An older patient with no previous falls wants to walk to the toilet alone at night. The nurse should:",
         questionAr: "مريض مسن بلا سقوط سابق يريد المشي إلى الحمام وحده ليلاً. على الممرض أن:",
         options: [
-          "forbid walking at night",
-          "restrain the patient to prevent a fall",
+          "Prohibit the patient from ambulating independently during night hours to eliminate fall risk",
+          "Apply physical restraints to the patient to prevent any attempts to get out of bed",
           "negotiate assistance, provide a clear lit path and reassess the risk with the patient",
-          "remove the walking aid so they cannot try"
+          "Remove the walking aid from the bedside to make independent ambulation impossible"
         ],
         optionsAr: [
-          "منع المشي ليلاً",
-          "تقييد المريض لمنع السقوط",
+          "منع المريض من المشي بشكل مستقل خلال ساعات الليل لإزالة خطر السقوط",
+          "تطبيق قيود بدنية على المريض لمنع أي محاولات للخروج من السرير",
           "التفاوض بشأن المساعدة، وتوفير مسار مضاء بوضوح وإعادة تقييم الخطر مع المريض",
-          "إزالة مساعدة المشي حتى لا يحاول ذلك"
+          "إزالة أداة المشي من جانب السرير لجعل المشي المستقل مستحيلاً"
         ],
         correctIndex: 2,
         explanation: "Negotiated assistance respects autonomy and reduces risk better than prohibition.",
@@ -9809,15 +9809,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "الفائدة الرئيسية للتسليم عند السرير هي:",
         options: [
           "the patient hears the plan and can correct errors",
-          "it is faster than a written handover",
-          "it removes the need for documentation",
-          "it keeps visitors informed"
+          "it takes less time than a written shift report",
+          "it does not replace the required written record",
+          "it may keep visitors updated on the care plan"
         ],
         optionsAr: [
           "يسمع المريض الخطة ويمكنه تصحيح الأخطاء",
-          "هو أسرع من التسليم المكتوب",
-          "يزيل الحاجة إلى التوثيق",
-          "يبقي الزوار على اطلاع"
+          "تستغرق وقتًا أقل من تقرير التسليم المكتوب",
+          "لا تغني عن السجل المكتوب المطلوب",
+          "قد تبقي الزوار مطلعين على خطة الرعاية"
         ],
         correctIndex: 0,
         explanation: "The patient becomes a participant and errors are caught in real time.",
@@ -9848,16 +9848,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which item belongs in the safety check at the bedside?",
         questionAr: "أي بند ينتمي إلى فحص السلامة عند السرير؟",
         options: [
-          "The patient’s occupation",
-          "The ward menu",
+          "the patient's current job or occupation",
+          "the daily ward menu for meal selection",
           "Identification band and allergy status",
-          "The visitor list"
+          "the list of approved visitors for today"
         ],
         optionsAr: [
-          "مهنة المريض",
-          "قائمة طعام الجناح",
+          "مهنة المريض الحالية أو عمله",
+          "قائمة الوجبات اليومية لاختيار الطعام",
           "شريط التحديد وحالة الحساسية",
-          "قائمة الزوار"
+          "قائمة الزوار المعتمدين لليوم"
         ],
         correctIndex: 2,
         explanation: "Identification and allergies are verified with a second pair of eyes. Wrong-patient and allergy errors are prevented at the bedside, not discovered after the medicine is given.",
@@ -9868,15 +9868,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient declines bedside handover. The nurse should:",
         questionAr: "مريض يرفض التسليم عند السرير. على الممرض أن:",
         options: [
-          "insist because it is policy",
-          "hand over in front of the visitors instead",
-          "skip the handover entirely",
+          "insist on bedside handover because policy requires it",
+          "conduct the handover while visitors remain present",
+          "omit the handover completely for this shift",
           "respect the decision and hand over away from the bed"
         ],
         optionsAr: [
-          "يصر لأنه سياسة",
-          "يسلم أمام الزوار بدلاً من ذلك",
-          "يتخطى التسليم تماماً",
+          "الإصرار على التسليم بجانب السرير لأن السياسة تقتضيه",
+          "إجراء التسليم بينما الزوار حاضرون",
+          "إلغاء التسليم بالكامل لهذه الوردية",
           "يحترم القرار ويسلم بعيداً عن السرير"
         ],
         correctIndex: 3,
@@ -9889,15 +9889,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "يقول المريض إن التسليم يصف الساق الخطأ كالجانب المُجرى عليه. على الممرض أن:",
         options: [
           "check the record and correct the handover immediately",
-          "reassure the patient that the record is right",
-          "continue and check later",
-          "ask the family to confirm"
+          "reassure the patient that the chart is correct",
+          "proceed with handover and verify the detail later",
+          "ask the relatives to confirm the operated side"
         ],
         optionsAr: [
           "يفحص السجل ويصحح التسليم فوراً",
-          "يطمئن المريض بأن السجل صحيح",
-          "يستمر ويتحقق لاحقاً",
-          "يطلب من العائلة التأكيد"
+          "طمأنة المريض بأن السجل صحيح",
+          "متابعة التسليم والتحقق من التفصيل لاحقًا",
+          "سؤال الأقارب لتأكيد الجانب الذي أجريت عليه العملية"
         ],
         correctIndex: 0,
         explanation: "The patient is often right about their own body, and the error must be corrected before care continues.",
@@ -9908,16 +9908,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A new cancer diagnosis has not yet been discussed with the patient. The nurse should:",
         questionAr: "تشخيص سرطان جديد لم يُناقش مع المريض بعد. على الممرض أن:",
         options: [
-          "mention it quietly at the bedside",
+          "state the new cancer diagnosis in a low voice while standing at the bedside",
           "discuss it away from the bedside and say only what the patient knows at the bed",
-          "tell the patient during handover",
-          "leave it out of the handover entirely"
+          "disclose the recent malignancy finding to the patient during the handover report",
+          "omit the new cancer diagnosis entirely from the verbal handover communication"
         ],
         optionsAr: [
-          "يذكره بهدوء عند السرير",
+          "اذكر تشخيص السرطان الجديد بصوت منخفض وأنت تقف بجانب السرير",
           "يناقشه بعيداً عن السرير ويقول فقط ما يعرفه المريض عند السرير",
-          "يخبر المريض أثناء التسليم",
-          "يحذفه من التسليم تماماً"
+          "أفصح عن اكتشاف الورم الأخير للمريض أثناء تقرير التسليم",
+          "استبعد تشخيص السرطان الجديد بالكامل من التواصل الشفهي للتسليم"
         ],
         correctIndex: 1,
         explanation: "Disclosure is the treating team’s responsibility, and the handover must not reveal it accidentally.",
@@ -9928,16 +9928,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which situation requires the handover to move outside the room?",
         questionAr: "أي موقف يستلزم نقل التسليم خارج الغرفة؟",
         options: [
-          "A patient who is asleep after a settled night",
-          "A patient who asks a question",
+          "a patient sleeping soundly after a quiet night",
+          "a patient who wants to ask a clinical question",
           "A patient in isolation precautions for a resistant organism",
-          "A patient with a visitor present"
+          "a patient who currently has a visitor present"
         ],
         optionsAr: [
-          "مريض نائم بعد ليلة هادئة",
-          "مريض يطرح سؤالاً",
+          "مريض نائم بعمق بعد ليلة هادئة",
+          "مريض يرغب في طرح سؤال سريري",
           "مريض في احتياطات العزل لكائنات مقاومة",
-          "مريض مع وجود زائر"
+          "مريض يوجد لديه زائر حاليًا"
         ],
         correctIndex: 2,
         explanation: "Isolation requires the discussion to happen without entering or lingering in the room.",
@@ -9948,15 +9948,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "What makes bedside handover efficient?",
         questionAr: "ما الذي يجعل التسليم عند السرير فعالاً؟",
         options: [
-          "A long discussion at each bed",
-          "Skipping the safety checks",
-          "Doing it only for complex patients",
+          "Extended clinical debate at each bedside station",
+          "Omitting mandatory safety verification steps entirely",
+          "Limiting the process solely to complex case patients",
           "A fixed structure and a few minutes per patient"
         ],
         optionsAr: [
-          "مناقشة طويلة عند كل سرير",
-          "تخطي فحوصات السلامة",
-          "القيام بذلك فقط للمرضى المعقدين",
+          "نقاش سريري مطول عند كل سرير",
+          "تخطي خطوات التحقق الإلزامية للسلامة",
+          "حصر العملية في حالات المرضى المعقدة فقط",
           "هيكل ثابت وبضع دقائق لكل مريض"
         ],
         correctIndex: 3,
@@ -9969,15 +9969,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي عبارة تشرك المريض أفضل إشراك؟",
         options: [
           "This is my colleague who will care for you today; is there anything you want to add?",
-          "We will discuss you now, please wait quietly",
-          "You do not need to listen to this",
-          "We will talk about you at the desk"
+          "We will review your case now; please remain silent and listen without interrupting",
+          "You are not required to listen to this handover discussion at all",
+          "We will discuss your care plan at the nursing station desk instead"
         ],
         optionsAr: [
           "هذا زميلي الذي سيعتبي... [تجاهل الخطأ البشري] هذا زميلي الذي سيعتني بك اليوم؛ هل هناك أي شيء تريد إضافته؟",
-          "سنناقش أمرك الآن، يرجى الانتظار بهدوء",
-          "لا تحتاج إلى الاستماع إلى هذا",
-          "سنتحدث عنك في المكتب"
+          "سنراجع حالتك الآن؛ يرجى البقاء صامتاً والاستماع دون مقاطعة",
+          "لست مطالباً بالاستماع إلى نقاش التسليم هذا على الإطلاق",
+          "سنناقش خطة رعايتك في مكتب محطة التمريض بدلاً من ذلك"
         ],
         correctIndex: 0,
         explanation: "It introduces the incoming nurse and invites the patient into the conversation.",
@@ -9988,16 +9988,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "During bedside handover the incoming nurse notices a pressure area not mentioned. The nurse should:",
         questionAr: "أثناء التسليم عند السرير يلاحظ الممرض القادم منطقة ضغط لم تُذكر. على الممرض أن:",
         options: [
-          "mention it after the round",
+          "Defer reporting the pressure area until after the bedside round concludes",
           "inspect it together, document it and add it to the plan",
-          "assume it is known",
-          "record it in the notes without telling anyone"
+          "Presume the wound is already documented and known to the team",
+          "Chart the finding silently in the record without verbal communication"
         ],
         optionsAr: [
-          "يذكرها بعد الجولة",
+          "تأجيل الإبلاغ عن منطقة الضغط حتى انتهاء الجولة",
           "يفحصانها معاً، يوثقانها ويضيفانها إلى الخطة",
-          "يفترض أنها معروفة",
-          "يسجلها في الملاحظات دون إخبار أحد"
+          "افتراض أن الجرح موثق ومعروف للفريق بالفعل",
+          "توثيق النتيجة صامتاً في السجل دون تواصل شفهي"
         ],
         correctIndex: 1,
         explanation: "The second pair of eyes is the point of the check, and a new finding updates the plan immediately.",
@@ -10008,16 +10008,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with delirium becomes agitated during handover. The best action is to:",
         questionAr: "مريض بهذيان يصبح هياجاً أثناء التسليم. أفضل إجراء هو:",
         options: [
-          "continue the full handover at the bed",
-          "restrain the patient to finish",
+          "Proceed with the complete handover process at the bedside despite agitation",
+          "Apply physical restraints to the patient to complete the handover",
           "shorten the bedside part, move the rest outside and reassess the agitation",
-          "skip the handover completely"
+          "Cancel the entire handover session and leave the bedside immediately"
         ],
         optionsAr: [
-          "يستمر في التسليم الكامل عند السرير",
-          "يقيد المريض لإنهاء الأمر",
+          "متابعة عملية التسليم الكاملة عند السرير رغم الهياج",
+          "تطبيق القيود الجسدية على المريض لإكمال التسليم",
           "يقصر جزء السرير، ينقل الباقي للخارج ويعيد تقييم هياج المريض",
-          "يتخطى التسليم تماماً"
+          "إلغاء جلسة التسليم بالكامل ومغادرة السرير فوراً"
         ],
         correctIndex: 2,
         explanation: "Reducing stimulation and reassessing the cause protects the patient while the essential handover continues.",
@@ -10028,15 +10028,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A family member answers every question during handover. The nurse should:",
         questionAr: "أحد أفراد الأسرة يجيب عن كل سؤال أثناء التسليم. على الممرض أن:",
         options: [
-          "accept the family account as the patient’s",
-          "ask the family to leave the ward",
-          "document the family account as the patient’s words",
+          "Accept the family member's account as the definitive patient history",
+          "Request the family member to exit the ward area immediately",
+          "Record the family member's statement as the patient's own words",
           "address the patient directly and confirm their own account"
         ],
         optionsAr: [
-          "يقبل رواية العائلة كرواية المريض",
-          "يطلب من العائلة مغادرة الجناح",
-          "يوثق رواية العائلة ككلمات للمريض",
+          "قبول رواية فرد العائلة باعتبارها التاريخ المرضي النهائي",
+          "طلب مغادرة فرد العائلة لمنطقة الجناح فوراً",
+          "تسجيل بيان فرد العائلة بصفته كلمات المريض نفسه",
           "يخاطب المريض مباشرة ويؤكد روايته الخاصة"
         ],
         correctIndex: 3,
@@ -10059,16 +10059,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Clinical synthesis means:",
         questionAr: "التركيب السريري يعني:",
         options: [
-          "listing every finding in order",
+          "documenting each finding separately without grouping them into a pattern",
           "grouping findings into a pattern that guides priority",
-          "recording findings only",
-          "waiting for the diagnosis before acting"
+          "recording assessment data only without interpreting their significance",
+          "delaying intervention until a medical diagnosis is confirmed"
         ],
         optionsAr: [
-          "سرد كل نتيجة بالترتيب",
+          "توثيق كل نتيجة على حدة دون تجميعها في نمط",
           "تجميع النتائج في نمط يوجه الأولوية",
-          "تسجيل النتائج فقط",
-          "انتظار التشخيص قبل التصرف"
+          "تسجيل بيانات التقييم فقط دون تفسير دلالتها",
+          "تأخير التدخل حتى تأكيد التشخيص الطبي"
         ],
         correctIndex: 1,
         explanation: "The pattern, not the list, tells you what matters and what comes first.",
@@ -10079,16 +10079,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Backward reasoning is used to:",
         questionAr: "يُستخدم الاستدلال للخلف لكي:",
         options: [
-          "avoid taking a history",
-          "confirm a diagnosis without tests",
+          "skipping the patient history and relying solely on physical examination",
+          "establishing a diagnosis without ordering any diagnostic tests",
           "check for findings that should be present if a hypothesis is right",
-          "list findings in order"
+          "listing assessment findings in sequence without clinical reasoning"
         ],
         optionsAr: [
-          "تجنب أخذ التاريخ المرضي",
-          "تأكيد التشخيص بدون اختبارات",
+          "تخطي التاريخ المرضي للمريض والاعتماد فقط على الفحص البدني",
+          "تحديد التشخيص دون طلب أي فحوصات تشخيصية",
           "التحقق من النتائج التي يجب أن تكون موجودة إذا كانت الفرضية صحيحة",
-          "سرد النتائج بالترتيب"
+          "إدراج نتائج التقييم بالتسلسل دون تفكير سريري"
         ],
         correctIndex: 2,
         explanation: "It protects against missing the findings a condition requires.",
@@ -10099,15 +10099,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which detail suggests delirium rather than dementia?",
         questionAr: "أي تفصيل يوحي بالهذيان لا بالخرف؟",
         options: [
-          "A gradual decline over two years",
-          "Stable memory loss for a year",
-          "A family history of dementia",
+          "a progressive cognitive decline developing slowly over two years",
+          "steady memory impairment persisting unchanged for a full year",
+          "a positive family history of dementia in first-degree relatives",
           "Confusion that fluctuates over hours"
         ],
         optionsAr: [
-          "انخفاض تدريجي على مدى عامين",
-          "فقدان ذاكرة مستقر لمدة عام",
-          "تاريخ عائلي للخرف",
+          "تراجع معرفي تدريجي يتطور ببطء على مدى عامين",
+          "ضعف ذاكرة ثابت مستمر دون تغيير لمدة عام كامل",
+          "تاريخ عائلي إيجابي للخرف لدى أقارب من الدرجة الأولى",
           "ارتباك يتقلب على مدار ساعات"
         ],
         correctIndex: 3,
@@ -10120,15 +10120,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "عرض الحالة بجملة واحدة يجب أن يشمل:",
         options: [
           "who the patient is, the key findings and the likely problem",
-          "the full medical history",
-          "every observation of the shift",
-          "the plan for the next week"
+          "including the complete past medical and surgical history in detail",
+          "recording every single observation made during the entire shift",
+          "outlining the comprehensive management plan for the coming week"
         ],
         optionsAr: [
           "من هو المريض، والنتائج الرئيسية، والمشكلة المحتملة",
-          "التاريخ الطبي الكامل",
-          "كل ملاحظة في المناوبة",
-          "خطة الأسبوع القادم"
+          "تضمين التاريخ الطبي والجراحي السابق الكامل بتفصيل",
+          "تسجيل كل ملاحظة تمت خلال المناوبة بأكملها",
+          "تحديد خطة الإدارة الشاملة للأسبوع القادم"
         ],
         correctIndex: 0,
         explanation: "It orients the listener fast and leaves detail for questions.",
@@ -10139,16 +10139,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has fever, productive cough and saturation of 90 per cent. Which is the priority action?",
         questionAr: "مريض لديه حمى وكحة منتجة وتشبع ٩٠٪. أي إجراء له الأولوية؟",
         options: [
-          "Document the findings and continue the round",
+          "charting the abnormal findings and proceeding with routine rounds",
           "Give oxygen as prescribed and escalate for review",
-          "Order a chest x-ray yourself",
-          "Wait for the next set of observations"
+          "requesting a chest radiograph independently without a provider order",
+          "deferring intervention until the next scheduled vital signs check"
         ],
         optionsAr: [
-          "توثيق النتائج ومتابعة الجولة",
+          "تدوين النتائج غير الطبيعية والمتابعة في الجولات الروتينية",
           "إعطاء الأكسجين كما هو موصوف والتصعيد للمراجعة",
-          "طلب أشعة سينية على الصدر بنفسك",
-          "انتظار مجموعة الملاحظات التالية"
+          "طلب صورة شعاعية للصدر بشكل مستقل دون أمر طبي",
+          "تأجيل التدخل حتى فحص العلامات الحيوية المجدول التالي"
         ],
         correctIndex: 1,
         explanation: "Hypoxia is the immediate threat, so oxygen and escalation come before investigation.",
@@ -10159,16 +10159,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding is the most discriminating for pericarditis?",
         questionAr: "أي نتيجة هي الأكثر تمييزاً لالتهاب التامور؟",
         options: [
-          "Pain radiating to the jaw",
-          "Pain relieved by rest",
+          "chest discomfort radiating to the jaw or left arm",
+          "pain that improves with rest and nitroglycerin administration",
           "Pain worse on inspiration and relieved by sitting forward",
-          "Pain with sweating and nausea"
+          "pain accompanied by diaphoresis and nausea or vomiting"
         ],
         optionsAr: [
-          "ألم ينتشر إلى الفك",
-          "ألم يخف بالراحة",
+          "انزعاج صدري يمتد إلى الفك أو الذراع الأيسر",
+          "ألم يتحسن مع الراحة وإعطاء النتروجليسرين",
           "ألم يسوء عند الشهيق ويخف بالجلوس إلى الأمام",
-          "ألم مصحوب بتعرق وغثيان"
+          "ألم مصحوب بالتعرق والغثيان أو القيء"
         ],
         correctIndex: 2,
         explanation: "Pleuritic, positional pain points away from infarction. Pain from infarction is usually central, exertional and not changed by breathing or posture.",
@@ -10179,15 +10179,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient has unilateral leg swelling after a long flight. The nurse should:",
         questionAr: "مريض لديه تورم في ساق واحدة بعد رحلة طويلة. على الممرض أن:",
         options: [
-          "massage the leg to reduce swelling",
-          "apply a warm compress and reassess in a day",
-          "assume it is heart failure",
+          "Massage the affected calf vigorously to decrease the swelling quickly",
+          "Apply a warm moist compress to the limb and reassess after twenty-four hours",
+          "Assume the unilateral swelling is caused by decompensated heart failure",
           "escalate for assessment of a possible clot and avoid massaging the leg"
         ],
         optionsAr: [
-          "تدليك الساق تقليلاً للتورم",
-          "وضع كمادة دافئة وإعادة التقييم خلال يوم",
-          "افتراض أنه فشل قلبي",
+          "تدليك الساق المصابة بقوة لتقليل التورم بسرعة",
+          "وضع كمادة دافئة رطبة على الطرف وإعادة التقييم بعد أربع وعشرين ساعة",
+          "افتراض أن التورم الأحادي سببه فشل قلبي نازع",
           "التصعيد لتقييم جلطة محتملة وتجنب تدليك الساق"
         ],
         correctIndex: 3,
@@ -10200,15 +10200,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي مجموعة من النتائج تشكل نمطاً متسقاً؟",
         options: [
           "Fever, dysuria and new confusion in an older patient",
-          "Headache, ankle sprain and earwax",
-          "Rash, healed fracture and myopia",
-          "Constipation, tinnitus and a scar"
+          "Headache, ankle sprain and excessive earwax buildup",
+          "Skin rash, old healed tibial fracture and myopia",
+          "Chronic constipation, persistent tinnitus and a surgical scar"
         ],
         optionsAr: [
           "حمى، وعسر بول، وارتباك جديد لدى مريض مسن",
-          "صداع، والتواء الكاحل، وشمع الأذن",
-          "طفح جلدي، وكسر ملتئم، وقصر نظر",
-          "إمساك، وطنين، وندبة"
+          "صداع، التواء كاحل، وتراكم شمع أذن مفرط",
+          "طفح جلدي، كسر قصبة ساق قديم ملتئم، وقصر نظر",
+          "إمساك مزمن، طنين مستمر، وندبة جراحية"
         ],
         correctIndex: 0,
         explanation: "Urinary infection in an older adult commonly presents with confusion. In a younger adult the same infection more often shows burning, frequency and fever instead.",
@@ -10219,16 +10219,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The value of naming the likely problem in a handover is that it:",
         questionAr: "قيمة تسمية المشكلة الأرجح في التسليم أنها:",
         options: [
-          "removes the need for findings",
+          "Removes the requirement to share supporting clinical findings",
           "lets the listener act and test the reasoning",
-          "prevents other diagnoses",
-          "avoids documentation"
+          "Prevents the team from considering alternative diagnoses",
+          "Avoids the need to document the handover conversation"
         ],
         optionsAr: [
-          "يزيل الحاجة إلى النتائج",
+          "يلغي ضرورة مشاركة النتائج السريرية الداعمة",
           "يتيح للمستمع التصرف واختبار الاستدلال",
-          "يمنع التشخيصات الأخرى",
-          "يتجنب التوثيق"
+          "يمنع الفريق من النظر في تشخيصات بديلة",
+          "يتجنب الحاجة لتوثيق محادثة التسليم"
         ],
         correctIndex: 1,
         explanation: "A clear hypothesis can be confirmed or refuted quickly by the next clinician.",
@@ -10239,16 +10239,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A patient with known heart failure has bilateral oedema, raised jugular pressure and a new cough. Which question best tests the hypothesis?",
         questionAr: "مريض بفشل قلب معروف لديه تورم ثنائي وارتفاع الضغط الوداجي وكحة جديدة. أي سؤال يختبر الفرضية أفضل اختبار؟",
         options: [
-          "Does the patient have a family history of asthma?",
-          "Has the patient travelled recently?",
+          "Does the patient have a documented family history of bronchial asthma or atopy?",
+          "Has the patient undertaken any recent long-distance travel involving prolonged immobility?",
           "Is the cough worse lying flat, and what is the weight trend?",
-          "Does the patient wear glasses?"
+          "Does the patient currently wear prescription spectacles for distance or reading?"
         ],
         optionsAr: [
-          "هل لدى المريض تاريخ عائلي للربو؟",
-          "هل سافر المريض مؤخراً؟",
+          "هل لدى المريض تاريخ عائلي موثق للربو الشعبي أو التأتب؟",
+          "هل قام المريض بأي سفر مسافات طويلة مؤخراً تضمن عدم حركة مطول؟",
           "هل الكحة تسوء عند الاستلقاء مسطحاً، وما هو اتجاه الوزن؟",
-          "هل يرتدي المريض نظارات؟"
+          "هل يرتدي المريض حالياً نظارات طبية للنظر البعيد أو للقراءة؟"
         ],
         correctIndex: 2,
         explanation: "Orthopnoea and rapid weight gain support decompensation rather than infection.",
@@ -10259,15 +10259,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Findings support a hypothesis but one expected finding is absent. The best response is to:",
         questionAr: "النتائج تدعم فرضية لكن إحدى النتائج المتوقعة غائبة. أفضل رد هو:",
         options: [
-          "ignore the gap",
-          "abandon the hypothesis at once",
-          "document the expected finding anyway",
+          "Ignore the missing finding and proceed with the current plan",
+          "Abandon the working hypothesis immediately without review",
+          "Document the expected finding as if it were present",
           "ask why it is absent and keep the hypothesis provisional"
         ],
         optionsAr: [
-          "تجاهل الفجوة",
-          "التخلي عن الفرضية فوراً",
-          "توثيق النتيجة المتوقعة على أي حال",
+          "تجاهل النتيجة المفقودة والمضي في الخطة الحالية",
+          "التخلي عن الفرضية العاملة فورًا دون مراجعة",
+          "توثيق النتيجة المتوقعة وكأنها موجودة",
           "السؤال عن سبب غيابها والحفاظ على الفرضية مؤقتة"
         ],
         correctIndex: 3,
@@ -10280,15 +10280,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "مريض يذكر ألم صدر وتركيب الممرض هو \"عضلي هيكلي\". أي خطوة تحمي المريض أكثر؟",
         options: [
           "Deliberately look for features of ischaemia before settling on the benign explanation",
-          "Reassure the patient and move on",
-          "Give analgesia and reassess in the morning",
-          "Record the benign explanation as confirmed"
+          "Reassure the patient that the pain is benign and continue the shift",
+          "Administer prescribed analgesia and reassess the pain tomorrow morning",
+          "Record the musculoskeletal explanation as a confirmed diagnosis"
         ],
         optionsAr: [
           "البحث عمداً عن ملامح نقص التروية قبل الاستقرار على التفسير الحميد",
-          "طمأنة المريض والمضي قدماً",
-          "إعطاء مسكن وإعادة التقييم في الصباح",
-          "تسجيل التفسير الحميد كأمر مؤكد"
+          "طمأنة المريض بأن الألم حميد ومواصلة الوردية",
+          "إعطاء مسكن موصوف وإعادة تقييم الألم صباح الغد",
+          "تسجيل التفسير العضلي الهيكلي كتشخيص مؤكد"
         ],
         correctIndex: 0,
         explanation: "Premature closure on a benign cause is a known source of missed cardiac events.",
@@ -10310,16 +10310,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which revision method is most effective?",
         questionAr: "أي طريقة مراجعة أكثر فعالية؟",
         options: [
-          "Re-reading the notes several times",
-          "Highlighting the textbook",
+          "Reading the lecture notes over and over again",
+          "Marking textbook passages with a highlighter pen",
           "Testing yourself after closing the notes",
-          "Watching a video twice"
+          "Viewing the recorded lecture video two times"
         ],
         optionsAr: [
-          "إعادة قراءة الملاحظات عدة مرات",
-          "تحديد النصوص بمحدد اللون",
+          "قراءة ملاحظات المحاضرة مرارا وتكرارا",
+          "تمييز فقرات الكتاب بقلم التأشير",
           "اختبار نفسك بعد إغلاق الملاحظات",
-          "مشاهدة فيديو مرتين"
+          "مشاهدة الفيديو المسجل مرتين"
         ],
         correctIndex: 2,
         explanation: "Active recall with feedback produces stronger retention than passive review.",
@@ -10330,15 +10330,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which sequence is correct for abdominal assessment?",
         questionAr: "أي تسلسل صحيح لتقييم البطن؟",
         options: [
-          "Palpate, percuss, inspect, auscultate",
-          "Inspect, palpate, auscultate, percuss",
-          "Percuss, palpate, inspect, auscultate",
+          "Palpate first, then percuss, inspect, auscultate last",
+          "Inspect, then palpate, auscultate, percuss abdomen",
+          "Percuss first, then palpate, inspect, auscultate last",
           "Inspect, auscultate, percuss, palpate"
         ],
         optionsAr: [
-          "المجس، القرع، الفحص، التسمع",
-          "الفحص، المجس، التسمع، القرع",
-          "القرع، المجس، الفحص، التسمع",
+          "الجس أولا ثم الطرق والفحص والاستماع أخيرا",
+          "فحص ثم جس واستماع وطرق البطن",
+          "الطرق أولا ثم الجس والفحص والاستماع أخيرا",
           "الفحص، التسمع، القرع، المجس"
         ],
         correctIndex: 3,
@@ -10351,15 +10351,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "الأولوية الأولى في أي تقييم هي:",
         options: [
           "airway, breathing and circulation",
-          "the family history",
-          "the skin condition",
-          "the discharge plan"
+          "Obtaining the patient family history details",
+          "Assessing the patient skin condition thoroughly",
+          "Preparing the patient discharge plan early"
         ],
         optionsAr: [
           "المجرى الهوائي والتنفس والدورة الدموية",
-          "التاريخ العائلي",
-          "حالة الجلد",
-          "خطة الخروج"
+          "الحصول على تفاصيل التاريخ العائلي للمريض",
+          "تقييم حالة جلد المريض بدقة تامة",
+          "إعداد خطة خروج المريض في وقت مبكر"
         ],
         correctIndex: 0,
         explanation: "Physiological stability comes before everything else. History, skin and discharge planning matter only once the patient is physiologically safe.",
@@ -10370,16 +10370,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "The four safety aims of assessment include all except:",
         questionAr: "أهداف السلامة الأربعة للتقييم تشمل كل ما يلي إلا:",
         options: [
-          "correct identification",
+          "Ensuring correct patient identification always",
           "completing the documentation on time",
-          "early detection of deterioration",
-          "prevention of infection"
+          "Detecting patient deterioration early on",
+          "Preventing healthcare associated infection"
         ],
         optionsAr: [
-          "التحديد الصحيح",
+          "ضمان التعريف الصحيح بالمريض دائما",
           "إكمال التوثيق في الوقت المحدد",
-          "الاكتشاف المبكر للتدهور",
-          "الوقاية من العدوى"
+          "اكتشاف تدهور المريض في وقت مبكر",
+          "منع العدوى المرتبطة بالرعاية الصحية"
         ],
         correctIndex: 1,
         explanation: "Documentation matters but is not one of the four clinical safety aims.",
@@ -10390,16 +10390,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "In an examination question, the first thing to read is:",
         questionAr: "في سؤال الاختبار أول ما تقرأه هو:",
         options: [
-          "the patient’s age",
-          "the vital signs",
+          "Reading the patient age in the scenario first",
+          "Checking the vital signs listed in the stem",
           "the last line, to see what is being asked",
-          "the first option"
+          "Looking at the first answer option provided"
         ],
         optionsAr: [
-          "عمر المريض",
-          "العلامات الحيوية",
+          "قراءة عمر المريض في السيناريو أولا",
+          "فحص العلامات الحيوية المذكورة في السؤال",
           "السطر الأخير، لمعرفة ما يُطلب",
-          "الخيار الأول"
+          "النظر إلى خيار الإجابة الأول المقدم"
         ],
         correctIndex: 2,
         explanation: "Knowing the question shapes which findings matter. Reading the options first invites choosing a true statement that does not answer the question.",
@@ -10410,15 +10410,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Two options seem reasonable and the patient is stable. The better choice usually:",
         questionAr: "خياران يبدوان معقولين والمريض مستقر. الخيار الأفضل عادة:",
         options: [
-          "treats before assessing",
-          "waits for the next shift",
-          "delegates to a colleague",
+          "Treating the patient before assessing fully",
+          "Waiting for the next nursing shift to act",
+          "Delegating the decision to another colleague",
           "assesses before treating"
         ],
         optionsAr: [
-          "يعالج قبل أن يقيّم",
-          "ينتظر المناوبة التالية",
-          "يفوض زميلاً",
+          "علاج المريض قبل التقييم الكامل",
+          "انتظار نوبة التمريض القادمة للتصرف",
+          "تفويض القرار لزميل آخر",
           "يقيّم قبل أن يعالج"
         ],
         correctIndex: 3,
@@ -10431,15 +10431,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "أي موضوع يجب اختباره بأصعب شكل أثناء المراجعة؟",
         options: [
           "One that feels familiar but has not been recalled from memory",
-          "One that was studied last",
-          "One that is easiest to read",
-          "One with the fewest pages"
+          "The topic last reviewed before the exam period started weeks ago",
+          "The topic with the clearest layout and simplest wording in the textbook",
+          "The topic covering the smallest number of textbook pages in the syllabus"
         ],
         optionsAr: [
           "موضوع يبدو مألوفاً ولكن لم يتم استرجاعه من الذاكرة",
-          "موضوع تمت دراسته آخراً",
-          "موضوع هو الأسهل للقراءة",
-          "موضوع بأقل عدد من الصفحات"
+          "الموضوع الذي تمت مراجعته آخر مرة قبل بدء فترة الامتحان بأسبوعين",
+          "الموضوع ذو التخطيط الأوضح والألفاظ الأبسط في الكتاب الدراسي",
+          "الموضوع الذي يغطي أقل عدد من صفحات الكتاب في المنهج"
         ],
         correctIndex: 0,
         explanation: "Familiarity creates an illusion of knowledge that testing exposes.",
@@ -10450,16 +10450,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A student reverses which side of the stethoscope to use. The best fix is to:",
         questionAr: "طالب يعكس جانب السماعة المستخدم. أفضل حل هو:",
         options: [
-          "read the chapter once more",
+          "Reread the auscultation chapter one more time carefully",
           "write the sequence out repeatedly until reliable",
-          "avoid auscultation questions",
-          "memorise the answer options"
+          "Skip every exam question that involves auscultation skills",
+          "Memorise the multiple-choice options for stethoscope use"
         ],
         optionsAr: [
-          "قراءة الفصل مرة أخرى",
+          "أعد قراءة فصل الاستماع مرة أخرى بعناية تامة",
           "كتابة التسلسل مراراً وتكراراً حتى يصبح موثوقاً",
-          "تجنب أسئلة التسمع",
-          "حفظ خيارات الإجابة"
+          "تخطى كل سؤال امتحاني يتضمن مهارات الاستماع",
+          "احفظ خيارات الاختيار المتعدد الخاصة باستخدام السماعة"
         ],
         correctIndex: 1,
         explanation: "Overlearning a sequence under low pressure makes it reliable under high pressure.",
@@ -10470,16 +10470,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which finding would you prioritise in a question about deterioration?",
         questionAr: "أي نتيجة تعطيها الأولوية في سؤال عن التدهور؟",
         options: [
-          "A dry mouth",
-          "A healed scar",
+          "The patient complains of a dry mouth and thirst",
+          "An old surgical scar appears fully healed on inspection",
           "A rising respiratory rate with new confusion",
-          "A request for a blanket"
+          "The patient asks for an extra blanket due to feeling cold"
         ],
         optionsAr: [
-          "جفاف الفم",
-          "ندبة ملتئمة",
+          "يشكو المريض من جفاف الفم والعطش",
+          "تظهر ندبة جراحية قديمة ملتئمة تماماً عند الفحص",
           "معدل تنفس متزايد مع ارتباك جديد",
-          "طلب بطانية"
+          "يطلب المريض بطانية إضافية لشعوره بالبرد"
         ],
         correctIndex: 2,
         explanation: "Respiratory rate and new confusion are the earliest reliable warning signs.",
@@ -10490,15 +10490,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "A question asks for the best action and one option is \"call the doctor\". When is that the best answer?",
         questionAr: "سؤال يطلب أفضل إجراء وأحد الخيارات \"اتصل بالطبيب\". متى يكون ذلك أفضل إجابة؟",
         options: [
-          "Whenever the diagnosis is unclear",
-          "Whenever the family asks",
-          "When the shift is ending",
+          "Select 'call the doctor' whenever the clinical diagnosis remains uncertain after your initial assessment findings",
+          "Select 'call the doctor' whenever the patient's family members explicitly request direct physician involvement",
+          "Select 'call the doctor' when your nursing shift is ending and you want to transfer responsibility",
           "When the patient is unstable and needs urgent medical review after your immediate stabilising actions"
         ],
         optionsAr: [
-          "كلما كان التشخيص غير واضح",
-          "كلما طلبت العائلة",
-          "عندما تنتهي المناوبة",
+          "اختر 'استدعِ الطبيب' كلما ظل التشخيص السريري غير مؤكد بعد نتائج تقييمك الأولي",
+          "اختر 'استدعِ الطبيب' كلما طلب أفراد عائلة المريض مشاركة الطبيب المباشرة صراحة",
+          "اختر 'استدعِ الطبيب' عندما تنتهي مناوبتك التمريضية وتريد نقل المسؤولية",
           "عندما يكون المريض غير مستقر ويحتاج إلى مراجعة طبية عاجلة بعد إجراءات التثبيت الفورية الخاصة بك"
         ],
         correctIndex: 3,
@@ -10511,15 +10511,15 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         questionAr: "طالب يستطيع سرد النتائج الطبيعية لكنه يفوت التدهور في سيناريو. الفجوة الأرجح هي:",
         options: [
           "applying knowledge to a changing situation rather than recalling it",
-          "a lack of memorisation",
-          "poor reading speed",
-          "not enough textbook detail"
+          "Insufficient memorisation of the normal assessment parameters",
+          "Slow reading speed when reviewing the clinical scenario text",
+          "Textbook detail on normal findings was not studied deeply enough"
         ],
         optionsAr: [
           "تطبيق المعرفة على وضع متغيّر بدلاً من استرجاعها",
-          "نقص الحفظ",
-          "ضعف سرعة القراءة",
-          "عدم كفاية تفاصيل الكتاب المدرسي"
+          "عدم كفاية حفظ معايير التقييم الطبيعية",
+          "بطء سرعة القراءة عند مراجعة نص السيناريو السريري",
+          "لم تتم دراسة تفاصيل الكتاب المدرسي عن النتائج الطبيعية بعمق كافٍ"
         ],
         correctIndex: 0,
         explanation: "Recognition of a trend in a changing patient is a different skill from recall.",
@@ -10530,16 +10530,16 @@ export const LEVEL_04_QUIZZES: QuizSet[] = [
         question: "Which revision plan best prepares for a safety-focused examination?",
         questionAr: "أي خطة مراجعة تحضّر أفضل لاختبار يركز على السلامة؟",
         options: [
-          "One long session the night before",
+          "One extended cramming session the night before the examination date",
           "Spaced system blocks with mixed practice questions and review of every error",
-          "Reading the summary of each chapter only",
-          "Memorising normal values without cases"
+          "Reading only the end-of-chapter summary for each system covered",
+          "Memorising reference ranges without linking them to patient cases"
         ],
         optionsAr: [
-          "جلسة طويلة واحدة في الليلة السابقة",
+          "جلسة حشو مطولة في الليلة السابقة لتاريخ الامتحان",
           "كتل النظام المتباعدة مع أسئلة ممارسة مختلطة ومراجعة كل خطأ",
-          "قراءة ملخص كل فصل فقط",
-          "حفظ القيم الطبيعية بدون حالات"
+          "قراءة ملخص نهاية الفصل فقط لكل نظام مغطى",
+          "حفظ النطاقات المرجعية دون ربطها بحالات المرضى"
         ],
         correctIndex: 1,
         explanation: "Spacing, mixing and error review build transfer to new scenarios.",
