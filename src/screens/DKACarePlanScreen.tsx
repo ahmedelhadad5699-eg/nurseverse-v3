@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, sharedStyles, RADIUS } from '../theme';
 import Card from '../components/Card';
 import ScreenShell from '../components/ScreenShell';
 import { DKA_PLAN } from '../data/dka';
@@ -30,7 +30,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         <Text style={styles.safetyTextAr}>{plan.safetyWarning.ar}</Text>
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Case Summary</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Case Summary
+      </Text>
       <Card>
         <Text style={styles.caseLine}>{c.description}</Text>
         <View style={styles.vitalsGrid}>
@@ -68,13 +70,16 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
           </View>
         </View>
         <Text style={styles.caseMeta}>
-          {c.age}-year-old {c.sex.toLowerCase()} · {c.diabetesType} for {c.diabetesDurationYears} years · Severity: {c.severity}
+          {c.age}-year-old {c.sex.toLowerCase()} · {c.diabetesType} for {c.diabetesDurationYears}{' '}
+          years · Severity: {c.severity}
         </Text>
         <Text style={styles.caseAr}>{c.descriptionAr}</Text>
         <Text style={styles.caseNote}>{c.potassiumNote}</Text>
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Severity Criteria</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Severity Criteria
+      </Text>
       <Card>
         {plan.severityCriteria.map((row) => (
           <View key={row.criterion} style={styles.severityRow}>
@@ -86,7 +91,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">ABCDE Assessment</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        ABCDE Assessment
+      </Text>
       {plan.assessmentABCDE.map((step) => (
         <Card key={step.domain} style={styles.abcdeCard}>
           <Text style={styles.abcdeTitle}>{step.domain}</Text>
@@ -97,7 +104,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">NANDA Diagnoses — in Priority Order</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        NANDA Diagnoses — in Priority Order
+      </Text>
       {plan.diagnoses.map((diagnosis) => (
         <Card key={diagnosis.priority} style={styles.diagnosisCard}>
           <Text style={styles.diagnosisTitle}>
@@ -109,15 +118,21 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
           <Text style={styles.diagnosisRelatedAr}>{diagnosis.relatedToAr}</Text>
           <Text style={styles.subHeading}>Defining characteristics</Text>
           {diagnosis.definingCharacteristics.map((item) => (
-            <Text key={item} style={styles.bullet}>• {item}</Text>
+            <Text key={item} style={styles.bullet}>
+              • {item}
+            </Text>
           ))}
           <Text style={styles.subHeading}>Goals</Text>
           {diagnosis.goals.map((goal) => (
-            <Text key={goal} style={styles.bullet}>• {goal}</Text>
+            <Text key={goal} style={styles.bullet}>
+              • {goal}
+            </Text>
           ))}
           <Text style={styles.subHeading}>Interventions</Text>
           {diagnosis.interventions.map((intervention) => (
-            <Text key={intervention} style={styles.bullet}>• {intervention}</Text>
+            <Text key={intervention} style={styles.bullet}>
+              • {intervention}
+            </Text>
           ))}
           <Text style={styles.subHeading}>Rationale</Text>
           <Text style={styles.bodyText}>{diagnosis.rationale}</Text>
@@ -130,7 +145,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">First Hour Checklist</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        First Hour Checklist
+      </Text>
       <Card>
         {plan.firstHourChecklist.map((item, i) => (
           <View key={i}>
@@ -140,7 +157,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Hourly Monitoring</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Hourly Monitoring
+      </Text>
       <Card>
         {plan.monitoringTable.map((row) => (
           <View key={row.parameter} style={styles.monitorRow}>
@@ -151,7 +170,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Resolution Criteria</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Resolution Criteria
+      </Text>
       <Card>
         {plan.resolutionCriteria.map((item, i) => (
           <View key={i}>
@@ -161,7 +182,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Complications to Watch For</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Complications to Watch For
+      </Text>
       {plan.complications.map((comp) => (
         <Card key={comp.name} style={styles.complicationCard}>
           <Text style={styles.complicationTitle}>{comp.name}</Text>
@@ -170,7 +193,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         </Card>
       ))}
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Sick Day Rules</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Sick Day Rules
+      </Text>
       <Card>
         {plan.sickDayRules.map((rule, i) => (
           <View key={i}>
@@ -180,7 +205,9 @@ export default function DKACarePlanScreen({ navigation }: DKACarePlanScreenProps
         ))}
       </Card>
 
-      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">SBAR Handover</Text>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        SBAR Handover
+      </Text>
       <Card>
         <Text style={styles.subHeading}>Situation</Text>
         <Text style={styles.bodyText}>{plan.sbar.situation}</Text>
@@ -221,6 +248,7 @@ const styles = StyleSheet.create({
     fontWeight: '700',
     lineHeight: 24,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   caseLine: {
@@ -238,7 +266,7 @@ const styles = StyleSheet.create({
     flex: 1,
     minWidth: '45%',
     backgroundColor: COLORS.surface2,
-    borderRadius: 12,
+    borderRadius: RADIUS.md,
     padding: SPACING.md,
     alignItems: 'center',
   },
@@ -250,7 +278,7 @@ const styles = StyleSheet.create({
   vitalLabel: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   caseMeta: {
     color: COLORS.cyan,
@@ -263,6 +291,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   caseNote: {
@@ -285,7 +314,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   abcdeCard: {
     marginBottom: SPACING.sm,
@@ -304,9 +333,10 @@ const styles = StyleSheet.create({
   abcdeAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   redFlag: {
     color: COLORS.dangerText,
@@ -317,8 +347,9 @@ const styles = StyleSheet.create({
   redFlagAr: {
     color: COLORS.dangerText,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   diagnosisCard: {
     marginBottom: SPACING.md,
@@ -333,7 +364,8 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   diagnosisRelated: {
     color: COLORS.muted,
@@ -344,34 +376,36 @@ const styles = StyleSheet.create({
   diagnosisRelatedAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   subHeading: {
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     fontWeight: '800',
     marginTop: SPACING.md,
-    marginBottom: 2,
+    marginBottom: SPACING.xxs,
   },
   bullet: {
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 21,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   bulletAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 21,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   bodyText: {
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 21,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   monitorRow: {
     paddingVertical: SPACING.sm,
@@ -387,13 +421,13 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     fontWeight: '600',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   monitorAction: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   complicationCard: {
     marginBottom: SPACING.sm,

@@ -17,6 +17,14 @@ import React, {
   useState,
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import {
+  isPlainRecord,
+  loadValidated,
+  sanitizeFiniteNumberRecord,
+  sanitizeRecordEntries,
+  sanitizeStringArray,
+  saveJson,
+} from '../reliability/safeStorage';
 import { mergeLessonIds, syncProgress } from '../backend/progressSync';
 import { dayString, nextReviewFor } from '../agents/studyCoach';
 import type { CardReview } from '../agents/studyCoach';
@@ -35,9 +43,19 @@ import {
   type SimulationReflections,
 } from '../simulation/reflection';
 import { nextReviewForGrade, type RecallGrade } from '../engine/pedagogy';
+import {
+  applyRemediationExitSnapshot,
+  applyRemediationStepMark,
+  sanitizeRemediationProgress,
+  type RemediationProgress,
+} from '../engine/remediationProgress';
+import type { CompetencyId } from '../engine/competency';
+import type { RemediationOutcome, RemediationStepKind } from '../engine/remediation';
+import type { AnswerConfidence } from '../engine/confidence';
 
 export type { SimulationProgress, SimulationResult };
 export type { SimulationReflection, SimulationReflections, RecallGrade };
+export type { RemediationProgress };
 
 export interface FlashcardMastery {
   known: number;
@@ -54,6 +72,14 @@ export interface QuizAttempt {
   wrongQuestionIds: string[];
   /** Every question the run showed, so review scheduling needs no library load. */
   questionIds?: string[];
+  /**
+   * Optional confidence rating per question (guessing/unsure/sure),
+   * rated before checking. Older attempts omit it; unrated questions
+   * are simply absent. Local-only: not part of cloud sync payloads.
+   */
+  confidenceByQuestionId?: Record<string, AnswerConfidence>;
+  /** Correct-but-guessed questions: fragile, queued for Smart Review. */
+  fragileQuestionIds?: string[];
 }
 
 export interface ProgressState {
@@ -72,6 +98,8 @@ export interface ProgressState {
   simulationProgress: SimulationProgress;
   /** Saved debrief reflections per scenario, newest first (private study notes). */
   simulationReflections: SimulationReflections;
+  /** Learner-marked remediation steps + measured exit snapshots per competency. */
+  remediationProgress: RemediationProgress;
 }
 
 export interface ProgressContextValue extends ProgressState {
@@ -95,6 +123,14 @@ export interface ProgressContextValue extends ProgressState {
   recordSimulationResult: (result: SimulationResult) => void;
   /** Saves one debrief reflection for a scenario (newest first, capped). */
   recordSimulationReflection: (reflection: SimulationReflection) => void;
+  /** Marks/unmarks one remediation step (learner's own mark, never verified). */
+  markRemediationStep: (
+    competencyId: CompetencyId,
+    stepKind: RemediationStepKind,
+    completed?: boolean,
+  ) => void;
+  /** Saves measured exit-evaluation inputs for a remediation topic. */
+  recordRemediationExitSnapshot: (competencyId: CompetencyId, outcome: RemediationOutcome) => void;
   resetProgress: () => void;
 }
 
@@ -114,39 +150,43 @@ interface PersistedProgress {
   simulationProgress?: SimulationProgress;
   /** Optional: payloads saved before debrief reflections existed omit it. */
   simulationReflections?: SimulationReflections;
+  /** Optional: payloads saved before remediation progress existed omit it. */
+  remediationProgress?: RemediationProgress;
 }
 
-function parsePersisted(raw: string | null): PersistedProgress | null {
-  if (!raw) return null;
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (typeof parsed !== 'object' || parsed === null) return null;
-    const p = parsed as Partial<PersistedProgress>;
-    return {
-      completedLessonIds: Array.isArray(p.completedLessonIds)
-        ? p.completedLessonIds.filter((id): id is string => typeof id === 'string')
-        : [],
-      quizBestScores:
-        p.quizBestScores && typeof p.quizBestScores === 'object' ? p.quizBestScores : {},
-      flashcardMastery:
-        p.flashcardMastery && typeof p.flashcardMastery === 'object' ? p.flashcardMastery : {},
-      activityDays: Array.isArray(p.activityDays)
-        ? p.activityDays.filter((d): d is string => typeof d === 'string')
-        : [],
-      quizAttempts:
-        p.quizAttempts && typeof p.quizAttempts === 'object' ? p.quizAttempts : {},
-      cardReviews:
-        p.cardReviews && typeof p.cardReviews === 'object' ? p.cardReviews : {},
-      reviewItems:
-        p.reviewItems && typeof p.reviewItems === 'object' ? p.reviewItems : {},
-      // Legacy payloads have no simulationProgress; corrupted entries
-      // are dropped without touching the rest of the progress.
-      simulationProgress: sanitizeSimulationProgress(p.simulationProgress),
-      simulationReflections: sanitizeSimulationReflections(p.simulationReflections),
-    };
-  } catch {
-    return null;
-  }
+/**
+ * Validate a parsed payload for loadValidated. Undefined means the
+ * shape is unusable: the raw payload is quarantined (see
+ * reliability/safeStorage) instead of being silently overwritten by
+ * the next save. Record fields are sanitized entry-by-entry so one
+ * corrupt field never takes the rest of the learner's progress down.
+ */
+function validatePersisted(parsed: unknown): PersistedProgress | undefined {
+  if (!isPlainRecord(parsed)) return undefined;
+  const p = parsed as Partial<PersistedProgress>;
+  return {
+    completedLessonIds: sanitizeStringArray(p.completedLessonIds),
+    // Drops string/NaN/array scores that used to poison downstream math.
+    quizBestScores: sanitizeFiniteNumberRecord(p.quizBestScores),
+    flashcardMastery: sanitizeRecordEntries(p.flashcardMastery, (entry) =>
+      isPlainRecord(entry) &&
+      typeof entry.known === 'number' &&
+      Number.isFinite(entry.known) &&
+      typeof entry.total === 'number' &&
+      Number.isFinite(entry.total)
+        ? { known: entry.known, total: entry.total }
+        : undefined,
+    ),
+    activityDays: sanitizeStringArray(p.activityDays),
+    quizAttempts: isPlainRecord(p.quizAttempts) ? p.quizAttempts : {},
+    cardReviews: isPlainRecord(p.cardReviews) ? p.cardReviews : {},
+    reviewItems: isPlainRecord(p.reviewItems) ? p.reviewItems : {},
+    // Legacy payloads have no simulationProgress; corrupted entries
+    // are dropped without touching the rest of the progress.
+    simulationProgress: sanitizeSimulationProgress(p.simulationProgress),
+    simulationReflections: sanitizeSimulationReflections(p.simulationReflections),
+    remediationProgress: sanitizeRemediationProgress(p.remediationProgress),
+  };
 }
 
 export function ProgressProvider({ children }: { children: React.ReactNode }) {
@@ -161,6 +201,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [reviewItems, setReviewItems] = useState<Record<string, ReviewItem>>({});
   const [simulationProgress, setSimulationProgress] = useState<SimulationProgress>({});
   const [simulationReflections, setSimulationReflections] = useState<SimulationReflections>({});
+  const [remediationProgress, setRemediationProgress] = useState<RemediationProgress>({});
   const [loaded, setLoaded] = useState(false);
   // Skip the first save: it would overwrite stored progress with the
   // empty initial state before the load completes.
@@ -171,8 +212,15 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     let cancelled = false;
     (async () => {
       try {
-        const raw = await AsyncStorage.getItem(STORAGE_KEY);
-        const persisted = parsePersisted(raw);
+        // Corrupt/invalid payloads are quarantined under
+        // '<key>/quarantine/v1' before the save effect can overwrite
+        // the only copy; loadValidated never throws.
+        const { value: persisted } = await loadValidated(
+          AsyncStorage,
+          STORAGE_KEY,
+          validatePersisted,
+          () => null,
+        );
         if (!cancelled && persisted) {
           setCompletedLessonIds(new Set(persisted.completedLessonIds));
           setQuizBestScores(persisted.quizBestScores);
@@ -183,6 +231,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
           setReviewItems(persisted.reviewItems ?? {});
           setSimulationProgress(persisted.simulationProgress ?? {});
           setSimulationReflections(persisted.simulationReflections ?? {});
+          setRemediationProgress(persisted.remediationProgress ?? {});
         }
       } catch {
         // Storage unavailable (e.g. web export) — start empty.
@@ -211,14 +260,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       reviewItems,
       simulationProgress,
       simulationReflections,
+      remediationProgress,
     };
-    (async () => {
-      try {
-        await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
-      } catch {
-        // Storage unavailable — progress stays in memory only.
-      }
-    })();
+    // saveJson never throws and refuses oversized/unserializable
+    // payloads instead of writing a partial one.
+    void saveJson(AsyncStorage, STORAGE_KEY, payload);
   }, [
     completedLessonIds,
     quizBestScores,
@@ -229,6 +275,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     reviewItems,
     simulationProgress,
     simulationReflections,
+    remediationProgress,
   ]);
 
   // Cloud sync for a signed-in user. Offline-first: the local save above always
@@ -297,7 +344,9 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
               if (next.size === prev.size) return prev;
               return next;
             });
-            setActivityDays((prev) => (merged.activityDays.length > prev.length ? merged.activityDays : prev));
+            setActivityDays((prev) =>
+              merged.activityDays.length > prev.length ? merged.activityDays : prev,
+            );
           }
         } catch {
           // Never let a sync problem touch the learner's progress.
@@ -319,16 +368,19 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     });
   }, []);
 
-  const markLessonComplete = useCallback((lessonId: string) => {
-    if (!lessonId) return;
-    recordActivity();
-    setCompletedLessonIds((prev) => {
-      if (prev.has(lessonId)) return prev;
-      const next = new Set(prev);
-      next.add(lessonId);
-      return next;
-    });
-  }, [recordActivity]);
+  const markLessonComplete = useCallback(
+    (lessonId: string) => {
+      if (!lessonId) return;
+      recordActivity();
+      setCompletedLessonIds((prev) => {
+        if (prev.has(lessonId)) return prev;
+        const next = new Set(prev);
+        next.add(lessonId);
+        return next;
+      });
+    },
+    [recordActivity],
+  );
 
   const markLessonIncomplete = useCallback((lessonId: string) => {
     if (!lessonId) return;
@@ -345,77 +397,102 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     [completedLessonIds],
   );
 
-  const recordQuizScore = useCallback((setId: string, score: number) => {
-    if (!setId || !Number.isFinite(score)) return;
-    recordActivity();
-    setQuizBestScores((prev) => {
-      const best = prev[setId];
-      if (best !== undefined && best >= score) return prev;
-      return { ...prev, [setId]: score };
-    });
-  }, [recordActivity]);
+  const recordQuizScore = useCallback(
+    (setId: string, score: number) => {
+      if (!setId || !Number.isFinite(score)) return;
+      recordActivity();
+      setQuizBestScores((prev) => {
+        const best = prev[setId];
+        if (best !== undefined && best >= score) return prev;
+        return { ...prev, [setId]: score };
+      });
+    },
+    [recordActivity],
+  );
 
-  const setFlashcardMastery = useCallback((deckId: string, mastery: FlashcardMastery) => {
-    if (!deckId) return;
-    recordActivity();
-    const known = Math.max(0, Math.floor(mastery.known));
-    const total = Math.max(0, Math.floor(mastery.total));
-    setFlashcardMasteryState((prev) => ({ ...prev, [deckId]: { known, total } }));
-  }, [recordActivity]);
+  const setFlashcardMastery = useCallback(
+    (deckId: string, mastery: FlashcardMastery) => {
+      if (!deckId) return;
+      recordActivity();
+      const known = Math.max(0, Math.floor(mastery.known));
+      const total = Math.max(0, Math.floor(mastery.total));
+      setFlashcardMasteryState((prev) => ({ ...prev, [deckId]: { known, total } }));
+    },
+    [recordActivity],
+  );
 
-  const recordQuizAttempt = useCallback((attempt: QuizAttempt) => {
-    if (!attempt.setId) return;
-    recordActivity();
-    setQuizAttempts((prev) => ({ ...prev, [attempt.setId]: attempt }));
-    // Smart Review: every miss is queued for review, and questions already in
-    // the queue that were answered correctly move further down the ladder.
-    // The runner hands over the question ids it actually showed, so recording an
-    // attempt never has to pull the question bank into the app shell.
-    const questionIds = attempt.questionIds ?? [];
-    const today = dayString(new Date());
-    setReviewItems((prev) =>
-      applyAttemptToReviews(prev, attempt.setId, questionIds, attempt.wrongQuestionIds, today),
-    );
-    // Keep the best score in sync with the attempt.
-    setQuizBestScores((prev) => {
-      const best = prev[attempt.setId];
-      if (best !== undefined && best >= attempt.pct) return prev;
-      return { ...prev, [attempt.setId]: attempt.pct };
-    });
-  }, [recordActivity]);
+  const recordQuizAttempt = useCallback(
+    (attempt: QuizAttempt) => {
+      if (!attempt.setId) return;
+      recordActivity();
+      setQuizAttempts((prev) => ({ ...prev, [attempt.setId]: attempt }));
+      // Smart Review: every miss is queued for review, and questions already in
+      // the queue that were answered correctly move further down the ladder.
+      // The runner hands over the question ids it actually showed, so recording an
+      // attempt never has to pull the question bank into the app shell.
+      const questionIds = attempt.questionIds ?? [];
+      const today = dayString(new Date());
+      setReviewItems((prev) =>
+        applyAttemptToReviews(
+          prev,
+          attempt.setId,
+          questionIds,
+          attempt.wrongQuestionIds,
+          today,
+          attempt.fragileQuestionIds ?? [],
+        ),
+      );
+      // Keep the best score in sync with the attempt.
+      setQuizBestScores((prev) => {
+        const best = prev[attempt.setId];
+        if (best !== undefined && best >= attempt.pct) return prev;
+        return { ...prev, [attempt.setId]: attempt.pct };
+      });
+    },
+    [recordActivity],
+  );
 
-  const recordCardReview = useCallback((cardId: string, knewIt: boolean) => {
-    if (!cardId) return;
-    recordActivity();
-    const today = dayString(new Date());
-    setCardReviews((prev) => ({
-      ...prev,
-      [cardId]: nextReviewFor(prev[cardId], cardId, knewIt, today),
-    }));
-  }, [recordActivity]);
+  const recordCardReview = useCallback(
+    (cardId: string, knewIt: boolean) => {
+      if (!cardId) return;
+      recordActivity();
+      const today = dayString(new Date());
+      setCardReviews((prev) => ({
+        ...prev,
+        [cardId]: nextReviewFor(prev[cardId], cardId, knewIt, today),
+      }));
+    },
+    [recordActivity],
+  );
 
-  const recordCardReviewGrade = useCallback((cardId: string, grade: RecallGrade) => {
-    if (!cardId) return;
-    recordActivity();
-    const today = dayString(new Date());
-    setCardReviews((prev) => ({
-      ...prev,
-      [cardId]: nextReviewForGrade(prev[cardId], cardId, grade, today),
-    }));
-  }, [recordActivity]);
+  const recordCardReviewGrade = useCallback(
+    (cardId: string, grade: RecallGrade) => {
+      if (!cardId) return;
+      recordActivity();
+      const today = dayString(new Date());
+      setCardReviews((prev) => ({
+        ...prev,
+        [cardId]: nextReviewForGrade(prev[cardId], cardId, grade, today),
+      }));
+    },
+    [recordActivity],
+  );
 
-  const recordReviewAnswer = useCallback((questionId: string, setId: string, correct: boolean) => {
-    if (!questionId) return;
-    recordActivity();
-    const today = dayString(new Date());
-    setReviewItems((prev) => {
-      const updated = reviewAfterAnswer(prev[questionId], questionId, setId, correct, today);
-      const next = { ...prev };
-      if (updated) next[questionId] = updated;
-      else delete next[questionId];
-      return next;
-    });
-  }, [recordActivity]);
+  const recordReviewAnswer = useCallback(
+    (questionId: string, setId: string, correct: boolean) => {
+      if (!questionId) return;
+      recordActivity();
+      const today = dayString(new Date());
+      setReviewItems((prev) => {
+        const updated = reviewAfterAnswer(prev[questionId], questionId, setId, correct, today);
+        const next = { ...prev };
+        if (updated) next[questionId] = updated;
+        else delete next[questionId];
+        return next;
+      });
+    },
+    [recordActivity],
+  );
 
   const recordSimulationResult = useCallback(
     (result: SimulationResult) => {
@@ -433,6 +510,26 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     [recordActivity],
   );
 
+  const markRemediationStep = useCallback(
+    (competencyId: CompetencyId, stepKind: RemediationStepKind, completed = true) => {
+      if (completed) recordActivity();
+      setRemediationProgress((prev) =>
+        applyRemediationStepMark(prev, competencyId, stepKind, new Date().toISOString(), completed),
+      );
+    },
+    [recordActivity],
+  );
+
+  const recordRemediationExitSnapshot = useCallback(
+    (competencyId: CompetencyId, outcome: RemediationOutcome) => {
+      recordActivity();
+      setRemediationProgress((prev) =>
+        applyRemediationExitSnapshot(prev, competencyId, outcome, new Date().toISOString()),
+      );
+    },
+    [recordActivity],
+  );
+
   const resetProgress = useCallback(() => {
     setCompletedLessonIds(new Set());
     setQuizBestScores({});
@@ -443,6 +540,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     setReviewItems({});
     setSimulationProgress({});
     setSimulationReflections({});
+    setRemediationProgress({});
   }, []);
 
   const value = useMemo<ProgressContextValue>(
@@ -456,6 +554,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       reviewItems,
       simulationProgress,
       simulationReflections,
+      remediationProgress,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -468,6 +567,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       recordReviewAnswer,
       recordSimulationResult,
       recordSimulationReflection,
+      markRemediationStep,
+      recordRemediationExitSnapshot,
       resetProgress,
     }),
     [
@@ -480,6 +581,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       reviewItems,
       simulationProgress,
       simulationReflections,
+      remediationProgress,
       loaded,
       markLessonComplete,
       markLessonIncomplete,
@@ -492,6 +594,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
       recordReviewAnswer,
       recordSimulationResult,
       recordSimulationReflection,
+      markRemediationStep,
+      recordRemediationExitSnapshot,
       resetProgress,
     ],
   );
@@ -518,6 +622,7 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   reviewItems: {},
   simulationProgress: {},
   simulationReflections: {},
+  remediationProgress: {},
   loaded: true,
   markLessonComplete: () => {},
   markLessonIncomplete: () => {},
@@ -530,6 +635,8 @@ const EMPTY_PROGRESS: ProgressContextValue = {
   recordReviewAnswer: () => {},
   recordSimulationResult: () => {},
   recordSimulationReflection: () => {},
+  markRemediationStep: () => {},
+  recordRemediationExitSnapshot: () => {},
   resetProgress: () => {},
 };
 

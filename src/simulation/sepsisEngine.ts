@@ -139,8 +139,7 @@ export function sepsisVitals(state: SepsisState): SepsisVitals {
   );
   const diastolicBp = Math.max(30, systolicBp - 38);
   const spo2 = Math.round(93 - 5 * deterioration + 4 * oxygenEffect + 2 * antibioticsEffect);
-  const temperatureC =
-    Math.round((38.9 + 0.4 * deterioration - 0.6 * antibioticsEffect) * 10) / 10;
+  const temperatureC = Math.round((38.9 + 0.4 * deterioration - 0.6 * antibioticsEffect) * 10) / 10;
 
   let lactate: number | null = null;
   if (state.culturesLactateAt !== null && t >= state.culturesLactateAt + 600) {
@@ -152,9 +151,7 @@ export function sepsisVitals(state: SepsisState): SepsisVitals {
   }
 
   const urineOutputMlPerHour =
-    state.urineMonitoringAt === null
-      ? null
-      : Math.round(15 + 22 * ramp(t, state.fluidsAt, 1800));
+    state.urineMonitoringAt === null ? null : Math.round(15 + 22 * ramp(t, state.fluidsAt, 1800));
 
   return {
     heartRate,
@@ -207,96 +204,194 @@ export function applySepsisAction(
   switch (action) {
     case 'assess': {
       if (state.assessedAt !== null) {
-        say(state, 'info', 'Already assessed — use Reassess to record a fresh set of vitals.', 'تم التقييم بالفعل — استخدم إعادة التقييم لتسجيل علامات جديدة.');
+        say(
+          state,
+          'info',
+          'Already assessed — use Reassess to record a fresh set of vitals.',
+          'تم التقييم بالفعل — استخدم إعادة التقييم لتسجيل علامات جديدة.',
+        );
       } else {
         state.assessedAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'ABCDE + vitals: RR 26, SpO₂ 93% on air, HR 118, BP 96/58, temp 38.9 °C, new confusion, low urine output. Suspected infection + organ-dysfunction signs — treat as sepsis until a senior says otherwise.',
-          'ABCDE + العلامات: تنفس 26، تشبع 93٪ على الهواء، نبض 118، ضغط 96/58، حرارة 38.9، تشوش جديد، بول قليل. عدوى مشتبه بها + علامات خلل أعضاء — تعامل كإنتان حتى يقول الأقدم غير ذلك.');
+          'ABCDE + العلامات: تنفس 26، تشبع 93٪ على الهواء، نبض 118، ضغط 96/58، حرارة 38.9، تشوش جديد، بول قليل. عدوى مشتبه بها + علامات خلل أعضاء — تعامل كإنتان حتى يقول الأقدم غير ذلك.',
+        );
       }
       break;
     }
     case 'escalate': {
       if (state.escalatedAt !== null) {
-        say(state, 'info', 'Senior / rapid-response team already escalated to. Update them with any change.', 'تم التصعيد للأقدم / فريق الاستجابة بالفعل. حدّثهم بأي تغيير.');
+        say(
+          state,
+          'info',
+          'Senior / rapid-response team already escalated to. Update them with any change.',
+          'تم التصعيد للأقدم / فريق الاستجابة بالفعل. حدّثهم بأي تغيير.',
+        );
       } else {
         state.escalatedAt = t;
         if (beforeAssessment) {
           state.sequenceIssues += 1;
-          say(state, 'warn', 'Escalated, but without an ABCDE assessment your SBAR has no numbers. Assess now and call back with the vitals.', 'تم التصعيد، لكن دون تقييم ABCDE لا أرقام في بلاغك. قيّم الآن واتصل مجدداً بالعلامات الحيوية.');
+          say(
+            state,
+            'warn',
+            'Escalated, but without an ABCDE assessment your SBAR has no numbers. Assess now and call back with the vitals.',
+            'تم التصعيد، لكن دون تقييم ABCDE لا أرقام في بلاغك. قيّم الآن واتصل مجدداً بالعلامات الحيوية.',
+          );
         } else {
-          say(state, 'good', 'Escalated with SBAR: “I suspect sepsis” + vitals + what you need. Senior help is coming — keep treating, do not wait idle.', 'تم التصعيد بـ SBAR: «أشتبه في إنتان» + العلامات + ما تحتاجه. مساعدة الأقدم قادمة — واصل العلاج ولا تنتظر دون عمل.');
+          say(
+            state,
+            'good',
+            'Escalated with SBAR: “I suspect sepsis” + vitals + what you need. Senior help is coming — keep treating, do not wait idle.',
+            'تم التصعيد بـ SBAR: «أشتبه في إنتان» + العلامات + ما تحتاجه. مساعدة الأقدم قادمة — واصل العلاج ولا تنتظر دون عمل.',
+          );
         }
       }
       break;
     }
     case 'oxygen': {
       if (state.oxygenAt !== null) {
-        say(state, 'info', 'Oxygen already running — keep titrating to the local target and reassess breathing.', 'الأكسجين جارٍ بالفعل — واصل المعايرة حسب الهدف المحلي وأعد تقييم التنفس.');
+        say(
+          state,
+          'info',
+          'Oxygen already running — keep titrating to the local target and reassess breathing.',
+          'الأكسجين جارٍ بالفعل — واصل المعايرة حسب الهدف المحلي وأعد تقييم التنفس.',
+        );
       } else {
         state.oxygenAt = t;
-        say(state, 'good', 'Oxygen started and titrated to the local target range. Watch respiratory rate, SpO₂ and work of breathing.', 'بدأ الأكسجين وعُوير حسب النطاق المحلي المستهدف. راقب معدل التنفس والتشبع وجهد التنفس.');
+        say(
+          state,
+          'good',
+          'Oxygen started and titrated to the local target range. Watch respiratory rate, SpO₂ and work of breathing.',
+          'بدأ الأكسجين وعُوير حسب النطاق المحلي المستهدف. راقب معدل التنفس والتشبع وجهد التنفس.',
+        );
       }
       break;
     }
     case 'culturesLactate': {
       if (state.culturesLactateAt !== null) {
-        say(state, 'info', 'Blood cultures and lactate already taken. The lactate result appears on the monitor when it is back.', 'أُخذت مزارع الدم واللاكتات بالفعل. تظهر نتيجة اللاكتات على المراقبة عند عودتها.');
+        say(
+          state,
+          'info',
+          'Blood cultures and lactate already taken. The lactate result appears on the monitor when it is back.',
+          'أُخذت مزارع الدم واللاكتات بالفعل. تظهر نتيجة اللاكتات على المراقبة عند عودتها.',
+        );
       } else {
         state.culturesLactateAt = t;
         state.culturesBeforeAntibiotics = state.antibioticsAt === null;
         if (state.antibioticsAt !== null) {
           state.sequenceIssues += 1;
-          say(state, 'warn', 'Cultures taken after antibiotics — they may be sterilised and less useful. Ideally cultures come first, but only when they do not delay antibiotics. Lactate still matters.', 'أُخذت المزارع بعد المضادات — قد تكون عقيمة وأقل فائدة. الأفضل أن تسبق المزارع المضادات، بشرط ألا تؤخرها. اللاكتات ما زال مهماً.');
+          say(
+            state,
+            'warn',
+            'Cultures taken after antibiotics — they may be sterilised and less useful. Ideally cultures come first, but only when they do not delay antibiotics. Lactate still matters.',
+            'أُخذت المزارع بعد المضادات — قد تكون عقيمة وأقل فائدة. الأفضل أن تسبق المزارع المضادات، بشرط ألا تؤخرها. اللاكتات ما زال مهماً.',
+          );
         } else {
-          say(state, 'good', 'Blood cultures + lactate taken before antibiotics, without delaying them. Secure IV access while you are there.', 'أُخذت مزارع الدم + اللاكتات قبل المضادات ودون تأخيرها. أمّن منفذاً وريدياً أثناء ذلك.');
+          say(
+            state,
+            'good',
+            'Blood cultures + lactate taken before antibiotics, without delaying them. Secure IV access while you are there.',
+            'أُخذت مزارع الدم + اللاكتات قبل المضادات ودون تأخيرها. أمّن منفذاً وريدياً أثناء ذلك.',
+          );
         }
       }
       break;
     }
     case 'antibiotics': {
       if (state.antibioticsAt !== null) {
-        say(state, 'info', 'Prescribed antibiotics already given. Document time, drug and allergy check per local policy.', 'أُعطيت المضادات الموصوفة بالفعل. وثّق الوقت والدواء وفحص الحساسية حسب السياسة المحلية.');
+        say(
+          state,
+          'info',
+          'Prescribed antibiotics already given. Document time, drug and allergy check per local policy.',
+          'أُعطيت المضادات الموصوفة بالفعل. وثّق الوقت والدواء وفحص الحساسية حسب السياسة المحلية.',
+        );
       } else {
         state.antibioticsAt = t;
         if (beforeAssessment) {
           state.sequenceIssues += 1;
-          say(state, 'warn', 'Antibiotics given before a recorded assessment — allergy, prescription and baseline vitals must be checked first. Assess now and document.', 'أُعطيت المضادات قبل تقييم مسجل — يجب فحص الحساسية والوصفة والعلامات الأساسية أولاً. قيّم الآن ووثّق.');
+          say(
+            state,
+            'warn',
+            'Antibiotics given before a recorded assessment — allergy, prescription and baseline vitals must be checked first. Assess now and document.',
+            'أُعطيت المضادات قبل تقييم مسجل — يجب فحص الحساسية والوصفة والعلامات الأساسية أولاً. قيّم الآن ووثّق.',
+          );
         } else if (state.culturesLactateAt === null) {
-          say(state, 'warn', 'Antibiotics given without cultures/lactate first. Do not delay antibiotics for sampling — but take cultures and lactate now and tell the senior.', 'أُعطيت المضادات دون مزارع/لاكتات قبلها. لا تؤخر المضادات من أجل العينات — لكن خذ المزارع واللاكتات الآن وأبلغ الأقدم.');
+          say(
+            state,
+            'warn',
+            'Antibiotics given without cultures/lactate first. Do not delay antibiotics for sampling — but take cultures and lactate now and tell the senior.',
+            'أُعطيت المضادات دون مزارع/لاكتات قبلها. لا تؤخر المضادات من أجل العينات — لكن خذ المزارع واللاكتات الآن وأبلغ الأقدم.',
+          );
         } else {
-          say(state, 'good', 'Prescribed antibiotics given per local protocol after allergy and prescription checks. Note the time — the first-hour clock is satisfied for this step.', 'أُعطيت المضادات الموصوفة حسب البروتوكول المحلي بعد فحص الحساسية والوصفة. سجّل الوقت — اكتملت هذه الخطوة ضمن الساعة الأولى.');
+          say(
+            state,
+            'good',
+            'Prescribed antibiotics given per local protocol after allergy and prescription checks. Note the time — the first-hour clock is satisfied for this step.',
+            'أُعطيت المضادات الموصوفة حسب البروتوكول المحلي بعد فحص الحساسية والوصفة. سجّل الوقت — اكتملت هذه الخطوة ضمن الساعة الأولى.',
+          );
         }
       }
       break;
     }
     case 'fluids': {
       if (state.fluidsAt !== null) {
-        say(state, 'info', 'Prescribed fluids already running. Keep reassessing BP, lungs, urine output and fluid balance before any further bolus.', 'السوائل الموصوفة جارية بالفعل. واصل إعادة تقييم الضغط والرئتين والبول وتوازن السوائل قبل أي دفعة أخرى.');
+        say(
+          state,
+          'info',
+          'Prescribed fluids already running. Keep reassessing BP, lungs, urine output and fluid balance before any further bolus.',
+          'السوائل الموصوفة جارية بالفعل. واصل إعادة تقييم الضغط والرئتين والبول وتوازن السوائل قبل أي دفعة أخرى.',
+        );
       } else {
         state.fluidsAt = t;
         if (beforeAssessment) {
           state.sequenceIssues += 1;
-          say(state, 'warn', 'Fluids started before a recorded assessment — contraindications and baseline observations come first. Assess now, especially lungs and BP.', 'بدأت السوائل قبل تقييم مسجل — موانع الاستعمال والملاحظات الأساسية أولاً. قيّم الآن، خاصة الرئتين والضغط.');
+          say(
+            state,
+            'warn',
+            'Fluids started before a recorded assessment — contraindications and baseline observations come first. Assess now, especially lungs and BP.',
+            'بدأت السوائل قبل تقييم مسجل — موانع الاستعمال والملاحظات الأساسية أولاً. قيّم الآن، خاصة الرئتين والضغط.',
+          );
         } else {
-          say(state, 'good', 'Prescribed IV fluids started with reassessment planned: BP/MAP, lung sounds, urine output and fluid balance. Fluids are a drug — watch for overload.', 'بدأت السوائل الوريدية الموصوفة مع خطة إعادة تقييم: الضغط، أصوات الرئة، كمية البول وتوازن السوائل. السوائل دواء — راقب فرط الحمل.');
+          say(
+            state,
+            'good',
+            'Prescribed IV fluids started with reassessment planned: BP/MAP, lung sounds, urine output and fluid balance. Fluids are a drug — watch for overload.',
+            'بدأت السوائل الوريدية الموصوفة مع خطة إعادة تقييم: الضغط، أصوات الرئة، كمية البول وتوازن السوائل. السوائل دواء — راقب فرط الحمل.',
+          );
         }
       }
       break;
     }
     case 'urineMonitoring': {
       if (state.urineMonitoringAt !== null) {
-        say(state, 'info', 'Urine output and fluid balance already being monitored hourly.', 'كمية البول وتوازن السوائل يُراقبان كل ساعة بالفعل.');
+        say(
+          state,
+          'info',
+          'Urine output and fluid balance already being monitored hourly.',
+          'كمية البول وتوازن السوائل يُراقبان كل ساعة بالفعل.',
+        );
       } else {
         state.urineMonitoringAt = t;
-        say(state, 'good', 'Hourly urine output + fluid-balance chart started (catheter only if indicated). Falling output is an organ-dysfunction signal — report it.', 'بدأت مراقبة البول كل ساعة + جدول توازن السوائل (القسطرة عند الحاجة فقط). انخفاض الكمية علامة خلل أعضاء — أبلغ عنه.');
+        say(
+          state,
+          'good',
+          'Hourly urine output + fluid-balance chart started (catheter only if indicated). Falling output is an organ-dysfunction signal — report it.',
+          'بدأت مراقبة البول كل ساعة + جدول توازن السوائل (القسطرة عند الحاجة فقط). انخفاض الكمية علامة خلل أعضاء — أبلغ عنه.',
+        );
       }
       break;
     }
     case 'identifySource': {
       const option = SOURCE_OPTIONS.find((o) => o.id === sourceId);
       if (!option) {
-        say(state, 'info', 'Think source: chest, urinary, abdomen, skin/soft tissue, line, wound. Use the stem clues.', 'فكّر في المصدر: صدر، بول، بطن، جلد/أنسجة رخوة، قسطرة، جرح. استخدم أدلة الحالة.');
+        say(
+          state,
+          'info',
+          'Think source: chest, urinary, abdomen, skin/soft tissue, line, wound. Use the stem clues.',
+          'فكّر في المصدر: صدر، بول، بطن، جلد/أنسجة رخوة، قسطرة، جرح. استخدم أدلة الحالة.',
+        );
         break;
       }
       say(state, option.correct ? 'good' : 'warn', option.feedback.en, option.feedback.ar);
@@ -310,9 +405,12 @@ export function applySepsisAction(
       if (state.firstReassessAt === null) state.firstReassessAt = t;
       const v = sepsisVitals(state);
       const improving = sepsisCoreComplete(state);
-      say(state, improving ? 'good' : 'warn',
+      say(
+        state,
+        improving ? 'good' : 'warn',
         `Reassessment: HR ${v.heartRate}, RR ${v.respiratoryRate}, BP ${v.systolicBp}/${v.diastolicBp} (MAP ${v.meanArterialPressure}), SpO₂ ${v.spo2}%, temp ${v.temperatureC} °C${v.lactate !== null ? `, lactate ${v.lactate} mmol/L (simulated)` : ''}. ${improving ? 'Core bundle is in — keep monitoring and update the senior.' : 'Core bundle is not complete yet — finish it and re-escalate if she is not improving.'}`,
-        `إعادة التقييم: نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp} (متوسط ${v.meanArterialPressure})، تشبع ${v.spo2}٪، حرارة ${v.temperatureC}${v.lactate !== null ? `، لاكتات ${v.lactate} (محاكاة)` : ''}. ${improving ? 'اكتملت الحزمة الأساسية — واصل المراقبة وحدّث الأقدم.' : 'الحزمة الأساسية لم تكتمل بعد — أكملها وصعّد مجدداً إن لم تتحسن.'}`);
+        `إعادة التقييم: نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp} (متوسط ${v.meanArterialPressure})، تشبع ${v.spo2}٪، حرارة ${v.temperatureC}${v.lactate !== null ? `، لاكتات ${v.lactate} (محاكاة)` : ''}. ${improving ? 'اكتملت الحزمة الأساسية — واصل المراقبة وحدّث الأقدم.' : 'الحزمة الأساسية لم تكتمل بعد — أكملها وصعّد مجدداً إن لم تتحسن.'}`,
+      );
       break;
     }
   }
@@ -327,15 +425,25 @@ export function tickSepsis(input: SepsisState, dt: number): SepsisState {
 
   if (!state.warnedAt30Min && state.t >= 1800 && state.antibioticsAt === null) {
     state.warnedAt30Min = true;
-    say(state, 'warn',
+    say(
+      state,
+      'warn',
       '30 simulation-minutes gone and antibiotics are not in yet. She is deteriorating — escalate again and do not let sampling or paperwork delay treatment.',
-      'مرت 30 دقيقة محاكاة والمضادات لم تُعطَ بعد. حالتها تتدهور — صعّد مجدداً ولا تدع العينات أو الأوراق تؤخر العلاج.');
+      'مرت 30 دقيقة محاكاة والمضادات لم تُعطَ بعد. حالتها تتدهور — صعّد مجدداً ولا تدع العينات أو الأوراق تؤخر العلاج.',
+    );
   }
-  if (!state.warnedAt60Min && state.t >= SEPSIS_BUNDLE_WINDOW_SECONDS && !sepsisCoreComplete(state)) {
+  if (
+    !state.warnedAt60Min &&
+    state.t >= SEPSIS_BUNDLE_WINDOW_SECONDS &&
+    !sepsisCoreComplete(state)
+  ) {
     state.warnedAt60Min = true;
-    say(state, 'bad',
+    say(
+      state,
+      'bad',
       'The first-hour window has passed with the core bundle incomplete. In a real ward this is a senior/rapid-response emergency — finish the bundle and keep reassessing.',
-      'مرت نافذة الساعة الأولى والحزمة الأساسية غير مكتملة. في جناح حقيقي هذه حالة طارئة للأقدم/فريق الاستجابة — أكمل الحزمة وواصل إعادة التقييم.');
+      'مرت نافذة الساعة الأولى والحزمة الأساسية غير مكتملة. في جناح حقيقي هذه حالة طارئة للأقدم/فريق الاستجابة — أكمل الحزمة وواصل إعادة التقييم.',
+    );
   }
 
   // Stabilising gate (deterministic teaching model): core bundle in
@@ -345,17 +453,23 @@ export function tickSepsis(input: SepsisState, dt: number): SepsisState {
   if (state.phase === 'active' && coreAt !== null && state.t >= coreAt + 600) {
     state.phase = 'stabilising';
     state.stabilisingAt = state.t;
-    say(state, 'good',
+    say(
+      state,
+      'good',
       'Simulated trend is stabilising: BP and SpO₂ recovering, heart and respiratory rates settling. Keep monitoring, repeat observations/lactate per protocol, and hand over clearly — real outcomes vary.',
-      'اتجاه المحاكاة يستقر: الضغط والتشبع يتحسنان، والنبض والتنفس يهدآن. واصل المراقبة، كرر الملاحظات/اللاكتات حسب البروتوكول، وسلّم الحالة بوضوح — النتائج الحقيقية تختلف.');
+      'اتجاه المحاكاة يستقر: الضغط والتشبع يتحسنان، والنبض والتنفس يهدآن. واصل المراقبة، كرر الملاحظات/اللاكتات حسب البروتوكول، وسلّم الحالة بوضوح — النتائج الحقيقية تختلف.',
+    );
   }
 
   if (state.t >= SEPSIS_MAX_SECONDS) {
     state.phase = 'ended';
     state.endedAt = state.t;
-    say(state, 'info',
+    say(
+      state,
+      'info',
       'Scenario window ended. In a real ward, monitoring, senior review and escalation continue per local protocol — review the debrief for what to improve.',
-      'انتهت نافذة السيناريو. في جناح حقيقي تستمر المراقبة ومراجعة الأقدم والتصعيد حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.');
+      'انتهت نافذة السيناريو. في جناح حقيقي تستمر المراقبة ومراجعة الأقدم والتصعيد حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.',
+    );
   }
   return state;
 }
@@ -372,39 +486,72 @@ export function endSepsisScenario(input: SepsisState): SepsisState {
 /** Next-step guidance prompt, derived from the checklist. */
 export function nextSepsisPrompt(state: SepsisState): Bilingual {
   if (state.phase === 'stabilising') {
-    return { en: 'Stabilising in simulation — reassess, then finish for your debrief.', ar: 'تستقر في المحاكاة — أعد التقييم ثم أنهِ لترى تقييمك.' };
+    return {
+      en: 'Stabilising in simulation — reassess, then finish for your debrief.',
+      ar: 'تستقر في المحاكاة — أعد التقييم ثم أنهِ لترى تقييمك.',
+    };
   }
   if (state.phase === 'ended') {
     return { en: 'Scenario ended — review your debrief.', ar: 'انتهى السيناريو — راجع تقييمك.' };
   }
   if (state.assessedAt === null) {
-    return { en: 'Assess ABCDE + full vitals — recognise sepsis early.', ar: 'قيّم ABCDE + العلامات كاملة — تعرّف على الإنتان مبكراً.' };
+    return {
+      en: 'Assess ABCDE + full vitals — recognise sepsis early.',
+      ar: 'قيّم ABCDE + العلامات كاملة — تعرّف على الإنتان مبكراً.',
+    };
   }
   if (state.escalatedAt === null) {
-    return { en: 'Escalate now (SBAR): say “I suspect sepsis”.', ar: 'صعّد الآن (SBAR): قل «أشتبه في إنتان».' };
+    return {
+      en: 'Escalate now (SBAR): say “I suspect sepsis”.',
+      ar: 'صعّد الآن (SBAR): قل «أشتبه في إنتان».',
+    };
   }
   if (state.oxygenAt === null) {
-    return { en: 'Give oxygen and titrate to the local target.', ar: 'أعطِ الأكسجين وعايره حسب الهدف المحلي.' };
+    return {
+      en: 'Give oxygen and titrate to the local target.',
+      ar: 'أعطِ الأكسجين وعايره حسب الهدف المحلي.',
+    };
   }
   if (state.culturesLactateAt === null && state.antibioticsAt === null) {
-    return { en: 'Blood cultures + lactate first — only if they do not delay antibiotics.', ar: 'مزارع الدم + اللاكتات أولاً — بشرط ألا تؤخر المضادات.' };
+    return {
+      en: 'Blood cultures + lactate first — only if they do not delay antibiotics.',
+      ar: 'مزارع الدم + اللاكتات أولاً — بشرط ألا تؤخر المضادات.',
+    };
   }
   if (state.antibioticsAt === null) {
-    return { en: 'Give the prescribed antibiotics per local protocol — inside the first hour.', ar: 'أعطِ المضادات الموصوفة حسب البروتوكول المحلي — داخل الساعة الأولى.' };
+    return {
+      en: 'Give the prescribed antibiotics per local protocol — inside the first hour.',
+      ar: 'أعطِ المضادات الموصوفة حسب البروتوكول المحلي — داخل الساعة الأولى.',
+    };
   }
   if (state.fluidsAt === null) {
-    return { en: 'Start prescribed IV fluids and plan reassessment.', ar: 'ابدأ السوائل الوريدية الموصوفة وخطط لإعادة التقييم.' };
+    return {
+      en: 'Start prescribed IV fluids and plan reassessment.',
+      ar: 'ابدأ السوائل الوريدية الموصوفة وخطط لإعادة التقييم.',
+    };
   }
   if (state.urineMonitoringAt === null) {
-    return { en: 'Start hourly urine-output + fluid-balance monitoring.', ar: 'ابدأ مراقبة البول كل ساعة + توازن السوائل.' };
+    return {
+      en: 'Start hourly urine-output + fluid-balance monitoring.',
+      ar: 'ابدأ مراقبة البول كل ساعة + توازن السوائل.',
+    };
   }
   if (state.sourceIdentifiedAt === null) {
-    return { en: 'Identify the likely source and tell the senior.', ar: 'حدّد المصدر المرجح وأبلغ الأقدم.' };
+    return {
+      en: 'Identify the likely source and tell the senior.',
+      ar: 'حدّد المصدر المرجح وأبلغ الأقدم.',
+    };
   }
   if (state.reassessCount === 0) {
-    return { en: 'Reassess vitals and response to treatment.', ar: 'أعد تقييم العلامات والاستجابة للعلاج.' };
+    return {
+      en: 'Reassess vitals and response to treatment.',
+      ar: 'أعد تقييم العلامات والاستجابة للعلاج.',
+    };
   }
-  return { en: 'Keep monitoring and reassessing; re-escalate if she worsens.', ar: 'واصل المراقبة وإعادة التقييم؛ صعّد مجدداً إن ساءت حالتها.' };
+  return {
+    en: 'Keep monitoring and reassessing; re-escalate if she worsens.',
+    ar: 'واصل المراقبة وإعادة التقييم؛ صعّد مجدداً إن ساءت حالتها.',
+  };
 }
 
 export interface SepsisScoreReport {
@@ -414,12 +561,8 @@ export interface SepsisScoreReport {
   outcome: 'stabilising' | 'not-stabilised';
 }
 
-const timed = (
-  at: number | null,
-  fullBy: number,
-  halfBy: number,
-  max: number,
-): number => (at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4));
+const timed = (at: number | null, fullBy: number, halfBy: number, max: number): number =>
+  at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4);
 
 const atText = (at: number | null): Bilingual =>
   at === null
@@ -437,14 +580,20 @@ export function scoreSepsisScenario(state: SepsisState): SepsisScoreReport {
   const decisions: DecisionScore[] = [
     {
       id: 'recognise',
-      label: { en: 'Recognise: ABCDE + full vitals early', ar: 'التعرف: ABCDE + العلامات كاملة مبكراً' },
+      label: {
+        en: 'Recognise: ABCDE + full vitals early',
+        ar: 'التعرف: ABCDE + العلامات كاملة مبكراً',
+      },
       points: timed(state.assessedAt, 600, 1200, 15),
       maxPoints: 15,
       detail: atText(state.assessedAt),
     },
     {
       id: 'escalate',
-      label: { en: 'Escalate to senior / rapid response (SBAR)', ar: 'التصعيد للأقدم / فريق الاستجابة (SBAR)' },
+      label: {
+        en: 'Escalate to senior / rapid response (SBAR)',
+        ar: 'التصعيد للأقدم / فريق الاستجابة (SBAR)',
+      },
       points: timed(state.escalatedAt, 900, 1800, 15),
       maxPoints: 15,
       detail: atText(state.escalatedAt),
@@ -458,10 +607,11 @@ export function scoreSepsisScenario(state: SepsisState): SepsisScoreReport {
     },
     {
       id: 'cultures-lactate',
-      label: { en: 'Blood cultures + lactate, before antibiotics if no delay', ar: 'مزارع دم + لاكتات، قبل المضادات إن لم تؤخرها' },
-      points:
-        timed(state.culturesLactateAt, 1800, 3600, 10) +
-        (culturesBeforeAntibiotics ? 5 : 0),
+      label: {
+        en: 'Blood cultures + lactate, before antibiotics if no delay',
+        ar: 'مزارع دم + لاكتات، قبل المضادات إن لم تؤخرها',
+      },
+      points: timed(state.culturesLactateAt, 1800, 3600, 10) + (culturesBeforeAntibiotics ? 5 : 0),
       maxPoints: 15,
       detail: {
         en:
@@ -476,7 +626,10 @@ export function scoreSepsisScenario(state: SepsisState): SepsisScoreReport {
     },
     {
       id: 'antibiotics',
-      label: { en: 'Prescribed antibiotics inside the first hour', ar: 'المضادات الموصوفة داخل الساعة الأولى' },
+      label: {
+        en: 'Prescribed antibiotics inside the first hour',
+        ar: 'المضادات الموصوفة داخل الساعة الأولى',
+      },
       points:
         state.antibioticsAt === null
           ? 0
@@ -488,7 +641,10 @@ export function scoreSepsisScenario(state: SepsisState): SepsisScoreReport {
     },
     {
       id: 'fluids',
-      label: { en: 'Prescribed IV fluids + reassessment plan', ar: 'سوائل وريدية موصوفة + خطة إعادة تقييم' },
+      label: {
+        en: 'Prescribed IV fluids + reassessment plan',
+        ar: 'سوائل وريدية موصوفة + خطة إعادة تقييم',
+      },
       points: timed(state.fluidsAt, 3600, 5400, 10),
       maxPoints: 10,
       detail: atText(state.fluidsAt),

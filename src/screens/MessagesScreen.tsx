@@ -29,19 +29,12 @@
 
 import { DetailFrame } from '../ui/PageShell';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import {
-  Image,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
-} from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { DECK_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
+import { DECK_INDEX, TOTAL_LESSONS } from '../data/lessonIndex';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
 import { useProgressOptional } from '../state/ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import {
@@ -54,6 +47,7 @@ import {
 import type { AppNotification } from '../agents/notificationAgent';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
 import Card from '../components/Card';
+import Button from '../components/Button';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
@@ -134,12 +128,7 @@ function parseNotes(raw: string | null): SelfNote[] {
 }
 
 export function MessagesDetail({ navigation }: MessagesScreenProps) {
-  const {
-    completedLessonIds,
-    quizAttempts,
-    activityDays,
-    cardReviews,
-  } = useProgressOptional();
+  const { completedLessonIds, quizAttempts, activityDays, cardReviews } = useProgressOptional();
 
   const today = dayString(new Date());
   const [filter, setFilter] = useState<FilterId>('all');
@@ -191,10 +180,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
     () => notifications.filter((n) => n.kind === 'specialty'),
     [notifications],
   );
-  const coachUnread = useMemo(
-    () => unreadCount(coachMessages, readIds),
-    [coachMessages, readIds],
-  );
+  const coachUnread = useMemo(() => unreadCount(coachMessages, readIds), [coachMessages, readIds]);
   const systemUnread = useMemo(
     () => unreadCount(systemMessages, readIds),
     [systemMessages, readIds],
@@ -309,7 +295,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
       initials: 'NV',
       preview: latestSystem
         ? latestSystem.body
-        : 'No new tracks right now — you have seen all 6 specialty tracks.',
+        : `No new tracks right now — you have seen all ${SPECIALTY_TRACK_INDEX.length} specialty tracks.`,
       previewAr: latestSystem ? latestSystem.bodyAr : undefined,
       time: latestSystem ? notificationDayLabel(latestSystem.date, today) : '',
       unread: systemUnread,
@@ -330,10 +316,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
     if (filter !== 'all' && t.filterId !== filter) return false;
     const q = query.trim().toLowerCase();
     if (q.length === 0) return true;
-    return (
-      t.title.toLowerCase().includes(q) ||
-      t.preview.toLowerCase().includes(q)
-    );
+    return t.title.toLowerCase().includes(q) || t.preview.toLowerCase().includes(q);
   });
 
   // Thread view (oldest first, like a chat).
@@ -375,12 +358,15 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
         <>
           {/* Honesty label (required): what Messages is and is not. */}
           <Card style={styles.noticeCard}>
-            <Text style={styles.noticeTitle}>Messages here are from your on-device coach and your own notes.</Text>
+            <Text style={styles.noticeTitle}>
+              Messages here are from your on-device coach and your own notes.
+            </Text>
             <Text style={styles.noticeBody}>
               There is no chat with other people in this app — nothing is sent anywhere.
             </Text>
             <Text style={styles.noticeBodyAr}>
-              الرسائل هنا من مدرب المذاكرة على جهازك ومن ملاحظاتك أنت. لا توجد محادثات مع أشخاص آخرين في هذا التطبيق — ولا يُرسَل أي شيء إلى أي مكان.
+              الرسائل هنا من مدرب المذاكرة على جهازك ومن ملاحظاتك أنت. لا توجد محادثات مع أشخاص
+              آخرين في هذا التطبيق — ولا يُرسَل أي شيء إلى أي مكان.
             </Text>
           </Card>
 
@@ -398,10 +384,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
           <SearchBar value={query} onChangeText={setQuery} placeholder="Search messages..." />
 
           {visibleThreads.length === 0 ? (
-            <EmptyState
-              title="Nothing matches"
-              message="No conversation matches that search."
-            />
+            <EmptyState title="Nothing matches" message="No conversation matches that search." />
           ) : (
             visibleThreads.map((thread) => (
               <Card key={thread.id} style={styles.threadCard} onPress={() => openThread(thread.id)}>
@@ -441,16 +424,18 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
             placeholder="Write a note to yourself..."
             placeholderTextColor={COLORS.mutedDark}
             multiline
-            returnKeyType="done" accessibilityLabel="Write a note to yourself..." />
-          <TouchableOpacity
-            style={[sharedStyles.primaryButton, styles.saveButton]}
+            returnKeyType="done"
+            accessibilityLabel="Write a note to yourself..."
+          />
+          <Button
+            label="Save note"
+            size="lg"
+            fullWidth
+            style={{ marginTop: SPACING.sm }}
             onPress={saveNote}
-            disabled={draft.trim().length === 0} accessibilityRole="button" accessibilityState={{ disabled: !!(draft.trim().length === 0) }}>
-            <Text style={sharedStyles.primaryButtonText}>Save note</Text>
-          </TouchableOpacity>
-          <Text style={styles.notesHint}>
-            Notes stay on this device. Only you can see them.
-          </Text>
+            disabled={draft.trim().length === 0}
+          />
+          <Text style={styles.notesHint}>Notes stay on this device. Only you can see them.</Text>
           <Text style={styles.notesHintAr}>ملاحظاتك تبقى على جهازك. أنت فقط من يراها.</Text>
 
           {notes.length === 0 ? (
@@ -463,12 +448,13 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
               <Card key={note.id} style={styles.noteCard}>
                 <Text style={styles.noteBody}>{note.body}</Text>
                 <View style={styles.noteFooter}>
-                  <Text style={styles.noteDate}>
-                    {notificationDayLabel(note.date, today)}
-                  </Text>
-                  <TouchableOpacity onPress={() => deleteNote(note.id)} accessibilityRole="button">
-                    <Text style={styles.deleteText}>Delete</Text>
-                  </TouchableOpacity>
+                  <Text style={styles.noteDate}>{notificationDayLabel(note.date, today)}</Text>
+                  <Button
+                    variant="danger"
+                    size="sm"
+                    label="Delete"
+                    onPress={() => deleteNote(note.id)}
+                  />
                 </View>
               </Card>
             ))
@@ -483,7 +469,7 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
               message={
                 selected === 'coach'
                   ? 'Finish a lesson or review cards and your Study Coach will leave reminders here.'
-                  : 'You have seen all 6 specialty tracks. New tracks will appear here when they are added.'
+                  : `You have seen all ${SPECIALTY_TRACK_INDEX.length} specialty tracks. New tracks will appear here when they are added.`
               }
             />
           ) : (
@@ -493,12 +479,13 @@ export function MessagesDetail({ navigation }: MessagesScreenProps) {
                 <Text style={styles.bubbleBody}>{message.body}</Text>
                 <Text style={styles.bubbleBodyAr}>{message.bodyAr}</Text>
                 <View style={styles.bubbleFooter}>
-                  <Text style={styles.bubbleTime}>
-                    {notificationDayLabel(message.date, today)}
-                  </Text>
-                  <TouchableOpacity onPress={() => openNotification(message)} accessibilityRole="button">
-                    <Text style={styles.bubbleOpen}>Open ›</Text>
-                  </TouchableOpacity>
+                  <Text style={styles.bubbleTime}>{notificationDayLabel(message.date, today)}</Text>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    label="Open ›"
+                    onPress={() => openNotification(message)}
+                  />
                 </View>
               </View>
             ))
@@ -535,9 +522,10 @@ const styles = StyleSheet.create({
   noticeBodyAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
-    marginTop: 4,
+    lineHeight: 22,
+    marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   chipsRow: {
     flexDirection: 'row',
@@ -587,7 +575,7 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.cyan,
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 6,
+    paddingHorizontal: SPACING.sm,
     marginLeft: SPACING.sm,
   },
   unreadBadgeText: {
@@ -599,7 +587,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 19,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   threadRight: {
     alignItems: 'flex-end',
@@ -611,17 +599,13 @@ const styles = StyleSheet.create({
   },
   chevron: {
     color: COLORS.cyan,
-    fontSize: 20,
+    fontSize: FONT_SIZE.xl,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   composer: {
     minHeight: 72,
     textAlignVertical: 'top',
-  },
-  saveButton: {
-    marginTop: SPACING.sm,
-    opacity: 1,
   },
   notesHint: {
     color: COLORS.muted,
@@ -631,8 +615,10 @@ const styles = StyleSheet.create({
   notesHintAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    lineHeight: 22,
+    marginTop: SPACING.xxs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   noteCard: {
     marginTop: SPACING.md,
@@ -651,11 +637,6 @@ const styles = StyleSheet.create({
   noteDate: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-  },
-  deleteText: {
-    color: COLORS.dangerText,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
   },
   bubble: {
     backgroundColor: COLORS.surface,
@@ -681,9 +662,10 @@ const styles = StyleSheet.create({
   bubbleBodyAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
-    marginTop: 4,
+    lineHeight: 22,
+    marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   bubbleFooter: {
     flexDirection: 'row',
@@ -695,11 +677,6 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
   },
-  bubbleOpen: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-  },
   threadFootnote: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.sm,
@@ -708,7 +685,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.lg,
   },
 });
-
 
 export default function MessagesScreen({ navigation }: MessagesScreenProps) {
   return (

@@ -34,16 +34,21 @@ interface LibraryScreenProps {
 const RESULTS_LIMIT = 50;
 
 /** The searchable list view (every lesson, disease, care plan, deck, calculator, specialty). */
-export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'All' }: LibraryScreenProps) {
+export function LibraryBrowse({
+  navigation,
+  initialQuery = '',
+  initialKind = 'All',
+}: LibraryScreenProps) {
   const [query, setQuery] = useState(initialQuery);
   const [kind, setKind] = useState<LibraryKind | 'All'>(initialKind);
 
   const items = useMemo(() => buildLibraryIndex(), []);
   const counts = useMemo(() => libraryCounts(items), [items]);
   const featured = useMemo(
-    () => FEATURED_LIBRARY_IDS.map((id) => items.find((i) => i.id === id)).filter(
-      (i): i is LibraryItem => i !== undefined,
-    ),
+    () =>
+      FEATURED_LIBRARY_IDS.map((id) => items.find((i) => i.id === id)).filter(
+        (i): i is LibraryItem => i !== undefined,
+      ),
     [items],
   );
   const filtered = useMemo(() => filterLibrary(items, query, kind), [items, query, kind]);
@@ -106,7 +111,9 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
           onPress={() => {
             setKind('All');
             setQuery('');
-          }} accessibilityRole="button">
+          }}
+          accessibilityRole="button"
+        >
           <Text style={sharedStyles.primaryButtonText}>Browse Resources</Text>
         </TouchableOpacity>
       </Card>
@@ -114,7 +121,7 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
       <View style={styles.statsRow}>
         <StatCard label="Lessons" value={String(counts.Lesson)} />
         <StatCard label="Diseases" value={String(counts.Disease)} />
-        <StatCard label="Decks" value={String(counts.Flashcards)} />
+        <StatCard label="Starter Decks" value={String(counts.Flashcards)} />
       </View>
 
       <SearchBar
@@ -148,11 +155,7 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
       <SectionHeader title="Popular Categories" />
       <View style={styles.grid2}>
         {LIBRARY_KINDS.map((k) => (
-          <Card
-            key={k}
-            style={styles.gridCard}
-            onPress={() => setKind(kind === k ? 'All' : k)}
-          >
+          <Card key={k} style={styles.gridCard} onPress={() => setKind(kind === k ? 'All' : k)}>
             <Text style={styles.gridTitle}>{k}</Text>
             <Text style={styles.gridSub}>
               {counts[k]} item{counts[k] === 1 ? '' : 's'}
@@ -179,8 +182,8 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
           {shown.map(renderItem)}
           {filtered.length > RESULTS_LIMIT ? (
             <Text style={styles.limitNote}>
-              Showing {RESULTS_LIMIT} of {filtered.length} — type in the search box to narrow
-              the list.
+              Showing {RESULTS_LIMIT} of {filtered.length} — type in the search box to narrow the
+              list.
             </Text>
           ) : null}
         </>
@@ -189,8 +192,8 @@ export function LibraryBrowse({ navigation, initialQuery = '', initialKind = 'Al
       <Card style={styles.helpCard}>
         <Text style={styles.helpTitle}>Need something specific?</Text>
         <Text style={styles.helpText}>
-          Search for any topic above — the library covers {items.length} real items from inside
-          the app. There is no separate request system, so nothing here is a dead link.
+          Search for any topic above — the library covers {items.length} real items from inside the
+          app. There is no separate request system, so nothing here is a dead link.
         </Text>
       </Card>
     </ScreenShell>
@@ -254,7 +257,7 @@ const styles = StyleSheet.create({
   gridSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   gridAction: {
     color: COLORS.cyan,
@@ -276,7 +279,7 @@ const styles = StyleSheet.create({
   },
   kindLine: {
     color: COLORS.cyan,
-    fontSize: 11,
+    fontSize: FONT_SIZE.xs,
     fontWeight: '700',
     letterSpacing: 0.5,
     textTransform: 'uppercase',
@@ -285,26 +288,29 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
     fontWeight: '700',
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   itemTitleAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    lineHeight: 22,
+    marginTop: SPACING.xxs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   itemSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 19,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   itemSubAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 19,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   itemAction: {
     color: COLORS.cyan,
@@ -330,10 +336,9 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
 });
-
 
 export default function LibraryScreen({ navigation }: LibraryScreenProps) {
   return (

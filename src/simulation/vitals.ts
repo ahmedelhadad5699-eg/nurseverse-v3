@@ -11,6 +11,8 @@
  *   pulse; ROSC shows sinus rhythm with a pulse.
  */
 
+import { ecgTracePath } from '../utils/ecgWaveform';
+
 export type Rhythm = 'vf' | 'pea' | 'sinus';
 export type DisplayRhythm = 'no-monitor' | 'vf' | 'artifact' | 'pea' | 'sinus';
 
@@ -32,8 +34,7 @@ export const INITIAL_VITALS: Vitals = {
   heartRate: null,
 };
 
-const clamp = (value: number, min: number, max: number) =>
-  Math.min(max, Math.max(min, value));
+const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 
 export interface VitalsInput {
   rhythm: Rhythm;
@@ -46,8 +47,7 @@ export interface VitalsInput {
 /** Advance vitals by dt simulation-seconds. Pure and deterministic. */
 export function tickVitals(vitals: Vitals, input: VitalsInput, dt: number): Vitals {
   if (dt <= 0) return vitals;
-  const epiActive =
-    input.secondsSinceEpinephrine !== null && input.secondsSinceEpinephrine < 180;
+  const epiActive = input.secondsSinceEpinephrine !== null && input.secondsSinceEpinephrine < 180;
 
   let perfusion = vitals.perfusion;
   if (input.rhythm === 'sinus') {
@@ -65,20 +65,19 @@ export function tickVitals(vitals: Vitals, input: VitalsInput, dt: number): Vita
   if (input.rhythm === 'sinus') etco2Target = 38;
   else if (input.compressionsOn) etco2Target = 8 + perfusion * 0.2 + (epiActive ? 2 : 0);
   else etco2Target = 4;
-  const etco2 = clamp(
-    vitals.etco2 + (etco2Target - vitals.etco2) * Math.min(1, dt * 0.25),
-    0,
-    60,
-  );
+  const etco2 = clamp(vitals.etco2 + (etco2Target - vitals.etco2) * Math.min(1, dt * 0.25), 0, 60);
 
   let spo2: number | null = null;
   if (input.rhythm === 'sinus') {
     const target = input.ventilating ? 96 : 91;
-    spo2 = clamp((vitals.spo2 ?? 82) + (target - (vitals.spo2 ?? 82)) * Math.min(1, dt * 0.15), 50, 100);
+    spo2 = clamp(
+      (vitals.spo2 ?? 82) + (target - (vitals.spo2 ?? 82)) * Math.min(1, dt * 0.15),
+      50,
+      100,
+    );
   }
 
-  const heartRate =
-    input.rhythm === 'sinus' ? 92 : input.rhythm === 'pea' ? 38 : null;
+  const heartRate = input.rhythm === 'sinus' ? 92 : input.rhythm === 'pea' ? 38 : null;
 
   return { perfusion, etco2, spo2, heartRate };
 }
@@ -98,12 +97,29 @@ export function ecgPath(
 ): string {
   const mid = height / 2;
   const amp = height * 0.42;
+  // Organised rhythms use the shared normal-sinus P-QRS-T morphology
+  // (src/utils/ecgWaveform.ts): rounded P, flat PR segment, small Q
+  // dip, tall narrow R, S below baseline, flat ST segment, rounded
+  // broader T. The previous Gaussian-sum complex leaked into the
+  // PR/ST segments and its R tail swallowed the Q dip entirely.
+  if (display === 'sinus' || display === 'pea') {
+    return ecgTracePath({
+      width,
+      baselineY: mid,
+      amplitude: amp,
+      phaseSec: phase,
+      // Sinus ~92/min with a narrow QRS; PEA slow (~38/min) wide complexes.
+      periodSec: display === 'sinus' ? 60 / 92 : 60 / 38,
+      secondsAcross: 6,
+      qrsWidthSec: display === 'sinus' ? 0.09 : 0.16,
+    });
+  }
   const points: string[] = [];
   const step = 3;
   for (let x = 0; x <= width; x += step) {
     // 6 seconds of trace across the width.
     const t = phase + (x / width) * 6;
-    let y = 0;
+    let y: number;
     switch (display) {
       case 'no-monitor':
         y = 0;
@@ -120,28 +136,11 @@ export function ecgPath(
         // Compression artifact at ~110/min.
         y = Math.sin(t * ((110 / 60) * Math.PI * 2)) * 0.85;
         break;
-      case 'pea':
-        // Slow organised wide complexes, no pulse (rate ~38/min).
-        y = qrs(t % (60 / 38), 0.16);
-        break;
-      case 'sinus':
-        y = qrs(t % (60 / 92), 0.09);
+      default:
+        y = 0;
         break;
     }
     points.push(`${x === 0 ? 'M' : 'L'}${x.toFixed(1)},${(mid - y * amp).toFixed(1)}`);
   }
   return points.join(' ');
-}
-
-/** Stylised P-QRS-T complex; `beatT` is seconds into the beat. */
-function qrs(beatT: number, qrsWidth: number): number {
-  const gauss = (center: number, width: number, height: number) =>
-    height * Math.exp(-((beatT - center) ** 2) / (2 * width * width));
-  return (
-    gauss(0.12, 0.03, 0.16) + // P wave
-    gauss(0.24, qrsWidth / 4, -0.18) + // Q
-    gauss(0.24 + qrsWidth / 2, qrsWidth / 3, 1) + // R
-    gauss(0.24 + qrsWidth, qrsWidth / 4, -0.28) + // S
-    gauss(0.52, 0.06, 0.3) // T wave
-  );
 }

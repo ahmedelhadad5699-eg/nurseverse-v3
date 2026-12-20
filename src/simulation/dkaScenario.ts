@@ -19,8 +19,8 @@
  * potassium thresholds or bicarbonate decisions are modelled —
  * those belong to the prescriber and the local protocol. The
  * safety lesson is sequence: fluids and potassium knowledge
- * guard the insulin. No references are cited in-app; the related
- * lessons below are real catalog entries.
+ * guard the insulin. The verified reference is surfaced in-app via
+ * src/content/referenceRegistry.ts; related lessons are real catalog entries.
  */
 import type { Bilingual } from './scenario';
 
@@ -89,7 +89,10 @@ export const DKA_ACTIONS: DkaActionDef[] = [
       en: 'Escalate to senior / diabetes team (SBAR)',
       ar: 'صعّد للأقدم / فريق السكري (SBAR)',
     },
-    hint: { en: 'Say "I suspect DKA" plainly, with glucose, ketones and pH', ar: 'قل بوضوح: «أشتبه في حماض كيتوني» مع السكر والكيتونات والأس الهيدروجيني' },
+    hint: {
+      en: 'Say "I suspect DKA" plainly, with glucose, ketones and pH',
+      ar: 'قل بوضوح: «أشتبه في حماض كيتوني» مع السكر والكيتونات والأس الهيدروجيني',
+    },
   },
   {
     id: 'fluidsPrescribed',
@@ -163,7 +166,10 @@ export const DKA_ACTIONS: DkaActionDef[] = [
       en: 'Give insulin now — potassium result can catch up later',
       ar: 'أعطِ الأنسولين الآن — نتيجة البوتاسيوم تلحق لاحقاً',
     },
-    hint: { en: 'Think: where does insulin push potassium?', ar: 'فكّر: إلى أين يدفع الأنسولين البوتاسيوم؟' },
+    hint: {
+      en: 'Think: where does insulin push potassium?',
+      ar: 'فكّر: إلى أين يدفع الأنسولين البوتاسيوم؟',
+    },
   },
   {
     id: 'sendHomeOral',
@@ -171,7 +177,10 @@ export const DKA_ACTIONS: DkaActionDef[] = [
       en: 'Send home with oral fluids and sick-day advice',
       ar: 'أرسله للبيت بسوائل فموية ونصائح أيام المرض',
     },
-    hint: { en: 'Think: can a vomiting, acidotic patient rehydrate by mouth?', ar: 'فكّر: هل يستطيع مريض يتقيأ ولديه حماض أن يعوّض السوائل بالفم؟' },
+    hint: {
+      en: 'Think: can a vomiting, acidotic patient rehydrate by mouth?',
+      ar: 'فكّر: هل يستطيع مريض يتقيأ ولديه حماض أن يعوّض السوائل بالفم؟',
+    },
   },
   {
     id: 'stopInsulinEarly',
@@ -179,7 +188,10 @@ export const DKA_ACTIONS: DkaActionDef[] = [
       en: 'Stop the insulin infusion once glucose looks normal',
       ar: 'أوقف تسريب الأنسولين بمجرد أن يبدو السكر طبيعياً',
     },
-    hint: { en: 'Think: is glucose the disease, or the ketones and acidosis?', ar: 'فكّر: هل المرض هو السكر، أم الكيتونات والحماض؟' },
+    hint: {
+      en: 'Think: is glucose the disease, or the ketones and acidosis?',
+      ar: 'فكّر: هل المرض هو السكر، أم الكيتونات والحماض؟',
+    },
   },
 ];
 

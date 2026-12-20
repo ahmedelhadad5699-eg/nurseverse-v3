@@ -17,17 +17,16 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { Glass, Pill, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, cyanAlpha, whiteAlpha } from '../theme';
-import {
-  applyAction,
-  createRun,
-  debriefLines,
-  endRun,
-  finishRun,
-} from '../engine/simulation';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, cyanAlpha, whiteAlpha } from '../theme';
+import { applyAction, createRun, debriefLines, endRun, finishRun } from '../engine/simulation';
 import type { SimResult, SimRun, Scenario } from '../engine/simulation';
-import { getScenario as scenarioById, SCENARIOS as VIRTUAL_SCENARIOS, scenarioCompetencies } from '../data/scenarios';
+import {
+  getScenario as scenarioById,
+  SCENARIOS as VIRTUAL_SCENARIOS,
+  scenarioCompetencies,
+} from '../data/scenarios';
 import { useProgressOptional } from '../state/ProgressContext';
 import { recordEvidence } from '../state/evidence';
 import { governanceBadge } from '../data/governance';
@@ -64,7 +63,9 @@ const CATEGORY_ORDER = [
 
 export default function VirtualPatientScreen({ navigation, route }: VirtualPatientScreenProps) {
   const { recordQuizAttempt } = useProgressOptional();
-  const [scenario, setScenario] = useState<Scenario>(() => scenarioById(route?.params?.scenarioId ?? '') ?? VIRTUAL_SCENARIOS[0]);
+  const [scenario, setScenario] = useState<Scenario>(
+    () => scenarioById(route?.params?.scenarioId ?? '') ?? VIRTUAL_SCENARIOS[0],
+  );
   const [run, setRun] = useState<SimRun | null>(null);
   const [result, setResult] = useState<SimResult | null>(null);
 
@@ -123,7 +124,13 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
             {result.categories.map((entry) => (
               <View key={entry.id} style={styles.catRow}>
                 <Text style={styles.catLabel}>{entry.label}</Text>
-                <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${entry.label} performance`} accessibilityValue={{ min: 0, max: 100, now: entry.pct, text: `${entry.pct}%` }}>
+                <View
+                  style={styles.barTrack}
+                  accessible
+                  accessibilityRole="progressbar"
+                  accessibilityLabel={`${entry.label} performance`}
+                  accessibilityValue={{ min: 0, max: 100, now: entry.pct, text: `${entry.pct}%` }}
+                >
                   <View style={[styles.barFill, { width: `${entry.pct}%` }]} />
                 </View>
                 <Text style={styles.catPct}>{`${entry.passed}/${entry.total}`}</Text>
@@ -159,26 +166,25 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
           </Glass>
 
           <View style={styles.actions}>
-            <Pressable
-              style={sharedStyles.primaryButton}
+            <Button
+              size="lg"
+              fullWidth
+              label="Run it again"
               onPress={() => {
                 setRun(createRun(scenario));
                 setResult(null);
               }}
-              accessibilityRole="button"
-            >
-              <Text style={sharedStyles.primaryButtonText}>Run it again</Text>
-            </Pressable>
-            <Pressable
-              style={styles.ghost}
+            />
+            <Button
+              variant="secondary"
+              size="md"
+              fullWidth
+              label="Back to the case"
               onPress={() => {
                 setRun(null);
                 setResult(null);
               }}
-              accessibilityRole="button"
-            >
-              <Text style={styles.ghostText}>Back to the case</Text>
-            </Pressable>
+            />
           </View>
         </ScrollView>
       </ScreenShell>
@@ -193,7 +199,9 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
         <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
           <Glass glow style={styles.card}>
             <View style={styles.statusRow}>
-              <View style={[styles.statusDot, { backgroundColor: STATUS_COLOR[run.snapshot.status] }]} />
+              <View
+                style={[styles.statusDot, { backgroundColor: STATUS_COLOR[run.snapshot.status] }]}
+              />
               <Text style={styles.statusText}>{run.snapshot.status}</Text>
               <Text style={styles.clock}>{`${run.snapshot.timeMin} min`}</Text>
             </View>
@@ -233,7 +241,9 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
                       disabled={done}
                       accessibilityRole="button"
                       accessibilityLabel={action.label}
-                      style={[styles.actionRow, done && styles.actionDone]} accessibilityState={{ disabled: !!(done) }}>
+                      style={[styles.actionRow, done && styles.actionDone]}
+                      accessibilityState={{ disabled: !!done }}
+                    >
                       <Ionicons
                         name={done ? 'checkmark-circle' : 'ellipse-outline'}
                         size={18}
@@ -264,9 +274,7 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
             )}
           </Glass>
 
-          <Pressable style={sharedStyles.primaryButton} onPress={finish} accessibilityRole="button">
-            <Text style={sharedStyles.primaryButtonText}>End the case and get the debrief</Text>
-          </Pressable>
+          <Button size="lg" fullWidth label="End the case and get the debrief" onPress={finish} />
         </ScrollView>
       </ScreenShell>
     );
@@ -294,7 +302,9 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
           <View style={{ flex: 1 }}>
             <Text style={styles.modeTitle}>{'Generated cases'}</Text>
             <Text style={styles.modeSub}>
-              {'Cases built from templates: pick a difficulty and a patient, then play the consequences'}
+              {
+                'Cases built from templates: pick a difficulty and a patient, then play the consequences'
+              }
             </Text>
           </View>
           <Ionicons name="chevron-forward" size={20} color={UI.muted} />
@@ -308,12 +318,20 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
             accessibilityLabel={item.title}
             style={[styles.modeRow, scenario.id === item.id && styles.modeRowOn]}
           >
-            <Ionicons name="pulse" size={22} color={scenario.id === item.id ? COLORS.cyan : UI.muted} />
+            <Ionicons
+              name="pulse"
+              size={22}
+              color={scenario.id === item.id ? COLORS.cyan : UI.muted}
+            />
             <View style={{ flex: 1 }}>
               <Text style={styles.modeTitle}>{item.title}</Text>
-              <Text style={styles.modeSub}>{`${item.actions.length} possible actions · ${item.timeLimitMin} min window`}</Text>
+              <Text
+                style={styles.modeSub}
+              >{`${item.actions.length} possible actions · ${item.timeLimitMin} min window`}</Text>
             </View>
-            {scenario.id === item.id ? <Ionicons name="checkmark-circle" size={20} color={COLORS.cyan} /> : null}
+            {scenario.id === item.id ? (
+              <Ionicons name="checkmark-circle" size={20} color={COLORS.cyan} />
+            ) : null}
           </Pressable>
         ))}
 
@@ -326,85 +344,93 @@ export default function VirtualPatientScreen({ navigation, route }: VirtualPatie
           <Text style={styles.cardNote}>{governanceBadge(scenario.governance)}</Text>
         </Glass>
 
-        <Pressable
-          style={sharedStyles.primaryButton}
+        <Button
+          size="lg"
+          fullWidth
+          label="Start the case"
           onPress={() => {
             setRun(createRun(scenario));
             setResult(null);
           }}
-          accessibilityRole="button"
-        >
-          <Text style={sharedStyles.primaryButtonText}>Start the case</Text>
-        </Pressable>
+        />
       </ScrollView>
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
-  scroll: { padding: SPACING.md, paddingBottom: 120, gap: 12 },
-  card: { padding: 14, gap: 8 },
+  scroll: { padding: SPACING.md, paddingBottom: 120, gap: SPACING.md },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
   cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
-  cardSubAr: { color: UI.muted, fontSize: 12.5, lineHeight: 20, textAlign: 'right' },
-  cardNote: { color: UI.muted, fontSize: 11, lineHeight: 16 },
-  score: { color: COLORS.cyan, fontSize: 42, fontWeight: '900' },
-  statusRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  cardSub: { color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  cardSubAr: {
+    color: UI.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  cardNote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  score: { color: COLORS.cyan, fontSize: 42, fontWeight: '800' },
+  statusRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
   statusDot: { width: 10, height: 10, borderRadius: 5 },
-  statusText: { color: UI.text, fontSize: 13, fontWeight: '800', textTransform: 'capitalize', flex: 1 },
-  clock: { color: COLORS.cyan, fontSize: 13, fontWeight: '800' },
-  numbers: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  statusText: {
+    color: UI.text,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '800',
+    textTransform: 'capitalize',
+    flex: 1,
+  },
+  clock: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800' },
+  numbers: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
   numberCell: {
     minWidth: 96,
-    padding: 8,
+    padding: SPACING.sm,
     borderRadius: RADIUS.sm,
     backgroundColor: COLORS.glass1,
-    gap: 2,
+    gap: SPACING.xxs,
   },
-  numberLabel: { color: UI.muted, fontSize: 10.5 },
-  numberValue: { color: UI.text, fontSize: 14, fontWeight: '800' },
-  findings: { gap: 2 },
-  finding: { color: UI.text, fontSize: 12.5, lineHeight: 18 },
-  groupTitle: { color: COLORS.cyan, fontSize: 11.5, fontWeight: '800', textTransform: 'uppercase' },
+  numberLabel: { color: UI.muted, fontSize: FONT_SIZE.xs },
+  numberValue: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  findings: { gap: SPACING.xxs },
+  finding: { color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  groupTitle: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '800',
+    textTransform: 'uppercase',
+  },
   actionRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
-    paddingVertical: 9,
+    gap: SPACING.md,
+    paddingVertical: SPACING.md,
     borderTopWidth: 1,
     borderTopColor: COLORS.dividerGlass,
   },
   actionDone: { opacity: 0.45 },
-  actionLabel: { color: UI.text, fontSize: 13.5, fontWeight: '700' },
-  actionAr: { color: UI.muted, fontSize: 11.5, textAlign: 'left' },
-  actionMin: { color: UI.muted, fontSize: 11.5 },
-  logLine: { color: UI.muted, fontSize: 11.5, lineHeight: 17 },
-  catRow: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  catLabel: { color: UI.text, fontSize: 12, width: 128 },
-  barTrack: { flex: 1, height: 6, borderRadius: 99, backgroundColor: COLORS.track },
-  barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
-  catPct: { color: UI.muted, fontSize: 11.5, width: 34, textAlign: 'right' },
-  errorLine: { color: COLORS.dangerText, fontSize: 12.5, lineHeight: 18 },
-  actions: { gap: 10 },
-  ghost: {
-    paddingVertical: 12,
-    borderRadius: RADIUS.md,
-    borderWidth: 1,
-    borderColor: whiteAlpha(0.14),
-    alignItems: 'center',
-  },
-  ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
+  actionLabel: { color: UI.text, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  actionAr: { color: UI.muted, fontSize: FONT_SIZE.xs, textAlign: 'left' },
+  actionMin: { color: UI.muted, fontSize: FONT_SIZE.xs },
+  logLine: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 17 },
+  catRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
+  catLabel: { color: UI.text, fontSize: FONT_SIZE.sm, width: 128 },
+  barTrack: { flex: 1, height: 6, borderRadius: RADIUS.pill, backgroundColor: COLORS.track },
+  barFill: { height: '100%', borderRadius: RADIUS.pill, backgroundColor: COLORS.cyan },
+  catPct: { color: UI.muted, fontSize: FONT_SIZE.xs, width: 34, textAlign: 'right' },
+  errorLine: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  actions: { gap: SPACING.md },
   modeRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
-    padding: 14,
+    gap: SPACING.md,
+    padding: SPACING.lg,
     borderRadius: RADIUS.md,
     borderWidth: 1,
     borderColor: whiteAlpha(0.08),
     backgroundColor: COLORS.glassFaint,
   },
   modeRowOn: { borderColor: COLORS.cyan, backgroundColor: cyanAlpha(0.08) },
-  modeTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
-  modeSub: { color: UI.muted, fontSize: 12 },
+  modeTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  modeSub: { color: UI.muted, fontSize: FONT_SIZE.sm },
 });

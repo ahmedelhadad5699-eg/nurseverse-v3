@@ -58,9 +58,7 @@ export interface SimulationReflection {
 }
 
 /** Newest first per scenario. */
-export type SimulationReflections = Partial<
-  Record<SimulationScenarioId, SimulationReflection[]>
->;
+export type SimulationReflections = Partial<Record<SimulationScenarioId, SimulationReflection[]>>;
 
 /** Reflections kept per scenario; older ones are dropped. */
 export const MAX_REFLECTIONS_PER_SCENARIO = 5;
@@ -92,10 +90,16 @@ function sanitizeReflection(
   const answers = cleanReflectionAnswers(r.answers);
   if (!answers) return null;
   if (
-    typeof r.score !== 'number' || !Number.isFinite(r.score) || r.score < 0 ||
-    typeof r.maxScore !== 'number' || !Number.isFinite(r.maxScore) || r.maxScore <= 0 ||
-    typeof r.outcome !== 'string' || r.outcome.length === 0 ||
-    typeof r.savedAtISO !== 'string' || Number.isNaN(Date.parse(r.savedAtISO))
+    typeof r.score !== 'number' ||
+    !Number.isFinite(r.score) ||
+    r.score < 0 ||
+    typeof r.maxScore !== 'number' ||
+    !Number.isFinite(r.maxScore) ||
+    r.maxScore <= 0 ||
+    typeof r.outcome !== 'string' ||
+    r.outcome.length === 0 ||
+    typeof r.savedAtISO !== 'string' ||
+    Number.isNaN(Date.parse(r.savedAtISO))
   ) {
     return null;
   }

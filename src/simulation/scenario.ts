@@ -70,7 +70,10 @@ export const ACTIONS: ActionDef[] = [
   {
     id: 'shock',
     label: { en: 'Deliver shock (defibrillate)', ar: 'أعطِ صدمة كهربائية' },
-    hint: { en: 'Shockable rhythms only: VF / pulseless VT', ar: 'للنظم القابلة للصدمة فقط: VF / VT بلا نبض' },
+    hint: {
+      en: 'Shockable rhythms only: VF / pulseless VT',
+      ar: 'للنظم القابلة للصدمة فقط: VF / VT بلا نبض',
+    },
   },
   {
     id: 'epinephrine',
@@ -99,7 +102,10 @@ export interface CauseOption {
 export const CAUSE_OPTIONS: CauseOption[] = [
   {
     id: 'hypokalemia',
-    label: { en: 'Hypokalemia — flag K⁺ 2.8 to team leader for replacement per local protocol', ar: 'نقص البوتاسيوم — أبلغ قائد الفريق بقيمة 2.8 للتعويض حسب البروتوكول المحلي' },
+    label: {
+      en: 'Hypokalemia — flag K⁺ 2.8 to team leader for replacement per local protocol',
+      ar: 'نقص البوتاسيوم — أبلغ قائد الفريق بقيمة 2.8 للتعويض حسب البروتوكول المحلي',
+    },
     correct: true,
     feedback: {
       en: 'Correct. Vomiting + diuretic + K⁺ 2.8 mmol/L points to hypokalemia, a reversible cause of VF. Replacement is directed by the team leader per local protocol — no dose is modelled here.',
@@ -108,7 +114,10 @@ export const CAUSE_OPTIONS: CauseOption[] = [
   },
   {
     id: 'hypoxia',
-    label: { en: 'Hypoxia — increase oxygen and check airway', ar: 'نقص الأكسجين — زد الأكسجين وافحص مجرى الهواء' },
+    label: {
+      en: 'Hypoxia — increase oxygen and check airway',
+      ar: 'نقص الأكسجين — زد الأكسجين وافحص مجرى الهواء',
+    },
     correct: false,
     feedback: {
       en: 'Oxygenation always matters, but the chart clue here is potassium 2.8 with vomiting and a diuretic. Keep ventilating and look again at the Hs & Ts.',
@@ -117,7 +126,10 @@ export const CAUSE_OPTIONS: CauseOption[] = [
   },
   {
     id: 'tamponade',
-    label: { en: 'Cardiac tamponade — prepare for pericardiocentesis', ar: 'اندحاس القلب — جهّز لبزل التامور' },
+    label: {
+      en: 'Cardiac tamponade — prepare for pericardiocentesis',
+      ar: 'اندحاس القلب — جهّز لبزل التامور',
+    },
     correct: false,
     feedback: {
       en: 'Nothing in the stem suggests tamponade (no trauma, no recent cardiac procedure). Re-read the chart clues.',
@@ -126,7 +138,10 @@ export const CAUSE_OPTIONS: CauseOption[] = [
   },
   {
     id: 'toxins',
-    label: { en: 'Toxins — ask about overdose and antidotes', ar: 'السموم — اسأل عن جرعة زائدة والترياق' },
+    label: {
+      en: 'Toxins — ask about overdose and antidotes',
+      ar: 'السموم — اسأل عن جرعة زائدة والترياق',
+    },
     correct: false,
     feedback: {
       en: 'No overdose history is given. The vomiting, diuretic and K⁺ 2.8 are the clues to follow.',

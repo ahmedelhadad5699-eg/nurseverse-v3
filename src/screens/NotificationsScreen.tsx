@@ -26,11 +26,11 @@
 import PageShell from '../ui/PageShell';
 import { Glass, Pill as PillK, UI } from '../ui/kit2';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, TouchableOpacity, View, useWindowDimensions } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { DECK_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
+import { DECK_INDEX, TOTAL_LESSONS } from '../data/lessonIndex';
 import { useProgressOptional } from '../state/ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import {
@@ -45,6 +45,7 @@ import {
 import type { AppNotification, NotificationFilter } from '../agents/notificationAgent';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, CATEGORY, cyanAlpha } from '../theme';
 import Ionicons from '@expo/vector-icons/Ionicons';
+import Button from '../components/Button';
 import DesignCanvas, { Box, DText, Hit } from '../components/DesignCanvas';
 import AppShell, { NOTIF_LAYOUT } from '../components/AppShell';
 
@@ -63,7 +64,10 @@ interface NotificationsScreenProps {
   navigation?: NotificationsNavigation;
 }
 
-const KIND_STYLE: Record<AppNotification['kind'], { icon: React.ComponentProps<typeof Ionicons>['name']; color: string }> = {
+const KIND_STYLE: Record<
+  AppNotification['kind'],
+  { icon: React.ComponentProps<typeof Ionicons>['name']; color: string }
+> = {
   review: { icon: 'book-outline', color: CATEGORY.blue },
   streak: { icon: 'flame-outline', color: COLORS.badgeDanger },
   milestone: { icon: 'trophy-outline', color: COLORS.warning },
@@ -102,12 +106,8 @@ async function saveStringSet(key: string, set: Set<string>): Promise<void> {
 export default function NotificationsScreen({ navigation }: NotificationsScreenProps) {
   const { width: winW } = useWindowDimensions();
   const u = (n: number) => n * (Math.min(winW, 480) / 800) * CS;
-  const {
-    completedLessonIds,
-    quizAttempts,
-    activityDays,
-    cardReviews,
-  } = useProgressOptional();
+  const { completedLessonIds, quizAttempts, activityDays, cardReviews, reviewItems } =
+    useProgressOptional();
 
   const today = dayString(new Date());
   const [filter, setFilter] = useState<NotificationFilter>('all');
@@ -143,8 +143,19 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
         activityDays,
         openedSpecialtyIds,
         today,
+        // Phase 22: Smart Review dues belong here too — they were
+        // built by the agent but never passed in, so they never showed.
+        reviewItems,
       }),
-    [cardReviews, quizAttempts, completedLessonIds, activityDays, openedSpecialtyIds, today],
+    [
+      cardReviews,
+      quizAttempts,
+      completedLessonIds,
+      activityDays,
+      openedSpecialtyIds,
+      today,
+      reviewItems,
+    ],
   );
 
   const counts = useMemo(() => filterCounts(notifications), [notifications]);
@@ -188,6 +199,8 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
         });
       } else if (notification.route === 'QuizRunner' && notification.params?.setId) {
         navigation?.navigate('QuizRunner', { setId: String(notification.params.setId) });
+      } else if (notification.route === 'Review') {
+        navigation?.navigate('Review' as never);
       } else if (notification.route === 'SpecialtyDetail' && notification.params?.trackId) {
         navigation?.navigate('SpecialtyDetail', { trackId: String(notification.params.trackId) });
       }
@@ -197,28 +210,52 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
 
   const rows = visible;
   return (
-    <PageShell
-      title="Notifications"
-      navigation={navigation}
-      current="Notifications"
-    >
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }} style={{ flex: 1 }}>
+    <PageShell title="Notifications" navigation={navigation} current="Notifications">
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        contentContainerStyle={{ gap: SPACING.sm, paddingBottom: SPACING.md }}
+        style={{ flex: 1 }}
+      >
         {FILTERS.map((f) => (
-          <Pressable key={f.id} onPress={() => setFilter(f.id)} accessibilityRole="button" accessibilityLabel={f.label}>
+          <Pressable
+            key={f.id}
+            onPress={() => setFilter(f.id)}
+            accessibilityRole="button"
+            accessibilityLabel={`${f.label}, ${counts[f.id]} notifications`}
+            accessibilityState={{ selected: filter === f.id }}
+            style={{ minHeight: 44, justifyContent: 'center' }}
+          >
             <PillK on={filter === f.id} label={`${f.label} (${counts[f.id]})`} />
           </Pressable>
         ))}
       </ScrollView>
       {unread > 0 ? (
-        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
-          <Text style={{ color: UI.muted, fontSize: 12.5 }}>{`${unread} unread`}</Text>
-          <Pressable onPress={markAllRead} accessibilityRole="button" accessibilityLabel="Mark all read"><Text style={{ color: COLORS.cyan, fontSize: 13, fontWeight: '800' }}>Mark all read</Text></Pressable>
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginBottom: SPACING.md,
+          }}
+        >
+          <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm }}>{`${unread} unread`}</Text>
+          <Button variant="ghost" size="sm" label="Mark all read" onPress={markAllRead} />
         </View>
       ) : null}
       {rows.length === 0 ? (
-        <Glass style={{ padding: 20, alignItems: 'center' }}>
-          <Text style={{ color: UI.text, fontSize: 16, fontWeight: '800' }}>No notifications yet</Text>
-          <Text style={{ color: UI.muted, fontSize: 13, textAlign: 'center', marginTop: 6 }}>
+        <Glass style={{ padding: SPACING.xl, alignItems: 'center' }}>
+          <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' }}>
+            No notifications yet
+          </Text>
+          <Text
+            style={{
+              color: UI.muted,
+              fontSize: FONT_SIZE.sm,
+              textAlign: 'center',
+              marginTop: SPACING.sm,
+            }}
+          >
             Finish a lesson or review cards and reminders will appear here.
           </Text>
         </Glass>
@@ -227,19 +264,88 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
           const isRead = readIds.has(n.id);
           const ks = KIND_STYLE[n.kind];
           return (
-            <Pressable key={n.id} onPress={() => openNotification(n)} accessibilityRole="button" accessibilityLabel={n.title} style={{ marginBottom: 10 }}>
-              <Glass style={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 12, borderColor: isRead ? undefined : cyanAlpha(0.45) }}>
-                <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: ks.color, alignItems: 'center', justifyContent: 'center' }}>
+            <Pressable
+              key={n.id}
+              onPress={() => openNotification(n)}
+              accessibilityRole="button"
+              accessibilityLabel={`${isRead ? '' : 'Unread. '}${n.title}. ${n.body}`}
+              style={{ marginBottom: SPACING.md }}
+            >
+              <Glass
+                style={{
+                  padding: SPACING.md,
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  gap: SPACING.md,
+                  borderColor: isRead ? undefined : cyanAlpha(0.45),
+                }}
+              >
+                <View
+                  style={{
+                    width: 44,
+                    height: 44,
+                    borderRadius: RADIUS.card,
+                    backgroundColor: ks.color,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
                   <Ionicons name={ks.icon} size={22} color={COLORS.white} />
                 </View>
-                <View style={{ flex: 1 }}>
-                  <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-                    <Text numberOfLines={1} style={{ color: UI.text, fontSize: 14.5, fontWeight: '800', flexShrink: 1 }}>{n.title}</Text>
-                    {!isRead ? <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: COLORS.cyan, marginLeft: 8 }} /> : null}
+                <View style={{ flex: 1, minWidth: 0 }}>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', minWidth: 0 }}>
+                    {/* 2 lines: at 320dp every "Review due: …" title ellipsised on one. */}
+                    <Text
+                      numberOfLines={2}
+                      style={{
+                        color: UI.text,
+                        fontSize: FONT_SIZE.md,
+                        lineHeight: 21,
+                        fontWeight: '800',
+                        flexShrink: 1,
+                        minWidth: 0,
+                      }}
+                    >
+                      {n.title}
+                    </Text>
+                    {!isRead ? (
+                      <View
+                        style={{
+                          width: 7,
+                          height: 7,
+                          borderRadius: 4,
+                          backgroundColor: COLORS.cyan,
+                          marginLeft: SPACING.sm,
+                        }}
+                      />
+                    ) : null}
                   </View>
-                  <Text numberOfLines={2} style={{ color: COLORS.textSoft, fontSize: 12.5, marginTop: 2 }}>{n.body}</Text>
-                  <Text numberOfLines={2} style={{ color: UI.muted, fontSize: 12, marginTop: 2 }}>{n.bodyAr}</Text>
-                  <Text style={{ color: UI.muted, fontSize: 11.5, marginTop: 3 }}>{notificationDayLabel(n.date, today)}</Text>
+                  <Text
+                    numberOfLines={2}
+                    style={{
+                      color: COLORS.textSoft,
+                      fontSize: FONT_SIZE.sm,
+                      marginTop: SPACING.xxs,
+                    }}
+                  >
+                    {n.body}
+                  </Text>
+                  <Text
+                    numberOfLines={2}
+                    style={{
+                      color: UI.muted,
+                      fontSize: FONT_SIZE.sm,
+                      lineHeight: 20,
+                      textAlign: 'right',
+                      writingDirection: 'rtl',
+                      marginTop: SPACING.xxs,
+                    }}
+                  >
+                    {n.bodyAr}
+                  </Text>
+                  <Text style={{ color: UI.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.xs }}>
+                    {notificationDayLabel(n.date, today)}
+                  </Text>
                 </View>
                 <Ionicons name="chevron-forward" size={18} color={UI.muted} />
               </Glass>
@@ -247,8 +353,16 @@ export default function NotificationsScreen({ navigation }: NotificationsScreenP
           );
         })
       )}
-      <Text style={{ color: COLORS.mutedDark, fontSize: 11, textAlign: 'center', marginTop: 8 }}>
-        Generated on this device from your own progress. Nothing here comes from other people or the internet.
+      <Text
+        style={{
+          color: COLORS.mutedDark,
+          fontSize: FONT_SIZE.xs,
+          textAlign: 'center',
+          marginTop: SPACING.sm,
+        }}
+      >
+        Generated on this device from your own progress. Nothing here comes from other people or the
+        internet.
       </Text>
     </PageShell>
   );
@@ -265,19 +379,6 @@ function cardStyle(unreadRow: boolean, k = 1) {
 }
 
 const styles = StyleSheet.create({
-  markAllButton: {
-    paddingVertical: SPACING.sm,
-    paddingHorizontal: SPACING.md,
-    borderRadius: RADIUS.pill,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    backgroundColor: COLORS.surface,
-  },
-  markAllText: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-  },
   chipsRow: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -298,7 +399,7 @@ const styles = StyleSheet.create({
   iconCircle: {
     width: 44,
     height: 44,
-    borderRadius: 22,
+    borderRadius: RADIUS.card,
     borderWidth: 1,
     backgroundColor: COLORS.surface,
     alignItems: 'center',
@@ -306,7 +407,7 @@ const styles = StyleSheet.create({
     marginRight: SPACING.md,
   },
   iconMark: {
-    fontSize: 20,
+    fontSize: FONT_SIZE.xl,
     fontWeight: '800',
   },
   rowText: {
@@ -337,14 +438,15 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 19,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   rowBodyAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 19,
-    marginTop: 2,
+    lineHeight: 22,
+    marginTop: SPACING.xxs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   rowRight: {
     alignItems: 'flex-end',
@@ -356,9 +458,9 @@ const styles = StyleSheet.create({
   },
   chevron: {
     color: COLORS.cyan,
-    fontSize: 20,
+    fontSize: FONT_SIZE.xl,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   footnote: {
     color: COLORS.mutedDark,
@@ -372,6 +474,6 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
     textAlign: 'center',
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
 });

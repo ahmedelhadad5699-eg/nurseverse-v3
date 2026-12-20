@@ -20,10 +20,7 @@ import {
 } from './miEngine';
 import { MI_ACTIONS, MI_DISCLAIMER, MI_RELATED_LESSON_IDS } from './miScenario';
 import { lessonMeta } from '../data/catalog-index';
-import {
-  applySimulationResult,
-  sanitizeSimulationProgress,
-} from './progress';
+import { applySimulationResult, sanitizeSimulationProgress } from './progress';
 import { buildSimulationAnalytics, simulationOutcomeLabel } from './analytics';
 
 function advance(state: MiState, seconds: number): MiState {
@@ -134,9 +131,7 @@ describe('MI engine — recognition & reperfusion pathway', () => {
     expect(v.heartRate).toBeGreaterThan(96); // exertion effect
     expect(v.systolicBp).toBeLessThan(148); // unprescribed-meds BP drop
     expect(v.rhythmStatus.en).toMatch(/ectopic/i);
-    const safety = scoreMiScenario(endMiScenario(s)).decisions.find(
-      (d) => d.id === 'safety',
-    );
+    const safety = scoreMiScenario(endMiScenario(s)).decisions.find((d) => d.id === 'safety');
     expect(safety?.points).toBe(0);
   });
 
@@ -225,7 +220,7 @@ describe('MI engine — recognition & reperfusion pathway', () => {
     // Survives a persisted-payload round trip (sanitiser keeps 'mi').
     expect(sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress))).mi?.attempts).toBe(1);
     const analytics = buildSimulationAnalytics(progress);
-    expect(analytics.totalScenarios).toBe(7);
+    expect(analytics.totalScenarios).toBe(11);
     const row = analytics.rows.find((r) => r.scenarioId === 'mi');
     expect(row?.attempted).toBe(true);
     expect(row?.bestPct).toBe(100);

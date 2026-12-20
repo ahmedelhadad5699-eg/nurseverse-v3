@@ -21,10 +21,7 @@ import {
 } from './dkaEngine';
 import { DKA_ACTIONS, DKA_DISCLAIMER, DKA_RELATED_LESSON_IDS } from './dkaScenario';
 import { lessonMeta } from '../data/catalog-index';
-import {
-  applySimulationResult,
-  sanitizeSimulationProgress,
-} from './progress';
+import { applySimulationResult, sanitizeSimulationProgress } from './progress';
 import { buildSimulationAnalytics, simulationOutcomeLabel } from './analytics';
 
 function advance(state: DkaState, seconds: number): DkaState {
@@ -159,9 +156,7 @@ describe('DKA engine — recognition & safe sequencing', () => {
     const v = dkaVitals(s);
     expect(v.heartRate).toBeGreaterThan(118);
     expect(v.consciousness.en).toMatch(/voice only/i);
-    const safety = scoreDkaScenario(endDkaScenario(s)).decisions.find(
-      (d) => d.id === 'safety',
-    );
+    const safety = scoreDkaScenario(endDkaScenario(s)).decisions.find((d) => d.id === 'safety');
     expect(safety?.points).toBe(0);
   });
 
@@ -173,9 +168,7 @@ describe('DKA engine — recognition & safe sequencing', () => {
   });
 
   it('stopping insulin early blocks the stabilising phase', () => {
-    let s = perfectRun();
-    // perfectRun already stabilised; rebuild and stop insulin before gate.
-    s = createDkaScenario();
+    let s = createDkaScenario();
     s = applyDkaAction(s, 'assessAbcde');
     s = applyDkaAction(s, 'glucoseKetones');
     s = applyDkaAction(s, 'escalate');
@@ -261,7 +254,7 @@ describe('DKA engine — recognition & safe sequencing', () => {
     expect(progress.dka?.bestScore).toBe(100);
     expect(sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress))).dka?.attempts).toBe(1);
     const analytics = buildSimulationAnalytics(progress);
-    expect(analytics.totalScenarios).toBe(7);
+    expect(analytics.totalScenarios).toBe(11);
     const row = analytics.rows.find((r) => r.scenarioId === 'dka');
     expect(row?.attempted).toBe(true);
     expect(row?.bestPct).toBe(100);

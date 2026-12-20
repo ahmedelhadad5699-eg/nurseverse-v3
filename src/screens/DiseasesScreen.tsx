@@ -7,7 +7,8 @@ import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
 import SearchBar from '../components/SearchBar';
-import { DISEASES, SYSTEMS } from '../data/diseases';
+import { DISEASES, SYSTEMS, SYSTEM_AR } from '../data/diseases';
+import { foldForSearch } from '../content/lessonSearch';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -19,14 +20,19 @@ export default function DiseasesScreen({ navigation }: DiseasesScreenProps) {
   const [query, setQuery] = useState('');
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = foldForSearch(query.trim());
     if (q.length === 0) return DISEASES;
-    return DISEASES.filter(
-      (disease) =>
-        disease.name.toLowerCase().includes(q) ||
-        disease.nameAr.includes(query.trim()) ||
-        disease.system.toLowerCase().includes(q) ||
-        disease.presentations.some((p) => p.toLowerCase().includes(q)),
+    return DISEASES.filter((disease) =>
+      foldForSearch(
+        [
+          disease.name,
+          disease.nameAr,
+          disease.system,
+          SYSTEM_AR[disease.system] ?? '',
+          disease.ar,
+          ...disease.presentations,
+        ].join(' '),
+      ).includes(q),
     );
   }, [query]);
 
@@ -45,20 +51,33 @@ export default function DiseasesScreen({ navigation }: DiseasesScreenProps) {
   return (
     <ScreenShell
       title="Diseases Library"
-      subtitle={`One distinctive presentation per disease — built for fast revision. ${DISEASES.length} diseases across ${SYSTEMS.length} systems.`}
+      titleAr="مكتبة الأمراض"
+      subtitle={`One or two distinctive presentations per disease — built for fast revision. ${DISEASES.length} diseases across ${SYSTEMS.length} systems.`}
+      subtitleAr="عرض مميز واحد لكل مرض — مصمم للمراجعة السريعة."
       showBack
       onBack={() => navigation?.goBack()}
     >
-      <SearchBar value={query} onChangeText={setQuery} placeholder="Search diseases..." />
+      <SearchBar
+        value={query}
+        onChangeText={setQuery}
+        placeholder="Search diseases... / ابحث عن مرض"
+      />
 
       {grouped.length === 0 ? (
-        <EmptyState title="No diseases found" message="Try a different search term." />
+        <EmptyState
+          title="No diseases found"
+          message="Try a different search term."
+          messageAr="جرّب كلمة بحث مختلفة."
+        />
       ) : (
         grouped.map((group) => (
           <View key={group.system}>
             <Text style={styles.groupTitle}>
               {group.system} ({group.diseases.length})
             </Text>
+            {SYSTEM_AR[group.system] ? (
+              <Text style={styles.groupTitleAr}>{SYSTEM_AR[group.system]}</Text>
+            ) : null}
             {group.diseases.map((disease) => (
               <Card
                 key={disease.id}
@@ -86,9 +105,17 @@ export default function DiseasesScreen({ navigation }: DiseasesScreenProps) {
 const styles = StyleSheet.create({
   groupTitle: {
     color: COLORS.cyan,
-    fontSize: 15,
+    fontSize: FONT_SIZE.md,
     fontWeight: '800',
     marginTop: SPACING.md,
+    marginBottom: SPACING.sm,
+  },
+  groupTitleAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: -SPACING.xs,
     marginBottom: SPACING.sm,
   },
   diseaseCard: {
@@ -103,19 +130,21 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   distinctive: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   arabic: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 4,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xs,
   },
 });

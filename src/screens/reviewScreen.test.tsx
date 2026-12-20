@@ -42,7 +42,10 @@ function allText(root: {
   return out;
 }
 
-async function renderScreen(): Promise<{ root: Parameters<typeof allText>[0]; unmount: () => void }> {
+async function renderScreen(): Promise<{
+  root: Parameters<typeof allText>[0];
+  unmount: () => void;
+}> {
   let renderer: { root: Parameters<typeof allText>[0]; unmount: () => void } | null = null;
   await TestRenderer.act(async () => {
     renderer = TestRenderer.create(

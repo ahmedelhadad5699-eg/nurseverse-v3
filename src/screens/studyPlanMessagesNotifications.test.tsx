@@ -52,9 +52,7 @@ function renderWithProviders(element: React.ReactElement) {
 
 describe('StudyPlanScreen', () => {
   it('renders every reference section from real progress', () => {
-    const r = renderWithProviders(
-      <StudyPlanScreen navigation={stubNav} />,
-    );
+    const r = renderWithProviders(<StudyPlanScreen navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
     // Hero + status banner.
@@ -67,8 +65,9 @@ describe('StudyPlanScreen', () => {
     // Weekly schedule + day chips + task rows for the selected day
     // (today by default, whichever day that is when the test runs).
     expect(texts).toContain('Weekly Study Schedule');
-    expect(texts).toContain('Mon');
-    expect(texts).toContain('Sun');
+    // Day cards head with "Mon Dec 7" etc. (responsive stacked cards).
+    expect(joined).toMatch(/Mon [A-Z][a-z]{2} \d+/);
+    expect(joined).toMatch(/Sun [A-Z][a-z]{2} \d+/);
     expect(joined).toMatch(/Not Started/);
     // Upcoming tasks, goals, today's progress.
     expect(texts).toContain('Upcoming Tasks');
@@ -82,10 +81,7 @@ describe('StudyPlanScreen', () => {
 
   it('renders the Level / Week view with picker, timeline and Next Week', () => {
     const r = renderWithProviders(
-      <StudyPlanScreen
-        navigation={stubNav}
-        route={{ params: { weekOffset: 1, mode: 'week' } }}
-      />,
+      <StudyPlanScreen navigation={stubNav} route={{ params: { weekOffset: 1, mode: 'week' } }} />,
     );
     const texts = allText(r.root);
     const joined = texts.join(' ');

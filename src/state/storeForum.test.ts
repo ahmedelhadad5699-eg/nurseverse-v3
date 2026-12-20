@@ -11,11 +11,7 @@ import mockAsyncStorage from '@react-native-async-storage/async-storage/jest/asy
 
 jest.mock('@react-native-async-storage/async-storage', () => mockAsyncStorage);
 
-import {
-  cartTotal,
-  checkoutCart,
-  mergeIntoLibrary,
-} from './StoreContext';
+import { cartTotal, checkoutCart, mergeIntoLibrary } from './StoreContext';
 import {
   createPostData,
   createReplyData,
@@ -163,10 +159,7 @@ describe('reply counts', () => {
   it('reply count is seed comments + user replies', () => {
     const post = seedPost();
     expect(replyCount(post, [])).toBe(29);
-    const replies = [
-      createReplyData('First reply'),
-      createReplyData('Second reply'),
-    ];
+    const replies = [createReplyData('First reply'), createReplyData('Second reply')];
     expect(replyCount(post, replies)).toBe(31);
   });
 

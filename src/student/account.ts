@@ -10,13 +10,26 @@
  * What is stored: the account id, the email, and the access/refresh tokens
  * the server issued. Tokens expire and are revoked on sign-out; the
  * password is never stored by this module (or anywhere else — the local
- * profile keeps only a hash of it). Storage is AsyncStorage, which is
- * not encrypted: on web that is localStorage. That is the platform
- * reality for this app today and is stated plainly in Settings.
+ * profile keeps only a hash of it). On web the record lives in
+ * persistent localStorage (owner decision 2026-12-12: login
+ * survives closing the tab/app until sign-out); on native it
+ * is AsyncStorage in the app sandbox. Neither is encrypted — a static
+ * site has no httpOnly cookie option — see
+ * src/security/sessionStorage.ts for the honest limits.
  */
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { refreshStudentSession, signOutStudent, type StudentSession } from './remote';
 import { getSupabase } from '../backend/supabase';
+import { SUPABASE_AUTH_STORAGE_KEY } from '../backend/config';
+import { authSessionStorage, purgeAuthStorage } from '../security/sessionStorage';
+import { jwtExpiryMs } from '../security/authHardening';
+import { isAllowedRegistration } from '../security/registrationPolicy';
+
+/** Every key that can hold this project's token material. */
+const ALL_AUTH_KEYS = [
+  '@nurseverse/student-session/v1',
+  SUPABASE_AUTH_STORAGE_KEY,
+  `${SUPABASE_AUTH_STORAGE_KEY}-code-verifier`,
+];
 
 export const STUDENT_SESSION_KEY = '@nurseverse/student-session/v1';
 const KEY = STUDENT_SESSION_KEY;
@@ -24,10 +37,13 @@ const KEY = STUDENT_SESSION_KEY;
 export async function saveStudentSession(session: StudentSession | null): Promise<void> {
   try {
     if (!session) {
-      await AsyncStorage.removeItem(KEY);
+      // Signing out / forgetting the session erases BOTH token copies
+      // (this record and supabase-js's), not just this one — otherwise
+      // progress sync kept acting as the signed-out learner.
+      await purgeAuthStorage(ALL_AUTH_KEYS);
       return;
     }
-    await AsyncStorage.setItem(KEY, JSON.stringify(session));
+    await authSessionStorage.setItem(KEY, JSON.stringify(session));
   } catch {
     // A device that refuses storage still works; the learner signs in again.
   }
@@ -37,7 +53,9 @@ export async function saveStudentSession(session: StudentSession | null): Promis
   // implied it did. Best effort: a failure leaves competency sync intact.
   if (session?.refreshToken) {
     try {
-      await getSupabase()?.auth.setSession({
+      await (
+        await getSupabase()
+      )?.auth.setSession({
         access_token: session.accessToken,
         refresh_token: session.refreshToken,
       });
@@ -49,14 +67,22 @@ export async function saveStudentSession(session: StudentSession | null): Promis
 
 export async function loadStudentSession(): Promise<StudentSession | null> {
   try {
-    const raw = await AsyncStorage.getItem(KEY);
+    const raw = await authSessionStorage.getItem(KEY);
     if (!raw) return null;
     const parsed: unknown = JSON.parse(raw);
     if (typeof parsed !== 'object' || parsed === null) return null;
     const p = parsed as Partial<StudentSession>;
-    if (typeof p.accessToken !== 'string' || typeof p.userId !== 'string' || typeof p.email !== 'string') return null;
+    if (
+      typeof p.accessToken !== 'string' ||
+      typeof p.userId !== 'string' ||
+      typeof p.email !== 'string'
+    )
+      return null;
     if (!p.accessToken || !p.userId || !p.email) return null;
+    const provider = p.provider === 'google' || p.provider === 'facebook' ? p.provider : 'email';
+    if (!isAllowedRegistration(provider, p.email)) return null;
     return {
+      provider,
       accessToken: p.accessToken,
       userId: p.userId,
       email: p.email,
@@ -74,15 +100,27 @@ export async function loadStudentSession(): Promise<StudentSession | null> {
  * callers never act on a silently stale token and read the resulting
  * 401s as "no data".
  */
-export async function loadValidStudentSession(now: number = Date.now()): Promise<StudentSession | null> {
+export async function loadValidStudentSession(
+  now: number = Date.now(),
+): Promise<StudentSession | null> {
   const stored = await loadStudentSession();
   if (!stored) return null;
-  const expiring = typeof stored.expiresAt === 'number' && stored.expiresAt - now < 60_000;
+  // Sessions saved before expiry was recorded (or by social sign-in)
+  // may lack expiresAt: derive it from the token itself instead of
+  // treating the session as valid forever.
+  const expiresAt = stored.expiresAt ?? jwtExpiryMs(stored.accessToken);
+  const expiring = typeof expiresAt === 'number' && expiresAt - now < 60_000;
   if (!expiring) return stored;
   const renewed = await refreshStudentSession(stored);
   if (!renewed) {
-    await saveStudentSession(null);
-    return null;
+    if (typeof expiresAt === 'number' && expiresAt <= now) {
+      // Access token is dead and renewal failed: forget everything.
+      await saveStudentSession(null);
+      return null;
+    }
+    // Still inside its last minute (or expiry unknown): a transient
+    // network failure must not destroy a session that may still work.
+    return stored;
   }
   await saveStudentSession(renewed);
   return renewed;
@@ -97,9 +135,10 @@ export async function signOutEverywhere(): Promise<void> {
   const stored = await loadStudentSession();
   await signOutStudent(stored);
   try {
-    await getSupabase()?.auth.signOut();
+    await (await getSupabase())?.auth.signOut();
   } catch {
-    // Best effort; the stored record is dropped below regardless.
+    // Best effort; every local token copy is purged below regardless,
+    // even when the network or the client chunk is unavailable.
   }
-  await saveStudentSession(null);
+  await purgeAuthStorage(ALL_AUTH_KEYS);
 }

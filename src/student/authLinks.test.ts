@@ -8,7 +8,9 @@ import {
 } from './authLinks';
 
 test('an expired confirmation link is reported as expired, not ignored', () => {
-  const error = parseAuthError('#error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired');
+  const error = parseAuthError(
+    '#error=access_denied&error_code=otp_expired&error_description=Email+link+is+invalid+or+has+expired',
+  );
   expect(error?.code).toBe('otp_expired');
   expect(error?.kind).toBe('email-link');
   expect(error?.message).toMatch(/expired or has already been used/);
@@ -24,9 +26,9 @@ test('a failed Google return in the fragment is worded as Google, not a dead ema
   expect(error?.title).toBe("Google sign-in didn't finish");
   expect(error?.message).toMatch(/Continue with Google/);
   expect(error?.message).not.toMatch(/link could not be used/i);
-  // The real server detail survives for diagnosis/screenshots.
-  expect(error?.detail).toContain('unexpected_failure');
-  expect(error?.detail).toContain('Unable to exchange external code');
+  // Only the code survives for diagnosis; the URL's free-text
+  // description is attacker-controlled and is never displayed.
+  expect(error?.detail).toBe('unexpected_failure');
 });
 
 test('an OAuth error in the query string is read too (Supabase callback shape)', () => {
@@ -52,7 +54,11 @@ test('a cancelled provider consent says cancelled, with a retry', () => {
 });
 
 test('an identity clash points at email sign-in instead of a blind retry', () => {
-  const error = parseAuthError('', '?error=access_denied&error_code=identity_already_exists', 'Google');
+  const error = parseAuthError(
+    '',
+    '?error=access_denied&error_code=identity_already_exists',
+    'Google',
+  );
   expect(error?.message).toMatch(/already has a NurseVerse account/);
 });
 
@@ -64,7 +70,10 @@ test('an unknown auth error still says something a learner can act on', () => {
 });
 
 test('a recovery link yields its token', () => {
-  expect(parseRecoveryLink('#access_token=tok&refresh_token=ref&type=recovery')).toEqual({ accessToken: 'tok', refreshToken: 'ref' });
+  expect(parseRecoveryLink('#access_token=tok&refresh_token=ref&type=recovery')).toEqual({
+    accessToken: 'tok',
+    refreshToken: 'ref',
+  });
 });
 
 test('a confirmation session is not mistaken for a recovery link', () => {
@@ -79,15 +88,19 @@ test('a plain page hash is left alone', () => {
 });
 
 test('auth parameters are stripped while lesson and verify links survive', () => {
-  expect(
-    cleanAuthUrl('/nurseverse-v3/', '?lesson=NV-L04-001&code=abc&state=xyz', ''),
-  ).toBe('/nurseverse-v3/?lesson=NV-L04-001');
-  expect(
-    cleanAuthUrl('/nurseverse-v3/', '?error=access_denied&error_code=bad_oauth_state', '#/verify/NV-AAAA-AAAA'),
-  ).toBe('/nurseverse-v3/#/verify/NV-AAAA-AAAA');
-  expect(cleanAuthUrl('/nurseverse-v3/', '', '#access_token=tok&refresh_token=ref&type=signup')).toBe(
-    '/nurseverse-v3/',
+  expect(cleanAuthUrl('/nurseverse-v3/', '?lesson=NV-L04-001&code=abc&state=xyz', '')).toBe(
+    '/nurseverse-v3/?lesson=NV-L04-001',
   );
+  expect(
+    cleanAuthUrl(
+      '/nurseverse-v3/',
+      '?error=access_denied&error_code=bad_oauth_state',
+      '#/verify/NV-AAAA-AAAA',
+    ),
+  ).toBe('/nurseverse-v3/#/verify/NV-AAAA-AAAA');
+  expect(
+    cleanAuthUrl('/nurseverse-v3/', '', '#access_token=tok&refresh_token=ref&type=signup'),
+  ).toBe('/nurseverse-v3/');
   expect(hasAuthParams('', '?code=abc')).toBe(true);
 });
 

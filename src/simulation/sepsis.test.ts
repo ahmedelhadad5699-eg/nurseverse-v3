@@ -14,10 +14,7 @@ import {
   tickSepsis,
   type SepsisState,
 } from './sepsisEngine';
-import {
-  SEPSIS_DISCLAIMER,
-  SEPSIS_RELATED_LESSON_IDS,
-} from './sepsisScenario';
+import { SEPSIS_DISCLAIMER, SEPSIS_RELATED_LESSON_IDS } from './sepsisScenario';
 import { lessonMeta } from '../data/catalog-index';
 
 function advance(state: SepsisState, seconds: number): SepsisState {
@@ -102,9 +99,7 @@ describe('sepsis engine — first-hour bundle', () => {
     s = applySepsisAction(s, 'culturesLactate');
     expect(s.sequenceIssues).toBe(1);
     expect(s.culturesLactateAt).not.toBeNull();
-    const decision = scoreSepsisScenario(s).decisions.find(
-      (d) => d.id === 'cultures-lactate',
-    );
+    const decision = scoreSepsisScenario(s).decisions.find((d) => d.id === 'cultures-lactate');
     expect(decision?.points).toBe(10); // timing only, no sequence bonus
     expect(s.feedback[s.feedback.length - 1].text.en).toMatch(/after antibiotics/);
   });

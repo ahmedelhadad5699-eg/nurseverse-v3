@@ -17,8 +17,7 @@
  *   of the reference's invented "14:00" / "10:00".
  * - "Locked" is 0: every lesson in the app is open, nothing is
  *   locked behind progress.
- * - Calendar sync is not available, so the "Add to Calendar" card
- *   says so honestly instead of pretending to sync.
+ * - "Add to Calendar" downloads a real .ics file for this week's plan.
  * - The reference is a desktop layout with a sidebar; this is the
  *   mobile single-column version of the same sections.
  *
@@ -30,15 +29,11 @@ import React, { useMemo, useState } from 'react';
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
+import { DECK_INDEX, LESSON_INDEX, QUIZ_INDEX, TOTAL_LESSONS } from '../data/lessonIndex';
 import { useProgressOptional } from '../state/ProgressContext';
-import { dayString, dueCards } from '../agents/studyCoach';
+import { dayString, dueCards, dueReviewedOutsideDecks } from '../agents/studyCoach';
 import { reviewStats } from '../agents/reviewQueue';
-import {
-  MASTERY_GATE,
-  currentMasteryGate,
-  levelMasteryGates,
-} from '../engine/pedagogy';
+import { MASTERY_GATE, currentMasteryGate, levelMasteryGates } from '../engine/pedagogy';
 import { computeStreak, overallProgress } from '../agents/progressAgent';
 import {
   buildWeekPlan,
@@ -48,7 +43,8 @@ import {
   weakestQuizSets,
 } from '../agents/planAgent';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { deliverStudyPlanIcs } from '../agents/studyPlanCalendar';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, TOUCH } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
@@ -57,6 +53,8 @@ import SectionHeader from '../components/SectionHeader';
 import StudyPlanSchedule from './StudyPlanSchedule';
 import StudyPlanWeek from './StudyPlanWeek';
 import StudyPlanPhone from './StudyPlanPhone';
+import ReminderCard from '../reminders/ReminderCard';
+import { isFeatureEnabled } from '../config/featureFlags';
 
 type StudyPlanNavigation = NavigationProp<
   RootStackParamList &
@@ -82,7 +80,11 @@ const KIND_LABEL: Record<PlanTask['kind'], string> = {
 
 function StatusPill({ status }: { status: PlanTask['status'] }) {
   const label =
-    status === 'completed' ? '✓ Completed' : status === 'in-progress' ? '◉ In Progress' : '○ Not Started';
+    status === 'completed'
+      ? '✓ Completed'
+      : status === 'in-progress'
+        ? '◉ In Progress'
+        : '○ Not Started';
   return (
     <View
       style={[
@@ -102,7 +104,9 @@ function StatusPill({ status }: { status: PlanTask['status'] }) {
             : status === 'in-progress'
               ? styles.pillTextCurrent
               : styles.pillTextTodo,
-        ]} accessibilityLiveRegion="polite">
+        ]}
+        accessibilityLiveRegion="polite"
+      >
         {label}
       </Text>
     </View>
@@ -132,6 +136,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
 
   const today = dayString(new Date());
   const [mode, setMode] = useState<Mode>(route?.params?.mode ?? 'phone');
+  const [calendarMessage, setCalendarMessage] = useState('');
   const [weekOffset, setWeekOffset] = useState(route?.params?.weekOffset ?? 0);
   const [selectedDate, setSelectedDate] = useState(today);
 
@@ -173,7 +178,8 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
     [activityDays, plan.weekStart, plan.weekEnd],
   );
   const testsThisMonth = useMemo(
-    () => Object.values(quizAttempts).filter((a) => a.dateISO.slice(0, 7) === today.slice(0, 7)).length,
+    () =>
+      Object.values(quizAttempts).filter((a) => a.dateISO.slice(0, 7) === today.slice(0, 7)).length,
     [quizAttempts, today],
   );
 
@@ -196,7 +202,9 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         readyLevels: gates.filter((g) => g.status === 'ready').length,
         totalLevels: gates.length,
         dueReviewCount: reviewStats(reviewItems, today).due,
-        dueCardCount: dueCards(DECK_INDEX, cardReviews, today).length,
+        dueCardCount:
+          dueCards(DECK_INDEX, cardReviews, today).length +
+          dueReviewedOutsideDecks(DECK_INDEX, cardReviews, today),
         weakestQuiz:
           weakest && weakest.pct !== null && weakest.pct < MASTERY_GATE.quizMeanPct
             ? { setId: weakest.set.id, title: weakest.set.title, pct: weakest.pct }
@@ -314,6 +322,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         dayLabel={dayLabel}
         taskActionLabel={taskActionLabel}
         navigation={navigation as never}
+        pedagogy={pedagogy}
       />
     );
   }
@@ -349,7 +358,9 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         <TouchableOpacity
           style={styles.bellButton}
           onPress={() => navigation?.navigate('Notifications')}
-          accessibilityLabel="Notifications" accessibilityRole="button">
+          accessibilityLabel="Notifications"
+          accessibilityRole="button"
+        >
           <Text style={styles.bellText}>Notifications ›</Text>
         </TouchableOpacity>
       }
@@ -358,21 +369,33 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
       <View style={styles.modeRow}>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'schedule' && styles.modeChipActive]}
-          onPress={() => setMode('schedule')} accessibilityRole="button">
+          onPress={() => setMode('schedule')}
+          accessibilityRole="button"
+          accessibilityLabel="Schedule view"
+          accessibilityState={{ selected: mode === 'schedule' }}
+        >
           <Text style={[styles.modeChipText, mode === 'schedule' && styles.modeChipTextActive]}>
             Schedule
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'week' && styles.modeChipActive]}
-          onPress={() => setMode('week')} accessibilityRole="button">
+          onPress={() => setMode('week')}
+          accessibilityRole="button"
+          accessibilityLabel="Week view view"
+          accessibilityState={{ selected: mode === 'week' }}
+        >
           <Text style={[styles.modeChipText, mode === 'week' && styles.modeChipTextActive]}>
             Week view
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
           style={[styles.modeChip, mode === 'phone' && styles.modeChipActive]}
-          onPress={() => setMode('phone')} accessibilityRole="button">
+          onPress={() => setMode('phone')}
+          accessibilityRole="button"
+          accessibilityLabel="Phone view"
+          accessibilityState={{ selected: mode === 'phone' }}
+        >
           <Text style={[styles.modeChipText, mode === 'phone' && styles.modeChipTextActive]}>
             Phone
           </Text>
@@ -383,23 +406,38 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         <>
           {/* 1 — Hero + status banner (reference: "Your Personalized Study Plan"). */}
           <Text style={styles.heroEyebrow}>Your Personalized</Text>
-          <Text style={styles.heroTitle}>Study Plan</Text>
+          <Text style={styles.heroTitle} accessibilityRole="header">
+            Study Plan
+          </Text>
           <Text style={styles.heroSub}>
             Your smart study plan keeps you on track with your goals, exams and clinical practice.
           </Text>
-          <Text style={styles.heroSubAr}>خطتك الدراسية الذكية تبقيك على المسار مع أهدافك وامتحاناتك وتدريبك السريري.</Text>
+          <Text style={styles.heroSubAr}>
+            خطتك الدراسية الذكية تبقيك على المسار مع أهدافك وامتحاناتك وتدريبك السريري.
+          </Text>
 
           <Card style={styles.bannerCard}>
             <Text style={styles.bannerTitle}>{banner.title}</Text>
             <Text style={styles.bannerSub}>{banner.sub}</Text>
           </Card>
 
+          {/* Phase 22: real local study reminder, permission-gated. */}
+          {isFeatureEnabled('studyReminders') ? (
+            <View style={{ marginTop: SPACING.md }}>
+              <ReminderCard compact />
+            </View>
+          ) : null}
+
           {/* 2 — Stat tiles (reference: Study Days / Lessons / Tests / Streak). */}
           <View style={styles.statsGrid}>
             <StatTile value={String(activeDaysThisWeek)} label="Study Days" sub="This Week" />
             <StatTile value={String(remainingLessons.length)} label="Lessons" sub="To Complete" />
             <StatTile value={String(testsThisMonth)} label="Tests" sub="This Month" />
-            <StatTile value={String(streak)} label="Day Streak" sub={streak === 1 ? 'day' : 'days'} />
+            <StatTile
+              value={String(streak)}
+              label="Day Streak"
+              sub={streak === 1 ? 'day' : 'days'}
+            />
           </View>
 
           {/* 3 — Weekly Study Schedule: day chips + the selected day's tasks. */}
@@ -419,7 +457,11 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                     selected && styles.dayChipSelected,
                     day.isToday && !selected && styles.dayChipToday,
                   ]}
-                  onPress={() => setSelectedDate(day.date)} accessibilityRole="button">
+                  onPress={() => setSelectedDate(day.date)}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}${day.isToday ? ', today' : ''}, ${day.doneCount} of ${day.totalCount} tasks done`}
+                  accessibilityState={{ selected }}
+                >
                   <Text style={[styles.dayWeekday, selected && styles.dayTextSelected]}>
                     {day.weekday}
                   </Text>
@@ -485,7 +527,9 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
               ))}
             </View>
             {plan.goals.every((g) => g.target === 0) ? (
-              <Text style={styles.emptyText}>No goals have a target yet — complete a lesson to start one.</Text>
+              <Text style={styles.emptyText}>
+                No goals have a target yet — complete a lesson to start one.
+              </Text>
             ) : null}
           </Card>
 
@@ -495,15 +539,11 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <View style={styles.todayRow}>
               <ProgressRing
                 progress={
-                  todayDay && todayDay.totalCount > 0
-                    ? todayDay.doneCount / todayDay.totalCount
-                    : 0
+                  todayDay && todayDay.totalCount > 0 ? todayDay.doneCount / todayDay.totalCount : 0
                 }
                 size={112}
                 thickness={10}
-                label={
-                  todayDay ? `${todayDay.doneCount}/${todayDay.totalCount}` : '0/0'
-                }
+                label={todayDay ? `${todayDay.doneCount}/${todayDay.totalCount}` : '0/0'}
                 subLabel="tasks completed"
               />
               <View style={styles.todayList}>
@@ -512,7 +552,9 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                     <TouchableOpacity
                       key={task.id}
                       style={styles.checkRow}
-                      onPress={() => openTask(task)} accessibilityRole="button">
+                      onPress={() => openTask(task)}
+                      accessibilityRole="button"
+                    >
                       <Text style={[styles.checkBox, task.done && styles.checkBoxDone]}>
                         {task.done ? '✓' : '○'}
                       </Text>
@@ -537,14 +579,24 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
           <Text style={styles.heroTitle}>
             Level {plan.level} – Week {plan.weekNumber}
           </Text>
-          <Text style={styles.heroSub}>Stay consistent. Small steps every day lead to big goals.</Text>
-          <Text style={styles.heroSubAr}>حافظ على الاستمرارية. خطوات صغيرة كل يوم تقود إلى أهداف كبيرة.</Text>
+          <Text style={styles.heroSub}>
+            Stay consistent. Small steps every day lead to big goals.
+          </Text>
+          <Text style={styles.heroSubAr}>
+            حافظ على الاستمرارية. خطوات صغيرة كل يوم تقود إلى أهداف كبيرة.
+          </Text>
 
           {/* Overall progress (app-wide, weighted — see progressAgent). */}
           <Card style={styles.overallCard}>
             <Text style={styles.overallLabel}>Overall Progress</Text>
             <View style={styles.overallRow}>
-              <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Overall study progress" accessibilityValue={{ min: 0, max: 100, now: overall, text: `${overall}%` }}>
+              <View
+                style={styles.barTrack}
+                accessible
+                accessibilityRole="progressbar"
+                accessibilityLabel="Overall study progress"
+                accessibilityValue={{ min: 0, max: 100, now: overall, text: `${overall}%` }}
+              >
                 <View style={[styles.barFill, { width: `${overall}%` }]} />
               </View>
               <Text style={styles.overallPct}>{overall}%</Text>
@@ -568,7 +620,10 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <TouchableOpacity
               style={styles.weekArrow}
               disabled={weekOffset <= 0}
-              onPress={() => setWeekOffset((w) => Math.max(0, w - 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset <= 0) }}>
+              onPress={() => setWeekOffset((w) => Math.max(0, w - 1))}
+              accessibilityRole="button"
+              accessibilityState={{ disabled: !!(weekOffset <= 0) }}
+            >
               <Text style={[styles.weekArrowText, weekOffset <= 0 && styles.dimmed]}>‹</Text>
             </TouchableOpacity>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.weekChips}>
@@ -579,13 +634,19 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
                 );
                 const sunday = new Date(monday.getTime() + 6 * 24 * 60 * 60 * 1000);
                 const fmt = (d: Date) =>
-                  d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+                  d.toLocaleDateString('en-US', {
+                    month: 'short',
+                    day: 'numeric',
+                    timeZone: 'UTC',
+                  });
                 const selected = offset === weekOffset;
                 return (
                   <TouchableOpacity
                     key={offset}
                     style={[styles.weekChip, selected && styles.weekChipSelected]}
-                    onPress={() => setWeekOffset(offset)} accessibilityRole="button">
+                    onPress={() => setWeekOffset(offset)}
+                    accessibilityRole="button"
+                  >
                     <Text style={[styles.weekChipTitle, selected && styles.weekChipTextSelected]}>
                       {selected ? '✓ ' : ''}Week {offset + 1}
                     </Text>
@@ -599,8 +660,15 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
             <TouchableOpacity
               style={styles.weekArrow}
               disabled={weekOffset >= plan.maxWeeks - 1}
-              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}>
-              <Text style={[styles.weekArrowText, weekOffset >= plan.maxWeeks - 1 && styles.dimmed]}>›</Text>
+              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))}
+              accessibilityRole="button"
+              accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}
+            >
+              <Text
+                style={[styles.weekArrowText, weekOffset >= plan.maxWeeks - 1 && styles.dimmed]}
+              >
+                ›
+              </Text>
             </TouchableOpacity>
           </View>
 
@@ -660,12 +728,30 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
           <Card style={styles.calendarCard}>
             <Text style={styles.calendarTitle}>Add to Calendar</Text>
             <Text style={styles.calendarSub}>
-              Calendar sync isn&apos;t available yet — your plan lives on this device.
+              Download this week&apos;s real plan as a calendar file with a 9 AM reminder each study
+              day.
             </Text>
             <TouchableOpacity
               style={[sharedStyles.primaryButton, styles.nextWeekButton]}
+              onPress={async () => {
+                const r = await deliverStudyPlanIcs(plan);
+                setCalendarMessage(
+                  r.ok ? `Calendar file ready: ${r.filename} (${r.events} study days).` : r.message,
+                );
+              }}
+              accessibilityRole="button"
+              accessibilityLabel="Download calendar file for this week"
+            >
+              <Text style={sharedStyles.primaryButtonText}>Download .ics</Text>
+            </TouchableOpacity>
+            {calendarMessage ? <Text style={styles.calendarSub}>{calendarMessage}</Text> : null}
+            <TouchableOpacity
+              style={[sharedStyles.primaryButton, styles.nextWeekButton]}
               disabled={weekOffset >= plan.maxWeeks - 1}
-              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))} accessibilityRole="button" accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}>
+              onPress={() => setWeekOffset((w) => Math.min(plan.maxWeeks - 1, w + 1))}
+              accessibilityRole="button"
+              accessibilityState={{ disabled: !!(weekOffset >= plan.maxWeeks - 1) }}
+            >
               <Text style={sharedStyles.primaryButtonText}>
                 {weekOffset >= plan.maxWeeks - 1 ? 'Last planned week' : 'Next Week →'}
               </Text>
@@ -681,6 +767,8 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
 
 const styles = StyleSheet.create({
   bellButton: {
+    minHeight: 44,
+    justifyContent: 'center',
     paddingVertical: SPACING.sm,
     paddingHorizontal: SPACING.md,
     borderRadius: RADIUS.pill,
@@ -700,7 +788,9 @@ const styles = StyleSheet.create({
   },
   modeChip: {
     flex: 1,
-    paddingVertical: 10,
+    minHeight: 44,
+    justifyContent: 'center',
+    paddingVertical: SPACING.md,
     borderRadius: RADIUS.pill,
     borderWidth: 1,
     borderColor: COLORS.border,
@@ -726,9 +816,9 @@ const styles = StyleSheet.create({
   },
   heroTitle: {
     color: COLORS.text,
-    fontSize: 28,
+    fontSize: FONT_SIZE.xxl,
     fontWeight: '800',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   heroSub: {
     color: COLORS.muted,
@@ -740,8 +830,9 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
-    marginTop: 4,
+    marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   bannerCard: {
     marginTop: SPACING.lg,
@@ -756,7 +847,7 @@ const styles = StyleSheet.create({
   bannerSub: {
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
-    marginTop: 4,
+    marginTop: SPACING.xs,
     lineHeight: 20,
   },
   statsGrid: {
@@ -777,25 +868,27 @@ const styles = StyleSheet.create({
   },
   statValue: {
     color: COLORS.cyan,
-    fontSize: 26,
+    fontSize: FONT_SIZE.xxl,
     fontWeight: '800',
   },
   statLabel: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   statSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   dayStrip: {
     marginHorizontal: -SPACING.lg,
     paddingHorizontal: SPACING.lg,
   },
   dayChip: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     width: 64,
     paddingVertical: SPACING.sm,
     marginRight: SPACING.sm,
@@ -820,13 +913,13 @@ const styles = StyleSheet.create({
   dayDate: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   dayMark: {
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     fontWeight: '800',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
     height: 18,
   },
   dayTextSelected: {
@@ -856,18 +949,20 @@ const styles = StyleSheet.create({
   taskSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 4,
+    marginTop: SPACING.xs,
     lineHeight: 19,
   },
   taskSubAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 4,
+    lineHeight: 22,
+    marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   pill: {
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
     borderRadius: RADIUS.pill,
     borderWidth: 1,
   },
@@ -906,9 +1001,11 @@ const styles = StyleSheet.create({
     marginRight: SPACING.md,
   },
   actionButton: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: RADIUS.pill,
-    paddingVertical: 10,
+    paddingVertical: SPACING.md,
     paddingHorizontal: SPACING.lg,
   },
   actionButtonText: {
@@ -936,12 +1033,12 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   goalAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   todayRow: {
     flexDirection: 'row',
@@ -952,9 +1049,10 @@ const styles = StyleSheet.create({
     marginLeft: SPACING.lg,
   },
   checkRow: {
+    minHeight: TOUCH.min,
     flexDirection: 'row',
     alignItems: 'center',
-    paddingVertical: 5,
+    paddingVertical: SPACING.sm,
   },
   checkBox: {
     color: COLORS.muted,
@@ -984,7 +1082,7 @@ const styles = StyleSheet.create({
   motivationAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 4,
+    marginTop: SPACING.xs,
     textAlign: 'center',
   },
   emptyText: {
@@ -995,9 +1093,10 @@ const styles = StyleSheet.create({
   emptyTextAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
-    marginTop: 4,
+    lineHeight: 22,
+    marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   overallCard: {
     marginTop: SPACING.lg,
@@ -1042,12 +1141,15 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
   weekArrow: {
+    minHeight: TOUCH.min,
+    minWidth: TOUCH.min,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.sm,
     paddingVertical: SPACING.sm,
   },
   weekArrowText: {
     color: COLORS.cyan,
-    fontSize: 26,
+    fontSize: FONT_SIZE.xxl,
     fontWeight: '800',
   },
   dimmed: {
@@ -1057,6 +1159,8 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   weekChip: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     paddingHorizontal: SPACING.lg,
     paddingVertical: SPACING.sm,
     marginRight: SPACING.sm,
@@ -1078,7 +1182,7 @@ const styles = StyleSheet.create({
   weekChipSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   weekChipTextSelected: {
     color: COLORS.background,
@@ -1102,7 +1206,7 @@ const styles = StyleSheet.create({
   timelineDot: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: RADIUS.xl,
     borderWidth: 1,
     borderColor: COLORS.border,
     backgroundColor: COLORS.surface,
@@ -1122,7 +1226,7 @@ const styles = StyleSheet.create({
     flex: 1,
     width: 2,
     backgroundColor: COLORS.border,
-    marginVertical: 2,
+    marginVertical: SPACING.xxs,
     minHeight: 12,
   },
   timelineCard: {
@@ -1142,7 +1246,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   nextWeekButton: {
     marginTop: SPACING.md,
@@ -1158,6 +1262,6 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'center',
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
 });

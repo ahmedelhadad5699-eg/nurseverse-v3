@@ -33,12 +33,20 @@ export interface AppSettings {
   dailyReminderEnabled: boolean;
   /** 24-hour "HH:MM" reminder time. */
   reminderTime: string;
+  themeMode: 'dark' | 'light' | 'system';
+  largerText: boolean;
+  reduceMotion: boolean;
+  highContrast: boolean;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
   notificationsEnabled: true,
   dailyReminderEnabled: true,
   reminderTime: '18:00',
+  themeMode: 'dark',
+  largerText: false,
+  reduceMotion: false,
+  highContrast: false,
 };
 
 /** "HH:MM", 00:00–23:59. */
@@ -75,6 +83,12 @@ export function parseSettings(raw: string | null): AppSettings {
         typeof p.reminderTime === 'string' && isValidReminderTime(p.reminderTime)
           ? p.reminderTime
           : DEFAULT_SETTINGS.reminderTime,
+      themeMode: ['dark', 'light', 'system'].includes(p.themeMode as string)
+        ? (p.themeMode as AppSettings['themeMode'])
+        : DEFAULT_SETTINGS.themeMode,
+      largerText: p.largerText === true,
+      reduceMotion: p.reduceMotion === true,
+      highContrast: p.highContrast === true,
     };
   } catch {
     return { ...DEFAULT_SETTINGS };

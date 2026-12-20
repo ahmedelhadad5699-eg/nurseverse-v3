@@ -1,7 +1,8 @@
 /**
- * Sign-in auth surface: Google is a real, enabled OAuth row; Facebook is
- * honestly gated (Meta app not Live for the public) with the accurate
- * reason on tap; layout is a centred max-width column so it adapts from
+ * Sign-in auth surface: Google and Facebook rows are honestly gated
+ * since 2026-12-11 (providers not yet configured on the new Supabase
+ * project NurseVerseV3; see backend/config.ts); layout is a centred
+ * max-width column so it adapts from
  * a 320px phone to desktop without stretching or overflowing.
  */
 import React from 'react';
@@ -40,27 +41,19 @@ async function render() {
 describe('SignInScreen social rows', () => {
   jest.setTimeout(30000);
 
-  it('shows Google ready and Facebook honestly gated with the Meta reason', async () => {
+  it('shows Google and Facebook honestly gated (providers not yet configured 2026-12-11)', async () => {
     const { root, unmount } = await render();
     const labels = root
       .findAll((node) => typeof node.props.accessibilityLabel === 'string')
       .map((node) => node.props.accessibilityLabel as string);
-    expect(labels).toContain('Continue with Google');
-    expect(labels.some((label) => /Continue with Facebook.*coming soon/i.test(label))).toBe(true);
-    expect(allText(root)).toMatch(/Pending Meta public approval/);
+    expect(
+      labels.some((label) => /Continue with Google/.test(label) && /not available yet/.test(label)),
+    ).toBe(true);
+    expect(
+      labels.some((label) => /Continue with Facebook/.test(label) && /coming soon/.test(label)),
+    ).toBe(true);
+    expect(allText(root)).toMatch(/Not yet available/);
     expect(allText(root)).toMatch(/Coming soon/);
-
-    const facebook = root.findAll(
-      (node) =>
-        typeof node.props.accessibilityLabel === 'string' &&
-        (node.props.accessibilityLabel as string).startsWith('Continue with Facebook') &&
-        typeof node.props.onPress === 'function',
-    )[0];
-    expect(facebook).toBeDefined();
-    await TestRenderer.act(async () => {
-      (facebook.props.onPress as () => void)();
-    });
-    expect(allText(root)).toMatch(/waiting for Meta to approve/);
     unmount();
   });
 

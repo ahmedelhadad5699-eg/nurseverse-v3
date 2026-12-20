@@ -17,9 +17,10 @@
 // locked and no minutes are shown, because the sources give no
 // durations; steps are the real step counts.
 import { DetailFrame } from '../ui/PageShell';
+import ReferenceNote from '../components/ReferenceNote';
 import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { CONTENT_WIDTH, COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, TOUCH } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
@@ -36,6 +37,8 @@ import {
 } from '../data/simulations';
 import type { Simulation } from '../data/simulations';
 import { useProgressOptional } from '../state/ProgressContext';
+import { SIMULATION_SCENARIO_IDS } from '../simulation/progress';
+import Button from '../components/Button';
 
 type Nav = {
   goBack?: () => void;
@@ -50,7 +53,11 @@ type SimulationLabScreenProps = {
 const LETTERS = ['A', 'B', 'C', 'D'];
 const PASS_MARK = 70;
 
-export function SimulationLabManage({ navigation, route, onExitSim }: SimulationLabScreenProps & { onExitSim?: () => void }) {
+export function SimulationLabManage({
+  navigation,
+  route,
+  onExitSim,
+}: SimulationLabScreenProps & { onExitSim?: () => void }) {
   const { quizAttempts, recordQuizAttempt } = useProgressOptional();
   const [activeSimId, setActiveSimId] = useState<string | undefined>(route?.params?.simId);
   const [categoryFilter, setCategoryFilter] = useState<string>('All');
@@ -70,9 +77,7 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
   const isLast = index === total - 1;
 
   const attemptFor = (sim: Simulation) => quizAttempts[simulationSetId(sim.id)];
-  const completedCount = SIMULATIONS.filter(
-    (s) => (attemptFor(s)?.pct ?? 0) >= PASS_MARK,
-  ).length;
+  const completedCount = SIMULATIONS.filter((s) => (attemptFor(s)?.pct ?? 0) >= PASS_MARK).length;
   const inProgressCount = SIMULATIONS.filter((s) => {
     const pct = attemptFor(s)?.pct;
     return pct !== undefined && pct < PASS_MARK;
@@ -128,7 +133,9 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
         pct: total === 0 ? 0 : Math.round((score / total) * 100),
         dateISO: new Date().toISOString(),
         wrongQuestionIds: activeSim.steps
-          .filter((s) => selectedAnswers[s.id] !== undefined && selectedAnswers[s.id] !== s.correctIndex)
+          .filter(
+            (s) => selectedAnswers[s.id] !== undefined && selectedAnswers[s.id] !== s.correctIndex,
+          )
           .map((s) => s.id),
       });
       setFinished(true);
@@ -140,9 +147,15 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
   };
 
   /** Where "Review" goes after a simulation: the real calculator / plan behind it. */
-  const reviewTarget = (sim: Simulation): { route: string; params?: Record<string, unknown>; label: string } => {
+  const reviewTarget = (
+    sim: Simulation,
+  ): { route: string; params?: Record<string, unknown>; label: string } => {
     if (sim.kind === 'iv-drip') {
-      return { route: 'Calculator', params: { calcId: 'iv-drip' }, label: 'Review the IV drip calculator' };
+      return {
+        route: 'Calculator',
+        params: { calcId: 'iv-drip' },
+        label: 'Review the IV drip calculator',
+      };
     }
     if (sim.kind === 'gcs') {
       return { route: 'Calculator', params: { calcId: 'gcs' }, label: 'Review the GCS calculator' };
@@ -160,64 +173,85 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
         onBack={closeSim}
       >
         <View style={styles.readingColumn}>
-        <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Simulation progress" accessibilityValue={{ min: 0, max: total, now: index + (checked ? 1 : 0), text: `Step ${index + 1} of ${total}` }}>
           <View
-            style={[styles.progressFill, { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` }]}
-          />
-        </View>
-
-        {index === 0 && !checked ? (
-          <Card style={styles.scenarioCard}>
-            <Text style={styles.scenarioLabel}>Scenario</Text>
-            <Text style={styles.scenarioText}>{activeSim.scenario}</Text>
-            <Text style={styles.scenarioAr}>{activeSim.scenarioAr}</Text>
-          </Card>
-        ) : null}
-
-        <Card style={styles.questionCard}>
-          <Text style={styles.question}>{step.prompt}</Text>
-          {step.promptAr ? <Text style={styles.questionAr}>{step.promptAr}</Text> : null}
-        </Card>
-
-        {step.options.map((option, optionIndex) => (
-          <QuizOption
-            key={optionIndex}
-            letter={LETTERS[optionIndex] ?? String(optionIndex + 1)}
-            text={option}
-            state={optionState(optionIndex)}
-            disabled={checked}
-            onPress={() => setSelected(optionIndex)}
-          />
-        ))}
-
-        {checked ? (
-          <Card style={styles.explanationCard}>
-            <Text
+            style={styles.progressTrack}
+            accessible
+            accessibilityRole="progressbar"
+            accessibilityLabel="Simulation progress"
+            accessibilityValue={{
+              min: 0,
+              max: total,
+              now: index + (checked ? 1 : 0),
+              text: `Step ${index + 1} of ${total}`,
+            }}
+          >
+            <View
               style={[
-                styles.explanationTitle,
-                { color: selected === step.correctIndex ? COLORS.success : COLORS.dangerText },
-              ]} accessibilityLiveRegion="polite">
-              {selected === step.correctIndex
-                ? 'Correct!'
-                : 'Not quite — the correct answer is highlighted above.'}
-            </Text>
-            <Text style={styles.explanationText}>{step.explanation}</Text>
-            <Text style={styles.explanationAr}>{step.explanationAr}</Text>
-          </Card>
-        ) : null}
+                styles.progressFill,
+                { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` },
+              ]}
+            />
+          </View>
 
-        <TouchableOpacity activeOpacity={0.85}
-          style={[
-            sharedStyles.primaryButton,
-            styles.actionButton,
-            selected === null ? styles.disabledButton : null,
-          ]}
-          onPress={checked ? handleNext : handleCheck}
-          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
-          <Text style={sharedStyles.primaryButtonText}>
-            {checked ? (isLast ? 'See results' : 'Next step') : 'Check answer'}
-          </Text>
-        </TouchableOpacity>
+          {index === 0 && !checked ? (
+            <Card style={styles.scenarioCard}>
+              <Text style={styles.scenarioLabel}>Scenario</Text>
+              <Text style={styles.scenarioText}>{activeSim.scenario}</Text>
+              <Text style={styles.scenarioAr}>{activeSim.scenarioAr}</Text>
+            </Card>
+          ) : null}
+
+          <Card style={styles.questionCard}>
+            <Text style={styles.question}>{step.prompt}</Text>
+            {step.promptAr ? <Text style={styles.questionAr}>{step.promptAr}</Text> : null}
+          </Card>
+
+          {step.options.map((option, optionIndex) => (
+            <QuizOption
+              key={optionIndex}
+              letter={LETTERS[optionIndex] ?? String(optionIndex + 1)}
+              text={option}
+              state={optionState(optionIndex)}
+              selected={selected === optionIndex}
+              disabled={checked}
+              onPress={() => setSelected(optionIndex)}
+            />
+          ))}
+
+          {checked ? (
+            <Card style={styles.explanationCard}>
+              <Text
+                style={[
+                  styles.explanationTitle,
+                  { color: selected === step.correctIndex ? COLORS.success : COLORS.dangerText },
+                ]}
+                accessibilityLiveRegion="polite"
+              >
+                {selected === step.correctIndex
+                  ? 'Correct!'
+                  : 'Not quite — the correct answer is highlighted above.'}
+              </Text>
+              <Text style={styles.explanationText}>{step.explanation}</Text>
+              <Text style={styles.explanationAr}>{step.explanationAr}</Text>
+            </Card>
+          ) : null}
+
+          <TouchableOpacity
+            activeOpacity={0.85}
+            style={[
+              sharedStyles.primaryButton,
+              styles.actionButton,
+              selected === null ? styles.disabledButton : null,
+            ]}
+            onPress={checked ? handleNext : handleCheck}
+            disabled={selected === null}
+            accessibilityRole="button"
+            accessibilityState={{ disabled: !!(selected === null) }}
+          >
+            <Text style={sharedStyles.primaryButtonText}>
+              {checked ? (isLast ? 'See results' : 'Next step') : 'Check answer'}
+            </Text>
+          </TouchableOpacity>
         </View>
       </ScreenShell>
     );
@@ -231,34 +265,50 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
     return (
       <ScreenShell title={activeSim.title} showBack onBack={closeSim}>
         <View style={styles.readingColumn}>
-        <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{passed ? 'Simulation complete!' : 'Keep practising!'}</Text>
-          <Text style={styles.resultScore} accessibilityLiveRegion="polite">
-            {score} / {total} correct ({pct}%)
-          </Text>
-          <Text style={styles.resultText}>
-            {passed
-              ? `You passed this simulation with ${pct}%.`
-              : `You need ${PASS_MARK}% to pass this simulation. Review the explanations and try again.`}
-          </Text>
-          <Text style={styles.resultTextAr}>
-            {passed ? 'أحسنت! أكملت هذه المحاكاة بنجاح.' : 'تحتاج إلى 70% لاجتياز المحاكاة. راجع الشروحات وحاول مرة أخرى.'}
-          </Text>
-          <TouchableOpacity activeOpacity={0.85} style={sharedStyles.primaryButton} onPress={() => openSim(activeSim)} accessibilityRole="button">
-            <Text style={sharedStyles.primaryButtonText}>Retry simulation</Text>
-          </TouchableOpacity>
-          <TouchableOpacity activeOpacity={0.85}
-            style={[sharedStyles.primaryButton, styles.backButton]}
-            onPress={() => navigation?.navigate?.(target.route, target.params)} accessibilityRole="button">
-            <Text style={sharedStyles.primaryButtonText}>{target.label}</Text>
-          </TouchableOpacity>
-          <TouchableOpacity activeOpacity={0.85}
-            style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={closeSim} accessibilityRole="button">
-            <Text style={sharedStyles.outlineButtonText}>Back to the lab</Text>
-          </TouchableOpacity>
-        </Card>
-        <Text style={styles.sourceNote}>{activeSim.sourceNote}</Text>
+          <Card style={styles.resultCard}>
+            <Text style={styles.resultTitle} accessibilityLiveRegion="polite">
+              {passed ? 'Simulation complete!' : 'Keep practising!'}
+            </Text>
+            <Text style={styles.resultScore} accessibilityLiveRegion="polite">
+              {score} / {total} correct ({pct}%)
+            </Text>
+            <Text style={styles.resultText}>
+              {passed
+                ? `You passed this simulation with ${pct}%.`
+                : `You need ${PASS_MARK}% to pass this simulation. Review the explanations and try again.`}
+            </Text>
+            <Text style={styles.resultTextAr}>
+              {passed
+                ? 'أحسنت! أكملت هذه المحاكاة بنجاح.'
+                : 'تحتاج إلى 70% لاجتياز المحاكاة. راجع الشروحات وحاول مرة أخرى.'}
+            </Text>
+            <TouchableOpacity
+              activeOpacity={0.85}
+              style={sharedStyles.primaryButton}
+              onPress={() => openSim(activeSim)}
+              accessibilityRole="button"
+            >
+              <Text style={sharedStyles.primaryButtonText}>Retry simulation</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              activeOpacity={0.85}
+              style={[sharedStyles.primaryButton, styles.backButton]}
+              onPress={() => navigation?.navigate?.(target.route, target.params)}
+              accessibilityRole="button"
+            >
+              <Text style={sharedStyles.primaryButtonText}>{target.label}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity
+              activeOpacity={0.85}
+              style={[sharedStyles.outlineButton, styles.backButton]}
+              onPress={closeSim}
+              accessibilityRole="button"
+            >
+              <Text style={sharedStyles.outlineButtonText}>Back to the lab</Text>
+            </TouchableOpacity>
+          </Card>
+          <Text style={styles.sourceNote}>{activeSim.sourceNote}</Text>
+          <ReferenceNote simKey={activeSim.id} />
         </View>
       </ScreenShell>
     );
@@ -273,122 +323,155 @@ export function SimulationLabManage({ navigation, route, onExitSim }: Simulation
       onBack={() => navigation?.goBack?.()}
     >
       <View style={styles.column}>
-      <Card style={styles.heroCard}>
-        <Text style={styles.heroEyebrow}>Hands-On Experience</Text>
-        <Text style={styles.heroTitle}>Simulation Lab</Text>
-        <Text style={styles.heroBody}>
-          Step into realistic clinical scenarios and build your skills with interactive simulations
-          and virtual patients.
-        </Text>
-        <Text style={styles.heroQuote}>“Real Skills for Real Care”</Text>
-        <Text style={styles.heroQuoteAr}>مهارات حقيقية لرعاية حقيقية</Text>
-      </Card>
+        <Card style={styles.heroCard}>
+          <Text style={styles.heroEyebrow}>Hands-On Experience</Text>
+          <Text style={styles.heroTitle}>Simulation Lab</Text>
+          <Text style={styles.heroBody}>
+            Step into realistic clinical scenarios and build your skills with interactive
+            simulations and virtual patients.
+          </Text>
+          <Text style={styles.heroQuote}>“Real Skills for Real Care”</Text>
+          <Text style={styles.heroQuoteAr}>مهارات حقيقية لرعاية حقيقية</Text>
+        </Card>
 
-      <View style={styles.statsRow}>
-        <StatCard label="Simulations Available" value={String(SIMULATIONS.length)} />
-        <StatCard label="Completed" value={String(completedCount)} />
-        <StatCard label="In Progress" value={String(inProgressCount)} />
-        <StatCard label="Locked" value="0" sub="All sims open" />
-      </View>
+        <View style={styles.statsRow}>
+          <StatCard label="Lab Simulations" value={String(SIMULATIONS.length)} />
+          <StatCard label="Completed" value={String(completedCount)} />
+          <StatCard label="In Progress" value={String(inProgressCount)} />
+          <StatCard label="Locked" value="0" sub="All sims open" />
+        </View>
 
-      <SectionHeader title="Simulation Categories" actionLabel="View All" onAction={() => setCategoryFilter('All')} />
-      <View style={styles.categories}>
-        {SIMULATION_CATEGORIES.map((category) => {
-          const count = SIMULATIONS.filter((s) => s.category === category.name).length;
-          const selectedCat = categoryFilter === category.name;
-          return (
-            <TouchableOpacity activeOpacity={0.85}
-              key={category.name}
-              style={[styles.categoryTile, selectedCat ? styles.categoryTileActive : null]}
-              onPress={() => setCategoryFilter(selectedCat ? 'All' : category.name)}
-              accessibilityRole="button">
-              <Text style={styles.categoryName}>{category.name}</Text>
-              <Text style={styles.categoryAr}>{category.nameAr}</Text>
-              <Text style={styles.categoryCount}>
-                {count === 0 ? 'No simulation yet' : `${count} Simulation${count === 1 ? '' : 's'} ›`}
-              </Text>
-            </TouchableOpacity>
-          );
-        })}
-      </View>
+        <Card style={styles.heroCard}>
+          <Text style={styles.heroTitle}>
+            {SIMULATION_SCENARIO_IDS.length} Clinical Simulation scenarios
+          </Text>
+          <Text style={styles.heroBody}>
+            Code Blue, Sepsis, Stroke, MI and more — full scored scenarios with live vitals,
+            separate from the {SIMULATIONS.length} lab simulations below.
+          </Text>
+          <Button
+            label="Open Clinical Simulation"
+            labelAr="افتح المحاكاة السريرية"
+            fullWidth
+            onPress={() => navigation?.navigate?.('CodeBlueSim')}
+          />
+        </Card>
 
-      <SectionHeader title="Featured Simulations" actionLabel="View All" onAction={() => setCategoryFilter('All')} />
-      {featured.length === 0 ? (
-        <EmptyState
-          title="No simulation in this category yet"
-          message="Only Critical Care and Neurology have simulations so far — the others are empty in real content, not hidden."
-          actionLabel="Show all simulations"
+        <SectionHeader
+          title="Lab Simulation Categories"
+          actionLabel="View All"
           onAction={() => setCategoryFilter('All')}
         />
-      ) : (
-        featured.map((sim) => {
-          const attempt = attemptFor(sim);
-          const pct = attempt?.pct ?? 0;
-          const started = attempt !== undefined;
-          return (
-            <Card key={sim.id} style={styles.simCard} onPress={() => openSim(sim)}>
-              <View style={styles.simRow}>
-                <View style={styles.simThumb}>
-                  <Text style={styles.simThumbText}>{sim.category.slice(0, 2).toUpperCase()}</Text>
-                </View>
-                <View style={styles.simMain}>
-                  <Text style={styles.simTitle}>{sim.title}</Text>
-                  <Text style={styles.simCategory}>{sim.category}</Text>
-                  <Text style={styles.simDescription}>{sim.description}</Text>
-                  <Text style={styles.simMeta}>
-                    {sim.steps.length} steps · Interactive
-                  </Text>
-                  <View style={styles.simProgressTrack}>
-                    <View style={[styles.simProgressFill, { width: `${pct}%` }]} />
-                  </View>
-                  <Text style={styles.simProgressLabel}>{pct}%</Text>
-                </View>
-                <TouchableOpacity activeOpacity={0.85}
-                  style={styles.startButton}
-                  onPress={() => openSim(sim)} accessibilityRole="button">
-                  <Text style={styles.startButtonText}>{started ? 'Continue →' : 'Start →'}</Text>
-                </TouchableOpacity>
-              </View>
-            </Card>
-          );
-        })
-      )}
-
-      <SectionHeader title="Simulation Skills Progress" />
-      <Card style={styles.skillsCard}>
-        <View style={styles.skillsRow}>
-          <View style={styles.skillsRing}>
-            <ProgressRing progress={overallPct} size={110} thickness={10} />
-            <Text style={styles.skillsCompleted}>
-              {completedCount} / {SIMULATIONS.length} Completed
-            </Text>
-          </View>
-          <View style={styles.skillsList}>
-            {SIMULATION_CATEGORIES.map((category) => {
-              const inCategory = SIMULATIONS.filter((s) => s.category === category.name);
-              const done = inCategory.filter((s) => (attemptFor(s)?.pct ?? 0) >= PASS_MARK).length;
-              return (
-                <View key={category.name} style={styles.skillRow}>
-                  <Text style={styles.skillName}>✓ {category.name}</Text>
-                  <Text style={styles.skillCount}>
-                    {done}/{inCategory.length}
-                  </Text>
-                </View>
-              );
-            })}
-          </View>
+        <View style={styles.categories}>
+          {SIMULATION_CATEGORIES.map((category) => {
+            const count = SIMULATIONS.filter((s) => s.category === category.name).length;
+            const selectedCat = categoryFilter === category.name;
+            return (
+              <TouchableOpacity
+                activeOpacity={0.85}
+                key={category.name}
+                style={[styles.categoryTile, selectedCat ? styles.categoryTileActive : null]}
+                onPress={() => setCategoryFilter(selectedCat ? 'All' : category.name)}
+                accessibilityRole="button"
+              >
+                <Text style={styles.categoryName}>{category.name}</Text>
+                <Text style={styles.categoryAr}>{category.nameAr}</Text>
+                <Text style={styles.categoryCount}>
+                  {count === 0
+                    ? 'No simulation yet'
+                    : `${count} Simulation${count === 1 ? '' : 's'} ›`}
+                </Text>
+              </TouchableOpacity>
+            );
+          })}
         </View>
-        <Text style={styles.skillsQuote}>Practice today… be a better nurse tomorrow.</Text>
-        <Text style={styles.skillsQuoteAr}>تدرّب اليوم… لتكون ممرضًا أفضل غدًا.</Text>
-      </Card>
+
+        <SectionHeader
+          title="Featured Lab Simulations"
+          actionLabel="View All"
+          onAction={() => setCategoryFilter('All')}
+        />
+        {featured.length === 0 ? (
+          <EmptyState
+            title="No simulation in this category yet"
+            message="Only Critical Care and Neurology have lab simulations so far — the full clinical scenarios are in Clinical Simulation above."
+            actionLabel="Show all simulations"
+            onAction={() => setCategoryFilter('All')}
+          />
+        ) : (
+          featured.map((sim) => {
+            const attempt = attemptFor(sim);
+            const pct = attempt?.pct ?? 0;
+            const started = attempt !== undefined;
+            return (
+              <Card key={sim.id} style={styles.simCard} onPress={() => openSim(sim)}>
+                <View style={styles.simRow}>
+                  <View style={styles.simThumb}>
+                    <Text style={styles.simThumbText}>
+                      {sim.category.slice(0, 2).toUpperCase()}
+                    </Text>
+                  </View>
+                  <View style={styles.simMain}>
+                    <Text style={styles.simTitle}>{sim.title}</Text>
+                    <Text style={styles.simCategory}>{sim.category}</Text>
+                    <Text style={styles.simDescription}>{sim.description}</Text>
+                    <Text style={styles.simMeta}>{sim.steps.length} steps · Interactive</Text>
+                    <View style={styles.simProgressTrack}>
+                      <View style={[styles.simProgressFill, { width: `${pct}%` }]} />
+                    </View>
+                    <Text style={styles.simProgressLabel}>{pct}%</Text>
+                  </View>
+                  <TouchableOpacity
+                    activeOpacity={0.85}
+                    style={styles.startButton}
+                    onPress={() => openSim(sim)}
+                    accessibilityRole="button"
+                  >
+                    <Text style={styles.startButtonText}>{started ? 'Continue →' : 'Start →'}</Text>
+                  </TouchableOpacity>
+                </View>
+              </Card>
+            );
+          })
+        )}
+
+        <SectionHeader title="Simulation Skills Progress" />
+        <Card style={styles.skillsCard}>
+          <View style={styles.skillsRow}>
+            <View style={styles.skillsRing}>
+              <ProgressRing progress={overallPct} size={110} thickness={10} />
+              <Text style={styles.skillsCompleted}>
+                {completedCount} / {SIMULATIONS.length} Completed
+              </Text>
+            </View>
+            <View style={styles.skillsList}>
+              {SIMULATION_CATEGORIES.map((category) => {
+                const inCategory = SIMULATIONS.filter((s) => s.category === category.name);
+                const done = inCategory.filter(
+                  (s) => (attemptFor(s)?.pct ?? 0) >= PASS_MARK,
+                ).length;
+                return (
+                  <View key={category.name} style={styles.skillRow}>
+                    <Text style={styles.skillName}>✓ {category.name}</Text>
+                    <Text style={styles.skillCount}>
+                      {done}/{inCategory.length}
+                    </Text>
+                  </View>
+                );
+              })}
+            </View>
+          </View>
+          <Text style={styles.skillsQuote}>Practice today… be a better nurse tomorrow.</Text>
+          <Text style={styles.skillsQuoteAr}>تدرّب اليوم… لتكون ممرضًا أفضل غدًا.</Text>
+        </Card>
       </View>
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
-  column: { width: '100%', maxWidth: 960, alignSelf: 'center' },
-  readingColumn: { width: '100%', maxWidth: 760, alignSelf: 'center' },
+  column: { width: '100%', maxWidth: CONTENT_WIDTH.standard, alignSelf: 'center' },
+  readingColumn: { width: '100%', maxWidth: CONTENT_WIDTH.focus, alignSelf: 'center' },
   heroCard: {
     borderColor: COLORS.cyan,
     marginBottom: SPACING.md,
@@ -420,6 +503,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   statsRow: {
@@ -452,7 +536,7 @@ const styles = StyleSheet.create({
   categoryAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   categoryCount: {
     color: COLORS.cyan,
@@ -495,7 +579,7 @@ const styles = StyleSheet.create({
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   simDescription: {
     color: COLORS.muted,
@@ -523,13 +607,15 @@ const styles = StyleSheet.create({
   simProgressLabel: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 4,
+    marginTop: SPACING.xs,
     textAlign: 'right',
   },
   startButton: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: RADIUS.pill,
-    paddingVertical: 10,
+    paddingVertical: SPACING.md,
     paddingHorizontal: SPACING.md,
     marginLeft: SPACING.sm,
   },
@@ -561,7 +647,7 @@ const styles = StyleSheet.create({
   skillRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
   },
   skillName: {
     color: COLORS.text,
@@ -583,6 +669,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   progressTrack: {
@@ -617,6 +704,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   questionCard: {
@@ -633,6 +721,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.md,
     lineHeight: 24,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   explanationCard: {
@@ -654,6 +743,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   actionButton: {
@@ -701,7 +791,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
 });
-
 
 export default function SimulationLabScreen({ navigation, route }: SimulationLabScreenProps) {
   return (

@@ -20,16 +20,9 @@ import {
   tickAsthma,
   type AsthmaState,
 } from './asthmaEngine';
-import {
-  ASTHMA_ACTIONS,
-  ASTHMA_DISCLAIMER,
-  ASTHMA_RELATED_LESSON_IDS,
-} from './asthmaScenario';
+import { ASTHMA_ACTIONS, ASTHMA_DISCLAIMER, ASTHMA_RELATED_LESSON_IDS } from './asthmaScenario';
 import { lessonMeta } from '../data/catalog-index';
-import {
-  applySimulationResult,
-  sanitizeSimulationProgress,
-} from './progress';
+import { applySimulationResult, sanitizeSimulationProgress } from './progress';
 import { buildSimulationAnalytics, simulationOutcomeLabel } from './analytics';
 
 function advance(state: AsthmaState, seconds: number): AsthmaState {
@@ -117,12 +110,18 @@ describe('Asthma engine — recognition & safe sequencing', () => {
   });
 
   it('bronchodilator inside 15 min scores full; late treatment is warned and scores less', () => {
-    const early = applyAsthmaAction(advance(createAsthmaScenario(), 840), 'bronchodilatorPrescribed');
+    const early = applyAsthmaAction(
+      advance(createAsthmaScenario(), 840),
+      'bronchodilatorPrescribed',
+    );
     const earlyPts = scoreAsthmaScenario(endAsthmaScenario(early)).decisions.find(
       (d) => d.id === 'bronchodilator',
     );
     expect(earlyPts?.points).toBe(20);
-    const lateState = applyAsthmaAction(advance(createAsthmaScenario(), 1200), 'bronchodilatorPrescribed');
+    const lateState = applyAsthmaAction(
+      advance(createAsthmaScenario(), 1200),
+      'bronchodilatorPrescribed',
+    );
     const latePts = scoreAsthmaScenario(endAsthmaScenario(lateState)).decisions.find(
       (d) => d.id === 'bronchodilator',
     );
@@ -196,9 +195,7 @@ describe('Asthma engine — unsafe traps', () => {
   });
 
   it('discharge without an action plan blocks the stabilising phase', () => {
-    let s = perfectRun();
-    // Rebuild without the stabilising gate having fired, then discharge.
-    s = createAsthmaScenario();
+    let s = createAsthmaScenario();
     s = advance(s, 60);
     for (const a of [
       'assessAbcdeSitUp',
@@ -215,9 +212,7 @@ describe('Asthma engine — unsafe traps', () => {
     s = advance(s, 3600);
     expect(s.safetyIssues).toBe(1);
     expect(s.phase).not.toBe('stabilising');
-    expect(scoreAsthmaScenario(endAsthmaScenario(s)).outcome).toBe(
-      'asthma-not-stabilised',
-    );
+    expect(scoreAsthmaScenario(endAsthmaScenario(s)).outcome).toBe('asthma-not-stabilised');
   });
 
   it('repeated trap actions do not double-count safety issues', () => {
@@ -262,9 +257,7 @@ describe('Asthma content & wiring', () => {
         durationSeconds: 2400,
       },
     );
-    const sanitised = sanitizeSimulationProgress(
-      JSON.parse(JSON.stringify(progress)),
-    );
+    const sanitised = sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress)));
     expect(sanitised.asthma?.attempts).toBe(1);
     const analytics = buildSimulationAnalytics(sanitised);
     const row = analytics.rows.find((r) => r.scenarioId === 'asthma');
@@ -272,6 +265,6 @@ describe('Asthma content & wiring', () => {
     expect(row?.label.en).toMatch(/Asthma/i);
     expect(simulationOutcomeLabel('asthma-stabilising').en).toMatch(/stabilising/i);
     expect(simulationOutcomeLabel('asthma-not-stabilised').en).toMatch(/not stabilised/i);
-    expect(analytics.rows).toHaveLength(7);
+    expect(analytics.rows).toHaveLength(11);
   });
 });

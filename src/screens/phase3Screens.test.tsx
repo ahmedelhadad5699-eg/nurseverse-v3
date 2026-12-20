@@ -59,10 +59,11 @@ function renderWithProviders(element: React.ReactElement) {
   return renderer!;
 }
 
-const SEED_NAMES = /Mariam Adel|Omar Ali|Aya Mohammed|Lina Mostafa|Fatma Hassan|Ahmed Tarek|Laila Hassan|Sara Nabil/;
+const SEED_NAMES =
+  /Mariam Adel|Omar Ali|Aya Mohammed|Lina Mostafa|Fatma Hassan|Ahmed Tarek|Laila Hassan|Sara Nabil/;
 
 describe('Phase 3 community (goal 5)', () => {
-  it('Community: specialty groups from real tracks, no seed users/counts, competitions entry', () => {
+  it('Community: specialty groups from real tracks, no seed users/counts, competitions entry', async () => {
     const r = renderWithProviders(<CommunityDetail navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
@@ -74,10 +75,15 @@ describe('Phase 3 community (goal 5)', () => {
     expect(joined).toMatch(/No posts yet/);
     expect(joined).not.toMatch(SEED_NAMES);
     expect(joined).not.toMatch(/842|1\.2K|1200 members/);
-    r.unmount();
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 50));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
-  it('Forum: honest empty state, no seed users, real stats only', () => {
+  it('Forum: honest empty state, no seed users, real stats only', async () => {
     const r = renderWithProviders(<ForumDetail navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
@@ -86,7 +92,12 @@ describe('Phase 3 community (goal 5)', () => {
     expect(joined).toMatch(/sample posts with invented authors are not shown/i);
     expect(joined).not.toMatch(SEED_NAMES);
     expect(joined).not.toMatch(/842|187|312/);
-    r.unmount();
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 50));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });
 
@@ -103,7 +114,12 @@ describe('Phase 3 competitions (goal 6)', () => {
     expect(joined).toMatch(/No team yet/);
     expect(joined).toMatch(/No recorded scores yet/);
     expect(joined).toMatch(/no rival teams or scores are invented/i);
-    r.unmount();
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 50));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('Challenges screen wires the competitions panel in (no dead entry)', async () => {
@@ -113,12 +129,17 @@ describe('Phase 3 competitions (goal 6)', () => {
     expect(joined).toMatch(/University Competitions/);
     expect(joined).toMatch(/Leaderboard/);
     expect(joined).not.toMatch(/Nour Mohamed/);
-    r.unmount();
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 50));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });
 
 describe('Phase 3 store (goals 3/12)', () => {
-  it('no fake ratings/badges, reference prices flagged, premium honestly unavailable', () => {
+  it('no fake ratings/badges, reference prices flagged, premium honestly unavailable', async () => {
     const r = renderWithProviders(<StoreManage navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
@@ -126,8 +147,8 @@ describe('Phase 3 store (goals 3/12)', () => {
     // catalog + premium plan + self-tracked CPD instead.
     expect(joined).not.toMatch(/Special Offers/);
     expect(joined).toMatch(/Reference Catalog \(24\)/);
-    expect(joined).toMatch(/Reference price — not for sale/);
-    expect(joined).toMatch(/not offers for sale/i);
+    expect(joined).toMatch(/Reference — not for sale/);
+    expect(joined).toMatch(/not offers, brands, ratings or stock/i);
     expect(joined).toMatch(/Free — available now/);
     expect(joined).toMatch(/Premium — planned, not yet available/);
     expect(joined).toMatch(/CPD hours — self-tracked/);
@@ -135,6 +156,11 @@ describe('Phase 3 store (goals 3/12)', () => {
     expect(joined).toMatch(/Premium is not available yet/);
     expect(joined).toMatch(/no subscription to buy/i);
     expect(joined).not.toMatch(/Best Seller|4\.8 \(124\)|4\.9 \(208\)/);
-    r.unmount();
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 50));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });

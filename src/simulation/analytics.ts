@@ -26,6 +26,10 @@ export const SIMULATION_SCENARIO_LABELS: Record<SimulationScenarioId, Bilingual>
   mi: { en: 'Acute Chest Pain / MI', ar: 'ألم الصدر الحاد / الجلطة القلبية' },
   dka: { en: 'Diabetic Ketoacidosis (DKA)', ar: 'الحماض الكيتوني السكري' },
   asthma: { en: 'Acute Asthma Exacerbation', ar: 'نوبة الربو الحادة' },
+  hypoglycemia: { en: 'Hypoglycaemia', ar: 'هبوط سكر الدم' },
+  opioid: { en: 'Opioid Overdose', ar: 'جرعة الأفيون الزائدة' },
+  'gi-bleed': { en: 'Upper GI Bleed', ar: 'نزيف الجهاز الهضمي العلوي' },
+  'status-epilepticus': { en: 'Status Epilepticus', ar: 'الحالة الصرعية المستمرة' },
 };
 
 /** Engine outcome strings → learner-facing labels. Unknown values pass through. */
@@ -35,13 +39,63 @@ const OUTCOME_LABELS: Record<string, Bilingual> = {
   stabilising: { en: 'Simulated patient stabilising', ar: 'المريض في المحاكاة يستقر' },
   'not-stabilised': { en: 'Not stabilised in that run', ar: 'لم يستقر في تلك المحاولة' },
   'transferred-for-imaging': { en: 'Transferred for urgent imaging', ar: 'نُقل للتصوير العاجل' },
-  'not-transferred': { en: 'Imaging pathway not reached in that run', ar: 'لم يُبلغ مسار التصوير في تلك المحاولة' },
+  'not-transferred': {
+    en: 'Imaging pathway not reached in that run',
+    ar: 'لم يُبلغ مسار التصوير في تلك المحاولة',
+  },
   'reperfusion-pathway': { en: 'Reperfusion pathway reached', ar: 'بُلغ مسار إعادة التروية' },
-  'not-reperfused': { en: 'Reperfusion pathway not reached in that run', ar: 'لم يُبلغ مسار إعادة التروية في تلك المحاولة' },
-  'dka-stabilising': { en: 'DKA stabilising under monitored care', ar: 'الحماض الكيتوني يستقر تحت رعاية مراقبة' },
-  'dka-not-stabilised': { en: 'DKA not stabilised in that run', ar: 'الحماض الكيتوني لم يستقر في تلك المحاولة' },
-  'asthma-stabilising': { en: 'Asthma stabilising under monitored care', ar: 'الربو يستقر تحت رعاية مراقبة' },
-  'asthma-not-stabilised': { en: 'Asthma not stabilised in that run', ar: 'الربو لم يستقر في تلك المحاولة' },
+  'not-reperfused': {
+    en: 'Reperfusion pathway not reached in that run',
+    ar: 'لم يُبلغ مسار إعادة التروية في تلك المحاولة',
+  },
+  'dka-stabilising': {
+    en: 'DKA stabilising under monitored care',
+    ar: 'الحماض الكيتوني يستقر تحت رعاية مراقبة',
+  },
+  'dka-not-stabilised': {
+    en: 'DKA not stabilised in that run',
+    ar: 'الحماض الكيتوني لم يستقر في تلك المحاولة',
+  },
+  'asthma-stabilising': {
+    en: 'Asthma stabilising under monitored care',
+    ar: 'الربو يستقر تحت رعاية مراقبة',
+  },
+  'asthma-not-stabilised': {
+    en: 'Asthma not stabilised in that run',
+    ar: 'الربو لم يستقر في تلك المحاولة',
+  },
+  'hypoglycemia-stabilising': {
+    en: 'Hypoglycaemia stabilising under monitored care',
+    ar: 'هبوط السكر يستقر تحت رعاية مراقبة',
+  },
+  'hypoglycemia-not-stabilised': {
+    en: 'Hypoglycaemia not stabilised in that run',
+    ar: 'هبوط السكر لم يستقر في تلك المحاولة',
+  },
+  'opioid-stabilising': {
+    en: 'Opioid overdose stabilising under monitored care',
+    ar: 'جرعة الأفيون الزائدة تستقر تحت رعاية مراقبة',
+  },
+  'opioid-not-stabilised': {
+    en: 'Opioid overdose not stabilised in that run',
+    ar: 'جرعة الأفيون الزائدة لم تستقر في تلك المحاولة',
+  },
+  'gi-bleed-stabilising': {
+    en: 'Upper GI bleed stabilising under monitored care',
+    ar: 'نزيف الجهاز الهضمي العلوي يستقر تحت رعاية مراقبة',
+  },
+  'gi-bleed-not-stabilised': {
+    en: 'Upper GI bleed not stabilised in that run',
+    ar: 'نزيف الجهاز الهضمي العلوي لم يستقر في تلك المحاولة',
+  },
+  'status-epilepticus-stabilising': {
+    en: 'Status epilepticus stabilising under monitored care',
+    ar: 'الحالة الصرعية المستمرة تستقر تحت رعاية مراقبة',
+  },
+  'status-epilepticus-not-stabilised': {
+    en: 'Status epilepticus not stabilised in that run',
+    ar: 'الحالة الصرعية المستمرة لم تستقر في تلك المحاولة',
+  },
 };
 
 export function simulationOutcomeLabel(outcome: string): Bilingual {
@@ -135,15 +189,12 @@ function rowFor(
   };
 }
 
-export function buildSimulationAnalytics(
-  progress: SimulationProgress,
-): SimulationAnalytics {
+export function buildSimulationAnalytics(progress: SimulationProgress): SimulationAnalytics {
   const rows = SIMULATION_SCENARIO_IDS.map((id) => rowFor(id, progress[id]));
   const attempted = rows.filter((row) => row.attempted);
   const latestRow = attempted.reduce<SimulationAnalyticsRow | null>(
     (newest, row) =>
-      newest === null ||
-      (row.lastCompletedAtISO as string) > (newest.lastCompletedAtISO as string)
+      newest === null || (row.lastCompletedAtISO as string) > (newest.lastCompletedAtISO as string)
         ? row
         : newest,
     null,
@@ -154,9 +205,7 @@ export function buildSimulationAnalytics(
     scenariosAttempted: attempted.length,
     totalScenarios: SIMULATION_SCENARIO_IDS.length,
     bestPct:
-      attempted.length === 0
-        ? null
-        : Math.max(...attempted.map((row) => row.bestPct as number)),
+      attempted.length === 0 ? null : Math.max(...attempted.map((row) => row.bestPct as number)),
     latest:
       latestRow === null
         ? null

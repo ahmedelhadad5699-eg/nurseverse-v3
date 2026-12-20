@@ -42,6 +42,7 @@ import React, {
   useState,
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { isPlainRecord, loadValidated, saveJson } from '../reliability/safeStorage';
 import type { ForumPost, ForumReply } from '../data/types';
 import {
   isReportReason,
@@ -71,8 +72,23 @@ import {
   setRemoteReaction,
   shareRemotePost,
   unlikeRemotePost,
+  votePoll,
   type CommunityResult,
 } from '../community/remote';
+import {
+  derivePostType,
+  isPostType,
+  postTypeTag,
+  validatePollOptions,
+  type PostType,
+} from '../community/postTypes';
+import {
+  setSaved,
+  mySaved,
+  notifyUser,
+  myNotifications,
+  markNotificationsRead,
+} from '../community/remoteComplete';
 import {
   buildShareBody,
   dequeueSync,
@@ -131,7 +147,10 @@ export function createPostData(
     // topic tags (hashtags the author typed) follow it.
     tags: [
       ...(groupId ? [groupId] : []),
-      ...topicTags.map((t) => t.trim().replace(/^#/, '')).filter(Boolean).slice(0, 5),
+      ...topicTags
+        .map((t) => t.trim().replace(/^#/, ''))
+        .filter(Boolean)
+        .slice(0, 5),
     ],
   };
 }
@@ -166,6 +185,19 @@ export function createReplyData(body: string, author = 'You'): ForumReply {
   };
 }
 
+export interface CreatePostOptions {
+  imageUri?: string;
+  videoUri?: string;
+  feeling?: string;
+  imageAlt?: string;
+  topicTags?: string[];
+  notify?: boolean;
+  /** v97 post type; defaults to 'discussion'. */
+  postType?: PostType;
+  /** v97 poll options — required (2–6) when postType is 'poll'. */
+  pollOptions?: string[];
+}
+
 export interface ForumContextValue {
   loaded: boolean;
   /** Posts the learner wrote (on this device and/or pulled back as theirs). */
@@ -195,8 +227,17 @@ export interface ForumContextValue {
     body: string,
     author?: string,
     groupId?: string,
-    options?: { imageUri?: string; imageAlt?: string; topicTags?: string[]; notify?: boolean },
+    options?: CreatePostOptions,
   ) => ForumPost;
+  /**
+   * Vote in a poll. A number is a local option index (recorded in
+   * postExtras, labelled on-device); a string is a server option id
+   * from remote.fetchPoll (upserted via remote.votePoll). Resolves
+   * true only when the vote was recorded as asked — a remote vote
+   * that fails resolves false and the local record stays labelled
+   * on-device, never claimed as shared.
+   */
+  voteOnPoll: (postId: string, optionIndexOrId: number | string) => Promise<boolean>;
   addReply: (
     postId: string,
     body: string,
@@ -255,7 +296,7 @@ export interface ForumContextValue {
   /** Deletes a post the learner created on this device. */
   deleteUserPost: (postId: string) => void;
   isUserPost: (postId: string) => boolean;
-  /** Owner console: wipes every local post, reply, like, group join, hide and report. */
+  /** Wipes every local post, reply, like, group join, hide and report. */
   clearMyActivity: () => void;
 }
 
@@ -280,7 +321,7 @@ interface PersistedForum {
 }
 
 const recordOf = <T,>(value: unknown, keep: (v: unknown) => v is T): Record<string, T> => {
-  if (typeof value !== 'object' || value === null) return {};
+  if (!isPlainRecord(value)) return {};
   const out: Record<string, T> = {};
   for (const [key, v] of Object.entries(value)) if (keep(v)) out[key] = v;
   return out;
@@ -303,71 +344,124 @@ function isForumPost(value: unknown): value is ForumPost {
   );
 }
 
-function parsePersisted(raw: string | null): PersistedForum | null {
-  if (!raw) return null;
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (typeof parsed !== 'object' || parsed === null) return null;
-    const p = parsed as Partial<PersistedForum>;
-    const replies: Record<string, ForumReply[]> = {};
-    if (p.replies && typeof p.replies === 'object') {
-      for (const [postId, list] of Object.entries(p.replies)) {
-        if (Array.isArray(list)) {
-          replies[postId] = list.filter(
-            (r): r is ForumReply =>
-              typeof r === 'object' &&
-              r !== null &&
-              typeof (r as ForumReply).id === 'string' &&
-              typeof (r as ForumReply).body === 'string',
-          );
-        }
+/**
+ * Keep persisted extras, but drop malformed v97 poll fields instead of
+ * trusting storage blindly: a hand-edited/corrupt pollOptions must not
+ * crash PostCard or render invented options/counts.
+ */
+function sanitizePostExtras(value: unknown): Record<string, PostExtras> {
+  const raw = recordOf(value, (v): v is PostExtras => typeof v === 'object' && v !== null);
+  const out: Record<string, PostExtras> = {};
+  for (const [postId, extras] of Object.entries(raw)) {
+    const clean: PostExtras = { ...extras };
+    if (!isPostType(clean.postType)) delete clean.postType;
+    if (clean.pollOptions !== undefined) {
+      const validation = validatePollOptions(
+        Array.isArray(clean.pollOptions)
+          ? clean.pollOptions.filter((o): o is string => typeof o === 'string')
+          : [],
+      );
+      if (validation.ok) clean.pollOptions = validation.options;
+      else {
+        delete clean.pollOptions;
+        delete clean.pollOptionIds;
+        delete clean.myPollVote;
+        delete clean.pollVotes;
+        delete clean.pollSynced;
       }
     }
-    const likedPostIds = stringList(p.likedPostIds);
-    // Older saves have no reactions map: a stored like IS a like reaction.
-    const myReactions = recordOf(p.myReactions, isReactionKind);
-    for (const id of likedPostIds) if (!myReactions[id]) myReactions[id] = 'like';
-    return {
-      userPosts: Array.isArray(p.userPosts) ? p.userPosts.filter(isForumPost) : [],
-      replies,
-      likedPostIds,
-      myReactions,
-      postExtras: recordOf(
-        p.postExtras,
-        (v): v is PostExtras => typeof v === 'object' && v !== null,
-      ),
-      replyParents: recordOf(p.replyParents, (v): v is string => typeof v === 'string'),
-      shareCounts: recordOf(
-        p.shareCounts,
-        (v): v is number => typeof v === 'number' && v > 0,
-      ),
-      savedPostIds: stringList(p.savedPostIds),
-      followedAuthorKeys: stringList(p.followedAuthorKeys),
-      notifications: Array.isArray(p.notifications)
-        ? p.notifications.filter(isForumNotification)
-        : [],
-      moderationStatus: recordOf(
-        p.moderationStatus,
-        (v): v is ModerationStatus => v === 'open' || v === 'dismissed' || v === 'kept-hidden',
-      ),
-      syncQueue: Array.isArray(p.syncQueue) ? p.syncQueue.filter(isSyncQueueItem) : [],
-      // Older saves have none of these fields — default to empty.
-      joinedGroupIds: stringList(p.joinedGroupIds),
-      hiddenPostIds: stringList(p.hiddenPostIds),
-      reports: Array.isArray(p.reports)
-        ? p.reports.filter(
-            (r): r is PostReport =>
-              typeof r === 'object' &&
-              r !== null &&
-              typeof (r as PostReport).postId === 'string' &&
-              isReportReason((r as PostReport).reason) &&
-              typeof (r as PostReport).reportedAtISO === 'string',
-          )
-        : [],
-    };
-  } catch {
-    return null;
+    if (
+      clean.pollOptionIds !== undefined &&
+      (!Array.isArray(clean.pollOptionIds) ||
+        clean.pollOptionIds.some((id) => typeof id !== 'string'))
+    ) {
+      delete clean.pollOptionIds;
+    }
+    if (
+      clean.myPollVote !== undefined &&
+      (!Number.isInteger(clean.myPollVote) ||
+        clean.myPollVote < 0 ||
+        (clean.pollOptions !== undefined && clean.myPollVote >= clean.pollOptions.length))
+    ) {
+      delete clean.myPollVote;
+    }
+    if (clean.pollVotes !== undefined) {
+      if (!isPlainRecord(clean.pollVotes)) delete clean.pollVotes;
+      else {
+        const votes: Record<number, number> = {};
+        for (const [index, count] of Object.entries(clean.pollVotes)) {
+          const i = Number(index);
+          if (Number.isInteger(i) && i >= 0 && typeof count === 'number' && count > 0) {
+            votes[i] = Math.floor(count);
+          }
+        }
+        clean.pollVotes = votes;
+      }
+    }
+    out[postId] = clean;
   }
+  return out;
+}
+
+/**
+ * Validate a parsed payload for loadValidated. Undefined means the
+ * shape is unusable: the raw payload is quarantined (see
+ * reliability/safeStorage) instead of being silently overwritten by
+ * the next save.
+ */
+function validatePersisted(parsed: unknown): PersistedForum | undefined {
+  if (!isPlainRecord(parsed)) return undefined;
+  const p = parsed as Partial<PersistedForum>;
+  const replies: Record<string, ForumReply[]> = {};
+  if (isPlainRecord(p.replies)) {
+    for (const [postId, list] of Object.entries(p.replies)) {
+      if (Array.isArray(list)) {
+        replies[postId] = list.filter(
+          (r): r is ForumReply =>
+            typeof r === 'object' &&
+            r !== null &&
+            typeof (r as ForumReply).id === 'string' &&
+            typeof (r as ForumReply).body === 'string',
+        );
+      }
+    }
+  }
+  const likedPostIds = stringList(p.likedPostIds);
+  // Older saves have no reactions map: a stored like IS a like reaction.
+  const myReactions = recordOf(p.myReactions, isReactionKind);
+  for (const id of likedPostIds) if (!myReactions[id]) myReactions[id] = 'like';
+  return {
+    userPosts: Array.isArray(p.userPosts) ? p.userPosts.filter(isForumPost) : [],
+    replies,
+    likedPostIds,
+    myReactions,
+    postExtras: sanitizePostExtras(p.postExtras),
+    replyParents: recordOf(p.replyParents, (v): v is string => typeof v === 'string'),
+    shareCounts: recordOf(p.shareCounts, (v): v is number => typeof v === 'number' && v > 0),
+    savedPostIds: stringList(p.savedPostIds),
+    followedAuthorKeys: stringList(p.followedAuthorKeys),
+    notifications: Array.isArray(p.notifications)
+      ? p.notifications.filter(isForumNotification)
+      : [],
+    moderationStatus: recordOf(
+      p.moderationStatus,
+      (v): v is ModerationStatus => v === 'open' || v === 'dismissed' || v === 'kept-hidden',
+    ),
+    syncQueue: Array.isArray(p.syncQueue) ? p.syncQueue.filter(isSyncQueueItem) : [],
+    // Older saves have none of these fields — default to empty.
+    joinedGroupIds: stringList(p.joinedGroupIds),
+    hiddenPostIds: stringList(p.hiddenPostIds),
+    reports: Array.isArray(p.reports)
+      ? p.reports.filter(
+          (r): r is PostReport =>
+            typeof r === 'object' &&
+            r !== null &&
+            typeof (r as PostReport).postId === 'string' &&
+            isReportReason((r as PostReport).reason) &&
+            typeof (r as PostReport).reportedAtISO === 'string',
+        )
+      : [],
+  };
 }
 
 export function ForumProvider({ children }: { children: React.ReactNode }) {
@@ -386,25 +480,51 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
   const [savedPostIds, setSavedPostIds] = useState<string[]>([]);
   const [followedAuthorKeys, setFollowedAuthorKeys] = useState<string[]>([]);
   const [notifications, setNotifications] = useState<ForumNotification[]>([]);
-  const [moderationStatus, setModerationStatusState] = useState<
-    Record<string, ModerationStatus>
-  >({});
+  const [moderationStatus, setModerationStatusState] = useState<Record<string, ModerationStatus>>(
+    {},
+  );
   const [syncQueue, setSyncQueue] = useState<SyncQueueItem[]>([]);
   const [syncStatus, setSyncStatus] = useState<ForumSyncStatus>('local-only');
   const [syncMessage, setSyncMessage] = useState<string | null>(null);
   const [loaded, setLoaded] = useState(false);
   const hasLoadedRef = useRef(false);
   const stateRef = useRef({
-    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
-    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
-    followedAuthorKeys, notifications, moderationStatus, syncQueue,
-    remotePosts, remoteReplies,
+    userPosts,
+    replies,
+    likedPostIds,
+    joinedGroupIds,
+    hiddenPostIds,
+    reports,
+    myReactions,
+    postExtras,
+    replyParents,
+    shareCounts,
+    savedPostIds,
+    followedAuthorKeys,
+    notifications,
+    moderationStatus,
+    syncQueue,
+    remotePosts,
+    remoteReplies,
   });
   stateRef.current = {
-    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
-    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
-    followedAuthorKeys, notifications, moderationStatus, syncQueue,
-    remotePosts, remoteReplies,
+    userPosts,
+    replies,
+    likedPostIds,
+    joinedGroupIds,
+    hiddenPostIds,
+    reports,
+    myReactions,
+    postExtras,
+    replyParents,
+    shareCounts,
+    savedPostIds,
+    followedAuthorKeys,
+    notifications,
+    moderationStatus,
+    syncQueue,
+    remotePosts,
+    remoteReplies,
   };
 
   const pushNotification = useCallback(
@@ -428,6 +548,22 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     return false;
   }, []);
 
+  /** Record whether a poll's option rows really landed server-side. */
+  const notePollSync = useCallback(
+    (remoteId: string, data: { pollSynced?: boolean; pollOptionIds?: string[] }) => {
+      if (data.pollSynced === undefined) return;
+      setPostExtras((prev) => ({
+        ...prev,
+        [remoteId]: {
+          ...prev[remoteId],
+          pollSynced: data.pollSynced,
+          ...(data.pollOptionIds ? { pollOptionIds: data.pollOptionIds } : {}),
+        },
+      }));
+    },
+    [],
+  );
+
   /** After a local post lands on the server, adopt its server id everywhere. */
   const remapPostId = useCallback((localId: string, remoteId: string) => {
     if (localId === remoteId) return;
@@ -444,9 +580,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     const remapList = (list: string[]) => list.map((id) => (id === localId ? remoteId : id));
     setLikedPostIds(remapList);
     setHiddenPostIds(remapList);
-    setReports((prev) =>
-      prev.map((r) => (r.postId === localId ? { ...r, postId: remoteId } : r)),
-    );
+    setReports((prev) => prev.map((r) => (r.postId === localId ? { ...r, postId: remoteId } : r)));
     const remapRecord = <T,>(record: Record<string, T>): Record<string, T> => {
       if (!(localId in record)) return record;
       const next = { ...record };
@@ -548,9 +682,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       ...Object.values(local.replies).flatMap((list) => list.map((r) => r.id)),
       ...Object.values(local.remoteReplies).flatMap((list) => list.map((r) => r.id)),
     ]);
-    const myPostIds = new Set(
-      feed.data.posts.filter((p) => p.mine).map((p) => p.id),
-    );
+    const myPostIds = new Set(feed.data.posts.filter((p) => p.mine).map((p) => p.id));
     for (const p of local.userPosts) myPostIds.add(p.id);
     const fresh: ForumNotification[] = [];
     for (const remote of feed.data.posts) {
@@ -558,12 +690,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       const groupId = remote.groupSlug ? groupIdFromSlug(remote.groupSlug) : null;
       if (groupId && local.joinedGroupIds.includes(groupId)) {
         fresh.push(
-          makeNotification(
-            'group-post',
-            'New post in a group you joined',
-            remote.title,
-            remote.id,
-          ),
+          makeNotification('group-post', 'New post in a group you joined', remote.title, remote.id),
         );
       }
     }
@@ -598,6 +725,34 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     }
     setRemoteReplies(pulledReplies);
     setLikedPostIds((prev) => [...new Set([...prev, ...feed.data.myLikedPostIds])]);
+    setPostExtras((prev) => {
+      const n = { ...prev };
+      for (const rp of feed.data.posts) {
+        if (rp.imageUrl || rp.videoUrl || rp.feeling || rp.postType !== 'discussion')
+          n[rp.id] = {
+            ...n[rp.id],
+            imageUri: rp.imageUrl || n[rp.id]?.imageUri,
+            videoUri: rp.videoUrl || n[rp.id]?.videoUri,
+            feeling: rp.feeling || n[rp.id]?.feeling,
+            postType: rp.postType,
+          };
+      }
+      return n;
+    });
+    void myNotifications().then((r) => {
+      if (r.ok)
+        setNotifications((prev) =>
+          mergeNotifications(
+            prev,
+            r.data.map((n: any) =>
+              makeNotification('reply-to-my-post', n.kind, n.body, n.post_id || undefined),
+            ),
+          ),
+        );
+    });
+    void mySaved().then((r) => {
+      if (r.ok) setSavedPostIds((prev) => [...new Set([...prev, ...r.data])]);
+    });
     setJoinedGroupIds((prev) => [
       ...new Set([...prev, ...feed.data.myGroupSlugs.map(groupIdFromSlug)]),
     ]);
@@ -610,16 +765,21 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     }
     const localOnlyPosts = local.userPosts.filter((p) => !isRemoteId(p.id)).slice(0, 50);
     for (const post of localOnlyPosts) {
+      const extras = local.postExtras[post.id];
       const created = await createRemotePost({
         title: post.title,
         body: post.body,
         groupSlug: post.tags[0] ? groupSlugFromGroupId(post.tags[0]) : null,
+        tags: post.tags.filter((t) => !t.startsWith('specialty:') && !t.startsWith('type:')),
+        postType: derivePostType(post, extras?.postType),
+        pollOptions: extras?.pollOptions,
       });
       if (!created.ok) {
         allOk = false;
         continue;
       }
       remapPostId(post.id, created.data.id);
+      notePollSync(created.data.id, created.data);
       if (local.hiddenPostIds.includes(post.id)) {
         if (!(await setRemotePostHidden(created.data.id, true)).ok) allOk = false;
       }
@@ -666,13 +826,18 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         'Some community activity could not sync yet. It stays saved on this device and will retry.',
       );
     }
-  }, [noteSync, pushLocalReplies, remapPostId]);
+  }, [notePollSync, noteSync, pushLocalReplies, remapPostId]);
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
-        const persisted = parsePersisted(await AsyncStorage.getItem(FORUM_STORAGE_KEY));
+        const { value: persisted } = await loadValidated(
+          AsyncStorage,
+          FORUM_STORAGE_KEY,
+          validatePersisted,
+          () => null,
+        );
         if (!cancelled && persisted) {
           setUserPosts(persisted.userPosts);
           setReplies(persisted.replies);
@@ -709,24 +874,39 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!hasLoadedRef.current) return;
-    (async () => {
-      try {
-        await AsyncStorage.setItem(
-          FORUM_STORAGE_KEY,
-          JSON.stringify({
-            userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
-            myReactions, postExtras, replyParents, shareCounts, savedPostIds,
-            followedAuthorKeys, notifications, moderationStatus, syncQueue,
-          }),
-        );
-      } catch {
-        // Storage unavailable — state stays in memory only.
-      }
-    })();
+    void saveJson(AsyncStorage, FORUM_STORAGE_KEY, {
+      userPosts,
+      replies,
+      likedPostIds,
+      joinedGroupIds,
+      hiddenPostIds,
+      reports,
+      myReactions,
+      postExtras,
+      replyParents,
+      shareCounts,
+      savedPostIds,
+      followedAuthorKeys,
+      notifications,
+      moderationStatus,
+      syncQueue,
+    });
   }, [
-    userPosts, replies, likedPostIds, joinedGroupIds, hiddenPostIds, reports,
-    myReactions, postExtras, replyParents, shareCounts, savedPostIds,
-    followedAuthorKeys, notifications, moderationStatus, syncQueue,
+    userPosts,
+    replies,
+    likedPostIds,
+    joinedGroupIds,
+    hiddenPostIds,
+    reports,
+    myReactions,
+    postExtras,
+    replyParents,
+    shareCounts,
+    savedPostIds,
+    followedAuthorKeys,
+    notifications,
+    moderationStatus,
+    syncQueue,
   ]);
 
   const createPost = useCallback(
@@ -735,10 +915,25 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       body: string,
       author = 'You',
       groupId?: string,
-      options?: { imageUri?: string; imageAlt?: string; topicTags?: string[]; notify?: boolean },
+      options?: CreatePostOptions,
     ): ForumPost => {
-      const post = createPostData(title, body, author, groupId, options?.topicTags ?? []);
+      const postType: PostType = options?.postType ?? 'discussion';
+      if (!isPostType(postType)) throw new Error('Unknown post type.');
+      let pollOptions: string[] | undefined;
+      if (postType === 'poll') {
+        const pollValidation = validatePollOptions(options?.pollOptions);
+        if (!pollValidation.ok) throw new Error(pollValidation.errors.join(' '));
+        pollOptions = pollValidation.options;
+      }
+      // Type tag first so createPostData's topic-tag cap cannot cut it:
+      // it is how other clients derive the type pre-migration.
+      const post = createPostData(title, body, author, groupId, [
+        ...(postType !== 'discussion' ? [postTypeTag(postType)] : []),
+        ...(options?.topicTags ?? []),
+      ]);
       const imageUri = options?.imageUri?.trim();
+      const videoUri = options?.videoUri?.trim();
+      const feeling = options?.feeling?.trim();
       if (imageUri && !validateImageUri(imageUri).ok) {
         throw new Error(validateImageUri(imageUri).error ?? 'That image cannot be attached.');
       }
@@ -747,16 +942,15 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         ...prev,
         [post.id]: {
           createdAtISO: new Date().toISOString(),
-          ...(imageUri
-            ? { imageUri, imageAlt: options?.imageAlt?.trim() || post.title }
-            : {}),
+          postType,
+          // Author has not voted: empty counts, no invented result.
+          ...(pollOptions ? { pollOptions, pollVotes: {} } : {}),
+          ...(imageUri ? { imageUri, imageAlt: options?.imageAlt?.trim() || post.title } : {}),
+          ...(videoUri ? { videoUri } : {}),
+          ...(feeling ? { feeling } : {}),
         },
       }));
-      if (imageUri) {
-        // No storage bucket in the current schema: the image stays on
-        // this device and the pending sync is queued, not claimed.
-        setSyncQueue((prev) => enqueueSync(prev, 'image', post.id, 'attached image'));
-      }
+
       if (options?.notify !== false) {
         pushNotification('published', 'Your post is live in the forum', post.title, post.id);
       }
@@ -767,24 +961,83 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
           title: post.title,
           body: post.body,
           groupSlug: groupId ? groupSlugFromGroupId(groupId) : null,
+          imageUrl: imageUri && imageUri.startsWith('http') ? imageUri : null,
+          videoUrl: videoUri && videoUri.startsWith('http') ? videoUri : null,
+          feeling: feeling || null,
+          tags: options?.topicTags || [],
+          postType,
+          pollOptions,
         });
         if (noteSync(result) && result.ok) {
           remapPostId(post.id, result.data.id);
+          notePollSync(result.data.id, result.data);
           await pushLocalReplies(result.data.id, stateRef.current.replies[post.id] ?? []);
         }
       })();
       return post;
     },
-    [noteSync, pushLocalReplies, pushNotification, remapPostId],
+    [notePollSync, noteSync, pushLocalReplies, pushNotification, remapPostId],
+  );
+
+  const voteOnPoll = useCallback(
+    async (postId: string, optionIndexOrId: number | string): Promise<boolean> => {
+      if (!postId) return false;
+      const extras = stateRef.current.postExtras[postId];
+      const localOptions = extras?.pollOptions;
+      // Resolve the local index when we know the options (by index
+      // directly, or by matching a server option id we recorded).
+      let index: number | null = null;
+      if (typeof optionIndexOrId === 'number') {
+        if (!localOptions || !Number.isInteger(optionIndexOrId)) return false;
+        if (optionIndexOrId < 0 || optionIndexOrId >= localOptions.length) return false;
+        index = optionIndexOrId;
+      } else if (extras?.pollOptionIds) {
+        const found = extras.pollOptionIds.indexOf(optionIndexOrId);
+        if (found >= 0) index = found;
+      }
+      // Record my vote locally first (own-device counts only): moving
+      // a vote decrements the old option, never double-counts.
+      if (index !== null) {
+        const chosen = index;
+        setPostExtras((prev) => {
+          const current = prev[postId] ?? {};
+          const votes: Record<number, number> = { ...(current.pollVotes ?? {}) };
+          if (current.myPollVote !== undefined && current.myPollVote !== chosen) {
+            votes[current.myPollVote] = Math.max(0, (votes[current.myPollVote] ?? 0) - 1);
+            if (votes[current.myPollVote] === 0) delete votes[current.myPollVote];
+          }
+          if (current.myPollVote !== chosen) votes[chosen] = (votes[chosen] ?? 0) + 1;
+          return {
+            ...prev,
+            [postId]: {
+              ...current,
+              postType: current.postType ?? 'poll',
+              myPollVote: chosen,
+              pollVotes: votes,
+            },
+          };
+        });
+      }
+      // Shared vote: only with a real server option id. An index vote
+      // on a synced poll whose option ids we hold syncs too; otherwise
+      // it stays honestly on this device until the poll tables exist.
+      const optionId =
+        typeof optionIndexOrId === 'string'
+          ? optionIndexOrId
+          : index !== null
+            ? extras?.pollOptionIds?.[index]
+            : undefined;
+      if (optionId && isRemoteId(postId)) {
+        const result = await votePoll(postId, optionId);
+        return result.ok;
+      }
+      return index !== null;
+    },
+    [],
   );
 
   const addReply = useCallback(
-    (
-      postId: string,
-      body: string,
-      author = 'You',
-      parentReplyId?: string,
-    ): ForumReply | null => {
+    (postId: string, body: string, author = 'You', parentReplyId?: string): ForumReply | null => {
       if (!postId) return null;
       let reply: ForumReply;
       try {
@@ -800,7 +1053,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       }
       if (isRemoteId(postId)) {
         void (async () => {
-          const result = await createRemoteReply(postId, reply.body);
+          const result = await createRemoteReply(postId, reply.body, parentReplyId || null);
           if (noteSync(result) && result.ok) remapReplyId(postId, reply.id, result.data.id);
         })();
       }
@@ -813,11 +1066,17 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
 
   const deleteReply = useCallback(
     (postId: string, replyId: string) => {
-      const own = (stateRef.current.replies[postId] ?? []).some(
-        (r) => r.id === replyId && r.mine !== false,
-      );
+      const own = [
+        ...(stateRef.current.replies[postId] ?? []),
+        ...(stateRef.current.remoteReplies[postId] ?? []),
+      ].some((r) => r.id === replyId && r.mine !== false);
       if (!own) return;
       setReplies((prev) => {
+        const list = prev[postId];
+        if (!list || !list.some((r) => r.id === replyId)) return prev;
+        return { ...prev, [postId]: list.filter((r) => r.id !== replyId) };
+      });
+      setRemoteReplies((prev) => {
         const list = prev[postId];
         if (!list || !list.some((r) => r.id === replyId)) return prev;
         return { ...prev, [postId]: list.filter((r) => r.id !== replyId) };
@@ -878,10 +1137,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     [noteSync],
   );
 
-  const isHidden = useCallback(
-    (postId: string) => hiddenPostIds.includes(postId),
-    [hiddenPostIds],
-  );
+  const isHidden = useCallback((postId: string) => hiddenPostIds.includes(postId), [hiddenPostIds]);
 
   const reportPost = useCallback(
     (postId: string, reason: ReportReason) => {
@@ -983,10 +1239,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     [myReactionFor],
   );
 
-  const extrasFor = useCallback(
-    (postId: string) => postExtras[postId],
-    [postExtras],
-  );
+  const extrasFor = useCallback((postId: string) => postExtras[postId], [postExtras]);
 
   const sharePost = useCallback(
     (original: ForumPost, author = 'You', comment?: string): ForumPost | null => {
@@ -1029,20 +1282,16 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     [createPost, pushNotification],
   );
 
-  const shareCountFor = useCallback(
-    (postId: string) => shareCounts[postId] ?? 0,
-    [shareCounts],
-  );
+  const shareCountFor = useCallback((postId: string) => shareCounts[postId] ?? 0, [shareCounts]);
 
   const toggleSavePost = useCallback((postId: string) => {
     if (!postId) return;
+    const saved = !stateRef.current.savedPostIds.includes(postId);
     setSavedPostIds((prev) => toggleInList(prev, postId));
+    if (isRemoteId(postId)) void setSaved(postId, saved);
   }, []);
 
-  const isSaved = useCallback(
-    (postId: string) => savedPostIds.includes(postId),
-    [savedPostIds],
-  );
+  const isSaved = useCallback((postId: string) => savedPostIds.includes(postId), [savedPostIds]);
 
   const toggleFollowAuthor = useCallback(
     (authorKey: string, authorName?: string) => {
@@ -1053,15 +1302,17 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
         enqueueSync(prev, following ? 'follow' : 'unfollow', authorKey, authorName),
       );
       if (following && authorName) {
-        pushNotification('follow', `You are following ${authorName}`, 'Their posts collect under Following.');
+        pushNotification(
+          'follow',
+          `You are following ${authorName}`,
+          'Their posts collect under Following.',
+        );
       }
       // Server follows need a member profile id; a name key cannot
       // sync yet, so the queue entry stays as the honest record.
       void setRemoteFollow(authorKey, following).then((result) => {
         if (result.ok) {
-          setSyncQueue((prev) =>
-            dequeueSync(prev, following ? 'follow' : 'unfollow', authorKey),
-          );
+          setSyncQueue((prev) => dequeueSync(prev, following ? 'follow' : 'unfollow', authorKey));
         }
       });
     },
@@ -1069,8 +1320,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
   );
 
   const isFollowingAuthor = useCallback(
-    (authorKey: string | null) =>
-      authorKey !== null && followedAuthorKeys.includes(authorKey),
+    (authorKey: string | null) => authorKey !== null && followedAuthorKeys.includes(authorKey),
     [followedAuthorKeys],
   );
 
@@ -1080,6 +1330,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
 
   const markAllNotificationsRead = useCallback(() => {
     setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
+    void markNotificationsRead();
   }, []);
 
   const clearNotifications = useCallback(() => setNotifications([]), []);
@@ -1106,10 +1357,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     [unhidePost],
   );
 
-  const isLiked = useCallback(
-    (postId: string) => likedPostIds.includes(postId),
-    [likedPostIds],
-  );
+  const isLiked = useCallback((postId: string) => likedPostIds.includes(postId), [likedPostIds]);
 
   const effectiveLikesFor = useCallback(
     (post: ForumPost) => reactionTotalFor(post),
@@ -1122,10 +1370,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
     const merged: Record<string, ForumReply[]> = { ...replies };
     for (const [postId, list] of Object.entries(remoteReplies)) {
       const localIds = new Set((merged[postId] ?? []).map((r) => r.id));
-      merged[postId] = [
-        ...(merged[postId] ?? []),
-        ...list.filter((r) => !localIds.has(r.id)),
-      ];
+      merged[postId] = [...(merged[postId] ?? []), ...list.filter((r) => !localIds.has(r.id))];
     }
     return merged;
   }, [replies, remoteReplies]);
@@ -1198,7 +1443,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
   );
 
   const clearMyActivity = useCallback(() => {
-    // Local wipe only (owner console): server rows are not deleted
+    // Local wipe only: server rows are not deleted
     // here, and other learners' posts return on the next sync.
     setUserPosts([]);
     setReplies({});
@@ -1235,6 +1480,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       hiddenPostIds,
       reports,
       createPost,
+      voteOnPoll,
       addReply,
       replyParents,
       myReactions,
@@ -1292,6 +1538,7 @@ export function ForumProvider({ children }: { children: React.ReactNode }) {
       hiddenPostIds,
       reports,
       createPost,
+      voteOnPoll,
       addReply,
       replyParents,
       myReactions,
@@ -1362,6 +1609,7 @@ const EMPTY_FORUM: ForumContextValue = {
   reports: [],
   createPost: (title, body, author, groupId, options) =>
     createPostData(title, body, author, groupId, options?.topicTags ?? []),
+  voteOnPoll: async () => false,
   addReply: () => null,
   replyParents: {},
   myReactions: {},

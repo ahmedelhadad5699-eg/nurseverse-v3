@@ -32,11 +32,7 @@ function isFiniteNumber(n: number): boolean {
  * Formula: (volume mL × drop factor gtt/mL) ÷ time (min).
  * Normal: depends on the prescription; commonly 20–125 gtt/min.
  */
-export function ivDripRate(
-  volumeMl: number,
-  timeMin: number,
-  dropFactor: number,
-): number | null {
+export function ivDripRate(volumeMl: number, timeMin: number, dropFactor: number): number | null {
   if (!isPositive(volumeMl) || !isPositive(timeMin) || !isPositive(dropFactor)) {
     return null;
   }
@@ -372,7 +368,8 @@ export const CALCULATORS: CalculatorEntry[] = [
       if (result === null) return null;
       return {
         value: `${result} mL/min`,
-        detail: result >= 90 ? 'Normal' : result >= 60 ? 'Mildly decreased' : 'Decreased — review dosing',
+        detail:
+          result >= 90 ? 'Normal' : result >= 60 ? 'Mildly decreased' : 'Decreased — review dosing',
       };
     },
   },
@@ -380,9 +377,7 @@ export const CALCULATORS: CalculatorEntry[] = [
     id: 'maintenance-fluids',
     title: 'Maintenance Fluids',
     subtitle: 'Daily fluid needs by the 4-2-1 rule',
-    inputs: [
-      { key: 'weightKg', label: 'Weight', unit: 'kg', placeholder: 'e.g. 70' },
-    ],
+    inputs: [{ key: 'weightKg', label: 'Weight', unit: 'kg', placeholder: 'e.g. 70' }],
     resultLabel: 'Maintenance fluids',
     normalRange: '≈ 2,640 mL/day for a 70 kg adult',
     formulaNote: '4 mL/kg (first 10 kg) + 2 mL/kg (next 10 kg) + 1 mL/kg (rest), × 24 h',

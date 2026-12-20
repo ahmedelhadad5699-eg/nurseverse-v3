@@ -2,11 +2,15 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { DECK_INDEX } from '../data/catalog-index';
+import { DECK_INDEX } from '../data/lessonIndex';
+import { lessonFlashcardDeck, lessonIdFromDeckId } from '../data/lessonFlashcards';
+import type { FlashcardDeck } from '../data/types';
+import { loadLesson } from '../content/repository';
 import { useProgress } from '../state/ProgressContext';
 import { dayString, dueCards } from '../agents/studyCoach';
 import type { RecallGrade } from '../engine/pedagogy';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, sharedStyles, useResponsive } from '../theme';
+import { flashcardLayout } from '../components/flashcardLayout';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import FlashcardView from '../components/FlashcardView';
@@ -31,9 +35,34 @@ type FlashcardDeckScreenProps = {
 
 export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeckScreenProps) {
   const { setFlashcardMastery, cardReviews, recordCardReviewGrade } = useProgress();
+  const { width, fontScale } = useResponsive();
+  const layout = flashcardLayout(width, fontScale);
   const deckId: string | undefined = route?.params?.deckId;
   const reviewOnly = route?.params?.reviewOnly === true;
-  const deck = deckId ? DECK_INDEX.find((item) => item.id === deckId) : undefined;
+  const staticDeck = deckId ? DECK_INDEX.find((item) => item.id === deckId) : undefined;
+  // Phase 21: lesson-derived decks (`lesson:<lessonId>`) are built at
+  // open time from the lesson's own bilingual key points, loaded from
+  // the same content chunk as the lesson screen — no bundle growth.
+  const [lessonDeck, setLessonDeck] = useState<FlashcardDeck | undefined>(undefined);
+  const [lessonDeckLoading, setLessonDeckLoading] = useState(false);
+  useEffect(() => {
+    const lessonId = deckId ? lessonIdFromDeckId(deckId) : null;
+    if (!lessonId || staticDeck) return;
+    let cancelled = false;
+    setLessonDeckLoading(true);
+    loadLesson(lessonId)
+      .then((lesson) => {
+        if (!cancelled && lesson) setLessonDeck(lessonFlashcardDeck(lesson).deck);
+      })
+      .catch(() => undefined)
+      .finally(() => {
+        if (!cancelled) setLessonDeckLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [deckId, staticDeck]);
+  const deck = staticDeck ?? lessonDeck;
 
   const [index, setIndex] = useState(0);
   const [known, setKnown] = useState(0);
@@ -62,7 +91,7 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
     return (
       <ScreenShell title="Flashcards" showBack onBack={() => navigation?.goBack()}>
         <EmptyState
-          title="Deck not found"
+          title={lessonDeckLoading ? 'Loading flashcards…' : 'Deck not found'}
           message="This flashcard deck is not available."
           actionLabel="Back to decks"
           onAction={() => navigation?.goBack()}
@@ -78,6 +107,19 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
           title="All caught up"
           message="No cards are due for review in this deck right now. Come back tomorrow — the Study Coach schedules the next review."
           actionLabel="Back to decks"
+          onAction={() => navigation?.goBack()}
+        />
+      </ScreenShell>
+    );
+  }
+
+  if (total === 0) {
+    return (
+      <ScreenShell title={deck.title} showBack onBack={() => navigation?.goBack()}>
+        <EmptyState
+          title="No cards yet"
+          message="This lesson has no bilingual key points to turn into flashcards yet."
+          actionLabel="Back"
           onAction={() => navigation?.goBack()}
         />
       </ScreenShell>
@@ -126,13 +168,19 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
                 ? 'This deck is empty.'
                 : `You recalled ${known} of ${total} cards. Cards graded Again are due again today; Hard, Good and Easy return on their scheduled day.`}
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={handleRestart} accessibilityRole="button">
-            <Text style={sharedStyles.primaryButtonText}>Study again</Text>
+          <TouchableOpacity
+            style={[sharedStyles.primaryButton, styles.resultButton]}
+            onPress={handleRestart}
+            accessibilityRole="button"
+          >
+            <Text style={[sharedStyles.primaryButtonText, styles.gradeLabel]}>Study again</Text>
           </TouchableOpacity>
           <TouchableOpacity
-            style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={() => navigation?.goBack()} accessibilityRole="button">
-            <Text style={sharedStyles.outlineButtonText}>Back to decks</Text>
+            style={[sharedStyles.outlineButton, styles.resultButton, styles.backButton]}
+            onPress={() => navigation?.goBack()}
+            accessibilityRole="button"
+          >
+            <Text style={[sharedStyles.outlineButtonText, styles.gradeLabel]}>Back to decks</Text>
           </TouchableOpacity>
         </Card>
       </ScreenShell>
@@ -150,7 +198,18 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
       showBack
       onBack={() => navigation?.goBack()}
     >
-      <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Flashcard deck progress" accessibilityValue={{ min: 0, max: total, now: index + 1, text: `Card ${index + 1} of ${total}` }}>
+      <View
+        style={styles.progressTrack}
+        accessible
+        accessibilityRole="progressbar"
+        accessibilityLabel="Flashcard deck progress"
+        accessibilityValue={{
+          min: 0,
+          max: total,
+          now: index + 1,
+          text: `Card ${index + 1} of ${total}`,
+        }}
+      >
         <View style={[styles.progressFill, { width: `${progress * 100}%` }]} />
       </View>
 
@@ -169,17 +228,17 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
             style={[
               button.primary ? sharedStyles.primaryButton : sharedStyles.outlineButton,
               styles.actionButton,
+              { flexBasis: layout.gradeBasis, paddingHorizontal: layout.gradePaddingHorizontal },
             ]}
             onPress={() => handleMark(button.grade)}
             accessibilityRole="button"
             accessibilityLabel={`${button.label} — ${button.meaning}`}
           >
             <Text
-              style={
-                button.primary
-                  ? sharedStyles.primaryButtonText
-                  : sharedStyles.outlineButtonText
-              }
+              style={[
+                button.primary ? sharedStyles.primaryButtonText : sharedStyles.outlineButtonText,
+                styles.gradeLabel,
+              ]}
             >
               {button.label}
             </Text>
@@ -198,6 +257,8 @@ export default function FlashcardDeckScreen({ navigation, route }: FlashcardDeck
 
 const styles = StyleSheet.create({
   progressTrack: {
+    width: '100%',
+    minWidth: 0,
     height: 6,
     borderRadius: 3,
     backgroundColor: COLORS.surface3,
@@ -214,52 +275,95 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
     gap: SPACING.sm,
     marginTop: SPACING.lg,
+    width: '100%',
+    minWidth: 0,
   },
   actionButton: {
+    // flexBasis/paddingHorizontal from flashcardLayout: 47% 2x2 on
+    // roomy screens, 100% stacked at 320dp / large text so the grade
+    // meaning wraps inside the button instead of clipping.
     flexGrow: 1,
-    flexBasis: '47%',
+    flexShrink: 1,
+    minWidth: 0,
+    maxWidth: '100%',
     minHeight: 52,
     alignItems: 'center',
     justifyContent: 'center',
   },
+  gradeLabel: {
+    textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
+  },
+  resultButton: {
+    alignSelf: 'stretch',
+    width: '100%',
+    minWidth: 0,
+    maxWidth: '100%',
+  },
   gradeSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
     textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
   },
   gradeSubPrimary: {
     color: COLORS.onCyan,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
     textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
   },
   hint: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
     marginTop: SPACING.md,
   },
   resultCard: {
     alignItems: 'center',
     paddingVertical: SPACING.xxl,
+    width: '100%',
+    minWidth: 0,
+    maxWidth: '100%',
   },
   resultTitle: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xl,
     fontWeight: '800',
+    textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
   },
   resultScore: {
     color: COLORS.cyan,
     fontSize: FONT_SIZE.lg,
     fontWeight: '800',
     marginTop: SPACING.sm,
+    textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
   },
   resultText: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.md,
-    lineHeight: 22,
+    // No fixed lineHeight: uncapped text + fixed leading clips at
+    // large system font scale; default leading scales with the font.
     textAlign: 'center',
+    alignSelf: 'stretch',
+    flexShrink: 1,
+    minWidth: 0,
     marginVertical: SPACING.md,
   },
   backButton: {

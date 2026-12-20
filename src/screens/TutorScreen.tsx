@@ -18,7 +18,16 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
 import { Glass, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, cyanAlpha, whiteAlpha } from '../theme';
+import {
+  COLORS,
+  FONT_SIZE,
+  RADIUS,
+  SPACING,
+  sharedStyles,
+  cyanAlpha,
+  whiteAlpha,
+  TOUCH,
+} from '../theme';
 import { AGENTS, agentById } from '../ai/agents';
 import type { AgentId } from '../ai/agents';
 import { askTutor } from '../ai/tutor';
@@ -29,9 +38,10 @@ import type { CompetencyEvidenceState } from '../engine/evidence';
 import { loadEvidence } from '../state/evidence';
 import type { AiAnswer } from '../ai/types';
 import { isAiConfigured } from '../ai/config';
-import { LESSON_INDEX } from '../data/catalog-index';
+import { LESSON_INDEX } from '../data/lessonIndex';
 import { competencyProfile, weakestCompetency } from '../engine/competency';
 import { useProgressOptional } from '../state/ProgressContext';
+import { useReducedMotion } from '../hooks/useReducedMotion';
 
 type TutorScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'Tutor'>['navigation'];
@@ -54,7 +64,10 @@ const SUGGESTIONS = [
 
 export default function TutorScreen({ navigation, route }: TutorScreenProps) {
   const { completedLessonIds, quizAttempts } = useProgressOptional();
-  const [agentId, setAgentId] = useState<AgentId | undefined>(route?.params?.agentId as AgentId | undefined);
+  const reducedMotion = useReducedMotion();
+  const [agentId, setAgentId] = useState<AgentId | undefined>(
+    route?.params?.agentId as AgentId | undefined,
+  );
   const [messages, setMessages] = useState<Message[]>([]);
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
@@ -75,9 +88,11 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
   const openStep = (step: OrchestratorStep) => {
     if (!step.id) return;
     if (step.kind === 'lesson') navigation?.navigate('LessonDetail', { lessonId: step.id });
-    else if (step.kind === 'practice' || step.kind === 'reassess') navigation?.navigate('QuizRunner', { setId: step.id });
+    else if (step.kind === 'practice' || step.kind === 'reassess')
+      navigation?.navigate('QuizRunner', { setId: step.id });
     else if (step.kind === 'skill') navigation?.navigate('SkillsLab', { skillId: step.id });
-    else if (step.kind === 'simulation') navigation?.navigate('VirtualPatient', { scenarioId: step.id });
+    else if (step.kind === 'simulation')
+      navigation?.navigate('VirtualPatient', { scenarioId: step.id });
   };
 
   const send = async (text: string) => {
@@ -105,7 +120,8 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
       ]);
     }
     setBusy(false);
-    setTimeout(() => scroll.current?.scrollToEnd({ animated: true }), 60);
+    // Reduced motion: jump, never glide (guardrails §8/§13).
+    setTimeout(() => scroll.current?.scrollToEnd({ animated: !reducedMotion }), 60);
   };
 
   const openCitation = (id: string, kind: string) => {
@@ -117,7 +133,9 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
   return (
     <ScreenShell
       title="AI tutor"
-      subtitle={configured ? 'Answers from NurseVerse content' : 'Quoting NurseVerse content (no model key)'}
+      subtitle={
+        configured ? 'Answers from NurseVerse content' : 'Quoting NurseVerse content (no model key)'
+      }
       showBack
       onBack={() => navigation?.goBack()}
     >
@@ -126,7 +144,11 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
       >
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.chips}
+        >
           {AGENTS.map((item) => {
             const on = agent.id === item.id;
             return (
@@ -181,9 +203,16 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
             key={message.id}
             style={[styles.bubble, message.role === 'user' ? styles.bubbleUser : styles.bubbleAi]}
           >
-            <Text style={message.role === 'user' ? styles.userText : styles.aiText} accessibilityLiveRegion="polite">{message.text}</Text>
+            <Text
+              style={message.role === 'user' ? styles.userText : styles.aiText}
+              accessibilityLiveRegion="polite"
+            >
+              {message.text}
+            </Text>
             {message.answer?.reviewNotice ? (
-              <Text style={styles.reviewRequired}>{`REVIEW REQUIRED · ${message.answer.reviewNotice}`}</Text>
+              <Text
+                style={styles.reviewRequired}
+              >{`REVIEW REQUIRED · ${message.answer.reviewNotice}`}</Text>
             ) : null}
             {message.answer ? (
               <View style={styles.meta}>
@@ -285,7 +314,9 @@ export default function TutorScreen({ navigation, route }: TutorScreenProps) {
           disabled={busy || draft.trim().length === 0}
           accessibilityRole="button"
           accessibilityLabel="Send question"
-          style={[styles.send, (busy || draft.trim().length === 0) && styles.sendOff]} accessibilityState={{ disabled: !!(busy || draft.trim().length === 0) }}>
+          style={[styles.send, (busy || draft.trim().length === 0) && styles.sendOff]}
+          accessibilityState={{ disabled: !!(busy || draft.trim().length === 0) }}
+        >
           <Ionicons name="send" size={18} color={COLORS.onCyan} />
         </Pressable>
       </View>
@@ -299,54 +330,72 @@ const styles = StyleSheet.create({
     paddingTop: SPACING.sm,
     borderTopWidth: 1,
     borderTopColor: cyanAlpha(0.18),
-    gap: 4,
+    gap: SPACING.xs,
   },
   planTitle: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800', letterSpacing: 0.3 },
   planReason: { color: COLORS.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
-  planStep: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 4 },
-  planStepIndex: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, width: 12 },
-  planStepText: { color: COLORS.text, fontSize: FONT_SIZE.xs, flex: 1 },
-  scroll: { padding: SPACING.md, paddingBottom: 140, gap: 10 },
-  chips: { gap: 8, paddingVertical: 4 },
-  chip: {
+  planStep: {
+    minHeight: TOUCH.min,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 11,
-    paddingVertical: 7,
-    borderRadius: 99,
+    gap: SPACING.sm,
+    paddingVertical: SPACING.xs,
+  },
+  planStepIndex: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, width: 12 },
+  planStepText: { color: COLORS.text, fontSize: FONT_SIZE.xs, flex: 1 },
+  scroll: { padding: SPACING.md, paddingBottom: 140, gap: SPACING.md },
+  chips: { gap: SPACING.sm, paddingVertical: SPACING.xs },
+  chip: {
+    minHeight: TOUCH.min,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.sm,
+    paddingHorizontal: SPACING.md,
+    paddingVertical: SPACING.sm,
+    borderRadius: RADIUS.pill,
     borderWidth: 1,
     borderColor: COLORS.glass3,
   },
   chipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
-  chipText: { color: UI.muted, fontSize: 12, fontWeight: '700' },
+  chipText: { color: UI.muted, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   chipTextOn: { color: COLORS.cyan },
-  card: { padding: 14, gap: 8 },
-  cardTitle: { color: UI.text, fontSize: 14.5, fontWeight: '800' },
-  cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
-  cardNote: { color: UI.muted, fontSize: 11.5, lineHeight: 16 },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
+  cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  cardSub: { color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  cardNote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
   suggestion: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
-    padding: 10,
+    gap: SPACING.sm,
+    padding: SPACING.md,
     borderRadius: RADIUS.md,
     borderWidth: 1,
     borderColor: whiteAlpha(0.08),
   },
-  suggestionText: { color: UI.text, fontSize: 12.5, flex: 1 },
-  bubble: { padding: 12, borderRadius: RADIUS.lg, gap: 8, maxWidth: '94%' },
+  suggestionText: { color: UI.text, fontSize: FONT_SIZE.sm, flex: 1 },
+  bubble: { padding: SPACING.md, borderRadius: RADIUS.lg, gap: SPACING.sm, maxWidth: '94%' },
   bubbleUser: { alignSelf: 'flex-end', backgroundColor: cyanAlpha(0.14) },
   bubbleAi: { alignSelf: 'flex-start', backgroundColor: COLORS.glass1 },
-  userText: { color: UI.text, fontSize: 13.5, lineHeight: 19 },
-  aiText: { color: UI.text, fontSize: 13.5, lineHeight: 20 },
-  meta: { gap: 4, borderTopWidth: 1, borderTopColor: whiteAlpha(0.08), paddingTop: 8 },
-  metaText: { color: UI.muted, fontSize: 11 },
-  reviewRequired: { color: COLORS.warning, fontSize: 11.5, fontWeight: '700', lineHeight: 16, marginTop: 6 },
-  citation: { paddingVertical: 2 },
-  citationText: { color: COLORS.cyan, fontSize: 11.5, fontWeight: '700' },
-  busy: { color: COLORS.cyan, fontSize: 12.5, fontWeight: '700' },
-  footnote: { color: UI.muted, fontSize: 11, lineHeight: 16 },
+  userText: { color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 19 },
+  aiText: { color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 20 },
+  meta: {
+    gap: SPACING.xs,
+    borderTopWidth: 1,
+    borderTopColor: whiteAlpha(0.08),
+    paddingTop: SPACING.sm,
+  },
+  metaText: { color: UI.muted, fontSize: FONT_SIZE.xs },
+  reviewRequired: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '700',
+    lineHeight: 16,
+    marginTop: SPACING.sm,
+  },
+  citation: { minHeight: TOUCH.min, justifyContent: 'center', paddingVertical: SPACING.xxs },
+  citationText: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700' },
+  busy: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  footnote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
   composer: {
     position: 'absolute',
     left: 12,
@@ -354,20 +403,20 @@ const styles = StyleSheet.create({
     bottom: 14,
     flexDirection: 'row',
     alignItems: 'flex-end',
-    gap: 8,
+    gap: SPACING.sm,
   },
   input: {
     flex: 1,
     minHeight: 44,
     maxHeight: 110,
-    paddingHorizontal: 14,
-    paddingVertical: 11,
+    paddingHorizontal: SPACING.lg,
+    paddingVertical: SPACING.md,
     borderRadius: RADIUS.lg,
     backgroundColor: COLORS.surface,
     borderWidth: 1,
     borderColor: COLORS.glass3,
     color: UI.text,
-    fontSize: 13.5,
+    fontSize: FONT_SIZE.sm,
   },
   send: {
     width: 46,

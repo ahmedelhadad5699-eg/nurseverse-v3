@@ -9,13 +9,14 @@
  */
 
 import React, { useMemo } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { Glass, Ring, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, whiteAlpha } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import {
   competencyProfile,
   nextActionFor,
@@ -55,7 +56,7 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
         <Glass glow style={styles.hero}>
           <View style={styles.heroTop}>
             <Ring pct={overall} size={92} label="mastery" />
-            <View style={{ flex: 1, gap: 4 }}>
+            <View style={{ flex: 1, gap: SPACING.xs }}>
               <Text style={styles.heroTitle}>
                 {proven.length === 0 ? 'No competency evidence yet' : `${overall}% overall mastery`}
               </Text>
@@ -78,36 +79,33 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
             </Text>
             <View style={styles.actions}>
               {weakest.nextLessonId ? (
-                <Pressable
-                  style={sharedStyles.primaryButton}
+                <Button
+                  size="lg"
+                  fullWidth
+                  label="Open next lesson"
                   onPress={() =>
                     navigation?.navigate('LessonDetail', { lessonId: weakest.nextLessonId! })
                   }
-                  accessibilityRole="button"
-                >
-                  <Text style={sharedStyles.primaryButtonText}>Open next lesson</Text>
-                </Pressable>
+                />
               ) : null}
               {weakest.nextSetId ? (
-                <Pressable
-                  style={styles.ghost}
+                <Button
+                  variant="secondary"
+                  fullWidth
+                  label="Practice this competency"
                   onPress={() => navigation?.navigate('QuizRunner', { setId: weakest.nextSetId! })}
-                  accessibilityRole="button"
-                >
-                  <Text style={styles.ghostText}>Practice this competency</Text>
-                </Pressable>
+                />
               ) : null}
             </View>
           </Glass>
         ) : null}
 
-        <Pressable
-          style={sharedStyles.primaryButton}
+        <Button
+          size="lg"
+          fullWidth
+          label="Start a competency-based exam"
           onPress={() => navigation?.navigate('Exam', { mode: 'learning' })}
-          accessibilityRole="button"
-        >
-          <Text style={sharedStyles.primaryButtonText}>Start a competency-based exam</Text>
-        </Pressable>
+        />
 
         {profile.map((entry) => (
           <Glass key={entry.id} style={styles.card}>
@@ -116,7 +114,18 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
               <Text style={styles.rowTitle}>{entry.title}</Text>
               <Text style={styles.rowPct}>{`${entry.mastery}%`}</Text>
             </View>
-            <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel={`${entry.title} mastery`} accessibilityValue={{ min: 0, max: 100, now: entry.mastery, text: `${entry.mastery}%` }}>
+            <View
+              style={styles.barTrack}
+              accessible
+              accessibilityRole="progressbar"
+              accessibilityLabel={`${entry.title} mastery`}
+              accessibilityValue={{
+                min: 0,
+                max: 100,
+                now: entry.mastery,
+                text: `${entry.mastery}%`,
+              }}
+            >
               <View style={[styles.barFill, { width: `${entry.mastery}%` }]} />
             </View>
             <Text style={styles.rowMeta}>
@@ -124,7 +133,9 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
             </Text>
             <Text style={styles.rowAction}>{nextActionFor(entry)}</Text>
             {entry.unproven ? (
-              <Text style={styles.unproven}>Unproven: no questions answered for this competency yet.</Text>
+              <Text style={styles.unproven}>
+                Unproven: no questions answered for this competency yet.
+              </Text>
             ) : null}
           </Glass>
         ))}
@@ -139,31 +150,23 @@ export default function CompetencyScreen({ navigation }: CompetencyScreenProps) 
 }
 
 const styles = StyleSheet.create({
-  scroll: { padding: SPACING.md, paddingBottom: 120, gap: 12 },
-  hero: { padding: 16, gap: 10 },
-  heroTop: { flexDirection: 'row', alignItems: 'center', gap: 14 },
+  scroll: { padding: SPACING.md, paddingBottom: 120, gap: SPACING.md },
+  hero: { padding: SPACING.lg, gap: SPACING.md },
+  heroTop: { flexDirection: 'row', alignItems: 'center', gap: SPACING.lg },
   heroTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  heroSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
-  heroNote: { color: UI.muted, fontSize: 11.5, lineHeight: 16 },
-  card: { padding: 14, gap: 8 },
-  cardTitle: { color: UI.text, fontSize: 14.5, fontWeight: '800' },
-  cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
-  rowTop: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  rowTitle: { color: UI.text, fontSize: 14, fontWeight: '800', flex: 1 },
-  rowPct: { color: COLORS.cyan, fontSize: 14, fontWeight: '900' },
-  barTrack: { height: 6, borderRadius: 99, backgroundColor: COLORS.track },
-  barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
-  rowMeta: { color: UI.muted, fontSize: 11.5, lineHeight: 16 },
-  rowAction: { color: UI.text, fontSize: 12.5, lineHeight: 18 },
-  unproven: { color: COLORS.warning, fontSize: 11.5 },
-  actions: { gap: 8, marginTop: 4 },
-  ghost: {
-    paddingVertical: 12,
-    borderRadius: RADIUS.md,
-    borderWidth: 1,
-    borderColor: whiteAlpha(0.14),
-    alignItems: 'center',
-  },
-  ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
-  footnote: { color: UI.muted, fontSize: 11, lineHeight: 16, textAlign: 'center' },
+  heroSub: { color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  heroNote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
+  cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  cardSub: { color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  rowTop: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
+  rowTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800', flex: 1 },
+  rowPct: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  barTrack: { height: 6, borderRadius: RADIUS.pill, backgroundColor: COLORS.track },
+  barFill: { height: '100%', borderRadius: RADIUS.pill, backgroundColor: COLORS.cyan },
+  rowMeta: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  rowAction: { color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  unproven: { color: COLORS.warning, fontSize: FONT_SIZE.xs },
+  actions: { gap: SPACING.sm, marginTop: SPACING.xs },
+  footnote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16, textAlign: 'center' },
 });

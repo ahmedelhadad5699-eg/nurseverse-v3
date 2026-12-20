@@ -15,8 +15,9 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { Glass } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha, TOUCH } from '../theme';
 import { CASE_TEMPLATES } from '../data/caseTemplates';
 import {
   DIFFICULTIES,
@@ -148,8 +149,12 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 setLast(null);
                 setFinished(false);
               }}
-              style={[styles.chip, item.id === templateId && styles.chipOn]} accessibilityRole="button">
-              <Text style={[styles.chipText, item.id === templateId && styles.chipTextOn]}>{item.title}</Text>
+              style={[styles.chip, item.id === templateId && styles.chipOn]}
+              accessibilityRole="button"
+            >
+              <Text style={[styles.chipText, item.id === templateId && styles.chipTextOn]}>
+                {item.title}
+              </Text>
             </Pressable>
           ))}
           <View style={styles.chipRow}>
@@ -161,29 +166,39 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                   setInstance(null);
                   setState(null);
                 }}
-                style={[styles.chip, level === difficulty && styles.chipOn]} accessibilityRole="button">
-                <Text style={[styles.chipText, level === difficulty && styles.chipTextOn]}>{DIFFICULTY_LABEL[level]}</Text>
+                style={[styles.chip, level === difficulty && styles.chipOn]}
+                accessibilityRole="button"
+              >
+                <Text style={[styles.chipText, level === difficulty && styles.chipTextOn]}>
+                  {DIFFICULTY_LABEL[level]}
+                </Text>
               </Pressable>
             ))}
           </View>
           <View style={styles.chipRow}>
             <Text style={styles.note}>{`Patient seed ${seed}`}</Text>
-            <Pressable
+            <Button
+              variant="secondary"
+              size="sm"
+              label="New patient"
               onPress={() => {
                 const next = seed + 1;
                 setSeed(next);
                 begin(next);
               }}
-              style={styles.button} accessibilityRole="button">
-              <Text style={styles.buttonText}>{'New patient'}</Text>
-            </Pressable>
+            />
             {!instance ? (
-              <Pressable onPress={() => begin()} style={styles.button} accessibilityRole="button">
-                <Text style={styles.buttonText}>{preview ? 'Preview this case' : 'Start case'}</Text>
-              </Pressable>
+              <Button
+                variant="secondary"
+                size="sm"
+                label={preview ? 'Preview this case' : 'Start case'}
+                onPress={() => begin()}
+              />
             ) : null}
           </View>
-          <Text style={styles.note}>{`Source: ${template.source.title} · ${template.source.organisation} · v${template.source.version}`}</Text>
+          <Text
+            style={styles.note}
+          >{`Source: ${template.source.title} · ${template.source.organisation} · v${template.source.version}`}</Text>
           <Text style={styles.warn}>
             {template.source.reviewStatus === 'approved'
               ? 'Reviewed clinical content.'
@@ -194,11 +209,16 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
               <Text style={styles.cardTitle}>{'Validation'}</Text>
               {issues.length === 0 ? (
                 <Text style={styles.note}>
-                  {'No validation issues. It still cannot be published until a named reviewer with credentials signs it.'}
+                  {
+                    'No validation issues. It still cannot be published until a named reviewer with credentials signs it.'
+                  }
                 </Text>
               ) : (
                 issues.map((issue) => (
-                  <Text key={`${issue.code}-${issue.message}`} style={styles.warn}>{`${issue.code}: ${issue.message}`}</Text>
+                  <Text
+                    key={`${issue.code}-${issue.message}`}
+                    style={styles.warn}
+                  >{`${issue.code}: ${issue.message}`}</Text>
                 ))
               )}
             </View>
@@ -243,24 +263,41 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 {instance.decisions
                   .filter((decision) => !state.taken.includes(decision.id))
                   .map((decision) => (
-                    <Pressable key={decision.id} onPress={() => choose(decision.id)} style={styles.step} accessibilityRole="button">
+                    <Pressable
+                      key={decision.id}
+                      onPress={() => choose(decision.id)}
+                      style={styles.step}
+                      accessibilityRole="button"
+                    >
                       <Text style={styles.stepLabel}>{decision.label}</Text>
                     </Pressable>
                   ))}
                 <View style={styles.chipRow}>
-                  <Pressable onPress={wait} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{'Wait 15 minutes and reassess'}</Text>
-                  </Pressable>
-                  <Pressable onPress={() => void finish()} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{'End the case'}</Text>
-                  </Pressable>
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    label="Wait 15 minutes and reassess"
+                    onPress={wait}
+                  />
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    label="End the case"
+                    onPress={() => void finish()}
+                  />
                 </View>
               </Glass>
             ) : null}
 
             {last ? (
               <Glass style={styles.card}>
-                <Text style={styles.cardTitle}>{last.unsafe ? 'Unsafe action' : last.correct ? 'Right decision' : 'Not the right call'}</Text>
+                <Text style={styles.cardTitle}>
+                  {last.unsafe
+                    ? 'Unsafe action'
+                    : last.correct
+                      ? 'Right decision'
+                      : 'Not the right call'}
+                </Text>
                 <Text style={styles.cardSub}>{last.why}</Text>
                 {last.state.findings.slice(previous?.findings.length ?? 0).map((finding) => (
                   <Text key={finding} style={styles.note}>{`Finding: ${finding}`}</Text>
@@ -271,14 +308,18 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 {last.state.events.slice(previous?.events.length ?? 0).map((event) => (
                   <Text key={event} style={styles.warn}>{`Event: ${event}`}</Text>
                 ))}
-                <Text style={styles.cardSub}>{`Patient is now ${STATE_LABEL[last.state.state].toLowerCase()} at ${last.state.atMin} minutes.`}</Text>
+                <Text
+                  style={styles.cardSub}
+                >{`Patient is now ${STATE_LABEL[last.state.state].toLowerCase()} at ${last.state.atMin} minutes.`}</Text>
               </Glass>
             ) : null}
 
             {finished && debrief && outcome ? (
               <Glass style={styles.card}>
                 <Text style={styles.cardTitle}>{'Debrief'}</Text>
-                <Text style={styles.cardSub}>{`Score ${outcome.score}% · ${outcome.correct} of ${outcome.total} safe decisions · ${outcome.unsafe} unsafe · ended ${STATE_LABEL[outcome.endState].toLowerCase()} at ${outcome.minutes} min`}</Text>
+                <Text
+                  style={styles.cardSub}
+                >{`Score ${outcome.score}% · ${outcome.correct} of ${outcome.total} safe decisions · ${outcome.unsafe} unsafe · ended ${STATE_LABEL[outcome.endState].toLowerCase()} at ${outcome.minutes} min`}</Text>
                 <Text style={styles.label}>{'What happened'}</Text>
                 <Text style={styles.note}>{debrief.whatHappened}</Text>
                 <Text style={styles.label}>{'Why it mattered'}</Text>
@@ -290,17 +331,27 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
                 <Text style={styles.label}>{'Practise next'}</Text>
                 <Text style={styles.note}>{debrief.practiseNext}</Text>
                 {preview ? (
-                  <Text style={styles.warn}>{'Preview: nothing was recorded to your competency evidence.'}</Text>
+                  <Text style={styles.warn}>
+                    {'Preview: nothing was recorded to your competency evidence.'}
+                  </Text>
                 ) : (
-                  <Text style={styles.note}>{'Recorded to your competency evidence for this case.'}</Text>
+                  <Text style={styles.note}>
+                    {'Recorded to your competency evidence for this case.'}
+                  </Text>
                 )}
                 <View style={styles.chipRow}>
-                  <Pressable onPress={() => begin(seed + 1)} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{'Play a new patient'}</Text>
-                  </Pressable>
-                  <Pressable onPress={() => navigation?.navigate('ClinicalCoach')} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{'Open the coach'}</Text>
-                  </Pressable>
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    label="Play a new patient"
+                    onPress={() => begin(seed + 1)}
+                  />
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    label="Open the coach"
+                    onPress={() => navigation?.navigate('ClinicalCoach')}
+                  />
                 </View>
               </Glass>
             ) : null}
@@ -313,47 +364,40 @@ export default function GeneratedCaseScreen({ navigation, route }: Props) {
 
 const styles = StyleSheet.create({
   scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
-  card: { padding: SPACING.lg, gap: 8 },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   cardSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
   warn: { color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '700', lineHeight: 16 },
-  label: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700', marginTop: 4 },
-  chipRow: { flexDirection: 'row', gap: 8, flexWrap: 'wrap', alignItems: 'center' },
+  label: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '700', marginTop: SPACING.xs },
+  chipRow: { flexDirection: 'row', gap: SPACING.sm, flexWrap: 'wrap', alignItems: 'center' },
   chip: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: whiteAlpha(0.16),
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 6,
+    paddingVertical: SPACING.sm,
   },
   chipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
   chipText: { color: COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '600' },
   chipTextOn: { color: COLORS.cyan },
-  readoutRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
+  readoutRow: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
   readout: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xs,
     backgroundColor: COLORS.dividerGlass,
     borderRadius: RADIUS.sm,
-    paddingHorizontal: 8,
-    paddingVertical: 4,
+    paddingHorizontal: SPACING.sm,
+    paddingVertical: SPACING.xs,
   },
   step: {
-    paddingVertical: 10,
+    paddingVertical: SPACING.md,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
     backgroundColor: COLORS.glass1,
   },
   stepLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm },
-  block: { gap: 4, marginTop: 6 },
-  button: {
-    alignSelf: 'flex-start',
-    borderWidth: 1,
-    borderColor: COLORS.cyan,
-    borderRadius: RADIUS.sm,
-    paddingHorizontal: SPACING.md,
-    paddingVertical: 8,
-  },
-  buttonText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  block: { gap: SPACING.xs, marginTop: SPACING.sm },
 });

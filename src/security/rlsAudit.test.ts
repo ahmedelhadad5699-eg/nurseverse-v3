@@ -19,13 +19,22 @@ const DENY_ALL = ['ai_usage'];
 // public clinical review trail. Nothing may be writable by anon.
 const ANON_READABLE = ['certificates', 'clinical_reviews', 'clinical_review_current'];
 
-type TableFacts = { kind: 'table' | 'view'; rls: number; policies: number; anonPrivileges: Set<string> };
+type TableFacts = {
+  kind: 'table' | 'view';
+  rls: number;
+  policies: number;
+  anonPrivileges: Set<string>;
+};
 
 function readMigrations() {
   return readdirSync(dbDir)
     .filter((f) => f.endsWith('.sql'))
     .sort()
-    .map((f) => readFileSync(join(dbDir, f), 'utf8').replace(/--[^\n]*/g, '').toLowerCase())
+    .map((f) =>
+      readFileSync(join(dbDir, f), 'utf8')
+        .replace(/--[^\n]*/g, '')
+        .toLowerCase(),
+    )
     .join('\n');
 }
 
@@ -35,7 +44,8 @@ function collect() {
   const views: { name: string; securityInvoker: boolean }[] = [];
 
   // Views are parsed first so a grant on a view never creates a table entry.
-  const viewPattern = /create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)([\s\S]{0,200}?)(?:as\b)/g;
+  const viewPattern =
+    /create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)([\s\S]{0,200}?)(?:as\b)/g;
   const viewNames = new Set<string>();
   for (const m of sql.matchAll(viewPattern)) {
     viewNames.add(m[1]);
@@ -65,7 +75,7 @@ function collect() {
     ensure(m[1]).rls += 1;
   }
   for (const m of sql.matchAll(
-    /create\s+policy\s+[a-z_0-9]+\s+on\s+(?:public\.)?([a-z_][a-z0-9_]*)/g,
+    /create\s+policy\s+[a-z_0-9]+\s+on\s+(?:public\.)?([a-z_][a-z0-9_]*)(?![a-z0-9_.])/g,
   )) {
     ensure(m[1]).policies += 1;
   }

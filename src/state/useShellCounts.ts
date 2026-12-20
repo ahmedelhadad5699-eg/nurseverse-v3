@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { DECK_INDEX, TOTAL_LESSONS } from '../data/catalog-index';
+import { DECK_INDEX, TOTAL_LESSONS } from '../data/lessonIndex';
 import { useProgressOptional } from './ProgressContext';
 import { dayString } from '../agents/studyCoach';
 import {
@@ -14,7 +14,9 @@ async function loadSet(key: string): Promise<Set<string>> {
   try {
     const raw = await AsyncStorage.getItem(key);
     const parsed: unknown = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? new Set(parsed.filter((x): x is string => typeof x === 'string')) : new Set();
+    return Array.isArray(parsed)
+      ? new Set(parsed.filter((x): x is string => typeof x === 'string'))
+      : new Set();
   } catch {
     return new Set();
   }
@@ -33,7 +35,10 @@ export function useShellCounts(tick = 0): { unread: number } {
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const [r, o] = await Promise.all([loadSet(NOTIFICATION_READ_KEY), loadSet(SPECIALTY_OPENED_KEY)]);
+      const [r, o] = await Promise.all([
+        loadSet(NOTIFICATION_READ_KEY),
+        loadSet(SPECIALTY_OPENED_KEY),
+      ]);
       if (!cancelled) {
         setReadIds(r);
         setOpened(o);
@@ -60,7 +65,16 @@ export function useShellCounts(tick = 0): { unread: number } {
         }),
         readIds,
       ),
-    [cardReviews, quizAttempts, completedLessonIds, activityDays, opened, today, readIds, reviewItems],
+    [
+      cardReviews,
+      quizAttempts,
+      completedLessonIds,
+      activityDays,
+      opened,
+      today,
+      readIds,
+      reviewItems,
+    ],
   );
   return { unread };
 }

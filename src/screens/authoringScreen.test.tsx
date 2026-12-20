@@ -28,7 +28,11 @@ jest.mock('../reviews/remote', () => ({
 const texts = (tree: any): string[] =>
   tree.root
     .findAllByType(Text)
-    .map((node: any) => (Array.isArray(node.props.children) ? node.props.children.join('') : String(node.props.children ?? '')));
+    .map((node: any) =>
+      Array.isArray(node.props.children)
+        ? node.props.children.join('')
+        : String(node.props.children ?? ''),
+    );
 
 describe('authoring screen', () => {
   beforeEach(() => {
@@ -89,7 +93,9 @@ describe('authoring screen', () => {
     await TestRenderer.act(async () => {
       previewButton.props.onPress();
     });
-    expect(texts(tree).join('\n')).toMatch(/REVIEW REQUIRED — this is a preview of unapproved content/);
+    expect(texts(tree).join('\n')).toMatch(
+      /REVIEW REQUIRED — this is a preview of unapproved content/,
+    );
   });
 
   it('shows the stage the server recorded, not a local one', async () => {

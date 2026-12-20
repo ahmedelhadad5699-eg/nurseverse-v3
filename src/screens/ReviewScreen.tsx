@@ -14,14 +14,14 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, TOUCH } from '../theme';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import QuizOption from '../components/QuizOption';
 import type { QuizOptionState } from '../components/QuizOption';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
-import { QUIZ_INDEX } from '../data/catalog-index';
+import { QUIZ_INDEX } from '../data/lessonIndex';
 import { loadQuizSet } from '../content/repository';
 import { questionIndexFrom } from '../engine/appIndex';
 import type { QuizQuestion, QuizSet } from '../data/types';
@@ -101,17 +101,12 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
     () => interleaveByTopic(dueQueue, (item) => item.setId),
     [dueQueue],
   );
-  const dueSetCount = useMemo(
-    () => topicCount(dueQueue, (item) => item.setId),
-    [dueQueue],
-  );
+  const dueSetCount = useMemo(() => topicCount(dueQueue, (item) => item.setId), [dueQueue]);
   const streak = useMemo(() => streakChallengeFor(activityDays, today), [activityDays, today]);
   // The set to open when the learner has nothing to review: the one they took
   // most recently, otherwise the first real set in the catalog.
   const practiceSetId = useMemo(() => {
-    const attempts = Object.values(quizAttempts).sort((a, b) =>
-      a.dateISO < b.dateISO ? 1 : -1,
-    );
+    const attempts = Object.values(quizAttempts).sort((a, b) => (a.dateISO < b.dateISO ? 1 : -1));
     return attempts[0]?.setId ?? QUIZ_INDEX[0]?.id ?? '';
   }, [quizAttempts]);
 
@@ -130,9 +125,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
   const isLast = session ? position === session.length - 1 : false;
 
   const startSession = () => {
-    const ids = interleavedQueue
-      .map((item) => item.questionId)
-      .filter((id) => index.has(id));
+    const ids = interleavedQueue.map((item) => item.questionId).filter((id) => index.has(id));
     if (!ids.length) return;
     setSession(ids);
     setPosition(0);
@@ -210,7 +203,11 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
             {pct}% correct. Questions you got right moved further down the schedule; the ones you
             missed came straight back into the queue.
           </Text>
-          <TouchableOpacity style={sharedStyles.primaryButton} onPress={endSession} accessibilityRole="button">
+          <TouchableOpacity
+            style={sharedStyles.primaryButton}
+            onPress={endSession}
+            accessibilityRole="button"
+          >
             <Text style={sharedStyles.primaryButtonText}>Back to the queue</Text>
           </TouchableOpacity>
         </Card>
@@ -226,9 +223,20 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
           <Text style={styles.sessionSet}>{current.setTitle}</Text>
         </View>
         {current.question.draft ? (
-          <View style={{ flexDirection: 'row', marginTop: 6 }}>
-            <View style={{ backgroundColor: COLORS.warningDim, borderColor: COLORS.warningBorder, borderWidth: 1, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 }}>
-              <Text style={{ color: COLORS.warning, fontSize: 11, fontWeight: '800' }}>DRAFT — needs clinician review</Text>
+          <View style={{ flexDirection: 'row', marginTop: SPACING.sm }}>
+            <View
+              style={{
+                backgroundColor: COLORS.warningDim,
+                borderColor: COLORS.warningBorder,
+                borderWidth: 1,
+                borderRadius: RADIUS.sm,
+                paddingHorizontal: SPACING.sm,
+                paddingVertical: SPACING.xs,
+              }}
+            >
+              <Text style={{ color: COLORS.warning, fontSize: FONT_SIZE.xs, fontWeight: '800' }}>
+                DRAFT — needs clinician review
+              </Text>
             </View>
           </View>
         ) : null}
@@ -243,6 +251,7 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
               letter={LETTERS[i] ?? String(i + 1)}
               text={option}
               state={optionState(i)}
+              selected={selected === i}
               disabled={checked}
               onPress={() => setSelected(i)}
             />
@@ -257,6 +266,13 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
             {current.question.explanationAr ? (
               <Text style={styles.explanationAr}>{current.question.explanationAr}</Text>
             ) : null}
+            {current.question.optionsAr ? (
+              <Text style={styles.optionsAr}>
+                {current.question.optionsAr
+                  .map((opt, i) => `${LETTERS[i] ?? i + 1}. ${opt}`)
+                  .join('\n')}
+              </Text>
+            ) : null}
             {scheduleNote ? (
               <Text style={styles.scheduleNote} accessibilityLiveRegion="polite">
                 {scheduleNote}
@@ -266,12 +282,30 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
               const src = questionIndex.get(current.question.id);
               if (!src?.sourceQuote) return null;
               return (
-                <View style={{ marginTop: 10, borderLeftWidth: 3, borderLeftColor: COLORS.cyan, paddingLeft: 10 }}>
-                  <Text style={{ color: COLORS.cyan, fontSize: 11, fontWeight: '800' }}>
+                <View
+                  style={{
+                    marginTop: SPACING.md,
+                    borderLeftWidth: 3,
+                    borderLeftColor: COLORS.cyan,
+                    paddingLeft: SPACING.md,
+                  }}
+                >
+                  <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.xs, fontWeight: '800' }}>
                     {`FROM THE LESSON${src.sectionTitle ? ` — ${src.sectionTitle.toUpperCase()}` : ''}`}
                   </Text>
-                  <Text style={{ color: COLORS.text, fontSize: 13.5, lineHeight: 20, marginTop: 4 }}>{`"${src.sourceQuote}"`}</Text>
-                  <Text style={{ color: COLORS.muted, fontSize: 11, marginTop: 4 }}>Auto-matched to the lesson text · pending clinician review</Text>
+                  <Text
+                    style={{
+                      color: COLORS.text,
+                      fontSize: FONT_SIZE.sm,
+                      lineHeight: 20,
+                      marginTop: SPACING.xs,
+                    }}
+                  >{`"${src.sourceQuote}"`}</Text>
+                  <Text
+                    style={{ color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.xs }}
+                  >
+                    Auto-matched to the lesson text · pending clinician review
+                  </Text>
                 </View>
               );
             })()}
@@ -280,7 +314,10 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
         <TouchableOpacity
           style={[sharedStyles.primaryButton, selected === null && styles.disabledButton]}
           onPress={checked ? nextQuestion : checkAnswer}
-          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
+          disabled={selected === null}
+          accessibilityRole="button"
+          accessibilityState={{ disabled: !!(selected === null) }}
+        >
           <Text style={sharedStyles.primaryButtonText}>
             {checked ? (isLast ? 'Finish review' : 'Next question') : 'Check answer'}
           </Text>
@@ -332,7 +369,11 @@ export default function ReviewScreen({ navigation }: ReviewScreenProps) {
                   : ''
               }`}
             </Text>
-            <TouchableOpacity style={sharedStyles.primaryButton} onPress={startSession} accessibilityRole="button">
+            <TouchableOpacity
+              style={sharedStyles.primaryButton}
+              onPress={startSession}
+              accessibilityRole="button"
+            >
               <Text style={sharedStyles.primaryButtonText}>Start review</Text>
             </TouchableOpacity>
           </>
@@ -418,7 +459,7 @@ const styles = StyleSheet.create({
   heroLabel: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   heroDivider: {
     width: 1,
@@ -454,7 +495,7 @@ const styles = StyleSheet.create({
   sessionSet: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   question: {
     color: COLORS.text,
@@ -469,6 +510,7 @@ const styles = StyleSheet.create({
     lineHeight: 22,
     marginBottom: SPACING.md,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   options: {
     marginTop: SPACING.xs,
@@ -493,9 +535,21 @@ const styles = StyleSheet.create({
   explanationAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     marginTop: SPACING.xs,
     textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  optionsAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.sm,
+    paddingTop: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
   },
   scheduleNote: {
     color: COLORS.cyan,
@@ -508,6 +562,8 @@ const styles = StyleSheet.create({
     opacity: 0.5,
   },
   quitRow: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     alignItems: 'center',
     paddingVertical: SPACING.sm,
   },
@@ -529,7 +585,7 @@ const styles = StyleSheet.create({
   rowSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   moreText: {
     color: COLORS.muted,

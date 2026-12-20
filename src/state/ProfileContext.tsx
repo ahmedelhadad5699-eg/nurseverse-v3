@@ -26,6 +26,7 @@ import React, {
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { hashLocalPin, verifyLocalPin } from '../utils/pinHash';
+import { isPlainRecord, loadValidated, saveJson } from '../reliability/safeStorage';
 
 export { hashLocalPin };
 
@@ -33,11 +34,7 @@ export const PROFILE_STORAGE_KEY = '@nurseverse/profile/v1';
 
 /** Roles exactly as the reference "Choose Your Role" screen lists them. */
 export type RoleId =
-  | 'Nursing Student'
-  | 'Nurse'
-  | 'Teaching Assistant'
-  | 'College Lecturer'
-  | 'Other';
+  'Nursing Student' | 'Nurse' | 'Teaching Assistant' | 'College Lecturer' | 'Other';
 
 export interface RoleOption {
   id: RoleId;
@@ -102,6 +99,8 @@ export interface UserProfile {
   gender?: string;
   country?: string;
   role: RoleId;
+  /** Profile photo as a small JPEG data URL, on-device only. */
+  avatarDataUrl?: string;
   academic: AcademicInfo;
   /** Salted hash of the device-unlock password. Never the password. */
   localPinHash?: string;
@@ -117,6 +116,8 @@ export interface CreateProfileInput {
   gender?: string;
   country?: string;
   role: RoleId;
+  /** Profile photo as a small JPEG data URL, on-device only. */
+  avatarDataUrl?: string;
   academic: AcademicInfo;
   /** Transient: hashed by buildProfile, never stored as typed. */
   localPin: string;
@@ -153,9 +154,10 @@ export function parseProfile(raw: string | null): UserProfile | null {
     const p = parsed as Partial<UserProfile> & { signedIn?: unknown; localPin?: unknown };
     const name = asOptionalString(p.name);
     if (!name) return null;
-    const role = typeof p.role === 'string' && (ROLES as { id: string }[]).some((r) => r.id === p.role)
-      ? (p.role as RoleId)
-      : 'Other';
+    const role =
+      typeof p.role === 'string' && (ROLES as { id: string }[]).some((r) => r.id === p.role)
+        ? (p.role as RoleId)
+        : 'Other';
     return {
       name,
       email: asOptionalString(p.email),
@@ -164,6 +166,12 @@ export function parseProfile(raw: string | null): UserProfile | null {
       gender: asOptionalString(p.gender),
       country: asOptionalString(p.country),
       role,
+      avatarDataUrl:
+        typeof p.avatarDataUrl === 'string' &&
+        /^data:image\/(jpeg|png|webp);base64,/.test(p.avatarDataUrl) &&
+        p.avatarDataUrl.length <= 400000
+          ? p.avatarDataUrl
+          : undefined,
       academic: parseAcademic(p.academic),
       localPinHash:
         typeof p.localPinHash === 'string' && /^[0-9a-f]{64}$/.test(p.localPinHash)
@@ -254,11 +262,7 @@ export function buildProfile(input: CreateProfileInput): UserProfile {
 export function matchesIdentifier(profile: UserProfile, identifier: string): boolean {
   const typed = identifier.trim().toLowerCase();
   if (typed.length === 0) return false;
-  const candidates = [
-    profile.name,
-    profile.email ?? '',
-    profile.academic.studentId ?? '',
-  ];
+  const candidates = [profile.name, profile.email ?? '', profile.academic.studentId ?? ''];
   return candidates.some((c) => c.trim().toLowerCase() === typed);
 }
 
@@ -278,7 +282,10 @@ export function signInCheck(
     return { ok: false, error: 'No local profile exists on this device yet.' };
   }
   if (!matchesIdentifier(profile, identifier)) {
-    return { ok: false, error: 'That name, email or student ID does not match the profile on this device.' };
+    return {
+      ok: false,
+      error: 'That name, email or student ID does not match the profile on this device.',
+    };
   }
   if (!checkPin(profile, pin)) {
     return { ok: false, error: 'Wrong local PIN. Try again.' };
@@ -332,7 +339,13 @@ export function computeAchievements(input: AchievementInput): Achievement[] {
     completed: progress >= total,
   });
   return [
-    make('first-lesson', 'First Steps', 'Complete your first lesson.', input.completedLessonCount, 1),
+    make(
+      'first-lesson',
+      'First Steps',
+      'Complete your first lesson.',
+      input.completedLessonCount,
+      1,
+    ),
     make('streak-7', 'Learning Streak', 'Study 7 days in a row.', input.streak, 7),
     make('quiz-90', 'Quiz Star', 'Score 90% or more in a quiz.', bestQuiz, 90),
     make('cards-10', 'Card Master', 'Mark 10 flashcards as known.', input.knownCards, 10),
@@ -379,24 +392,25 @@ interface PersistedProfile {
   signedIn: boolean;
 }
 
-function parsePersisted(raw: string | null): PersistedProfile | null {
-  if (!raw) return null;
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (typeof parsed !== 'object' || parsed === null) return null;
-    const p = parsed as Partial<PersistedProfile>;
-    // Accept both the new {profile, signedIn} shape and a bare profile.
-    if ('profile' in p || 'signedIn' in p) {
-      return {
-        profile: p.profile ? parseProfile(JSON.stringify(p.profile)) : null,
-        signedIn: p.signedIn === true,
-      };
-    }
-    const asProfile = parseProfile(raw);
-    return asProfile ? { profile: asProfile, signedIn: false } : null;
-  } catch {
-    return null;
+/**
+ * Validate a parsed payload for loadValidated. Undefined means the
+ * shape is unusable and the caller falls back to no profile. This
+ * payload carries the PIN hash (and, in legacy records, a plaintext
+ * localPin), so it is loaded with quarantine disabled: a second copy
+ * of a credential is worse than losing a corrupt one.
+ */
+function validatePersisted(parsed: unknown): PersistedProfile | undefined {
+  if (!isPlainRecord(parsed)) return undefined;
+  const p = parsed as Partial<PersistedProfile>;
+  // Accept both the new {profile, signedIn} shape and a bare profile.
+  if ('profile' in p || 'signedIn' in p) {
+    return {
+      profile: p.profile ? parseProfile(JSON.stringify(p.profile)) : null,
+      signedIn: p.signedIn === true,
+    };
   }
+  const asProfile = parseProfile(JSON.stringify(parsed));
+  return asProfile ? { profile: asProfile, signedIn: false } : undefined;
 }
 
 export function ProfileProvider({ children }: { children: React.ReactNode }) {
@@ -411,7 +425,13 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
     let cancelled = false;
     (async () => {
       try {
-        const persisted = parsePersisted(await AsyncStorage.getItem(PROFILE_STORAGE_KEY));
+        const { value: persisted } = await loadValidated(
+          AsyncStorage,
+          PROFILE_STORAGE_KEY,
+          validatePersisted,
+          () => null,
+          { quarantine: false },
+        );
         if (!cancelled && persisted) {
           setProfile(persisted.profile);
           setSignedIn(persisted.signedIn);
@@ -437,13 +457,7 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
       profile,
       signedIn: persistSignedInRef.current && signedIn,
     };
-    (async () => {
-      try {
-        await AsyncStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(payload));
-      } catch {
-        // Storage unavailable — state stays in memory only.
-      }
-    })();
+    void saveJson(AsyncStorage, PROFILE_STORAGE_KEY, payload);
   }, [profile, signedIn]);
 
   const createProfile = useCallback((input: CreateProfileInput) => {
@@ -453,21 +467,18 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
     setSignedIn(true);
   }, []);
 
-  const updateProfile = useCallback(
-    (patch: Partial<Omit<UserProfile, 'createdAtISO'>>) => {
-      setProfile((prev) => {
-        if (!prev) return prev;
-        const academic = patch.academic
-          ? { ...prev.academic, ...parseAcademic(patch.academic) }
-          : prev.academic;
-        const { localPin: _dropped, ...safePatch } = patch as typeof patch & { localPin?: string };
-        const next: UserProfile = { ...prev, ...safePatch, academic };
-        if (typeof next.name === 'string') next.name = next.name.trim();
-        return next.name.length > 0 ? next : prev;
-      });
-    },
-    [],
-  );
+  const updateProfile = useCallback((patch: Partial<Omit<UserProfile, 'createdAtISO'>>) => {
+    setProfile((prev) => {
+      if (!prev) return prev;
+      const academic = patch.academic
+        ? { ...prev.academic, ...parseAcademic(patch.academic) }
+        : prev.academic;
+      const { localPin: _dropped, ...safePatch } = patch as typeof patch & { localPin?: string };
+      const next: UserProfile = { ...prev, ...safePatch, academic };
+      if (typeof next.name === 'string') next.name = next.name.trim();
+      return next.name.length > 0 ? next : prev;
+    });
+  }, []);
 
   const changePin = useCallback(
     (currentPin: string, newPin: string): boolean => {
@@ -519,7 +530,18 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
       signOut,
       clearProfile,
     }),
-    [loaded, profile, signedIn, createProfile, updateProfile, changePin, signIn, adoptPasswordAndSignIn, signOut, clearProfile],
+    [
+      loaded,
+      profile,
+      signedIn,
+      createProfile,
+      updateProfile,
+      changePin,
+      signIn,
+      adoptPasswordAndSignIn,
+      signOut,
+      clearProfile,
+    ],
   );
 
   return <ProfileContext.Provider value={value}>{children}</ProfileContext.Provider>;

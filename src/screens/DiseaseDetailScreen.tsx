@@ -7,66 +7,84 @@ import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
 import { DISEASES } from '../data/diseases';
+import { DISEASE_DETAILS, type BilingualLine } from '../data/diseaseDetails';
 
 type DiseaseDetailScreenProps = {
   navigation?: NativeStackScreenProps<RootStackParamList, 'DiseaseDetail'>['navigation'];
   route?: NativeStackScreenProps<RootStackParamList, 'DiseaseDetail'>['route'];
 };
 
-// Extra exam-focused detail for a few key diseases. The distinctive
-// presentation itself always comes from src/data/diseases.ts.
-const EXTRA_DETAIL: Record<string, { signs: string[]; management: string[]; examTip: string }> = {
-  'endo-03': {
-    signs: [
-      'Kussmaul breathing (deep, rapid)',
-      'Fruity-smelling (acetone) breath',
-      'Polyuria, polydipsia, nausea, vomiting, abdominal pain',
-      'Dehydration, tachycardia, confusion',
-    ],
-    management: [
-      'Fluids first: isotonic IV fluids to restore perfusion',
-      'Check potassium BEFORE starting insulin — never insulin before knowing K+',
-      'Fixed-rate insulin infusion once potassium is known',
-      'Hourly glucose, electrolytes, ABG and urine output monitoring',
-      'Find and treat the trigger (infection, missed insulin)',
-    ],
-    examTip:
-      'Exam favourite: the safety rule — no insulin before knowing potassium — and the triad: glucose > 250, ketones, pH < 7.30. See the full DKA Care Plan for the complete workup.',
-  },
-  'cv-01': {
-    signs: [
-      'Crushing central chest pain radiating to left arm or jaw',
-      'Sweating, nausea, breathlessness, sense of doom',
-      'ST elevation on ECG, raised troponin',
-    ],
-    management: [
-      'MONA: Morphine, Oxygen (if hypoxic), Nitrates, Aspirin',
-      'Continuous ECG monitoring and 12-lead ECG within 10 minutes',
-      'Reperfusion: PCI or thrombolysis per protocol',
-      'Monitor for arrhythmias and heart failure',
-    ],
-    examTip: 'Exam favourite: crushing chest pain + ST elevation + raised troponin = STEMI.',
-  },
-  'neuro-01': {
-    signs: [
-      'Sudden unilateral weakness and facial droop (FAST)',
-      'Slurred speech or aphasia',
-      'Sudden vision loss or severe headache',
-    ],
-    management: [
-      'FAST assessment and urgent CT head',
-      'Thrombolysis within 4.5 hours if eligible',
-      'Monitor airway, BP, glucose and swallow before oral intake',
-      'Stroke unit care and early mobilisation',
-    ],
-    examTip: 'Exam favourite: FAST — Face, Arms, Speech, Time. Time is brain.',
-  },
-};
+// Complete bilingual detail for every disease lives in
+// src/data/diseaseDetails.ts (signs, nursing management, exam tip).
+
+// English line first, Arabic explanation directly underneath (guardrails §6).
+function BilingualBullet({ line, index }: { line: BilingualLine; index?: number }) {
+  return (
+    <>
+      <Text style={styles.bullet}>
+        {index === undefined ? '•' : `${index + 1}.`} {line[0]}
+      </Text>
+      <Text style={styles.arBullet}>{line[1]}</Text>
+    </>
+  );
+}
+
+// Same easy-to-memorize pattern for every disease, STEMI included:
+// Recognize (distinctive presentation) -> Act (first nursing priority)
+// -> Exam pattern (the one-line formula). Built only from the disease's own
+// approved bilingual content — no new clinical facts are introduced.
+function MemoryPattern({
+  disease,
+  extra,
+}: {
+  disease: (typeof DISEASES)[number];
+  extra: (typeof DISEASE_DETAILS)[string];
+}) {
+  const steps: { label: string; labelAr: string; en: string; ar: string }[] = [
+    {
+      label: '1 · Recognize',
+      labelAr: 'تعرّف على النمط',
+      en: disease.presentations.join(' '),
+      ar: disease.ar,
+    },
+    {
+      label: '2 · Act first',
+      labelAr: 'تصرّف أولاً',
+      en: extra.management[0][0],
+      ar: extra.management[0][1],
+    },
+    {
+      label: '3 · Exam pattern',
+      labelAr: 'نمط الامتحان',
+      en: extra.examTip[0],
+      ar: extra.examTip[1],
+    },
+  ];
+  return (
+    <>
+      <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+        Remember It in 3 Steps
+      </Text>
+      <Text style={styles.sectionAr}>احفظها في 3 خطوات</Text>
+      <Card style={styles.memoryCard}>
+        {steps.map((s) => (
+          <React.Fragment key={s.label}>
+            <Text style={styles.memoryLabel}>
+              {s.label} · {s.labelAr}
+            </Text>
+            <Text style={styles.bullet}>{s.en}</Text>
+            <Text style={styles.arBullet}>{s.ar}</Text>
+          </React.Fragment>
+        ))}
+      </Card>
+    </>
+  );
+}
 
 export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetailScreenProps) {
   const diseaseId = route?.params?.diseaseId;
   const disease = diseaseId ? DISEASES.find((d) => d.id === diseaseId) : undefined;
-  const extra = disease ? EXTRA_DETAIL[disease.id] : undefined;
+  const extra = disease ? DISEASE_DETAILS[disease.id] : undefined;
 
   if (!disease) {
     return (
@@ -90,6 +108,7 @@ export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetail
     >
       <Card style={styles.highlightCard}>
         <Text style={styles.highlightLabel}>Distinctive presentation</Text>
+        <Text style={styles.sectionAr}>العرض المميز</Text>
         {disease.presentations.map((presentation, i) => (
           <Text key={i} style={styles.highlightText}>
             • {presentation}
@@ -101,34 +120,42 @@ export default function DiseaseDetailScreen({ navigation, route }: DiseaseDetail
 
       {extra ? (
         <>
-          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Key Signs & Symptoms</Text>
+          <MemoryPattern disease={disease} extra={extra} />
+
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+            Key Signs & Symptoms
+          </Text>
+          <Text style={styles.sectionAr}>العلامات والأعراض الأساسية</Text>
           <Card>
-            {extra.signs.map((sign) => (
-              <Text key={sign} style={styles.bullet}>
-                • {sign}
-              </Text>
+            {extra.signs.map((line) => (
+              <BilingualBullet key={line[0]} line={line} />
             ))}
           </Card>
 
-          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Nursing Management</Text>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+            Nursing Management
+          </Text>
+          <Text style={styles.sectionAr}>التدبير التمريضي والأولويات</Text>
           <Card>
-            {extra.management.map((step) => (
-              <Text key={step} style={styles.bullet}>
-                • {step}
-              </Text>
+            {extra.management.map((line, i) => (
+              <BilingualBullet key={line[0]} line={line} index={i} />
             ))}
           </Card>
 
-          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Exam Tip</Text>
+          <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+            Exam Tip
+          </Text>
+          <Text style={styles.sectionAr}>نصيحة للامتحان</Text>
           <Card style={styles.tipCard}>
-            <Text style={styles.bodyText}>{extra.examTip}</Text>
+            <Text style={styles.bodyText}>{extra.examTip[0]}</Text>
+            <Text style={styles.ar}>{extra.examTip[1]}</Text>
           </Card>
         </>
       ) : (
         <Card>
           <Text style={styles.bodyText}>
-            The distinctive presentation above is the key revision point for this disease. Use it
-            to recognise the pattern quickly, then confirm with investigations and local protocols.
+            The distinctive presentation above is the key revision point for this disease. Use it to
+            recognise the pattern quickly, then confirm with investigations and local protocols.
           </Text>
           <Text style={styles.ar}>
             العرض المميز أعلاه هو نقطة المراجعة الأساسية لهذا المرض — استخدمه للتعرف على النمط
@@ -164,13 +191,15 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   nameAr: {
     color: COLORS.cyan,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   bodyText: {
     color: COLORS.text,
@@ -182,14 +211,39 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   bullet: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
     lineHeight: 24,
+    marginTop: SPACING.xs,
+  },
+  arBullet: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  sectionAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginBottom: SPACING.xs,
   },
   tipCard: {
     borderColor: COLORS.warning,
+  },
+  memoryCard: {
+    borderColor: COLORS.cyan,
+  },
+  memoryLabel: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '800',
+    marginTop: SPACING.sm,
   },
 });

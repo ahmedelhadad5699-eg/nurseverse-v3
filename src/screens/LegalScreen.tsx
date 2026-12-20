@@ -30,7 +30,9 @@ export default function LegalScreen({ navigation, route }: LegalScreenProps) {
     >
       {doc.sections.map((section) => (
         <Card key={section.titleEn} style={styles.card}>
-          <Text style={styles.sectionTitle} accessibilityRole="header">{section.titleEn}</Text>
+          <Text style={styles.sectionTitle} accessibilityRole="header">
+            {section.titleEn}
+          </Text>
           <Text style={styles.sectionTitleAr}>{section.titleAr}</Text>
           <Text style={styles.body}>{section.bodyEn}</Text>
           <Text style={styles.bodyAr}>{section.bodyAr}</Text>
@@ -38,8 +40,8 @@ export default function LegalScreen({ navigation, route }: LegalScreenProps) {
       ))}
       <View style={styles.footerBox}>
         <Text style={styles.footer}>
-          NurseVerse V3 — Global Nursing Education. Educational content only; not clinical
-          guidance, certification, or a guarantee of any outcome.
+          NurseVerse V3 — Global Nursing Education. Educational content only; not clinical guidance,
+          certification, or a guarantee of any outcome.
         </Text>
         <Text style={styles.footerAr}>
           محتوى تعليمي فقط؛ ليس إرشاداً سريرياً ولا شهادة ولا ضماناً لأي نتيجة.
@@ -55,16 +57,19 @@ const styles = StyleSheet.create({
   sectionTitleAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
     fontWeight: '700',
     textAlign: 'right',
-    marginTop: 2,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
   },
   body: { color: COLORS.text, fontSize: FONT_SIZE.sm, lineHeight: 21, marginTop: SPACING.sm },
   bodyAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 21,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   footerBox: { paddingVertical: SPACING.md },
@@ -74,6 +79,6 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.xs,
     lineHeight: 18,
     textAlign: 'center',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
 });

@@ -9,8 +9,27 @@
 // The row is keyed by the student in the database, so the client cannot write a
 // record for anybody else even if it tries.
 import { apiConfig, type ReviewApi } from '../reviews/remote';
+import {
+  GENERIC_SIGN_IN_ERROR,
+  GENERIC_SIGN_UP_ERROR,
+  checkAuthThrottle,
+  isPlausibleEmail,
+  jwtExpiryMs,
+  normalizeEmail,
+  recordAuthEmailSent,
+  recordAuthFailure,
+  recordAuthSuccess,
+  validateNewPassword,
+} from '../security/authHardening';
 import { webAppRedirectUrl } from '../backend/config';
+import {
+  GMAIL_ONLY_MESSAGE,
+  isAllowedRegistration,
+  isGmailAddress,
+  type RegistrationProvider,
+} from '../security/registrationPolicy';
 import type { CompetencyRecord } from '../instructor/remote';
+import { fetchWithTimeout } from '../reliability/fetchWithRetry';
 
 export interface CompetencyProvenance {
   /** What produced the evidence: quiz, skill, simulation or shift. */
@@ -30,6 +49,7 @@ export interface StudentSession {
   refreshToken?: string;
   /** Epoch ms when the access token expires, when known. */
   expiresAt?: number;
+  provider?: RegistrationProvider;
 }
 
 /**
@@ -47,7 +67,9 @@ export function appRedirectUrl(): string | null {
 
 function withRedirect(path: string): string {
   const target = appRedirectUrl();
-  return target ? `${path}${path.includes('?') ? '&' : '?'}redirect_to=${encodeURIComponent(target)}` : path;
+  return target
+    ? `${path}${path.includes('?') ? '&' : '?'}redirect_to=${encodeURIComponent(target)}`
+    : path;
 }
 
 /**
@@ -69,12 +91,52 @@ export function rateLimitReason(now: Date = new Date()): string {
   return `The confirmation email could not be sent: this project allows 2 emails an hour and both are used. Try again after ${hhmm}, in about ${minutes} minutes.`;
 }
 
-export type AuthResult = { ok: true; session: StudentSession } | { ok: false; reason: string };
+export type AuthResult =
+  | { ok: true; session: StudentSession }
+  | {
+      ok: false;
+      /** Learner-facing, generic: never confirms the account exists. */
+      reason: string;
+      /** Internal classification for UI that already knows the learner
+       * (e.g. a local profile on this device). Never display as-is. */
+      code?:
+        | 'invalid_credentials'
+        | 'email_not_confirmed'
+        | 'rate_limited'
+        | 'throttled'
+        | 'unreachable';
+    };
 
 export type SignUpResult =
   | { ok: true; session: StudentSession }
   | { ok: true; session: null; needsConfirmation: true }
   | { ok: false; reason: string };
+
+/**
+ * Deadline for every account request (v93): these were bare fetch()
+ * calls, so one stalled connection hung sign-in / sign-up / reset /
+ * session-refresh forever with the button spinning. Single attempt,
+ * no retry: retrying a POST could send a second confirmation or
+ * reset email (the project allows 2/hour) or double-submit. A
+ * timeout throws into each caller's existing catch, which already
+ * answers honestly ("Could not reach the server." / null / []).
+ */
+const ACCOUNT_TIMEOUT_MS = 15_000;
+// Sign-in gets longer + one network retry (2026-12-20 owner screenshot:
+// 'Could not reach the server' on slow mobile data while Supabase auth
+// health was 200). Password grant sends no email, so one retry on a
+// network/timeout throw cannot double-send anything; HTTP refusals
+// (wrong password etc.) are never retried.
+const SIGN_IN_TIMEOUT_MS = 30_000;
+
+function timedFetch(
+  fetchImpl: typeof fetch,
+  url: string,
+  init?: RequestInit,
+  timeoutMs = ACCOUNT_TIMEOUT_MS,
+): Promise<Response> {
+  return fetchWithTimeout(url, init, { fetchImpl, timeoutMs });
+}
 
 function authHeaders(config: ReviewApi): Record<string, string> {
   return { apikey: config.key, 'Content-Type': 'application/json' };
@@ -89,17 +151,28 @@ interface AuthTokenBody {
   refresh_token?: string;
   expires_at?: number;
   expires_in?: number;
-  user?: { id?: string; email?: string; identities?: unknown[] };
+  user?: {
+    id?: string;
+    email?: string;
+    identities?: unknown[];
+    email_confirmed_at?: string | null;
+    confirmed_at?: string | null;
+    app_metadata?: { provider?: string; providers?: string[] };
+  };
   error_description?: string;
   msg?: string;
   message?: string;
 }
 
 function sessionFromBody(body: AuthTokenBody, email: string): StudentSession {
+  const rawProvider = body.user?.app_metadata?.provider;
+  const provider: RegistrationProvider =
+    rawProvider === 'google' || rawProvider === 'facebook' ? rawProvider : 'email';
   return {
+    provider,
     accessToken: body.access_token as string,
     userId: body.user?.id as string,
-    email: email.trim(),
+    email: normalizeEmail(email),
     refreshToken: body.refresh_token,
     expiresAt:
       typeof body.expires_at === 'number'
@@ -116,12 +189,18 @@ async function tokenFor(
   password: string,
   fetchImpl: typeof fetch,
   config: ReviewApi,
+  timeoutMs?: number,
 ): Promise<{ res: Response; body: AuthTokenBody | null }> {
-  const res = await fetchImpl(`${config.url}/auth/v1/${path}`, {
-    method: 'POST',
-    headers: authHeaders(config),
-    body: JSON.stringify({ email: email.trim(), password }),
-  });
+  const res = await timedFetch(
+    fetchImpl,
+    `${config.url}/auth/v1/${path}`,
+    {
+      method: 'POST',
+      headers: authHeaders(config),
+      body: JSON.stringify({ email: normalizeEmail(email), password }),
+    },
+    timeoutMs,
+  );
   let body: AuthTokenBody | null = null;
   try {
     body = (await res.json()) as typeof body;
@@ -137,23 +216,65 @@ export async function signInStudent(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<AuthResult> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
-  if (!email.trim() || !password) return { ok: false, reason: 'Enter your email and password.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!email.trim() || !password)
+    return { ok: false, reason: 'Enter your Gmail address and password.' };
+  if (!isGmailAddress(email)) return { ok: false, reason: GMAIL_ONLY_MESSAGE };
+  const throttle = checkAuthThrottle('sign-in', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string, code: 'throttled' };
   try {
-    const { res, body } = await tokenFor('token?grant_type=password', email, password, fetchImpl, config);
+    let tokenResult: Awaited<ReturnType<typeof tokenFor>>;
+    try {
+      tokenResult = await tokenFor(
+        'token?grant_type=password',
+        email,
+        password,
+        fetchImpl,
+        config,
+        SIGN_IN_TIMEOUT_MS,
+      );
+    } catch {
+      await new Promise((resolve) => setTimeout(resolve, 800));
+      tokenResult = await tokenFor(
+        'token?grant_type=password',
+        email,
+        password,
+        fetchImpl,
+        config,
+        SIGN_IN_TIMEOUT_MS,
+      );
+    }
+    const { res, body } = tokenResult;
     if (!res.ok || !body?.access_token || !body.user?.id) {
       const message =
-        (body as unknown as { error_description?: string; msg?: string; message?: string } | null)?.error_description ??
+        (body as unknown as { error_description?: string; msg?: string; message?: string } | null)
+          ?.error_description ??
         (body as unknown as { msg?: string } | null)?.msg ??
         (body as unknown as { message?: string } | null)?.message;
-      if (/not confirmed/i.test(message ?? '')) {
-        return { ok: false, reason: 'This account has not confirmed its email yet. Open the confirmation link, then sign in.' };
+      if (isRateLimited(res.status, message)) {
+        return {
+          ok: false,
+          reason: 'Too many sign-in attempts. Wait a few minutes, then try again.',
+          code: 'rate_limited',
+        };
       }
-      return { ok: false, reason: 'Wrong email or password.' };
+      if (/not confirmed/i.test(message ?? '')) {
+        // Correct password, unconfirmed address: do not count toward
+        // the lockout, and do not confirm existence in the sentence.
+        return { ok: false, reason: GENERIC_SIGN_IN_ERROR, code: 'email_not_confirmed' };
+      }
+      recordAuthFailure('sign-in', email);
+      return { ok: false, reason: GENERIC_SIGN_IN_ERROR, code: 'invalid_credentials' };
     }
+    recordAuthSuccess('sign-in', email);
     return { ok: true, session: sessionFromBody(body, email) };
   } catch {
-    return { ok: false, reason: 'Could not reach the server.' };
+    return {
+      ok: false,
+      reason: 'Could not reach the server. Check your connection, then try again.',
+      code: 'unreachable',
+    };
   }
 }
 
@@ -168,26 +289,51 @@ export async function signUpStudent(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<SignUpResult> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Sign-up is not configured in this build.' };
-  if (!email.trim() || password.length < 8) return { ok: false, reason: 'Use an email and a password of 8 characters or more.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Sign-up is not configured in this build.' };
+  if (!isGmailAddress(email)) return { ok: false, reason: GMAIL_ONLY_MESSAGE };
+  const passwordProblem = validateNewPassword(password, email);
+  if (passwordProblem) return { ok: false, reason: passwordProblem };
+  const throttle = checkAuthThrottle('sign-up', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string };
   try {
-    const { res, body } = await tokenFor(withRedirect('signup'), email, password, fetchImpl, config);
+    const { res, body } = await tokenFor(
+      withRedirect('signup'),
+      email,
+      password,
+      fetchImpl,
+      config,
+    );
     if (!res.ok) {
-      const message = (body as unknown as { msg?: string; message?: string } | null)?.msg ?? (body as unknown as { message?: string } | null)?.message;
+      const message =
+        (body as unknown as { msg?: string; message?: string } | null)?.msg ??
+        (body as unknown as { message?: string } | null)?.message;
       if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
-      if (/already registered|already exists/i.test(message ?? '')) {
-        return { ok: false, reason: 'That email already has an account. Sign in instead.' };
-      }
-      return { ok: false, reason: message ?? 'Could not create the account.' };
+      recordAuthFailure('sign-up', email);
+      // Generic on purpose, raw server text never echoed: the reply
+      // must not confirm whether this email already has an account
+      // (account enumeration), while still pointing a returning
+      // learner at sign-in / password reset.
+      return { ok: false, reason: GENERIC_SIGN_UP_ERROR };
     }
     // Supabase obfuscates a sign-up for an already-registered address:
     // 200, a user with no identities, no session, and no email sent.
-    // Reporting that as "check your email" strands the learner.
+    // Answer exactly like a fresh sign-up awaiting confirmation so the
+    // two cases are indistinguishable from outside; the check-email
+    // screen tells the learner to sign in if no email arrives.
     const identities = body?.user?.identities ?? body?.identities;
     if (Array.isArray(identities) && identities.length === 0) {
-      return { ok: false, reason: 'That email already has an account. Sign in instead.' };
+      return { ok: true, session: null, needsConfirmation: true };
     }
-    if (!body?.access_token || !body.user?.id) return { ok: true, session: null, needsConfirmation: true };
+    if (
+      !body?.access_token ||
+      !body.user?.id ||
+      !(body.user.email_confirmed_at || body.user.confirmed_at)
+    ) {
+      recordAuthEmailSent(email);
+      return { ok: true, session: null, needsConfirmation: true };
+    }
+    recordAuthSuccess('sign-up', email);
     return { ok: true, session: sessionFromBody(body, email) };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
@@ -205,20 +351,31 @@ export async function requestPasswordReset(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: true } | { ok: false; reason: string }> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
-  if (!email.trim()) return { ok: false, reason: 'Enter your email address.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!isGmailAddress(email)) return { ok: false, reason: GMAIL_ONLY_MESSAGE };
+  const throttle = checkAuthThrottle('email', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string };
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/${withRedirect('recover')}`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/${withRedirect('recover')}`, {
       method: 'POST',
       headers: authHeaders(config),
-      body: JSON.stringify({ email: email.trim() }),
+      body: JSON.stringify({ email: normalizeEmail(email) }),
     });
     if (!res.ok) {
-      const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
+      const body = (await res.json().catch(() => null)) as {
+        msg?: string;
+        message?: string;
+      } | null;
       const message = body?.msg ?? body?.message;
       if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
-      return { ok: false, reason: 'Could not send the reset email. Try again later.' };
+      if (res.status >= 500)
+        return { ok: false, reason: 'Could not send the reset email. Try again later.' };
+      // Any other refusal answers like success: whether the address
+      // has an account must not be learnable from this form.
+      return { ok: true };
     }
+    recordAuthEmailSent(email);
     return { ok: true };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
@@ -232,19 +389,36 @@ export async function setNewPassword(
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: true } | { ok: false; reason: string }> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Sign-in is not configured in this build.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Sign-in is not configured in this build.' };
   if (!accessToken) return { ok: false, reason: 'Open the reset link from your email again.' };
-  if (password.length < 8) return { ok: false, reason: 'Use a password of at least 8 characters.' };
+  const passwordProblem = validateNewPassword(password);
+  if (passwordProblem) return { ok: false, reason: passwordProblem };
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/user`, {
       method: 'PUT',
       headers: { ...authHeaders(config), Authorization: `Bearer ${accessToken}` },
       body: JSON.stringify({ password }),
     });
     if (!res.ok) {
-      const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
+      const body = (await res.json().catch(() => null)) as {
+        msg?: string;
+        message?: string;
+      } | null;
       const message = body?.msg ?? body?.message;
-      return { ok: false, reason: message ?? 'Could not set the new password.' };
+      if (/weak|password/i.test(message ?? '') && res.status === 422) {
+        return {
+          ok: false,
+          reason: 'The server refused that password as too weak. Choose a longer, less common one.',
+        };
+      }
+      return {
+        ok: false,
+        reason:
+          res.status === 401 || res.status === 403
+            ? 'That reset link has expired or was already used. Ask for a new one from the sign-in screen.'
+            : 'Could not set the new password. Try again in a moment.',
+      };
     }
     return { ok: true };
   } catch {
@@ -260,7 +434,8 @@ export async function fetchMyRecords(
 ): Promise<CompetencyRecord[]> {
   if (!config.url || !config.key) return [];
   try {
-    const res = await fetchImpl(
+    const res = await timedFetch(
+      fetchImpl,
       `${config.url}/rest/v1/competency_records?select=student_id,competency_id,score,evidence_count,updated_at&order=competency_id.asc`,
       { headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` } },
     );
@@ -281,21 +456,25 @@ export async function saveStudentProfile(
 ): Promise<{ ok: boolean; reason?: string }> {
   if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
   try {
-    const res = await fetchImpl(`${config.url}/rest/v1/student_profiles?on_conflict=user_id`, {
-      method: 'POST',
-      headers: {
-        apikey: config.key,
-        Authorization: `Bearer ${session.accessToken}`,
-        'Content-Type': 'application/json',
-        Prefer: 'resolution=merge-duplicates,return=minimal',
+    const res = await timedFetch(
+      fetchImpl,
+      `${config.url}/rest/v1/student_profiles?on_conflict=user_id`,
+      {
+        method: 'POST',
+        headers: {
+          apikey: config.key,
+          Authorization: `Bearer ${session.accessToken}`,
+          'Content-Type': 'application/json',
+          Prefer: 'resolution=merge-duplicates,return=minimal',
+        },
+        body: JSON.stringify({
+          user_id: session.userId,
+          email: session.email,
+          display_name: displayName.trim() || null,
+          updated_at: new Date().toISOString(),
+        }),
       },
-      body: JSON.stringify({
-        user_id: session.userId,
-        email: session.email,
-        display_name: displayName.trim() || null,
-        updated_at: new Date().toISOString(),
-      }),
-    });
+    );
     return res.ok ? { ok: true } : { ok: false, reason: 'The server refused the profile.' };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
@@ -311,27 +490,37 @@ export async function pushCompetency(
 ): Promise<{ ok: boolean; reason?: string }> {
   if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
   try {
-    const res = await fetchImpl(`${config.url}/rest/v1/competency_records?on_conflict=student_id,competency_id`, {
-      method: 'POST',
-      headers: {
-        apikey: config.key,
-        Authorization: `Bearer ${session.accessToken}`,
-        'Content-Type': 'application/json',
-        Prefer: 'resolution=merge-duplicates,return=minimal',
+    const res = await timedFetch(
+      fetchImpl,
+      `${config.url}/rest/v1/competency_records?on_conflict=student_id,competency_id`,
+      {
+        method: 'POST',
+        headers: {
+          apikey: config.key,
+          Authorization: `Bearer ${session.accessToken}`,
+          'Content-Type': 'application/json',
+          Prefer: 'resolution=merge-duplicates,return=minimal',
+        },
+        body: JSON.stringify({
+          student_id: session.userId,
+          competency_id: input.competencyId,
+          score: Math.max(0, Math.min(100, Math.round(input.score))),
+          evidence_count: Math.max(0, Math.round(input.evidenceCount)),
+          source: input.source ?? null,
+          source_id: input.sourceId ?? null,
+          last_evidence_at: input.atISO ?? null,
+          updated_at: new Date().toISOString(),
+        }),
       },
-      body: JSON.stringify({
-        student_id: session.userId,
-        competency_id: input.competencyId,
-        score: Math.max(0, Math.min(100, Math.round(input.score))),
-        evidence_count: Math.max(0, Math.round(input.evidenceCount)),
-        source: input.source ?? null,
-        source_id: input.sourceId ?? null,
-        last_evidence_at: input.atISO ?? null,
-        updated_at: new Date().toISOString(),
-      }),
-    });
+    );
     if (res.ok) return { ok: true };
-    return { ok: false, reason: res.status === 401 ? 'Your session expired. Sign in again.' : 'The server refused this record.' };
+    return {
+      ok: false,
+      reason:
+        res.status === 401
+          ? 'Your session expired. Sign in again.'
+          : 'The server refused this record.',
+    };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }
@@ -345,13 +534,22 @@ export async function fetchMyProfile(
 ): Promise<{ mustChangePassword: boolean; displayName: string | null } | null> {
   if (!config.url || !config.key) return null;
   try {
-    const res = await fetchImpl(`${config.url}/rest/v1/student_profiles?select=display_name,must_change_password&user_id=eq.${session.userId}`, {
-      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` },
-    });
+    const res = await timedFetch(
+      fetchImpl,
+      `${config.url}/rest/v1/student_profiles?select=display_name,must_change_password&user_id=eq.${session.userId}`,
+      {
+        headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` },
+      },
+    );
     if (!res.ok) return null;
-    const rows = (await res.json()) as Array<{ display_name: string | null; must_change_password: boolean }>;
+    const rows = (await res.json()) as Array<{
+      display_name: string | null;
+      must_change_password: boolean;
+    }>;
     const row = rows[0];
-    return row ? { mustChangePassword: Boolean(row.must_change_password), displayName: row.display_name } : null;
+    return row
+      ? { mustChangePassword: Boolean(row.must_change_password), displayName: row.display_name }
+      : null;
   } catch {
     return null;
   }
@@ -365,21 +563,37 @@ export async function changeMyPassword(
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: boolean; reason?: string }> {
   if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
-  if (newPassword.length < 8) return { ok: false, reason: 'Use a password of 8 characters or more.' };
+  const passwordProblem = validateNewPassword(newPassword, session.email);
+  if (passwordProblem) return { ok: false, reason: passwordProblem };
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/user`, {
       method: 'PUT',
-      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
+      headers: {
+        apikey: config.key,
+        Authorization: `Bearer ${session.accessToken}`,
+        'Content-Type': 'application/json',
+      },
       body: JSON.stringify({ password: newPassword }),
     });
     if (!res.ok) return { ok: false, reason: 'The server refused the new password.' };
-    const patch = await fetchImpl(`${config.url}/rest/v1/student_profiles?user_id=eq.${session.userId}`, {
-      method: 'PATCH',
-      headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ must_change_password: false, updated_at: new Date().toISOString() }),
-    }).catch(() => null);
+    const patch = await timedFetch(
+      fetchImpl,
+      `${config.url}/rest/v1/student_profiles?user_id=eq.${session.userId}`,
+      {
+        method: 'PATCH',
+        headers: {
+          apikey: config.key,
+          Authorization: `Bearer ${session.accessToken}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ must_change_password: false, updated_at: new Date().toISOString() }),
+      },
+    ).catch(() => null);
     if (!patch || !patch.ok) {
-      return { ok: false, reason: 'Password changed, but the profile flag could not be cleared. Sign in again.' };
+      return {
+        ok: false,
+        reason: 'Password changed, but the profile flag could not be cleared. Sign in again.',
+      };
     }
     return { ok: true };
   } catch {
@@ -395,33 +609,24 @@ export async function refreshStudentSession(
 ): Promise<StudentSession | null> {
   if (!config.url || !config.key || !session.refreshToken) return null;
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/token?grant_type=refresh_token`, {
-      method: 'POST',
-      headers: authHeaders(config),
-      body: JSON.stringify({ refresh_token: session.refreshToken }),
-    });
+    const res = await timedFetch(
+      fetchImpl,
+      `${config.url}/auth/v1/token?grant_type=refresh_token`,
+      {
+        method: 'POST',
+        headers: authHeaders(config),
+        body: JSON.stringify({ refresh_token: session.refreshToken }),
+      },
+    );
     if (!res.ok) return null;
     const body = (await res.json().catch(() => null)) as AuthTokenBody | null;
     if (!body?.access_token || !body.user?.id) return null;
-    return sessionFromBody(body, body.user.email ?? session.email);
+    const renewed = sessionFromBody(body, body.user.email ?? session.email);
+    if (!renewed.provider || renewed.provider === 'email')
+      renewed.provider = session.provider ?? 'email';
+    return isAllowedRegistration(renewed.provider, renewed.email) ? renewed : null;
   } catch {
     return null;
-  }
-}
-
-/** Expiry from the token's own exp claim (scheduling only, never identity). */
-function jwtExpiryMs(token: string): number | undefined {
-  try {
-    const payload = token.split('.')[1];
-    if (!payload) return undefined;
-    const json = JSON.parse(
-      typeof atob === 'function'
-        ? atob(payload.replace(/-/g, '+').replace(/_/g, '/'))
-        : Buffer.from(payload, 'base64').toString('utf8'),
-    ) as { exp?: unknown };
-    return typeof json.exp === 'number' ? json.exp * 1000 : undefined;
-  } catch {
-    return undefined;
   }
 }
 
@@ -438,13 +643,25 @@ export async function sessionFromAccessToken(
 ): Promise<StudentSession | null> {
   if (!config.url || !config.key || !accessToken) return null;
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/user`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/user`, {
       headers: { apikey: config.key, Authorization: `Bearer ${accessToken}` },
     });
     if (!res.ok) return null;
-    const user = (await res.json().catch(() => null)) as { id?: string; email?: string } | null;
-    if (!user?.id || !user.email) return null;
+    const user = (await res.json().catch(() => null)) as {
+      id?: string;
+      email?: string;
+      email_confirmed_at?: string | null;
+      confirmed_at?: string | null;
+      app_metadata?: { provider?: string };
+    } | null;
+    if (!user?.id || !user.email || !(user.email_confirmed_at || user.confirmed_at)) return null;
+    const provider: RegistrationProvider =
+      user.app_metadata?.provider === 'google' || user.app_metadata?.provider === 'facebook'
+        ? user.app_metadata.provider
+        : 'email';
+    if (!isAllowedRegistration(provider, user.email)) return null;
     return {
+      provider,
       accessToken,
       userId: user.id,
       email: user.email,
@@ -464,7 +681,7 @@ export async function signOutStudent(
 ): Promise<void> {
   if (!config.url || !config.key || !session?.accessToken) return;
   try {
-    await fetchImpl(`${config.url}/auth/v1/logout`, {
+    await timedFetch(fetchImpl, `${config.url}/auth/v1/logout`, {
       method: 'POST',
       headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` },
     });
@@ -516,34 +733,40 @@ export async function resendConfirmation(
   config: ReviewApi = apiConfig(),
 ): Promise<{ ok: boolean; reason?: string }> {
   if (!config.url || !config.key) return { ok: false, reason: 'Not configured.' };
-  if (!email.trim()) return { ok: false, reason: 'Enter the email you signed up with.' };
+  if (!isGmailAddress(email)) return { ok: false, reason: GMAIL_ONLY_MESSAGE };
+  const throttle = checkAuthThrottle('email', email);
+  if (!throttle.allowed) return { ok: false, reason: throttle.reason as string };
   const redirect = appRedirectUrl();
   try {
-    const res = await fetchImpl(`${config.url}/auth/v1/resend`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/auth/v1/resend`, {
       method: 'POST',
       headers: authHeaders(config),
       body: JSON.stringify({
         type: 'signup',
-        email: email.trim(),
+        email: normalizeEmail(email),
         // Without this the resent link carries whatever the project's default
         // is, which is how confirmation links came back pointing at the bare
         // host instead of the app.
         ...(redirect ? { options: { email_redirect_to: redirect } } : {}),
       }),
     });
-    if (res.ok) return { ok: true };
+    if (res.ok) {
+      recordAuthEmailSent(email);
+      return { ok: true };
+    }
     const body = (await res.json().catch(() => null)) as { msg?: string; message?: string } | null;
     const message = body?.msg ?? body?.message;
     if (isRateLimited(res.status, message)) return { ok: false, reason: rateLimitReason() };
-    return { ok: false, reason: 'The server could not send it just now.' };
+    if (res.status >= 500) return { ok: false, reason: 'The server could not send it just now.' };
+    // Indistinguishable from success (no account-existence leak).
+    return { ok: true };
   } catch {
     return { ok: false, reason: 'Could not reach the server.' };
   }
 }
 
 export type DeleteAccountResult =
-  | { ok: true }
-  | { ok: false; reason: string; unavailable?: boolean };
+  { ok: true } | { ok: false; reason: string; unavailable?: boolean };
 
 /**
  * Delete the signed-in server account via the `delete_my_account`
@@ -560,10 +783,14 @@ export async function deleteMyAccount(
   config: ReviewApi = apiConfig(),
 ): Promise<DeleteAccountResult> {
   if (!config.url || !config.key) {
-    return { ok: false, reason: 'Account deletion is not configured in this build.', unavailable: true };
+    return {
+      ok: false,
+      reason: 'Account deletion is not configured in this build.',
+      unavailable: true,
+    };
   }
   try {
-    const res = await fetchImpl(`${config.url}/rest/v1/rpc/delete_my_account`, {
+    const res = await timedFetch(fetchImpl, `${config.url}/rest/v1/rpc/delete_my_account`, {
       method: 'POST',
       headers: {
         apikey: config.key,
@@ -581,9 +808,7 @@ export async function deleteMyAccount(
       };
     }
     const body = (await res.json().catch(() => null)) as
-      | { status?: string; reason?: string }
-      | string
-      | null;
+      { status?: string; reason?: string } | string | null;
     if (!res.ok) {
       return {
         ok: false,

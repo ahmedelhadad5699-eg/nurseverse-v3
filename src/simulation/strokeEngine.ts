@@ -126,7 +126,8 @@ export function strokeVitals(state: StrokeState): StrokeVitals {
   // Deterioration accrues until imaging transfer starts, then freezes.
   const deterioration = clamp01(Math.min(t, state.imagingAt ?? t) / 3600);
   const aspiration = state.oralIntakeAt !== null ? clamp01((t - state.oralIntakeAt) / 600) : 0;
-  const bpDrop = state.rapidBpLoweringAt !== null ? clamp01((t - state.rapidBpLoweringAt) / 600) : 0;
+  const bpDrop =
+    state.rapidBpLoweringAt !== null ? clamp01((t - state.rapidBpLoweringAt) / 600) : 0;
 
   const heartRate = Math.round(88 + 10 * deterioration + 8 * aspiration);
   const respiratoryRate = Math.round(18 + 4 * deterioration + 6 * aspiration);
@@ -135,8 +136,7 @@ export function strokeVitals(state: StrokeState): StrokeVitals {
   const spo2 = Math.round(97 - 2 * deterioration - 6 * aspiration);
   const temperatureC = Math.round((36.8 + 0.3 * deterioration) * 10) / 10;
 
-  const worsened =
-    deterioration >= 0.5 || state.rapidBpLoweringAt !== null || aspiration >= 0.5;
+  const worsened = deterioration >= 0.5 || state.rapidBpLoweringAt !== null || aspiration >= 0.5;
   const neuroStatus: Bilingual = worsened
     ? {
         en: 'Drowsier, speech harder to understand, right arm weaker (simulated)',
@@ -195,91 +195,153 @@ export function applyStrokeAction(input: StrokeState, action: StrokeActionId): S
   switch (action) {
     case 'assessBeFast': {
       if (state.beFastAt !== null) {
-        say(state, 'info', 'BE-FAST already assessed — use Repeat neuro observations to record change over time.', 'تم تقييم BE-FAST بالفعل — استخدم تكرار ملاحظات الأعصاب لتسجيل التغير مع الوقت.');
+        say(
+          state,
+          'info',
+          'BE-FAST already assessed — use Repeat neuro observations to record change over time.',
+          'تم تقييم BE-FAST بالفعل — استخدم تكرار ملاحظات الأعصاب لتسجيل التغير مع الوقت.',
+        );
       } else {
         state.beFastAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'BE-FAST positive: Balance unsteady, Eyes — no new visual loss reported, Face droop on one side, Arm — right arm drift/weakness, Speech slurred, Time to act now. ABCDE vitals recorded. Treat as acute stroke until the stroke team says otherwise.',
-          'BE-FAST إيجابي: التوازن غير ثابت، العينان — لا فقدان بصر جديد مبلغ عنه، تدلي وجه في جانب واحد، الذراع — انحراف/ضعف أيمن، الكلام ثقيل، الوقت للتصرف الآن. سُجلت علامات ABCDE. تعامل كسكتة حادة حتى يقول فريق السكتة غير ذلك.');
+          'BE-FAST إيجابي: التوازن غير ثابت، العينان — لا فقدان بصر جديد مبلغ عنه، تدلي وجه في جانب واحد، الذراع — انحراف/ضعف أيمن، الكلام ثقيل، الوقت للتصرف الآن. سُجلت علامات ABCDE. تعامل كسكتة حادة حتى يقول فريق السكتة غير ذلك.',
+        );
       }
       break;
     }
     case 'lastKnownWell': {
       if (state.lastKnownWellAt !== null) {
-        say(state, 'info', 'Last-known-well already established — keep the witness contact details with the notes for the stroke team.', 'حُدد آخر وقت طبيعي بالفعل — أبقِ بيانات تواصل الشاهد مع الملاحظات لفريق السكتة.');
+        say(
+          state,
+          'info',
+          'Last-known-well already established — keep the witness contact details with the notes for the stroke team.',
+          'حُدد آخر وقت طبيعي بالفعل — أبقِ بيانات تواصل الشاهد مع الملاحظات لفريق السكتة.',
+        );
       } else {
         state.lastKnownWellAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'Spouse confirms: completely normal earlier this morning, symptoms first noticed at breakfast. Last-known-well, symptom onset, regular medicines (including any blood thinners), allergies and witness contact recorded — this timing drives stroke-team decisions, so state it in every handover.',
-          'يؤكد الشريك: كان طبيعياً تماماً في وقت أبكر من هذا الصباح، ولوحظت الأعراض أول مرة أثناء الإفطار. سُجل آخر وقت طبيعي وبداية الأعراض والأدوية المعتادة (بما فيها أي مسيلات دم) والحساسية وتواصل الشاهد — هذا التوقيت يقود قرارات فريق السكتة، فاذكره في كل تسليم.');
+          'يؤكد الشريك: كان طبيعياً تماماً في وقت أبكر من هذا الصباح، ولوحظت الأعراض أول مرة أثناء الإفطار. سُجل آخر وقت طبيعي وبداية الأعراض والأدوية المعتادة (بما فيها أي مسيلات دم) والحساسية وتواصل الشاهد — هذا التوقيت يقود قرارات فريق السكتة، فاذكره في كل تسليم.',
+        );
       }
       break;
     }
     case 'escalate': {
       if (state.escalatedAt !== null) {
-        say(state, 'info', 'Senior / stroke team already escalated to. Update them with any change, especially consciousness or weakness.', 'تم التصعيد للأقدم / فريق السكتة بالفعل. حدّثهم بأي تغيير، خاصة الوعي أو الضعف.');
+        say(
+          state,
+          'info',
+          'Senior / stroke team already escalated to. Update them with any change, especially consciousness or weakness.',
+          'تم التصعيد للأقدم / فريق السكتة بالفعل. حدّثهم بأي تغيير، خاصة الوعي أو الضعف.',
+        );
       } else {
         state.escalatedAt = t;
         if (state.beFastAt === null || state.lastKnownWellAt === null) {
-          say(state, 'warn',
+          say(
+            state,
+            'warn',
             'Escalated early — good instinct in stroke. Now complete BE-FAST and last-known-well at once and call back with them; the team needs findings and timing, not just suspicion.',
-            'صعّدت مبكراً — حدس جيد في السكتة. أكمل الآن BE-FAST وآخر وقت طبيعي فوراً واتصل مجدداً بهما؛ الفريق يحتاج النتائج والتوقيت لا الاشتباه فقط.');
+            'صعّدت مبكراً — حدس جيد في السكتة. أكمل الآن BE-FAST وآخر وقت طبيعي فوراً واتصل مجدداً بهما؛ الفريق يحتاج النتائج والتوقيت لا الاشتباه فقط.',
+          );
         } else {
-          say(state, 'good',
+          say(
+            state,
+            'good',
             'Escalated with SBAR: "I suspect acute stroke" + BE-FAST findings + last-known-well + vitals. Stroke team is responding — keep preparing for imaging, do not wait idle.',
-            'تم التصعيد بـ SBAR: «أشتبه في سكتة حادة» + نتائج BE-FAST + آخر وقت طبيعي + العلامات. فريق السكتة يستجيب — واصل التحضير للتصوير ولا تنتظر دون عمل.');
+            'تم التصعيد بـ SBAR: «أشتبه في سكتة حادة» + نتائج BE-FAST + آخر وقت طبيعي + العلامات. فريق السكتة يستجيب — واصل التحضير للتصوير ولا تنتظر دون عمل.',
+          );
         }
       }
       break;
     }
     case 'glucoseCheck': {
       if (state.glucoseAt !== null) {
-        say(state, 'info', 'Glucose already checked in this scenario. Repeat only if the clinical picture changes or protocol directs.', 'فُحص السكر بالفعل في هذا السيناريو. كرره فقط إن تغيرت الصورة السريرية أو وجّه البروتوكول.');
+        say(
+          state,
+          'info',
+          'Glucose already checked in this scenario. Repeat only if the clinical picture changes or protocol directs.',
+          'فُحص السكر بالفعل في هذا السيناريو. كرره فقط إن تغيرت الصورة السريرية أو وجّه البروتوكول.',
+        );
       } else {
         state.glucoseAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'Capillary glucose checked: not low in this simulation, so hypoglycaemia is not explaining the picture. Report the result to the stroke team — and note the rule: a glucose check must never delay imaging.',
-          'فُحص سكر الدم الشعيري: ليس منخفضاً في هذه المحاكاة، فهبوط السكر لا يفسر الصورة. أبلغ النتيجة لفريق السكتة — وتذكّر القاعدة: فحص السكر يجب ألا يؤخر التصوير أبداً.');
+          'فُحص سكر الدم الشعيري: ليس منخفضاً في هذه المحاكاة، فهبوط السكر لا يفسر الصورة. أبلغ النتيجة لفريق السكتة — وتذكّر القاعدة: فحص السكر يجب ألا يؤخر التصوير أبداً.',
+        );
       }
       break;
     }
     case 'nilByMouth': {
       if (state.nilByMouthAt !== null) {
-        say(state, 'info', 'Already nil by mouth. Keep the sign up and remind patient, family and team — including oral medicines.', 'صائم عن الفم بالفعل. أبقِ اللافتة وذكّر المريض والعائلة والفريق — بما يشمل الأدوية بالفم.');
+        say(
+          state,
+          'info',
+          'Already nil by mouth. Keep the sign up and remind patient, family and team — including oral medicines.',
+          'صائم عن الفم بالفعل. أبقِ اللافتة وذكّر المريض والعائلة والفريق — بما يشمل الأدوية بالفم.',
+        );
       } else {
         state.nilByMouthAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'Nil by mouth started and signposted: swallowing after stroke is often unsafe, and aspiration can cause serious harm. Nothing orally — food, drink or medicines — until swallow is assessed by a trained clinician per local protocol.',
-          'بدأ الصيام عن الفم ووُضعت لافتته: البلع بعد السكتة غالباً غير آمن، والاستنشاق قد يسبب ضرراً جسيماً. لا شيء بالفم — طعاماً أو شراباً أو أدوية — حتى يُقيَّم البلع من سريري مدرب حسب البروتوكول المحلي.');
+          'بدأ الصيام عن الفم ووُضعت لافتته: البلع بعد السكتة غالباً غير آمن، والاستنشاق قد يسبب ضرراً جسيماً. لا شيء بالفم — طعاماً أو شراباً أو أدوية — حتى يُقيَّم البلع من سريري مدرب حسب البروتوكول المحلي.',
+        );
       }
       break;
     }
     case 'urgentImaging': {
       if (state.imagingAt !== null) {
-        say(state, 'info', 'Urgent imaging already under way. Stay with the patient, keep monitoring, and hand over timing and findings to the imaging team.', 'التصوير العاجل جارٍ بالفعل. ابقَ مع المريض وواصل المراقبة وسلّم التوقيت والنتائج لفريق التصوير.');
+        say(
+          state,
+          'info',
+          'Urgent imaging already under way. Stay with the patient, keep monitoring, and hand over timing and findings to the imaging team.',
+          'التصوير العاجل جارٍ بالفعل. ابقَ مع المريض وواصل المراقبة وسلّم التوقيت والنتائج لفريق التصوير.',
+        );
       } else {
         state.imagingAt = t;
         if (state.escalatedAt === null) {
-          say(state, 'warn',
+          say(
+            state,
+            'warn',
             'Imaging transfer started, but the senior / stroke team has not been escalated to yet. Escalate now in parallel — imaging findings need a team ready to act on them.',
-            'بدأ النقل للتصوير، لكن لم يُصعَّد للأقدم / فريق السكتة بعد. صعّد الآن بالتوازي — نتائج التصوير تحتاج فريقاً جاهزاً للتصرف بناءً عليها.');
+            'بدأ النقل للتصوير، لكن لم يُصعَّد للأقدم / فريق السكتة بعد. صعّد الآن بالتوازي — نتائج التصوير تحتاج فريقاً جاهزاً للتصرف بناءً عليها.',
+          );
         } else {
-          say(state, 'good',
+          say(
+            state,
+            'good',
             'Transferred for urgent brain imaging without delay: monitor attached, IV access secured, last-known-well and BE-FAST findings travelling with the patient. Non-urgent tasks and paperwork wait — brain first.',
-            'نُقل لتصوير دماغ عاجل دون تأخير: المراقبة موصلة، المنفذ الوريدي مؤمّن، وآخر وقت طبيعي ونتائج BE-FAST ترافق المريض. المهام غير العاجلة والأوراق تنتظر — الدماغ أولاً.');
+            'نُقل لتصوير دماغ عاجل دون تأخير: المراقبة موصلة، المنفذ الوريدي مؤمّن، وآخر وقت طبيعي ونتائج BE-FAST ترافق المريض. المهام غير العاجلة والأوراق تنتظر — الدماغ أولاً.',
+          );
         }
       }
       break;
     }
     case 'bpCaution': {
       if (state.bpCautionAt !== null) {
-        say(state, 'info', 'BP already measured and reported. Keep measuring per protocol and report change — management stays senior-directed.', 'قيس الضغط وأُبلغ عنه بالفعل. واصل القياس حسب البروتوكول وأبلغ عن التغير — يبقى التعامل بتوجيه الأقدم.');
+        say(
+          state,
+          'info',
+          'BP already measured and reported. Keep measuring per protocol and report change — management stays senior-directed.',
+          'قيس الضغط وأُبلغ عنه بالفعل. واصل القياس حسب البروتوكول وأبلغ عن التغير — يبقى التعامل بتوجيه الأقدم.',
+        );
       } else {
         state.bpCautionAt = t;
         const v = strokeVitals(state);
-        say(state, 'good',
+        say(
+          state,
+          'good',
           `BP measured (${v.systolicBp}/${v.diastolicBp} simulated) and reported to the senior / stroke team. You do not rapidly lower BP on your own in acute stroke: whether and how to manage it depends on imaging and senior / local-protocol direction.`,
-          `قيس الضغط (${v.systolicBp}/${v.diastolicBp} محاكاة) وأُبلغ للأقدم / فريق السكتة. لا تخفض الضغط بسرعة بنفسك في السكتة الحادة: ما إذا كان يجب التعامل معه وكيف يعتمد على التصوير وتوجيه الأقدم / البروتوكول المحلي.`);
+          `قيس الضغط (${v.systolicBp}/${v.diastolicBp} محاكاة) وأُبلغ للأقدم / فريق السكتة. لا تخفض الضغط بسرعة بنفسك في السكتة الحادة: ما إذا كان يجب التعامل معه وكيف يعتمد على التصوير وتوجيه الأقدم / البروتوكول المحلي.`,
+        );
       }
       break;
     }
@@ -287,14 +349,22 @@ export function applyStrokeAction(input: StrokeState, action: StrokeActionId): S
       state.neuroReassessCount += 1;
       if (state.firstNeuroReassessAt === null) state.firstNeuroReassessAt = t;
       const v = strokeVitals(state);
-      say(state, 'info',
+      say(
+        state,
+        'info',
         `Neuro reassessment: ${v.neuroStatus.en}. HR ${v.heartRate}, RR ${v.respiratoryRate}, BP ${v.systolicBp}/${v.diastolicBp}, SpO2 ${v.spo2}%. Any fall in consciousness or worsening weakness is an immediate re-escalation.`,
-        `إعادة تقييم الأعصاب: ${v.neuroStatus.ar}. نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp}، تشبع ${v.spo2}٪. أي هبوط في الوعي أو زيادة في الضعف تصعيد فوري مجدداً.`);
+        `إعادة تقييم الأعصاب: ${v.neuroStatus.ar}. نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp}، تشبع ${v.spo2}٪. أي هبوط في الوعي أو زيادة في الضعف تصعيد فوري مجدداً.`,
+      );
       break;
     }
     case 'handover': {
       if (state.handoverAt !== null) {
-        say(state, 'info', 'Handover already given. Update the receiving team with any new change.', 'تم التسليم بالفعل. حدّث الفريق المستلم بأي تغيير جديد.');
+        say(
+          state,
+          'info',
+          'Handover already given. Update the receiving team with any new change.',
+          'تم التسليم بالفعل. حدّث الفريق المستلم بأي تغيير جديد.',
+        );
       } else {
         state.handoverAt = t;
         const missing: string[] = [];
@@ -302,50 +372,80 @@ export function applyStrokeAction(input: StrokeState, action: StrokeActionId): S
         if (state.glucoseAt === null) missing.push('glucose result');
         if (state.nilByMouthAt === null) missing.push('nil-by-mouth status');
         if (missing.length > 0) {
-          say(state, 'warn',
+          say(
+            state,
+            'warn',
             `Handover given, but it is missing: ${missing.join(', ')}. Complete those now and update the team — in stroke, timing and safety status are the handover.`,
-            `تم التسليم، لكنه ينقصه عناصر أساسية. أكملها الآن وحدّث الفريق — في السكتة، التوقيت وحالة السلامة هما جوهر التسليم.`);
+            `تم التسليم، لكنه ينقصه عناصر أساسية. أكملها الآن وحدّث الفريق — في السكتة، التوقيت وحالة السلامة هما جوهر التسليم.`,
+          );
         } else {
-          say(state, 'good',
+          say(
+            state,
+            'good',
             'Structured handover complete: BE-FAST findings, last-known-well and onset, glucose result, nil-by-mouth status, medicines/allergies and current vitals. The receiving team can act without re-asking.',
-            'اكتمل التسليم المنظم: نتائج BE-FAST، آخر وقت طبيعي والبداية، نتيجة السكر، حالة الصيام عن الفم، الأدوية/الحساسية والعلامات الحالية. يستطيع الفريق المستلم التصرف دون إعادة السؤال.');
+            'اكتمل التسليم المنظم: نتائج BE-FAST، آخر وقت طبيعي والبداية، نتيجة السكر، حالة الصيام عن الفم، الأدوية/الحساسية والعلامات الحالية. يستطيع الفريق المستلم التصرف دون إعادة السؤال.',
+          );
         }
       }
       break;
     }
     case 'oralIntake': {
       if (state.oralIntakeAt !== null) {
-        say(state, 'info', 'Oral intake already happened in this run — keep nil by mouth from now and watch breathing closely.', 'حدث تناول بالفم بالفعل في هذه المحاولة — أبقِه صائماً من الآن وراقب التنفس عن قرب.');
+        say(
+          state,
+          'info',
+          'Oral intake already happened in this run — keep nil by mouth from now and watch breathing closely.',
+          'حدث تناول بالفم بالفعل في هذه المحاولة — أبقِه صائماً من الآن وراقب التنفس عن قرب.',
+        );
       } else {
         state.oralIntakeAt = t;
         state.safetyIssues += 1;
-        say(state, 'bad',
+        say(
+          state,
+          'bad',
           'Unsafe: drink/oral medicines given before swallow was assessed. After stroke, swallowing is often impaired and aspiration can follow. Stop oral intake, sit the patient up if safe, watch breathing and SpO2, keep nil by mouth and tell the senior at once.',
-          'غير آمن: أُعطي شراب/أدوية بالفم قبل تقييم البلع. بعد السكتة غالباً يضعف البلع وقد يحدث استنشاق. أوقف التناول بالفم، أجلس المريض إن كان آمناً، راقب التنفس والتشبع، أبقِه صائماً وأبلغ الأقدم فوراً.');
+          'غير آمن: أُعطي شراب/أدوية بالفم قبل تقييم البلع. بعد السكتة غالباً يضعف البلع وقد يحدث استنشاق. أوقف التناول بالفم، أجلس المريض إن كان آمناً، راقب التنفس والتشبع، أبقِه صائماً وأبلغ الأقدم فوراً.',
+        );
       }
       break;
     }
     case 'antithromboticEarly': {
       if (state.antithromboticEarlyAt !== null) {
-        say(state, 'info', 'An antithrombotic was already given early in this run — make sure the stroke team knows exactly what and when.', 'أُعطي مضاد تجلط مبكراً بالفعل في هذه المحاولة — تأكد أن فريق السكتة يعرف بالضبط ماذا ومتى.');
+        say(
+          state,
+          'info',
+          'An antithrombotic was already given early in this run — make sure the stroke team knows exactly what and when.',
+          'أُعطي مضاد تجلط مبكراً بالفعل في هذه المحاولة — تأكد أن فريق السكتة يعرف بالضبط ماذا ومتى.',
+        );
       } else {
         state.antithromboticEarlyAt = t;
         state.safetyIssues += 1;
-        say(state, 'bad',
+        say(
+          state,
+          'bad',
           'Unsafe: aspirin/blood thinner given before brain imaging. Until imaging excludes bleeding, antithrombotics can worsen a haemorrhagic stroke. These medicines are given only on senior / stroke-team direction after imaging, per local protocol. Tell the team immediately what was given.',
-          'غير آمن: أُعطي أسبرين/مسيل دم قبل تصوير الدماغ. حتى يستبعد التصوير النزيف، قد تفاقم مضادات التجلط سكتة نزفية. تُعطى هذه الأدوية فقط بتوجيه الأقدم / فريق السكتة بعد التصوير، حسب البروتوكول المحلي. أبلغ الفريق فوراً بما أُعطي.');
+          'غير آمن: أُعطي أسبرين/مسيل دم قبل تصوير الدماغ. حتى يستبعد التصوير النزيف، قد تفاقم مضادات التجلط سكتة نزفية. تُعطى هذه الأدوية فقط بتوجيه الأقدم / فريق السكتة بعد التصوير، حسب البروتوكول المحلي. أبلغ الفريق فوراً بما أُعطي.',
+        );
       }
       break;
     }
     case 'rapidBpLowering': {
       if (state.rapidBpLoweringAt !== null) {
-        say(state, 'info', 'BP was already rapidly lowered in this run — keep close neuro and BP monitoring and keep the senior informed.', 'خُفض الضغط بسرعة بالفعل في هذه المحاولة — واصل مراقبة الأعصاب والضغط عن قرب وأبقِ الأقدم على اطلاع.');
+        say(
+          state,
+          'info',
+          'BP was already rapidly lowered in this run — keep close neuro and BP monitoring and keep the senior informed.',
+          'خُفض الضغط بسرعة بالفعل في هذه المحاولة — واصل مراقبة الأعصاب والضغط عن قرب وأبقِ الأقدم على اطلاع.',
+        );
       } else {
         state.rapidBpLoweringAt = t;
         state.safetyIssues += 1;
-        say(state, 'bad',
+        say(
+          state,
+          'bad',
           'Unsafe: BP rapidly lowered on your own initiative. In acute stroke, blood-pressure management is a senior / local-protocol decision that depends on imaging — abrupt lowering can harm the vulnerable brain. Report what was done, monitor neuro status and BP closely, and re-escalate.',
-          'غير آمن: خُفض الضغط بسرعة بمبادرة منك. في السكتة الحادة، التعامل مع ضغط الدم قرار الأقدم / البروتوكول المحلي ويعتمد على التصوير — الخفض المفاجئ قد يضر الدماغ الهش. أبلغ عما حدث، راقب حالة الأعصاب والضغط عن قرب، وصعّد مجدداً.');
+          'غير آمن: خُفض الضغط بسرعة بمبادرة منك. في السكتة الحادة، التعامل مع ضغط الدم قرار الأقدم / البروتوكول المحلي ويعتمد على التصوير — الخفض المفاجئ قد يضر الدماغ الهش. أبلغ عما حدث، راقب حالة الأعصاب والضغط عن قرب، وصعّد مجدداً.',
+        );
       }
       break;
     }
@@ -361,15 +461,25 @@ export function tickStroke(input: StrokeState, dt: number): StrokeState {
 
   if (!state.warnedAt15Min && state.t >= 900 && state.escalatedAt === null) {
     state.warnedAt15Min = true;
-    say(state, 'warn',
+    say(
+      state,
+      'warn',
       '15 simulation-minutes gone and the stroke team has not been escalated to yet. Escalate now — recognition without escalation does not help the brain.',
-      'مرت 15 دقيقة محاكاة ولم يُصعَّد لفريق السكتة بعد. صعّد الآن — التعرف دون تصعيد لا يفيد الدماغ.');
+      'مرت 15 دقيقة محاكاة ولم يُصعَّد لفريق السكتة بعد. صعّد الآن — التعرف دون تصعيد لا يفيد الدماغ.',
+    );
   }
-  if (!state.warnedAt30Min && state.t >= STROKE_IMAGING_WINDOW_SECONDS && state.imagingAt === null) {
+  if (
+    !state.warnedAt30Min &&
+    state.t >= STROKE_IMAGING_WINDOW_SECONDS &&
+    state.imagingAt === null
+  ) {
     state.warnedAt30Min = true;
-    say(state, 'bad',
+    say(
+      state,
+      'bad',
       '30 simulation-minutes gone and urgent imaging has not started. In a real pathway this is a senior/stroke-team emergency — remove whatever is delaying the scanner and transfer now.',
-      'مرت 30 دقيقة محاكاة والتصوير العاجل لم يبدأ. في مسار حقيقي هذه حالة طارئة للأقدم/فريق السكتة — أزل ما يؤخر جهاز التصوير وانقل الآن.');
+      'مرت 30 دقيقة محاكاة والتصوير العاجل لم يبدأ. في مسار حقيقي هذه حالة طارئة للأقدم/فريق السكتة — أزل ما يؤخر جهاز التصوير وانقل الآن.',
+    );
   }
 
   // Imaging gate (deterministic teaching model): core pathway in
@@ -380,17 +490,23 @@ export function tickStroke(input: StrokeState, dt: number): StrokeState {
   if (state.phase === 'active' && coreAt !== null && state.t >= coreAt + 300) {
     state.phase = 'imaging';
     state.imagingPhaseAt = state.t;
-    say(state, 'good',
+    say(
+      state,
+      'good',
       'Patient is in the urgent imaging pathway in this simulation, with timing and findings handed over. Keep monitoring and repeat neuro observations — treatment decisions after imaging belong to the stroke team; real outcomes vary.',
-      'المريض في مسار التصوير العاجل في هذه المحاكاة، مع تسليم التوقيت والنتائج. واصل المراقبة وكرر ملاحظات الأعصاب — قرارات العلاج بعد التصوير لفريق السكتة؛ والنتائج الحقيقية تختلف.');
+      'المريض في مسار التصوير العاجل في هذه المحاكاة، مع تسليم التوقيت والنتائج. واصل المراقبة وكرر ملاحظات الأعصاب — قرارات العلاج بعد التصوير لفريق السكتة؛ والنتائج الحقيقية تختلف.',
+    );
   }
 
   if (state.t >= STROKE_MAX_SECONDS) {
     state.phase = 'ended';
     state.endedAt = state.t;
-    say(state, 'info',
+    say(
+      state,
+      'info',
       'Scenario window ended. In a real pathway, monitoring, senior review and stroke-unit care continue per local protocol — review the debrief for what to improve.',
-      'انتهت نافذة السيناريو. في مسار حقيقي تستمر المراقبة ومراجعة الأقدم ورعاية وحدة السكتة حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.');
+      'انتهت نافذة السيناريو. في مسار حقيقي تستمر المراقبة ومراجعة الأقدم ورعاية وحدة السكتة حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.',
+    );
   }
   return state;
 }
@@ -407,39 +523,72 @@ export function endStrokeScenario(input: StrokeState): StrokeState {
 /** Next-step guidance prompt, derived from the checklist. */
 export function nextStrokePrompt(state: StrokeState): Bilingual {
   if (state.phase === 'imaging') {
-    return { en: 'In the imaging pathway — repeat neuro observations, then finish for your debrief.', ar: 'في مسار التصوير — كرر ملاحظات الأعصاب ثم أنهِ لترى تقييمك.' };
+    return {
+      en: 'In the imaging pathway — repeat neuro observations, then finish for your debrief.',
+      ar: 'في مسار التصوير — كرر ملاحظات الأعصاب ثم أنهِ لترى تقييمك.',
+    };
   }
   if (state.phase === 'ended') {
     return { en: 'Scenario ended — review your debrief.', ar: 'انتهى السيناريو — راجع تقييمك.' };
   }
   if (state.beFastAt === null) {
-    return { en: 'Assess BE-FAST + ABCDE vitals — recognise stroke fast.', ar: 'قيّم BE-FAST + علامات ABCDE — تعرّف على السكتة بسرعة.' };
+    return {
+      en: 'Assess BE-FAST + ABCDE vitals — recognise stroke fast.',
+      ar: 'قيّم BE-FAST + علامات ABCDE — تعرّف على السكتة بسرعة.',
+    };
   }
   if (state.lastKnownWellAt === null) {
-    return { en: 'Ask the witness: when was the patient last completely normal?', ar: 'اسأل الشاهد: متى كان المريض طبيعياً تماماً آخر مرة؟' };
+    return {
+      en: 'Ask the witness: when was the patient last completely normal?',
+      ar: 'اسأل الشاهد: متى كان المريض طبيعياً تماماً آخر مرة؟',
+    };
   }
   if (state.escalatedAt === null) {
-    return { en: 'Escalate now (SBAR): say "I suspect acute stroke".', ar: 'صعّد الآن (SBAR): قل «أشتبه في سكتة حادة».' };
+    return {
+      en: 'Escalate now (SBAR): say "I suspect acute stroke".',
+      ar: 'صعّد الآن (SBAR): قل «أشتبه في سكتة حادة».',
+    };
   }
   if (state.glucoseAt === null) {
-    return { en: 'Check capillary glucose — without delaying imaging.', ar: 'افحص سكر الدم الشعيري — دون تأخير التصوير.' };
+    return {
+      en: 'Check capillary glucose — without delaying imaging.',
+      ar: 'افحص سكر الدم الشعيري — دون تأخير التصوير.',
+    };
   }
   if (state.nilByMouthAt === null) {
-    return { en: 'Keep nil by mouth — aspiration caution.', ar: 'أبقِه صائماً عن الفم — احذر الاستنشاق.' };
+    return {
+      en: 'Keep nil by mouth — aspiration caution.',
+      ar: 'أبقِه صائماً عن الفم — احذر الاستنشاق.',
+    };
   }
   if (state.imagingAt === null) {
-    return { en: 'Urgent brain imaging now — do not let anything delay transfer.', ar: 'تصوير دماغ عاجل الآن — لا تدع شيئاً يؤخر النقل.' };
+    return {
+      en: 'Urgent brain imaging now — do not let anything delay transfer.',
+      ar: 'تصوير دماغ عاجل الآن — لا تدع شيئاً يؤخر النقل.',
+    };
   }
   if (state.bpCautionAt === null) {
-    return { en: 'Measure and report BP — no rapid lowering on your own.', ar: 'قِس الضغط وأبلغ عنه — لا خفض سريعاً بنفسك.' };
+    return {
+      en: 'Measure and report BP — no rapid lowering on your own.',
+      ar: 'قِس الضغط وأبلغ عنه — لا خفض سريعاً بنفسك.',
+    };
   }
   if (state.neuroReassessCount === 0) {
-    return { en: 'Repeat neuro observations and vitals.', ar: 'كرر ملاحظات الأعصاب والعلامات الحيوية.' };
+    return {
+      en: 'Repeat neuro observations and vitals.',
+      ar: 'كرر ملاحظات الأعصاب والعلامات الحيوية.',
+    };
   }
   if (state.handoverAt === null) {
-    return { en: 'Give a structured handover: findings, timing, glucose, NPO.', ar: 'قدّم تسليماً منظماً: النتائج، التوقيت، السكر، الصيام.' };
+    return {
+      en: 'Give a structured handover: findings, timing, glucose, NPO.',
+      ar: 'قدّم تسليماً منظماً: النتائج، التوقيت، السكر، الصيام.',
+    };
   }
-  return { en: 'Keep monitoring; re-escalate at once if consciousness or weakness worsens.', ar: 'واصل المراقبة؛ صعّد فوراً إن ساء الوعي أو الضعف.' };
+  return {
+    en: 'Keep monitoring; re-escalate at once if consciousness or weakness worsens.',
+    ar: 'واصل المراقبة؛ صعّد فوراً إن ساء الوعي أو الضعف.',
+  };
 }
 
 export interface StrokeScoreReport {
@@ -449,12 +598,8 @@ export interface StrokeScoreReport {
   outcome: 'transferred-for-imaging' | 'not-transferred';
 }
 
-const timed = (
-  at: number | null,
-  fullBy: number,
-  halfBy: number,
-  max: number,
-): number => (at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4));
+const timed = (at: number | null, fullBy: number, halfBy: number, max: number): number =>
+  at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4);
 
 const atText = (at: number | null): Bilingual =>
   at === null
@@ -473,28 +618,40 @@ export function scoreStrokeScenario(state: StrokeState): StrokeScoreReport {
   const decisions: DecisionScore[] = [
     {
       id: 'recognise-befast',
-      label: { en: 'Recognise: BE-FAST + ABCDE vitals early', ar: 'التعرف: BE-FAST + علامات ABCDE مبكراً' },
+      label: {
+        en: 'Recognise: BE-FAST + ABCDE vitals early',
+        ar: 'التعرف: BE-FAST + علامات ABCDE مبكراً',
+      },
       points: timed(state.beFastAt, 300, 600, 15),
       maxPoints: 15,
       detail: atText(state.beFastAt),
     },
     {
       id: 'last-known-well',
-      label: { en: 'Establish last-known-well + key history', ar: 'تحديد آخر وقت طبيعي + التاريخ المهم' },
+      label: {
+        en: 'Establish last-known-well + key history',
+        ar: 'تحديد آخر وقت طبيعي + التاريخ المهم',
+      },
       points: timed(state.lastKnownWellAt, 600, 1200, 10),
       maxPoints: 10,
       detail: atText(state.lastKnownWellAt),
     },
     {
       id: 'escalate',
-      label: { en: 'Escalate to senior / stroke team (SBAR)', ar: 'التصعيد للأقدم / فريق السكتة (SBAR)' },
+      label: {
+        en: 'Escalate to senior / stroke team (SBAR)',
+        ar: 'التصعيد للأقدم / فريق السكتة (SBAR)',
+      },
       points: timed(state.escalatedAt, 600, 1200, 15),
       maxPoints: 15,
       detail: atText(state.escalatedAt),
     },
     {
       id: 'glucose',
-      label: { en: 'Capillary glucose check (mimic check, no imaging delay)', ar: 'فحص سكر الدم الشعيري (فحص محاكاة، دون تأخير التصوير)' },
+      label: {
+        en: 'Capillary glucose check (mimic check, no imaging delay)',
+        ar: 'فحص سكر الدم الشعيري (فحص محاكاة، دون تأخير التصوير)',
+      },
       points: timed(state.glucoseAt, 900, 1800, 10),
       maxPoints: 10,
       detail: atText(state.glucoseAt),
@@ -510,24 +667,26 @@ export function scoreStrokeScenario(state: StrokeState): StrokeScoreReport {
       id: 'imaging',
       label: { en: 'Urgent brain imaging without delay', ar: 'تصوير دماغ عاجل دون تأخير' },
       points:
-        state.imagingAt === null
-          ? 0
-          : state.imagingAt <= STROKE_IMAGING_WINDOW_SECONDS
-            ? 20
-            : 10,
+        state.imagingAt === null ? 0 : state.imagingAt <= STROKE_IMAGING_WINDOW_SECONDS ? 20 : 10,
       maxPoints: 20,
       detail: atText(state.imagingAt),
     },
     {
       id: 'bp-caution',
-      label: { en: 'BP measured + reported, no rapid self-lowering', ar: 'قياس الضغط والإبلاغ عنه، دون خفض سريع ذاتي' },
+      label: {
+        en: 'BP measured + reported, no rapid self-lowering',
+        ar: 'قياس الضغط والإبلاغ عنه، دون خفض سريع ذاتي',
+      },
       points: state.bpCautionAt === null ? 0 : 5,
       maxPoints: 5,
       detail: atText(state.bpCautionAt),
     },
     {
       id: 'reassess-handover',
-      label: { en: 'Repeat neuro observations + structured handover', ar: 'تكرار ملاحظات الأعصاب + تسليم منظم' },
+      label: {
+        en: 'Repeat neuro observations + structured handover',
+        ar: 'تكرار ملاحظات الأعصاب + تسليم منظم',
+      },
       points: reassessHandoverPoints,
       maxPoints: 5,
       detail: {
@@ -544,8 +703,14 @@ export function scoreStrokeScenario(state: StrokeState): StrokeScoreReport {
       points: Math.max(0, 10 - state.safetyIssues * 4),
       maxPoints: 10,
       detail: {
-        en: state.safetyIssues === 0 ? 'No unsafe action taken' : `${state.safetyIssues} unsafe action(s) taken`,
-        ar: state.safetyIssues === 0 ? 'لم يُتخذ أي تصرف غير آمن' : `اتُّخذ ${state.safetyIssues} تصرف غير آمن`,
+        en:
+          state.safetyIssues === 0
+            ? 'No unsafe action taken'
+            : `${state.safetyIssues} unsafe action(s) taken`,
+        ar:
+          state.safetyIssues === 0
+            ? 'لم يُتخذ أي تصرف غير آمن'
+            : `اتُّخذ ${state.safetyIssues} تصرف غير آمن`,
       },
     },
   ];

@@ -67,9 +67,7 @@ describe('DebriefReflection', () => {
     await TestRenderer.act(async () => {
       (inputs[2].props.onChangeText as (t: string) => void)('Take cultures before antibiotics');
     });
-    const save = root.findAll(
-      (node) => node.props.accessibilityLabel === 'Save reflection',
-    )[0];
+    const save = root.findAll((node) => node.props.accessibilityLabel === 'Save reflection')[0];
     expect(save.props.disabled).toBe(false);
     await TestRenderer.act(async () => {
       (save.props.onPress as () => void)();
@@ -87,15 +85,123 @@ describe('DebriefReflection', () => {
     unmount();
   });
 
+  it('shows weak-decision study plan with working lesson/quiz buttons and strengths', async () => {
+    const navigate = jest.fn();
+    const { root, unmount } = await render(
+      <ProgressProvider>
+        <DebriefReflection
+          scenarioId="sepsis"
+          score={19}
+          maxScore={45}
+          outcome="deteriorating"
+          decisions={[
+            {
+              id: 'recognise',
+              label: { en: 'Recognised sepsis', ar: 'تعرّف على الإنتان' },
+              points: 15,
+              maxPoints: 15,
+            },
+            {
+              id: 'antibiotics',
+              label: { en: 'Antibiotics on time', ar: 'المضادات في وقتها' },
+              points: 0,
+              maxPoints: 20,
+            },
+            {
+              id: 'oxygen',
+              label: { en: 'Oxygen', ar: 'الأكسجين' },
+              points: 4,
+              maxPoints: 10,
+            },
+          ]}
+          navigation={{ navigate }}
+        />
+      </ProgressProvider>,
+    );
+    const text = allText(root);
+    expect(text).toContain('Your study plan from this run');
+    expect(text).toContain('خطة مذاكرتك من هذه المحاولة');
+    expect(text).toContain('Strengths: Recognised sepsis (100%)');
+    expect(text).toContain('Missed');
+    expect(text).toContain('0/20 points');
+    expect(text).toContain('Weak');
+    expect(text).toContain('4/10 points');
+    // Real catalog lesson for the weak sepsis decisions, EN + AR underneath.
+    expect(text).toContain('Septic Shock: Early Recognition and the Sepsis Bundle');
+    expect(text).toContain('الساعة الأولى تحدد');
+    expect(text).toContain('and take its quiz, then re-run this scenario.');
+    expect(text).toContain('Educational simulation only');
+
+    const lessonButtons = root.findAll(
+      (node) =>
+        typeof node.props.accessibilityLabel === 'string' &&
+        (node.props.accessibilityLabel as string).startsWith('Open lesson:'),
+    );
+    const quizButtons = root.findAll(
+      (node) =>
+        typeof node.props.accessibilityLabel === 'string' &&
+        (node.props.accessibilityLabel as string).startsWith('Take quiz:'),
+    );
+    expect(lessonButtons.length).toBeGreaterThan(0);
+    expect(quizButtons.length).toBeGreaterThan(0);
+    await TestRenderer.act(async () => {
+      (lessonButtons[0].props.onPress as () => void)();
+    });
+    expect(navigate).toHaveBeenCalledWith('LessonDetail', { lessonId: 'NV-L14-015' });
+    await TestRenderer.act(async () => {
+      (quizButtons[0].props.onPress as () => void)();
+    });
+    expect(navigate).toHaveBeenCalledWith('QuizRunner', { setId: 'quiz-NV-L14-015' });
+    unmount();
+  });
+
+  it('shows the plan without dead buttons when navigation is absent, and no plan without decisions', async () => {
+    const noNav = await render(
+      <ProgressProvider>
+        <DebriefReflection
+          scenarioId="sepsis"
+          score={0}
+          maxScore={20}
+          outcome="deteriorating"
+          decisions={[
+            {
+              id: 'antibiotics',
+              label: { en: 'Antibiotics on time', ar: 'المضادات في وقتها' },
+              points: 0,
+              maxPoints: 20,
+            },
+          ]}
+        />
+      </ProgressProvider>,
+    );
+    expect(allText(noNav.root)).toContain('Your study plan from this run');
+    expect(
+      noNav.root.findAll(
+        (node) =>
+          typeof node.props.accessibilityLabel === 'string' &&
+          ((node.props.accessibilityLabel as string).startsWith('Open lesson:') ||
+            (node.props.accessibilityLabel as string).startsWith('Take quiz:')),
+      ),
+    ).toHaveLength(0);
+    noNav.unmount();
+
+    const noDecisions = await render(
+      <ProgressProvider>
+        <DebriefReflection scenarioId="sepsis" score={80} maxScore={100} outcome="stabilising" />
+      </ProgressProvider>,
+    );
+    expect(allText(noDecisions.root)).not.toContain('Your study plan from this run');
+    expect(allText(noDecisions.root)).toContain('Reflect before you retry');
+    noDecisions.unmount();
+  });
+
   it('save stays disabled with no answers (no empty fake reflection)', async () => {
     const { root, unmount } = await render(
       <ProgressProvider>
         <DebriefReflection scenarioId="code-blue" score={40} maxScore={100} outcome="no-rosc" />
       </ProgressProvider>,
     );
-    const save = root.findAll(
-      (node) => node.props.accessibilityLabel === 'Save reflection',
-    )[0];
+    const save = root.findAll((node) => node.props.accessibilityLabel === 'Save reflection')[0];
     expect(save.props.disabled).toBe(true);
     unmount();
   });
@@ -109,7 +215,10 @@ describe('StudyPlanPedagogyCard', () => {
         level: 1,
         levelName: 'Foundations',
       })),
-      quizSets: [{ id: 'q1', level: 1 }, { id: 'q2', level: 1 }],
+      quizSets: [
+        { id: 'q1', level: 1 },
+        { id: 'q2', level: 1 },
+      ],
       completedLessonIds: ['L1-0', 'L1-1'],
       quizAttempts: [{ setId: 'q1', pct: 50 }],
       reviewItems: [{ setId: 'q1', dueDay: '2026-12-07' }],

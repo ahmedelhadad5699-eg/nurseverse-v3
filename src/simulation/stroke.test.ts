@@ -16,11 +16,7 @@ import {
   tickStroke,
   type StrokeState,
 } from './strokeEngine';
-import {
-  STROKE_ACTIONS,
-  STROKE_DISCLAIMER,
-  STROKE_RELATED_LESSON_IDS,
-} from './strokeScenario';
+import { STROKE_ACTIONS, STROKE_DISCLAIMER, STROKE_RELATED_LESSON_IDS } from './strokeScenario';
 import { lessonMeta } from '../data/catalog-index';
 
 function advance(state: StrokeState, seconds: number): StrokeState {

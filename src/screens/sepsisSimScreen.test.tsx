@@ -80,10 +80,7 @@ describe('Sepsis simulation via scenario picker', () => {
     await pressByLabel(root, 'Monitor urine output + fluid balance');
     await pressByLabel(root, 'Identify the likely infection source');
     expect(allText(root)).toMatch(/Chest infection/);
-    await pressByLabel(
-      root,
-      'Chest infection — cough, fever, fast breathing, low SpO₂',
-    );
+    await pressByLabel(root, 'Chest infection — cough, fever, fast breathing, low SpO₂');
     await pressByLabel(root, 'Reassess vitals + response, re-escalate if worse');
     await pressByLabel(root, 'End scenario and see debrief');
 

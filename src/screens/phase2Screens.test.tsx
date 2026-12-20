@@ -59,8 +59,7 @@ async function render(element: React.ReactElement): Promise<{ root: Node; unmoun
 
 async function pressByLabel(root: Node, label: string): Promise<void> {
   const candidates = root.findAll(
-    (node) =>
-      node.props.accessibilityLabel === label && typeof node.props.onPress === 'function',
+    (node) => node.props.accessibilityLabel === label && typeof node.props.onPress === 'function',
   );
   if (candidates.length === 0) throw new Error(`No pressable found for label: ${label}`);
   await TestRenderer.act(async () => {
@@ -103,9 +102,7 @@ beforeEach(async () => {
 describe('SkillGalaxyScreen', () => {
   it('renders 18 real nodes and opens a recommended-later level anyway', async () => {
     const navigation = { navigate: jest.fn(), goBack: jest.fn() };
-    const { root, unmount } = await render(
-      <SkillGalaxyScreen navigation={navigation as never} />,
-    );
+    const { root, unmount } = await render(<SkillGalaxyScreen navigation={navigation as never} />);
     let text = allText(root);
     expect(text).toContain('Skill Galaxy');
     expect(text).toContain('0 of 18 levels lit');
@@ -225,9 +222,7 @@ describe('entry points', () => {
 
   it('Learning Path links to Skill Galaxy and Body Map', async () => {
     const navigation = { navigate: jest.fn(), goBack: jest.fn(), setOptions: jest.fn() };
-    const { root, unmount } = await render(
-      <LearningPathScreen navigation={navigation as never} />,
-    );
+    const { root, unmount } = await render(<LearningPathScreen navigation={navigation as never} />);
     await pressByLabel(root, 'Open Skill Galaxy competency map');
     expect(navigation.navigate).toHaveBeenCalledWith('SkillGalaxy');
     await pressByLabel(root, 'Open Body Map Explorer');

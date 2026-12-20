@@ -16,10 +16,7 @@ import {
   tickAnaphylaxis,
   type AnaphylaxisState,
 } from './anaphylaxisEngine';
-import {
-  ANAPHYLAXIS_DISCLAIMER,
-  ANAPHYLAXIS_RELATED_LESSON_IDS,
-} from './anaphylaxisScenario';
+import { ANAPHYLAXIS_DISCLAIMER, ANAPHYLAXIS_RELATED_LESSON_IDS } from './anaphylaxisScenario';
 import { lessonMeta } from '../data/catalog-index';
 
 function advance(state: AnaphylaxisState, seconds: number): AnaphylaxisState {

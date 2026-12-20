@@ -2,8 +2,11 @@
  * Phase 8 local-data inventory/export: every key the app writes is
  * inventoried, export redacts credentials, sync labelling is honest.
  */
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   buildLocalDataExport,
+  collectLocalDataExport,
+  eraseAllLocalData,
   localDataExportFilename,
   redactSecrets,
   LOCAL_DATA_INVENTORY,
@@ -12,9 +15,13 @@ import {
 import { SUPABASE_AUTH_STORAGE_KEY } from '../backend/config';
 
 describe('local data inventory', () => {
-  it('covers all 19 NurseVerse keys plus the Supabase auth session', () => {
+  it('covers all 34 NurseVerse keys (exam courses: + enrolment/module progress) (Phase 22: + reminders last-fired, onboarding state; storage migration: + 3 quarantine keys; error monitoring: + error log + reporting prefs; perf vitals: + perf measurements) plus the Supabase auth session', () => {
     const nurseverseKeys = RESET_STORAGE_KEYS.filter((k) => k.startsWith('@nurseverse/'));
-    expect(nurseverseKeys).toHaveLength(19);
+    expect(nurseverseKeys).toHaveLength(34);
+    expect(RESET_STORAGE_KEYS).toContain('@nurseverse/error-log/v1');
+    expect(RESET_STORAGE_KEYS).toContain('@nurseverse/error-reporting/v1');
+    expect(RESET_STORAGE_KEYS).toContain('@nurseverse/perf-vitals/v1');
+    expect(RESET_STORAGE_KEYS).toContain('@nurseverse/exam-courses/v1');
     expect(RESET_STORAGE_KEYS).toContain(SUPABASE_AUTH_STORAGE_KEY);
     expect(new Set(RESET_STORAGE_KEYS).size).toBe(RESET_STORAGE_KEYS.length);
     for (const entry of LOCAL_DATA_INVENTORY) {
@@ -69,9 +76,55 @@ describe('data export', () => {
     ).toEqual({ a: 1, nested: { keep: true } });
   });
 
+  it('redactSecrets keeps learner fields that merely contain pin/secret substrings', () => {
+    expect(
+      redactSecrets({
+        pinnedPostIds: ['p1'],
+        shippingAddress: 'Cairo',
+        spineAssessment: 'normal',
+        secretionNotes: 'clear',
+        pinHash: 'x',
+        access_token: 'x',
+        accesstoken: 'x',
+        passwordValue: 'x',
+        ownerPin: 'x',
+        apiSecret: 'x',
+      }),
+    ).toEqual({
+      pinnedPostIds: ['p1'],
+      shippingAddress: 'Cairo',
+      spineAssessment: 'normal',
+      secretionNotes: 'clear',
+    });
+  });
+
+  it('filename survives an invalid date instead of throwing', () => {
+    expect(localDataExportFilename(new Date('not-a-date'))).toMatch(
+      /^nurseverse-data-export-\d{4}-\d{2}-\d{2}\.json$/,
+    );
+  });
+
   it('filename is dated JSON', () => {
     expect(localDataExportFilename(new Date('2026-12-06T12:00:00Z'))).toBe(
       'nurseverse-data-export-2026-12-06.json',
     );
+  });
+});
+
+describe('teach-back per-lesson keys', () => {
+  it('are included in export and erased by full reset', async () => {
+    await AsyncStorage.clear();
+    await AsyncStorage.setItem(
+      'nurseverse:teachback:v1:NV-L01-001',
+      JSON.stringify({ done: ['a'] }),
+    );
+    await AsyncStorage.setItem('@nurseverse/settings/v1', JSON.stringify({ theme: 'dark' }));
+    const doc = await collectLocalDataExport('2026-12-12T00:00:00.000Z');
+    const entry = doc.entries.find((e) => e.key === 'nurseverse:teachback:v1:NV-L01-001');
+    expect(entry?.present).toBe(true);
+    expect(entry?.value).toEqual({ done: ['a'] });
+    await eraseAllLocalData();
+    expect(await AsyncStorage.getItem('nurseverse:teachback:v1:NV-L01-001')).toBeNull();
+    expect(await AsyncStorage.getItem('@nurseverse/settings/v1')).toBeNull();
   });
 });

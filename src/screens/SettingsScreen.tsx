@@ -6,17 +6,26 @@ import {
   Switch,
   Text,
   TextInput,
+  Image,
   TouchableOpacity,
   View,
 } from 'react-native';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import { CONTENT_WIDTH, COLORS, FONT_SIZE, SPACING, sharedStyles, RADIUS } from '../theme';
 import Card from '../components/Card';
+import Button from '../components/Button';
 import { initials, useProfileOptional } from '../state/ProfileContext';
+import Chip from '../components/Chip';
+import { applyAppearance } from '../ui/appearance';
+import { pickProfilePhoto } from '../ui/profilePhoto';
 import { loadValidStudentSession, signOutEverywhere } from '../student/account';
 import { changeMyPassword, deleteMyAccount } from '../student/remote';
 import { collectLocalDataExport, deliverLocalDataExport } from '../state/localData';
-import { downloadContentForOffline, offlineDownloadControlled, offlineDownloadSupported } from '../offline/contentCache';
+import {
+  downloadContentForOffline,
+  offlineDownloadControlled,
+  offlineDownloadSupported,
+} from '../offline/contentCache';
 import { useProgressOptional } from '../state/ProgressContext';
 import { useStore } from '../state/StoreContext';
 import { useForumOptional } from '../state/ForumContext';
@@ -30,6 +39,10 @@ import {
   saveSettings,
   type AppSettings,
 } from '../state/settings';
+import ReminderCard from '../reminders/ReminderCard';
+import ErrorLogCard from '../reliability/ErrorLogCard';
+import PerfVitalsCard from '../reliability/PerfVitalsCard';
+import { requestReminderPermission } from '../reminders/reminderWorker';
 
 interface SettingsScreenProps {
   navigation?: AuthNavigation;
@@ -52,7 +65,8 @@ interface SettingsScreenProps {
  * erases device data and sessions, not the server account.
  */
 export function SettingsDetail({ navigation }: SettingsScreenProps) {
-  const { profile, signedIn, signOut, clearProfile, changePin } = useProfileOptional();
+  const { profile, signedIn, signOut, clearProfile, changePin, updateProfile } =
+    useProfileOptional();
   const { resetProgress } = useProgressOptional();
   const store = useStore();
   const forum = useForumOptional();
@@ -100,6 +114,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
   useEffect(() => {
     if (!hasLoadedRef.current) return;
     void saveSettings(settings);
+    applyAppearance(settings);
   }, [settings]);
 
   const toggleExpanded = (id: string) => {
@@ -264,7 +279,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
     onPress?: () => void,
   ) => (
     <View key={id} style={styles.row}>
-      <TouchableOpacity activeOpacity={0.85}
+      <TouchableOpacity
+        activeOpacity={0.85}
         style={styles.rowPressable}
         onPress={onPress ?? (() => toggleExpanded(id))}
         accessibilityRole="button"
@@ -287,7 +303,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       contentContainerStyle={styles.content}
       showsVerticalScrollIndicator={false}
     >
-      <Text style={styles.headerTitle} accessibilityRole="header">Settings</Text>
+      <Text style={styles.headerTitle} accessibilityRole="header">
+        Settings
+      </Text>
       <Text style={styles.headerSub}>Your profile, preferences and local data.</Text>
 
       {/* Profile header card */}
@@ -295,7 +313,15 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {profile ? (
           <>
             <View style={styles.avatar}>
-              <Text style={styles.avatarText}>{initials(profile.name)}</Text>
+              {profile.avatarDataUrl ? (
+                <Image
+                  source={{ uri: profile.avatarDataUrl }}
+                  style={{ width: '100%', height: '100%', borderRadius: 32 }}
+                  accessibilityLabel="Profile photo"
+                />
+              ) : (
+                <Text style={styles.avatarText}>{initials(profile.name)}</Text>
+              )}
             </View>
             <View style={styles.profileText}>
               <Text style={styles.profileName}>{profile.name}</Text>
@@ -304,28 +330,69 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
                 {signedIn ? 'Learn · Grow · Become a Nurse' : 'Signed out on this device'}
               </Text>
             </View>
-            <TouchableOpacity activeOpacity={0.85}
+            <Button
+              variant="ghost"
+              size="sm"
+              label="✎ Edit Profile ›"
               style={styles.editButton}
-              onPress={() => navigation?.navigate('Profile')} accessibilityRole="button">
-              <Text style={styles.editButtonText}>✎ Edit Profile ›</Text>
-            </TouchableOpacity>
+              onPress={() => navigation?.navigate('Profile')}
+            />
           </>
         ) : (
           <View style={styles.profileText}>
             <Text style={styles.profileName}>No local profile yet</Text>
-            <Text style={styles.profileRole}>Create one — profile on-device; progress & competency sync when signed in.</Text>
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.primaryButton, styles.createButton]}
-              onPress={() => navigation?.navigate('CreateAccount')} accessibilityRole="button">
-              <Text style={sharedStyles.primaryButtonText}>Create your account</Text>
-            </TouchableOpacity>
+            <Text style={styles.profileRole}>
+              Create one — profile on-device; progress & competency sync when signed in.
+            </Text>
+            <Button
+              label="Create your account"
+              size="lg"
+              style={styles.createButton}
+              onPress={() => navigation?.navigate('CreateAccount')}
+            />
           </View>
         )}
       </Card>
 
       {/* Account */}
-      <Text style={styles.sectionTitle} accessibilityRole="header">Account</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        Account
+      </Text>
       <Card style={styles.groupCard}>
+        {settingRow(
+          'profile-photo',
+          'Profile Photo',
+          profile?.avatarDataUrl ? 'Change or remove your photo' : 'Upload a profile photo',
+          undefined,
+          () => toggleExpanded('profile-photo'),
+        )}
+        {expanded === 'profile-photo' ? (
+          <View style={styles.expanded}>
+            <Text style={styles.expandedText}>
+              صورة البروفايل — stored on this device only, cropped square.
+            </Text>
+            <Button
+              label={profile?.avatarDataUrl ? 'Change photo' : 'Upload photo'}
+              size="lg"
+              fullWidth
+              style={styles.inlineButton}
+              onPress={() => {
+                void pickProfilePhoto().then((uri) => {
+                  if (uri) updateProfile({ avatarDataUrl: uri });
+                });
+              }}
+            />
+            {profile?.avatarDataUrl ? (
+              <Button
+                variant="ghost"
+                label="Remove photo"
+                fullWidth
+                style={styles.inlineButton}
+                onPress={() => updateProfile({ avatarDataUrl: undefined })}
+              />
+            ) : null}
+          </View>
+        ) : null}
         {settingRow(
           'personal',
           'Personal Information',
@@ -345,8 +412,7 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             <Text style={styles.expandedText}>
               This password unlocks this device (only a hash is stored here) and, when you are
               signed in to your account, is changed on the server too. There is no two-factor
-              authentication yet. Session tokens are stored in app storage, which is not
-              encrypted.
+              authentication yet. Session tokens are stored in app storage, which is not encrypted.
             </Text>
             <Text style={styles.label}>Current PIN</Text>
             <TextInput
@@ -357,7 +423,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false} accessibilityLabel="Current PIN" />
+              autoCorrect={false}
+              accessibilityLabel="Current PIN"
+            />
             <Text style={styles.label}>New PIN</Text>
             <TextInput
               style={sharedStyles.input}
@@ -367,7 +435,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false} accessibilityLabel="New password — 8+ characters" />
+              autoCorrect={false}
+              accessibilityLabel="New password — 8+ characters"
+            />
             <Text style={styles.label}>Confirm New PIN</Text>
             <TextInput
               style={sharedStyles.input}
@@ -377,14 +447,26 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholderTextColor={COLORS.mutedDark}
               secureTextEntry
               autoCapitalize="none"
-              autoCorrect={false} accessibilityLabel="Confirm new PIN" />
-            {pinError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{pinError}</Text> : null}
-            {pinMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{pinMessage}</Text> : null}
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.primaryButton, styles.inlineButton]}
-              onPress={() => void handleChangePin()} accessibilityRole="button">
-              <Text style={sharedStyles.primaryButtonText}>Change password</Text>
-            </TouchableOpacity>
+              autoCorrect={false}
+              accessibilityLabel="Confirm new PIN"
+            />
+            {pinError ? (
+              <Text style={styles.error} accessibilityLiveRegion="assertive">
+                {pinError}
+              </Text>
+            ) : null}
+            {pinMessage ? (
+              <Text style={styles.success} accessibilityLiveRegion="polite">
+                {pinMessage}
+              </Text>
+            ) : null}
+            <Button
+              label="Change password"
+              size="lg"
+              fullWidth
+              style={styles.inlineButton}
+              onPress={() => void handleChangePin()}
+            />
           </View>
         ) : null}
         {settingRow(
@@ -397,21 +479,23 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'local-account' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              No payment method to manage. Your profile details, store library and forum posts
-              live on this device; your account email, competency record and synced progress
-              live on the server when you are signed in.
+              No payment method to manage. Your profile details, store library and forum posts live
+              on this device; your account email, competency record and synced progress live on the
+              server when you are signed in.
             </Text>
           </View>
         ) : null}
       </Card>
 
       {/* App Preferences */}
-      <Text style={styles.sectionTitle} accessibilityRole="header">App Preferences</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        App Preferences
+      </Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'notifications',
           'Notifications',
-          'In-app updates from your progress — no push notifications yet',
+          'In-app updates from your progress, plus your local study reminder',
           <Switch
             value={settings.notificationsEnabled}
             onValueChange={(value) =>
@@ -419,15 +503,18 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
             }
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
             thumbColor={COLORS.white}
-            accessibilityLabel="Notifications preference. No push notifications are sent yet." accessibilityRole="switch" />,
+            accessibilityLabel="Notifications. Master switch for in-app updates and the local study reminder."
+            accessibilityRole="switch"
+          />,
           () => toggleExpanded('notifications'),
         )}
         {expanded === 'notifications' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              This switch records your preference on this device. NurseVerse does not send
-              push notifications yet; the Notifications screen shows updates derived from
-              your own progress.
+              Master switch on this device. The Notifications screen shows updates derived from your
+              own progress, and your daily study reminder (below) fires locally while NurseVerse is
+              open — only after you allow notification permission. There is no push server, so
+              nothing can wake a closed app.
             </Text>
           </View>
         ) : null}
@@ -435,15 +522,63 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           'appearance',
           'Appearance',
           'Dark mode, language, theme',
-          <Text style={styles.valueBadge}>Dark Mode</Text>,
+          <Text style={styles.valueBadge}>
+            {settings.themeMode === 'light'
+              ? 'Light'
+              : settings.themeMode === 'system'
+                ? 'System'
+                : 'Dark'}
+          </Text>,
           () => toggleExpanded('appearance'),
         )}
         {expanded === 'appearance' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              The dark navy theme (#04101F + #00E5FF) is locked for the whole app — there is no
-              light mode.
+              Theme / المظهر — applies to the whole app and is saved on this device.
             </Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+              {(
+                [
+                  ['dark', 'Dark · داكن'],
+                  ['light', 'Light · فاتح'],
+                  ['system', 'System · النظام'],
+                ] as const
+              ).map(([mode, label]) => (
+                <Chip
+                  key={mode}
+                  label={label}
+                  selected={settings.themeMode === mode}
+                  onPress={() => setSettings((prev) => ({ ...prev, themeMode: mode }))}
+                />
+              ))}
+            </View>
+            {(
+              [
+                ['largerText', 'Larger text · نص أكبر'],
+                ['reduceMotion', 'Reduce motion · تقليل الحركة'],
+                ['highContrast', 'High contrast · تباين عالٍ'],
+              ] as const
+            ).map(([key, label]) => (
+              <View
+                key={key}
+                style={{
+                  flexDirection: 'row',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  marginTop: 12,
+                }}
+              >
+                <Text style={styles.rowTitle}>{label}</Text>
+                <Switch
+                  value={settings[key]}
+                  onValueChange={(value) => setSettings((prev) => ({ ...prev, [key]: value }))}
+                  trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
+                  thumbColor={COLORS.white}
+                  accessibilityLabel={label}
+                  accessibilityRole="switch"
+                />
+              </View>
+            ))}
           </View>
         ) : null}
         {settingRow(
@@ -456,8 +591,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'language' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              English first, with an Arabic explanation underneath — the same bilingual style
-              across the whole app. There is no separate language switch.
+              English first, with an Arabic explanation underneath — the same bilingual style across
+              the whole app. There is no separate language switch.
             </Text>
           </View>
         ) : null}
@@ -472,29 +607,37 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
               Export, erase and account deletion are in “Your Data & Privacy” below. The export
-              lists every on-device record, marks what syncs vs what stays local-only, and
-              redacts session tokens and password/PIN hashes.
+              lists every on-device record, marks what syncs vs what stays local-only, and redacts
+              session tokens and password/PIN hashes.
             </Text>
           </View>
         ) : null}
       </Card>
 
       {/* Learning & Study */}
-      <Text style={styles.sectionTitle} accessibilityRole="header">Learning &amp; Study</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        Learning &amp; Study
+      </Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'reminders',
           'Learning Reminders',
           settings.dailyReminderEnabled
-            ? `Preference saved for ${formatReminderTime(settings.reminderTime)} — no system notification yet`
-            : 'Daily study reminders are off — preference only, no system notification yet',
+            ? `Daily at ${formatReminderTime(settings.reminderTime)} on this device, with your permission`
+            : 'Daily study reminders are off',
           <Switch
             value={settings.dailyReminderEnabled}
-            onValueChange={(value) =>
-              setSettings((prev) => ({ ...prev, dailyReminderEnabled: value }))
-            }
+            onValueChange={(value) => {
+              setSettings((prev) => ({ ...prev, dailyReminderEnabled: value }));
+              // Turning reminders on is the explicit learner action that
+              // may ask for notification permission (Phase 22).
+              if (value) void requestReminderPermission();
+            }}
             trackColor={{ false: COLORS.surface3, true: COLORS.cyan }}
-            thumbColor={COLORS.white} accessibilityLabel="Learning reminders preference. No system notification is sent yet." accessibilityRole="switch" />,
+            thumbColor={COLORS.white}
+            accessibilityLabel="Learning reminders. Daily local study reminder on this device."
+            accessibilityRole="switch"
+          />,
           () =>
             setSettings((prev) => ({
               ...prev,
@@ -515,13 +658,20 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               placeholder="HH:MM, e.g. 18:00"
               placeholderTextColor={COLORS.mutedDark}
               keyboardType="numbers-and-punctuation"
-              maxLength={5} accessibilityLabel="HH:MM, e.g. 18:00" />
-            {timeError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{timeError}</Text> : null}
+              maxLength={5}
+              accessibilityLabel="HH:MM, e.g. 18:00"
+            />
+            {timeError ? (
+              <Text style={styles.error} accessibilityLiveRegion="assertive">
+                {timeError}
+              </Text>
+            ) : null}
             <Text style={styles.expandedText}>
-              Reminder: {formatReminderTime(settings.reminderTime)} every day, on this device
-              only. Note: no system notification is scheduled yet — the toggle and time are
-              stored here and ready for the reminder worker.
+              Reminder: {formatReminderTime(settings.reminderTime)} every day, on this device only,
+              while NurseVerse is open. It needs your notification permission — check the real state
+              below.
             </Text>
+            <ReminderCard settings={settings} />
           </View>
         ) : null}
         {settingRow(
@@ -534,22 +684,29 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'offline' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              In the installed app the curriculum is bundled. In the web version, lesson packs
-              are cached after you open them — or download all 19 packs now (about 18 MB) so
-              every lesson and quiz opens offline. Progress always saves on this device.
+              In the installed app the curriculum is bundled. In the web version, lesson packs are
+              cached after you open them — or download all 19 packs now (about 18 MB) so every
+              lesson and quiz opens offline. Progress always saves on this device.
             </Text>
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.primaryButton, styles.inlineButton]}
+            <Button
+              label={offlineBusy ? 'Downloading…' : 'Download lessons for offline'}
+              size="lg"
+              fullWidth
+              style={styles.inlineButton}
               onPress={() => void handleOfflineDownload()}
-              disabled={offlineBusy}
-              accessibilityLabel="Download all lessons for offline use" accessibilityRole="button" accessibilityState={{ disabled: !!(offlineBusy) }}>
-              <Text style={sharedStyles.primaryButtonText}>
-                {offlineBusy ? 'Downloading…' : 'Download lessons for offline'}
+              loading={offlineBusy}
+              accessibilityLabel="Download all lessons for offline use"
+            />
+            {offlineMessage ? (
+              <Text style={styles.success} accessibilityLiveRegion="polite">
+                {offlineMessage}
               </Text>
-            </TouchableOpacity>
-            {offlineMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{offlineMessage}</Text> : null}
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.outlineButton, styles.inlineButton]}
+            ) : null}
+            <Button
+              variant="secondary"
+              label="Install app on this device"
+              fullWidth
+              style={styles.inlineButton}
               onPress={() => {
                 const install = (
                   globalThis as {
@@ -572,9 +729,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
                   ),
                 );
               }}
-              accessibilityLabel="Install NurseVerse on this device" accessibilityRole="button">
-              <Text style={sharedStyles.outlineButtonText}>Install app on this device</Text>
-            </TouchableOpacity>
+              accessibilityLabel="Install NurseVerse on this device"
+            />
           </View>
         ) : null}
         {settingRow(
@@ -587,31 +743,38 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'reset' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              This erases EVERYTHING stored on this device — profile, progress, evidence,
-              settings, store data and order draft, community activity, competitions,
-              challenges, CPD log, notes, diagnostic and study plan, partner interest,
-              authoring drafts, owner protection and server sessions. It does not delete your
-              server account or its synced records. It cannot be undone.
+              This erases EVERYTHING stored on this device — profile, progress, evidence, settings,
+              store data and order draft, community activity, competitions, challenges, CPD log,
+              notes, diagnostic and study plan, partner interest, authoring drafts, owner protection
+              and server sessions. It does not delete your server account or its synced records. It
+              cannot be undone.
             </Text>
             {confirmReset ? (
               <>
-                <TouchableOpacity activeOpacity={0.85}
-                  style={[sharedStyles.primaryButton, styles.deleteButton]}
-                  onPress={() => void handleReset()} accessibilityRole="button">
-                  <Text style={styles.deleteButtonText}>Yes, erase everything</Text>
-                </TouchableOpacity>
-                <TouchableOpacity activeOpacity={0.85}
+                <Button
+                  variant="danger"
+                  label="Yes, erase everything"
+                  size="lg"
+                  fullWidth
+                  style={styles.deleteButton}
+                  onPress={() => void handleReset()}
+                />
+                <Button
+                  variant="ghost"
+                  label="Cancel"
+                  fullWidth
                   style={styles.cancelButton}
-                  onPress={() => setConfirmReset(false)} accessibilityRole="button">
-                  <Text style={styles.cancelButtonText}>Cancel</Text>
-                </TouchableOpacity>
+                  onPress={() => setConfirmReset(false)}
+                />
               </>
             ) : (
-              <TouchableOpacity activeOpacity={0.85}
-                style={[sharedStyles.outlineButton, styles.inlineButton]}
-                onPress={() => setConfirmReset(true)} accessibilityRole="button">
-                <Text style={sharedStyles.outlineButtonText}>Reset all local data</Text>
-              </TouchableOpacity>
+              <Button
+                variant="secondary"
+                label="Reset all local data"
+                fullWidth
+                style={styles.inlineButton}
+                onPress={() => setConfirmReset(true)}
+              />
             )}
             {resetDone ? (
               <Text style={styles.success} accessibilityLiveRegion="polite">
@@ -623,7 +786,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Your Data & Privacy */}
-      <Text style={styles.sectionTitle} accessibilityRole="header">Your Data &amp; Privacy</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        Your Data &amp; Privacy
+      </Text>
       <Card style={styles.groupCard}>
         {settingRow(
           'export-data',
@@ -635,17 +800,46 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'export-data' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              The export lists every record stored on this device, marks what syncs to your
-              account vs what stays local-only, and redacts session tokens and password/PIN
-              hashes.
+              The export lists every record stored on this device, marks what syncs to your account
+              vs what stays local-only, and redacts session tokens and password/PIN hashes.
             </Text>
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.primaryButton, styles.inlineButton]}
+            <Button
+              label="Export my data"
+              size="lg"
+              fullWidth
+              style={styles.inlineButton}
               onPress={() => void handleExport()}
-              accessibilityLabel="Export my data as a JSON file" accessibilityRole="button">
-              <Text style={sharedStyles.primaryButtonText}>Export my data</Text>
-            </TouchableOpacity>
-            {exportMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{exportMessage}</Text> : null}
+              accessibilityLabel="Export my data as a JSON file"
+            />
+            {exportMessage ? (
+              <Text style={styles.success} accessibilityLiveRegion="polite">
+                {exportMessage}
+              </Text>
+            ) : null}
+          </View>
+        ) : null}
+        {settingRow(
+          'error-log',
+          'Error log & crash reports',
+          'On-device only unless you opt in to send',
+          undefined,
+          () => toggleExpanded('error-log'),
+        )}
+        {expanded === 'error-log' ? (
+          <View style={styles.expanded}>
+            <ErrorLogCard />
+          </View>
+        ) : null}
+        {settingRow(
+          'perf-vitals',
+          'Performance on this device',
+          'Web Vitals measured locally, never sent',
+          undefined,
+          () => toggleExpanded('perf-vitals'),
+        )}
+        {expanded === 'perf-vitals' ? (
+          <View style={styles.expanded}>
+            <PerfVitalsCard />
           </View>
         ) : null}
         {settingRow(
@@ -659,10 +853,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
               This asks the server to delete your account and its synced profile, progress,
-              competency records, certificates, community and competition rows, then erases
-              this device. If server deletion is not switched on yet, or the account holds
-              reviewer/instructor records, the app will say so and nothing will be deleted.
-              Export your data first if you want a copy.
+              competency records, certificates, community and competition rows, then erases this
+              device. If server deletion is not switched on yet, or the account holds
+              reviewer/instructor records, the app will say so and nothing will be deleted. Export
+              your data first if you want a copy.
             </Text>
             <Text style={styles.label}>Type DELETE to confirm</Text>
             <TextInput
@@ -675,17 +869,26 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
               autoCorrect={false}
               accessibilityLabel="Type DELETE to confirm account deletion"
             />
-            {deleteError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{deleteError}</Text> : null}
-            {deleteMessage ? <Text style={styles.success} accessibilityLiveRegion="polite">{deleteMessage}</Text> : null}
-            <TouchableOpacity activeOpacity={0.85}
-              style={[sharedStyles.primaryButton, styles.deleteButton]}
-              onPress={() => void handleDeleteAccount()}
-              disabled={deleteBusy}
-              accessibilityLabel="Delete my server account permanently" accessibilityRole="button" accessibilityState={{ disabled: !!(deleteBusy) }}>
-              <Text style={styles.deleteButtonText}>
-                {deleteBusy ? 'Deleting…' : 'Delete my account'}
+            {deleteError ? (
+              <Text style={styles.error} accessibilityLiveRegion="assertive">
+                {deleteError}
               </Text>
-            </TouchableOpacity>
+            ) : null}
+            {deleteMessage ? (
+              <Text style={styles.success} accessibilityLiveRegion="polite">
+                {deleteMessage}
+              </Text>
+            ) : null}
+            <Button
+              variant="danger"
+              label={deleteBusy ? 'Deleting…' : 'Delete my account'}
+              size="lg"
+              fullWidth
+              style={styles.deleteButton}
+              onPress={() => void handleDeleteAccount()}
+              loading={deleteBusy}
+              accessibilityLabel="Delete my server account permanently"
+            />
           </View>
         ) : null}
         {settingRow(
@@ -705,7 +908,9 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Support & Help */}
-      <Text style={styles.sectionTitle} accessibilityRole="header">Support &amp; Help</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        Support &amp; Help
+      </Text>
       <Card style={styles.groupCard}>
         {settingRow('help', 'Help Center', 'Find answers to common questions', undefined, () =>
           toggleExpanded('help'),
@@ -713,10 +918,10 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'help' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              • Your profile details live on this device; your account syncs progress and
-              competency when signed in.{'\n'}• Forgot your password? Use “Forgot password?”
-              on the sign-in screen for an emailed reset link.{'\n'}• Progress, store items
-              and forum posts are saved on-device automatically.
+              • Your profile details live on this device; your account syncs progress and competency
+              when signed in.{'\n'}• Forgot your password? Use “Forgot password?” on the sign-in
+              screen for an emailed reset link.{'\n'}• Progress, store items and forum posts are
+              saved on-device automatically.
             </Text>
           </View>
         ) : null}
@@ -726,8 +931,8 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
         {expanded === 'contact' ? (
           <View style={styles.expanded}>
             <Text style={styles.expandedText}>
-              There is no support team to contact yet. Account help is self-service: password
-              reset and confirmation resend are on the sign-in / create-account screens.
+              There is no support team to contact yet. Account help is self-service: password reset
+              and confirmation resend are on the sign-in / create-account screens.
             </Text>
           </View>
         ) : null}
@@ -748,11 +953,14 @@ export function SettingsDetail({ navigation }: SettingsScreenProps) {
       </Card>
 
       {/* Log Out */}
-      <Card style={styles.logoutCard} onPress={() => {
-        signOut();
-        void signOutEverywhere();
-        navigation?.reset({ index: 0, routes: [{ name: 'Welcome' }] });
-      }}>
+      <Card
+        style={styles.logoutCard}
+        onPress={() => {
+          signOut();
+          void signOutEverywhere();
+          navigation?.reset({ index: 0, routes: [{ name: 'Welcome' }] });
+        }}
+      >
         <View style={styles.row}>
           <View style={styles.rowText}>
             <Text style={styles.logoutTitle}>Log Out</Text>
@@ -777,7 +985,7 @@ const styles = StyleSheet.create({
     paddingTop: SPACING.xl,
     paddingBottom: SPACING.xxxl,
     width: '100%',
-    maxWidth: 960,
+    maxWidth: CONTENT_WIDTH.standard,
     alignSelf: 'center',
   },
   headerTitle: {
@@ -822,28 +1030,14 @@ const styles = StyleSheet.create({
   profileRole: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   profileMotto: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
-  editButton: {
-    minHeight: 44,
-    justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: COLORS.cyan,
-    borderRadius: 999,
-    paddingHorizontal: SPACING.md,
-    paddingVertical: SPACING.sm,
-    backgroundColor: COLORS.cyanDim,
-  },
-  editButtonText: {
-    color: COLORS.cyan,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-  },
+  editButton: { alignSelf: 'flex-start' },
   createButton: {
     marginTop: SPACING.md,
   },
@@ -858,7 +1052,13 @@ const styles = StyleSheet.create({
   groupCard: {
     paddingVertical: SPACING.xs,
   },
-  rowPressable: { flex: 1, flexDirection: 'row', alignItems: 'center', minHeight: 48, paddingRight: SPACING.sm },
+  rowPressable: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    minHeight: 48,
+    paddingRight: SPACING.sm,
+  },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -879,7 +1079,7 @@ const styles = StyleSheet.create({
   rowSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   chevron: {
     color: COLORS.cyan,
@@ -930,27 +1130,8 @@ const styles = StyleSheet.create({
     marginTop: SPACING.sm,
     lineHeight: 19,
   },
-  deleteButton: {
-    backgroundColor: COLORS.dangerButton,
-    marginTop: SPACING.md,
-  },
-  deleteButtonText: {
-    color: COLORS.white,
-    fontSize: FONT_SIZE.md,
-    fontWeight: '700',
-  },
-  cancelButton: {
-    minHeight: 44,
-    justifyContent: 'center',
-    marginTop: SPACING.sm,
-    alignItems: 'center',
-    paddingVertical: SPACING.sm,
-  },
-  cancelButtonText: {
-    color: COLORS.muted,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '700',
-  },
+  deleteButton: { marginTop: SPACING.md },
+  cancelButton: { marginTop: SPACING.sm },
   logoutCard: {
     marginTop: SPACING.xl,
     borderColor: COLORS.cyan,
@@ -968,7 +1149,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.lg,
   },
 });
-
 
 export default function SettingsScreen({ navigation }: SettingsScreenProps) {
   return (

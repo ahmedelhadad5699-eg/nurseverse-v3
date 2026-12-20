@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Image, Pressable, View } from 'react-native';
+import { AccessibilityInfo, Animated, Image, Pressable, Text, View } from 'react-native';
 import type { ImageSourcePropType, StyleProp, ViewStyle } from 'react-native';
-import { cyanAlpha } from '../theme';
+import { COLORS, cyanAlpha } from '../theme';
 import { NURA_POSE_URI } from './nuraPoses';
 
 /**
@@ -34,8 +34,18 @@ export type NuraState =
   | 'sleeping';
 
 export const NURA_STATES: NuraState[] = [
-  'welcome', 'idle', 'happy', 'joyful', 'encouraging', 'sad',
-  'celebrating', 'thinking', 'reading', 'teaching', 'laptop', 'sleeping',
+  'welcome',
+  'idle',
+  'happy',
+  'joyful',
+  'encouraging',
+  'sad',
+  'celebrating',
+  'thinking',
+  'reading',
+  'teaching',
+  'laptop',
+  'sleeping',
 ];
 
 const POSE: Record<NuraState, ImageSourcePropType> = Object.fromEntries(
@@ -73,7 +83,32 @@ const MOTION: Record<NuraState, { amp: number; sway: number; period: number }> =
   sleeping: { amp: 1.5, sway: 0.5, period: 2600 },
 };
 
-const TAP_CYCLE: NuraState[] = ['happy', 'joyful', 'celebrating', 'teaching', 'thinking', 'encouraging', 'idle'];
+const TAP_CYCLE: NuraState[] = [
+  'happy',
+  'joyful',
+  'celebrating',
+  'teaching',
+  'thinking',
+  'encouraging',
+  'idle',
+];
+
+/** Speech-bubble lines shown on tap (English first, Arabic underneath). */
+export const NURA_PHRASES: Record<NuraState, { en: string; ar: string }> = {
+  welcome: { en: 'Welcome! Let us learn together.', ar: 'أهلاً بيك! يلا نتعلم سوا.' },
+  idle: { en: 'Ready when you are!', ar: 'جاهزة وقت ما تحب!' },
+  happy: { en: 'Great job, keep going!', ar: 'شغل عظيم، كمّل!' },
+  joyful: { en: 'You are shining today!', ar: 'إنت منوّر النهاردة!' },
+  encouraging: { en: 'One step at a time — you can do it.', ar: 'خطوة خطوة — إنت قدها.' },
+  sad: { en: 'It is okay. We try again together.', ar: 'عادي، بنحاول تاني سوا.' },
+  celebrating: { en: 'Amazing! That deserves a celebration!', ar: 'رائع! ده يستاهل احتفال!' },
+  thinking: { en: 'Think it through — what comes first?', ar: 'فكّر كويس — إيه الأول؟' },
+  reading: { en: 'Reading with you, line by line.', ar: 'بقرأ معاك سطر سطر.' },
+  teaching: { en: 'Let me explain it simply.', ar: 'خليني أشرحها ببساطة.' },
+  laptop: { en: 'Study mode: on!', ar: 'وضع المذاكرة: شغال!' },
+  sleeping: { en: 'Five more minutes... okay, I am up!', ar: 'خمس دقايق بس... خلاص، صحيت!' },
+};
+const BURST = ['♥', '✦', '♥', '✦', '♥'];
 
 /** OS (AccessibilityInfo) or browser (matchMedia) reduced-motion setting. */
 function useReducedMotion(): boolean | null {
@@ -89,10 +124,17 @@ function useReducedMotion(): boolean | null {
       .catch(() => {
         if (alive) setReduced((prev) => prev ?? false);
       });
-    const subscription = AccessibilityInfo.addEventListener('reduceMotionChanged', (enabled: boolean) =>
-      setReduced(enabled),
+    const subscription = AccessibilityInfo.addEventListener(
+      'reduceMotionChanged',
+      (enabled: boolean) => setReduced(enabled),
     );
-    let media: { matches: boolean; addEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void; removeEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void } | undefined;
+    let media:
+      | {
+          matches: boolean;
+          addEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void;
+          removeEventListener?: (t: string, f: (e: { matches: boolean }) => void) => void;
+        }
+      | undefined;
     const onMedia = (e: { matches: boolean }) => setReduced(e.matches);
     try {
       const mm = (globalThis as { matchMedia?: (q: string) => typeof media }).matchMedia;
@@ -144,6 +186,11 @@ export function Nura({
   const reducedMotion = reducedSetting === true;
   const motionKnown = reducedSetting !== null;
   const [override, setOverride] = useState<NuraState | null>(null);
+  const [bubble, setBubble] = useState(false);
+  const [taps, setTaps] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const burst = useRef(new Animated.Value(0)).current;
+  const bubbleTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const displayState = override ?? state;
   const tappable = tapCycle || !!onPress;
 
@@ -188,12 +235,37 @@ export function Nura({
       return;
     }
     scale.setValue(0.92);
-    Animated.spring(scale, { toValue: 1, friction: 5, tension: 140, useNativeDriver: true }).start();
+    Animated.spring(scale, {
+      toValue: 1,
+      friction: 5,
+      tension: 140,
+      useNativeDriver: true,
+    }).start();
   }, [displayState, motionKnown, reducedMotion, scale]);
 
+  const react = useCallback(
+    (next: NuraState) => {
+      if (tapCycle) setOverride(next);
+      setBubble(true);
+      if (bubbleTimer.current) clearTimeout(bubbleTimer.current);
+      bubbleTimer.current = setTimeout(() => setBubble(false), 2600);
+      if (!reducedMotion) {
+        burst.setValue(0);
+        Animated.timing(burst, { toValue: 1, duration: 750, useNativeDriver: true }).start();
+      }
+    },
+    [burst, reducedMotion, tapCycle],
+  );
+
   const handlePress = useCallback(() => {
-    const next = TAP_CYCLE[(TAP_CYCLE.indexOf(displayState) + 1) % TAP_CYCLE.length] ?? 'happy';
-    if (tapCycle) setOverride(next);
+    const count = taps + 1;
+    setTaps(count);
+    // Every 5th tap is a celebration with a heart burst.
+    const next =
+      count % 5 === 0
+        ? 'celebrating'
+        : (TAP_CYCLE[(TAP_CYCLE.indexOf(displayState) + 1) % TAP_CYCLE.length] ?? 'happy');
+    react(next);
     if (!reducedMotion) {
       Animated.sequence([
         Animated.timing(scale, { toValue: 0.9, duration: 90, useNativeDriver: true }),
@@ -201,19 +273,29 @@ export function Nura({
       ]).start();
     }
     onPress?.(tapCycle ? next : displayState);
-  }, [displayState, onPress, reducedMotion, scale, tapCycle]);
+  }, [displayState, onPress, react, reducedMotion, scale, tapCycle, taps]);
+
+  const handleLongPress = useCallback(() => {
+    react('celebrating');
+    onPress?.('celebrating');
+  }, [onPress, react]);
 
   const { amp, sway } = MOTION[displayState];
   const unit = size / 120;
   const translateY = motion.interpolate({ inputRange: [0, 1], outputRange: [0, -amp * unit] });
-  const rotate = motion.interpolate({ inputRange: [0, 1], outputRange: [`${-sway}deg`, `${sway}deg`] });
+  const rotate = motion.interpolate({
+    inputRange: [0, 1],
+    outputRange: [`${-sway}deg`, `${sway}deg`],
+  });
 
   const artwork = (
     <Animated.View
       style={{
         width: size,
         height: size,
-        transform: reducedMotion ? [{ scale: 1 }] : [{ translateY }, { rotate }, { scale }],
+        transform: reducedMotion
+          ? [{ scale: hovered ? 1.04 : 1 }]
+          : [{ translateY }, { rotate }, { scale: Animated.multiply(scale, hovered ? 1.05 : 1) }],
       }}
     >
       {/* Soft cyan glow disc from identity tokens behind the character. */}
@@ -225,11 +307,74 @@ export function Nura({
           left: size * 0.04,
           top: size * 0.04,
           borderRadius: size * 0.46,
-          backgroundColor: cyanAlpha(0.10),
+          backgroundColor: cyanAlpha(0.1),
           borderWidth: 1,
           borderColor: cyanAlpha(0.35),
         }}
       />
+      {bubble && tappable ? (
+        <View
+          testID="nura-bubble"
+          style={{
+            position: 'absolute',
+            bottom: size * 0.92,
+            alignSelf: 'center',
+            zIndex: 5,
+            minWidth: Math.max(size * 1.15, 120),
+            maxWidth: 220,
+            paddingHorizontal: 10,
+            paddingVertical: 7,
+            borderRadius: 14,
+            backgroundColor: COLORS.surface,
+            borderWidth: 1,
+            borderColor: cyanAlpha(0.55),
+          }}
+        >
+          <Text
+            style={{ color: COLORS.text, fontSize: 12, fontWeight: '700', textAlign: 'center' }}
+          >
+            {NURA_PHRASES[displayState].en}
+          </Text>
+          <Text
+            style={{
+              color: COLORS.textSoft,
+              fontSize: 11,
+              textAlign: 'center',
+              writingDirection: 'rtl',
+            }}
+          >
+            {NURA_PHRASES[displayState].ar}
+          </Text>
+        </View>
+      ) : null}
+      {bubble && !reducedMotion
+        ? BURST.map((glyph, i) => (
+            <Animated.Text
+              key={i}
+              accessible={false}
+              style={{
+                position: 'absolute',
+                left: size * (0.18 + i * 0.16),
+                top: size * 0.1,
+                zIndex: 4,
+                color: COLORS.cyan,
+                fontSize: 13 + (i % 2) * 4,
+                fontWeight: '800',
+                opacity: burst.interpolate({ inputRange: [0, 0.25, 1], outputRange: [0, 1, 0] }),
+                transform: [
+                  {
+                    translateY: burst.interpolate({
+                      inputRange: [0, 1],
+                      outputRange: [0, -size * 0.42],
+                    }),
+                  },
+                ],
+              }}
+            >
+              {glyph}
+            </Animated.Text>
+          ))
+        : null}
       <Image
         source={POSE[displayState]}
         style={{ width: size, height: size }}
@@ -251,12 +396,21 @@ export function Nura({
       <Pressable
         testID={testID}
         onPress={handlePress}
+        onLongPress={handleLongPress}
+        onHoverIn={() => setHovered(true)}
+        onHoverOut={() => setHovered(false)}
         accessibilityRole="button"
         accessibilityLabel={label}
         accessibilityHint="Nura reacts and changes expression"
         hitSlop={size < 44 ? Math.ceil((44 - size) / 2) : 4}
         style={({ pressed }) => [
-          { width: Math.max(size, 44), height: Math.max(size, 44), alignItems: 'center', justifyContent: 'center', opacity: pressed ? 0.92 : 1 },
+          {
+            width: Math.max(size, 44),
+            height: Math.max(size, 44),
+            alignItems: 'center',
+            justifyContent: 'center',
+            opacity: pressed ? 0.92 : 1,
+          },
           style,
         ]}
       >

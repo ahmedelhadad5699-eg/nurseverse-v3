@@ -6,12 +6,13 @@
  * in with the new password, which also proves the change took effect.
  */
 import React, { useState } from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { ScrollView, Text, View } from 'react-native';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import { setNewPassword } from '../student/remote';
 import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
-import { COLORS } from '../theme';
+import Button from '../components/Button';
+import { COLORS, CONTENT_WIDTH, FONT_SIZE, SPACING } from '../theme';
 
 type ScreenProps = NativeStackScreenProps<RootStackParamList, 'ResetPassword'>;
 type Props = { navigation?: ScreenProps['navigation']; route?: ScreenProps['route'] };
@@ -42,32 +43,53 @@ export default function ResetPasswordScreen({ navigation, route }: Props) {
   };
 
   return (
-    <Screen>
-      <ScrollView contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 20, gap: 14 }} style={{ flex: 1 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+    <Screen contentWidth={CONTENT_WIDTH.narrow}>
+      <ScrollView
+        contentContainerStyle={{
+          flexGrow: 1,
+          justifyContent: 'center',
+          padding: SPACING.xl,
+          gap: SPACING.lg,
+        }}
+        style={{ flex: 1 }}
+      >
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: SPACING.lg }}>
           <Logo h={54} />
           <View style={{ flex: 1 }}>
-            <Text style={{ color: UI.text, fontSize: 18, fontWeight: '700' }}>
+            <Text style={{ color: UI.text, fontSize: FONT_SIZE.lg, fontWeight: '700' }}>
               Set a <Text style={{ color: UI.cyan }}>new password</Text>
             </Text>
-            <Text style={{ color: UI.muted, fontSize: 12.5, marginTop: 2 }}>
+            <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.xxs }}>
               This link works once. Choose a password of 8 characters or more.
             </Text>
           </View>
         </View>
 
-        <Glass style={{ gap: 12 }}>
+        <Glass style={{ gap: SPACING.md }}>
           {done ? (
             <>
-              <Text style={{ color: UI.cyan, fontSize: 15, fontWeight: '800' }}>Password changed</Text>
-              <Text style={{ color: UI.text, fontSize: 13, lineHeight: 19 }}>
-                Sign in with the new password. If you were signed in on another device, that session stays until it expires.
+              <Text style={{ color: UI.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' }}>
+                Password changed
               </Text>
-              <CTA label="Go to Sign In" trailing="arrow-forward" onPress={() => navigation?.navigate('SignIn')} />
+              <Text style={{ color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>
+                Sign in with the new password. If you were signed in on another device, that session
+                stays until it expires.
+              </Text>
+              <CTA
+                label="Go to Sign In"
+                trailing="arrow-forward"
+                onPress={() => navigation?.navigate('SignIn')}
+              />
             </>
           ) : (
             <>
-              {error ? <Text style={{ color: COLORS.dangerText, fontSize: 13, fontWeight: '700' }}>{error}</Text> : null}
+              {error ? (
+                <Text
+                  style={{ color: COLORS.dangerText, fontSize: FONT_SIZE.sm, fontWeight: '700' }}
+                >
+                  {error}
+                </Text>
+              ) : null}
               <Input
                 icon="lock-closed-outline"
                 value={password}
@@ -89,10 +111,20 @@ export default function ResetPasswordScreen({ navigation, route }: Props) {
                 secure
                 onSubmitEditing={() => void submit()}
               />
-              <CTA label={busy ? 'Saving…' : 'Save new password'} trailing="arrow-forward" onPress={() => void submit()} />
-              <Pressable onPress={() => navigation?.navigate('SignIn')} accessibilityRole="button" accessibilityLabel="Back to sign in">
-                <Text style={{ color: UI.muted, fontSize: 12, textAlign: 'center' }}>Back to sign in</Text>
-              </Pressable>
+              <CTA
+                label={busy ? 'Saving…' : 'Save new password'}
+                trailing="arrow-forward"
+                onPress={() => void submit()}
+              />
+              <Button
+                variant="ghost"
+                size="sm"
+                label="Back to sign in"
+                accessibilityLabel="Back to sign in"
+                fullWidth
+                textStyle={{ color: UI.muted }}
+                onPress={() => navigation?.navigate('SignIn')}
+              />
             </>
           )}
         </Glass>

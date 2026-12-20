@@ -21,24 +21,17 @@
  */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import {
-  AccessibilityInfo,
-  Animated,
-  Pressable,
-  StyleSheet,
-  Text,
-  TextInput,
-  View,
-} from 'react-native';
+import { Animated, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import PageShell from '../ui/PageShell';
+import Button from '../components/Button';
+import { useReducedMotion } from '../hooks/useReducedMotion';
 import { CTA, Glass, Hero, Pill, Ring, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
-import QuizOption from '../components/QuizOption';
+import { COLORS, FONT_SIZE, SPACING, TYPE, sharedStyles, RADIUS, TOUCH } from '../theme';
 import type { QuizOptionState } from '../components/QuizOption';
-import { lessonMeta } from '../data/catalog-index';
+import { lessonMeta } from '../data/lessonIndex';
 import { DIAGNOSTIC_CATEGORIES, DIAGNOSTIC_QUESTIONS } from '../diagnostic/questions';
 import type { DiagnosticCategoryId } from '../diagnostic/questions';
 import {
@@ -60,8 +53,9 @@ import type {
   WaitlistErrors,
 } from '../diagnostic/logic';
 import {
-  buildPathwayPlan,
+  adaptPathwayPlan,
   loadPathwayPlan,
+  pathwayCatchUp,
   pathwayProgress,
   retestStatus,
   savePathwayPlan,
@@ -87,22 +81,9 @@ const CATEGORY_ICONS: Record<DiagnosticCategoryId, keyof typeof Ionicons.glyphMa
   'physiological-adaptation': 'pulse-outline',
 };
 
-/** True when the OS asks for reduced motion; animations then jump to final state. */
-function useReducedMotion(): boolean {
-  const [reduced, setReduced] = useState(false);
-  useEffect(() => {
-    let alive = true;
-    AccessibilityInfo.isReduceMotionEnabled()
-      .then((enabled) => {
-        if (alive) setReduced(enabled);
-      })
-      .catch(() => undefined);
-    return () => {
-      alive = false;
-    };
-  }, []);
-  return reduced;
-}
+// Reduced motion comes from the canonical hook (seeded synchronously
+// from prefers-reduced-motion on web, so the first frame never animates
+// for a learner who asked it not to; the old local copy started false).
 
 /** Premium progress/weakness bar: animates to its value unless reduced motion. */
 function AnimatedBar({
@@ -133,9 +114,85 @@ function AnimatedBar({
     outputRange: ['0%', '100%'],
   });
   return (
-    <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Progress" accessibilityValue={{ min: 0, max: 100, now: Math.round(pct), text: `${Math.round(pct)}%` }}>
+    <View
+      style={styles.progressTrack}
+      accessible
+      accessibilityRole="progressbar"
+      accessibilityLabel="Progress"
+      accessibilityValue={{ min: 0, max: 100, now: Math.round(pct), text: `${Math.round(pct)}%` }}
+    >
       <Animated.View style={[styles.progressFill, { width, backgroundColor: color }]} />
     </View>
+  );
+}
+
+const OPTION_STATE_STYLE: Record<
+  QuizOptionState,
+  { border: string; background: string; text: string }
+> = {
+  default: { border: COLORS.border, background: COLORS.surface, text: COLORS.text },
+  selected: { border: COLORS.cyan, background: COLORS.cyanDim, text: COLORS.text },
+  correct: { border: COLORS.success, background: COLORS.successDim, text: COLORS.text },
+  incorrect: { border: COLORS.danger, background: COLORS.dangerDim, text: COLORS.text },
+  dimmed: { border: COLORS.borderSoft, background: COLORS.surface, text: COLORS.muted },
+};
+
+function BilingualQuizOption({
+  letter,
+  text,
+  textAr,
+  state,
+  selected,
+  disabled,
+  onPress,
+}: {
+  letter: string;
+  text: string;
+  textAr: string;
+  state: QuizOptionState;
+  selected: boolean;
+  disabled: boolean;
+  onPress: () => void;
+}) {
+  const style = OPTION_STATE_STYLE[state];
+  const verdict =
+    state === 'correct'
+      ? selected
+        ? ', your answer, correct'
+        : ', correct answer'
+      : state === 'incorrect'
+        ? ', your answer, incorrect'
+        : '';
+  const marker = state === 'correct' ? '✓' : state === 'incorrect' ? '✗' : null;
+  return (
+    <Pressable
+      style={[styles.option, { borderColor: style.border, backgroundColor: style.background }]}
+      onPress={onPress}
+      disabled={disabled}
+      accessibilityRole="radio"
+      accessibilityLabel={`Option ${letter}: ${text}. ${textAr}${verdict}`}
+      accessibilityState={{ selected, disabled }}
+    >
+      <View style={[styles.optionBadge, { borderColor: style.border }]}>
+        <Text style={[styles.optionLetter, { color: style.text }]}>{letter}</Text>
+      </View>
+      <View style={styles.flex}>
+        <Text style={[styles.optionText, { color: style.text }]}>{text}</Text>
+        <Text style={[styles.optionTextAr, { color: style.text }]}>{textAr}</Text>
+      </View>
+      {marker ? (
+        <Text
+          accessible={false}
+          importantForAccessibility="no-hide-descendants"
+          style={[
+            styles.optionMarker,
+            { color: state === 'correct' ? COLORS.successBright : COLORS.dangerText },
+          ]}
+        >
+          {marker}
+        </Text>
+      ) : null}
+    </Pressable>
   );
 }
 
@@ -163,13 +220,13 @@ function Disclaimer() {
         <Text style={[styles.body, styles.flex]}>Educational readiness estimate only</Text>
       </View>
       <Text style={styles.muted}>
-        This 30-question diagnostic estimates where to focus your study. It is not an
-        official NCLEX predictor, is not affiliated with NCSBN, and does not guarantee
-        any exam, licensing, immigration or employment outcome.
+        This 30-question diagnostic estimates where to focus your study. It is not an official NCLEX
+        predictor, is not affiliated with NCSBN, and does not guarantee any exam, licensing,
+        immigration or employment outcome.
       </Text>
       <Text style={styles.arabic}>
-        هذا الاختبار تقدير تعليمي للجاهزية فقط، وليس متنبئاً رسمياً بنتيجة NCLEX ولا
-        تابعاً لـ NCSBN، ولا يضمن أي نتيجة في الامتحان أو الترخيص أو الهجرة أو التوظيف.
+        هذا الاختبار تقدير تعليمي للجاهزية فقط، وليس متنبئاً رسمياً بنتيجة NCLEX ولا تابعاً لـ NCSBN،
+        ولا يضمن أي نتيجة في الامتحان أو الترخيص أو الهجرة أو التوظيف.
       </Text>
     </Glass>
   );
@@ -230,6 +287,7 @@ function PathwaySection({
 }) {
   const progress = pathwayProgress(plan);
   const retest = retestStatus(plan);
+  const catchUp = pathwayCatchUp(plan);
   const retestDone = plan.completedTaskIds.includes('retest');
   return (
     <>
@@ -244,18 +302,22 @@ function PathwaySection({
           <Text style={[styles.body, styles.flex]}>
             {`${progress.done}/${progress.total} tasks done · ${progress.pct}%`}
           </Text>
-          <Pill label={`Re-test ${formatDateOnly(plan.retestDate)}`} on={retest.state !== 'scheduled'} />
+          <Pill
+            label={`Re-test ${formatDateOnly(plan.retestDate)}`}
+            on={retest.state !== 'scheduled'}
+          />
         </View>
         <AnimatedBar pct={progress.pct} color={COLORS.cyan} reducedMotion={reducedMotion} />
+        <Text style={styles.body}>{catchUp.headline}</Text>
+        <Text style={styles.arabic}>{catchUp.headlineAr}</Text>
         <Text style={styles.muted}>
           {`Built from your diagnostic (${plan.basedOnCorrect}/${plan.basedOnTotal}, ${plan.basedOnPct}%). ` +
             'Tick each lesson after studying it and finishing its quiz. Progress is saved ' +
-            'on this device only. Retaking the diagnostic builds a fresh pathway.'}
+            'on this device only. Retaking the diagnostic adapts this pathway and keeps finished lessons.'}
         </Text>
         <Text style={styles.arabic}>
-          مبنية على نتيجتك في الاختبار التشخيصي. علّم على كل درس بعد مذاكرته وإنهاء
-          اختباره. يُحفظ التقدم على هذا الجهاز فقط، وإعادة الاختبار التشخيصي تبني خطة
-          جديدة.
+          مبنية على نتيجتك في الاختبار التشخيصي. علّم على كل درس بعد مذاكرته وإنهاء اختباره. يُحفظ
+          التقدم على هذا الجهاز فقط، وإعادة الاختبار التشخيصي تبني خطة جديدة.
         </Text>
       </Glass>
 
@@ -371,11 +433,7 @@ function GulfTrackCard({
           <Text style={styles.arabicInline}>{track.nameAr}</Text>
           <Text style={styles.muted}>{`${track.regulator} · via ${track.officialSystem}`}</Text>
         </View>
-        <Ionicons
-          name={open ? 'chevron-up' : 'chevron-down'}
-          size={20}
-          color={COLORS.muted}
-        />
+        <Ionicons name={open ? 'chevron-up' : 'chevron-down'} size={20} color={COLORS.muted} />
       </Pressable>
 
       {open ? (
@@ -483,12 +541,17 @@ function ChipChoices({
             accessibilityRole="button"
             accessibilityLabel={`${label}: ${option}`}
             accessibilityState={{ selected: value === option }}
+            style={{ minHeight: TOUCH.min, justifyContent: 'center' }}
           >
             <Pill label={option} on={value === option} />
           </Pressable>
         ))}
       </View>
-      {error ? <Text style={styles.error} accessibilityLiveRegion="assertive">{error}</Text> : null}
+      {error ? (
+        <Text style={styles.error} accessibilityLiveRegion="assertive">
+          {error}
+        </Text>
+      ) : null}
     </View>
   );
 }
@@ -538,18 +601,19 @@ function WaitlistForm() {
 
   return (
     <Glass style={styles.block} glow>
-      <Text style={styles.sectionTitle} accessibilityRole="header">NCLEX pathway waitlist</Text>
+      <Text style={styles.sectionTitle} accessibilityRole="header">
+        NCLEX pathway waitlist
+      </Text>
       <Text style={styles.muted}>
-        Tell us where you are starting from — the advanced NCLEX prep pathway for nurses
-        aiming at global markets is being built now, and this waitlist shapes it. For
-        now this is saved only on this device — NurseVerse cannot see it or
-        contact you from this form yet. Joining is free and promises nothing about jobs,
-        visas, licences or exam results.
+        Tell us where you are starting from — the advanced NCLEX prep pathway for nurses aiming at
+        global markets is being built now, and this waitlist shapes it. For now this is saved only
+        on this device — NurseVerse cannot see it or contact you from this form yet. Joining is free
+        and promises nothing about jobs, visas, licences or exam results.
       </Text>
       <Text style={styles.arabic}>
-        أخبرنا من أين تبدأ حتى يُبنى المسار لممرضين مثلك. حالياً تُحفظ هذه البيانات على
-        جهازك فقط، ولا تستطيع NurseVerse رؤيتها أو التواصل معك من هذا النموذج بعد.
-        الانضمام مجاني ولا يَعِد بوظيفة أو تأشيرة أو ترخيص أو نتيجة امتحان.
+        أخبرنا من أين تبدأ حتى يُبنى المسار لممرضين مثلك. حالياً تُحفظ هذه البيانات على جهازك فقط، ولا
+        تستطيع NurseVerse رؤيتها أو التواصل معك من هذا النموذج بعد. الانضمام مجاني ولا يَعِد بوظيفة أو
+        تأشيرة أو ترخيص أو نتيجة امتحان.
       </Text>
 
       <View style={styles.field}>
@@ -566,7 +630,11 @@ function WaitlistForm() {
           autoCapitalize="words"
           style={sharedStyles.input}
         />
-        {errors.country ? <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.country}</Text> : null}
+        {errors.country ? (
+          <Text style={styles.error} accessibilityLiveRegion="assertive">
+            {errors.country}
+          </Text>
+        ) : null}
       </View>
 
       <View style={styles.field}>
@@ -584,7 +652,9 @@ function WaitlistForm() {
           style={sharedStyles.input}
         />
         {errors.yearsExperience ? (
-          <Text style={styles.error} accessibilityLiveRegion="assertive">{errors.yearsExperience}</Text>
+          <Text style={styles.error} accessibilityLiveRegion="assertive">
+            {errors.yearsExperience}
+          </Text>
         ) : null}
       </View>
 
@@ -609,7 +679,11 @@ function WaitlistForm() {
         error={errors.targetDestination}
       />
 
-      {saveError ? <Text style={styles.error} accessibilityLiveRegion="assertive">{saveError}</Text> : null}
+      {saveError ? (
+        <Text style={styles.error} accessibilityLiveRegion="assertive">
+          {saveError}
+        </Text>
+      ) : null}
       <CTA
         label={
           saving
@@ -643,6 +717,7 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
   const [result, setResult] = useState<DiagnosticResult | null>(null);
   const [lastStored, setLastStored] = useState<StoredDiagnosticResult | null>(null);
   const [pathway, setPathway] = useState<PathwayPlan | null>(null);
+  const [pathwayNote, setPathwayNote] = useState<{ en: string; ar: string } | null>(null);
   const [showReview, setShowReview] = useState(false);
   const reducedMotion = useReducedMotion();
   const feedbackScale = useRef(new Animated.Value(1)).current;
@@ -684,9 +759,11 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
   }, []);
 
   const createPathway = (fromResult: DiagnosticResult) => {
-    const plan = buildPathwayPlan(fromResult);
-    setPathway(plan);
-    savePathwayPlan(plan).catch(() => undefined);
+    // Re-test adapts the previous plan instead of wiping ticked lessons.
+    const adapted = adaptPathwayPlan(pathway, fromResult);
+    setPathway(adapted.plan);
+    setPathwayNote({ en: adapted.explanation, ar: adapted.explanationAr });
+    savePathwayPlan(adapted.plan).catch(() => undefined);
   };
 
   const toggleTask = (taskId: string, done: boolean) => {
@@ -762,17 +839,16 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
       {phase === 'intro' ? (
         <>
           <Hero style={styles.hero}>
-            <Pill label="Arabic-first NCLEX pathway · Step 1" icon="compass-outline" />
+            <Pill tone="hero" label="Arabic-first NCLEX pathway · Step 1" icon="compass-outline" />
             <Text style={styles.heroTitle}>Where does your NCLEX preparation really stand?</Text>
             <Text style={styles.heroBody}>
-              Answer 30 NCLEX-style questions across six categories. Every answer gets an
-              instant explanation in English with Arabic underneath, then a weakness
+              Answer 30 NCLEX-style questions across six categories, each in English with Arabic
+              underneath. Every answer gets an instant bilingual explanation, then a weakness
               breakdown and a study plan that opens the exact NurseVerse lessons you need.
             </Text>
             <Text style={styles.heroArabic}>
-              أجب عن 30 سؤالاً بأسلوب NCLEX في ست فئات. كل إجابة لها شرح فوري بالإنجليزية
-              وتحته شرح بالعربية، ثم تحليل لنقاط الضعف وخطة مذاكرة تفتح دروس NurseVerse
-              التي تحتاجها بالضبط.
+              أجب عن 30 سؤالاً بأسلوب NCLEX في ست فئات. كل إجابة لها شرح فوري بالإنجليزية وتحته شرح
+              بالعربية، ثم تحليل لنقاط الضعف وخطة مذاكرة تفتح دروس NurseVerse التي تحتاجها بالضبط.
             </Text>
             <View style={styles.heroStats}>
               {[
@@ -792,7 +868,9 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
 
           {lastStored ? (
             <Glass style={styles.block}>
-              <Text style={styles.sectionTitle} accessibilityRole="header">Your last result</Text>
+              <Text style={styles.sectionTitle} accessibilityRole="header">
+                Your last result
+              </Text>
               <Text style={styles.muted}>
                 {`${lastStored.correct}/${lastStored.total} correct (${lastStored.pct}%)${formatDate(lastStored.completedAt) ? ` · ${formatDate(lastStored.completedAt)}` : ''} · saved on this device`}
               </Text>
@@ -813,13 +891,20 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
                 </Text>
               ) : null}
               <View style={styles.buttonGap}>
-                <CTA label="Review last result & study pathway" icon="eye-outline" ghost onPress={reviewLast} />
+                <CTA
+                  label="Review last result & study pathway"
+                  icon="eye-outline"
+                  ghost
+                  onPress={reviewLast}
+                />
               </View>
             </Glass>
           ) : null}
 
           <Glass style={styles.block}>
-            <Text style={styles.sectionTitle} accessibilityRole="header">What the 30 questions cover</Text>
+            <Text style={styles.sectionTitle} accessibilityRole="header">
+              What the 30 questions cover
+            </Text>
             {DIAGNOSTIC_CATEGORIES.map((category) => (
               <View key={category.id} style={styles.categoryRow}>
                 <View style={styles.lessonIcon}>
@@ -844,6 +929,16 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
           <Text style={[styles.muted, styles.center, styles.topGap]}>
             About 20–30 minutes · one best answer per question · free
           </Text>
+          <CTA
+            label="Open the full exam courses — NCLEX & Gulf"
+            icon="school-outline"
+            trailing="arrow-forward"
+            onPress={() => navigation?.navigate('ExamCourses')}
+          />
+          <Text style={[styles.muted, styles.center, styles.topGap]}>
+            NCLEX-RN/PN · SCFHS · DHA · DOH · MOHAP · Gulf Prometric — week-by-week modules, real
+            lessons & questions · كورسات كاملة أسبوع بأسبوع
+          </Text>
 
           <GulfTracksSection onOpenLesson={openLesson} />
 
@@ -855,7 +950,9 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
         <>
           <View style={styles.rowBetween}>
             <Text style={styles.body}>{`Question ${index + 1} of ${total}`}</Text>
-            <Text style={styles.muted}>{`${Math.round(((index + (checked ? 1 : 0)) / total) * 100)}%`}</Text>
+            <Text
+              style={styles.muted}
+            >{`${Math.round(((index + (checked ? 1 : 0)) / total) * 100)}%`}</Text>
           </View>
           <AnimatedBar
             pct={((index + (checked ? 1 : 0)) / total) * 100}
@@ -869,14 +966,17 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
               <Pill label={question.topic} />
             </View>
             <Text style={styles.stem}>{question.stem}</Text>
+            <Text style={styles.arabic}>{question.stemAr}</Text>
           </Glass>
 
           {question.options.map((option, optionIndex) => (
-            <QuizOption
+            <BilingualQuizOption
               key={`${question.id}-${optionIndex}`}
               letter={LETTERS[optionIndex]}
               text={option}
+              textAr={question.optionsAr[optionIndex]}
               state={optionState(optionIndex)}
+              selected={selected === optionIndex}
               disabled={checked}
               onPress={() => setSelected(optionIndex)}
             />
@@ -884,34 +984,27 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
 
           {checked ? (
             <Animated.View style={{ transform: [{ scale: feedbackScale }] }}>
-            <Glass
-              style={{
-                ...styles.block,
-                borderColor:
-                  selected === question.correctIndex ? COLORS.success : COLORS.danger,
-              }}
-            >
-              <View style={styles.rowTop}>
-                <Ionicons
-                  name={
-                    selected === question.correctIndex
-                      ? 'checkmark-circle'
-                      : 'close-circle'
-                  }
-                  size={21}
-                  color={
-                    selected === question.correctIndex ? COLORS.success : COLORS.danger
-                  }
-                />
-                <Text style={[styles.body, styles.flex]}>
-                  {selected === question.correctIndex
-                    ? 'Correct'
-                    : `Not quite — the best answer is ${LETTERS[question.correctIndex]}`}
-                </Text>
-              </View>
-              <Text style={styles.muted}>{question.rationale}</Text>
-              <Text style={styles.arabic}>{question.rationaleAr}</Text>
-            </Glass>
+              <Glass
+                style={{
+                  ...styles.block,
+                  borderColor: selected === question.correctIndex ? COLORS.success : COLORS.danger,
+                }}
+              >
+                <View style={styles.rowTop}>
+                  <Ionicons
+                    name={selected === question.correctIndex ? 'checkmark-circle' : 'close-circle'}
+                    size={21}
+                    color={selected === question.correctIndex ? COLORS.success : COLORS.danger}
+                  />
+                  <Text style={[styles.body, styles.flex]}>
+                    {selected === question.correctIndex
+                      ? 'Correct'
+                      : `Not quite — the best answer is ${LETTERS[question.correctIndex]}`}
+                  </Text>
+                </View>
+                <Text style={styles.muted}>{question.rationale}</Text>
+                <Text style={styles.arabic}>{question.rationaleAr}</Text>
+              </Glass>
             </Animated.View>
           ) : selected === null ? (
             <Text style={[styles.muted, styles.center]}>Choose one answer to continue.</Text>
@@ -952,7 +1045,9 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
           <Disclaimer />
 
           <Glass style={styles.block}>
-            <Text style={styles.sectionTitle} accessibilityRole="header">Weakness breakdown — weakest first</Text>
+            <Text style={styles.sectionTitle} accessibilityRole="header">
+              Weakness breakdown — weakest first
+            </Text>
             <Text style={styles.arabicInline}>تحليل نقاط الضعف — الأضعف أولاً</Text>
             {result.weakestFirst.map((score) => {
               const category = categoryOf(score.category);
@@ -960,7 +1055,9 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
                 <View key={score.category} style={styles.breakdownRow}>
                   <View style={styles.rowBetween}>
                     <Text style={[styles.body, styles.flex]}>{category?.title}</Text>
-                    <Text style={styles.muted}>{`${score.correct}/${score.total} · ${score.pct}%`}</Text>
+                    <Text
+                      style={styles.muted}
+                    >{`${score.correct}/${score.total} · ${score.pct}%`}</Text>
                   </View>
                   <Text style={styles.arabicInline}>{category?.titleAr}</Text>
                   <AnimatedBar
@@ -1020,6 +1117,12 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
             );
           })}
 
+          {pathwayNote ? (
+            <Glass style={styles.block}>
+              <Text style={styles.body}>{pathwayNote.en}</Text>
+              <Text style={styles.arabic}>{pathwayNote.ar}</Text>
+            </Glass>
+          ) : null}
           {pathway ? (
             <PathwaySection
               plan={pathway}
@@ -1030,15 +1133,16 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
             />
           ) : (
             <Glass style={styles.block} glow>
-              <Text style={styles.sectionTitle} accessibilityRole="header">Turn this into a multi-week pathway</Text>
+              <Text style={styles.sectionTitle} accessibilityRole="header">
+                Turn this into a multi-week pathway
+              </Text>
               <Text style={styles.muted}>
-                Generate a structured week-by-week study pathway from your weakness
-                categories, with tickable lesson tasks, progress saved on this device
-                and a scheduled re-test date.
+                Generate a structured week-by-week study pathway from your weakness categories, with
+                tickable lesson tasks, progress saved on this device and a scheduled re-test date.
               </Text>
               <Text style={styles.arabic}>
-                حوّل نتيجتك إلى خطة مذاكرة أسبوعية منظمة من نقاط ضعفك، بمهام دروس
-                قابلة للتعليم وتقدم محفوظ على جهازك وموعد محدد لإعادة الاختبار.
+                حوّل نتيجتك إلى خطة مذاكرة أسبوعية منظمة من نقاط ضعفك، بمهام دروس قابلة للتعليم وتقدم
+                محفوظ على جهازك وموعد محدد لإعادة الاختبار.
               </Text>
               <View style={styles.buttonGap}>
                 <CTA
@@ -1067,32 +1171,46 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
                       {`Q${qIndex + 1} · ${categoryOf(q.category)?.title} · ${q.topic}`}
                     </Text>
                     <Text style={[styles.body, styles.topGap]}>{q.stem}</Text>
+                    <Text style={styles.arabic}>{q.stemAr}</Text>
                     <Text
                       style={[
                         styles.topGap,
                         { color: correct ? COLORS.success : COLORS.dangerText },
-                      ]} accessibilityLiveRegion="polite">
+                      ]}
+                      accessibilityLiveRegion="polite"
+                    >
                       {chosen === undefined
                         ? 'Your answer: not answered'
                         : `Your answer: ${LETTERS[chosen]}. ${q.options[chosen]}`}
                     </Text>
+                    {chosen !== undefined ? (
+                      <Text style={styles.arabic}>{q.optionsAr[chosen]}</Text>
+                    ) : null}
                     {!correct ? (
-                      <Text style={{ color: COLORS.success }} accessibilityLiveRegion="polite">
-                        {`Best answer: ${LETTERS[q.correctIndex]}. ${q.options[q.correctIndex]}`}
-                      </Text>
+                      <>
+                        <Text style={{ color: COLORS.success }} accessibilityLiveRegion="polite">
+                          {`Best answer: ${LETTERS[q.correctIndex]}. ${q.options[q.correctIndex]}`}
+                        </Text>
+                        <Text style={styles.arabic}>{q.optionsAr[q.correctIndex]}</Text>
+                      </>
                     ) : null}
                     <Text style={[styles.muted, styles.topGap]}>{q.rationale}</Text>
                     <Text style={styles.arabic}>{q.rationaleAr}</Text>
                     {lesson ? (
-                      <Pressable
-                        onPress={() => openLesson(q.lessonId)}
-                        accessibilityRole="button"
+                      <Button
+                        variant="ghost"
+                        size="sm"
+                        label={`Study: ${lesson.title}`}
                         accessibilityLabel={`Study this lesson: ${lesson.title}`}
-                        style={styles.studyLink}
-                      >
-                        <Ionicons name="book-outline" size={16} color={COLORS.cyan} />
-                        <Text style={styles.studyLinkText}>{`Study: ${lesson.title}`}</Text>
-                      </Pressable>
+                        icon={<Ionicons name="book-outline" size={16} color={COLORS.cyan} />}
+                        onPress={() => openLesson(q.lessonId)}
+                        style={{
+                          alignSelf: 'flex-start',
+                          marginTop: SPACING.md,
+                          paddingHorizontal: SPACING.xs,
+                          justifyContent: 'flex-start',
+                        }}
+                      />
                     ) : null}
                   </Glass>
                 );
@@ -1115,21 +1233,9 @@ export default function NclexDiagnosticScreen({ navigation }: NclexDiagnosticScr
 
 const styles = StyleSheet.create({
   hero: { marginBottom: SPACING.md },
-  heroTitle: {
-    color: COLORS.white,
-    fontSize: FONT_SIZE.xl,
-    fontWeight: '800',
-    marginTop: SPACING.sm,
-    lineHeight: 28,
-  },
-  heroBody: { color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22, marginTop: SPACING.sm },
-  heroArabic: {
-    color: COLORS.text,
-    fontSize: FONT_SIZE.sm,
-    lineHeight: 22,
-    textAlign: 'right',
-    marginTop: SPACING.sm,
-  },
+  heroTitle: { ...TYPE.heroTitle, marginTop: SPACING.sm },
+  heroBody: { ...TYPE.heroBody, marginTop: SPACING.sm },
+  heroArabic: { ...TYPE.heroArabic, color: COLORS.text, marginTop: SPACING.sm },
   block: { marginBottom: SPACING.md },
   sectionTitle: { color: UI.text, fontSize: FONT_SIZE.lg, fontWeight: '800' },
   body: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21 },
@@ -1139,13 +1245,15 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   arabicInline: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   flex: { flex: 1 },
   center: { textAlign: 'center' },
@@ -1153,6 +1261,7 @@ const styles = StyleSheet.create({
   buttonGap: { marginTop: SPACING.md },
   rowTop: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
   rowBetween: {
+    minHeight: TOUCH.min,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
@@ -1173,7 +1282,41 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.md,
   },
   progressFill: { height: '100%', backgroundColor: COLORS.cyan, borderRadius: 4 },
-  stem: { color: UI.text, fontSize: FONT_SIZE.lg, fontWeight: '700', lineHeight: 25, marginTop: SPACING.md },
+  stem: {
+    color: UI.text,
+    fontSize: FONT_SIZE.lg,
+    fontWeight: '700',
+    lineHeight: 25,
+    marginTop: SPACING.md,
+  },
+  option: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderRadius: RADIUS.md,
+    minHeight: 56,
+    padding: SPACING.md,
+    marginBottom: SPACING.sm,
+  },
+  optionBadge: {
+    width: 30,
+    height: 30,
+    borderRadius: 15,
+    borderWidth: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: SPACING.md,
+  },
+  optionLetter: { fontSize: FONT_SIZE.md, fontWeight: '800' },
+  optionText: { fontSize: FONT_SIZE.md, lineHeight: 21 },
+  optionTextAr: {
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 21,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
+  },
+  optionMarker: { fontSize: FONT_SIZE.lg, fontWeight: '800', marginLeft: SPACING.sm },
   breakdownRow: { marginTop: SPACING.md },
   planHeading: { marginTop: SPACING.sm },
   lessonRow: {
@@ -1182,7 +1325,7 @@ const styles = StyleSheet.create({
     gap: SPACING.md,
     marginTop: SPACING.md,
     padding: SPACING.md,
-    borderRadius: 16,
+    borderRadius: RADIUS.lg,
     borderWidth: 1,
     borderColor: COLORS.borderSoft,
     backgroundColor: COLORS.surface,
@@ -1190,31 +1333,24 @@ const styles = StyleSheet.create({
   lessonIcon: {
     width: 38,
     height: 38,
-    borderRadius: 12,
+    borderRadius: RADIUS.md,
     backgroundColor: COLORS.cyanDim,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  studyLink: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: SPACING.sm,
-    marginTop: SPACING.md,
-  },
-  studyLinkText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700', flex: 1 },
   resultTop: { flexDirection: 'row', alignItems: 'center', gap: SPACING.lg },
   heroStats: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.lg },
   heroStat: {
     flex: 1,
     alignItems: 'center',
     paddingVertical: SPACING.md,
-    borderRadius: 16,
+    borderRadius: RADIUS.lg,
     borderWidth: 1,
     borderColor: COLORS.border,
-    backgroundColor: COLORS.cyanDim,
+    backgroundColor: COLORS.surfaceArtwork,
   },
-  heroStatValue: { color: COLORS.white, fontSize: FONT_SIZE.lg, fontWeight: '800' },
-  heroStatLabel: { color: COLORS.text, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  heroStatValue: { ...TYPE.h3, color: COLORS.white },
+  heroStatLabel: { ...TYPE.caption, color: COLORS.textSoft, marginTop: SPACING.xxs },
   stepBadge: {
     width: 30,
     height: 30,
@@ -1231,11 +1367,21 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
   taskLesson: { flex: 1, marginTop: 0 },
-  checkbox: { padding: SPACING.xs },
+  checkbox: {
+    minHeight: TOUCH.min,
+    minWidth: TOUCH.min,
+    justifyContent: 'center',
+    padding: SPACING.xs,
+  },
   doneText: { color: COLORS.muted, textDecorationLine: 'line-through' },
   field: { marginTop: SPACING.md },
   label: { color: UI.text, fontSize: FONT_SIZE.sm, fontWeight: '700', marginBottom: SPACING.sm },
   chipWrap: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
-  error: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, marginTop: SPACING.sm, lineHeight: 19 },
+  error: {
+    color: COLORS.dangerText,
+    fontSize: FONT_SIZE.sm,
+    marginTop: SPACING.sm,
+    lineHeight: 19,
+  },
   savedRow: { marginTop: SPACING.md },
 });

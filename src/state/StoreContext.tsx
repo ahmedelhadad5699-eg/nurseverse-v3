@@ -27,6 +27,7 @@ import React, {
   useState,
 } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { isPlainRecord, loadValidated, saveJson } from '../reliability/safeStorage';
 import { STORE_PRODUCTS } from '../data/store';
 import type { StoreProduct } from '../data/types';
 import { isFeatureEnabled } from '../config/featureFlags';
@@ -152,40 +153,35 @@ interface PersistedStore {
   subscriptionIntent?: SubscriptionIntent;
 }
 
-function parsePersisted(raw: string | null): PersistedStore | null {
-  if (!raw) return null;
-  try {
-    const parsed: unknown = JSON.parse(raw);
-    if (typeof parsed !== 'object' || parsed === null) return null;
-    const p = parsed as Partial<PersistedStore>;
-    const cart: Cart = {};
-    if (p.cart && typeof p.cart === 'object') {
-      for (const [id, qty] of Object.entries(p.cart)) {
-        const q = Math.floor(Number(qty));
-        if (isKnownProduct(id) && Number.isFinite(q) && q > 0) cart[id] = Math.min(MAX_CART_QTY, q);
-      }
+/**
+ * Validate a parsed payload for loadValidated. Undefined means the
+ * shape is unusable: the raw payload is quarantined (see
+ * reliability/safeStorage) instead of being silently overwritten.
+ */
+function validatePersisted(parsed: unknown): PersistedStore | undefined {
+  if (!isPlainRecord(parsed)) return undefined;
+  const p = parsed as Partial<PersistedStore>;
+  const cart: Cart = {};
+  if (isPlainRecord(p.cart)) {
+    for (const [id, qty] of Object.entries(p.cart)) {
+      const q = Math.floor(Number(qty));
+      if (isKnownProduct(id) && Number.isFinite(q) && q > 0) cart[id] = Math.min(MAX_CART_QTY, q);
     }
-    return {
-      cart,
-      // Unknown ids (e.g. from an older catalog) never resurrect.
-      library: Array.isArray(p.library)
-        ? p.library.filter(
-            (id): id is string => typeof id === 'string' && isKnownProduct(id),
-          )
-        : [],
-      wishlist: Array.isArray(p.wishlist)
-        ? p.wishlist.filter(
-            (id): id is string => typeof id === 'string' && isKnownProduct(id),
-          )
-        : [],
-      premiumInterest: p.premiumInterest === true,
-      ownerCommerceSettings: parseOwnerCommerceSettings(p.ownerCommerceSettings),
-      orderDraft: parseOrderDraft(p.orderDraft),
-      subscriptionIntent: parseSubscriptionIntent(p.subscriptionIntent),
-    };
-  } catch {
-    return null;
   }
+  return {
+    cart,
+    // Unknown ids (e.g. from an older catalog) never resurrect.
+    library: Array.isArray(p.library)
+      ? p.library.filter((id): id is string => typeof id === 'string' && isKnownProduct(id))
+      : [],
+    wishlist: Array.isArray(p.wishlist)
+      ? p.wishlist.filter((id): id is string => typeof id === 'string' && isKnownProduct(id))
+      : [],
+    premiumInterest: p.premiumInterest === true,
+    ownerCommerceSettings: parseOwnerCommerceSettings(p.ownerCommerceSettings),
+    orderDraft: parseOrderDraft(p.orderDraft),
+    subscriptionIntent: parseSubscriptionIntent(p.subscriptionIntent),
+  };
 }
 
 export function StoreProvider({ children }: { children: React.ReactNode }) {
@@ -206,13 +202,19 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     let cancelled = false;
     (async () => {
       try {
-        const persisted = parsePersisted(await AsyncStorage.getItem(STORE_STORAGE_KEY));
+        const { value: persisted } = await loadValidated(
+          AsyncStorage,
+          STORE_STORAGE_KEY,
+          validatePersisted,
+          () => null,
+        );
         if (!cancelled && persisted) {
           setCart(persisted.cart);
           setLibrary(persisted.library);
           setWishlist(persisted.wishlist);
-          const settings =
-            persisted.ownerCommerceSettings ?? { ...DEFAULT_OWNER_COMMERCE_SETTINGS };
+          const settings = persisted.ownerCommerceSettings ?? {
+            ...DEFAULT_OWNER_COMMERCE_SETTINGS,
+          };
           setOwnerCommerceSettings(settings);
           // Re-evaluate stored drafts/intents against today's gates so a
           // stale "ready" can never survive a flag or setting change.
@@ -252,25 +254,24 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!hasLoadedRef.current) return;
-    (async () => {
-      try {
-        await AsyncStorage.setItem(
-          STORE_STORAGE_KEY,
-          JSON.stringify({
-            cart,
-            library,
-            wishlist,
-            premiumInterest,
-            ownerCommerceSettings,
-            orderDraft,
-            subscriptionIntent,
-          }),
-        );
-      } catch {
-        // Storage unavailable — state stays in memory only.
-      }
-    })();
-  }, [cart, library, wishlist, premiumInterest, ownerCommerceSettings, orderDraft, subscriptionIntent]);
+    void saveJson(AsyncStorage, STORE_STORAGE_KEY, {
+      cart,
+      library,
+      wishlist,
+      premiumInterest,
+      ownerCommerceSettings,
+      orderDraft,
+      subscriptionIntent,
+    });
+  }, [
+    cart,
+    library,
+    wishlist,
+    premiumInterest,
+    ownerCommerceSettings,
+    orderDraft,
+    subscriptionIntent,
+  ]);
 
   const addToCart = useCallback((productId: string) => {
     if (!isKnownProduct(productId)) return;
@@ -314,7 +315,12 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       total: cartTotal(cart, STORE_PRODUCTS),
       dateISO: new Date().toISOString(),
     };
-    setLibrary((prev) => mergeIntoLibrary(prev, items.map((i) => i.productId)));
+    setLibrary((prev) =>
+      mergeIntoLibrary(
+        prev,
+        items.map((i) => i.productId),
+      ),
+    );
     setCart({});
     return receipt;
   }, [cart]);
@@ -330,10 +336,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     setWishlist((prev) => toggleWishlistId(prev, productId));
   }, []);
 
-  const isWishlisted = useCallback(
-    (productId: string) => wishlist.includes(productId),
-    [wishlist],
-  );
+  const isWishlisted = useCallback((productId: string) => wishlist.includes(productId), [wishlist]);
 
   const updateOwnerCommerceSetting = useCallback(
     (key: keyof OwnerCommerceSettings, value: boolean) => {

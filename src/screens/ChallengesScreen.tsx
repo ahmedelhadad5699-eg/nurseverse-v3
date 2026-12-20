@@ -25,23 +25,27 @@
 // src/agents/challengeAgent.ts.
 import { DetailFrame } from '../ui/PageShell';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { StyleSheet, Text, View } from 'react-native';
+import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
 import Card from '../components/Card';
+import Button from '../components/Button';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ProgressRing from '../components/ProgressRing';
 import AdaptiveLeagueCard from '../components/AdaptiveLeagueCard';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
-import { DECK_INDEX, QUIZ_INDEX } from '../data/catalog-index';
+import { DECK_INDEX, QUIZ_INDEX } from '../data/lessonIndex';
 import {
   CHALLENGES_STORAGE_KEY,
   challengeStateFor,
   completeChallenge,
   dailyChallengeFor,
+  lastSevenDays,
   loadChallengeStore,
   saveChallengeStore,
+  weeklyChallengeFor,
+  xpLevelFor,
 } from '../agents/challengeAgent';
 import type { ChallengeCompletion, ChallengeStore } from '../agents/challengeAgent';
 import { dayString } from '../agents/studyCoach';
@@ -71,42 +75,46 @@ interface FeaturedChallenge {
   params: Record<string, unknown>;
 }
 
-function buildFeatured(): FeaturedChallenge[] {
+function buildFeatured(day: string): FeaturedChallenge[] {
+  // Rotates daily (deterministic from the date) across real quiz sets
+  // and decks, so Featured is not the same three cards forever.
+  let hash = 0;
+  for (let i = 0; i < day.length; i += 1) hash = (hash * 31 + day.charCodeAt(i)) >>> 0;
   const out: FeaturedChallenge[] = [];
-  const pharm = DECK_INDEX.find((deck) => deck.id === 'deck-pharm');
-  if (pharm) {
+  const deck = DECK_INDEX[hash % DECK_INDEX.length];
+  if (deck) {
     out.push({
-      id: 'featured-pharm',
+      id: `featured-deck-${deck.id}`,
       kind: 'Academic',
-      title: 'Pharmacology Challenge',
-      description: pharm.description,
-      meta: `${pharm.cards.length} cards · ${pharm.title}`,
+      title: `${deck.title} Challenge`,
+      description: deck.description,
+      meta: `${deck.cards.length} cards · ${deck.title}`,
       route: 'FlashcardDeck',
-      params: { deckId: pharm.id },
+      params: { deckId: deck.id },
     });
   }
-  const emerg = QUIZ_INDEX.find((set) => set.id === 'emerg-quiz-01');
-  if (emerg) {
+  const quiz = QUIZ_INDEX[(hash >> 4) % QUIZ_INDEX.length];
+  if (quiz) {
     out.push({
-      id: 'featured-emerg',
+      id: `featured-quiz-${quiz.id}`,
       kind: 'Clinical',
-      title: 'Emergency Care Challenge',
-      description: emerg.description,
-      meta: `${emerg?.questionCount ?? 0} questions · ${emerg?.title ?? ''}`,
+      title: `${quiz.title} Challenge`,
+      description: quiz.description,
+      meta: `${quiz.questionCount} questions · ${quiz.title}`,
       route: 'QuizRunner',
-      params: { setId: emerg.id },
+      params: { setId: quiz.id },
     });
   }
-  const vitals = DECK_INDEX.find((deck) => deck.id === 'deck-vitals');
-  if (vitals) {
+  const deck2 = DECK_INDEX[(hash >> 8) % DECK_INDEX.length];
+  if (deck2 && deck2.id !== deck?.id) {
     out.push({
-      id: 'featured-vitals',
+      id: `featured-skill-${deck2.id}`,
       kind: 'Skill',
-      title: 'Vital Signs Practice',
-      description: vitals.description,
-      meta: `${vitals.cards.length} cards · ${vitals.title}`,
+      title: `${deck2.title} Practice`,
+      description: deck2.description,
+      meta: `${deck2.cards.length} cards · ${deck2.title}`,
       route: 'FlashcardDeck',
-      params: { deckId: vitals.id },
+      params: { deckId: deck2.id },
     });
   }
   return out;
@@ -123,10 +131,39 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
   const today = dayString(new Date());
   const daily = useMemo(() => dailyChallengeFor(new Date()), []);
   const state = useMemo(
-    () => challengeStateFor(store, activityDays, new Date()),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [store, activityDays],
+    () =>
+      challengeStateFor(store, activityDays, new Date(), {
+        quizBestScores,
+        completedLessonCount: completedLessonIds.size,
+      }),
+
+    [store, activityDays, quizBestScores, completedLessonIds],
   );
+  const weekly = useMemo(
+    () => weeklyChallengeFor(store, activityDays, quizAttempts, new Date()),
+
+    [store, activityDays, quizAttempts],
+  );
+  const xp = useMemo(
+    () =>
+      xpLevelFor({
+        store,
+        activityDays,
+        quizBestScores,
+        completedLessonCount: completedLessonIds.size,
+      }),
+    [store, activityDays, quizBestScores, completedLessonIds],
+  );
+  const sevenDays = useMemo(() => lastSevenDays(activityDays, new Date()), [activityDays]);
+  const [ongoingShown, setOngoingShown] = useState(12);
+  // Beat-your-best: attempted set closest to the next milestone.
+  const beatBest = useMemo(() => {
+    const attempted = QUIZ_INDEX.filter((set) => quizAttempts[set.id] !== undefined)
+      .map((set) => ({ set, best: quizBestScores[set.id] ?? 0 }))
+      .filter((x) => x.best < 100)
+      .sort((a, b) => b.best - a.best);
+    return attempted[0] ?? null;
+  }, [quizAttempts, quizBestScores]);
 
   // Load stored completions once.
   useEffect(() => {
@@ -153,8 +190,7 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
   useEffect(() => {
     if (!storeLoaded) return;
     const attempt = daily.quizSetId ? quizAttempts[daily.quizSetId] : undefined;
-    const finishedToday =
-      attempt !== undefined && attempt.dateISO.slice(0, 10) === today;
+    const finishedToday = attempt !== undefined && attempt.dateISO.slice(0, 10) === today;
     let next = storeRef.current;
     if (finishedToday && !next.completions.some((c) => c.id === daily.completionId)) {
       const completion: ChallengeCompletion = {
@@ -167,6 +203,18 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
       };
       next = completeChallenge(next, completion);
     }
+    if (
+      weekly.goalsDone >= weekly.goals.length &&
+      !next.completions.some((c) => c.id === weekly.completionId)
+    ) {
+      next = completeChallenge(next, {
+        id: weekly.completionId,
+        kind: 'weekly',
+        day: today,
+        title: `Weekly Challenge — week of ${weekly.weekStart}`,
+        titleAr: `التحدي الأسبوعي — أسبوع ${weekly.weekStart}`,
+      });
+    }
     if (state.streak.currentStreak >= 7 && !next.completions.some((c) => c.id === 'streak-7')) {
       next = completeChallenge(next, {
         id: 'streak-7',
@@ -178,9 +226,17 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
     }
     if (next !== storeRef.current) setStore(next);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [storeLoaded, quizAttempts, today]);
+  }, [
+    storeLoaded,
+    quizAttempts,
+    today,
+    weekly.goalsDone,
+    weekly.completionId,
+    weekly.weekStart,
+    weekly.goals.length,
+  ]);
 
-  const featured = useMemo(() => buildFeatured(), []);
+  const featured = useMemo(() => buildFeatured(today), [today]);
   const visibleFeatured = useMemo(() => {
     if (filter === 'All') return featured;
     return featured.filter((f) => f.kind === filter);
@@ -207,11 +263,50 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         <Text style={styles.heroBodyAr}>
           تحدَّ نفسك، وأثبت مهاراتك، واكسب المكافآت، وتقدّم في الترتيب!
         </Text>
-        <TouchableOpacity
-          style={[sharedStyles.primaryButton, styles.heroButton]}
-          onPress={() => setFilter('All')} accessibilityRole="button">
-          <Text style={sharedStyles.primaryButtonText}>View All Challenges →</Text>
-        </TouchableOpacity>
+        <Button
+          label="View All Challenges →"
+          size="lg"
+          fullWidth
+          style={styles.heroButton}
+          onPress={() => setFilter('All')}
+        />
+      </Card>
+
+      <SectionHeader title="Your Challenge Level" />
+      <Card style={styles.dailyCard}>
+        <Text style={styles.dailyTitle}>
+          Level {xp.level} · {xp.tier} · {xp.xp} XP
+        </Text>
+        <Text style={styles.dailyTextAr}>
+          المستوى {xp.level} · {xp.tierAr} · {xp.xp} نقطة خبرة
+        </Text>
+        <View style={styles.streakBarTrack}>
+          <View style={[styles.streakBarFill, { width: `${xp.progressPct}%` }]} />
+        </View>
+        <Text style={styles.streakBarLabel}>
+          {xp.nextTier
+            ? `${xp.xpToNext} XP to ${xp.nextTier} (${xp.nextTierAr}) · ${xp.progressPct}%`
+            : 'Top tier reached — Legend.'}
+        </Text>
+        <Text style={styles.dailyText}>
+          XP comes only from real work: lessons, active days, quiz best scores and completed
+          challenges. No points for opening the screen.
+        </Text>
+        <View style={styles.sevenRow}>
+          {sevenDays.map((d) => (
+            <View key={d.day} style={[styles.dayDot, d.active ? styles.dayDotActive : null]}>
+              <Text style={d.active ? styles.dayDotTextActive : styles.dayDotText}>
+                {d.day.slice(8)}
+              </Text>
+            </View>
+          ))}
+        </View>
+        <Text style={styles.dailyText}>
+          Last 7 days — filled days are days you actually studied.
+        </Text>
+        <Text style={styles.dailyTextAr}>
+          آخر 7 أيام — الأيام الممتلئة هي أيام مذاكرتك الفعلية.
+        </Text>
       </Card>
 
       <View style={styles.chips}>
@@ -235,20 +330,23 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
               اختبار اليوم المختار لهذا التاريخ — مع مجموعة بطاقات {daily.deckTitle}.
             </Text>
           </View>
-          {state.dailyCompletedToday ? (
-            <Text style={styles.doneBadge}>✓ Done today</Text>
-          ) : null}
+          {state.dailyCompletedToday ? <Text style={styles.doneBadge}>✓ Done today</Text> : null}
         </View>
-        <TouchableOpacity
-          style={[sharedStyles.primaryButton, styles.dailyButton]}
-          onPress={() => navigation?.navigate?.('QuizRunner', { setId: daily.quizSetId })} accessibilityRole="button">
-          <Text style={sharedStyles.primaryButtonText}>Start daily quiz →</Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          style={[sharedStyles.outlineButton, styles.dailyButton]}
-          onPress={() => navigation?.navigate?.('FlashcardDeck', { deckId: daily.deckId })} accessibilityRole="button">
-          <Text style={sharedStyles.outlineButtonText}>Review today’s deck</Text>
-        </TouchableOpacity>
+        <Button
+          label="Start daily quiz →"
+          size="lg"
+          fullWidth
+          style={styles.dailyButton}
+          onPress={() => navigation?.navigate?.('QuizRunner', { setId: daily.quizSetId })}
+        />
+        <Button
+          variant="secondary"
+          label="Review today’s deck"
+          size="lg"
+          fullWidth
+          style={styles.dailyButton}
+          onPress={() => navigation?.navigate?.('FlashcardDeck', { deckId: daily.deckId })}
+        />
       </Card>
 
       <AdaptiveLeagueCard
@@ -256,6 +354,78 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         quizAttempts={quizAttempts}
         completedLessonCount={completedLessonIds.size}
       />
+
+      <SectionHeader title="Weekly Challenge" />
+      <Card style={styles.dailyCard}>
+        <Text style={styles.dailyDate}>
+          {weekly.weekStart} → {weekly.weekEnd}
+        </Text>
+        <Text style={styles.dailyTitle}>
+          {weekly.completed
+            ? '✓ Weekly challenge complete'
+            : `Weekly goals ${weekly.goalsDone}/${weekly.goals.length}`}
+        </Text>
+        <Text style={styles.dailyTextAr}>
+          {weekly.completed
+            ? 'أكملت التحدي الأسبوعي'
+            : `أهداف الأسبوع ${weekly.goalsDone} من ${weekly.goals.length}`}
+        </Text>
+        {weekly.goals.map((g) => (
+          <View key={g.id}>
+            <Text style={styles.dailyText}>
+              {g.done >= g.target ? '✓' : '○'} {g.title} — {Math.min(g.done, g.target)}/{g.target}
+            </Text>
+            <Text style={styles.dailyTextAr}>{g.titleAr}</Text>
+            <View style={styles.streakBarTrack}>
+              <View
+                style={[
+                  styles.streakBarFill,
+                  { width: `${Math.min(100, Math.round((g.done / g.target) * 100))}%` },
+                ]}
+              />
+            </View>
+          </View>
+        ))}
+        <Text style={styles.dailyText}>
+          This week's focus: {weekly.quizTitle} + {weekly.deckTitle} deck.
+        </Text>
+        <Button
+          label="Start weekly quiz →"
+          size="lg"
+          fullWidth
+          style={styles.dailyButton}
+          onPress={() => navigation?.navigate?.('QuizRunner', { setId: weekly.quizSetId })}
+        />
+        <Button
+          variant="secondary"
+          label="Review weekly deck"
+          size="lg"
+          fullWidth
+          style={styles.dailyButton}
+          onPress={() => navigation?.navigate?.('FlashcardDeck', { deckId: weekly.deckId })}
+        />
+      </Card>
+
+      {beatBest ? (
+        <>
+          <SectionHeader title="Beat Your Best" />
+          <Card style={styles.dailyCard}>
+            <Text style={styles.dailyTitle}>{beatBest.set.title}</Text>
+            <Text style={styles.dailyText}>
+              Your best is {beatBest.best}%. Beat it to earn more XP and move toward a perfect
+              score.
+            </Text>
+            <Text style={styles.dailyTextAr}>أفضل نتيجة لك {beatBest.best}% — اكسر رقمك.</Text>
+            <Button
+              label="Retry and beat it →"
+              size="lg"
+              fullWidth
+              style={styles.dailyButton}
+              onPress={() => navigation?.navigate?.('QuizRunner', { setId: beatBest.set.id })}
+            />
+          </Card>
+        </>
+      ) : null}
 
       <SectionHeader title="Streak Challenge" />
       <Card style={styles.streakCard}>
@@ -282,11 +452,16 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
           <View style={[styles.streakBarFill, { width: `${state.streak.progressPct}%` }]} />
         </View>
         <Text style={styles.streakBarLabel}>
-          {state.streak.currentStreak} / {state.streak.targetDays} days · {state.streak.progressPct}%
+          {state.streak.currentStreak} / {state.streak.targetDays} days · {state.streak.progressPct}
+          %
         </Text>
       </Card>
 
-      <SectionHeader title="Featured Challenges" actionLabel="View All" onAction={() => setFilter('All')} />
+      <SectionHeader
+        title="Featured Challenges"
+        actionLabel="View All"
+        onAction={() => setFilter('All')}
+      />
       {showPeerEmpty ? (
         <EmptyState
           title={
@@ -311,17 +486,24 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
             <Text style={styles.featuredTitle}>{f.title}</Text>
             <Text style={styles.featuredText}>{f.description}</Text>
             <Text style={styles.featuredMeta}>{f.meta}</Text>
-            <TouchableOpacity
-              style={[sharedStyles.primaryButton, styles.featuredButton]}
-              onPress={() => navigation?.navigate?.(f.route, f.params)} accessibilityRole="button">
-              <Text style={sharedStyles.primaryButtonText}>Join Now →</Text>
-            </TouchableOpacity>
+            <Button
+              label="Join Now →"
+              size="lg"
+              fullWidth
+              style={styles.featuredButton}
+              accessibilityLabel={`Join Now: ${f.title}`}
+              onPress={() => navigation?.navigate?.(f.route, f.params)}
+            />
           </Card>
         ))
       )}
 
-      <SectionHeader title="Ongoing Student Challenges" actionLabel="View All" onAction={() => setFilter('All')} />
-      {QUIZ_INDEX.map((set) => {
+      <SectionHeader
+        title="Ongoing Student Challenges"
+        actionLabel="View All"
+        onAction={() => setFilter('All')}
+      />
+      {QUIZ_INDEX.slice(0, ongoingShown).map((set) => {
         const best = quizBestScores[set.id] ?? 0;
         const attempted = quizAttempts[set.id] !== undefined;
         return (
@@ -339,40 +521,65 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
                   {attempted ? `Best score ${best}%` : 'Not attempted yet'} · {best}/100
                 </Text>
               </View>
-              <TouchableOpacity
-                style={styles.joinButton}
-                onPress={() => navigation?.navigate?.('QuizRunner', { setId: set.id })} accessibilityRole="button">
-                <Text style={styles.joinButtonText}>{attempted ? 'Continue' : 'Join'}</Text>
-              </TouchableOpacity>
+              <Button
+                size="sm"
+                label={attempted ? 'Continue' : 'Join'}
+                accessibilityLabel={`${attempted ? 'Continue' : 'Join'} ${set.title}`}
+                onPress={() => navigation?.navigate?.('QuizRunner', { setId: set.id })}
+              />
             </View>
           </Card>
         );
       })}
+      {ongoingShown < QUIZ_INDEX.length ? (
+        <Button
+          variant="secondary"
+          label={`Show more challenges (${ongoingShown} of ${QUIZ_INDEX.length})`}
+          size="lg"
+          fullWidth
+          style={styles.dailyButton}
+          onPress={() => setOngoingShown((n) => n + 24)}
+        />
+      ) : null}
       <Text style={styles.sectionNote}>
-        {QUIZ_INDEX.length} quiz challenges · {DECK_INDEX.length} flashcard decks. Progress bars
-        show your own best score — there are no other-student counts on this device.
+        {QUIZ_INDEX.length} quiz challenges · {DECK_INDEX.length} starter flashcard decks + a deck
+        for every lesson. Progress bars show your own best score — there are no other-student counts
+        on this device.
       </Text>
 
-      <SectionHeader title="Student vs Student Challenges" actionLabel="View All" onAction={() => setFilter('All')} />
+      <SectionHeader
+        title="Student vs Student Challenges"
+        actionLabel="View All"
+        onAction={() => setFilter('All')}
+      />
       <Card style={styles.vsCard}>
         <Text style={styles.vsTitle}>Face Your Peers</Text>
         <Text style={styles.vsText}>
           Compete as a university team: timed rounds from the real question bank, scored on this
           device, ranked only from recorded results.
         </Text>
-        <Text style={styles.vsTextAr}>نافس كفريق جامعة: جولات مؤقتة من بنك الأسئلة الحقيقي، وتسجيل نقاط على هذا الجهاز، وترتيب من النتائج المسجلة فقط.</Text>
-        <TouchableOpacity
-          style={[sharedStyles.primaryButton, styles.vsButton]}
-          onPress={() => setFilter('Team')} accessibilityRole="button">
-          <Text style={sharedStyles.primaryButtonText}>Open University Competitions ↑</Text>
-        </TouchableOpacity>
+        <Text style={styles.vsTextAr}>
+          نافس كفريق جامعة: جولات مؤقتة من بنك الأسئلة الحقيقي، وتسجيل نقاط على هذا الجهاز، وترتيب
+          من النتائج المسجلة فقط.
+        </Text>
+        <Button
+          label="Open University Competitions ↑"
+          size="lg"
+          fullWidth
+          style={styles.vsButton}
+          onPress={() => setFilter('Team')}
+        />
         <EmptyState
           title="No 1-vs-1 opponents yet"
           message="Head-to-head student-vs-student matches need another student online at the same time and are not built yet. Team rounds above are real today."
         />
       </Card>
 
-      <SectionHeader title="Top Student Rankings" actionLabel="View All" onAction={() => setFilter('All')} />
+      <SectionHeader
+        title="Top Student Rankings"
+        actionLabel="View All"
+        onAction={() => setFilter('All')}
+      />
       <Card style={styles.rankCard}>
         <Text style={styles.rankTitle}>Your Standing</Text>
         <Text style={styles.rankRow}>★ Current streak: {state.streak.currentStreak} days</Text>
@@ -384,8 +591,8 @@ export function ChallengesManage({ navigation }: ChallengesScreenProps) {
         </Text>
         <Text style={styles.rankRow}>★ Challenges completed: {state.totalCompletions}</Text>
         <Text style={styles.rankNote}>
-          This is your solo standing. The University Competitions leaderboard above ranks only
-          teams with rounds recorded on this device — no demo names or points are copied.
+          This is your solo standing. The University Competitions leaderboard above ranks only teams
+          with rounds recorded on this device — no demo names or points are copied.
         </Text>
       </Card>
 
@@ -454,11 +661,31 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   heroButton: {
     marginTop: SPACING.lg,
   },
+  sevenRow: {
+    flexDirection: 'row',
+    gap: SPACING.sm,
+    marginTop: SPACING.md,
+    flexWrap: 'wrap',
+  },
+  dayDot: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: COLORS.surface,
+  },
+  dayDotActive: { backgroundColor: COLORS.cyan, borderColor: COLORS.cyan },
+  dayDotText: { color: COLORS.muted, fontSize: FONT_SIZE.sm, fontWeight: '700' },
+  dayDotTextActive: { color: COLORS.background, fontSize: FONT_SIZE.sm, fontWeight: '800' },
   chips: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -498,6 +725,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   doneBadge: {
@@ -506,7 +734,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     fontWeight: '800',
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
     borderRadius: RADIUS.pill,
     overflow: 'hidden',
     marginLeft: SPACING.sm,
@@ -541,6 +769,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   streakBest: {
@@ -577,7 +806,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.xs,
     fontWeight: '800',
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
     borderRadius: RADIUS.pill,
     overflow: 'hidden',
   },
@@ -619,7 +848,7 @@ const styles = StyleSheet.create({
   ongoingMeta: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   ongoingBarTrack: {
     height: 6,
@@ -636,19 +865,7 @@ const styles = StyleSheet.create({
   ongoingProgress: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.xs,
-    marginTop: 4,
-  },
-  joinButton: {
-    backgroundColor: COLORS.cyan,
-    borderRadius: RADIUS.pill,
-    paddingVertical: 10,
-    paddingHorizontal: SPACING.lg,
-    marginLeft: SPACING.md,
-  },
-  joinButtonText: {
-    color: COLORS.background,
-    fontSize: FONT_SIZE.sm,
-    fontWeight: '800',
+    marginTop: SPACING.xs,
   },
   sectionNote: {
     color: COLORS.mutedDark,
@@ -675,6 +892,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   vsButton: {
@@ -725,8 +943,9 @@ const styles = StyleSheet.create({
   badgeDetailAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   badgeStateEarned: {
@@ -763,12 +982,12 @@ const styles = StyleSheet.create({
   storageNoteAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
 });
-
 
 export default function ChallengesScreen({ navigation }: ChallengesScreenProps) {
   return (

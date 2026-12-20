@@ -18,7 +18,7 @@
 import React from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { Glass, UI } from '../ui/kit2';
-import { COLORS } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, RADIUS, TYPE } from '../theme';
 import { MASTERY_GATE } from '../engine/pedagogy';
 import type { LevelMasteryGate } from '../engine/pedagogy';
 
@@ -66,17 +66,17 @@ function ActionButton({
         flexGrow: 1,
         flexBasis: '47%',
         minHeight: 52,
-        borderRadius: 12,
+        borderRadius: RADIUS.md,
         borderWidth: 1,
         borderColor: COLORS.border,
         backgroundColor: COLORS.cyanDim,
         justifyContent: 'center',
-        paddingHorizontal: 12,
-        paddingVertical: 8,
+        paddingHorizontal: SPACING.md,
+        paddingVertical: SPACING.sm,
       }}
     >
-      <Text style={{ color: COLORS.cyan, fontSize: 14, fontWeight: '800' }}>{label}</Text>
-      <Text style={{ color: UI.muted, fontSize: 12, marginTop: 2 }}>{sub}</Text>
+      <Text style={{ color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800' }}>{label}</Text>
+      <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.xxs }}>{sub}</Text>
     </Pressable>
   );
 }
@@ -84,12 +84,30 @@ function ActionButton({
 function GateRow({ label, value, met }: { label: string; value: string; met: boolean }) {
   return (
     <View
-      style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10, marginTop: 6 }}
+      style={{
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        gap: SPACING.md,
+        marginTop: SPACING.sm,
+      }}
       accessible
       accessibilityLabel={`${label}: ${value}${met ? ', met' : ', not yet met'}`}
     >
-      <Text style={{ color: UI.muted, fontSize: 13, flex: 1 }}>{label}</Text>
-      <Text style={{ color: met ? COLORS.success : COLORS.warning, fontSize: 13, fontWeight: '800' }}>
+      <Text
+        style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, flex: 1, minWidth: 0 }}
+      >
+        {label}
+      </Text>
+      <Text
+        style={{
+          color: met ? COLORS.success : COLORS.warning,
+          fontSize: FONT_SIZE.sm,
+          lineHeight: 19,
+          fontWeight: '800',
+          flexShrink: 1,
+          textAlign: 'right',
+        }}
+      >
         {`${met ? '✓ ' : ''}${value}`}
       </Text>
     </View>
@@ -108,17 +126,30 @@ export default function StudyPlanPedagogyCard({
   return (
     <View>
       <Text
-        style={{ color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 20, marginBottom: 10 }}
+        style={{
+          color: UI.text,
+          fontSize: FONT_SIZE.lg,
+          fontWeight: '800',
+          marginTop: SPACING.xl,
+          marginBottom: SPACING.md,
+        }}
         accessibilityRole="header"
       >
         Adaptive focus
       </Text>
-      <Glass style={{ padding: 14 }}>
-        <Text style={{ color: UI.muted, fontSize: 13, lineHeight: 19 }}>
+      <Glass style={{ padding: SPACING.lg }}>
+        <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>
           Ordered from your own results: what is due first, then your weakest quiz.
         </Text>
         {hasActions ? (
-          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 12 }}>
+          <View
+            style={{
+              flexDirection: 'row',
+              flexWrap: 'wrap',
+              gap: SPACING.md,
+              marginTop: SPACING.md,
+            }}
+          >
             {dueReviewCount > 0 ? (
               <ActionButton
                 label={`Review ${dueReviewCount} due question${dueReviewCount === 1 ? '' : 's'}`}
@@ -142,7 +173,14 @@ export default function StudyPlanPedagogyCard({
             ) : null}
           </View>
         ) : (
-          <Text style={{ color: UI.text, fontSize: 13.5, lineHeight: 20, marginTop: 10 }}>
+          <Text
+            style={{
+              color: UI.text,
+              fontSize: FONT_SIZE.sm,
+              lineHeight: 20,
+              marginTop: SPACING.md,
+            }}
+          >
             Nothing due and no weak quiz on record. Take a lesson quiz and your focus list builds
             itself from the result.
           </Text>
@@ -150,19 +188,44 @@ export default function StudyPlanPedagogyCard({
       </Glass>
 
       <Text
-        style={{ color: UI.text, fontSize: 17, fontWeight: '800', marginTop: 20, marginBottom: 10 }}
+        style={{
+          color: UI.text,
+          fontSize: FONT_SIZE.lg,
+          fontWeight: '800',
+          marginTop: SPACING.xl,
+          marginBottom: SPACING.md,
+        }}
         accessibilityRole="header"
       >
         Mastery gate
       </Text>
-      <Glass style={{ padding: 14 }}>
+      <Glass style={{ padding: SPACING.lg }}>
         {gate ? (
           <>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10 }}>
-              <Text style={{ color: UI.text, fontSize: 15, fontWeight: '800', flex: 1 }}>
+            <View
+              style={{ flexDirection: 'row', justifyContent: 'space-between', gap: SPACING.md }}
+            >
+              <Text
+                style={{
+                  color: UI.text,
+                  fontSize: FONT_SIZE.md,
+                  lineHeight: 21,
+                  fontWeight: '800',
+                  flex: 1,
+                  minWidth: 0,
+                }}
+              >
                 {`Level ${gate.level} · ${gate.levelName}`}
               </Text>
-              <Text style={{ color: COLORS.cyan, fontSize: 13, fontWeight: '800' }}>
+              <Text
+                style={{
+                  color: COLORS.cyan,
+                  fontSize: FONT_SIZE.sm,
+                  lineHeight: 19,
+                  fontWeight: '800',
+                  flexShrink: 1,
+                }}
+              >
                 {GATE_STATUS_LABEL[gate.status]}
               </Text>
             </View>
@@ -182,16 +245,25 @@ export default function StudyPlanPedagogyCard({
               met={gate.quizMeanPct !== null && gate.quizMeanPct >= MASTERY_GATE.quizMeanPct}
             />
             {gate.dueReviewCount > 0 ? (
-              <Text style={{ color: COLORS.warning, fontSize: 12.5, lineHeight: 18, marginTop: 8 }}>
+              <Text
+                style={{
+                  color: COLORS.warning,
+                  fontSize: FONT_SIZE.sm,
+                  lineHeight: 18,
+                  marginTop: SPACING.sm,
+                }}
+              >
                 {`${gate.dueReviewCount} missed question${gate.dueReviewCount === 1 ? '' : 's'} from this level ${gate.dueReviewCount === 1 ? 'is' : 'are'} due in Smart Review.`}
               </Text>
             ) : null}
             {gate.missing.map((line, i) => (
-              <View key={line} style={{ marginTop: 8 }}>
-                <Text style={{ color: UI.text, fontSize: 13, lineHeight: 19 }}>{`• ${line}`}</Text>
+              <View key={line} style={{ marginTop: SPACING.sm }}>
+                <Text
+                  style={{ color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 19 }}
+                >{`• ${line}`}</Text>
                 {gate.missingAr[i] ? (
                   <Text
-                    style={{ color: UI.muted, fontSize: 12.5, lineHeight: 19, textAlign: 'right' }}
+                    style={{ ...TYPE.arabic, alignSelf: 'stretch', flexShrink: 1, minWidth: 0 }}
                   >
                     {gate.missingAr[i]}
                   </Text>
@@ -200,11 +272,13 @@ export default function StudyPlanPedagogyCard({
             ))}
           </>
         ) : (
-          <Text style={{ color: UI.text, fontSize: 14, lineHeight: 20 }}>
+          <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, lineHeight: 20 }}>
             Every level is at its mastery gate. Keep the review queue clear to stay there.
           </Text>
         )}
-        <Text style={{ color: UI.muted, fontSize: 12, lineHeight: 17, marginTop: 12 }}>
+        <Text
+          style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 17, marginTop: SPACING.md }}
+        >
           {`${readyLevels} of ${totalLevels} levels at their gate. Advisory only — every lesson stays open, and the gate is study guidance from your own scores, not a certification or exam guarantee.`}
         </Text>
       </Glass>

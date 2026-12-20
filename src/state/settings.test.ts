@@ -22,7 +22,7 @@ import {
 } from './settings';
 import { FORUM_STORAGE_KEY } from './ForumContext';
 import { STORE_STORAGE_KEY } from './StoreContext';
-import { OWNER_STORAGE_KEY } from './OwnerContext';
+const OWNER_STORAGE_KEY = '@nurseverse/owner/v1'; // legacy key, wiped on reset
 
 describe('DEFAULT_SETTINGS', () => {
   it('reminders on, notifications on, 18:00', () => {
@@ -30,6 +30,10 @@ describe('DEFAULT_SETTINGS', () => {
       notificationsEnabled: true,
       dailyReminderEnabled: true,
       reminderTime: '18:00',
+      themeMode: 'dark',
+      largerText: false,
+      reduceMotion: false,
+      highContrast: false,
     });
   });
 });
@@ -76,9 +80,21 @@ describe('parseSettings', () => {
   it('parses a full valid record', () => {
     expect(
       parseSettings(
-        JSON.stringify({ notificationsEnabled: false, dailyReminderEnabled: false, reminderTime: '07:30' }),
+        JSON.stringify({
+          notificationsEnabled: false,
+          dailyReminderEnabled: false,
+          reminderTime: '07:30',
+        }),
       ),
-    ).toEqual({ notificationsEnabled: false, dailyReminderEnabled: false, reminderTime: '07:30' });
+    ).toEqual({
+      notificationsEnabled: false,
+      dailyReminderEnabled: false,
+      reminderTime: '07:30',
+      themeMode: 'dark',
+      largerText: false,
+      reduceMotion: false,
+      highContrast: false,
+    });
   });
 
   it('fills partial records with defaults and rejects a bad time', () => {
@@ -101,7 +117,11 @@ describe('storage keys', () => {
     // Phase 8: the inventory covers every key the app writes, not
     // only the original eight (challenges, CPD, notes, diagnostic,
     // pathway, partners, authoring, evidence, competitions, ...).
-    expect(RESET_STORAGE_KEYS).toHaveLength(20);
+    // Phase 22: + reminders last-fired and onboarding state keys.
+    // Storage migration: + progress/store/forum quarantine keys.
+    // Error monitoring: + scrubbed error log + reporting opt-in keys.
+    // Exam courses: + enrolment/module progress key.
+    expect(RESET_STORAGE_KEYS).toHaveLength(36);
     expect(RESET_STORAGE_KEYS).toContain(PROGRESS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(PROFILE_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(STORE_STORAGE_KEY);
@@ -109,8 +129,10 @@ describe('storage keys', () => {
     expect(RESET_STORAGE_KEYS).toContain(SETTINGS_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain(OWNER_STORAGE_KEY);
     expect(RESET_STORAGE_KEYS).toContain('@nurseverse/student-session/v1');
-    expect(RESET_STORAGE_KEYS.some((k) => k.startsWith('sb-') && k.endsWith('-auth-token'))).toBe(true);
-    expect(new Set(RESET_STORAGE_KEYS).size).toBe(20);
+    expect(RESET_STORAGE_KEYS.some((k) => k.startsWith('sb-') && k.endsWith('-auth-token'))).toBe(
+      true,
+    );
+    expect(new Set(RESET_STORAGE_KEYS).size).toBe(36);
     for (const key of [
       '@nurseverse/challenges/v1',
       '@nurseverse/cpd/v1',

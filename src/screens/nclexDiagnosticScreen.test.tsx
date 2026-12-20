@@ -36,6 +36,7 @@ import NclexDiagnosticScreen from './NclexDiagnosticScreen';
 import MoreScreen from './MoreScreen';
 import { DIAGNOSTIC_QUESTIONS } from '../diagnostic/questions';
 import { PATHWAY_PLAN_KEY } from '../diagnostic/pathway';
+import { DIAGNOSTIC_RESULT_KEY } from '../diagnostic/logic';
 
 type Node = {
   props: Record<string, unknown> & { children?: unknown };
@@ -82,8 +83,7 @@ async function pressByText(root: Node, text: string): Promise<void> {
 
 async function pressByLabel(root: Node, label: string): Promise<void> {
   const candidates = root.findAll(
-    (node) =>
-      node.props.accessibilityLabel === label && typeof node.props.onPress === 'function',
+    (node) => node.props.accessibilityLabel === label && typeof node.props.onPress === 'function',
   );
   if (candidates.length === 0) throw new Error(`No pressable found for label: ${label}`);
   await TestRenderer.act(async () => {
@@ -134,12 +134,17 @@ describe('NclexDiagnosticScreen', () => {
     );
     await pressByText(root, 'Start the diagnostic');
     expect(allText(root)).toContain('Question 1 of 30');
+    // English first, Arabic underneath: stem and every option.
+    const first = DIAGNOSTIC_QUESTIONS[0];
+    const q1Text = allText(root);
+    expect(q1Text).toContain(first.stem);
+    expect(q1Text).toContain(first.stemAr);
+    for (const optionAr of first.optionsAr) expect(q1Text).toContain(optionAr);
 
     for (let i = 0; i < DIAGNOSTIC_QUESTIONS.length; i += 1) {
       const q = DIAGNOSTIC_QUESTIONS[i];
       // Answer the first question wrong, the rest right: 29/30.
-      const pick =
-        i === 0 ? q.options[(q.correctIndex + 1) % 4] : q.options[q.correctIndex];
+      const pick = i === 0 ? q.options[(q.correctIndex + 1) % 4] : q.options[q.correctIndex];
       await pressByText(root, pick);
       await pressByText(root, 'Check answer');
       const afterCheck = allText(root);
@@ -177,6 +182,28 @@ describe('NclexDiagnosticScreen', () => {
     // Retake returns to question 1.
     await pressByText(root, 'Retake the diagnostic');
     expect(allText(root)).toContain('Question 1 of 30');
+    TestRenderer.act(() => unmount());
+  });
+
+  it('ignores a pre-v2 stored result rather than re-grading old option indexes', async () => {
+    await mockAsyncStorage.setItem(
+      DIAGNOSTIC_RESULT_KEY,
+      JSON.stringify({
+        correct: 30,
+        total: 30,
+        pct: 100,
+        answers: Object.fromEntries(DIAGNOSTIC_QUESTIONS.map((q) => [q.id, 1])),
+        completedAt: '2026-12-06T10:00:00.000Z',
+      }),
+    );
+    const navigation = { navigate: jest.fn(), goBack: jest.fn() };
+    const { root, unmount } = await render(
+      <NclexDiagnosticScreen navigation={navigation as never} />,
+    );
+    const text = allText(root);
+    expect(text).not.toContain('Your last result');
+    expect(text).toContain('Start the diagnostic');
+    expect(await mockAsyncStorage.getItem(DIAGNOSTIC_RESULT_KEY)).toBeNull();
     TestRenderer.act(() => unmount());
   });
 
@@ -286,9 +313,7 @@ describe('Gulf exam tracks and study pathway (phase 4)', () => {
     });
     text = allText(root);
     expect(text).toContain('1/13 tasks done');
-    const updated = JSON.parse(
-      (await mockAsyncStorage.getItem(PATHWAY_PLAN_KEY)) as string,
-    );
+    const updated = JSON.parse((await mockAsyncStorage.getItem(PATHWAY_PLAN_KEY)) as string);
     expect(updated.completedTaskIds).toHaveLength(1);
     TestRenderer.act(() => unmount());
   });

@@ -38,7 +38,12 @@ export interface StoredDecision {
 
 export type Store = Record<string, StoredDecision>;
 
-const REVIEWER_ROLES: ReviewerRole[] = ['author', 'clinical_reviewer', 'safety_reviewer', 'publisher'];
+const REVIEWER_ROLES: ReviewerRole[] = [
+  'author',
+  'clinical_reviewer',
+  'safety_reviewer',
+  'publisher',
+];
 
 function asRole(value: string): ReviewerRole {
   return REVIEWER_ROLES.includes(value as ReviewerRole) ? (value as ReviewerRole) : 'author';
@@ -125,13 +130,19 @@ export async function recordDecision(
   session: ReviewerSession | null,
   store: Store,
   id: string,
-  input: { at: string; note?: string; credentials?: string } = { at: new Date().toISOString().slice(0, 10) },
+  input: { at: string; note?: string; credentials?: string } = {
+    at: new Date().toISOString().slice(0, 10),
+  },
 ): Promise<AdvanceResult> {
   const record = recordById(store, id);
   const fallback = CLINICAL_REGISTRY[0];
   if (!record) return { ok: false, record: fallback, reason: 'Unknown clinical record.' };
   if (!session) {
-    return { ok: false, record, reason: 'Sign in as a reviewer first. The browser does not record decisions.' };
+    return {
+      ok: false,
+      record,
+      reason: 'Sign in as a reviewer first. The browser does not record decisions.',
+    };
   }
   const result = advance(record, {
     actor: session.displayName,
@@ -162,7 +173,12 @@ export async function recordDecision(
   // not undo the decision (the review row is the authoritative record), so the
   // reason is reported but the caller keeps its result.
   await postAuditEntry(
-    { accessToken: session.accessToken, userId: session.userId, displayName: session.displayName, role: session.role },
+    {
+      accessToken: session.accessToken,
+      userId: session.userId,
+      displayName: session.displayName,
+      role: session.role,
+    },
     {
       item_id: record.id,
       item_kind: record.kind,

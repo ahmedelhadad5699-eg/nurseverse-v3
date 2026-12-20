@@ -1,6 +1,6 @@
 /**
- * Country -> college picker on Create Account step 2 (owner request
- * 2026-12-07): choose a country, that country's colleges appear, search
+ * Country -> college picker on Create Account steps 1 and 2 (owner requests
+ * 2026-12-07 and 2026-12-11): choose a country, that country's colleges appear, search
  * filters in English/Arabic, changing country clears the college, and
  * "Other / not listed" falls back to free text. The review step shows
  * both choices.
@@ -9,7 +9,7 @@ import React from 'react';
 import { Pressable, Text, TextInput } from 'react-native';
 // @ts-ignore — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
-import CreateAccountScreen from './CreateAccountScreen';
+import CreateAccountScreen, { graduationYears } from './CreateAccountScreen';
 import { ProfileProvider } from '../state/ProfileContext';
 
 type Node = {
@@ -73,14 +73,37 @@ function allText(root: Node): string {
 
 function goToStep2(root: Node) {
   typeInto(root, 'Full Name', 'Test Student');
-  typeInto(root, 'Email Address', 'student@example.com');
+  typeInto(root, 'Gmail Address', 'student@gmail.com');
   typeInto(root, 'Password (8+', 'password123');
   typeInto(root, 'Confirm Password', 'password123');
   pressCta(root, 'Create Account');
   expect(allText(root)).toContain('Choose your country');
 }
 
+describe('graduation years (owner request 2026-12-11)', () => {
+  it('includes years before the current year, back to 1970', () => {
+    const years = graduationYears(2026);
+    expect(years[0]).toBe('2032');
+    expect(years).toContain('2026');
+    expect(years).toContain('2025');
+    expect(years).toContain('2000');
+    expect(years[years.length - 1]).toBe('1970');
+  });
+});
+
 describe('Create Account country -> college picker', () => {
+  it('is visible on step 1: Egypt opens only Egyptian colleges', () => {
+    const root = renderScreen();
+    expect(allText(root)).toContain('Choose your country');
+    pressByLabel(root, 'Country: Choose your country');
+    pressByLabel(root, 'Egypt. مصر');
+    expect(allText(root)).toContain('Faculty of Nursing, Mansoura University');
+    expect(allText(root)).toContain('Faculty of Nursing, Nahda University');
+    expect(allText(root)).not.toContain('Faculty of Nursing, University of Jordan');
+    pressByLabel(root, 'Faculty of Nursing, Mansoura University');
+    expect(allText(root)).toContain('Faculty of Nursing, Mansoura University');
+  });
+
   it('shows the chosen country colleges, searches, and reviews both', () => {
     const root = renderScreen();
     goToStep2(root);

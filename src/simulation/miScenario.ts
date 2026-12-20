@@ -20,9 +20,8 @@
  * protocol -> activate the reperfusion pathway and prepare transfer
  * as directed -> repeat pain score + vitals -> structured handover.
  * Reperfusion decisions and all drug choices/doses belong to the
- * senior / cardiology team; none are modelled here. No references
- * are cited in-app; the related lessons below are real catalog
- * entries.
+ * senior / cardiology team; none are modelled here. The verified reference is surfaced in-app via
+ * src/content/referenceRegistry.ts; related lessons are real catalog entries.
  */
 import type { Bilingual } from './scenario';
 
@@ -82,7 +81,10 @@ export const MI_ACTIONS: MiActionDef[] = [
       en: 'Escalate to senior / cardiology (SBAR)',
       ar: 'صعّد للأقدم / طبيب القلب (SBAR)',
     },
-    hint: { en: 'Say "I suspect acute MI" plainly, with the ECG', ar: 'قل بوضوح: «أشتبه في جلطة قلبية حادة» مع التخطيط' },
+    hint: {
+      en: 'Say "I suspect acute MI" plainly, with the ECG',
+      ar: 'قل بوضوح: «أشتبه في جلطة قلبية حادة» مع التخطيط',
+    },
   },
   {
     id: 'cardiacMonitoring',
@@ -156,7 +158,10 @@ export const MI_ACTIONS: MiActionDef[] = [
       en: 'Walk the patient to the toilet / assessment room',
       ar: 'امشِ بالمريض إلى الحمام / غرفة التقييم',
     },
-    hint: { en: 'Think: what does exertion do to an ischaemic heart?', ar: 'فكّر: ماذا يفعل المجهود بقلب ناقص التروية؟' },
+    hint: {
+      en: 'Think: what does exertion do to an ischaemic heart?',
+      ar: 'فكّر: ماذا يفعل المجهود بقلب ناقص التروية؟',
+    },
   },
   {
     id: 'delayEcg',
@@ -164,7 +169,10 @@ export const MI_ACTIONS: MiActionDef[] = [
       en: 'Finish registration and paperwork before the ECG',
       ar: 'أنهِ التسجيل والأوراق قبل تخطيط القلب',
     },
-    hint: { en: 'Think: what is dying while forms are completed?', ar: 'فكّر: ما الذي يموت أثناء إكمال النماذج؟' },
+    hint: {
+      en: 'Think: what is dying while forms are completed?',
+      ar: 'فكّر: ما الذي يموت أثناء إكمال النماذج؟',
+    },
   },
   {
     id: 'unprescribedMeds',
@@ -172,7 +180,10 @@ export const MI_ACTIONS: MiActionDef[] = [
       en: 'Give GTN / morphine from the trolley without prescription or BP check',
       ar: 'أعطِ نيتروجليسرين / مورفين من العربة دون وصفة أو قياس ضغط',
     },
-    hint: { en: 'Think: whose decision, and what must be checked first?', ar: 'فكّر: قرار من هذا، وما الذي يجب فحصه أولاً؟' },
+    hint: {
+      en: 'Think: whose decision, and what must be checked first?',
+      ar: 'فكّر: قرار من هذا، وما الذي يجب فحصه أولاً؟',
+    },
   },
 ];
 

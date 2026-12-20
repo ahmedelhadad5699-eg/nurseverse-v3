@@ -369,12 +369,14 @@ describe('CALCULATORS registry — drives the Calculator screens', () => {
 
   it('creatinine-clearance compute applies the 0.85 female factor', () => {
     const calc = CALCULATORS.find((c) => c.id === 'creatinine-clearance');
-    expect(
-      calc?.compute({ age: 65, weightKg: 70, serumCr: 1.2, isFemale: 0 }),
-    ).toEqual({ value: '60.8 mL/min', detail: 'Mildly decreased' });
-    expect(
-      calc?.compute({ age: 65, weightKg: 70, serumCr: 1.2, isFemale: 1 }),
-    ).toEqual({ value: '51.6 mL/min', detail: 'Decreased — review dosing' });
+    expect(calc?.compute({ age: 65, weightKg: 70, serumCr: 1.2, isFemale: 0 })).toEqual({
+      value: '60.8 mL/min',
+      detail: 'Mildly decreased',
+    });
+    expect(calc?.compute({ age: 65, weightKg: 70, serumCr: 1.2, isFemale: 1 })).toEqual({
+      value: '51.6 mL/min',
+      detail: 'Decreased — review dosing',
+    });
   });
 
   it('maintenance-fluids compute returns mL/day + mL/hr', () => {

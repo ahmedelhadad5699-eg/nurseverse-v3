@@ -19,8 +19,8 @@
  * local-protocol direction only) -> repeat neuro observations ->
  * structured handover. Treatment decisions after imaging belong
  * to the stroke team; no drug, dose, eligibility window or BP
- * target is modelled. No references are cited in-app; the related
- * lessons below are real catalog entries.
+ * target is modelled. The verified reference is surfaced in-app via
+ * src/content/referenceRegistry.ts; related lessons are real catalog entries.
  */
 import type { Bilingual } from './scenario';
 
@@ -80,7 +80,10 @@ export const STROKE_ACTIONS: StrokeActionDef[] = [
       en: 'Escalate to senior / stroke team (SBAR)',
       ar: 'صعّد للأقدم / فريق السكتة الدماغية (SBAR)',
     },
-    hint: { en: 'Say "I suspect acute stroke" plainly', ar: 'قل بوضوح: «أشتبه في سكتة دماغية حادة»' },
+    hint: {
+      en: 'Say "I suspect acute stroke" plainly',
+      ar: 'قل بوضوح: «أشتبه في سكتة دماغية حادة»',
+    },
   },
   {
     id: 'glucoseCheck',
@@ -167,7 +170,10 @@ export const STROKE_ACTIONS: StrokeActionDef[] = [
       en: 'Rapidly lower the BP on your own initiative',
       ar: 'اخفض الضغط بسرعة بمبادرة منك',
     },
-    hint: { en: 'Think: whose decision is BP management here?', ar: 'فكّر: قرار التعامل مع الضغط لمن هنا؟' },
+    hint: {
+      en: 'Think: whose decision is BP management here?',
+      ar: 'فكّر: قرار التعامل مع الضغط لمن هنا؟',
+    },
   },
 ];
 

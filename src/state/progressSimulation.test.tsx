@@ -8,11 +8,7 @@ import React from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 // @ts-ignore — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
-import {
-  ProgressProvider,
-  useProgress,
-  type ProgressContextValue,
-} from './ProgressContext';
+import { ProgressProvider, useProgress, type ProgressContextValue } from './ProgressContext';
 
 const STORAGE_KEY = '@nurseverse/progress/v1';
 

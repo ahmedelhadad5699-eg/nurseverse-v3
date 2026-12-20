@@ -18,8 +18,9 @@
  */
 
 import { LESSONS } from '../data/lessons';
-import { SPECIALTY_TRACKS } from '../data/specialties';
-import type { Lesson, QuizSet } from '../data/types';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
+import type { SpecialtyLessonMeta, SpecialtyQuizMeta } from '../data/specialtyIndex';
+import type { Lesson } from '../data/types';
 
 export type ChannelKind = 'Specialty' | 'Core';
 
@@ -31,15 +32,15 @@ export interface DoctorChannel {
   tagline: string;
   taglineAr?: string;
   description: string;
-  lessons: Lesson[];
-  quizSets: QuizSet[];
+  lessons: SpecialtyLessonMeta[];
+  quizSets: SpecialtyQuizMeta[];
   deckCount: number;
   /** Specialty track id for the "Open track" action, if any. */
   trackId?: string;
 }
 
 export function buildDoctorChannels(): DoctorChannel[] {
-  const specialty: DoctorChannel[] = SPECIALTY_TRACKS.map((track) => ({
+  const specialty: DoctorChannel[] = SPECIALTY_TRACK_INDEX.map((track) => ({
     id: `channel:specialty:${track.id}`,
     kind: 'Specialty',
     name: track.name,
@@ -49,7 +50,7 @@ export function buildDoctorChannels(): DoctorChannel[] {
     description: track.description,
     lessons: track.lessons,
     quizSets: track.quizSets,
-    deckCount: track.decks.length,
+    deckCount: track.deckCount,
     trackId: track.id,
   }));
 
@@ -69,7 +70,13 @@ export function buildDoctorChannels(): DoctorChannel[] {
         name: levelName,
         tagline: `Level ${first.level} · ${lessons.length} lesson${lessons.length === 1 ? '' : 's'}`,
         description: lessons.map((l) => l.title).join(' · '),
-        lessons,
+        lessons: lessons.map((l) => ({
+          id: l.id,
+          title: l.title,
+          level: l.level,
+          durationMin: l.durationMin,
+          sectionCount: l.sections.length,
+        })),
         quizSets: [],
         deckCount: 0,
       };

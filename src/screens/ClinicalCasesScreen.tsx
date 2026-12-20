@@ -15,7 +15,7 @@
 import { DetailFrame } from '../ui/PageShell';
 import React, { useMemo, useState } from 'react';
 import { Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, TOUCH } from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
@@ -50,11 +50,12 @@ type ClinicalCasesScreenProps = {
 const LETTERS = ['A', 'B', 'C', 'D'];
 const PASS_MARK = 70;
 
-function statusOf(
-  attempt: { pct: number } | undefined,
-): { label: string; passed: boolean } | null {
+function statusOf(attempt: { pct: number } | undefined): { label: string; passed: boolean } | null {
   if (!attempt) return null;
-  return { label: attempt.pct >= PASS_MARK ? 'Completed' : 'In Progress', passed: attempt.pct >= PASS_MARK };
+  return {
+    label: attempt.pct >= PASS_MARK ? 'Completed' : 'In Progress',
+    passed: attempt.pct >= PASS_MARK,
+  };
 }
 
 export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesScreenProps) {
@@ -151,7 +152,9 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
         pct: total === 0 ? 0 : Math.round((score / total) * 100),
         dateISO: new Date().toISOString(),
         wrongQuestionIds: activeCase.questions
-          .filter((q) => selectedAnswers[q.id] !== undefined && selectedAnswers[q.id] !== q.correctIndex)
+          .filter(
+            (q) => selectedAnswers[q.id] !== undefined && selectedAnswers[q.id] !== q.correctIndex,
+          )
           .map((q) => q.id),
       });
       setFinished(true);
@@ -171,9 +174,23 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
         showBack
         onBack={closeCase}
       >
-        <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Case progress" accessibilityValue={{ min: 0, max: total, now: index + (checked ? 1 : 0), text: `Question ${index + 1} of ${total}` }}>
+        <View
+          style={styles.progressTrack}
+          accessible
+          accessibilityRole="progressbar"
+          accessibilityLabel="Case progress"
+          accessibilityValue={{
+            min: 0,
+            max: total,
+            now: index + (checked ? 1 : 0),
+            text: `Question ${index + 1} of ${total}`,
+          }}
+        >
           <View
-            style={[styles.progressFill, { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` }]}
+            style={[
+              styles.progressFill,
+              { width: `${((index + (checked ? 1 : 0)) / total) * 100}%` },
+            ]}
           />
         </View>
 
@@ -213,7 +230,9 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
 
         <Card style={styles.questionCard}>
           <Text style={styles.question}>{question.question}</Text>
-          {question.questionAr ? <Text style={styles.questionAr}>{question.questionAr}</Text> : null}
+          {question.questionAr ? (
+            <Text style={styles.questionAr}>{question.questionAr}</Text>
+          ) : null}
         </Card>
 
         {question.options.map((option, optionIndex) => (
@@ -222,6 +241,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
             letter={LETTERS[optionIndex] ?? String(optionIndex + 1)}
             text={option}
             state={optionState(optionIndex)}
+            selected={selected === optionIndex}
             disabled={checked}
             onPress={() => setSelected(optionIndex)}
           />
@@ -233,13 +253,20 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               style={[
                 styles.explanationTitle,
                 { color: selected === question.correctIndex ? COLORS.success : COLORS.dangerText },
-              ]} accessibilityLiveRegion="polite">
+              ]}
+              accessibilityLiveRegion="polite"
+            >
               {selected === question.correctIndex
                 ? 'Correct!'
                 : 'Not quite — the correct answer is highlighted above.'}
             </Text>
             <Text style={styles.explanationText}>{question.explanation}</Text>
             <Text style={styles.explanationAr}>{question.explanationAr}</Text>
+            {question.optionsAr ? (
+              <Text style={styles.optionsAr}>
+                {question.optionsAr.map((opt, i) => `${LETTERS[i] ?? i + 1}. ${opt}`).join('\n')}
+              </Text>
+            ) : null}
           </Card>
         ) : null}
 
@@ -250,7 +277,10 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
             selected === null ? styles.disabledButton : null,
           ]}
           onPress={checked ? handleNext : handleCheck}
-          disabled={selected === null} accessibilityRole="button" accessibilityState={{ disabled: !!(selected === null) }}>
+          disabled={selected === null}
+          accessibilityRole="button"
+          accessibilityState={{ disabled: !!(selected === null) }}
+        >
           <Text style={sharedStyles.primaryButtonText}>
             {checked ? (isLast ? 'See results' : 'Next question') : 'Check answer'}
           </Text>
@@ -266,7 +296,9 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
     return (
       <ScreenShell title={activeCase.title} showBack onBack={closeCase}>
         <Card style={styles.resultCard}>
-          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{passed ? 'Well done!' : 'Keep practising!'}</Text>
+          <Text style={styles.resultTitle} accessibilityLiveRegion="polite">
+            {passed ? 'Well done!' : 'Keep practising!'}
+          </Text>
           <Text style={styles.resultScore} accessibilityLiveRegion="polite">
             {score} / {total} correct ({pct}%)
           </Text>
@@ -276,11 +308,15 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               : `You need ${PASS_MARK}% to pass this case. Review the explanations and try again.`}
           </Text>
           <Text style={styles.resultTextAr}>
-            {passed ? 'أحسنت! اجتزت هذه الحالة. راجع الدرس المرتبط بها لتثبيت المعلومة.' : 'تحتاج إلى 70% لاجتياز الحالة. راجع الشروحات وحاول مرة أخرى.'}
+            {passed
+              ? 'أحسنت! اجتزت هذه الحالة. راجع الدرس المرتبط بها لتثبيت المعلومة.'
+              : 'تحتاج إلى 70% لاجتياز الحالة. راجع الشروحات وحاول مرة أخرى.'}
           </Text>
           <TouchableOpacity
             style={sharedStyles.primaryButton}
-            onPress={() => openCase(activeCase)} accessibilityRole="button">
+            onPress={() => openCase(activeCase)}
+            accessibilityRole="button"
+          >
             <Text style={sharedStyles.primaryButtonText}>Retry case</Text>
           </TouchableOpacity>
           {activeCase.reviewLessonId ? (
@@ -288,7 +324,9 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               style={[sharedStyles.primaryButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate?.('LessonDetail', { lessonId: activeCase.reviewLessonId })
-              } accessibilityRole="button">
+              }
+              accessibilityRole="button"
+            >
               <Text style={sharedStyles.primaryButtonText}>Review the lesson</Text>
             </TouchableOpacity>
           ) : null}
@@ -297,13 +335,17 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
               style={[sharedStyles.outlineButton, styles.backButton]}
               onPress={() =>
                 navigation?.navigate?.('DiseaseDetail', { diseaseId: activeCase.reviewDiseaseId })
-              } accessibilityRole="button">
+              }
+              accessibilityRole="button"
+            >
               <Text style={sharedStyles.outlineButtonText}>Review the disease</Text>
             </TouchableOpacity>
           ) : null}
           <TouchableOpacity
             style={[sharedStyles.outlineButton, styles.backButton]}
-            onPress={closeCase} accessibilityRole="button">
+            onPress={closeCase}
+            accessibilityRole="button"
+          >
             <Text style={sharedStyles.outlineButtonText}>Back to cases</Text>
           </TouchableOpacity>
         </Card>
@@ -396,9 +438,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
                   </Text>
                   <Text style={styles.caseTitle}>{c.title}</Text>
                   <Text style={styles.caseSummary}>{c.summary}</Text>
-                  <Text style={styles.caseMeta}>
-                    {c.questions.length} questions · Case Study
-                  </Text>
+                  <Text style={styles.caseMeta}>{c.questions.length} questions · Case Study</Text>
                 </View>
                 <View style={styles.caseSide}>
                   {status ? (
@@ -407,10 +447,17 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
                         style={[
                           styles.statusBadge,
                           status.passed ? styles.statusPassed : styles.statusProgress,
-                        ]} accessibilityLiveRegion="polite">
+                        ]}
+                        accessibilityLiveRegion="polite"
+                      >
                         {status.passed ? '✓ Completed' : '◷ In Progress'}
                       </Text>
-                      <ProgressRing progress={attempt!.pct / 100} size={64} thickness={6} label={`${attempt!.pct}%`} />
+                      <ProgressRing
+                        progress={attempt!.pct / 100}
+                        size={64}
+                        thickness={6}
+                        label={`${attempt!.pct}%`}
+                      />
                       <Text style={styles.ringLabel}>
                         {status.passed ? 'Your Score' : 'Your Progress'}
                       </Text>
@@ -418,7 +465,9 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
                   ) : (
                     <TouchableOpacity
                       style={styles.startButton}
-                      onPress={() => openCase(c)} accessibilityRole="button">
+                      onPress={() => openCase(c)}
+                      accessibilityRole="button"
+                    >
                       <Text style={styles.startButtonText}>Start →</Text>
                     </TouchableOpacity>
                   )}
@@ -434,7 +483,7 @@ export function ClinicalCasesFlow({ navigation, route, onClose }: ClinicalCasesS
           Showing 1 – {filtered.length} of {CLINICAL_CASES.length}
         </Text>
         <View style={styles.pages}>
-          <Text style={[styles.pageButton, styles.pageActive]}>1</Text>
+          <Text style={[styles.pageIndicator, styles.pageActive]}>1</Text>
         </View>
       </View>
     </ScreenShell>
@@ -473,6 +522,7 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   statsRow: {
@@ -521,7 +571,7 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
     fontWeight: '800',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   caseSummary: {
     color: COLORS.muted,
@@ -543,7 +593,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.xs,
     fontWeight: '700',
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
     borderRadius: RADIUS.pill,
     overflow: 'hidden',
     marginBottom: SPACING.sm,
@@ -559,14 +609,16 @@ const styles = StyleSheet.create({
   },
   ringLabel: {
     color: COLORS.muted,
-    fontSize: 10,
-    marginTop: 2,
+    fontSize: FONT_SIZE.xs,
+    marginTop: SPACING.xxs,
     textAlign: 'center',
   },
   startButton: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     backgroundColor: COLORS.cyan,
     borderRadius: RADIUS.pill,
-    paddingVertical: 10,
+    paddingVertical: SPACING.md,
     paddingHorizontal: SPACING.md,
   },
   startButtonText: {
@@ -588,12 +640,12 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     gap: SPACING.sm,
   },
-  pageButton: {
+  pageIndicator: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.md,
     fontWeight: '700',
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
   },
   pageActive: {
     color: COLORS.background,
@@ -633,6 +685,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   vitalsGrid: {
@@ -651,7 +704,7 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.surface3,
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 4,
+    paddingVertical: SPACING.xs,
     overflow: 'hidden',
   },
   finding: {
@@ -665,6 +718,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.xs,
   },
   questionCard: {
@@ -681,6 +735,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.md,
     lineHeight: 24,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
   },
   explanationCard: {
@@ -702,7 +757,19 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: SPACING.sm,
+  },
+  optionsAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.sm,
+    paddingTop: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.borderSoft,
   },
   actionButton: {
     marginTop: SPACING.lg,
@@ -749,7 +816,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
 });
-
 
 export default function ClinicalCasesScreen({ navigation, route }: ClinicalCasesScreenProps) {
   return (

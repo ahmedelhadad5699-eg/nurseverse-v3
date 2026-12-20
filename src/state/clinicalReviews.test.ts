@@ -1,5 +1,13 @@
 import { CLINICAL_REGISTRY } from '../data/clinicalRegistry';
-import { mergeDecision, recordById, recordDecision, requiredRole, storeFromRows, withDecisions, type StoredDecision } from './clinicalReviews';
+import {
+  mergeDecision,
+  recordById,
+  recordDecision,
+  requiredRole,
+  storeFromRows,
+  withDecisions,
+  type StoredDecision,
+} from './clinicalReviews';
 
 const id = CLINICAL_REGISTRY[0].id;
 
@@ -16,7 +24,9 @@ const stored = (overrides: Partial<StoredDecision> = {}): StoredDecision => ({
   id,
   stage: 'clinical_review',
   version: '0.1.0',
-  history: [{ stage: 'clinical_review', at: '2026-12-05', actor: 'Dr B', role: 'author', version: '0.1.0' }],
+  history: [
+    { stage: 'clinical_review', at: '2026-12-05', actor: 'Dr B', role: 'author', version: '0.1.0' },
+  ],
   ...overrides,
 });
 
@@ -73,7 +83,12 @@ test('the server trail is replayed in order, keeping every signer', () => {
   });
   const store = storeFromRows([
     row({}),
-    row({ to_stage: 'safety_review', reviewer_name: 'B', reviewer_role: 'safety_reviewer', decided_at: '2026-12-06T09:00:00Z' }),
+    row({
+      to_stage: 'safety_review',
+      reviewer_name: 'B',
+      reviewer_role: 'safety_reviewer',
+      decided_at: '2026-12-06T09:00:00Z',
+    }),
   ]);
   expect(store[id].stage).toBe('safety_review');
   expect(store[id].clinicalReviewer).toBe('A');

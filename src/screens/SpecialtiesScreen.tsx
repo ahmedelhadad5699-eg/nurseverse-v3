@@ -3,13 +3,16 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { SPECIALTY_TRACKS } from '../data/specialties';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
+import { SPECIALTY_PATHWAY_COUNTS } from '../data/specialtyPathwayCounts';
+import { SPECIALTY_PATHWAY_LESSON_IDS } from '../data/specialtyPathwayIds';
 import { useProgress } from '../state/ProgressContext';
-import { COLORS, SPACING } from '../theme';
+import { COLORS, SPACING, FONT_SIZE } from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import ScreenShell from '../components/ScreenShell';
 import SectionHeader from '../components/SectionHeader';
+import { EXAM_COURSES, courseLessonCount, coursePracticeTarget } from '../examCourses/courses';
 
 type AppNavigation = NavigationProp<RootStackParamList & TabParamList>;
 
@@ -27,11 +30,34 @@ export function SpecialtyTracksList({ navigation }: SpecialtiesScreenProps) {
       showBack
       onBack={() => navigation?.goBack()}
     >
-      <SectionHeader title={`${SPECIALTY_TRACKS.length} tracks · Wave 1`} />
-      {SPECIALTY_TRACKS.map((track) => {
-        const totalCards = track.decks.reduce((n, d) => n + d.cards.length, 0);
-        const totalQuestions = track.quizSets.reduce((n, s) => n + s.questions.length, 0);
-        const done = track.lessons.filter((l) => isLessonComplete(l.id)).length;
+      <SectionHeader title="Exam Courses — NCLEX & Gulf · كورسات الامتحانات" />
+      {EXAM_COURSES.map((course) => (
+        <Card
+          key={course.id}
+          style={styles.card}
+          onPress={() => navigation?.navigate('ExamCourses')}
+        >
+          <Text style={styles.name}>{course.name}</Text>
+          <Text style={styles.nameAr}>{course.nameAr}</Text>
+          <Text style={styles.tagline}>
+            {course.region} · {course.weeksTotal} weeks · {course.modules.length} modules
+          </Text>
+          <Text style={styles.taglineAr}>{course.regionAr}</Text>
+          <Text style={styles.counts}>
+            {courseLessonCount(course)} real lessons · {coursePracticeTarget(course)}{' '}
+            practice-question target
+          </Text>
+        </Card>
+      ))}
+      <SectionHeader
+        title={`${SPECIALTY_TRACK_INDEX.length} specialty tracks`}
+        titleAr="مسارات التخصص"
+      />
+      {SPECIALTY_TRACK_INDEX.map((track) => {
+        const totalCards = track.cardCount;
+        const totalQuestions = track.questionCount;
+        const pathwayIds = SPECIALTY_PATHWAY_LESSON_IDS[track.id] ?? track.lessons.map((l) => l.id);
+        const done = pathwayIds.filter((id) => isLessonComplete(id)).length;
         return (
           <Card
             key={track.id}
@@ -43,13 +69,12 @@ export function SpecialtyTracksList({ navigation }: SpecialtiesScreenProps) {
             <Text style={styles.tagline}>{track.tagline}</Text>
             <Text style={styles.taglineAr}>{track.taglineAr}</Text>
             <Text style={styles.counts}>
-              {track.lessons.length} lessons · {track.quizSets.length} quiz
-              {track.quizSets.length === 1 ? '' : 'zes'} ({totalQuestions} questions) ·{' '}
-              {track.decks.length} deck ({totalCards} cards)
+              {SPECIALTY_PATHWAY_COUNTS[track.id] ?? track.lessonCount} pathway lessons · track quiz{' '}
+              ({totalQuestions} questions) · track deck ({totalCards} cards)
             </Text>
             {done > 0 ? (
               <Text style={styles.progress}>
-                {done} of {track.lessons.length} lessons completed
+                {done} of {pathwayIds.length} pathway lessons completed
               </Text>
             ) : null}
             <View style={styles.chips}>
@@ -70,38 +95,42 @@ const styles = StyleSheet.create({
   },
   name: {
     color: COLORS.text,
-    fontSize: 17,
+    fontSize: FONT_SIZE.lg,
     fontWeight: '800',
   },
   nameAr: {
     color: COLORS.muted,
-    fontSize: 13,
-    marginTop: 2,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    marginTop: SPACING.xxs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   tagline: {
     color: COLORS.cyan,
-    fontSize: 13,
+    fontSize: FONT_SIZE.sm,
     fontWeight: '600',
-    marginTop: 6,
+    marginTop: SPACING.sm,
   },
   taglineAr: {
     color: COLORS.muted,
-    fontSize: 13,
-    marginTop: 2,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 22,
+    marginTop: SPACING.xxs,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   counts: {
     color: COLORS.text,
-    fontSize: 13,
+    fontSize: FONT_SIZE.sm,
     fontWeight: '600',
     marginTop: SPACING.sm,
   },
   progress: {
     color: COLORS.success,
-    fontSize: 13,
+    fontSize: FONT_SIZE.sm,
     fontWeight: '600',
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   chips: {
     flexDirection: 'row',
@@ -110,7 +139,6 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
   },
 });
-
 
 export default function SpecialtiesScreen({ navigation }: SpecialtiesScreenProps) {
   return (

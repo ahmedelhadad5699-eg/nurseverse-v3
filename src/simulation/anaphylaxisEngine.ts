@@ -137,17 +137,12 @@ export function anaphylaxisVitals(state: AnaphylaxisState): AnaphylaxisVitals {
   // A late first dose only partially reverses the reaction in this
   // model; the repeat dose completes the reversal.
   const lateFirstDose =
-    state.adrenalineAt !== null &&
-    state.adrenalineAt > ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS;
-  const reversal = lateFirstDose
-    ? 0.5 * adrenalineEffect + 0.5 * repeatEffect
-    : adrenalineEffect;
+    state.adrenalineAt !== null && state.adrenalineAt > ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS;
+  const reversal = lateFirstDose ? 0.5 * adrenalineEffect + 0.5 * repeatEffect : adrenalineEffect;
 
   const heartRate = Math.round(122 + 16 * deterioration - 18 * reversal);
   const respiratoryRate = Math.round(28 + 6 * deterioration - 8 * reversal - 2 * oxygenEffect);
-  const systolicBp = Math.round(
-    88 - 20 * deterioration + 22 * reversal + 6 * fluidsEffect,
-  );
+  const systolicBp = Math.round(88 - 20 * deterioration + 22 * reversal + 6 * fluidsEffect);
   const diastolicBp = Math.max(30, systolicBp - 34);
   const spo2 = Math.round(91 - 7 * deterioration + 5 * reversal + 3 * oxygenEffect);
 
@@ -157,17 +152,14 @@ export function anaphylaxisVitals(state: AnaphylaxisState): AnaphylaxisVitals {
     systolicBp,
     diastolicBp,
     spo2: Math.min(100, spo2),
-    airway:
-      reversal >= 0.9 ? 'settling' : reversal > 0.2 ? 'improving' : 'swelling-and-wheeze',
+    airway: reversal >= 0.9 ? 'settling' : reversal > 0.2 ? 'improving' : 'swelling-and-wheeze',
   };
 }
 
 /** Core actions complete (trigger stopped + help + adrenaline). */
 export function anaphylaxisCoreComplete(state: AnaphylaxisState): boolean {
   return (
-    state.triggerStoppedAt !== null &&
-    state.helpCalledAt !== null &&
-    state.adrenalineAt !== null
+    state.triggerStoppedAt !== null && state.helpCalledAt !== null && state.adrenalineAt !== null
   );
 }
 
@@ -213,19 +205,32 @@ export function applyAnaphylaxisAction(
   switch (action) {
     case 'assess': {
       if (state.assessedAt !== null) {
-        say(state, 'info', 'Already assessed — use Reassess to record a fresh set of vitals.', 'تم التقييم بالفعل — استخدم إعادة التقييم لتسجيل علامات جديدة.');
+        say(
+          state,
+          'info',
+          'Already assessed — use Reassess to record a fresh set of vitals.',
+          'تم التقييم بالفعل — استخدم إعادة التقييم لتسجيل علامات جديدة.',
+        );
       } else {
         state.assessedAt = t;
-        say(state, 'good',
+        say(
+          state,
+          'good',
           'ABCDE + vitals: swollen lips/tongue, wheeze, RR 28, SpO₂ 91% on air, HR 122, BP 88/54, itchy red rash, feeling faint. Airway + breathing + circulation involvement minutes after a new infusion — this is anaphylaxis until proven otherwise.',
-          'ABCDE + العلامات: تورم الشفتين/اللسان، صفير، تنفس 28، تشبع 91٪ على الهواء، نبض 122، ضغط 88/54، طفح أحمر حاك، شعور بالإغماء. تأثر مجرى الهواء + التنفس + الدورة الدموية بعد دقائق من تسريب جديد — هذا تأق حتى يثبت العكس.');
+          'ABCDE + العلامات: تورم الشفتين/اللسان، صفير، تنفس 28، تشبع 91٪ على الهواء، نبض 122، ضغط 88/54، طفح أحمر حاك، شعور بالإغماء. تأثر مجرى الهواء + التنفس + الدورة الدموية بعد دقائق من تسريب جديد — هذا تأق حتى يثبت العكس.',
+        );
       }
       break;
     }
     case 'stopTrigger': {
       const option = TRIGGER_OPTIONS.find((o) => o.id === triggerId);
       if (!option) {
-        say(state, 'info', 'Think trigger: what was started minutes before the symptoms?', 'فكّر في المسبب: ما الذي بدأ قبل دقائق من الأعراض؟');
+        say(
+          state,
+          'info',
+          'Think trigger: what was started minutes before the symptoms?',
+          'فكّر في المسبب: ما الذي بدأ قبل دقائق من الأعراض؟',
+        );
         break;
       }
       if (!option.correct) state.sequenceIssues += 1;
@@ -237,79 +242,169 @@ export function applyAnaphylaxisAction(
     }
     case 'callHelp': {
       if (state.helpCalledAt !== null) {
-        say(state, 'info', 'Help already called. Update the team with any change.', 'تم طلب المساعدة بالفعل. حدّث الفريق بأي تغيير.');
+        say(
+          state,
+          'info',
+          'Help already called. Update the team with any change.',
+          'تم طلب المساعدة بالفعل. حدّث الفريق بأي تغيير.',
+        );
       } else {
         state.helpCalledAt = t;
-        say(state, 'good', 'Help called with SBAR: “anaphylaxis” + airway/breathing/circulation signs + what you need. Keep treating — do not wait idle for the team.', 'تم طلب المساعدة بـ SBAR: «تأق» + علامات مجرى الهواء/التنفس/الدورة الدموية + ما تحتاجه. واصل العلاج — لا تنتظر الفريق دون عمل.');
+        say(
+          state,
+          'good',
+          'Help called with SBAR: “anaphylaxis” + airway/breathing/circulation signs + what you need. Keep treating — do not wait idle for the team.',
+          'تم طلب المساعدة بـ SBAR: «تأق» + علامات مجرى الهواء/التنفس/الدورة الدموية + ما تحتاجه. واصل العلاج — لا تنتظر الفريق دون عمل.',
+        );
       }
       break;
     }
     case 'adrenaline': {
       if (state.adrenalineAt !== null) {
-        say(state, 'info', 'First IM adrenaline already given. Reassess — use Repeat IM adrenaline if there is no improvement after about 5 minutes.', 'أُعطيت جرعة الأدرينالين العضلية الأولى بالفعل. أعد التقييم — استخدم تكرار الأدرينالين إن لم يحدث تحسن بعد نحو 5 دقائق.');
+        say(
+          state,
+          'info',
+          'First IM adrenaline already given. Reassess — use Repeat IM adrenaline if there is no improvement after about 5 minutes.',
+          'أُعطيت جرعة الأدرينالين العضلية الأولى بالفعل. أعد التقييم — استخدم تكرار الأدرينالين إن لم يحدث تحسن بعد نحو 5 دقائق.',
+        );
       } else {
         state.adrenalineAt = t;
         if (state.adjunctsBeforeAdrenaline) {
-          say(state, 'warn', 'IM adrenaline given into the anterolateral thigh per local protocol — but adjuncts went first. Adrenaline is the first-line treatment; nothing should delay it. Note the time.', 'أُعطي الأدرينالين عضلياً في الجهة الخارجية للفخذ حسب البروتوكول المحلي — لكن العلاجات المساعدة سبقته. الأدرينالين هو علاج الخط الأول؛ لا شيء يجب أن يؤخره. سجّل الوقت.');
+          say(
+            state,
+            'warn',
+            'IM adrenaline given into the anterolateral thigh per local protocol — but adjuncts went first. Adrenaline is the first-line treatment; nothing should delay it. Note the time.',
+            'أُعطي الأدرينالين عضلياً في الجهة الخارجية للفخذ حسب البروتوكول المحلي — لكن العلاجات المساعدة سبقته. الأدرينالين هو علاج الخط الأول؛ لا شيء يجب أن يؤخره. سجّل الوقت.',
+          );
         } else {
-          say(state, 'good', 'IM adrenaline given into the anterolateral thigh per local protocol — first-line treatment, without delay. Note the time and reassess airway, breathing and circulation.', 'أُعطي الأدرينالين عضلياً في الجهة الخارجية للفخذ حسب البروتوكول المحلي — علاج الخط الأول، دون تأخير. سجّل الوقت وأعد تقييم مجرى الهواء والتنفس والدورة الدموية.');
+          say(
+            state,
+            'good',
+            'IM adrenaline given into the anterolateral thigh per local protocol — first-line treatment, without delay. Note the time and reassess airway, breathing and circulation.',
+            'أُعطي الأدرينالين عضلياً في الجهة الخارجية للفخذ حسب البروتوكول المحلي — علاج الخط الأول، دون تأخير. سجّل الوقت وأعد تقييم مجرى الهواء والتنفس والدورة الدموية.',
+          );
         }
       }
       break;
     }
     case 'position': {
       if (state.positionedAt !== null) {
-        say(state, 'info', 'Already positioned safely. She must not stand or walk, even if she feels better.', 'في وضعية آمنة بالفعل. يجب ألا تقف أو تمشي، حتى لو شعرت بتحسن.');
+        say(
+          state,
+          'info',
+          'Already positioned safely. She must not stand or walk, even if she feels better.',
+          'في وضعية آمنة بالفعل. يجب ألا تقف أو تمشي، حتى لو شعرت بتحسن.',
+        );
       } else {
         state.positionedAt = t;
-        say(state, 'good', 'Lying flat with legs raised; she must not stand or walk — sudden standing can collapse the circulation in anaphylaxis. Sit her up only if breathing demands it, and use the recovery position if she vomits or is unconscious and breathing.', 'مستلقية مع رفع الساقين؛ يجب ألا تقف أو تمشي — الوقوف المفاجئ قد ينهار معه الدورة الدموية في التأق. أجلسها فقط إن فرض التنفس ذلك، واستخدم وضعية الإفاقة إن تقيأت أو فقدت الوعي مع التنفس.');
+        say(
+          state,
+          'good',
+          'Lying flat with legs raised; she must not stand or walk — sudden standing can collapse the circulation in anaphylaxis. Sit her up only if breathing demands it, and use the recovery position if she vomits or is unconscious and breathing.',
+          'مستلقية مع رفع الساقين؛ يجب ألا تقف أو تمشي — الوقوف المفاجئ قد ينهار معه الدورة الدموية في التأق. أجلسها فقط إن فرض التنفس ذلك، واستخدم وضعية الإفاقة إن تقيأت أو فقدت الوعي مع التنفس.',
+        );
       }
       break;
     }
     case 'oxygen': {
       if (state.oxygenAt !== null) {
-        say(state, 'info', 'Oxygen already running — keep titrating to the local target and reassess breathing.', 'الأكسجين جارٍ بالفعل — واصل المعايرة حسب الهدف المحلي وأعد تقييم التنفس.');
+        say(
+          state,
+          'info',
+          'Oxygen already running — keep titrating to the local target and reassess breathing.',
+          'الأكسجين جارٍ بالفعل — واصل المعايرة حسب الهدف المحلي وأعد تقييم التنفس.',
+        );
       } else {
         state.oxygenAt = t;
-        say(state, 'good', 'Oxygen started and titrated to the local target range. Watch airway swelling, wheeze, respiratory rate and SpO₂.', 'بدأ الأكسجين وعُوير حسب النطاق المحلي المستهدف. راقب تورم مجرى الهواء والصفير ومعدل التنفس والتشبع.');
+        say(
+          state,
+          'good',
+          'Oxygen started and titrated to the local target range. Watch airway swelling, wheeze, respiratory rate and SpO₂.',
+          'بدأ الأكسجين وعُوير حسب النطاق المحلي المستهدف. راقب تورم مجرى الهواء والصفير ومعدل التنفس والتشبع.',
+        );
       }
       break;
     }
     case 'ivFluids': {
       if (state.ivFluidsAt !== null) {
-        say(state, 'info', 'IV access secured and prescribed fluids already running. Keep reassessing BP and lungs.', 'المنفذ الوريدي مؤمّن والسوائل الموصوفة جارية بالفعل. واصل إعادة تقييم الضغط والرئتين.');
+        say(
+          state,
+          'info',
+          'IV access secured and prescribed fluids already running. Keep reassessing BP and lungs.',
+          'المنفذ الوريدي مؤمّن والسوائل الموصوفة جارية بالفعل. واصل إعادة تقييم الضغط والرئتين.',
+        );
       } else {
         state.ivFluidsAt = t;
-        say(state, 'good', 'IV access secured (the stopped infusion line kept) and prescribed IV fluids started with reassessment planned: BP, lung sounds and response. Fluids support the circulation — they do not replace adrenaline.', 'أُمّن المنفذ الوريدي (أُبقي على خط التسريب الموقوف) وبدأت السوائل الوريدية الموصوفة مع خطة إعادة تقييم: الضغط وأصوات الرئة والاستجابة. السوائل تدعم الدورة الدموية — ولا تحل محل الأدرينالين.');
+        say(
+          state,
+          'good',
+          'IV access secured (the stopped infusion line kept) and prescribed IV fluids started with reassessment planned: BP, lung sounds and response. Fluids support the circulation — they do not replace adrenaline.',
+          'أُمّن المنفذ الوريدي (أُبقي على خط التسريب الموقوف) وبدأت السوائل الوريدية الموصوفة مع خطة إعادة تقييم: الضغط وأصوات الرئة والاستجابة. السوائل تدعم الدورة الدموية — ولا تحل محل الأدرينالين.',
+        );
       }
       break;
     }
     case 'repeatAdrenaline': {
       if (state.adrenalineAt === null) {
         state.sequenceIssues += 1;
-        say(state, 'warn', 'There is no first dose to repeat. Give IM adrenaline now — it is the first-line treatment.', 'لا توجد جرعة أولى لتكرارها. أعطِ الأدرينالين عضلياً الآن — إنه علاج الخط الأول.');
+        say(
+          state,
+          'warn',
+          'There is no first dose to repeat. Give IM adrenaline now — it is the first-line treatment.',
+          'لا توجد جرعة أولى لتكرارها. أعطِ الأدرينالين عضلياً الآن — إنه علاج الخط الأول.',
+        );
       } else if (state.repeatAdrenalineAt !== null) {
-        say(state, 'info', 'Repeat IM adrenaline already given. Keep reassessing and update the emergency team — further treatment is a senior decision per local protocol.', 'كُرر الأدرينالين عضلياً بالفعل. واصل إعادة التقييم وحدّث فريق الطوارئ — العلاج الإضافي قرار الأقدم حسب البروتوكول المحلي.');
+        say(
+          state,
+          'info',
+          'Repeat IM adrenaline already given. Keep reassessing and update the emergency team — further treatment is a senior decision per local protocol.',
+          'كُرر الأدرينالين عضلياً بالفعل. واصل إعادة التقييم وحدّث فريق الطوارئ — العلاج الإضافي قرار الأقدم حسب البروتوكول المحلي.',
+        );
       } else if (t - state.adrenalineAt < ANAPHYLAXIS_REPEAT_INTERVAL_SECONDS) {
         state.sequenceIssues += 1;
-        say(state, 'warn', 'Too soon to judge the first dose. Reassess airway, breathing and circulation; repeat IM adrenaline after about 5 minutes if there is no improvement, per local protocol.', 'من المبكر الحكم على الجرعة الأولى. أعد تقييم مجرى الهواء والتنفس والدورة الدموية؛ كرر الأدرينالين عضلياً بعد نحو 5 دقائق إن لم يحدث تحسن، حسب البروتوكول المحلي.');
+        say(
+          state,
+          'warn',
+          'Too soon to judge the first dose. Reassess airway, breathing and circulation; repeat IM adrenaline after about 5 minutes if there is no improvement, per local protocol.',
+          'من المبكر الحكم على الجرعة الأولى. أعد تقييم مجرى الهواء والتنفس والدورة الدموية؛ كرر الأدرينالين عضلياً بعد نحو 5 دقائق إن لم يحدث تحسن، حسب البروتوكول المحلي.',
+        );
       } else {
         state.repeatAdrenalineAt = t;
-        say(state, 'good', 'Repeat IM adrenaline given per local protocol because improvement was incomplete. Note the time, keep monitoring, and update the emergency team.', 'كُرر الأدرينالين عضلياً حسب البروتوكول المحلي لأن التحسن كان غير مكتمل. سجّل الوقت، واصل المراقبة، وحدّث فريق الطوارئ.');
+        say(
+          state,
+          'good',
+          'Repeat IM adrenaline given per local protocol because improvement was incomplete. Note the time, keep monitoring, and update the emergency team.',
+          'كُرر الأدرينالين عضلياً حسب البروتوكول المحلي لأن التحسن كان غير مكتمل. سجّل الوقت، واصل المراقبة، وحدّث فريق الطوارئ.',
+        );
       }
       break;
     }
     case 'adjuncts': {
       if (state.adjunctsAt !== null) {
-        say(state, 'info', 'Adjuncts already given. They are second-line only — adrenaline and reassessment remain the priorities.', 'أُعطيت العلاجات المساعدة بالفعل. هي خط ثانٍ فقط — الأدرينالين وإعادة التقييم يبقيان الأولوية.');
+        say(
+          state,
+          'info',
+          'Adjuncts already given. They are second-line only — adrenaline and reassessment remain the priorities.',
+          'أُعطيت العلاجات المساعدة بالفعل. هي خط ثانٍ فقط — الأدرينالين وإعادة التقييم يبقيان الأولوية.',
+        );
       } else {
         state.adjunctsAt = t;
         if (state.adrenalineAt === null) {
           state.adjunctsBeforeAdrenaline = true;
           state.sequenceIssues += 1;
-          say(state, 'bad', 'Adjuncts before adrenaline: an antihistamine or steroid does not treat airway swelling or shock and must never delay IM adrenaline. Give adrenaline now.', 'علاجات مساعدة قبل الأدرينالين: مضاد الهيستامين أو الستيرويد لا يعالج تورم مجرى الهواء أو الصدمة ويجب ألا يؤخر الأدرينالين عضلياً أبداً. أعطِ الأدرينالين الآن.');
+          say(
+            state,
+            'bad',
+            'Adjuncts before adrenaline: an antihistamine or steroid does not treat airway swelling or shock and must never delay IM adrenaline. Give adrenaline now.',
+            'علاجات مساعدة قبل الأدرينالين: مضاد الهيستامين أو الستيرويد لا يعالج تورم مجرى الهواء أو الصدمة ويجب ألا يؤخر الأدرينالين عضلياً أبداً. أعطِ الأدرينالين الآن.',
+          );
         } else {
-          say(state, 'good', 'Adjuncts given after adrenaline, per prescription and local protocol — second-line only, for skin symptoms. Keep reassessing airway, breathing and circulation.', 'أُعطيت العلاجات المساعدة بعد الأدرينالين، حسب الوصفة والبروتوكول المحلي — خط ثانٍ فقط، لأعراض الجلد. واصل إعادة تقييم مجرى الهواء والتنفس والدورة الدموية.');
+          say(
+            state,
+            'good',
+            'Adjuncts given after adrenaline, per prescription and local protocol — second-line only, for skin symptoms. Keep reassessing airway, breathing and circulation.',
+            'أُعطيت العلاجات المساعدة بعد الأدرينالين، حسب الوصفة والبروتوكول المحلي — خط ثانٍ فقط، لأعراض الجلد. واصل إعادة تقييم مجرى الهواء والتنفس والدورة الدموية.',
+          );
         }
       }
       break;
@@ -319,9 +414,12 @@ export function applyAnaphylaxisAction(
       if (state.firstReassessAt === null) state.firstReassessAt = t;
       const v = anaphylaxisVitals(state);
       const improving = state.phase === 'stabilising' || anaphylaxisCoreComplete(state);
-      say(state, improving ? 'good' : 'warn',
+      say(
+        state,
+        improving ? 'good' : 'warn',
         `Reassessment: airway ${v.airway.replace(/-/g, ' ')}, HR ${v.heartRate}, RR ${v.respiratoryRate}, BP ${v.systolicBp}/${v.diastolicBp}, SpO₂ ${v.spo2}%. ${improving ? 'Core actions are in — keep observing for a biphasic reaction, document the allergy (drug, time, reaction) and hand over clearly.' : 'Core actions are not complete yet — trigger, help and IM adrenaline come first; then observe, document and hand over.'}`,
-        `إعادة التقييم: مجرى الهواء ${v.airway === 'settling' ? 'يستقر' : v.airway === 'improving' ? 'يتحسن' : 'تورم وصفير'}، نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp}، تشبع ${v.spo2}٪. ${improving ? 'اكتملت الإجراءات الأساسية — واصل المراقبة تحسباً لتفاعل ثنائي الطور، وثّق الحساسية (الدواء والوقت والتفاعل) وسلّم الحالة بوضوح.' : 'الإجراءات الأساسية لم تكتمل بعد — المسبب والمساعدة والأدرينالين عضلياً أولاً؛ ثم راقب ووثّق وسلّم.'}`);
+        `إعادة التقييم: مجرى الهواء ${v.airway === 'settling' ? 'يستقر' : v.airway === 'improving' ? 'يتحسن' : 'تورم وصفير'}، نبض ${v.heartRate}، تنفس ${v.respiratoryRate}، ضغط ${v.systolicBp}/${v.diastolicBp}، تشبع ${v.spo2}٪. ${improving ? 'اكتملت الإجراءات الأساسية — واصل المراقبة تحسباً لتفاعل ثنائي الطور، وثّق الحساسية (الدواء والوقت والتفاعل) وسلّم الحالة بوضوح.' : 'الإجراءات الأساسية لم تكتمل بعد — المسبب والمساعدة والأدرينالين عضلياً أولاً؛ ثم راقب ووثّق وسلّم.'}`,
+      );
       break;
     }
   }
@@ -336,24 +434,37 @@ export function tickAnaphylaxis(input: AnaphylaxisState, dt: number): Anaphylaxi
 
   if (!state.warnedAt3Min && state.t >= 180 && state.adrenalineAt === null) {
     state.warnedAt3Min = true;
-    say(state, 'warn',
+    say(
+      state,
+      'warn',
       '3 simulation-minutes gone and no IM adrenaline yet. Airway swelling and wheeze are worsening — adrenaline first, everything else after.',
-      'مرت 3 دقائق محاكاة ولا أدرينالين عضلي بعد. تورم مجرى الهواء والصفير يسوءان — الأدرينالين أولاً، وكل شيء آخر بعده.');
+      'مرت 3 دقائق محاكاة ولا أدرينالين عضلي بعد. تورم مجرى الهواء والصفير يسوءان — الأدرينالين أولاً، وكل شيء آخر بعده.',
+    );
   }
-  if (!state.warnedAt5Min && state.t >= ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS && state.adrenalineAt === null) {
+  if (
+    !state.warnedAt5Min &&
+    state.t >= ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS &&
+    state.adrenalineAt === null
+  ) {
     state.warnedAt5Min = true;
-    say(state, 'bad',
+    say(
+      state,
+      'bad',
       '5 simulation-minutes without IM adrenaline. In a real ward this delay can be fatal — give it now, call the emergency team, and expect to need a repeat dose.',
-      '5 دقائق محاكاة دون أدرينالين عضلي. في جناح حقيقي قد يكون هذا التأخير قاتلاً — أعطه الآن، اطلب فريق الطوارئ، وتوقع الحاجة إلى جرعة مكررة.');
+      '5 دقائق محاكاة دون أدرينالين عضلي. في جناح حقيقي قد يكون هذا التأخير قاتلاً — أعطه الآن، اطلب فريق الطوارئ، وتوقع الحاجة إلى جرعة مكررة.',
+    );
   }
   if (
     repeatAdrenalineIndicated(state) &&
     state.t - (state.adrenalineAt as number) >= ANAPHYLAXIS_REPEAT_INTERVAL_SECONDS &&
     !state.feedback.some((f) => f.text.en.includes('still not improving'))
   ) {
-    say(state, 'warn',
+    say(
+      state,
+      'warn',
       'Reassessment: still not improving after the first dose. Repeat IM adrenaline per local protocol and update the emergency team.',
-      'إعادة التقييم: ما زالت لا تتحسن بعد الجرعة الأولى. كرر الأدرينالين عضلياً حسب البروتوكول المحلي وحدّث فريق الطوارئ.');
+      'إعادة التقييم: ما زالت لا تتحسن بعد الجرعة الأولى. كرر الأدرينالين عضلياً حسب البروتوكول المحلي وحدّث فريق الطوارئ.',
+    );
   }
 
   // Stabilising gate (deterministic teaching model): core actions
@@ -363,17 +474,23 @@ export function tickAnaphylaxis(input: AnaphylaxisState, dt: number): Anaphylaxi
   if (state.phase === 'active' && dueAt !== null && state.t >= dueAt) {
     state.phase = 'stabilising';
     state.stabilisingAt = state.t;
-    say(state, 'good',
+    say(
+      state,
+      'good',
       'Simulated trend is stabilising: airway swelling easing, wheeze settling, BP and SpO₂ recovering. Keep observing for a biphasic reaction, document the allergy and hand over clearly — real outcomes vary.',
-      'اتجاه المحاكاة يستقر: تورم مجرى الهواء يخف، الصفير يهدأ، الضغط والتشبع يتحسنان. واصل المراقبة تحسباً لتفاعل ثنائي الطور، وثّق الحساسية وسلّم الحالة بوضوح — النتائج الحقيقية تختلف.');
+      'اتجاه المحاكاة يستقر: تورم مجرى الهواء يخف، الصفير يهدأ، الضغط والتشبع يتحسنان. واصل المراقبة تحسباً لتفاعل ثنائي الطور، وثّق الحساسية وسلّم الحالة بوضوح — النتائج الحقيقية تختلف.',
+    );
   }
 
   if (state.t >= ANAPHYLAXIS_MAX_SECONDS) {
     state.phase = 'ended';
     state.endedAt = state.t;
-    say(state, 'info',
+    say(
+      state,
+      'info',
       'Scenario window ended. In a real ward, observation, senior review and allergy documentation continue per local protocol — review the debrief for what to improve.',
-      'انتهت نافذة السيناريو. في جناح حقيقي تستمر المراقبة ومراجعة الأقدم وتوثيق الحساسية حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.');
+      'انتهت نافذة السيناريو. في جناح حقيقي تستمر المراقبة ومراجعة الأقدم وتوثيق الحساسية حسب البروتوكول المحلي — راجع التقييم لتعرف ما يجب تحسينه.',
+    );
   }
   return state;
 }
@@ -390,13 +507,19 @@ export function endAnaphylaxisScenario(input: AnaphylaxisState): AnaphylaxisStat
 /** Next-step guidance prompt, derived from the checklist. */
 export function nextAnaphylaxisPrompt(state: AnaphylaxisState): Bilingual {
   if (state.phase === 'stabilising') {
-    return { en: 'Stabilising in simulation — reassess and observe, then finish for your debrief.', ar: 'تستقر في المحاكاة — أعد التقييم وراقب، ثم أنهِ لترى تقييمك.' };
+    return {
+      en: 'Stabilising in simulation — reassess and observe, then finish for your debrief.',
+      ar: 'تستقر في المحاكاة — أعد التقييم وراقب، ثم أنهِ لترى تقييمك.',
+    };
   }
   if (state.phase === 'ended') {
     return { en: 'Scenario ended — review your debrief.', ar: 'انتهى السيناريو — راجع تقييمك.' };
   }
   if (state.assessedAt === null) {
-    return { en: 'Assess ABCDE quickly — recognise anaphylaxis.', ar: 'قيّم ABCDE بسرعة — تعرّف على التأق.' };
+    return {
+      en: 'Assess ABCDE quickly — recognise anaphylaxis.',
+      ar: 'قيّم ABCDE بسرعة — تعرّف على التأق.',
+    };
   }
   if (state.triggerStoppedAt === null) {
     return { en: 'Stop the trigger — what just started?', ar: 'أوقف المسبب — ما الذي بدأ للتو؟' };
@@ -405,30 +528,54 @@ export function nextAnaphylaxisPrompt(state: AnaphylaxisState): Bilingual {
     return { en: 'Call for help now: say “anaphylaxis”.', ar: 'اطلب المساعدة الآن: قل «تأق».' };
   }
   if (state.adrenalineAt === null) {
-    return { en: 'IM adrenaline now — first-line, do not delay.', ar: 'الأدرينالين عضلياً الآن — الخط الأول، لا تؤخره.' };
+    return {
+      en: 'IM adrenaline now — first-line, do not delay.',
+      ar: 'الأدرينالين عضلياً الآن — الخط الأول، لا تؤخره.',
+    };
   }
   if (state.positionedAt === null) {
-    return { en: 'Position safely: lie flat, legs raised, never stand.', ar: 'الوضعية الآمنة: استلقاء ورفع الساقين، لا وقوف أبداً.' };
+    return {
+      en: 'Position safely: lie flat, legs raised, never stand.',
+      ar: 'الوضعية الآمنة: استلقاء ورفع الساقين، لا وقوف أبداً.',
+    };
   }
   if (state.oxygenAt === null) {
-    return { en: 'Give oxygen and titrate to the local target.', ar: 'أعطِ الأكسجين وعايره حسب الهدف المحلي.' };
+    return {
+      en: 'Give oxygen and titrate to the local target.',
+      ar: 'أعطِ الأكسجين وعايره حسب الهدف المحلي.',
+    };
   }
   if (state.ivFluidsAt === null) {
-    return { en: 'Secure IV access and start prescribed fluids.', ar: 'أمّن منفذاً وريدياً وابدأ السوائل الموصوفة.' };
+    return {
+      en: 'Secure IV access and start prescribed fluids.',
+      ar: 'أمّن منفذاً وريدياً وابدأ السوائل الموصوفة.',
+    };
   }
   if (
     repeatAdrenalineIndicated(state) &&
     state.t - (state.adrenalineAt as number) >= ANAPHYLAXIS_REPEAT_INTERVAL_SECONDS
   ) {
-    return { en: 'Still not improving — repeat IM adrenaline per protocol.', ar: 'ما زالت لا تتحسن — كرر الأدرينالين عضلياً حسب البروتوكول.' };
+    return {
+      en: 'Still not improving — repeat IM adrenaline per protocol.',
+      ar: 'ما زالت لا تتحسن — كرر الأدرينالين عضلياً حسب البروتوكول.',
+    };
   }
   if (state.adjunctsAt === null) {
-    return { en: 'Adjuncts now if prescribed — only after adrenaline.', ar: 'العلاجات المساعدة الآن إن وُصفت — بعد الأدرينالين فقط.' };
+    return {
+      en: 'Adjuncts now if prescribed — only after adrenaline.',
+      ar: 'العلاجات المساعدة الآن إن وُصفت — بعد الأدرينالين فقط.',
+    };
   }
   if (state.reassessCount === 0) {
-    return { en: 'Reassess, observe for a biphasic reaction, document and hand over.', ar: 'أعد التقييم، راقب تحسباً لتفاعل ثنائي الطور، وثّق وسلّم.' };
+    return {
+      en: 'Reassess, observe for a biphasic reaction, document and hand over.',
+      ar: 'أعد التقييم، راقب تحسباً لتفاعل ثنائي الطور، وثّق وسلّم.',
+    };
   }
-  return { en: 'Keep observing and reassessing; re-escalate if she worsens.', ar: 'واصل المراقبة وإعادة التقييم؛ صعّد مجدداً إن ساءت حالتها.' };
+  return {
+    en: 'Keep observing and reassessing; re-escalate if she worsens.',
+    ar: 'واصل المراقبة وإعادة التقييم؛ صعّد مجدداً إن ساءت حالتها.',
+  };
 }
 
 export interface AnaphylaxisScoreReport {
@@ -438,12 +585,8 @@ export interface AnaphylaxisScoreReport {
   outcome: 'stabilising' | 'not-stabilised';
 }
 
-const timed = (
-  at: number | null,
-  fullBy: number,
-  halfBy: number,
-  max: number,
-): number => (at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4));
+const timed = (at: number | null, fullBy: number, halfBy: number, max: number): number =>
+  at === null ? 0 : at <= fullBy ? max : at <= halfBy ? Math.round(max / 2) : Math.round(max / 4);
 
 const atText = (at: number | null): Bilingual =>
   at === null
@@ -466,8 +609,7 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
     state.adrenalineAt !== null && !state.adjunctsBeforeAdrenaline ? 5 : 0;
 
   const repeatIndicated =
-    state.adrenalineAt !== null &&
-    state.adrenalineAt > ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS;
+    state.adrenalineAt !== null && state.adrenalineAt > ANAPHYLAXIS_EARLY_ADRENALINE_SECONDS;
   const repeatPoints =
     state.adrenalineAt === null
       ? 0
@@ -479,8 +621,7 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
           ? 5
           : 2;
 
-  const adjunctPoints =
-    state.adjunctsAt === null ? 2 : state.adjunctsBeforeAdrenaline ? 0 : 5;
+  const adjunctPoints = state.adjunctsAt === null ? 2 : state.adjunctsBeforeAdrenaline ? 0 : 5;
 
   const reassessedAfterAdrenaline =
     state.firstReassessAt !== null &&
@@ -490,28 +631,40 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
   const decisions: DecisionScore[] = [
     {
       id: 'recognise',
-      label: { en: 'Recognise: ABCDE + full vitals early', ar: 'التعرف: ABCDE + العلامات كاملة مبكراً' },
+      label: {
+        en: 'Recognise: ABCDE + full vitals early',
+        ar: 'التعرف: ABCDE + العلامات كاملة مبكراً',
+      },
       points: timed(state.assessedAt, 180, 360, 10),
       maxPoints: 10,
       detail: atText(state.assessedAt),
     },
     {
       id: 'stop-trigger',
-      label: { en: 'Stop the trigger (IV antibiotic infusion)', ar: 'إيقاف المسبب (تسريب المضاد الحيوي الوريدي)' },
+      label: {
+        en: 'Stop the trigger (IV antibiotic infusion)',
+        ar: 'إيقاف المسبب (تسريب المضاد الحيوي الوريدي)',
+      },
       points: timed(state.triggerStoppedAt, 180, 360, 10),
       maxPoints: 10,
       detail: atText(state.triggerStoppedAt),
     },
     {
       id: 'call-help',
-      label: { en: 'Call for help / emergency team (SBAR)', ar: 'طلب المساعدة / فريق الطوارئ (SBAR)' },
+      label: {
+        en: 'Call for help / emergency team (SBAR)',
+        ar: 'طلب المساعدة / فريق الطوارئ (SBAR)',
+      },
       points: timed(state.helpCalledAt, 180, 360, 10),
       maxPoints: 10,
       detail: atText(state.helpCalledAt),
     },
     {
       id: 'adrenaline',
-      label: { en: 'IM adrenaline first-line, without delay', ar: 'الأدرينالين عضلياً خطاً أول، دون تأخير' },
+      label: {
+        en: 'IM adrenaline first-line, without delay',
+        ar: 'الأدرينالين عضلياً خطاً أول، دون تأخير',
+      },
       points: adrenalineTiming + adrenalineFirstLineBonus,
       maxPoints: 25,
       detail: {
@@ -527,7 +680,10 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
     },
     {
       id: 'position',
-      label: { en: 'Safe positioning — lie flat, legs raised, never stand', ar: 'وضعية آمنة — استلقاء ورفع الساقين، لا وقوف' },
+      label: {
+        en: 'Safe positioning — lie flat, legs raised, never stand',
+        ar: 'وضعية آمنة — استلقاء ورفع الساقين، لا وقوف',
+      },
       points: timed(state.positionedAt, 600, 1200, 5),
       maxPoints: 5,
       detail: atText(state.positionedAt),
@@ -548,7 +704,10 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
     },
     {
       id: 'repeat-adrenaline',
-      label: { en: 'Repeat IM adrenaline if no improvement (~5 min)', ar: 'تكرار الأدرينالين عضلياً إن لم يحدث تحسن (~5 دقائق)' },
+      label: {
+        en: 'Repeat IM adrenaline if no improvement (~5 min)',
+        ar: 'تكرار الأدرينالين عضلياً إن لم يحدث تحسن (~5 دقائق)',
+      },
       points: repeatPoints,
       maxPoints: 5,
       detail: {
@@ -596,7 +755,10 @@ export function scoreAnaphylaxisScenario(state: AnaphylaxisState): AnaphylaxisSc
     },
     {
       id: 'reassess-observe',
-      label: { en: 'Reassess, observe (biphasic watch), document allergy + hand over', ar: 'إعادة التقييم والمراقبة (ثنائي الطور) وتوثيق الحساسية والتسليم' },
+      label: {
+        en: 'Reassess, observe (biphasic watch), document allergy + hand over',
+        ar: 'إعادة التقييم والمراقبة (ثنائي الطور) وتوثيق الحساسية والتسليم',
+      },
       points: reassessedAfterAdrenaline ? 10 : state.reassessCount > 0 ? 4 : 0,
       maxPoints: 10,
       detail: {

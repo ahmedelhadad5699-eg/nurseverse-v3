@@ -3,7 +3,16 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { COLORS, FONT_SIZE, SPACING, sharedStyles } from '../theme';
+import {
+  COLORS,
+  CONTENT_WIDTH,
+  FONT_SIZE,
+  SPACING,
+  sharedStyles,
+  RADIUS,
+  TOUCH,
+  useResponsive,
+} from '../theme';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
@@ -22,7 +31,8 @@ import {
 // (src/navigation/types.ts + AppNavigator.tsx); the local extension
 // below is now redundant but harmless, kept for minimal diff.
 type AppNavigation = NavigationProp<
-  RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
+  RootStackParamList &
+    TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
 >;
 
 interface DoctorChannelsScreenProps {
@@ -40,6 +50,15 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<ChannelFilter>('All');
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  // Desktop (>=1024): channel cards in two columns (an expanded card spans
+  // the full row so its lesson list stays readable); below desktop unchanged.
+  const { isDesktopUp } = useResponsive();
+  const gridItem = isDesktopUp
+    ? { flexGrow: 1, flexBasis: '47%' as const, minWidth: 0, marginBottom: 0 }
+    : undefined;
+  const fullItem = isDesktopUp
+    ? { flexGrow: 1, flexBasis: '100%' as const, minWidth: 0, marginBottom: 0 }
+    : undefined;
 
   const channels = useMemo(() => buildDoctorChannels(), []);
   const filtered = useMemo(
@@ -59,10 +78,12 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
       .slice(0, 2)
       .toUpperCase();
     return (
-      <Card key={channel.id} style={styles.channelCard}>
+      <Card key={channel.id} style={[styles.channelCard, expanded ? fullItem : gridItem]}>
         <TouchableOpacity
           onPress={() => setExpandedId(expanded ? null : channel.id)}
-          accessibilityLabel={`${expanded ? 'Hide' : 'Show'} lessons in ${channel.name}`} accessibilityRole="button">
+          accessibilityLabel={`${expanded ? 'Hide' : 'Show'} lessons in ${channel.name}`}
+          accessibilityRole="button"
+        >
           <View style={styles.channelHeader}>
             <View style={styles.avatar}>
               <Text style={styles.avatarText}>{initials}</Text>
@@ -71,7 +92,8 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
               <Text style={styles.channelName}>{channel.name}</Text>
               {channel.nameAr ? <Text style={styles.channelNameAr}>{channel.nameAr}</Text> : null}
               <Text style={styles.channelTag}>
-                {channel.kind === 'Specialty' ? 'Specialty Track' : 'Core Level'} · {channel.tagline}
+                {channel.kind === 'Specialty' ? 'Specialty Track' : 'Core Level'} ·{' '}
+                {channel.tagline}
               </Text>
             </View>
             <Text style={styles.chevron}>{expanded ? '▴' : '▾'}</Text>
@@ -79,7 +101,9 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
           <Text style={styles.channelDesc}>{channel.description}</Text>
           {channel.taglineAr ? <Text style={styles.channelDescAr}>{channel.taglineAr}</Text> : null}
           <Text style={styles.channelStats}>
-            {channel.lessons.length} lesson{channel.lessons.length === 1 ? '' : 's'}
+            {channel.kind === 'Specialty'
+              ? `${channel.lessons.length} track intro lessons (full pathway in track)`
+              : `${channel.lessons.length} lesson${channel.lessons.length === 1 ? '' : 's'}`}
             {channel.quizSets.length > 0
               ? ` · ${channel.quizSets.length} quiz${channel.quizSets.length === 1 ? '' : 'zes'}`
               : ''}
@@ -94,11 +118,13 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
               <TouchableOpacity
                 key={lesson.id}
                 style={styles.lessonRow}
-                onPress={() => navigation?.navigate('LessonDetail', { lessonId: lesson.id })} accessibilityRole="button">
+                onPress={() => navigation?.navigate('LessonDetail', { lessonId: lesson.id })}
+                accessibilityRole="button"
+              >
                 <View style={styles.lessonText}>
                   <Text style={styles.lessonTitle}>{lesson.title}</Text>
                   <Text style={styles.lessonSub}>
-                    Level {lesson.level} · {lesson.durationMin} min · {lesson.sections.length} sections
+                    Level {lesson.level} · {lesson.durationMin} min · {lesson.sectionCount} sections
                   </Text>
                 </View>
                 <Text style={styles.lessonAction}>Open ›</Text>
@@ -108,16 +134,22 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
               <TouchableOpacity
                 key={set.id}
                 style={[sharedStyles.outlineButton, styles.quizButton]}
-                onPress={() => navigation?.navigate('QuizRunner', { setId: set.id })} accessibilityRole="button">
+                onPress={() => navigation?.navigate('QuizRunner', { setId: set.id })}
+                accessibilityRole="button"
+              >
                 <Text style={sharedStyles.outlineButtonText}>
-                  Take the quiz: {set.title} · {set.questions.length} questions
+                  Take the quiz: {set.title} · {set.questionCount} questions
                 </Text>
               </TouchableOpacity>
             ))}
             {channel.trackId ? (
               <TouchableOpacity
                 style={[sharedStyles.primaryButton, styles.quizButton]}
-                onPress={() => navigation?.navigate('SpecialtyDetail', { trackId: channel.trackId! })} accessibilityRole="button">
+                onPress={() =>
+                  navigation?.navigate('SpecialtyDetail', { trackId: channel.trackId! })
+                }
+                accessibilityRole="button"
+              >
                 <Text style={sharedStyles.primaryButtonText}>Open full track ›</Text>
               </TouchableOpacity>
             ) : null}
@@ -133,6 +165,7 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
       subtitle="Specialty lesson tracks from NurseVerse content — no real doctors, subscribers or live sessions."
       showBack
       onBack={() => navigation?.goBack()}
+      maxContentWidth={isDesktopUp ? CONTENT_WIDTH.wide : CONTENT_WIDTH.standard}
     >
       <Card style={styles.honestNote}>
         <Text style={styles.honestTitle}>In-app educational channels</Text>
@@ -147,8 +180,8 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
 
       <View style={styles.statsRow}>
         <StatCard label="Channels" value={String(channels.length)} />
-        <StatCard label="Lessons" value={String(totalLessons)} />
-        <StatCard label="Quizzes" value={String(totalQuizzes)} />
+        <StatCard label="Channel Lessons" value={String(totalLessons)} />
+        <StatCard label="Channel Quizzes" value={String(totalQuizzes)} />
       </View>
 
       <TouchableOpacity
@@ -156,7 +189,9 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
         onPress={() => {
           setFilter('All');
           setQuery('');
-        }} accessibilityRole="button">
+        }}
+        accessibilityRole="button"
+      >
         <Text style={sharedStyles.primaryButtonText}>Browse Channels</Text>
       </TouchableOpacity>
 
@@ -180,13 +215,14 @@ export function DoctorChannelsDetail({ navigation }: DoctorChannelsScreenProps) 
       {filtered.length === 0 ? (
         <EmptyState title="No channels found" message="Try a different search term or filter." />
       ) : (
-        filtered.map(renderChannel)
+        <View style={isDesktopUp ? styles.grid : undefined}>{filtered.map(renderChannel)}</View>
       )}
     </ScreenShell>
   );
 }
 
 const styles = StyleSheet.create({
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.md },
   honestNote: {
     borderColor: COLORS.warning,
     backgroundColor: COLORS.warningDim,
@@ -201,14 +237,15 @@ const styles = StyleSheet.create({
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
     lineHeight: 20,
-    marginTop: 4,
+    marginTop: SPACING.xs,
   },
   honestTextAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 4,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xs,
   },
   statsRow: {
     flexDirection: 'row',
@@ -259,12 +296,13 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   channelTag: {
     color: COLORS.cyan,
     fontSize: FONT_SIZE.xs,
     fontWeight: '700',
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   chevron: {
     color: COLORS.cyan,
@@ -280,9 +318,10 @@ const styles = StyleSheet.create({
   channelDescAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
-    marginTop: 4,
+    writingDirection: 'rtl',
+    marginTop: SPACING.xs,
   },
   channelStats: {
     color: COLORS.cyan,
@@ -297,11 +336,12 @@ const styles = StyleSheet.create({
     borderTopColor: COLORS.borderSoft,
   },
   lessonRow: {
+    minHeight: TOUCH.min,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     backgroundColor: COLORS.surface2,
-    borderRadius: 12,
+    borderRadius: RADIUS.md,
     padding: SPACING.md,
     marginBottom: SPACING.sm,
   },
@@ -317,7 +357,7 @@ const styles = StyleSheet.create({
   lessonSub: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    marginTop: 2,
+    marginTop: SPACING.xxs,
   },
   lessonAction: {
     color: COLORS.cyan,
@@ -329,10 +369,9 @@ const styles = StyleSheet.create({
   },
 });
 
-
 export default function DoctorChannelsScreen({ navigation }: DoctorChannelsScreenProps) {
   return (
-    <DetailFrame title="Doctor Channels" navigation={navigation} current="DoctorChannels">
+    <DetailFrame wide title="Doctor Channels" navigation={navigation} current="DoctorChannels">
       <DoctorChannelsDetail navigation={navigation} />
     </DetailFrame>
   );

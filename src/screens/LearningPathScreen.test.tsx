@@ -40,7 +40,9 @@ describe('LearningPathScreen render', () => {
       r = TestRenderer.create(
         <ProfileProvider>
           <ProgressProvider>
-            <LearningPathScreen navigation={{ navigate: () => {}, setOptions: () => {} } as never} />
+            <LearningPathScreen
+              navigation={{ navigate: () => {}, setOptions: () => {} } as never}
+            />
           </ProgressProvider>
         </ProfileProvider>,
       );

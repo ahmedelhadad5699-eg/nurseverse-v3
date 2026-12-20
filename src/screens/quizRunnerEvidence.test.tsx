@@ -34,8 +34,20 @@ jest.mock('../content/repository', () => ({
     description: 'two questions',
     category: 'Fundamentals',
     questions: [
-      { id: `${setId}-q1`, question: 'First?', options: ['a', 'b'], correctIndex: 0, explanation: 'because' },
-      { id: `${setId}-q2`, question: 'Second?', options: ['a', 'b'], correctIndex: 1, explanation: 'because' },
+      {
+        id: `${setId}-q1`,
+        question: 'First?',
+        options: ['a', 'b'],
+        correctIndex: 0,
+        explanation: 'because',
+      },
+      {
+        id: `${setId}-q2`,
+        question: 'Second?',
+        options: ['a', 'b'],
+        correctIndex: 1,
+        explanation: 'because',
+      },
     ],
   })),
   loadAllContent: jest.fn(async () => ({ lessons: [], quizzes: [] })),
@@ -79,7 +91,9 @@ async function press(root: Node, label: string): Promise<void> {
   const targets = (root as unknown as { findAll: (f: (n: Node) => boolean) => Node[] }).findAll(
     (node) => typeof node.props?.onPress === 'function',
   );
-  const target = targets.find((node) => textsOf(node.props.children).some((text) => text.includes(label)));
+  const target = targets.find((node) =>
+    textsOf(node.props.children).some((text) => text.includes(label)),
+  );
   if (!target) throw new Error(`No control labelled ${label}. Screen: ${screenText(root)}`);
   await TestRenderer.act(async () => {
     (target.props.onPress as () => void)();

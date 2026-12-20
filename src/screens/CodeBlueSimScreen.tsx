@@ -13,7 +13,7 @@
  * stays off; this screen is gated by codeBlueSimulation.
  *
  * This route also hosts the other playable scenarios
- * (Sepsis, Anaphylaxis, Stroke, Chest Pain / MI, DKA and Asthma panels) behind a scenario picker —
+ * (Sepsis, Anaphylaxis, Stroke, Chest Pain / MI, DKA, Asthma and Hypoglycaemia panels) behind a scenario picker —
  * deliberately no new route, so navigation structure is unchanged.
  * Completed runs of all scenarios are recorded once into learner
  * progress and surfaced in learner analytics.
@@ -22,11 +22,13 @@
  */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import ReferenceNote from '../components/ReferenceNote';
+import Button from '../components/Button';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import PageShell from '../ui/PageShell';
 import { useReducedMotion } from '../components/phase2/LivePulse';
-import { lessonMeta } from '../data/catalog-index';
+import { lessonMeta } from '../data/lessonIndex';
 import {
   ACTIONS,
   CAUSE_OPTIONS,
@@ -56,6 +58,10 @@ import StrokeSimPanel from './StrokeSimScreen';
 import MiSimPanel from './MiSimScreen';
 import DkaSimPanel from './DkaSimScreen';
 import AsthmaSimPanel from './AsthmaSimScreen';
+import HypoglycemiaSimPanel from './HypoglycemiaSimScreen';
+import OpioidSimPanel from './OpioidSimScreen';
+import GiBleedSimPanel from './GiBleedSimScreen';
+import StatusEpilepticusSimPanel from './StatusEpilepticusSimScreen';
 
 /** Simulation-seconds per real second. Labelled on screen. */
 const SIM_SPEED = 3;
@@ -79,11 +85,25 @@ const RHYTHM_LABEL: Record<string, { en: string; ar: string }> = {
   'no-monitor': { en: 'No monitor attached', ar: 'لا توجد مراقبة مركّبة' },
   vf: { en: 'Ventricular fibrillation — shockable', ar: 'رجفان بطيني — قابل للصدمة' },
   artifact: { en: 'Compression artifact — check at 2 min', ar: 'تشويش الضغطات — افحص عند دقيقتين' },
-  pea: { en: 'PEA — organised rhythm, no pulse, do not shock', ar: 'PEA — نظم منظّم بلا نبض، لا تصدم' },
+  pea: {
+    en: 'PEA — organised rhythm, no pulse, do not shock',
+    ar: 'PEA — نظم منظّم بلا نبض، لا تصدم',
+  },
   sinus: { en: 'Sinus rhythm with pulse — ROSC', ar: 'نظم جيبي مع نبض — عاد النبض' },
 };
 
-type SimScenarioId = 'code-blue' | 'sepsis' | 'anaphylaxis' | 'stroke' | 'mi' | 'dka' | 'asthma';
+type SimScenarioId =
+  | 'code-blue'
+  | 'sepsis'
+  | 'anaphylaxis'
+  | 'stroke'
+  | 'mi'
+  | 'dka'
+  | 'asthma'
+  | 'hypoglycemia'
+  | 'opioid'
+  | 'gi-bleed'
+  | 'status-epilepticus';
 
 const SCENARIO_PICKER: {
   id: SimScenarioId;
@@ -94,7 +114,11 @@ const SCENARIO_PICKER: {
     | 'strokeSimulation'
     | 'miSimulation'
     | 'dkaSimulation'
-    | 'asthmaSimulation';
+    | 'asthmaSimulation'
+    | 'hypoglycemiaSimulation'
+    | 'opioidSimulation'
+    | 'giBleedSimulation'
+    | 'statusEpilepticusSimulation';
   en: string;
   ar: string;
   title: string;
@@ -163,6 +187,42 @@ const SCENARIO_PICKER: {
     subtitle:
       'Acute asthma scenario — sit upright, SpO2 and respiratory assessment, prescribed bronchodilator, reassess, escalate, action plan.',
   },
+  {
+    id: 'hypoglycemia',
+    flag: 'hypoglycemiaSimulation',
+    en: 'Hypoglycaemia',
+    ar: 'هبوط السكر',
+    title: 'Hypoglycaemia Simulation',
+    subtitle:
+      'Hypoglycaemia scenario — stay with the patient, capillary glucose, protocol fast-acting carbohydrate, recheck, escalate, cause review.',
+  },
+  {
+    id: 'opioid',
+    flag: 'opioidSimulation',
+    en: 'Opioid Overdose',
+    ar: 'جرعة الأفيون الزائدة',
+    title: 'Opioid Overdose Simulation',
+    subtitle:
+      'Opioid overdose scenario — ABCDE and call for help, airway, bag-valve ventilation with oxygen, naloxone per protocol titrated to breathing, reassess, observe for recurrence.',
+  },
+  {
+    id: 'gi-bleed',
+    flag: 'giBleedSimulation',
+    en: 'Upper GI Bleed',
+    ar: 'نزيف الجهاز الهضمي العلوي',
+    title: 'Upper GI Bleed Simulation',
+    subtitle:
+      'Upper GI bleed scenario — ABCDE and call for help, two large-bore cannulae and bloods, early SBAR escalation to the endoscopy pathway, fluids/blood only as prescribed, nil by mouth, reassess for rebleeding.',
+  },
+  {
+    id: 'status-epilepticus',
+    flag: 'statusEpilepticusSimulation',
+    en: 'Status Epilepticus',
+    ar: 'الحالة الصرعية المستمرة',
+    title: 'Status Epilepticus Simulation',
+    subtitle:
+      'Status epilepticus scenario — protect and time the seizure, airway care and oxygen to the prescribed target, glucose check, SBAR escalation, prescribed emergency anti-seizure medicine exactly as prescribed, reassess, recovery position.',
+  },
 ];
 
 export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) {
@@ -197,10 +257,10 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
               </Pressable>
             ))}
           </View>
-          <Text style={styles.pickerNote}>
-            Switching scenario restarts the current run.
+          <Text style={styles.pickerNote}>Switching scenario restarts the current run.</Text>
+          <Text style={sharedStyles.arabicText}>
+            التبديل بين السيناريوهات يعيد بدء المحاولة الحالية.
           </Text>
-          <Text style={sharedStyles.arabicText}>التبديل بين السيناريوهات يعيد بدء المحاولة الحالية.</Text>
         </View>
       ) : null}
       {active.id === 'sepsis' ? (
@@ -215,6 +275,14 @@ export default function CodeBlueSimScreen({ navigation }: { navigation?: Nav }) 
         <DkaSimPanel navigation={navigation} />
       ) : active.id === 'asthma' ? (
         <AsthmaSimPanel navigation={navigation} />
+      ) : active.id === 'hypoglycemia' ? (
+        <HypoglycemiaSimPanel navigation={navigation} />
+      ) : active.id === 'opioid' ? (
+        <OpioidSimPanel navigation={navigation} />
+      ) : active.id === 'gi-bleed' ? (
+        <GiBleedSimPanel navigation={navigation} />
+      ) : active.id === 'status-epilepticus' ? (
+        <StatusEpilepticusSimPanel navigation={navigation} />
       ) : (
         <CodeBlueScenario navigation={navigation} />
       )}
@@ -245,10 +313,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
 
   const display = displayRhythm(state);
   const prompt = nextPrompt(state);
-  const score = useMemo(
-    () => (state.phase === 'ended' ? scoreScenario(state) : null),
-    [state],
-  );
+  const score = useMemo(() => (state.phase === 'ended' ? scoreScenario(state) : null), [state]);
   const lessons = useMemo(
     () =>
       RELATED_LESSON_IDS.map((id) => lessonMeta(id)).filter(
@@ -298,6 +363,7 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
       <View style={[sharedStyles.card, styles.disclaimer]}>
         <Text style={styles.disclaimerEn}>{SIM_DISCLAIMER.en}</Text>
         <Text style={sharedStyles.arabicText}>{SIM_DISCLAIMER.ar}</Text>
+        <ReferenceNote simKey="code-blue" />
       </View>
 
       <View style={[sharedStyles.card, styles.block]}>
@@ -351,15 +417,15 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
       </View>
 
       {!started ? (
-        <Pressable
+        <Button
+          size="lg"
+          fullWidth
+          label="Start scenario"
+          labelAr="ابدأ السيناريو"
           onPress={() => setStarted(true)}
-          accessibilityRole="button"
           accessibilityLabel="Start scenario"
-          style={[sharedStyles.primaryButton, styles.block]}
-        >
-          <Text style={sharedStyles.primaryButtonText}>Start scenario</Text>
-          <Text style={styles.buttonAr}>ابدأ السيناريو</Text>
-        </Pressable>
+          style={styles.block}
+        />
       ) : state.phase !== 'ended' ? (
         <>
           <View style={[sharedStyles.card, styles.block, styles.promptCard]}>
@@ -370,9 +436,10 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
           <View style={styles.actionGrid}>
             {ACTIONS.map((action) => {
               const isCompressions = action.id === 'toggleCompressions';
-              const label = isCompressions && state.compressionsOn
-                ? { en: 'Pause compressions', ar: 'أوقف الضغطات مؤقتاً' }
-                : action.label;
+              const label =
+                isCompressions && state.compressionsOn
+                  ? { en: 'Pause compressions', ar: 'أوقف الضغطات مؤقتاً' }
+                  : action.label;
               return (
                 <Pressable
                   key={action.id}
@@ -394,8 +461,12 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
 
           {causesOpen ? (
             <View style={[sharedStyles.card, styles.block]}>
-              <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Reversible causes (Hs &amp; Ts)</Text>
-              <Text style={sharedStyles.arabicText}>الأسباب القابلة للعلاج — اختر ما تدعمه أدلة الملف</Text>
+              <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+                Reversible causes (Hs &amp; Ts)
+              </Text>
+              <Text style={sharedStyles.arabicText}>
+                الأسباب القابلة للعلاج — اختر ما تدعمه أدلة الملف
+              </Text>
               {CAUSE_OPTIONS.map((option) => (
                 <Pressable
                   key={option.id}
@@ -412,31 +483,30 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
           ) : null}
 
           <View style={styles.controlsRow}>
-            <Pressable
+            <Button
+              variant="secondary"
+              label={paused ? 'Resume' : 'Pause'}
               onPress={() => setPaused((p) => !p)}
-              accessibilityRole="button"
               accessibilityLabel={paused ? 'Resume clock' : 'Pause clock'}
-              style={[sharedStyles.outlineButton, styles.controlButton]}
-            >
-              <Text style={sharedStyles.outlineButtonText}>{paused ? 'Resume' : 'Pause'}</Text>
-            </Pressable>
-            <Pressable
+              style={styles.controlButton}
+            />
+            <Button
+              label={state.phase === 'rosc' ? 'Finish & debrief' : 'End & debrief'}
               onPress={() => setState((prev) => endScenario(prev))}
-              accessibilityRole="button"
-              accessibilityLabel={state.phase === 'rosc' ? 'Finish and see debrief' : 'End scenario and see debrief'}
-              style={[sharedStyles.primaryButton, styles.controlButton]}
-            >
-              <Text style={sharedStyles.primaryButtonText}>
-                {state.phase === 'rosc' ? 'Finish & debrief' : 'End & debrief'}
-              </Text>
-            </Pressable>
+              accessibilityLabel={
+                state.phase === 'rosc' ? 'Finish and see debrief' : 'End scenario and see debrief'
+              }
+              style={styles.controlButton}
+            />
           </View>
         </>
       ) : null}
 
       {/* Feedback log */}
       <View style={[sharedStyles.card, styles.block]}>
-        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Team feedback</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+          Team feedback
+        </Text>
         {state.feedback.slice(-5).map((entry, index) => (
           <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
             <Text
@@ -452,11 +522,20 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
                           ? COLORS.warning
                           : COLORS.muted,
                 },
-              ]} accessibilityLiveRegion="polite">
+              ]}
+              accessibilityLiveRegion="polite"
+            >
               {formatClock(entry.t)}
             </Text>
             <View style={styles.feedbackText}>
-              <Text style={styles.feedbackEn} accessibilityLiveRegion={index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'}>{entry.text.en}</Text>
+              <Text
+                style={styles.feedbackEn}
+                accessibilityLiveRegion={
+                  index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'
+                }
+              >
+                {entry.text.en}
+              </Text>
               <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
             </View>
           </View>
@@ -470,7 +549,9 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
             {score.outcome === 'rosc' ? 'Debrief — ROSC achieved' : 'Debrief — no ROSC in this run'}
           </Text>
           <Text style={sharedStyles.arabicText}>
-            {score.outcome === 'rosc' ? 'التقييم — عاد النبض' : 'التقييم — لم يعد النبض في هذه المحاولة'}
+            {score.outcome === 'rosc'
+              ? 'التقييم — عاد النبض'
+              : 'التقييم — لم يعد النبض في هذه المحاولة'}
           </Text>
           <Text style={styles.scoreBig}>
             {score.total} / {score.maxTotal}
@@ -504,7 +585,9 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
                           ? COLORS.danger
                           : COLORS.warning,
                   },
-                ]} accessibilityLiveRegion="polite">
+                ]}
+                accessibilityLiveRegion="polite"
+              >
                 {decision.points}/{decision.maxPoints}
               </Text>
             </View>
@@ -515,9 +598,13 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
             score={score.total}
             maxScore={score.maxTotal}
             outcome={score.outcome}
+            decisions={score.decisions}
+            navigation={navigation}
           />
 
-          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">Study the real lessons</Text>
+          <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">
+            Study the real lessons
+          </Text>
           <Text style={sharedStyles.arabicText}>ادرس الدروس الحقيقية المرتبطة</Text>
           {lessons.map((lesson) => (
             <Pressable
@@ -528,21 +615,19 @@ function CodeBlueScenario({ navigation }: { navigation?: Nav }) {
               style={styles.lessonButton}
             >
               <Text style={styles.actionEn}>{lesson.title}</Text>
-              {lesson.subtitleAr ? (
-                <Text style={styles.actionAr}>{lesson.subtitleAr}</Text>
-              ) : null}
+              {lesson.subtitleAr ? <Text style={styles.actionAr}>{lesson.subtitleAr}</Text> : null}
             </Pressable>
           ))}
 
-          <Pressable
+          <Button
+            size="lg"
+            fullWidth
+            label="Run it again"
+            labelAr="أعد المحاولة"
             onPress={restart}
-            accessibilityRole="button"
             accessibilityLabel="Run the scenario again"
-            style={[sharedStyles.primaryButton, styles.block]}
-          >
-            <Text style={sharedStyles.primaryButtonText}>Run it again</Text>
-            <Text style={styles.buttonAr}>أعد المحاولة</Text>
-          </Pressable>
+            style={styles.block}
+          />
         </View>
       ) : null}
     </>
@@ -581,7 +666,12 @@ const styles = StyleSheet.create({
   savedLine: { color: COLORS.cyanSoft, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 20 },
   block: { marginTop: SPACING.md },
   disclaimer: { borderColor: COLORS.warning },
-  disclaimerEn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },
+  disclaimerEn: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    fontWeight: '700',
+  },
   stemEn: { color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22 },
   monitorHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   rhythmLabel: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '800', flex: 1 },
@@ -600,8 +690,12 @@ const styles = StyleSheet.create({
   vitalLabel: { color: COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   vitalValue: { color: COLORS.cyan, fontSize: FONT_SIZE.xl, fontWeight: '800' },
   vitalUnit: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
-  monitorNote: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.sm, lineHeight: 17 },
-  buttonAr: { color: COLORS.background, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  monitorNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    marginTop: SPACING.sm,
+    lineHeight: 17,
+  },
   promptCard: { borderColor: COLORS.cyan },
   promptEn: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800', lineHeight: 22 },
   actionGrid: { marginTop: SPACING.md, gap: SPACING.sm },
@@ -614,8 +708,14 @@ const styles = StyleSheet.create({
   },
   actionActive: { backgroundColor: COLORS.cyanDim, borderColor: COLORS.cyan },
   actionEn: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21 },
-  actionAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 21, textAlign: 'right' },
-  actionHint: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  actionAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 21,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  actionHint: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: SPACING.xxs },
   causeButton: {
     borderWidth: 1,
     borderColor: COLORS.borderSoft,
@@ -640,7 +740,7 @@ const styles = StyleSheet.create({
   },
   decisionText: { flex: 1 },
   decisionEn: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 20 },
-  decisionDetail: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  decisionDetail: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.xxs },
   decisionPoints: { fontSize: FONT_SIZE.md, fontWeight: '800' },
   lessonsTitle: { marginTop: SPACING.lg },
   lessonButton: {

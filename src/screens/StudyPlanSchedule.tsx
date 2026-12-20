@@ -1,38 +1,86 @@
-import React, { useEffect } from 'react';
-import { Image, Text, TouchableOpacity, View } from 'react-native';
+import React from 'react';
+import { Pressable, ScrollView, Text, View } from 'react-native';
+import type { ViewStyle } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
-import DesignCanvas, { Box, DText, Hit, SIDEBAR_EDGE, useDesign, useRegisterShell } from '../components/DesignCanvas';
-import { useProfileOptional, initials } from '../state/ProfileContext';
-import { useShellCounts } from '../state/useShellCounts';
+import { Screen, Glass, Hero, Ring, Pill, UI } from '../ui/kit2';
 import type { PlanTask, WeekDayPlan, WeekPlan } from '../agents/planAgent';
+import StudyPlanPedagogyCard from './StudyPlanPedagogyCard';
 import type { StudyPlanPedagogyCardProps } from './StudyPlanPedagogyCard';
-import { COLORS, SHELL, CATEGORY } from '../theme';
+import {
+  BREAKPOINTS,
+  COLORS,
+  CATEGORY,
+  CONTENT_WIDTH,
+  FONT_SIZE,
+  RADIUS,
+  SPACING,
+  TOUCH,
+  TYPE,
+  cyanAlpha,
+  useResponsive,
+} from '../theme';
 
 /**
- * Study Plan (schedule) laid out on the owner's design_14 image.
- * The canvas is the CONTENT AREA of the design: absolute design x 232..900,
- * y 0..1520 (sidebar and bottom tabs belong to AppShell). All coordinates
- * below are absolute design pixels; ox() moves them into the canvas.
- *
- * Named differences vs the design (real data only):
- * - numbers, tasks, goals and the checklist come from the real plan;
- * - no clock times (the app stores none): task meta shows day + minutes;
- * - "View Calendar" reads "Week view" (calendar sync is not available).
+ * Study Plan schedule — responsive native layout (replaces the pictured
+ * DesignCanvas modes, whose 900px artwork scaled body text to ~5px on a
+ * phone). Same real plan data and callbacks as before; only presentation
+ * changed:
+ * - phone (<768): stacked full-width day cards, every task listed;
+ * - tablet (768–1023): two-column day-card grid;
+ * - desktop (>=1024): seven-column week table with a sticky header row
+ *   (position: sticky on RN-web; native simply ignores it).
+ * Body text is never below FONT_SIZE.sm (13), touch targets are >=44,
+ * today/selected/completed are labelled in words (never colour-only),
+ * and Arabic sits underneath its English, right-aligned RTL, unclipped
+ * (no fixed heights / single-line truncation on bilingual text).
  */
 const CYAN = COLORS.cyan;
-const OX = 0; // full 900 px design: the sidebar and bottom tabs are part of the artwork
-const ox = (x: number) => x - OX;
 
-const THUMB = {
-  review: require('../../assets/design/sp-thumb-desk.jpg'),
-  lesson: require('../../assets/design/sp-thumb-heart.jpg'),
-  quiz: require('../../assets/design/sp-thumb-quiz.jpg'),
+export type ScheduleLayout = 'stacked' | 'grid' | 'table';
+
+/** Pure breakpoint decision, exported so widths can be unit-tested. */
+export function scheduleLayoutForWidth(width: number): ScheduleLayout {
+  if (width >= BREAKPOINTS.desktop) return 'table';
+  if (width >= BREAKPOINTS.tablet) return 'grid';
+  return 'stacked';
+}
+
+/** Web-only sticky header; a no-op on native. */
+const STICKY = { position: 'sticky', top: 0, zIndex: 5 } as unknown as ViewStyle;
+
+const KIND_LABEL: Record<PlanTask['kind'], string> = {
+  lesson: 'Lesson',
+  review: 'Review',
+  quiz: 'Quiz',
 };
 const KIND_ICON: Record<PlanTask['kind'], keyof typeof Ionicons.glyphMap> = {
   lesson: 'book-outline',
   review: 'albums-outline',
   quiz: 'document-text-outline',
 };
+const WEEKDAY_AR: Record<string, string> = {
+  Mon: 'الاثنين',
+  Tue: 'الثلاثاء',
+  Wed: 'الأربعاء',
+  Thu: 'الخميس',
+  Fri: 'الجمعة',
+  Sat: 'السبت',
+  Sun: 'الأحد',
+};
+
+export const taskStatusLabel = (t: PlanTask): string =>
+  t.status === 'completed'
+    ? 'Completed'
+    : t.status === 'in-progress'
+      ? 'In Progress'
+      : 'Not Started';
+
+/** Day completion in words, e.g. "Completed", "2 of 3 done", "No tasks". */
+export function dayStatusLabel(day: WeekDayPlan): string {
+  if (day.totalCount === 0) return 'No tasks';
+  if (day.complete) return 'Completed';
+  return `${day.doneCount} of ${day.totalCount} done`;
+}
 
 export interface StudyPlanScheduleProps {
   plan: WeekPlan;
@@ -46,7 +94,7 @@ export interface StudyPlanScheduleProps {
   onBack: () => void;
   onBell: () => void;
   onWeekView: () => void;
-  /** Mastery gate + adaptive focus (phone layout renders it; canvas ignores it). */
+  /** Mastery gate + adaptive focus, rendered under the stats when present. */
   pedagogy?: StudyPlanPedagogyCardProps;
   dayLabel: (date: string) => string;
   taskActionLabel: (t: PlanTask) => string;
@@ -57,350 +105,723 @@ export interface StudyPlanScheduleProps {
   };
 }
 
-function Ring({ cx, cy, d, th, pct, children }: { cx: number; cy: number; d: number; th: number; pct: number; children?: React.ReactNode }) {
-  const { u } = useDesign();
-  const N = 60;
-  const r = d / 2;
-  const clamped = Math.max(0, Math.min(1, pct));
+/** Arabic explanation under its English line: RTL, right-aligned, wraps. */
+export function ArabicUnder({ children }: { children: string }) {
   return (
-    <Box x={ox(cx) - r} y={cy - r} w={d} h={d}>
-      <View style={{ width: u(d), height: u(d), alignItems: 'center', justifyContent: 'center' }}>
-        {Array.from({ length: N }, (_, i) => (
-          <View
-            key={i}
+    <Text
+      style={{
+        ...TYPE.arabic,
+        alignSelf: 'stretch',
+        flexShrink: 1,
+        minWidth: 0,
+        marginTop: SPACING.xxs,
+      }}
+    >
+      {children}
+    </Text>
+  );
+}
+
+function Badge({ label, tone }: { label: string; tone: 'today' | 'done' | 'plain' }) {
+  const fg = tone === 'done' ? COLORS.success : tone === 'today' ? CYAN : UI.muted;
+  return (
+    <View
+      style={{
+        borderWidth: 1,
+        borderColor: fg,
+        borderRadius: RADIUS.pill,
+        paddingHorizontal: SPACING.sm,
+        paddingVertical: SPACING.xxs,
+        backgroundColor: tone === 'today' ? COLORS.cyanDim : COLORS.glass1,
+        flexShrink: 1,
+      }}
+    >
+      <Text style={{ color: fg, fontSize: FONT_SIZE.sm, fontWeight: '800' }}>{label}</Text>
+    </View>
+  );
+}
+
+export function ScheduleTaskRow({
+  task,
+  onOpenTask,
+  compact,
+}: {
+  task: PlanTask;
+  onOpenTask?: (t: PlanTask) => void;
+  /** Table-column variant: icon above text so narrow columns never squeeze. */
+  compact?: boolean;
+}) {
+  const status = taskStatusLabel(task);
+  const meta = `${KIND_LABEL[task.kind]} · ${task.durationMin} min${
+    task.level ? ` · Level ${task.level}` : ''
+  }${
+    task.itemCount !== undefined
+      ? ` · ${task.itemCount} ${task.kind === 'quiz' ? 'questions' : 'cards'}`
+      : ''
+  }`;
+  const body = (
+    <>
+      <View
+        style={{
+          width: 40,
+          height: 40,
+          borderRadius: RADIUS.pill,
+          borderWidth: 1,
+          borderColor: cyanAlpha(0.55),
+          backgroundColor: COLORS.glass2,
+          alignItems: 'center',
+          justifyContent: 'center',
+          flexShrink: 0,
+        }}
+      >
+        <Ionicons name={KIND_ICON[task.kind]} size={20} color={CYAN} />
+      </View>
+      <View style={{ flex: 1, flexBasis: compact ? '100%' : 180, minWidth: 0 }}>
+        <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, lineHeight: 21, fontWeight: '700' }}>
+          {task.title}
+        </Text>
+        {task.titleAr ? <ArabicUnder>{task.titleAr}</ArabicUnder> : null}
+        <Text
+          style={{
+            color: UI.muted,
+            fontSize: FONT_SIZE.sm,
+            lineHeight: 19,
+            marginTop: SPACING.xxs,
+          }}
+        >
+          {meta}
+        </Text>
+        {task.subtitleAr ? <ArabicUnder>{task.subtitleAr}</ArabicUnder> : null}
+      </View>
+      <Pill on={task.status !== 'not-started'} label={status} />
+    </>
+  );
+  const style: ViewStyle = {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+    gap: SPACING.md,
+    minHeight: TOUCH.min,
+    paddingVertical: SPACING.sm,
+    minWidth: 0,
+    maxWidth: '100%',
+  };
+  if (!onOpenTask) return <View style={style}>{body}</View>;
+  return (
+    <Pressable
+      onPress={() => onOpenTask(task)}
+      accessibilityRole="button"
+      accessibilityLabel={`${task.title}, ${status}, ${task.durationMin} minutes`}
+      style={style}
+    >
+      {body}
+    </Pressable>
+  );
+}
+
+function DayHeader({
+  day,
+  selected,
+  onSelectDay,
+  footerLabel,
+}: {
+  day: WeekDayPlan;
+  selected?: boolean;
+  onSelectDay: (date: string) => void;
+  footerLabel?: string;
+}) {
+  const totalMin = day.tasks.reduce((s, t) => s + t.durationMin, 0);
+  return (
+    <Pressable
+      onPress={() => onSelectDay(day.date)}
+      accessibilityRole="button"
+      accessibilityState={{ selected: !!selected }}
+      accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}${
+        day.isToday ? ', today' : ''
+      }${selected ? ', selected' : ''}, ${dayStatusLabel(day)}`}
+      style={{ minHeight: TOUCH.min, minWidth: 0, justifyContent: 'center', gap: SPACING.xs }}
+    >
+      <View
+        style={{
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          gap: SPACING.sm,
+          minWidth: 0,
+        }}
+      >
+        <Text
+          style={{
+            color: UI.text,
+            fontSize: FONT_SIZE.lg,
+            lineHeight: 24,
+            fontWeight: '800',
+            flexShrink: 1,
+          }}
+        >
+          {`${day.weekday} ${day.monthShort} ${day.dayNum}`}
+        </Text>
+        {day.isToday ? <Badge label="Today" tone="today" /> : null}
+        {selected ? <Badge label="Selected" tone="plain" /> : null}
+        {day.totalCount > 0 && day.complete ? <Badge label="Completed" tone="done" /> : null}
+      </View>
+      {WEEKDAY_AR[day.weekday] ? <ArabicUnder>{WEEKDAY_AR[day.weekday]}</ArabicUnder> : null}
+      <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>
+        {day.totalCount === 0
+          ? 'No tasks scheduled.'
+          : `${dayStatusLabel(day)} · ${day.totalCount} task${day.totalCount === 1 ? '' : 's'} · ${totalMin} min`}
+        {footerLabel ? ` · ${footerLabel}` : ''}
+      </Text>
+    </Pressable>
+  );
+}
+
+function DayTasks({
+  day,
+  onOpenTask,
+  compact,
+}: {
+  day: WeekDayPlan;
+  onOpenTask?: (t: PlanTask) => void;
+  compact?: boolean;
+}) {
+  if (day.tasks.length === 0) {
+    return (
+      <View style={{ minWidth: 0 }}>
+        <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
+          Rest day — nothing scheduled: no lessons, reviews or quizzes.
+        </Text>
+        <ArabicUnder>يوم راحة — لا توجد مهام مجدولة في هذا اليوم.</ArabicUnder>
+      </View>
+    );
+  }
+  return (
+    <View style={{ gap: SPACING.xs, minWidth: 0 }}>
+      {day.tasks.map((t) => (
+        <ScheduleTaskRow key={t.id} task={t} onOpenTask={onOpenTask} compact={compact} />
+      ))}
+    </View>
+  );
+}
+
+/**
+ * The week itself: stacked day cards on phone, a two-column grid on
+ * tablet, and a seven-column table (sticky header row) on desktop.
+ * Shared by the schedule and week screens so both stay readable.
+ */
+export function ResponsiveWeekSchedule({
+  days,
+  selectedDate,
+  onSelectDay,
+  onOpenTask,
+  dayFooterLabel,
+}: {
+  days: WeekDayPlan[];
+  selectedDate?: string;
+  onSelectDay: (date: string) => void;
+  onOpenTask?: (t: PlanTask) => void;
+  dayFooterLabel?: string;
+}) {
+  const { width } = useResponsive();
+  const layout = scheduleLayoutForWidth(width);
+
+  if (layout === 'table') {
+    return (
+      <Glass style={{ padding: SPACING.sm, minWidth: 0, maxWidth: '100%' }}>
+        <View
+          style={[
+            STICKY,
+            {
+              flexDirection: 'row',
+              backgroundColor: COLORS.surface,
+              borderBottomWidth: 1,
+              borderBottomColor: COLORS.border,
+              paddingVertical: SPACING.sm,
+            },
+          ]}
+        >
+          {days.map((day) => (
+            <View key={day.date} style={{ flex: 1, minWidth: 0, paddingHorizontal: SPACING.sm }}>
+              <DayHeader
+                day={day}
+                selected={day.date === selectedDate}
+                onSelectDay={onSelectDay}
+                footerLabel={dayFooterLabel}
+              />
+            </View>
+          ))}
+        </View>
+        <View style={{ flexDirection: 'row', alignItems: 'stretch' }}>
+          {days.map((day) => {
+            const selected = day.date === selectedDate;
+            return (
+              <View
+                key={day.date}
+                style={{
+                  flex: 1,
+                  minWidth: 0,
+                  padding: SPACING.sm,
+                  borderLeftWidth: 1,
+                  borderLeftColor: COLORS.borderSoft,
+                  backgroundColor: selected
+                    ? COLORS.cyanDim
+                    : day.isToday
+                      ? COLORS.glass1
+                      : 'transparent',
+                }}
+              >
+                <DayTasks day={day} onOpenTask={onOpenTask} compact />
+              </View>
+            );
+          })}
+        </View>
+      </Glass>
+    );
+  }
+
+  return (
+    <View
+      style={{
+        flexDirection: layout === 'grid' ? 'row' : 'column',
+        flexWrap: layout === 'grid' ? 'wrap' : 'nowrap',
+        gap: SPACING.md,
+        minWidth: 0,
+        maxWidth: '100%',
+      }}
+    >
+      {days.map((day) => {
+        const selected = day.date === selectedDate;
+        return (
+          <Glass
+            key={day.date}
+            glow={selected || day.isToday}
             style={{
-              position: 'absolute',
-              width: u(d),
-              height: u(d),
-              alignItems: 'center',
-              transform: [{ rotate: `${(360 / N) * i}deg` }],
+              padding: SPACING.lg,
+              gap: SPACING.md,
+              minWidth: 0,
+              ...(layout === 'grid'
+                ? { flexBasis: '48%', flexGrow: 1, maxWidth: '49%' as const }
+                : { width: '100%' as const, maxWidth: '100%' as const }),
+              ...(selected ? { borderColor: CYAN, borderWidth: 2 } : null),
             }}
           >
-            <View
-              style={{
-                width: u(th * 0.92),
-                height: u(((2 * Math.PI * (r - th / 2)) / N) * 1.12),
-                borderRadius: u(th / 2),
-                backgroundColor: i / N < clamped ? CYAN : COLORS.surfaceArtwork,
-              }}
+            <DayHeader
+              day={day}
+              selected={selected}
+              onSelectDay={onSelectDay}
+              footerLabel={dayFooterLabel}
             />
+            <DayTasks day={day} onOpenTask={onOpenTask} />
+          </Glass>
+        );
+      })}
+    </View>
+  );
+}
+
+const HB = {
+  width: TOUCH.min,
+  height: TOUCH.min,
+  borderRadius: 14,
+  backgroundColor: COLORS.glass2,
+  borderWidth: 1,
+  borderColor: UI.line,
+  alignItems: 'center',
+  justifyContent: 'center',
+} as const;
+const SEC = {
+  color: UI.text,
+  fontSize: FONT_SIZE.lg,
+  lineHeight: 24,
+  fontWeight: '800',
+  marginTop: SPACING.xl,
+  marginBottom: SPACING.md,
+} as const;
+
+function StatB({
+  icon,
+  v,
+  a,
+  b,
+  tint,
+  basis,
+}: {
+  icon: any;
+  v: number;
+  a: string;
+  b: string;
+  tint: string;
+  basis: string;
+}) {
+  return (
+    <Glass style={{ flexBasis: basis as never, flexGrow: 1, minWidth: 0, padding: SPACING.lg }}>
+      <Ionicons name={icon} size={20} color={tint} />
+      <Text
+        style={{
+          color: UI.text,
+          fontSize: FONT_SIZE.xl,
+          lineHeight: 28,
+          fontWeight: '800',
+          marginTop: SPACING.sm,
+        }}
+      >
+        {String(v)}
+      </Text>
+      <Text style={{ color: UI.text, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>{a}</Text>
+      {b ? (
+        <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>{b}</Text>
+      ) : null}
+    </Glass>
+  );
+}
+
+export default function StudyPlanSchedule(p: StudyPlanScheduleProps) {
+  const { width, gutter } = useResponsive(CONTENT_WIDTH.wide);
+  const layout = scheduleLayoutForWidth(width);
+  const statBasis = layout === 'table' ? '23%' : '47%';
+  const todayPct =
+    p.todayDay && p.todayDay.totalCount > 0
+      ? Math.round((p.todayDay.doneCount / p.todayDay.totalCount) * 100)
+      : 0;
+  return (
+    <Screen contentWidth={CONTENT_WIDTH.wide}>
+      <ScrollView
+        contentContainerStyle={{ padding: gutter, paddingBottom: SPACING.xxxl, minWidth: 0 }}
+        showsVerticalScrollIndicator={false}
+        style={{ flex: 1 }}
+      >
+        <View
+          style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: SPACING.md,
+            marginBottom: SPACING.lg,
+            minWidth: 0,
+          }}
+        >
+          <Pressable
+            onPress={p.onBack}
+            accessibilityRole="button"
+            accessibilityLabel="Back"
+            style={HB}
+          >
+            <Ionicons name="chevron-back" size={22} color={UI.text} />
+          </Pressable>
+          <Text
+            style={{
+              color: UI.text,
+              fontSize: FONT_SIZE.xl,
+              lineHeight: 28,
+              fontWeight: '800',
+              flex: 1,
+              minWidth: 0,
+            }}
+          >
+            Study Plan
+          </Text>
+          <Pressable
+            onPress={p.onBell}
+            accessibilityRole="button"
+            accessibilityLabel="Notifications"
+            style={HB}
+          >
+            <Ionicons name="notifications-outline" size={20} color={UI.text} />
+          </Pressable>
+        </View>
+
+        <Hero style={{ paddingVertical: SPACING.xl }}>
+          <Text style={{ ...TYPE.heroSmall, color: CYAN, fontWeight: '700' }}>
+            Your personalized study plan
+          </Text>
+          <Text style={{ ...TYPE.heroTitle, marginTop: SPACING.xs }}>
+            Plan. Learn. Practice. Succeed.
+          </Text>
+          <Text style={{ ...TYPE.heroSmall, marginTop: SPACING.sm }}>
+            Your smart study plan keeps you on track with your goals, exams and clinical practice.
+          </Text>
+          <View
+            style={{
+              marginTop: SPACING.md,
+              backgroundColor: COLORS.surfaceArtwork,
+              borderWidth: 1,
+              borderColor: cyanAlpha(0.35),
+              borderRadius: RADIUS.lg,
+              padding: SPACING.md,
+              minWidth: 0,
+            }}
+          >
+            <Text style={{ ...TYPE.title, color: CYAN, fontWeight: '800' }}>{p.banner.title}</Text>
+            <Text style={{ ...TYPE.heroSmall, color: COLORS.text, marginTop: SPACING.xxs }}>
+              {p.banner.sub}
+            </Text>
           </View>
-        ))}
-        {children}
-      </View>
-    </Box>
-  );
-}
+        </Hero>
 
+        <View
+          style={{
+            flexDirection: 'row',
+            flexWrap: 'wrap',
+            gap: SPACING.md,
+            marginTop: SPACING.md,
+            minWidth: 0,
+          }}
+        >
+          <StatB
+            icon="calendar"
+            v={p.stats.studyDays}
+            a="Study Days"
+            b="This Week"
+            tint={COLORS.cyan}
+            basis={statBasis}
+          />
+          <StatB
+            icon="book"
+            v={p.stats.lessons}
+            a="Lessons"
+            b="To Complete"
+            tint={CATEGORY.violet}
+            basis={statBasis}
+          />
+          <StatB
+            icon="document-text"
+            v={p.stats.tests}
+            a="Tests"
+            b="This Month"
+            tint={COLORS.warning}
+            basis={statBasis}
+          />
+          <StatB
+            icon="flame"
+            v={p.stats.streak}
+            a="Day Streak"
+            b=""
+            tint={COLORS.streak}
+            basis={statBasis}
+          />
+        </View>
 
-const SIDE: { y: number; tab?: string; stack?: string }[] = [
-  { y: 217, tab: 'Home' }, { y: 270, tab: 'Learn' }, { y: 322, stack: 'Specialties' }, { y: 375, tab: 'Quizzes' },
-  { y: 429, stack: 'ClinicalCases' }, { y: 488, stack: 'StudyPlan' }, { y: 547, stack: 'Store' }, { y: 602, stack: 'Forum' },
-  { y: 657, stack: 'DoctorChannels' }, { y: 716, stack: 'Challenges' }, { y: 775, stack: 'Community' }, { y: 832, stack: 'Library' },
-  { y: 892, stack: 'Messages' }, { y: 953, stack: 'Notifications' }, { y: 1014, stack: 'Settings' },
-];
-const TABS: { x: number; tab?: string; stack?: string; label: string }[] = [
-  { x: 308, tab: 'Home', label: 'Home' }, { x: 443, tab: 'Learn', label: 'Learn' }, { x: 571, stack: 'Store', label: 'Store' },
-  { x: 696, stack: 'Forum', label: 'Forum' }, { x: 824, tab: 'More', label: 'More' },
-];
+        {p.pedagogy ? <StudyPlanPedagogyCard {...p.pedagogy} /> : null}
 
-/** Sidebar + bottom bar touch targets, real badges and the real profile card (design_14 coordinates). */
-function Shell({ navigation }: { navigation?: StudyPlanScheduleProps['navigation'] }) {
-  const { u } = useDesign();
-  const { profile, signOut } = useProfileOptional();
-  const { unread } = useShellCounts();
-  const go = (t: { tab?: string; stack?: string }) => {
-    if (!navigation) return;
-    if (t.tab) navigation.navigate('Main', { screen: t.tab });
-    else if (t.stack && t.stack !== 'StudyPlan') navigation.navigate(t.stack);
-  };
-  useEffect(() => {
-    navigation?.setOptions?.({ headerShown: false });
-    const parent = navigation?.getParent?.();
-    parent?.setOptions?.({ tabBarStyle: { display: 'none' } });
-    return () => parent?.setOptions?.({ tabBarStyle: undefined });
-  }, [navigation]);
-  const name = profile?.name ?? 'Guest';
-  // One real unread count: drawn once, on the Notifications row, growing into
-  // a pill for two or three digits.
-  const badge = (y: number) => {
-    if (unread <= 0) return null;
-    const label = unread > 99 ? '99+' : String(unread);
-    const w = Math.max(32, 15 * (0.9 + 0.62 * label.length) + 6);
-    return (
-      <Box x={206 - w / 2} y={y - 16} w={w} h={32} style={{ borderRadius: 999, backgroundColor: CATEGORY.badgeBlue, alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: COLORS.white, fontSize: u(15), fontWeight: '700' }}>{label}</Text>
-      </Box>
-    );
-  };
-  return (
-    <>
-      {SIDE.map((it) => (
-        <Hit key={it.y} x={0} y={it.y - 26} w={230} h={52} onPress={() => go(it)} label={it.stack ?? it.tab ?? ''} />
-      ))}
-      {badge(953)}
-      <Box x={36} y={1238} w={30} h={26} style={{ alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: COLORS.white, fontSize: u(15), fontWeight: '700' }}>{initials(name)}</Text>
-      </Box>
-      <DText x={90} y={1229} w={105} size={14} weight="700">{name.length > 14 ? `${name.slice(0, 13)}…` : name}</DText>
-      <DText x={90} y={1252} w={105} size={11.5} color={SHELL.muted}>{profile?.role ?? 'Local profile'}</DText>
-      <Hit x={18} y={1218} w={204} h={70} onPress={() => navigation?.navigate('Profile')} label="Profile" />
-      <Hit x={18} y={1296} w={140} h={50} onPress={() => { signOut(); navigation?.navigate('SignIn'); }} label="Log Out" />
-      {TABS.map((t) => (
-        <Hit key={t.label} x={t.x - 60} y={1522} w={120} h={76} onPress={() => go(t)} label={`${t.label} tab`} />
-      ))}
-    </>
-  );
-}
+        <View
+          style={[
+            layout === 'stacked' ? null : STICKY,
+            {
+              flexDirection: 'row',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              gap: SPACING.sm,
+              marginTop: SPACING.xl,
+              marginBottom: SPACING.md,
+              backgroundColor: COLORS.background,
+              paddingVertical: SPACING.xs,
+              minWidth: 0,
+            },
+          ]}
+        >
+          <View style={{ flex: 1, flexBasis: 200, minWidth: 0 }}>
+            <Text
+              style={{ color: UI.text, fontSize: FONT_SIZE.lg, lineHeight: 24, fontWeight: '800' }}
+              accessibilityRole="header"
+            >
+              Weekly Study Schedule
+            </Text>
+            <ArabicUnder>الجدول الأسبوعي للدراسة</ArabicUnder>
+          </View>
+          <Pressable
+            onPress={p.onWeekView}
+            accessibilityRole="button"
+            accessibilityLabel="Week view"
+            style={{
+              minHeight: TOUCH.min,
+              minWidth: TOUCH.min,
+              justifyContent: 'center',
+              paddingHorizontal: SPACING.sm,
+            }}
+          >
+            <Text
+              style={{ color: CYAN, fontSize: FONT_SIZE.sm, lineHeight: 19, fontWeight: '700' }}
+            >
+              Week view →
+            </Text>
+          </Pressable>
+        </View>
 
-function Inner(p: StudyPlanScheduleProps) {
-  const { u } = useDesign();
-  useRegisterShell({ edge: SIDEBAR_EDGE.StudyPlanSchedule, navigation: p.navigation, current: 'StudyPlan' });
-  const rowTops = [592, 660, 728, 796];
-  const dayTasks = p.selectedDay.tasks.slice(0, 4);
-  const chipX = [265, 369, 471, 573, 676, 778];
-  const card = {
-    borderWidth: Math.max(1, u(1.5)),
-    borderColor: COLORS.borderArtwork,
-    borderRadius: u(14),
-    backgroundColor: COLORS.surfaceArtwork,
-  };
-  const pill = (status: PlanTask['status']) =>
-    status === 'completed'
-      ? { bg: COLORS.successDim, bd: COLORS.successBright, txt: 'Completed', icon: 'checkmark-circle' as const, ic: COLORS.successBright }
-      : status === 'in-progress'
-        ? { bg: COLORS.cyanDim, bd: COLORS.cyanSoft, txt: 'In Progress', icon: 'radio-button-on' as const, ic: CYAN }
-        : { bg: COLORS.surfaceArtwork, bd: COLORS.borderSoft, txt: 'Not Started', icon: 'lock-closed-outline' as const, ic: COLORS.textSoft };
+        <ResponsiveWeekSchedule
+          days={p.plan.days}
+          selectedDate={p.selectedDay.date}
+          onSelectDay={p.onSelectDate}
+          onOpenTask={p.onOpenTask}
+        />
 
-  return (
-    <>
-      <Shell navigation={p.navigation} />
-      {/* Header */}
-      <Hit x={ox(248)} y={36} w={50} h={46} onPress={p.onBack} label="Back" />
-      <DText x={ox(300)} y={44} size={25} weight="600">Study Plan</DText>
-      <Hit x={ox(826)} y={34} w={50} h={46} onPress={p.onBell} label="Notifications" />
-      {false ? (
-        <Box x={ox(846)} y={34} w={20} h={20} style={{ backgroundColor: COLORS.badgeDanger, borderRadius: u(10), alignItems: 'center', justifyContent: 'center' }}>
-          <Text style={{ color: COLORS.white, fontSize: u(11), fontWeight: '700' }}></Text>
-        </Box>
-      ) : null}
-
-      {/* Hero */}
-      <DText x={ox(256)} y={106} size={16.5} weight="500" color={CYAN}>Your Personalized</DText>
-      <DText x={ox(255)} y={129} size={41} weight="700">Study Plan</DText>
-      <DText x={ox(256)} y={180} size={18} weight="500">Plan. Learn. Practice. Succeed.</DText>
-      <DText x={ox(256)} y={211} w={270} size={13.2} lh={18} color={COLORS.textSoft}>
-        Your smart study plan keeps you on track with your goals, exams and clinical practice.
-      </DText>
-
-      {/* Banner */}
-      <DText x={ox(326)} y={276} size={15} weight="700" color={CYAN}>{p.banner.title}</DText>
-      <DText x={ox(326)} y={297} w={165} size={11.5} lh={14} color={COLORS.text}>{p.banner.sub}</DText>
-
-      {/* Stat tiles */}
-      {[
-        { x: 329, v: p.stats.studyDays, a: 'Study Days', b: 'This Week' },
-        { x: 497, v: p.stats.lessons, a: 'Lessons', b: 'To Complete' },
-        { x: 663, v: p.stats.tests, a: 'Tests', b: 'This Month' },
-        { x: 812, v: p.stats.streak, a: 'Day Streak', b: '' },
-      ].map((s, i) => (
-        <React.Fragment key={i}>
-          <DText x={ox(i === 3 ? 819 : s.x)} y={361} size={22} weight="700">{String(s.v)}</DText>
-          <DText x={ox(s.x)} y={389} size={11.5} color={COLORS.textOnArtwork}>{s.a}</DText>
-          {s.b ? <DText x={ox(s.x)} y={404} size={11.5} color={COLORS.textOnArtwork}>{s.b}</DText> : null}
-        </React.Fragment>
-      ))}
-
-      <DText x={ox(315)} y={460} size={19} weight="600">Weekly Study Schedule</DText>
-      <DText x={ox(315)} y={891} size={19} weight="600">Upcoming Tasks</DText>
-      <DText x={ox(312)} y={1208} size={19} weight="600">Study Goals</DText>
-      <DText x={ox(311)} y={1376} size={17} weight="600">Today&apos;s Progress</DText>
-      {/* Weekly Study Schedule link */}
-      <Box x={ox(740)} y={462} w={124}>
-        <TouchableOpacity accessibilityRole="button" onPress={p.onWeekView} accessibilityLabel="Week view" style={{ flexDirection: 'row', justifyContent: 'flex-end', alignItems: 'center' }}>
-          <Text style={{ color: CYAN, fontSize: u(14), fontWeight: '500' }}>Week view </Text>
-          <Ionicons name="arrow-forward" size={u(16)} color={CYAN} />
-        </TouchableOpacity>
-      </Box>
-
-      {/* Day chips */}
-      {p.plan.days.slice(0, 6).map((day, i) => {
-        const sel = day.date === p.selectedDay.date;
-        const tc = sel ? COLORS.onCyan : COLORS.text;
-        return (
-          <Box key={day.date} x={ox(chipX[i])} y={497} w={94} h={83}>
-            <TouchableOpacity
-              onPress={() => p.onSelectDate(day.date)}
-              accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}`}
-              style={[
-                { flex: 1, alignItems: 'center', justifyContent: 'center', borderRadius: u(14) },
-                sel
-                  ? { backgroundColor: CYAN, shadowColor: CYAN, shadowOpacity: 0.7, shadowRadius: u(12), shadowOffset: { width: 0, height: 0 } }
-                  : card,
-              ]} accessibilityRole="button">
-              <Text style={{ color: tc, fontSize: u(16), fontWeight: '700' }}>{day.weekday}</Text>
-              <Text style={{ color: tc, fontSize: u(12.5), marginTop: u(3) }}>{day.monthShort} {day.dayNum}</Text>
-              <View style={{ height: u(20), justifyContent: 'center', marginTop: u(3) }}>
-                {day.totalCount > 0 && day.complete ? (
-                  <Ionicons name="checkmark" size={u(18)} color={tc} />
-                ) : day.totalCount > 0 ? (
-                  <View style={{ width: u(8), height: u(8), borderRadius: u(4), backgroundColor: sel ? tc : CYAN }} />
-                ) : null}
+        <Text style={SEC} accessibilityRole="header">
+          Upcoming Tasks
+        </Text>
+        <Glass style={{ padding: SPACING.lg, gap: SPACING.md, minWidth: 0 }}>
+          {p.upcoming.length === 0 ? (
+            <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
+              No upcoming tasks. You are all caught up.
+            </Text>
+          ) : null}
+          {p.upcoming.map((t) => {
+            const action = p.taskActionLabel(t);
+            return (
+              <View
+                key={t.id}
+                style={{
+                  flexDirection: 'row',
+                  flexWrap: 'wrap',
+                  alignItems: 'center',
+                  gap: SPACING.md,
+                  minWidth: 0,
+                }}
+              >
+                <View style={{ flex: 1, flexBasis: 200, minWidth: 0 }}>
+                  <Text
+                    style={{
+                      color: UI.text,
+                      fontSize: FONT_SIZE.md,
+                      lineHeight: 21,
+                      fontWeight: '700',
+                    }}
+                  >
+                    {t.title}
+                  </Text>
+                  {t.titleAr ? <ArabicUnder>{t.titleAr}</ArabicUnder> : null}
+                  <Text
+                    style={{
+                      color: UI.muted,
+                      fontSize: FONT_SIZE.sm,
+                      lineHeight: 19,
+                      marginTop: SPACING.xxs,
+                    }}
+                  >
+                    {t.subtitle}
+                  </Text>
+                  {t.subtitleAr ? <ArabicUnder>{t.subtitleAr}</ArabicUnder> : null}
+                  <Text
+                    style={{
+                      color: UI.muted,
+                      fontSize: FONT_SIZE.sm,
+                      lineHeight: 19,
+                      marginTop: SPACING.xxs,
+                    }}
+                  >
+                    {`${p.dayLabel(t.date)} · ${t.durationMin} min · ${taskStatusLabel(t)}`}
+                  </Text>
+                </View>
+                <Pressable
+                  onPress={() => p.onOpenTask(t)}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${action} ${t.title}`}
+                  style={{ minHeight: TOUCH.min, minWidth: TOUCH.min, justifyContent: 'center' }}
+                >
+                  <Pill on label={action} />
+                </Pressable>
               </View>
-            </TouchableOpacity>
-          </Box>
-        );
-      })}
-      {/* Seventh day (Sun) sits at x 778; plan has 7 days */}
-      {p.plan.days[6] ? (() => {
-        const day = p.plan.days[6];
-        const sel = day.date === p.selectedDay.date;
-        const tc = sel ? COLORS.onCyan : COLORS.text;
-        return (
-          <Box key={day.date} x={ox(778)} y={497} w={94} h={83}>
-            <TouchableOpacity
-              onPress={() => p.onSelectDate(day.date)}
-              accessibilityLabel={`${day.weekday} ${day.monthShort} ${day.dayNum}`}
-              style={[{ flex: 1, alignItems: 'center', justifyContent: 'center', borderRadius: u(14) }, sel ? { backgroundColor: CYAN } : card]} accessibilityRole="button">
-              <Text style={{ color: tc, fontSize: u(16), fontWeight: '700' }}>{day.weekday}</Text>
-              <Text style={{ color: tc, fontSize: u(12.5), marginTop: u(3) }}>{day.monthShort} {day.dayNum}</Text>
-              <View style={{ height: u(20), justifyContent: 'center', marginTop: u(3) }}>
-                {day.totalCount > 0 && day.complete ? (
-                  <Ionicons name="checkmark" size={u(18)} color={tc} />
-                ) : day.totalCount > 0 ? (
-                  <View style={{ width: u(8), height: u(8), borderRadius: u(4), backgroundColor: sel ? tc : CYAN }} />
-                ) : null}
+            );
+          })}
+        </Glass>
+
+        <Text style={SEC} accessibilityRole="header">
+          Study Goals
+        </Text>
+        <Glass style={{ padding: SPACING.lg, minWidth: 0 }}>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.lg, minWidth: 0 }}>
+            {p.plan.goals.slice(0, 4).map((g) => (
+              <View
+                key={g.id}
+                style={{
+                  alignItems: 'center',
+                  flexBasis: layout === 'table' ? '23%' : '47%',
+                  flexGrow: 1,
+                  minWidth: 0,
+                }}
+              >
+                <Ring pct={Math.round(g.pct)} size={64} />
+                <Text
+                  style={{
+                    color: UI.text,
+                    fontSize: FONT_SIZE.sm,
+                    lineHeight: 19,
+                    fontWeight: '700',
+                    marginTop: SPACING.sm,
+                    textAlign: 'center',
+                  }}
+                >
+                  {g.title}
+                </Text>
+                {g.titleAr ? <ArabicUnder>{g.titleAr}</ArabicUnder> : null}
+                <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 19 }}>
+                  {`${g.done}/${g.target}${g.id === 'streak' ? ' days' : ''}`}
+                </Text>
               </View>
-            </TouchableOpacity>
-          </Box>
-        );
-      })() : null}
-
-      {/* Selected day's tasks */}
-      {dayTasks.length === 0 ? (
-        <DText x={ox(300)} y={660} w={540} size={15} color={COLORS.textSoft} align="center">
-          No tasks this day. Nothing is scheduled: no lessons, reviews or quizzes.
-        </DText>
-      ) : null}
-      {dayTasks.map((t, i) => {
-        const top = rowTops[i];
-        const pl = pill(t.status);
-        return (
-          <React.Fragment key={t.id}>
-            <Box x={ox(265)} y={top} w={604} h={60}>
-              <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
-            </Box>
-            <Box x={ox(280)} y={top + 8} w={44} h={44} style={{ borderRadius: u(22), borderWidth: Math.max(1, u(2)), borderColor: CYAN, alignItems: 'center', justifyContent: 'center', backgroundColor: COLORS.surfaceArtwork }}>
-              <Ionicons name={KIND_ICON[t.kind]} size={u(24)} color={CYAN} />
-            </Box>
-            <DText x={ox(347)} y={top + 10} w={360} size={15} weight="600">{t.title.length > 34 ? `${t.title.slice(0, 33)}…` : t.title}</DText>
-            <DText x={ox(347)} y={top + 34} w={360} size={12} color={CYAN}>
-              {`${t.durationMin} min${t.level ? `  ·  Level ${t.level}` : ''}${t.itemCount !== undefined ? `  ·  ${t.itemCount} ${t.kind === 'quiz' ? 'questions' : 'cards'}` : ''}`}
-            </DText>
-            <Box x={ox(718)} y={top + 14} w={117} h={32} style={{ backgroundColor: pl.bg, borderColor: pl.bd, borderWidth: Math.max(1, u(1.5)), borderRadius: u(16), flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
-              <Ionicons name={pl.icon} size={u(17)} color={pl.ic} />
-              <Text style={{ color: COLORS.white, fontSize: u(12.5), fontWeight: '500', marginLeft: u(6) }}>{pl.txt}</Text>
-            </Box>
-            <Box x={ox(846)} y={top + 20} w={14} h={20}>
-              <Ionicons name="chevron-forward" size={u(15)} color={CYAN} />
-            </Box>
-          </React.Fragment>
-        );
-      })}
-
-      {/* Upcoming Tasks */}
-      {p.upcoming.length === 0 ? (
-        <DText x={ox(300)} y={1030} w={540} size={15} color={COLORS.textSoft} align="center">
-          No upcoming tasks. You are all caught up.
-        </DText>
-      ) : null}
-      {p.upcoming.slice(0, 3).map((t, i) => {
-        const top = [925, 1013, 1100][i];
-        const quiz = t.kind === 'quiz';
-        return (
-          <React.Fragment key={t.id}>
-            <Box x={ox(265)} y={top} w={604} h={77}>
-              <TouchableOpacity accessibilityRole="button" style={[{ flex: 1 }, card]} onPress={() => p.onOpenTask(t)} accessibilityLabel={t.title} />
-            </Box>
-            <Box x={ox(268)} y={top + 3} w={132} h={72} style={{ borderRadius: u(10), overflow: 'hidden' }}>
-              <Image source={THUMB[t.kind]} style={{ width: u(132), height: u(72) }} resizeMode="cover" accessible={false} importantForAccessibility="no-hide-descendants" />
-            </Box>
-            <DText x={ox(420)} y={top + 5} w={320} size={14.5} weight="600">{t.title.length > 30 ? `${t.title.slice(0, 29)}…` : t.title}</DText>
-            <DText x={ox(420)} y={top + 26} w={320} size={12.5} color={CYAN}>{t.subtitle}</DText>
-            <Box x={ox(420)} y={top + 50} w={16} h={16}><Ionicons name="calendar-outline" size={u(15)} color={COLORS.textOnArtwork} /></Box>
-            <DText x={ox(442)} y={top + 51} w={110} size={12} color={COLORS.textOnArtwork}>{p.dayLabel(t.date)}</DText>
-            <Box x={ox(562)} y={top + 50} w={16} h={16}><Ionicons name="time-outline" size={u(15)} color={COLORS.textOnArtwork} /></Box>
-            <DText x={ox(584)} y={top + 51} w={90} size={12} color={COLORS.textOnArtwork}>{`${t.durationMin} min`}</DText>
-            <Box x={ox(759)} y={top + 20} w={93} h={35}>
-              <TouchableOpacity
-                onPress={() => p.onOpenTask(t)}
-                accessibilityLabel={p.taskActionLabel(t)}
-                style={{ flex: 1, borderRadius: u(18), backgroundColor: quiz ? CATEGORY.indigo : CYAN, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', shadowColor: quiz ? CATEGORY.indigo : CYAN, shadowOpacity: 0.5, shadowRadius: u(10), shadowOffset: { width: 0, height: 0 } }} accessibilityRole="button">
-                <Ionicons name="play" size={u(12)} color={quiz ? COLORS.text : COLORS.onCyan} />
-                <Text style={{ color: quiz ? COLORS.text : COLORS.onCyan, fontSize: u(13.5), fontWeight: '600', marginLeft: u(7) }}>{p.taskActionLabel(t)}</Text>
-              </TouchableOpacity>
-            </Box>
-          </React.Fragment>
-        );
-      })}
-
-      {/* Study Goals */}
-      {[410, 558, 713].map((x) => (
-        <Box key={x} x={ox(x)} y={1250} w={1} h={88} style={{ backgroundColor: COLORS.borderArtwork }} />
-      ))}
-      {p.plan.goals.slice(0, 4).map((g, i) => {
-        const cx = [335, 483, 633, 784][i];
-        return (
-          <React.Fragment key={g.id}>
-            <Ring cx={cx} cy={1278} d={70} th={9} pct={g.pct / 100}>
-              <Text style={{ color: COLORS.white, fontSize: u(17), fontWeight: '600' }}>{g.pct}%</Text>
-            </Ring>
-            <DText x={ox(cx) - 50} y={1311} w={100} size={12.5} weight="600" align="center" lh={15}>{g.title}</DText>
-            <DText x={ox(cx) - 70} y={1342} w={140} size={10.5} align="center" color={COLORS.textSoft}>
-              {`${g.done} / ${g.target}${g.id === 'streak' ? ' days' : ''}`}
-            </DText>
-          </React.Fragment>
-        );
-      })}
-
-      {/* Today's Progress */}
-      {(() => {
-        const done = p.todayDay?.doneCount ?? 0;
-        const total = p.todayDay?.totalCount ?? 0;
-        const tasks = (p.todayDay?.tasks ?? []).slice(0, 5);
-        return (
-          <>
-            <Ring cx={339} cy={1452} d={106} th={11} pct={total > 0 ? done / total : 0}>
-              <Text style={{ color: COLORS.white, fontSize: u(20), fontWeight: '700' }}>{`${done}/${total}`}</Text>
-              <Text style={{ color: COLORS.textOnArtwork, fontSize: u(11.5), textAlign: 'center', lineHeight: u(14) }}>{'tasks\ncompleted'}</Text>
-            </Ring>
-            <Box x={ox(429)} y={1402} w={265} h={100} style={card} />
-            {tasks.length === 0 ? (
-              <DText x={ox(445)} y={1440} w={235} size={12} color={COLORS.textSoft}>No tasks today. All caught up.</DText>
-            ) : null}
-            {tasks.map((t, i) => (
-              <React.Fragment key={t.id}>
-                <Box x={ox(436)} y={1404 + i * 19.3} w={16} h={16}>
-                  <Ionicons name={t.done ? 'checkmark-circle' : 'ellipse-outline'} size={u(16)} color={t.done ? COLORS.successBright : COLORS.mutedDark} />
-                </Box>
-                <DText x={ox(465)} y={1406 + i * 19.3} w={225} size={11.5}>{t.title.length > 30 ? `${t.title.slice(0, 29)}…` : t.title}</DText>
-              </React.Fragment>
             ))}
-            <Box x={ox(710)} y={1402} w={159} h={100} style={card} />
-            <Box x={ox(730)} y={1414} w={26} h={26}><Ionicons name="bulb-outline" size={u(26)} color={CYAN} /></Box>
-            <DText x={ox(770)} y={1411} w={96} size={11.5} lh={16.5} color={COLORS.text}>Small steps every day lead to big results.</DText>
-            <Box x={ox(772)} y={1470} w={36} h={26}><Ionicons name="pulse-outline" size={u(30)} color={CYAN} /></Box>
-          </>
-        );
-      })()}
-    </>
-  );
-}
+          </View>
+        </Glass>
 
-export default function StudyPlanSchedule(props: StudyPlanScheduleProps) {
-  return (
-    <DesignCanvas bg={require('../../assets/design/bg-studyplan.jpg')} designW={900} designH={1600}>
-      <Inner {...props} />
-    </DesignCanvas>
+        <Text style={SEC} accessibilityRole="header">
+          Today&apos;s Progress
+        </Text>
+        <Glass style={{ padding: SPACING.lg, minWidth: 0 }}>
+          <View
+            style={{
+              flexDirection: 'row',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              gap: SPACING.lg,
+              minWidth: 0,
+            }}
+          >
+            <Ring pct={todayPct} size={72} />
+            <View style={{ flex: 1, flexBasis: 220, minWidth: 0, gap: SPACING.sm }}>
+              <Text
+                style={{
+                  color: UI.text,
+                  fontSize: FONT_SIZE.md,
+                  lineHeight: 21,
+                  fontWeight: '800',
+                }}
+              >
+                {`${p.todayDay?.doneCount ?? 0}/${p.todayDay?.totalCount ?? 0} tasks completed`}
+              </Text>
+              {(p.todayDay?.tasks ?? []).map((t) => {
+                const done = t.status === 'completed';
+                return (
+                  <View
+                    key={t.id}
+                    style={{
+                      flexDirection: 'row',
+                      alignItems: 'flex-start',
+                      gap: SPACING.sm,
+                      minWidth: 0,
+                    }}
+                  >
+                    <Ionicons
+                      name={done ? 'checkmark-circle' : 'ellipse-outline'}
+                      size={18}
+                      color={done ? COLORS.success : UI.muted}
+                    />
+                    <Text
+                      style={{
+                        color: done ? UI.text : UI.muted,
+                        fontSize: FONT_SIZE.sm,
+                        lineHeight: 20,
+                        flex: 1,
+                        minWidth: 0,
+                      }}
+                    >
+                      {`${t.title} — ${taskStatusLabel(t)}`}
+                    </Text>
+                  </View>
+                );
+              })}
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
+                Small steps every day lead to big results.
+              </Text>
+            </View>
+          </View>
+        </Glass>
+      </ScrollView>
+    </Screen>
   );
 }

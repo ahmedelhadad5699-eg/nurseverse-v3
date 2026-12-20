@@ -38,13 +38,17 @@ const fixture: Lesson = {
         'Assess the wound at every observation round and compare it with the last entry. A spreading redness with new pain can mean infection, so escalate immediately when the patient also feels unwell.',
       bodyAr:
         'قيّم الجرح في كل جولة ملاحظة وقارنه بآخر تسجيل. الاحمرار المنتشر مع ألم جديد قد يعني عدوى، لذا صعّد فوراً عندما يشعر المريض أيضاً بالتوعك.',
-      keyPoints: ['Always assess before you redress', 'Report drain output above 100 mL in an hour'],
+      keyPoints: [
+        'Always assess before you redress',
+        'Report drain output above 100 mL in an hour',
+      ],
       keyPointsAr: ['قيّم دائماً قبل تغيير الضمادة', 'أبلغ عن إخراج مصرف فوق 100 مل في الساعة'],
     },
     {
       title: 'Hand hygiene first',
       titleAr: 'نظافة اليدين أولاً',
-      bodyEn: 'Clean hands before and after every dressing change protect the wound from new organisms.',
+      bodyEn:
+        'Clean hands before and after every dressing change protect the wound from new organisms.',
       bodyAr: 'نظافة اليدين قبل وبعد كل تغيير ضمادة تحمي الجرح من ميكروبات جديدة.',
       keyPoints: ['Clean hands before touching the dressing'],
       keyPointsAr: ['نظّف يديك قبل لمس الضمادة'],
@@ -129,7 +133,9 @@ describe('CurriculumScreen lesson finder', () => {
     const r = renderer as Renderer;
     let text = textOf(r);
     expect(text).toContain('Find a lesson');
-    expect(text).toContain('751 openable lessons: 718 curriculum across 18 levels + 33 legacy/specialty');
+    expect(text).toContain(
+      '751 openable lessons: 718 curriculum across 18 levels + 33 legacy/specialty',
+    );
     expect(text).toContain('All systems');
     expect(text).toContain('751 lessons found');
 

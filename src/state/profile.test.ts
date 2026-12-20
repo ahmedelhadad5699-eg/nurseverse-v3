@@ -87,13 +87,23 @@ describe('parseProfile', () => {
 describe('validateStep1', () => {
   it('accepts a complete valid step 1', () => {
     expect(
-      validateStep1({ name: 'Basma Ahmed', email: 'b@example.com', localPin: '12345678', confirmPin: '12345678' }),
+      validateStep1({
+        name: 'Basma Ahmed',
+        email: 'b@example.com',
+        localPin: '12345678',
+        confirmPin: '12345678',
+      }),
     ).toEqual([]);
   });
 
   it('accepts an empty optional email', () => {
     expect(
-      validateStep1({ name: 'Basma Ahmed', email: '', localPin: '12345678', confirmPin: '12345678' }),
+      validateStep1({
+        name: 'Basma Ahmed',
+        email: '',
+        localPin: '12345678',
+        confirmPin: '12345678',
+      }),
     ).toEqual([]);
   });
 
@@ -106,7 +116,12 @@ describe('validateStep1', () => {
 
   it('rejects an invalid email and a short or mismatched password', () => {
     expect(
-      validateStep1({ name: 'Basma', email: 'not-an-email', localPin: '12345678', confirmPin: '12345678' }),
+      validateStep1({
+        name: 'Basma',
+        email: 'not-an-email',
+        localPin: '12345678',
+        confirmPin: '12345678',
+      }),
     ).toHaveLength(1);
     expect(
       validateStep1({ name: 'Basma', email: '', localPin: '1234567', confirmPin: '1234567' }),
@@ -250,7 +265,6 @@ describe('computeAchievements', () => {
     expect(byId.get('quiz-90')?.completed).toBe(false);
   });
 });
-
 
 describe('legacy plaintext migration', () => {
   it('hashes a stored plaintext localPin on parse and drops the plaintext', () => {

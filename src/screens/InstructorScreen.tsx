@@ -12,8 +12,9 @@ import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { Glass } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, CONTENT_WIDTH, FONT_SIZE, RADIUS, SPACING, TOUCH, useResponsive } from '../theme';
 import { SCENARIOS } from '../data/scenarios';
 import { SKILLS } from '../data/skills';
 import { loadAllContent } from '../content/repository';
@@ -39,7 +40,9 @@ import {
 } from '../instructor/remote';
 import { changeMyPassword, fetchMyProfile, type StudentSession } from '../student/remote';
 
-type Props = { navigation?: NativeStackScreenProps<RootStackParamList, 'Instructor'>['navigation'] };
+type Props = {
+  navigation?: NativeStackScreenProps<RootStackParamList, 'Instructor'>['navigation'];
+};
 
 const SOURCE_LABEL: Record<string, string> = {
   quiz: 'Quiz',
@@ -53,6 +56,13 @@ const COMPETENCY_TITLES = new Map(allStates([]).map((state) => [state.id as stri
 const competencyTitle = (id: string) => COMPETENCY_TITLES.get(id) ?? id;
 
 export default function InstructorScreen({ navigation }: Props) {
+  // Desktop (>=1024): widen to CONTENT_WIDTH.wide; assign/assigned cards and
+  // cohort rows pair up, auth cards stay a centred narrow column. Below
+  // desktop gridItem is undefined, so phone/tablet layout is unchanged.
+  const { isDesktopUp } = useResponsive();
+  const gridItem = isDesktopUp
+    ? { flexGrow: 1, flexBasis: '47%' as const, minWidth: 0 }
+    : undefined;
   const [session, setSession] = useState<InstructorSession | null>(null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -99,7 +109,11 @@ export default function InstructorScreen({ navigation }: Props) {
     if (kind === 'skill') return SKILLS.map((s) => ({ id: s.id, title: s.title }));
     const query = quizQuery.trim().toLowerCase();
     const pool = quizSets;
-    const matched = query ? pool.filter((s) => s.title.toLowerCase().includes(query) || s.id.toLowerCase().includes(query)) : pool;
+    const matched = query
+      ? pool.filter(
+          (s) => s.title.toLowerCase().includes(query) || s.id.toLowerCase().includes(query),
+        )
+      : pool;
     return matched.slice(0, 8);
   }, [kind, quizQuery, quizSets]);
 
@@ -132,12 +146,20 @@ export default function InstructorScreen({ navigation }: Props) {
     }
     setPassword('');
     setSession(result.session);
-    setAuthSession({ accessToken: result.session.accessToken, userId: result.session.userId, email: result.email });
+    setAuthSession({
+      accessToken: result.session.accessToken,
+      userId: result.session.userId,
+      email: result.email,
+    });
     setMessage(`Signed in as ${result.email}.`);
     // An account created by an instructor arrives with a temporary password.
     // It must not be usable beyond the first sign-in, so the screen stops here
     // until the holder sets their own.
-    const profile = await fetchMyProfile({ accessToken: result.session.accessToken, userId: result.session.userId, email: result.email });
+    const profile = await fetchMyProfile({
+      accessToken: result.session.accessToken,
+      userId: result.session.userId,
+      email: result.email,
+    });
     setMustChange(Boolean(profile?.mustChangePassword));
   };
 
@@ -190,8 +212,10 @@ export default function InstructorScreen({ navigation }: Props) {
     setAssignments(await fetchAssignments(session.accessToken, cohortId));
   };
 
-  const recordFor = (studentId: string) => records.filter((record) => record.student_id === studentId);
-  const emailFor = (studentId: string) => profiles.find((profile) => profile.user_id === studentId)?.email ?? studentId.slice(0, 8);
+  const recordFor = (studentId: string) =>
+    records.filter((record) => record.student_id === studentId);
+  const emailFor = (studentId: string) =>
+    profiles.find((profile) => profile.user_id === studentId)?.email ?? studentId.slice(0, 8);
 
   const createNewCohort = async () => {
     if (!session) return;
@@ -225,9 +249,12 @@ export default function InstructorScreen({ navigation }: Props) {
   // else's cohort: the instructor controls are hidden from the screen, not only
   // refused by the database. An account that owns no cohort at all is treated as
   // an instructor, so a brand-new instructor can still create the first one.
-  const isInstructor = Boolean(session) && !cohorts.some((cohort) => cohort.instructor_id !== session?.userId);
+  const isInstructor =
+    Boolean(session) && !cohorts.some((cohort) => cohort.instructor_id !== session?.userId);
   const myId = session?.userId ?? '';
-  const visibleMembers = isInstructor ? members : members.filter((member) => member.student_id === myId);
+  const visibleMembers = isInstructor
+    ? members
+    : members.filter((member) => member.student_id === myId);
 
   const dropStudent = async (studentId: string) => {
     if (!session || !cohortId) return;
@@ -237,14 +264,19 @@ export default function InstructorScreen({ navigation }: Props) {
   };
 
   return (
-    <ScreenShell title="Instructor" showBack onBack={() => navigation?.goBack()}>
+    <ScreenShell
+      title="Instructor"
+      showBack
+      onBack={() => navigation?.goBack()}
+      maxContentWidth={isDesktopUp ? CONTENT_WIDTH.wide : CONTENT_WIDTH.standard}
+    >
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         {!session ? (
-          <Glass style={styles.card}>
+          <Glass style={[styles.card, isDesktopUp && styles.authCard]}>
             <Text style={styles.cardTitle}>{'Instructor sign-in'}</Text>
             <Text style={styles.note}>
-              The database decides what this account can see. An instructor sees their own cohort; a student sees their
-              own record.
+              The database decides what this account can see. An instructor sees their own cohort; a
+              student sees their own record.
             </Text>
             <TextInput
               style={styles.input}
@@ -252,24 +284,34 @@ export default function InstructorScreen({ navigation }: Props) {
               placeholderTextColor={COLORS.muted}
               autoCapitalize="none"
               value={email}
-              onChangeText={setEmail} accessibilityLabel="Email" />
+              onChangeText={setEmail}
+              accessibilityLabel="Email"
+            />
             <TextInput
               style={styles.input}
               placeholder="Password"
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={password}
-              onChangeText={setPassword} accessibilityLabel="Password" />
-            <Pressable onPress={() => void signIn()} style={styles.button} accessibilityRole="button">
-              <Text style={styles.buttonText}>{'Sign in'}</Text>
-            </Pressable>
+              onChangeText={setPassword}
+              accessibilityLabel="Password"
+            />
+            <Button
+              variant="secondary"
+              size="sm"
+              style={{ alignSelf: 'flex-start' }}
+              label={'Sign in'}
+              onPress={() => void signIn()}
+            />
             {message ? <Text style={styles.note}>{message}</Text> : null}
           </Glass>
         ) : mustChange ? (
-          <Glass style={styles.card}>
+          <Glass style={[styles.card, isDesktopUp && styles.authCard]}>
             <Text style={styles.cardTitle}>{'Set your own password'}</Text>
             <Text style={styles.note}>
-              {'This account was created for you with a temporary password. Choose a new password now; the temporary one stops working.'}
+              {
+                'This account was created for you with a temporary password. Choose a new password now; the temporary one stops working.'
+              }
             </Text>
             <TextInput
               style={styles.input}
@@ -277,17 +319,25 @@ export default function InstructorScreen({ navigation }: Props) {
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={newPassword}
-              onChangeText={setNewPassword} accessibilityLabel="New password (8+ characters)" />
+              onChangeText={setNewPassword}
+              accessibilityLabel="New password (8+ characters)"
+            />
             <TextInput
               style={styles.input}
               placeholder="Repeat new password"
               placeholderTextColor={COLORS.muted}
               secureTextEntry
               value={confirmPassword}
-              onChangeText={setConfirmPassword} accessibilityLabel="Repeat new password" />
-            <Pressable onPress={() => void changePassword()} style={styles.button} accessibilityRole="button">
-              <Text style={styles.buttonText}>{'Change password'}</Text>
-            </Pressable>
+              onChangeText={setConfirmPassword}
+              accessibilityLabel="Repeat new password"
+            />
+            <Button
+              variant="secondary"
+              size="sm"
+              style={{ alignSelf: 'flex-start' }}
+              label={'Change password'}
+              onPress={() => void changePassword()}
+            />
             {message ? <Text style={styles.note}>{message}</Text> : null}
           </Glass>
         ) : (
@@ -296,15 +346,27 @@ export default function InstructorScreen({ navigation }: Props) {
               <Text style={styles.cardTitle}>{`Cohorts — ${cohorts.length}`}</Text>
               {cohorts.length === 0 ? (
                 <Text style={styles.note}>
-                  No cohort is linked to this account. A cohort and its members are created by the school, not here.
+                  No cohort is linked to this account. A cohort and its members are created by the
+                  school, not here.
                 </Text>
               ) : null}
-              {cohorts.map((cohort) => (
-                <Pressable key={cohort.id} onPress={() => setCohortId(cohort.id)} style={styles.row} accessibilityRole="button">
-                  <Text style={cohort.id === cohortId ? styles.rowActive : styles.rowText}>{cohort.name}</Text>
-                  <Text style={styles.note}>{`${cohort.id === cohortId ? 'selected' : 'tap to open'}`}</Text>
-                </Pressable>
-              ))}
+              <View style={isDesktopUp ? styles.grid : styles.stack}>
+                {cohorts.map((cohort) => (
+                  <Pressable
+                    key={cohort.id}
+                    onPress={() => setCohortId(cohort.id)}
+                    style={[styles.row, gridItem]}
+                    accessibilityRole="button"
+                  >
+                    <Text style={cohort.id === cohortId ? styles.rowActive : styles.rowText}>
+                      {cohort.name}
+                    </Text>
+                    <Text
+                      style={styles.note}
+                    >{`${cohort.id === cohortId ? 'selected' : 'tap to open'}`}</Text>
+                  </Pressable>
+                ))}
+              </View>
               {isInstructor ? (
                 <View style={styles.rowTight}>
                   <TextInput
@@ -312,10 +374,16 @@ export default function InstructorScreen({ navigation }: Props) {
                     placeholder="New cohort name"
                     placeholderTextColor={COLORS.muted}
                     value={newCohort}
-                    onChangeText={setNewCohort} accessibilityLabel="New cohort name" />
-                  <Pressable onPress={() => void createNewCohort()} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{'Create'}</Text>
-                  </Pressable>
+                    onChangeText={setNewCohort}
+                    accessibilityLabel="New cohort name"
+                  />
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    style={{ alignSelf: 'flex-start' }}
+                    label={'Create'}
+                    onPress={() => void createNewCohort()}
+                  />
                 </View>
               ) : null}
               {message ? <Text style={styles.note}>{message}</Text> : null}
@@ -323,67 +391,95 @@ export default function InstructorScreen({ navigation }: Props) {
 
             {cohortId ? (
               <>
-                {isInstructor ? (
-                <Glass style={styles.card}>
-                  <Text style={styles.cardTitle}>{`Assign — ${members.length} ${members.length === 1 ? 'student' : 'students'}`}</Text>
-                  <View style={styles.rowTight}>
-                    {(['scenario', 'skill', 'quiz'] as const).map((option) => (
-                      <Pressable
-                        key={option}
-                        onPress={() => {
-                          setKind(option);
-                          setItemId(
-                            option === 'scenario'
-                              ? SCENARIOS[0]?.id ?? ''
-                              : option === 'skill'
-                                ? SKILLS[0]?.id ?? ''
-                                : quizSets[0]?.id ?? '',
-                          );
-                        }}
-                        style={[styles.chip, kind === option && styles.chipActive]} accessibilityRole="button">
-                        <Text style={kind === option ? styles.chipTextActive : styles.chipText}>{option}</Text>
-                      </Pressable>
-                    ))}
-                  </View>
-                  {kind === 'quiz' ? (
-                    <TextInput
-                      style={styles.input}
-                      placeholder="Search quiz sets by title or id"
-                      placeholderTextColor={COLORS.muted}
-                      value={quizQuery}
-                      onChangeText={setQuizQuery} accessibilityLabel="Search quiz sets by title or id" />
+                <View style={isDesktopUp ? styles.grid : styles.stackLg}>
+                  {isInstructor ? (
+                    <Glass style={[styles.card, gridItem]}>
+                      <Text
+                        style={styles.cardTitle}
+                      >{`Assign — ${members.length} ${members.length === 1 ? 'student' : 'students'}`}</Text>
+                      <View style={styles.rowTight}>
+                        {(['scenario', 'skill', 'quiz'] as const).map((option) => (
+                          <Pressable
+                            key={option}
+                            onPress={() => {
+                              setKind(option);
+                              setItemId(
+                                option === 'scenario'
+                                  ? (SCENARIOS[0]?.id ?? '')
+                                  : option === 'skill'
+                                    ? (SKILLS[0]?.id ?? '')
+                                    : (quizSets[0]?.id ?? ''),
+                              );
+                            }}
+                            style={[styles.chip, kind === option && styles.chipActive]}
+                            accessibilityRole="button"
+                          >
+                            <Text style={kind === option ? styles.chipTextActive : styles.chipText}>
+                              {option}
+                            </Text>
+                          </Pressable>
+                        ))}
+                      </View>
+                      {kind === 'quiz' ? (
+                        <TextInput
+                          style={styles.input}
+                          placeholder="Search quiz sets by title or id"
+                          placeholderTextColor={COLORS.muted}
+                          value={quizQuery}
+                          onChangeText={setQuizQuery}
+                          accessibilityLabel="Search quiz sets by title or id"
+                        />
+                      ) : null}
+                      <ScrollView
+                        horizontal
+                        showsHorizontalScrollIndicator={false}
+                        contentContainerStyle={{ gap: SPACING.sm }}
+                      >
+                        {items.map((item) => (
+                          <Pressable
+                            key={item.id}
+                            onPress={() => setItemId(item.id)}
+                            style={[styles.chip, itemId === item.id && styles.chipActive]}
+                            accessibilityRole="button"
+                          >
+                            <Text
+                              style={itemId === item.id ? styles.chipTextActive : styles.chipText}
+                            >
+                              {item.title}
+                            </Text>
+                          </Pressable>
+                        ))}
+                      </ScrollView>
+                      <TextInput
+                        style={styles.input}
+                        placeholder="Due date YYYY-MM-DD (optional)"
+                        placeholderTextColor={COLORS.muted}
+                        value={dueAt}
+                        onChangeText={setDueAt}
+                        accessibilityLabel="Due date YYYY-MM-DD (optional)"
+                      />
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        style={{ alignSelf: 'flex-start' }}
+                        label={`Assign ${itemId}`}
+                        onPress={() => void assign()}
+                      />
+                    </Glass>
                   ) : null}
-                  <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
-                    {items.map((item) => (
-                      <Pressable
-                        key={item.id}
-                        onPress={() => setItemId(item.id)}
-                        style={[styles.chip, itemId === item.id && styles.chipActive]} accessibilityRole="button">
-                        <Text style={itemId === item.id ? styles.chipTextActive : styles.chipText}>{item.title}</Text>
-                      </Pressable>
-                    ))}
-                  </ScrollView>
-                  <TextInput
-                    style={styles.input}
-                    placeholder="Due date YYYY-MM-DD (optional)"
-                    placeholderTextColor={COLORS.muted}
-                    value={dueAt}
-                    onChangeText={setDueAt} accessibilityLabel="Due date YYYY-MM-DD (optional)" />
-                  <Pressable onPress={() => void assign()} style={styles.button} accessibilityRole="button">
-                    <Text style={styles.buttonText}>{`Assign ${itemId}`}</Text>
-                  </Pressable>
-                </Glass>
-                ) : null}
 
-                <Glass style={styles.card}>
-                  <Text style={styles.cardTitle}>{`Assigned — ${assignments.length}`}</Text>
-                  {assignments.length === 0 ? <Text style={styles.note}>{'Nothing assigned to this cohort yet.'}</Text> : null}
-                  {assignments.map((assignment) => (
-                    <Text key={assignment.id} style={styles.note}>
-                      {`• ${assignment.item_kind}: ${assignment.item_kind === 'quiz' ? quizTitles.get(assignment.item_id) ?? assignment.item_id : assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
-                    </Text>
-                  ))}
-                </Glass>
+                  <Glass style={[styles.card, gridItem]}>
+                    <Text style={styles.cardTitle}>{`Assigned — ${assignments.length}`}</Text>
+                    {assignments.length === 0 ? (
+                      <Text style={styles.note}>{'Nothing assigned to this cohort yet.'}</Text>
+                    ) : null}
+                    {assignments.map((assignment) => (
+                      <Text key={assignment.id} style={styles.note}>
+                        {`• ${assignment.item_kind}: ${assignment.item_kind === 'quiz' ? (quizTitles.get(assignment.item_id) ?? assignment.item_id) : assignment.item_id}${assignment.due_at ? ` — due ${assignment.due_at}` : ''}`}
+                      </Text>
+                    ))}
+                  </Glass>
+                </View>
 
                 <Glass style={styles.card}>
                   <Text style={styles.cardTitle}>{isInstructor ? 'Students' : 'Your record'}</Text>
@@ -396,10 +492,16 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholderTextColor={COLORS.muted}
                           autoCapitalize="none"
                           value={studentEmail}
-                          onChangeText={setStudentEmail} accessibilityLabel="Student email" />
-                        <Pressable onPress={() => void addStudent()} style={styles.button} accessibilityRole="button">
-                          <Text style={styles.buttonText}>{'Add'}</Text>
-                        </Pressable>
+                          onChangeText={setStudentEmail}
+                          accessibilityLabel="Student email"
+                        />
+                        <Button
+                          variant="secondary"
+                          size="sm"
+                          style={{ alignSelf: 'flex-start' }}
+                          label={'Add'}
+                          onPress={() => void addStudent()}
+                        />
                       </View>
                       <View style={styles.rowTight}>
                         <TextInput
@@ -407,7 +509,9 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholder="New student name"
                           placeholderTextColor={COLORS.muted}
                           value={inviteName}
-                          onChangeText={setInviteName} accessibilityLabel="New student name" />
+                          onChangeText={setInviteName}
+                          accessibilityLabel="New student name"
+                        />
                       </View>
                       <View style={styles.rowTight}>
                         <TextInput
@@ -416,54 +520,85 @@ export default function InstructorScreen({ navigation }: Props) {
                           placeholderTextColor={COLORS.muted}
                           autoCapitalize="none"
                           value={inviteEmail}
-                          onChangeText={setInviteEmail} accessibilityLabel="New student email" />
-                        <Pressable onPress={() => void invite()} style={styles.button} accessibilityRole="button">
-                          <Text style={styles.buttonText}>{'Invite'}</Text>
-                        </Pressable>
+                          onChangeText={setInviteEmail}
+                          accessibilityLabel="New student email"
+                        />
+                        <Button
+                          variant="secondary"
+                          size="sm"
+                          style={{ alignSelf: 'flex-start' }}
+                          label={'Invite'}
+                          onPress={() => void invite()}
+                        />
                       </View>
                     </>
                   ) : null}
                   {invitePassword ? (
-                    <View style={{ gap: 4 }}>
+                    <View style={{ gap: SPACING.xs }}>
                       <Text style={styles.rowText}>{`Temporary password: ${invitePassword}`}</Text>
                       <Text style={styles.note}>
-                        {'Shown once. Hand it to the student now — they must change it the first time they sign in.'}
+                        {
+                          'Shown once. Hand it to the student now — they must change it the first time they sign in.'
+                        }
                       </Text>
                     </View>
                   ) : null}
                   {visibleMembers.length === 0 ? (
-                    <Text style={styles.note}>{isInstructor ? 'No students in this cohort yet.' : 'You are not in this cohort.'}</Text>
+                    <Text style={styles.note}>
+                      {isInstructor
+                        ? 'No students in this cohort yet.'
+                        : 'You are not in this cohort.'}
+                    </Text>
                   ) : null}
                   {visibleMembers.map((member) => {
                     const rows = recordFor(member.student_id);
                     return (
-                      <View key={member.student_id} style={{ gap: 2 }}>
+                      <View key={member.student_id} style={{ gap: SPACING.xxs }}>
                         <View style={styles.row}>
                           <Text style={styles.rowText}>{emailFor(member.student_id)}</Text>
                           {isInstructor ? (
-                            <Pressable onPress={() => void dropStudent(member.student_id)} accessibilityRole="button">
-                              <Text style={styles.note}>{'Remove'}</Text>
-                            </Pressable>
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              label="Remove"
+                              textStyle={{ color: COLORS.mutedDark }}
+                              style={{ paddingHorizontal: SPACING.sm }}
+                              onPress={() => void dropStudent(member.student_id)}
+                            />
                           ) : null}
                         </View>
-                        <Text style={styles.note}>{`joined ${member.joined_at.slice(0, 10)} · ${rows.length === 0 ? 'no record synced' : `${rows.length} competency rows`}`}</Text>
+                        <Text
+                          style={styles.note}
+                        >{`joined ${member.joined_at.slice(0, 10)} · ${rows.length === 0 ? 'no record synced' : `${rows.length} competency rows`}`}</Text>
                         {rows.length === 0 ? (
                           <Text style={styles.note}>{'No competency record synced yet.'}</Text>
                         ) : (
                           rows.map((record) => {
                             const sources = (record.source_id ?? '').split(',');
                             const assignment = assignments.find((item) =>
-                              item.item_kind === 'quiz' ? sources.includes(item.item_id) : item.item_id === record.source_id,
+                              item.item_kind === 'quiz'
+                                ? sources.includes(item.item_id)
+                                : item.item_id === record.source_id,
                             );
-                            const when = (record.last_evidence_at ?? record.updated_at).slice(0, 10);
+                            const when = (record.last_evidence_at ?? record.updated_at).slice(
+                              0,
+                              10,
+                            );
                             const from = `${SOURCE_LABEL[record.source ?? ''] ?? record.source ?? 'evidence'} · ${record.source_id ?? '—'}`;
                             return (
-                              <View key={`${record.student_id}-${record.competency_id}`} style={{ gap: 2 }}>
-                                <Text style={styles.rowText}>{competencyTitle(record.competency_id)}</Text>
+                              <View
+                                key={`${record.student_id}-${record.competency_id}`}
+                                style={{ gap: SPACING.xxs }}
+                              >
+                                <Text style={styles.rowText}>
+                                  {competencyTitle(record.competency_id)}
+                                </Text>
                                 <Text style={styles.note}>
                                   {`${Math.round(record.score)}% on ${record.evidence_count} evidence items · last ${when}`}
                                 </Text>
-                                <Text style={styles.note}>{`from ${from}${assignment ? ` · assignment${assignment.due_at ? ` due ${assignment.due_at}` : ''}` : ''}`}</Text>
+                                <Text
+                                  style={styles.note}
+                                >{`from ${from}${assignment ? ` · assignment${assignment.due_at ? ` due ${assignment.due_at}` : ''}` : ''}`}</Text>
                               </View>
                             );
                           })
@@ -483,45 +618,44 @@ export default function InstructorScreen({ navigation }: Props) {
 
 const styles = StyleSheet.create({
   scroll: { padding: SPACING.lg, paddingBottom: SPACING.xxxl, gap: SPACING.md },
-  card: { padding: SPACING.lg, gap: 8 },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.md },
+  stack: { gap: SPACING.sm },
+  stackLg: { gap: SPACING.md },
+  authCard: { width: '100%', maxWidth: CONTENT_WIDTH.narrow, alignSelf: 'center' },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
   cardTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
   note: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, lineHeight: 16 },
   input: {
+    minHeight: TOUCH.min,
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 8,
+    paddingVertical: SPACING.sm,
     color: COLORS.text,
     fontSize: FONT_SIZE.sm,
   },
-  button: {
-    alignSelf: 'flex-start',
-    borderWidth: 1,
-    borderColor: COLORS.cyan,
-    borderRadius: RADIUS.sm,
-    paddingHorizontal: SPACING.md,
-    paddingVertical: 8,
-  },
-  buttonText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '600' },
   row: {
+    minHeight: TOUCH.min,
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    paddingVertical: 8,
+    paddingVertical: SPACING.sm,
     paddingHorizontal: SPACING.sm,
     borderRadius: RADIUS.md,
     backgroundColor: COLORS.glass1,
   },
   rowText: { color: COLORS.text, fontSize: FONT_SIZE.sm },
   rowActive: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },
-  rowTight: { flexDirection: 'row', gap: 6 },
+  rowTight: { flexDirection: 'row', gap: SPACING.sm },
   chip: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     borderWidth: 1,
     borderColor: COLORS.border,
     borderRadius: RADIUS.sm,
     paddingHorizontal: SPACING.sm,
-    paddingVertical: 6,
+    paddingVertical: SPACING.sm,
   },
   chipActive: { borderColor: COLORS.cyan },
   chipText: { color: COLORS.muted, fontSize: FONT_SIZE.xs },

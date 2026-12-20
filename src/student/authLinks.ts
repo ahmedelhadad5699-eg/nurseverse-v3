@@ -42,7 +42,8 @@ export interface AuthLinkError {
   message: string;
   /** Arabic explanation, shown underneath the English (guardrails §6). */
   messageAr: string;
-  /** Sanitised server detail (`code — description`) for support/screenshots. */
+  /** Error code only, for support/screenshots. The URL's free-text
+   * description is never displayed (crafted-link phishing). */
   detail: string | null;
 }
 
@@ -59,10 +60,10 @@ const OAUTH_CODES = new Set([
   'validation_failed',
 ]);
 
-function cleanDetail(code: string, description: string): string | null {
-  const text = description.replace(/\s+/g, ' ').trim().slice(0, 180);
-  if (!text && !code) return null;
-  return text ? `${code} — ${text}` : code;
+function cleanDetail(code: string): string | null {
+  // Code only. `error_description` is attacker-controlled text in a
+  // crafted link; classifying with it is fine, displaying it is not.
+  return /^[a-z0-9_.-]{1,64}$/i.test(code) ? code.toLowerCase() : null;
 }
 
 /**
@@ -80,7 +81,7 @@ export function parseAuthError(
   const code = p.get('error_code') ?? p.get('error') ?? '';
   if (!code) return null;
   const description = p.get('error_description') ?? '';
-  const detail = cleanDetail(code, description);
+  const detail = cleanDetail(code);
   const provider = providerHint;
 
   // Email confirmation / recovery / invite link that expired or was reused.
@@ -92,7 +93,8 @@ export function parseAuthError(
       title: 'That link did not work',
       message:
         'That link has expired or has already been used. Links work once. Ask for a new one from the sign-in screen and open it soon after it arrives.',
-      messageAr: 'الرابط ده انتهى أو اتستخدم قبل كده. اطلب رابط جديد من شاشة تسجيل الدخول وافتحه بسرعة.',
+      messageAr:
+        'الرابط ده انتهى أو اتستخدم قبل كده. اطلب رابط جديد من شاشة تسجيل الدخول وافتحه بسرعة.',
       detail,
     };
   }
@@ -132,13 +134,22 @@ export function parseAuthError(
   };
 }
 
+/** Bounded, printable token shape; anything else is not a real link. */
+function plausibleToken(value: string | null): value is string {
+  // eslint-disable-next-line no-control-regex
+  return !!value && value.length <= 4096 && !/[\s\u0000-\u001f\u007f<>"']/.test(value);
+}
+
 /** A recovery link that carried a usable token, or null. */
-export function parseRecoveryLink(hash: string): { accessToken: string; refreshToken: string | null } | null {
+export function parseRecoveryLink(
+  hash: string,
+): { accessToken: string; refreshToken: string | null } | null {
   const p = params(hash);
   if ((p.get('type') ?? '') !== 'recovery') return null;
   const accessToken = p.get('access_token') ?? '';
-  if (!accessToken) return null;
-  return { accessToken, refreshToken: p.get('refresh_token') };
+  if (!plausibleToken(accessToken)) return null;
+  const refreshToken = p.get('refresh_token');
+  return { accessToken, refreshToken: plausibleToken(refreshToken) ? refreshToken : null };
 }
 
 /**
@@ -154,8 +165,9 @@ export function parseConfirmationLink(
   const type = p.get('type') ?? '';
   if (type !== 'signup' && type !== 'invite' && type !== 'magiclink') return null;
   const accessToken = p.get('access_token') ?? '';
-  if (!accessToken) return null;
-  return { accessToken, refreshToken: p.get('refresh_token') };
+  if (!plausibleToken(accessToken)) return null;
+  const refreshToken = p.get('refresh_token');
+  return { accessToken, refreshToken: plausibleToken(refreshToken) ? refreshToken : null };
 }
 
 const AUTH_PARAM_KEYS = [

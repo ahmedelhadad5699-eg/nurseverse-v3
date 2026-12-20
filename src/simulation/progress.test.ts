@@ -30,10 +30,7 @@ const sepsis = (over: Partial<SimulationResult> = {}): SimulationResult => ({
 
 describe('applySimulationResult aggregation', () => {
   it('records a first attempt for each scenario independently', () => {
-    const progress = applySimulationResult(
-      applySimulationResult({}, codeBlue()),
-      sepsis(),
-    );
+    const progress = applySimulationResult(applySimulationResult({}, codeBlue()), sepsis());
     expect(progress['code-blue']?.attempts).toBe(1);
     expect(progress['code-blue']?.bestScore).toBe(80);
     expect(progress.sepsis?.attempts).toBe(1);
@@ -82,9 +79,7 @@ describe('applySimulationResult aggregation', () => {
     const clamped = applySimulationResult({}, codeBlue({ score: 140 }));
     expect(clamped['code-blue']?.bestScore).toBe(100);
     expect(applySimulationResult({}, codeBlue({ maxScore: 0 }))).toEqual({});
-    expect(
-      applySimulationResult({}, codeBlue({ completedAtISO: 'not-a-date' })),
-    ).toEqual({});
+    expect(applySimulationResult({}, codeBlue({ completedAtISO: 'not-a-date' }))).toEqual({});
     expect(
       applySimulationResult(
         {},
@@ -95,9 +90,7 @@ describe('applySimulationResult aggregation', () => {
 
   it('round-trips through JSON (the persisted shape)', () => {
     const progress = applySimulationResult({}, sepsis());
-    const loaded = sanitizeSimulationProgress(
-      JSON.parse(JSON.stringify(progress)),
-    );
+    const loaded = sanitizeSimulationProgress(JSON.parse(JSON.stringify(progress)));
     expect(loaded).toEqual(progress);
   });
 });
@@ -129,12 +122,8 @@ describe('sanitizeSimulationProgress — legacy and corrupted data', () => {
         'code-blue': { ...base, lastCompletedAtISO: 'yesterday-ish' },
       }),
     ).toEqual({});
-    expect(
-      sanitizeSimulationProgress({ 'code-blue': { ...base, attempts: 0 } }),
-    ).toEqual({});
-    expect(
-      sanitizeSimulationProgress({ 'code-blue': { ...base, bestScore: -5 } }),
-    ).toEqual({});
+    expect(sanitizeSimulationProgress({ 'code-blue': { ...base, attempts: 0 } })).toEqual({});
+    expect(sanitizeSimulationProgress({ 'code-blue': { ...base, bestScore: -5 } })).toEqual({});
   });
 
   it('summary of empty progress is all zeros', () => {

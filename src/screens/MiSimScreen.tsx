@@ -20,14 +20,13 @@
  */
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import ReferenceNote from '../components/ReferenceNote';
+import Button from '../components/Button';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { lessonMeta } from '../data/catalog-index';
+import { lessonMeta } from '../data/lessonIndex';
 import { useProgressOptional } from '../state/ProgressContext';
 import DebriefReflection from '../simulation/DebriefReflection';
-import type {
-  SimulationProgressEntry,
-  SimulationScenarioId,
-} from '../simulation/progress';
+import type { SimulationProgressEntry, SimulationScenarioId } from '../simulation/progress';
 import {
   MI_ACTIONS,
   MI_DISCLAIMER,
@@ -86,10 +85,7 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
 
   const vitals = miVitals(state);
   const prompt = nextMiPrompt(state);
-  const score = useMemo(
-    () => (state.phase === 'ended' ? scoreMiScenario(state) : null),
-    [state],
-  );
+  const score = useMemo(() => (state.phase === 'ended' ? scoreMiScenario(state) : null), [state]);
   const lessons = useMemo(
     () =>
       MI_RELATED_LESSON_IDS.map((id) => lessonMeta(id)).filter(
@@ -124,19 +120,15 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
     setPaused(false);
   };
 
-  const saved = (
-    simulationProgress as Partial<Record<string, SimulationProgressEntry>>
-  ).mi;
-  const ecgMinutesLeft = Math.max(
-    0,
-    Math.ceil((MI_ECG_WINDOW_SECONDS - state.t) / 60),
-  );
+  const saved = (simulationProgress as Partial<Record<string, SimulationProgressEntry>>).mi;
+  const ecgMinutesLeft = Math.max(0, Math.ceil((MI_ECG_WINDOW_SECONDS - state.t) / 60));
 
   return (
     <>
       <View style={[sharedStyles.card, styles.disclaimer]}>
         <Text style={styles.disclaimerEn}>{MI_DISCLAIMER.en}</Text>
         <Text style={sharedStyles.arabicText}>{MI_DISCLAIMER.ar}</Text>
+        <ReferenceNote simKey="mi" />
       </View>
 
       <View style={[sharedStyles.card, styles.block]}>
@@ -145,7 +137,10 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
       </View>
 
       {/* Simulated vitals + pain/rhythm monitor */}
-      <View style={[sharedStyles.card, styles.block]} accessibilityLabel="Simulated vitals, pain and rhythm monitor">
+      <View
+        style={[sharedStyles.card, styles.block]}
+        accessibilityLabel="Simulated vitals, pain and rhythm monitor"
+      >
         <View style={styles.monitorHeader}>
           <Text style={styles.phaseLabel}>
             {state.phase === 'reperfusion'
@@ -166,7 +161,11 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
         <View style={styles.vitalsRow}>
           <VitalTile label="HR" value={String(vitals.heartRate)} unit="/min" />
           <VitalTile label="RR" value={String(vitals.respiratoryRate)} unit="/min" />
-          <VitalTile label="BP" value={`${vitals.systolicBp}/${vitals.diastolicBp}`} unit="mmHg sim." />
+          <VitalTile
+            label="BP"
+            value={`${vitals.systolicBp}/${vitals.diastolicBp}`}
+            unit="mmHg sim."
+          />
           <VitalTile label="SpO₂" value={String(vitals.spo2)} unit="%" />
         </View>
         <View style={styles.vitalsRow}>
@@ -197,15 +196,15 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
       </View>
 
       {!started ? (
-        <Pressable
+        <Button
+          size="lg"
+          fullWidth
+          label="Start scenario"
+          labelAr="ابدأ السيناريو"
           onPress={() => setStarted(true)}
-          accessibilityRole="button"
           accessibilityLabel="Start acute chest pain / suspected MI scenario"
-          style={[sharedStyles.primaryButton, styles.block]}
-        >
-          <Text style={sharedStyles.primaryButtonText}>Start scenario</Text>
-          <Text style={styles.buttonAr}>ابدأ السيناريو</Text>
-        </Pressable>
+          style={styles.block}
+        />
       ) : state.phase !== 'ended' ? (
         <>
           <View style={[sharedStyles.card, styles.block, styles.promptCard]}>
@@ -230,35 +229,32 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
           </View>
 
           <View style={styles.controlsRow}>
-            <Pressable
+            <Button
+              variant="secondary"
+              label={paused ? 'Resume' : 'Pause'}
               onPress={() => setPaused((p) => !p)}
-              accessibilityRole="button"
               accessibilityLabel={paused ? 'Resume clock' : 'Pause clock'}
-              style={[sharedStyles.outlineButton, styles.controlButton]}
-            >
-              <Text style={sharedStyles.outlineButtonText}>{paused ? 'Resume' : 'Pause'}</Text>
-            </Pressable>
-            <Pressable
+              style={styles.controlButton}
+            />
+            <Button
+              label={state.phase === 'reperfusion' ? 'Finish & debrief' : 'End & debrief'}
               onPress={() => setState((prev) => endMiScenario(prev))}
-              accessibilityRole="button"
               accessibilityLabel={
                 state.phase === 'reperfusion'
                   ? 'Finish and see debrief'
                   : 'End scenario and see debrief'
               }
-              style={[sharedStyles.primaryButton, styles.controlButton]}
-            >
-              <Text style={sharedStyles.primaryButtonText}>
-                {state.phase === 'reperfusion' ? 'Finish & debrief' : 'End & debrief'}
-              </Text>
-            </Pressable>
+              style={styles.controlButton}
+            />
           </View>
         </>
       ) : null}
 
       {/* Feedback log */}
       <View style={[sharedStyles.card, styles.block]}>
-        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">Team feedback</Text>
+        <Text style={sharedStyles.sectionTitle} accessibilityRole="header">
+          Team feedback
+        </Text>
         {state.feedback.slice(-5).map((entry, index) => (
           <View key={`${entry.t}-${index}`} style={styles.feedbackRow}>
             <Text
@@ -274,11 +270,20 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
                           ? COLORS.warning
                           : COLORS.muted,
                 },
-              ]} accessibilityLiveRegion="polite">
+              ]}
+              accessibilityLiveRegion="polite"
+            >
               {formatClock(entry.t)}
             </Text>
             <View style={styles.feedbackText}>
-              <Text style={styles.feedbackEn} accessibilityLiveRegion={index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'}>{entry.text.en}</Text>
+              <Text
+                style={styles.feedbackEn}
+                accessibilityLiveRegion={
+                  index === Math.min(4, state.feedback.length - 1) ? 'polite' : 'none'
+                }
+              >
+                {entry.text.en}
+              </Text>
               <Text style={sharedStyles.arabicText}>{entry.text.ar}</Text>
             </View>
           </View>
@@ -330,7 +335,9 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
                           ? COLORS.danger
                           : COLORS.warning,
                   },
-                ]} accessibilityLiveRegion="polite">
+                ]}
+                accessibilityLiveRegion="polite"
+              >
                 {decision.points}/{decision.maxPoints}
               </Text>
             </View>
@@ -341,6 +348,8 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
             score={score.total}
             maxScore={score.maxTotal}
             outcome={score.outcome}
+            decisions={score.decisions}
+            navigation={navigation}
           />
 
           <Text style={[sharedStyles.sectionTitle, styles.lessonsTitle]} accessibilityRole="header">
@@ -360,15 +369,15 @@ export function MiSimPanel({ navigation }: { navigation?: Nav }) {
             </Pressable>
           ))}
 
-          <Pressable
+          <Button
+            size="lg"
+            fullWidth
+            label="Run it again"
+            labelAr="أعد المحاولة"
             onPress={restart}
-            accessibilityRole="button"
             accessibilityLabel="Run the acute chest pain scenario again"
-            style={[sharedStyles.primaryButton, styles.block]}
-          >
-            <Text style={sharedStyles.primaryButtonText}>Run it again</Text>
-            <Text style={styles.buttonAr}>أعد المحاولة</Text>
-          </Pressable>
+            style={styles.block}
+          />
         </View>
       ) : null}
     </>
@@ -391,7 +400,12 @@ function VitalTile({ label, value, unit }: { label: string; value: string; unit:
 const styles = StyleSheet.create({
   block: { marginTop: SPACING.md },
   disclaimer: { borderColor: COLORS.warning },
-  disclaimerEn: { color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 20, fontWeight: '700' },
+  disclaimerEn: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    fontWeight: '700',
+  },
   stemEn: { color: COLORS.text, fontSize: FONT_SIZE.md, lineHeight: 22 },
   monitorHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
   phaseLabel: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '800', flex: 1 },
@@ -410,9 +424,19 @@ const styles = StyleSheet.create({
   vitalLabel: { color: COLORS.muted, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   vitalValue: { color: COLORS.cyan, fontSize: FONT_SIZE.xl, fontWeight: '800' },
   vitalUnit: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs },
-  rhythmLine: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700', marginTop: SPACING.sm, lineHeight: 20 },
-  monitorNote: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.sm, lineHeight: 17 },
-  buttonAr: { color: COLORS.background, fontSize: FONT_SIZE.sm, fontWeight: '600' },
+  rhythmLine: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    marginTop: SPACING.sm,
+    lineHeight: 20,
+  },
+  monitorNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    marginTop: SPACING.sm,
+    lineHeight: 17,
+  },
   promptCard: { borderColor: COLORS.cyan },
   promptEn: { color: COLORS.cyan, fontSize: FONT_SIZE.md, fontWeight: '800', lineHeight: 22 },
   actionGrid: { marginTop: SPACING.md, gap: SPACING.sm },
@@ -424,8 +448,14 @@ const styles = StyleSheet.create({
     padding: SPACING.md,
   },
   actionEn: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21 },
-  actionAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 21, textAlign: 'right' },
-  actionHint: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  actionAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 21,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+  },
+  actionHint: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: SPACING.xxs },
   controlsRow: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.md },
   controlButton: { flex: 1 },
   feedbackRow: { flexDirection: 'row', gap: SPACING.sm, marginTop: SPACING.sm },
@@ -443,7 +473,7 @@ const styles = StyleSheet.create({
   },
   decisionText: { flex: 1 },
   decisionEn: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 20 },
-  decisionDetail: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: 2 },
+  decisionDetail: { color: COLORS.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.xxs },
   decisionPoints: { fontSize: FONT_SIZE.md, fontWeight: '800' },
   lessonsTitle: { marginTop: SPACING.lg },
   lessonButton: {

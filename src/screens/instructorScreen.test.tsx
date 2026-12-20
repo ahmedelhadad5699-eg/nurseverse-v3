@@ -98,7 +98,9 @@ function all(root: Node): string {
 /** Press the button whose own label contains `label`. */
 async function press(root: Node, label: string): Promise<void> {
   const buttons = root.findAllByType(Pressable as unknown);
-  const target = buttons.find((node) => textsOf(node.props.children).some((text) => text.includes(label)));
+  const target = buttons.find((node) =>
+    textsOf(node.props.children).some((text) => text.includes(label)),
+  );
   if (!target) throw new Error(`No button labelled ${label}. Screen says: ${all(root)}`);
   await TestRenderer.act(async () => {
     (target.props.onPress as () => void)();
@@ -125,7 +127,12 @@ async function render(): Promise<Node> {
   return (renderer as unknown as { root: Node }).root;
 }
 
-const COHORT = { id: 'cohort-a', name: 'Cohort A', instructor_id: 'instructor-1', created_at: '2026-12-05T00:00:00Z' };
+const COHORT = {
+  id: 'cohort-a',
+  name: 'Cohort A',
+  instructor_id: 'instructor-1',
+  created_at: '2026-12-05T00:00:00Z',
+};
 
 beforeEach(() => {
   jest.clearAllMocks();
@@ -143,7 +150,10 @@ describe('instructor screen — forced password change', () => {
       session: { accessToken: 'token-invited', userId: 'student-1' },
       email: 'invited.student@example.com',
     });
-    studentMocked.fetchMyProfile.mockResolvedValue({ mustChangePassword: true, displayName: 'Invited Student' });
+    studentMocked.fetchMyProfile.mockResolvedValue({
+      mustChangePassword: true,
+      displayName: 'Invited Student',
+    });
 
     const root = await render();
     await type(root, 0, 'invited.student@example.com');
@@ -166,7 +176,10 @@ describe('instructor screen — forced password change', () => {
       session: { accessToken: 'token-invited', userId: 'student-1' },
       email: 'invited.student@example.com',
     });
-    studentMocked.fetchMyProfile.mockResolvedValue({ mustChangePassword: true, displayName: 'Invited Student' });
+    studentMocked.fetchMyProfile.mockResolvedValue({
+      mustChangePassword: true,
+      displayName: 'Invited Student',
+    });
     studentMocked.changeMyPassword.mockResolvedValue({ ok: true });
 
     const root = await render();
@@ -215,7 +228,10 @@ describe('instructor screen — a student sees no instructor controls', () => {
       session: { accessToken: 'token-student', userId: 'student-9' },
       email: 'student.9@example.com',
     });
-    studentMocked.fetchMyProfile.mockResolvedValue({ mustChangePassword: false, displayName: 'Student Nine' });
+    studentMocked.fetchMyProfile.mockResolvedValue({
+      mustChangePassword: false,
+      displayName: 'Student Nine',
+    });
     // The cohort belongs to somebody else: this account is a member, not the owner.
     mocked.fetchCohorts.mockResolvedValue([{ ...COHORT, instructor_id: 'instructor-other' }]);
     mocked.fetchMembers.mockResolvedValue([
@@ -236,7 +252,7 @@ describe('instructor screen — a student sees no instructor controls', () => {
     ]);
   });
 
-  it('hides Create, Assign, Add, Invite and Remove and shows only the student\'s own row', async () => {
+  it("hides Create, Assign, Add, Invite and Remove and shows only the student's own row", async () => {
     const root = await render();
     await type(root, 0, 'student.9@example.com');
     await type(root, 1, 'student-password');
@@ -262,7 +278,10 @@ describe('instructor screen — a student sees no instructor controls', () => {
       session: { accessToken: 'token-instructor', userId: 'instructor-1' },
       email: 'instructor@example.com',
     });
-    studentMocked.fetchMyProfile.mockResolvedValue({ mustChangePassword: false, displayName: 'Instructor' });
+    studentMocked.fetchMyProfile.mockResolvedValue({
+      mustChangePassword: false,
+      displayName: 'Instructor',
+    });
     // This account owns the cohort.
     mocked.fetchCohorts.mockResolvedValue([COHORT]);
     mocked.fetchMembers.mockResolvedValue([

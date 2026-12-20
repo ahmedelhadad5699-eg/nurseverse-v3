@@ -21,7 +21,11 @@ export type SimulationScenarioId =
   | 'stroke'
   | 'mi'
   | 'dka'
-  | 'asthma';
+  | 'asthma'
+  | 'hypoglycemia'
+  | 'opioid'
+  | 'gi-bleed'
+  | 'status-epilepticus';
 
 export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'code-blue',
@@ -31,6 +35,10 @@ export const SIMULATION_SCENARIO_IDS: SimulationScenarioId[] = [
   'mi',
   'dka',
   'asthma',
+  'hypoglycemia',
+  'opioid',
+  'gi-bleed',
+  'status-epilepticus',
 ];
 
 export interface SimulationResult {
@@ -56,9 +64,7 @@ export interface SimulationProgressEntry {
   lastDurationSeconds: number;
 }
 
-export type SimulationProgress = Partial<
-  Record<SimulationScenarioId, SimulationProgressEntry>
->;
+export type SimulationProgress = Partial<Record<SimulationScenarioId, SimulationProgressEntry>>;
 
 function isFiniteNonNegative(value: unknown): value is number {
   return typeof value === 'number' && Number.isFinite(value) && value >= 0;
@@ -154,8 +160,7 @@ export function applySimulationResult(
     };
   }
   const pct = score / result.maxScore;
-  const bestPct =
-    existing.bestMaxScore > 0 ? existing.bestScore / existing.bestMaxScore : 0;
+  const bestPct = existing.bestMaxScore > 0 ? existing.bestScore / existing.bestMaxScore : 0;
   const isNewer = result.completedAtISO >= existing.lastCompletedAtISO;
   return {
     ...prev,
@@ -166,12 +171,8 @@ export function applySimulationResult(
       lastScore: isNewer ? score : existing.lastScore,
       lastMaxScore: isNewer ? result.maxScore : existing.lastMaxScore,
       lastOutcome: isNewer ? result.outcome : existing.lastOutcome,
-      lastCompletedAtISO: isNewer
-        ? result.completedAtISO
-        : existing.lastCompletedAtISO,
-      lastDurationSeconds: isNewer
-        ? result.durationSeconds
-        : existing.lastDurationSeconds,
+      lastCompletedAtISO: isNewer ? result.completedAtISO : existing.lastCompletedAtISO,
+      lastDurationSeconds: isNewer ? result.durationSeconds : existing.lastDurationSeconds,
     },
   };
 }

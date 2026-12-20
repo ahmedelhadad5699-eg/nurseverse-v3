@@ -15,11 +15,14 @@ type CalculatorScreenProps = {
 
 /** Arabic explanation per calculator, shown under the formula. */
 const ARABIC_NOTES: Record<string, string> = {
-  'iv-drip': 'معدل التنقيط = (الحجم × معامل التنقيط) ÷ (الوقت بالدقائق). تأكد دائماً من معامل المجموعة المستخدمة.',
+  'iv-drip':
+    'معدل التنقيط = (الحجم × معامل التنقيط) ÷ (الوقت بالدقائق). تأكد دائماً من معامل المجموعة المستخدمة.',
   bmi: 'مؤشر كتلة الجسم = الوزن بالكيلوجرام ÷ (الطول بالمتر)². الطبيعي من 18.5 إلى 24.9.',
   gcs: 'مقياس جلاسكو = استجابة العين + الاستجابة اللفظية + الاستجابة الحركية. المجموع من 3 إلى 15.',
-  'anion-gap': 'الفجوة الأنيونية = الصوديوم − (الكلوريد + البيكربونات). الطبيعي 8–12. الارتفاع يشير إلى حماض لاكتيكي أو كيتوني أو فشل كلوي.',
-  'creatinine-clearance': 'تصفية الكرياتينين (كوكروفت-جولت) لتقدير وظيفة الكلى. الطبيعي 90–120 مل/دقيقة.',
+  'anion-gap':
+    'الفجوة الأنيونية = الصوديوم − (الكلوريد + البيكربونات). الطبيعي 8–12. الارتفاع يشير إلى حماض لاكتيكي أو كيتوني أو فشل كلوي.',
+  'creatinine-clearance':
+    'تصفية الكرياتينين (كوكروفت-جولت) لتقدير وظيفة الكلى. الطبيعي 90–120 مل/دقيقة.',
   'maintenance-fluids': 'قاعدة 4-2-1 للسوائل الصيانة حسب الوزن.',
   map: 'متوسط الضغط الشرياني = الانبساطي + ثلث الفرق بين الانقباضي والانبساطي. الطبيعي 70–100.',
   'corrected-calcium': 'الكالسيوم المصحح حسب الألبومين. الطبيعي 8.5–10.5 مجم/ديسيلتر.',
@@ -77,21 +80,23 @@ export default function CalculatorScreen({ navigation, route }: CalculatorScreen
             onChangeText={(text) => setValues((prev) => ({ ...prev, [field.key]: text }))}
             placeholder={field.placeholder}
             placeholderTextColor={COLORS.mutedDark}
-            keyboardType="decimal-pad" accessibilityLabel={field.placeholder} />
+            keyboardType="decimal-pad"
+            accessibilityLabel={field.placeholder}
+          />
         </View>
       ))}
 
       <Card style={styles.resultCard}>
-        <Text style={styles.resultTitle} accessibilityLiveRegion="polite">{config.resultLabel}</Text>
+        <Text style={styles.resultTitle} accessibilityLiveRegion="polite">
+          {config.resultLabel}
+        </Text>
         {result ? (
           <>
             <Text style={styles.resultValue}>{result.value}</Text>
             {result.detail ? <Text style={styles.resultDetail}>{result.detail}</Text> : null}
           </>
         ) : (
-          <Text style={styles.resultNote}>
-            Enter all values above to see the live result.
-          </Text>
+          <Text style={styles.resultNote}>Enter all values above to see the live result.</Text>
         )}
       </Card>
 
@@ -112,8 +117,8 @@ export default function CalculatorScreen({ navigation, route }: CalculatorScreen
       </Card>
 
       <Text style={styles.disclaimer}>
-        For education only. Always verify calculations and follow local protocols before acting on
-        a result.
+        For education only. Always verify calculations and follow local protocols before acting on a
+        result.
       </Text>
     </ScreenShell>
   );
@@ -147,7 +152,7 @@ const styles = StyleSheet.create({
   },
   resultValue: {
     color: COLORS.text,
-    fontSize: 26,
+    fontSize: FONT_SIZE.xxl,
     fontWeight: '800',
   },
   resultDetail: {
@@ -179,6 +184,7 @@ const styles = StyleSheet.create({
     fontSize: FONT_SIZE.sm,
     lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
   },
   disclaimer: {
     color: COLORS.mutedDark,

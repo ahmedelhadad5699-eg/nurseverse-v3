@@ -17,8 +17,9 @@ import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import type { RootStackParamList } from '../navigation/types';
 import ScreenShell from '../components/ScreenShell';
+import Button from '../components/Button';
 import { Glass, Pill, UI } from '../ui/kit2';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles, whiteAlpha } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, whiteAlpha } from '../theme';
 import { SKILLS, skillById } from '../data/skills';
 import type { Skill } from '../data/skills';
 import { createSkillRun, evaluateSkill, skillEvidence, toggleStep } from '../engine/skills';
@@ -80,7 +81,10 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
           <Glass glow style={styles.card}>
             <Text style={styles.cardTitle}>{skill.title}</Text>
             <Text style={styles.score}>{`${result.pct}%`}</Text>
-            <Text style={[styles.verdict, { color: result.passed ? COLORS.success : COLORS.warning }]} accessibilityLiveRegion="polite">
+            <Text
+              style={[styles.verdict, { color: result.passed ? COLORS.success : COLORS.warning }]}
+              accessibilityLiveRegion="polite"
+            >
               {result.passed ? 'Passed' : 'Not passed'}
             </Text>
             <Text style={styles.cardSub}>
@@ -126,26 +130,24 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
           </Glass>
 
           <View style={styles.actions}>
-            <Pressable
-              style={sharedStyles.primaryButton}
+            <Button
+              size="lg"
+              fullWidth
+              label="Run it again"
               onPress={() => {
                 setRun(createSkillRun(skill, mode));
                 setResult(null);
               }}
-              accessibilityRole="button"
-            >
-              <Text style={sharedStyles.primaryButtonText}>Run it again</Text>
-            </Pressable>
-            <Pressable
-              style={styles.ghost}
+            />
+            <Button
+              variant="secondary"
+              fullWidth
+              label="Back to the skill"
               onPress={() => {
                 setRun(null);
                 setResult(null);
               }}
-              accessibilityRole="button"
-            >
-              <Text style={styles.ghostText}>Back to the skill</Text>
-            </Pressable>
+            />
           </View>
         </ScrollView>
       </ScreenShell>
@@ -176,10 +178,18 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
             ))}
           </View>
 
-          <View style={styles.barTrack} accessible accessibilityRole="progressbar" accessibilityLabel="Skill steps checked" accessibilityValue={{ min: 0, max: 100, now: progress, text: `${progress}%` }}>
+          <View
+            style={styles.barTrack}
+            accessible
+            accessibilityRole="progressbar"
+            accessibilityLabel="Skill steps checked"
+            accessibilityValue={{ min: 0, max: 100, now: progress, text: `${progress}%` }}
+          >
             <View style={[styles.barFill, { width: `${progress}%` }]} />
           </View>
-          <Text style={styles.cardSub}>{`${run.checked.length} of ${skill.steps.length} steps checked`}</Text>
+          <Text
+            style={styles.cardSub}
+          >{`${run.checked.length} of ${skill.steps.length} steps checked`}</Text>
           <View style={styles.schemaBlock}>
             <Text style={styles.schemaTitle}>Objectives</Text>
             {skill.objectives.map((item) => (
@@ -221,9 +231,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
             })}
           </Glass>
 
-          <Pressable style={sharedStyles.primaryButton} onPress={submit} accessibilityRole="button">
-            <Text style={sharedStyles.primaryButtonText}>Submit checklist</Text>
-          </Pressable>
+          <Button size="lg" fullWidth label="Submit checklist" onPress={submit} />
         </ScrollView>
       </ScreenShell>
     );
@@ -259,9 +267,7 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
                 {`${item.category} · ${item.steps.length} steps · ${item.steps.filter((step) => step.critical).length} critical`}
               </Text>
               <Text style={styles.skillComp}>
-                {item.competencyIds
-                  .map((id) => competencyTitle(id as CompetencyId))
-                  .join(' · ')}
+                {item.competencyIds.map((id) => competencyTitle(id as CompetencyId)).join(' · ')}
               </Text>
               <Text style={styles.cardNote}>{governanceBadge(item.governance)}</Text>
             </View>
@@ -279,62 +285,64 @@ export default function SkillsLabScreen({ navigation, route }: SkillsLabScreenPr
 }
 
 const styles = StyleSheet.create({
-  scroll: { padding: SPACING.md, paddingBottom: 120, gap: 12 },
-  card: { padding: 14, gap: 8 },
+  scroll: { padding: SPACING.md, paddingBottom: 120, gap: SPACING.md },
+  card: { padding: SPACING.lg, gap: SPACING.sm },
   cardTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  cardSub: { color: UI.muted, fontSize: 12.5, lineHeight: 18 },
-  cardNote: { color: UI.muted, fontSize: 11, lineHeight: 16 },
-  schemaBlock: { gap: 3, paddingTop: 6 },
-  schemaTitle: { color: COLORS.cyan, fontSize: 11, fontWeight: '700', marginTop: 4 },
-  score: { color: COLORS.cyan, fontSize: 42, fontWeight: '900' },
-  verdict: { fontSize: 14, fontWeight: '800' },
-  critical: { color: COLORS.dangerText, fontSize: 12.5, lineHeight: 18 },
-  modeRow: { flexDirection: 'row', gap: 8 },
+  cardSub: { color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  cardNote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16 },
+  schemaBlock: { gap: SPACING.xs, paddingTop: SPACING.sm },
+  schemaTitle: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '700',
+    marginTop: SPACING.xs,
+  },
+  score: { color: COLORS.cyan, fontSize: 42, fontWeight: '800' },
+  verdict: { fontSize: FONT_SIZE.md, fontWeight: '800' },
+  critical: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, lineHeight: 18 },
+  modeRow: { flexDirection: 'row', gap: SPACING.sm },
   modeChip: {
     flex: 1,
-    paddingVertical: 9,
-    borderRadius: 99,
+    paddingVertical: SPACING.md,
+    borderRadius: RADIUS.pill,
     borderWidth: 1,
     borderColor: COLORS.glass3,
     alignItems: 'center',
   },
   modeChipOn: { borderColor: COLORS.cyan, backgroundColor: COLORS.cyanDim },
-  modeChipText: { color: UI.muted, fontSize: 11.5, fontWeight: '700' },
+  modeChipText: { color: UI.muted, fontSize: FONT_SIZE.xs, fontWeight: '700' },
   modeChipTextOn: { color: COLORS.cyan },
-  barTrack: { height: 6, borderRadius: 99, backgroundColor: COLORS.track },
-  barFill: { height: '100%', borderRadius: 99, backgroundColor: COLORS.cyan },
+  barTrack: { height: 6, borderRadius: RADIUS.pill, backgroundColor: COLORS.track },
+  barFill: { height: '100%', borderRadius: RADIUS.pill, backgroundColor: COLORS.cyan },
   step: {
     flexDirection: 'row',
-    gap: 10,
-    paddingVertical: 9,
+    gap: SPACING.md,
+    paddingVertical: SPACING.md,
     borderTopWidth: 1,
     borderTopColor: COLORS.dividerGlass,
   },
   stepOn: { opacity: 0.9 },
-  stepLabel: { color: UI.text, fontSize: 13.5, fontWeight: '700', lineHeight: 19 },
-  stepAr: { color: UI.muted, fontSize: 11.5, marginTop: 2 },
-  criticalTag: { color: COLORS.warning, fontSize: 10.5, fontWeight: '800', marginTop: 3 },
-  stepNote: { color: UI.muted, fontSize: 11.5, lineHeight: 16, marginTop: 3 },
+  stepLabel: { color: UI.text, fontSize: FONT_SIZE.sm, fontWeight: '700', lineHeight: 19 },
+  stepAr: { color: UI.muted, fontSize: FONT_SIZE.xs, marginTop: SPACING.xxs },
+  criticalTag: {
+    color: COLORS.warning,
+    fontSize: FONT_SIZE.xs,
+    fontWeight: '800',
+    marginTop: SPACING.xs,
+  },
+  stepNote: { color: UI.muted, fontSize: FONT_SIZE.xs, lineHeight: 16, marginTop: SPACING.xs },
   skillRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
-    padding: 14,
+    gap: SPACING.md,
+    padding: SPACING.lg,
     borderRadius: RADIUS.md,
     borderWidth: 1,
     borderColor: whiteAlpha(0.08),
     backgroundColor: COLORS.glassFaint,
   },
-  skillTitle: { color: UI.text, fontSize: 14, fontWeight: '800' },
-  skillSub: { color: UI.muted, fontSize: 12, marginTop: 2 },
-  skillComp: { color: COLORS.cyan, fontSize: 11, marginTop: 3 },
-  actions: { gap: 10 },
-  ghost: {
-    paddingVertical: 12,
-    borderRadius: RADIUS.md,
-    borderWidth: 1,
-    borderColor: whiteAlpha(0.14),
-    alignItems: 'center',
-  },
-  ghostText: { color: UI.muted, fontSize: 13.5, fontWeight: '700' },
+  skillTitle: { color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
+  skillSub: { color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.xxs },
+  skillComp: { color: COLORS.cyan, fontSize: FONT_SIZE.xs, marginTop: SPACING.xs },
+  actions: { gap: SPACING.md },
 });

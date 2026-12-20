@@ -30,8 +30,6 @@ import { ForumProvider } from '../state/ForumContext';
 import { ProgressProvider } from '../state/ProgressContext';
 import { StoreProvider } from '../state/StoreContext';
 import { ProfileProvider } from '../state/ProfileContext';
-import { OwnerProvider } from '../state/OwnerContext';
-import OwnerScreen from './OwnerScreen';
 
 const stubNav = { goBack: () => {}, navigate: () => {} } as never;
 
@@ -58,9 +56,7 @@ function renderWithProviders(element: React.ReactElement) {
       <ProgressProvider>
         <ForumProvider>
           <StoreProvider>
-            <ProfileProvider>
-              <OwnerProvider>{element}</OwnerProvider>
-            </ProfileProvider>
+            <ProfileProvider>{element}</ProfileProvider>
           </StoreProvider>
         </ForumProvider>
       </ProgressProvider>,
@@ -76,7 +72,9 @@ describe('New screens render', () => {
     expect(texts).toContain('Critical Care (ICU)');
     expect(texts.join(' ')).toMatch(/not live doctors/);
     expect(texts.join(' ')).not.toMatch(/\d+(\.\d+)?[KM] subscribers/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('DoctorChannelsScreen detail: title, honest label, 16 real channels, no fake doctors', () => {
@@ -90,7 +88,9 @@ describe('New screens render', () => {
     // No fake subscriber counts (the honest note mentions the word
     // "subscribers" only to say none exist — check for a count, not the word).
     expect(texts.join(' ')).not.toMatch(/\d+(\.\d+)?K subscribers/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('LibraryScreen live view: real featured DKA content and no invented ratings or counts', () => {
@@ -100,7 +100,9 @@ describe('New screens render', () => {
     expect(texts.join(' ')).toMatch(/\d+\s+Lessons/);
     expect(texts.join(' ')).not.toMatch(/4\.8|12\.4K|\(1\.2k\)/);
     expect(texts).toContain('Care plan');
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('LibraryBrowse: title, 296 real items, featured DKA content', () => {
@@ -111,7 +113,9 @@ describe('New screens render', () => {
     expect(texts.join(' ')).toMatch(/Knowledge Builds/);
     expect(texts).toContain('DKA: Diabetic Ketoacidosis');
     expect(texts.join(' ')).toMatch(/\d{3,}\s+real resources/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('CommunityScreen: title, groups, events, top contributors', () => {
@@ -123,7 +127,9 @@ describe('New screens render', () => {
     expect(texts).toContain('Upcoming Events');
     expect(texts).toContain('Top Contributors');
     expect(texts.join(' ')).toMatch(/Daily Challenge/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });
 
@@ -131,25 +137,43 @@ describe('CLOSE screens render with their fixes', () => {
   it('ForumScreen shows Top Contributors from real activity', () => {
     const r = renderWithProviders(<ForumDetail navigation={stubNav} />);
     expect(allText(r.root)).toContain('Top Contributors');
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
     const d = renderWithProviders(<ForumScreen navigation={stubNav} />);
     const t = allText(d.root).join(' ');
-    expect(t).toMatch(/[Dd]emo|[Ss]ample/);
+    expect(t).toMatch(/Opening Community/); // Forum route redirects to Community (v88+)
     expect(t).not.toMatch(/842|1\.2K/);
-    d.unmount();
+    TestRenderer.act(() => {
+      d.unmount();
+    });
     const r2 = renderWithProviders(<ForumScreen navigation={stubNav} />);
-    r2.unmount();
+    TestRenderer.act(() => {
+      r2.unmount();
+    });
   });
 
-  it('QuizzesScreen shows real states and the Exams/Practice/By Level tabs', () => {
+  it('QuizzesScreen shows real states and the real bank-composition filters', () => {
     const r = renderWithProviders(<QuizzesScreen navigation={stubNav} />);
     const texts = allText(r.root);
     // The "Exams & Quizzes" title is part of the design artwork, not live text.
-    for (const tab of ['All', 'Quizzes', 'Exams', 'Practice', 'By Level']) {
+    for (const tab of [
+      'All · 1,482',
+      'Lesson Practice · 718',
+      'Mastery Expansion · 751',
+      'Exams & Specialty · 13',
+    ]) {
       expect(texts).toContain(tab);
     }
     expect(texts).toContain('Not started');
-    r.unmount();
+    expect(texts).toContain('26,770');
+    expect(texts).toContain('Questions');
+    expect(texts).toContain('Quiz sets');
+    // Curriculum order: Level 1 opens the list, DKA (Level 14) does not.
+    expect(texts.join(' ')).not.toContain('DKA & Distinctive Presentations');
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('LearningPathScreen is the live lessons path with all 18 levels', () => {
@@ -158,7 +182,9 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts.join(' ')).toMatch(/18 Levels|Learning Path/);
     expect(texts.join(' ')).toMatch(/All 18 levels/);
     expect(texts.join(' ')).toMatch(/Level 18/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('HomeScreen shows the search bar and Up Next without invented dates', () => {
@@ -167,19 +193,9 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts).toContain('Welcome back,');
     expect(texts).toContain('Up Next');
     expect(texts).not.toContain('Upcoming Exams');
-    r.unmount();
-  });
-
-  it('OwnerScreen gives an unverified device only a generic refusal', () => {
-    const r = renderWithProviders(<OwnerScreen navigation={stubNav} />);
-    const texts = allText(r.root);
-    // No server owner identity on this device: nothing reveals the
-    // console exists, and there is no PIN setup to claim it with.
-    expect(texts).toContain('Not available');
-    expect(texts.join(' ')).not.toMatch(/Owner Console|Create the owner PIN/);
-    expect(texts).not.toContain('Platform content');
-    expect(texts).not.toContain('Data management');
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 
   it('StoreScreen shows wishlist hearts and the reference catalog', () => {
@@ -189,19 +205,31 @@ describe('CLOSE screens render with their fixes', () => {
     expect(texts.join(' ')).toMatch(/Reference Catalog \(24\)/);
     expect(texts.join(' ')).not.toMatch(/Special Offers/);
     expect(texts.join(' ')).toMatch(/Wishlist \(0\)/);
-    r.unmount();
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });
 
 describe('Store live screen', () => {
-  it('renders the live store with a real cart badge hook and shell targets', () => {
+  it('renders the live store with a real cart badge hook and shell targets', async () => {
     const r = renderWithProviders(<StoreScreen navigation={stubNav} />);
     const labels: string[] = [];
-    (r.root as unknown as { findAll: (f: (n: { props: Record<string, unknown> }) => boolean) => unknown }).findAll((n) => {
+    (
+      r.root as unknown as {
+        findAll: (f: (n: { props: Record<string, unknown> }) => boolean) => unknown;
+      }
+    ).findAll((n) => {
       if (typeof n.props.accessibilityLabel === 'string') labels.push(n.props.accessibilityLabel);
       return false;
     });
     // v5 store: native shell with the menu button; products come from the real catalogue.
     expect(labels).toContain('Open menu');
+    await TestRenderer.act(async () => {
+      await new Promise((res) => setTimeout(res, 100));
+    });
+    TestRenderer.act(() => {
+      r.unmount();
+    });
   });
 });

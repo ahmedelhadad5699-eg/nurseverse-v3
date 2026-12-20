@@ -3,33 +3,32 @@ import React, { useMemo, useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import type { NavigationProp } from '@react-navigation/native';
 import type { RootStackParamList, TabParamList } from '../navigation/types';
-import { QUIZ_INDEX } from '../data/catalog-index';
-import { SPECIALTY_TRACKS } from '../data/specialties';
-import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { QUIZ_INDEX } from '../data/lessonIndex';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
+import { CONTENT_WIDTH, COLORS, FONT_SIZE, SPACING } from '../theme';
 import { useForum } from '../state/ForumContext';
 import { useProfileOptional } from '../state/ProfileContext';
 import { useProgressOptional } from '../state/ProgressContext';
 import { deriveSpecialtyGroups, tagLabel, trendingTopics } from '../community/groups';
-import {
-  deriveMembers,
-  postAuthorKey,
-  searchCommunity,
-  trendingPosts,
-} from '../community/social';
+import { deriveMembers, postAuthorKey, searchCommunity, trendingPosts } from '../community/social';
 import PostCard from '../community/PostCard';
+import ActivationPanel from '../community/ActivationPanel';
 import { ForumNotificationsPanel, MemberProfilePanel } from '../community/ForumPanels';
 import { isFeatureEnabled } from '../config/featureFlags';
 import { computeTopContributors } from '../utils/community';
 import { nextUnattemptedSet } from '../utils/quizStates';
 import Card from '../components/Card';
+import Button from '../components/Button';
 import Chip from '../components/Chip';
 import EmptyState from '../components/EmptyState';
 import ScreenShell from '../components/ScreenShell';
 import SearchBar from '../components/SearchBar';
+import { ForumDetail } from './ForumScreen';
 import SectionHeader from '../components/SectionHeader';
 
 type AppNavigation = NavigationProp<
-  RootStackParamList & TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
+  RootStackParamList &
+    TabParamList & { DoctorChannels: undefined; Community: undefined; Library: undefined }
 >;
 
 interface CommunityScreenProps {
@@ -38,7 +37,14 @@ interface CommunityScreenProps {
 
 type CommunityTab = 'Feed' | 'My Groups' | 'Trending' | 'Following' | 'Saved' | 'Notifications';
 
-const TABS: CommunityTab[] = ['Feed', 'My Groups', 'Trending', 'Following', 'Saved', 'Notifications'];
+const TABS: CommunityTab[] = [
+  'Feed',
+  'My Groups',
+  'Trending',
+  'Following',
+  'Saved',
+  'Notifications',
+];
 
 /**
  * Community hub (goal 5) — Facebook-like feed inside NurseVerse.
@@ -58,7 +64,7 @@ const TABS: CommunityTab[] = ['Feed', 'My Groups', 'Trending', 'Following', 'Sav
 export function CommunityDetail({ navigation }: CommunityScreenProps) {
   const forum = useForum();
   const { profile } = useProfileOptional();
-  const { quizAttempts } = useProgressOptional();
+  const { quizAttempts, activityDays } = useProgressOptional();
   const [tab, setTab] = useState<CommunityTab>('Feed');
   const [query, setQuery] = useState('');
   const [selectedGroupId, setSelectedGroupId] = useState<string | null>(null);
@@ -75,7 +81,13 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
     [forum.userPosts, forum.hiddenPostIds],
   );
   const groups = useMemo(
-    () => deriveSpecialtyGroups(SPECIALTY_TRACKS, myVisiblePosts, forum.joinedGroupIds, visiblePosts),
+    () =>
+      deriveSpecialtyGroups(
+        SPECIALTY_TRACK_INDEX,
+        myVisiblePosts,
+        forum.joinedGroupIds,
+        visiblePosts,
+      ),
     [myVisiblePosts, forum.joinedGroupIds, visiblePosts],
   );
   const myGroups = useMemo(() => groups.filter((g) => g.joined), [groups]);
@@ -106,7 +118,13 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
   const feedPosts = useMemo(() => {
     let list = [...visiblePosts];
     if (tab === 'Trending') {
-      const ranked = trendingPosts(list, forum.replies, forum.myReactions, forum.shareCounts, list.length);
+      const ranked = trendingPosts(
+        list,
+        forum.replies,
+        forum.myReactions,
+        forum.shareCounts,
+        list.length,
+      );
       const score = new Map(ranked.map((t) => [t.post.id, t.score]));
       list = list
         .filter((p) => (score.get(p.id) ?? 0) > 0)
@@ -226,8 +244,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
           <Text style={styles.bannerSub}>
             {groups.length} specialty groups · {visiblePosts.length} real post
             {visiblePosts.length === 1 ? '' : 's'} in the feed · {myGroups.length} group
-            {myGroups.length === 1 ? '' : 's'} joined · {forum.followedAuthorKeys.length}{' '}
-            following · {forum.savedPostIds.length} saved
+            {myGroups.length === 1 ? '' : 's'} joined · {forum.followedAuthorKeys.length} following
+            · {forum.savedPostIds.length} saved
             {forum.unreadNotifications > 0
               ? ` · ${forum.unreadNotifications} unread notification${forum.unreadNotifications === 1 ? '' : 's'}`
               : ''}
@@ -238,14 +256,12 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
               ? 'خلاصة تمريض حقيقية — مزامنة المجتمع مفعّلة ومنشوراتك تُشارك مع المتعلمين المسجلين.'
               : 'خلاصة تمريض حقيقية — منشوراتك محفوظة على هذا الجهاز حتى تسجّل الدخول ويتم تفعيل خادم المجتمع.'}
           </Text>
-          <TouchableOpacity
-            activeOpacity={0.85}
-            style={[sharedStyles.primaryButton, styles.bannerButton]}
+          <Button
+            label="Open the Forum ›"
+            size="lg"
+            style={styles.bannerButton}
             onPress={openForum}
-            accessibilityRole="button"
-          >
-            <Text style={sharedStyles.primaryButtonText}>Open the Forum ›</Text>
-          </TouchableOpacity>
+          />
         </Card>
 
         {isFeatureEnabled('competitions') ? (
@@ -263,6 +279,20 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
           </Card>
         ) : null}
 
+        <ActivationPanel
+          profile={profile}
+          myPostCount={myVisiblePosts.length}
+          joinedGroupCount={myGroups.length}
+          followedCount={forum.followedAuthorKeys.length}
+          followableMemberCount={members.filter((m) => !m.isMe).length}
+          groups={groups}
+          activityDays={activityDays}
+          quizAttemptDatesISO={Object.values(quizAttempts).map((a) => a.dateISO)}
+          onOpenProfile={() => navigation?.navigate('Profile')}
+          onOpenForum={openForum}
+          onToggleJoinGroup={forum.toggleJoinGroup}
+        />
+
         <SearchBar
           value={query}
           onChangeText={setQuery}
@@ -272,7 +302,9 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
         {searching ? (
           <View>
             <SectionHeader title="Search results" />
-            {search.posts.length === 0 && search.groups.length === 0 && search.people.length === 0 ? (
+            {search.posts.length === 0 &&
+            search.groups.length === 0 &&
+            search.people.length === 0 ? (
               <EmptyState
                 title="No matches"
                 message="Nothing in the real feed, groups or members matches that search yet."
@@ -376,31 +408,28 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
                     <Text style={styles.rowSub}>
                       {selectedGroup.tagline} · {selectedGroup.totalPostCount} post
                       {selectedGroup.totalPostCount === 1 ? '' : 's'} in this group ·{' '}
-                      {selectedGroup.lessonCount} lessons · {selectedGroup.quizCount} quiz sets
+                      {selectedGroup.lessonCount} pathway lessons · {selectedGroup.quizCount} quiz
+                      sets
                     </Text>
                     <View style={styles.groupFeedActions}>
-                      <TouchableOpacity
-                        style={selectedGroup.joined ? styles.joinedButton : styles.joinButton}
+                      <Button
+                        variant={selectedGroup.joined ? 'secondary' : 'primary'}
+                        size="sm"
+                        selected={selectedGroup.joined}
+                        label={selectedGroup.joined ? 'Joined ✓ — tap to leave' : 'Join group'}
                         onPress={() => forum.toggleJoinGroup(selectedGroup.id)}
-                        accessibilityRole="button"
-                        accessibilityState={{ selected: selectedGroup.joined }}
                         accessibilityLabel={
                           selectedGroup.joined
                             ? `Leave ${selectedGroup.name}`
                             : `Join ${selectedGroup.name}`
                         }
-                      >
-                        <Text style={selectedGroup.joined ? styles.joinedText : styles.joinText}>
-                          {selectedGroup.joined ? 'Joined ✓ — tap to leave' : 'Join group'}
-                        </Text>
-                      </TouchableOpacity>
-                      <TouchableOpacity
-                        style={styles.smallAction}
+                      />
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        label="All posts ✕"
                         onPress={() => setSelectedGroupId(null)}
-                        accessibilityRole="button"
-                      >
-                        <Text style={styles.smallActionText}>All posts ✕</Text>
-                      </TouchableOpacity>
+                      />
                     </View>
                   </Card>
                 ) : null}
@@ -415,8 +444,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
         <SectionHeader title="Popular Groups" />
         <Text style={styles.sectionNote}>
           Specialty groups derived from the real catalog tracks — lesson, quiz and post counts are
-          real. Member counts are not shown: membership is private to each learner, so no count
-          is invented.
+          real. Member counts are not shown: membership is private to each learner, so no count is
+          invented.
         </Text>
         <View style={styles.groupGrid}>
           {groups.map((g) => (
@@ -424,35 +453,30 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
               <Text style={styles.rowTitle}>{g.name}</Text>
               <Text style={styles.rowSubAr}>{g.nameAr}</Text>
               <Text style={styles.rowSub}>
-                {g.lessonCount} lessons · {g.quizCount} quiz set{g.quizCount === 1 ? '' : 's'} ·{' '}
-                {g.totalPostCount} post{g.totalPostCount === 1 ? '' : 's'} in the feed ·{' '}
-                {g.myPostCount} by you
+                {g.lessonCount} pathway lessons · {g.quizCount} quiz set
+                {g.quizCount === 1 ? '' : 's'} · {g.totalPostCount} post
+                {g.totalPostCount === 1 ? '' : 's'} in the feed · {g.myPostCount} by you
               </Text>
               <View style={styles.groupFeedActions}>
-                <TouchableOpacity
-                  style={g.joined ? styles.joinedButton : styles.joinButton}
+                <Button
+                  variant={g.joined ? 'secondary' : 'primary'}
+                  size="sm"
+                  selected={g.joined}
+                  label={g.joined ? 'Joined ✓' : 'Join'}
                   onPress={() => forum.toggleJoinGroup(g.id)}
-                  accessibilityRole="button"
-                  accessibilityState={{ selected: g.joined }}
                   accessibilityLabel={g.joined ? `Leave ${g.name}` : `Join ${g.name}`}
-                >
-                  <Text style={g.joined ? styles.joinedText : styles.joinText}>
-                    {g.joined ? 'Joined ✓' : 'Join'}
-                  </Text>
-                </TouchableOpacity>
-                <TouchableOpacity
-                  style={styles.smallAction}
+                />
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  selected={selectedGroupId === g.id}
+                  label={selectedGroupId === g.id ? 'Showing — tap to clear' : 'Group feed ›'}
                   onPress={() => {
                     setSelectedGroupId(selectedGroupId === g.id ? null : g.id);
                     setTab('Feed');
                   }}
-                  accessibilityRole="button"
                   accessibilityLabel={`Show posts in ${g.name}`}
-                >
-                  <Text style={styles.smallActionText}>
-                    {selectedGroupId === g.id ? 'Showing — tap to clear' : 'Group feed ›'}
-                  </Text>
-                </TouchableOpacity>
+                />
               </View>
             </Card>
           ))}
@@ -488,17 +512,16 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
                     </Text>
                   </TouchableOpacity>
                   {!member.isMe ? (
-                    <TouchableOpacity
-                      style={following ? styles.joinedButton : styles.joinButton}
+                    <Button
+                      variant={following ? 'secondary' : 'primary'}
+                      size="sm"
+                      selected={following}
+                      label={following ? 'Following ✓' : '+ Follow'}
                       onPress={() => forum.toggleFollowAuthor(member.key, member.name)}
-                      accessibilityRole="button"
-                      accessibilityState={{ selected: following }}
-                      accessibilityLabel={following ? `Unfollow ${member.name}` : `Follow ${member.name}`}
-                    >
-                      <Text style={following ? styles.joinedText : styles.joinText}>
-                        {following ? 'Following ✓' : '+ Follow'}
-                      </Text>
-                    </TouchableOpacity>
+                      accessibilityLabel={
+                        following ? `Unfollow ${member.name}` : `Follow ${member.name}`
+                      }
+                    />
                   ) : null}
                 </View>
               </Card>
@@ -561,8 +584,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
           >
             <Text style={styles.eventTitle}>Daily Challenge — {dailyChallenge.title}</Text>
             <Text style={styles.eventSub}>
-              {dailyChallenge.questionCount ?? 0} questions · {dailyChallenge.category} · your
-              next unattempted quiz set. No date is shown because the app sets no exam dates.
+              {dailyChallenge.questionCount ?? 0} questions · {dailyChallenge.category} · your next
+              unattempted quiz set. No date is shown because the app sets no exam dates.
             </Text>
             <Text style={styles.eventAction}>Take the challenge ›</Text>
           </Card>
@@ -598,8 +621,8 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
           ))
         )}
         <Text style={styles.sectionNote}>
-          Ranked from your own activity only — other learners are not ranked under one shared
-          name, so nobody is credited with someone else&apos;s posts.
+          Ranked from your own activity only — other learners are not ranked under one shared name,
+          so nobody is credited with someone else&apos;s posts.
         </Text>
       </View>
     </ScreenShell>
@@ -607,55 +630,97 @@ export function CommunityDetail({ navigation }: CommunityScreenProps) {
 }
 
 const styles = StyleSheet.create({
-  column: { width: '100%', maxWidth: 760, alignSelf: 'center' },
-  bannerCard: { backgroundColor: COLORS.surface2, borderColor: COLORS.cyan, marginBottom: SPACING.md },
+  column: { width: '100%', maxWidth: CONTENT_WIDTH.focus, alignSelf: 'center' },
+  bannerCard: {
+    backgroundColor: COLORS.surface2,
+    borderColor: COLORS.cyan,
+    marginBottom: SPACING.md,
+  },
   bannerTitle: { color: COLORS.text, fontSize: FONT_SIZE.xl, fontWeight: '800', lineHeight: 28 },
   bannerSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.sm },
-  bannerSubAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, textAlign: 'right', marginTop: 4 },
+  bannerSubAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xs,
+  },
   bannerButton: { marginTop: SPACING.md, alignSelf: 'flex-start' },
   competitionCard: { borderColor: COLORS.cyan, marginBottom: SPACING.md },
   competitionTitle: { color: COLORS.cyan, fontSize: FONT_SIZE.lg, fontWeight: '800' },
-  competitionSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.sm },
-  competitionSubAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, textAlign: 'right', marginTop: 4 },
-  competitionAction: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700', marginTop: SPACING.sm },
+  competitionSub: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: SPACING.sm,
+  },
+  competitionSubAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xs,
+  },
+  competitionAction: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    marginTop: SPACING.sm,
+  },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm, marginVertical: SPACING.md },
-  resultLabel: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800', marginVertical: SPACING.sm },
+  resultLabel: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '800',
+    marginVertical: SPACING.sm,
+  },
   rowCard: { marginBottom: SPACING.sm },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21 },
-  rowSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, marginTop: 2 },
-  rowSubAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, textAlign: 'right', marginTop: 2 },
+  rowSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, marginTop: SPACING.xxs },
+  rowSubAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: SPACING.xxs,
+  },
   groupGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
   groupCard: { flexGrow: 1, flexBasis: 320, minWidth: 0, marginBottom: SPACING.sm },
   groupFeedCard: { borderColor: COLORS.cyan, marginBottom: SPACING.md },
-  groupFeedActions: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm, marginTop: SPACING.sm },
-  joinButton: {
-    minHeight: 44, justifyContent: 'center', backgroundColor: COLORS.cyan,
-    borderRadius: RADIUS.pill, paddingHorizontal: SPACING.lg,
+  groupFeedActions: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: SPACING.sm,
+    marginTop: SPACING.sm,
   },
-  joinText: { color: COLORS.background, fontSize: FONT_SIZE.sm, fontWeight: '800' },
-  joinedButton: {
-    minHeight: 44, justifyContent: 'center', borderWidth: 1, borderColor: COLORS.cyan,
-    borderRadius: RADIUS.pill, paddingHorizontal: SPACING.lg, backgroundColor: COLORS.cyanDim,
-  },
-  joinedText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '800' },
-  smallAction: {
-    minHeight: 44, justifyContent: 'center', borderWidth: 1, borderColor: COLORS.border,
-    borderRadius: RADIUS.pill, paddingHorizontal: SPACING.md, backgroundColor: COLORS.surface,
-  },
-  smallActionText: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700' },
   peopleRow: { flexDirection: 'row', alignItems: 'center', gap: SPACING.sm },
   peopleMain: { flex: 1, minWidth: 0, minHeight: 44, justifyContent: 'center' },
-  sectionNote: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginBottom: SPACING.sm },
+  sectionNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginBottom: SPACING.sm,
+  },
   eventCard: { marginBottom: SPACING.sm, borderColor: COLORS.cyan },
   eventTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '800' },
-  eventSub: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700', marginTop: 4 },
-  eventAction: { color: COLORS.cyan, fontSize: FONT_SIZE.sm, fontWeight: '700', marginTop: SPACING.sm },
+  eventSub: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    marginTop: SPACING.xs,
+  },
+  eventAction: {
+    color: COLORS.cyan,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    marginTop: SPACING.sm,
+  },
 });
 
 export default function CommunityScreen({ navigation }: CommunityScreenProps) {
-  return (
-    <DetailFrame title="Community" navigation={navigation} current="Community">
-      <CommunityDetail navigation={navigation} />
-    </DetailFrame>
-  );
+  // Owner decision 2026-12-18: Community is the Facebook-like social
+  // section, in NurseVerse navy/cyan identity. Forum redirects here.
+  return <ForumDetail navigation={navigation as never} />;
 }

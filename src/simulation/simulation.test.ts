@@ -78,9 +78,7 @@ describe('code blue engine — protocol sequence', () => {
   });
 
   it('PEA after second shock must not be shocked', () => {
-    let s = perfectRun();
-    // perfectRun ends in ROSC; rebuild to the PEA moment instead.
-    s = createScenario();
+    let s = createScenario();
     s = applyAction(s, 'checkResponse');
     s = applyAction(s, 'callHelp');
     s = applyAction(s, 'toggleCompressions');
@@ -166,7 +164,11 @@ describe('vitals model', () => {
   it('ETCO2 and perfusion rise with compressions, fall when paused', () => {
     let v = { ...INITIAL_VITALS };
     for (let i = 0; i < 60; i += 1) {
-      v = tickVitals(v, { rhythm: 'vf', compressionsOn: true, ventilating: true, secondsSinceEpinephrine: null }, 1);
+      v = tickVitals(
+        v,
+        { rhythm: 'vf', compressionsOn: true, ventilating: true, secondsSinceEpinephrine: null },
+        1,
+      );
     }
     const duringCpr = v;
     expect(duringCpr.perfusion).toBeGreaterThan(60);
@@ -175,7 +177,11 @@ describe('vitals model', () => {
     expect(duringCpr.heartRate).toBeNull(); // VF has no organised rate
 
     for (let i = 0; i < 30; i += 1) {
-      v = tickVitals(v, { rhythm: 'vf', compressionsOn: false, ventilating: true, secondsSinceEpinephrine: null }, 1);
+      v = tickVitals(
+        v,
+        { rhythm: 'vf', compressionsOn: false, ventilating: true, secondsSinceEpinephrine: null },
+        1,
+      );
     }
     expect(v.perfusion).toBeLessThan(duringCpr.perfusion);
     expect(v.etco2).toBeLessThan(duringCpr.etco2);
@@ -184,7 +190,11 @@ describe('vitals model', () => {
   it('ROSC vitals: ETCO2 jumps, SpO2 returns, sinus rate shown', () => {
     let v: Vitals = { perfusion: 70, etco2: 18, spo2: null, heartRate: null };
     for (let i = 0; i < 60; i += 1) {
-      v = tickVitals(v, { rhythm: 'sinus', compressionsOn: false, ventilating: true, secondsSinceEpinephrine: 120 }, 1);
+      v = tickVitals(
+        v,
+        { rhythm: 'sinus', compressionsOn: false, ventilating: true, secondsSinceEpinephrine: 120 },
+        1,
+      );
     }
     expect(v.etco2).toBeGreaterThan(32);
     expect(v.spo2).not.toBeNull();
