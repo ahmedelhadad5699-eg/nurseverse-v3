@@ -102,7 +102,7 @@ export const FLASHCARD_DECKS: FlashcardDeck[] = [
     id: 'deck-presentations',
     title: 'Distinctive Presentations',
     titleAr: 'العرض المميز للأمراض',
-    description: 'One distinctive presentation per disease — name the disease from its hallmark sign.',
+    description: 'One or two distinctive presentations per disease — name the disease from its hallmark sign.',
     descriptionAr: 'عرض مميز واحد لكل مرض — سمِّ المرض من علامته المميزة.',
     cards: [
       {

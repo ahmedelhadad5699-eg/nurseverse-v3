@@ -6,7 +6,7 @@
 // lesson bodies. The remediation path is what turns a weak competency into a
 // concrete next action.
 
-import { LESSON_INDEX, QUIZ_INDEX } from './catalog-index';
+import { LESSON_INDEX, QUIZ_INDEX } from './lessonIndex';
 import { COMPETENCIES, competenciesForLessonId, competenciesForSet, type CompetencyId } from '../engine/competency';
 import { SKILLS } from './skills';
 import { SCENARIOS, scenarioCompetencies } from './scenarios';

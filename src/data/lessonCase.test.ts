@@ -11,11 +11,16 @@ import type { Lesson, LessonCase } from './types';
 
 const contentDir = join(__dirname, '..', '..', 'public', 'content');
 
-// Lesson count per level, and the levels whose whole set of cases is written.
-const LEVEL_COUNTS: Record<string, number> = {
-  '05': 44, '06': 42, '07': 42, '08': 44, '09': 44, '10': 42, '11': 40, '12': 40,
+// Openable-lesson count per level (718 curriculum + 33 legacy/specialty
+// = 751, legacy lessons counted under the level they open in), and the
+// levels whose whole set of cases is written. Phase 23: the rollout
+// reached every level — all 751 lessons carry a full-bar case, thin
+// enrichment cases deepened at merge time (enrichment/caseDeepening.ts).
+const LEVEL_COUNTS: Record<number, number> = {
+  1: 32, 2: 34, 3: 38, 4: 45, 5: 60, 6: 42, 7: 42, 8: 46, 9: 44,
+  10: 42, 11: 42, 12: 40, 13: 42, 14: 48, 15: 42, 16: 40, 17: 36, 18: 36,
 };
-const COMPLETED_LEVELS = ['05', '06', '07', '08', '09', '10', '11', '12'];
+const COMPLETED_LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
 
 
 function allLessons(): Lesson[] {
@@ -54,14 +59,13 @@ describe('lesson case blocks', () => {
   });
 
   it('covers each completed level in full, and never exceeds a level count', () => {
-    const byLevel: Record<string, number> = {};
+    const byLevel: Record<number, number> = {};
     for (const lesson of withCase) {
-      const level = lesson.id.split('-')[1].slice(1);
-      byLevel[level] = (byLevel[level] ?? 0) + 1;
+      byLevel[lesson.level] = (byLevel[lesson.level] ?? 0) + 1;
     }
     for (const [level, count] of Object.entries(byLevel)) {
-      expect(LEVEL_COUNTS[level]).toBeDefined();
-      expect(count).toBeLessThanOrEqual(LEVEL_COUNTS[level]);
+      expect(LEVEL_COUNTS[Number(level)]).toBeDefined();
+      expect(count).toBeLessThanOrEqual(LEVEL_COUNTS[Number(level)]);
     }
     for (const level of COMPLETED_LEVELS) expect(byLevel[level]).toBe(LEVEL_COUNTS[level]);
   });
