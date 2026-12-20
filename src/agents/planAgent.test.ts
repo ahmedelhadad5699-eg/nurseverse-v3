@@ -49,8 +49,22 @@ const quizSet = (id: string): QuizSet => ({
   description: '',
   category: 'Quiz',
   questions: [
-    { id: `${id}-q1`, question: 'Q?', options: ['A', 'B'], correctIndex: 0, explanation: 'E', explanationAr: 'ت' },
-    { id: `${id}-q2`, question: 'Q?', options: ['A', 'B'], correctIndex: 0, explanation: 'E', explanationAr: 'ت' },
+    {
+      id: `${id}-q1`,
+      question: 'Q?',
+      options: ['A', 'B'],
+      correctIndex: 0,
+      explanation: 'E',
+      explanationAr: 'ت',
+    },
+    {
+      id: `${id}-q2`,
+      question: 'Q?',
+      options: ['A', 'B'],
+      correctIndex: 0,
+      explanation: 'E',
+      explanationAr: 'ت',
+    },
   ],
 });
 
@@ -79,8 +93,13 @@ describe('planAgent — week helpers', () => {
 
   it('returns 7 dates starting on Monday', () => {
     expect(weekDates('2026-11-30')).toEqual([
-      '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03',
-      '2026-12-04', '2026-12-05', '2026-12-06',
+      '2026-11-30',
+      '2026-12-01',
+      '2026-12-02',
+      '2026-12-03',
+      '2026-12-04',
+      '2026-12-05',
+      '2026-12-06',
     ]);
   });
 });
@@ -137,9 +156,7 @@ describe('planAgent — buildWeekPlan', () => {
   });
 
   it('plans no lessons when everything is complete', () => {
-    const plan = buildWeekPlan(
-      baseInput({ completedLessonIds: new Set(['l1', 'l2', 'l3']) }),
-    );
+    const plan = buildWeekPlan(baseInput({ completedLessonIds: new Set(['l1', 'l2', 'l3']) }));
     expect(plan.days.flatMap((d) => d.tasks).filter((t) => t.kind === 'lesson')).toEqual([]);
   });
 
@@ -158,12 +175,18 @@ describe('planAgent — buildWeekPlan', () => {
     // "still learning") form today's review task — and it is done,
     // because the review work happened today.
     const reviewedToday: CardReview = {
-      cardId: 'c1', ease: 2.3, intervalDays: 0, repetitions: 0,
-      nextReviewDay: TODAY, lastReviewedDay: TODAY,
+      cardId: 'c1',
+      ease: 2.3,
+      intervalDays: 0,
+      repetitions: 0,
+      nextReviewDay: TODAY,
+      lastReviewedDay: TODAY,
     };
-    const plan = buildWeekPlan(baseInput({
-      cardReviews: { c1: reviewedToday, c2: { ...reviewedToday, cardId: 'c2' } },
-    }));
+    const plan = buildWeekPlan(
+      baseInput({
+        cardReviews: { c1: reviewedToday, c2: { ...reviewedToday, cardId: 'c2' } },
+      }),
+    );
     const task = todayPlan(plan, TODAY)?.tasks.find((t) => t.kind === 'review');
     expect(task?.itemCount).toBe(2);
     expect(task?.reviewedCount).toBe(2);
@@ -173,8 +196,12 @@ describe('planAgent — buildWeekPlan', () => {
 
   it('schedules already-planned reviews on their real next-review day', () => {
     const review: CardReview = {
-      cardId: 'c1', ease: 2.5, intervalDays: 1, repetitions: 1,
-      nextReviewDay: '2026-12-03', lastReviewedDay: TODAY,
+      cardId: 'c1',
+      ease: 2.5,
+      intervalDays: 1,
+      repetitions: 1,
+      nextReviewDay: '2026-12-03',
+      lastReviewedDay: TODAY,
     };
     const review2: CardReview = { ...review, cardId: 'c2' };
     const plan = buildWeekPlan(baseInput({ cardReviews: { c1: review, c2: review2 } }));
@@ -209,7 +236,8 @@ describe('planAgent — buildWeekPlan', () => {
       }),
     );
     expect(
-      donePlan.days.find((d) => d.date === '2026-12-02')?.tasks.find((t) => t.kind === 'quiz')?.done,
+      donePlan.days.find((d) => d.date === '2026-12-02')?.tasks.find((t) => t.kind === 'quiz')
+        ?.done,
     ).toBe(true);
   });
 
@@ -233,7 +261,10 @@ describe('planAgent — buildWeekPlan', () => {
     const week2 = buildWeekPlan(baseInput({ lessons, weekOffset: 1 }));
     expect(week2.weekNumber).toBe(2);
     expect(week2.weekStart).toBe('2026-12-07');
-    const ids = week2.days.flatMap((d) => d.tasks).filter((t) => t.kind === 'lesson').map((t) => t.lessonId);
+    const ids = week2.days
+      .flatMap((d) => d.tasks)
+      .filter((t) => t.kind === 'lesson')
+      .map((t) => t.lessonId);
     expect(ids).toEqual(['l8', 'l9']);
   });
 

@@ -2,19 +2,32 @@
 
 A real, offline-first nursing education app in code (Expo React Native + TypeScript),
 built from the 25 reference screenshots in `assets/design-reference/`.
+**Developers:** start at [`docs/DEVELOPER-ONBOARDING.md`](docs/DEVELOPER-ONBOARDING.md) (setup, folder map, deploy, audio ownership, known limits).
+
 
 **Theme:** dark navy `#04101F` + glowing cyan `#00E5FF`, Android + desktop friendly.
 **Language:** English first, with an Arabic explanation under each educational item.
 
 ## What it includes
 
-- **Home / Dashboard** — welcome, Level 4 · 65% progress ring, quick actions,
-  current lesson, learning levels, community, upcoming exams
-- **Lessons** — 13 lessons across 5 levels (Foundations, Anatomy & Physiology,
-  Microbiology & Infection Control, Health Assessment, Pharmacology / Critical Care),
-  incl. a full DKA lesson; progress is tracked and persisted
-- **NCLEX Quizzes** — 3 sets / 30 questions with EN + AR explanations and scores
-- **Flashcards** — 5 decks / 62 cards, tap-to-flip, Know / Still-learning mastery
+- **Home / Dashboard** — organised sections (resume, quick actions, today's
+  pulse, practice, 18 learning levels, discover, community), Arabic-aware
+  search over lessons, diseases and quizzes; responsive Android → desktop
+- **Lessons** — 718 curriculum lessons across 18 levels + 33 foundation/
+  specialty lessons = 751 openable, each with objectives, sections, a
+  bilingual clinical scenario, summary, references, quiz, teach-back and a
+  mind map; progress is tracked and persisted
+- **Questions** — 26,770 questions in 1,482 sets (8,746 authored with
+  per-option EN/AR explanations + 18,024 mastery-expansion questions
+  generated from lesson content), smart adaptive engine, confidence-aware
+  remediation and spaced repetition
+- **Flashcards** — 751 lesson decks / 16,796 derived cards + 15 authored
+  decks / 122 cards, FSRS scheduling, tap-to-flip mastery
+- **Exam courses** — 7 complete courses (NCLEX-RN/PN, SCFHS/SNLE, DHA, DOH,
+  MOHAP, Gulf Prometric) with weekly units, real lesson/quiz links, dated
+  study plans and honest readiness (no pass guarantees)
+- **Simulations** — 11 playable clinical simulations with debriefs linked
+  to real lessons and questions
 - **Clinical Tools** — 10 bedside calculators: IV drip rate, BMI, GCS, anion gap,
   creatinine clearance (Cockcroft–Gault), maintenance fluids (4-2-1), MAP,
   corrected calcium, Parkland, ideal body weight (Devine)
@@ -32,8 +45,8 @@ built from the 25 reference screenshots in `assets/design-reference/`.
   next action on Home)
 - **Specialty tracks** — 10 tracks (ICU, Emergency, Pediatrics,
   Obstetrics, Mental Health, Community Health, Surgery, Oncology,
-  Dialysis & Nephrology, Home Care), 20 lessons, 40 quiz
-  questions, 36 flashcards; see ROADMAP.md for Waves 2–3
+  Dialysis & Nephrology, Home Care), each a full staged pathway of real
+  lessons (22–53 per track) plus its own lessons, quiz and deck
 - **Progress** — completed lessons, quiz best scores and flashcard mastery,
   persisted locally with AsyncStorage
 
@@ -46,14 +59,16 @@ built from the 25 reference screenshots in `assets/design-reference/`.
   stored as base64 text (`*.b64`, same folder) because the GitHub
   connector only transports UTF-8 text; restore the originals with
   `sh scripts/decode-design-reference.sh` (byte-identical, verified).
-- No server, no paid services, no API keys anywhere in the code.
+- Backend: Supabase (auth with confirmed Gmail/Google/Facebook only, RLS on
+  every table, community/competition sync). No paid services; no secret
+  keys in the client bundle.
 
 ## Specialty tracks
 
 Waves 1–2 add ten specialty tracks (`src/data/specialties.ts`,
 `src/data/specialties-wave2.ts`, `src/data/specialties-wave2b.ts`), each
-with 2 lessons, 1 quiz set of 4 questions and 1 flashcard deck of 6
-cards:
+each with 2 specialty lessons, 1 quiz set of 10 questions, 1 flashcard
+deck of 6 cards, and a full staged pathway of linked curriculum lessons:
 
 - **Critical Care (ICU)** — ABCDE assessment, early warning, mechanical
   ventilation basics
@@ -78,8 +93,8 @@ shows its lessons, quizzes and decks with your progress. See
    `src/data/specialties.ts`, following the existing shape:
    `id`, `name`, `nameAr`, `tagline`, `taglineAr`, `description`,
    `descriptionAr`, `standards` (e.g. `['NCLEX', 'QSEN', 'ICN', 'WHO']`),
-   `lessons` (2 lessons, 2 sections each, EN + AR), `quizSets`
-   (1 set of 4 questions, EN + AR explanations) and `decks` (1 deck of
+   `lessons` (2 specialty lessons, EN + AR), `quizSets`
+   (1 set of 10 questions, EN + AR explanations) and `decks` (1 deck of
    6 cards, EN + AR backs).
 2. Prefix every new id with the track id (e.g. lessons `icu-01`,
    quiz sets `icu-quiz-01`, decks `icu-deck-01`) so ids stay unique
@@ -116,10 +131,8 @@ App.tsx                    Entry — ProgressProvider + AppNavigator
 app.json                   Expo config (web output: single)
 src/theme.ts               Colors, spacing, shared styles
 src/components/           ScreenShell, Card, ProgressRing, SearchBar, Chip, ...
-src/screens/             17 screens (Home, Lessons, LessonDetail, Quizzes,
-                         QuizRunner, Flashcards, FlashcardDeck, Tools,
-                         Calculator, DKACarePlan, Diseases, DiseaseDetail,
-                         Store, Forum, More, Specialties, SpecialtyDetail)
+src/screens/             71 screen files (Home, Learn, Quizzes, Flashcards,
+                         Tools, Specialties, Community, simulations, ...)
 src/navigation/          types.ts + AppNavigator (bottom tabs + stack)
 src/agents/               Study Coach (spaced repetition), Adaptive Quiz,
                          Progress agent — pure functions + agents.test.ts
@@ -127,7 +140,7 @@ src/state/               ProgressContext (AsyncStorage persistence),
                          StoreContext (cart + library), ForumContext
                          (posts, replies, likes)
 src/data/                types, lessons, quizzes, flashcards, diseases,
-                         dka, forum, store, specialties (6 tracks),
+                         dka, forum, store, specialties (10 tracks),
                          catalog (unified lookup) — all typed, all local
 ROADMAP.md               Specialty waves 1–3 + standards + honest limits
 scripts/                 decode-design-reference.sh (restore *.b64 images)
@@ -143,12 +156,12 @@ assets/design-reference/ The 25 reference screenshots
 - **No native Android APK is produced here.** The code is ready for it, but an
   APK needs EAS Build or a local Android SDK, neither of which is in this VM.
   The Expo web export is built and verified (HTTP 200).
-- **Store has no real payment or shipping and Forum has no server** —
-  the cart/library and all posts live only on this device (AsyncStorage);
-  uninstalling the app loses them. Prices are reference values only.
-- **Agents are local heuristics, not AI models** — spaced repetition,
-  missed-question ordering and streak math run entirely on-device from
-  the learner's own stored progress; no cloud, no accounts.
+- **Store has no real payment or shipping** — prices are reference
+  values only. Forum/community sync to the Supabase backend when
+  signed in; local progress also persists on-device.
+- **In-app agents are local heuristics** — spaced repetition,
+  missed-question ordering and streak math run on-device from the
+  learner's own stored progress. Accounts/sync use Supabase.
 - **No music / video generation** — this is a study app, not a media studio.
 - **Piper/voice and heavy video models are not part of this app.**
 - Install note: `npm install` fails in this VM (`EPERM: chown`); `bun install`

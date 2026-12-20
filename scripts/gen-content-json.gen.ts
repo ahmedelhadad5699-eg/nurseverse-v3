@@ -18,6 +18,9 @@ test('generate public/content/chunk-N.json', async () => {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const sizes: { level: number; bytes: number }[] = [];
   for (const level of [0, ...LEVEL_NUMBERS]) {
+    // Phase 20: LOADERS apply the enrichment overlay (deepening
+    // sections etc.), so web chunks carry the same merged lessons
+    // learners see natively — previously chunks missed enrichment.
     const bundle = await LOADERS[level]();
     const json = JSON.stringify({ level, lessons: bundle.lessons, quizzes: bundle.quizzes });
     fs.writeFileSync(path.join(OUT_DIR, `chunk-${level}.json`), json);

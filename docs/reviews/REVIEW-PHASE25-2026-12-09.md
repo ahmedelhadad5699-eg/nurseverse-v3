@@ -1,0 +1,7 @@
+# Phase 25 review — 2026-12-09
+- Question depth batch: 192 -> 480 questions / 40 sets (+288: triage, primary survey, airway, BLS, ALS, shock, defibrillation, ECG, arrest rhythms, hypovolaemic/cardiogenic shock, respiratory failure, CAD, NSTEMI, hypertension, arrhythmias, DVT, chest drains, therapeutic index, interactions, stewardship, opioids, antihypertensives, diuretics), per-option bilingual rationales + vignettes, zero Q/A changes, no invented doses (test-enforced). Remaining: 8,266 of 8,746 — batches continue set-by-set.
+- Tech: service worker cache split (shell v12 / content v1), scoped cache deletion (was wiping other apps' caches on shared origin), legacy migration preserving downloads, scoped lookups, offline 503 instead of rejected respondWith, 206 never cached; 8 new SW tests + bundle-audit guards.
+- Blank-pages incident (Ahmed live): stale v11 cache-first serving same-name AppEntry whose chunk map changed mid-publish. Fixed by SW v12 publish; verified live: index 200, all 50 lazy screen chunks 200, quiz chunk 1,121,969 bytes, sw.js shell-v12/content-v1 live. Learners may need close/reopen once for SW update.
+- Tests: questionDepth 3/3, screens+offline 17/17, tsc clean, web build exported.
+- Publish: gh-pages quiz chunk b41c98c, AppEntry abd087d, sw/404 123a376, index c82d767 last; verified live.
+- Honest evaluation: content 8.4, design 8.3, pedagogy 8.9, tech 9.1, community 3.6, monetization 3.2, global 7.1 -> 7.0/10 live. Ceiling unchanged: real users, payment decision, doctors review.

@@ -23,6 +23,8 @@ import type { ForumPost, ForumReply } from '../data/types';
 import type { SpecialtyGroup } from './groups';
 import { isGroupTag } from './groups';
 import type { PostReport } from './moderation';
+import type { PostType } from './postTypes';
+import { isSafePublicHttpsUrl } from '../security/urlSafety';
 
 /* ------------------------------------------------------------------ */
 /* Reactions                                                           */
@@ -183,12 +185,35 @@ export function deriveMembers(
 export interface PostExtras {
   /** https image URL or a capped data: URL picked on web. Local-only until storage sync exists. */
   imageUri?: string;
+  videoUri?: string;
+  feeling?: string;
   imageAlt?: string;
   /** Set when this post is an in-app repost/share of another post. */
   sharedFromId?: string;
   sharedFromTitle?: string;
   sharedFromAuthor?: string;
   createdAtISO?: string;
+  /**
+   * v97 post type as chosen in the composer. The type also travels as
+   * a `type:<type>` tag so other clients derive it pre-migration
+   * (see postTypes.derivePostType); extras win for on-device posts.
+   */
+  postType?: PostType;
+  /** Poll option labels (2–6), kept locally so the author's poll
+   *  renders even before db/schema-v5.9 is applied server-side. */
+  pollOptions?: string[];
+  /** Server option row ids aligned with pollOptions, once synced. */
+  pollOptionIds?: string[];
+  /** True only after the option rows really landed on the server. */
+  pollSynced?: boolean;
+  /** Index of my poll vote on this device; undefined = not voted. */
+  myPollVote?: number;
+  /**
+   * Local vote counts by option index — this device's own recorded
+   * vote only, never other people's. The UI labels these on-device;
+   * shared results come from forum_poll_votes via remote.fetchPoll.
+   */
+  pollVotes?: Record<number, number>;
 }
 
 export const IMAGE_DATA_URL_MAX = 1_400_000; // ~1 MB image as base64
@@ -196,10 +221,17 @@ export const IMAGE_DATA_URL_MAX = 1_400_000; // ~1 MB image as base64
 export function validateImageUri(uri: string): { ok: boolean; error?: string } {
   const value = (uri ?? '').trim();
   if (!value) return { ok: false, error: 'No image was given.' };
-  if (/^https:\/\/[^\s]+$/i.test(value)) return { ok: true };
+  // Safe PUBLIC https only (no embedded credentials / host spoofing,
+  // no loopback/LAN/metadata hosts): a learner-supplied image URL must
+  // never point another learner's device at an internal service.
+  // https://trusted.example@evil.example/x.png must not load.
+  if (isSafePublicHttpsUrl(value)) return { ok: true };
   if (/^data:image\/(png|jpe?g|webp|gif);base64,[a-z0-9+/=]+$/i.test(value)) {
     if (value.length > IMAGE_DATA_URL_MAX) {
-      return { ok: false, error: 'That image is too large to save on this device (max about 1 MB).' };
+      return {
+        ok: false,
+        error: 'That image is too large to save on this device (max about 1 MB).',
+      };
     }
     return { ok: true };
   }
@@ -327,9 +359,7 @@ export function unansweredPosts(
   posts: ForumPost[],
   replies: Record<string, ForumReply[]>,
 ): ForumPost[] {
-  return posts.filter(
-    (post) => post.comments + (replies[post.id] ?? []).length === 0,
-  );
+  return posts.filter((post) => post.comments + (replies[post.id] ?? []).length === 0);
 }
 
 /* ------------------------------------------------------------------ */
@@ -342,20 +372,133 @@ export interface CommunitySearchResults {
   people: MemberProfile[];
 }
 
+/**
+ * Search normalization for English + Arabic: case/diacritic-insensitive,
+ * and Arabic letter variants fold together (إ/أ/آ→ا, ة→ه, ى→ي, ؤ→و,
+ * ئ→ي, tatweel and harakat dropped) so "العنايه" finds "العناية".
+ */
+export function normalizeSearchText(text: string): string {
+  return (text ?? '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\u064b-\u0652\u0640]/g, '')
+    .replace(/[إأآ]/g, 'ا')
+    .replace(/ة/g, 'ه')
+    .replace(/ى/g, 'ي')
+    .replace(/ؤ/g, 'و')
+    .replace(/ئ/g, 'ي')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export interface SearchTerm {
+  /** Normalized term text (no leading #). */
+  text: string;
+  /** True for #tag terms, which match topic tags only. */
+  tagOnly: boolean;
+}
+
+/** Split a query into AND terms; `#nclex` is a tag-only term. */
+export function parseSearchTerms(query: string): SearchTerm[] {
+  return (query ?? '')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((raw) => ({
+      text: normalizeSearchText(raw.replace(/^#+/, '')),
+      tagOnly: raw.startsWith('#'),
+    }))
+    .filter((term) => term.text.length > 0);
+}
+
+/**
+ * Every term must match somewhere real on the post: title, body,
+ * Arabic body, author, role or topic tags (#terms: tags only).
+ * An empty query matches everything (it is a filter, not a search).
+ */
+export function matchesPostSearch(post: ForumPost, query: string): boolean {
+  const terms = parseSearchTerms(query);
+  if (terms.length === 0) return true;
+  const fields = [post.title, post.body, post.bodyAr ?? '', post.author, post.role].map(
+    normalizeSearchText,
+  );
+  const tags = post.tags.filter((t) => !isGroupTag(t)).map(normalizeSearchText);
+  return terms.every((term) =>
+    term.tagOnly
+      ? tags.some((tag) => tag.includes(term.text))
+      : fields.some((field) => field.includes(term.text)) ||
+        tags.some((tag) => tag.includes(term.text)),
+  );
+}
+
+export interface PostFilterCriteria {
+  query?: string;
+  /** Specialty group tag (specialty:<track>); 'All'/undefined = every group. */
+  groupId?: string;
+  /** Only posts the learner wrote (post.mine, or author key 'me'). */
+  mineOnly?: boolean;
+  /** Only posts with an attached image (ids from post extras). */
+  withImageOnly?: boolean;
+  imagePostIds?: ReadonlySet<string> | string[];
+}
+
+/** Pure feed filter behind Forum search + filter chips. Order preserved. */
+export function filterPosts(posts: ForumPost[], criteria: PostFilterCriteria): ForumPost[] {
+  const imageIds =
+    criteria.imagePostIds instanceof Set
+      ? criteria.imagePostIds
+      : new Set(criteria.imagePostIds ?? []);
+  return posts.filter((post) => {
+    if (criteria.groupId && criteria.groupId !== 'All' && !post.tags.includes(criteria.groupId)) {
+      return false;
+    }
+    if (criteria.mineOnly && postAuthorKey(post) !== 'me') return false;
+    if (criteria.withImageOnly && !imageIds.has(post.id)) return false;
+    return matchesPostSearch(post, criteria.query ?? '');
+  });
+}
+
+export interface HighlightSegment {
+  text: string;
+  highlighted: boolean;
+}
+
+/**
+ * Split text into highlighted/plain segments for the literal query
+ * terms (case-insensitive). Arabic-variant matches still filter the
+ * feed; they just may not paint, which is honest rather than wrong.
+ */
+export function splitHighlight(text: string, query: string): HighlightSegment[] {
+  const terms = parseSearchTerms(query)
+    .map((t) => t.text)
+    .filter((t) => t.length >= 2)
+    .sort((a, b) => b.length - a.length);
+  if (!text || terms.length === 0) return [{ text, highlighted: false }];
+  const escaped = terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const pattern = new RegExp(`(${escaped.join('|')})`, 'gi');
+  return text
+    .split(pattern)
+    .filter((part) => part.length > 0)
+    .map((part) => ({
+      text: part,
+      highlighted: terms.includes(normalizeSearchText(part)),
+    }));
+}
+
 export function searchCommunity(
   query: string,
   posts: ForumPost[],
   groups: SpecialtyGroup[],
   people: MemberProfile[],
 ): CommunitySearchResults {
-  const q = normalizeAuthorName(query);
-  if (!q) return { posts: [], groups: [], people: [] };
-  const matches = (...fields: string[]) =>
-    fields.some((f) => (f ?? '').toLowerCase().includes(q));
+  const terms = parseSearchTerms(query);
+  if (terms.length === 0) return { posts: [], groups: [], people: [] };
+  const matches = (...fields: string[]) => {
+    const normalized = fields.map(normalizeSearchText);
+    return terms.every((term) => !term.tagOnly && normalized.some((f) => f.includes(term.text)));
+  };
   return {
-    posts: posts.filter((p) =>
-      matches(p.title, p.body, p.author, p.role, ...p.tags.filter((t) => !isGroupTag(t))),
-    ),
+    posts: posts.filter((p) => matchesPostSearch(p, query)),
     groups: groups.filter((g) => matches(g.name, g.nameAr, g.tagline, g.taglineAr)),
     people: people.filter((m) => matches(m.name, m.role)),
   };
@@ -366,12 +509,7 @@ export function searchCommunity(
 /* ------------------------------------------------------------------ */
 
 export type ForumNotificationKind =
-  | 'reply-to-my-post'
-  | 'group-post'
-  | 'published'
-  | 'report-recorded'
-  | 'follow'
-  | 'shared';
+  'reply-to-my-post' | 'group-post' | 'published' | 'report-recorded' | 'follow' | 'shared';
 
 export interface ForumNotification {
   id: string;
@@ -487,13 +625,7 @@ export function deriveModerationQueue(
 /* ------------------------------------------------------------------ */
 
 export type SyncQueueKind =
-  | 'reaction'
-  | 'follow'
-  | 'unfollow'
-  | 'share'
-  | 'image'
-  | 'reply-parent'
-  | 'save';
+  'reaction' | 'follow' | 'unfollow' | 'share' | 'image' | 'reply-parent' | 'save';
 
 export interface SyncQueueItem {
   id: string;

@@ -17,8 +17,20 @@ test('routing still picks the specialist for the question', () => {
 });
 
 test('a weak competency produces the full remediation chain', () => {
-  let records = addEvidence([], { competencyId: 'medication-safety', source: 'question', sourceId: 'q', score: 30, atISO: NOW });
-  records = addEvidence(records, { competencyId: 'medication-safety', source: 'exam', sourceId: 'e', score: 40, atISO: NOW });
+  let records = addEvidence([], {
+    competencyId: 'medication-safety',
+    source: 'question',
+    sourceId: 'q',
+    score: 30,
+    atISO: NOW,
+  });
+  records = addEvidence(records, {
+    competencyId: 'medication-safety',
+    source: 'exam',
+    sourceId: 'e',
+    score: 40,
+    atISO: NOW,
+  });
   const states = allStates(records, NOW);
   const plan = planFor('I keep getting medication dose calculations wrong', { states });
   expect(plan.competencyIds).toContain('medication-safety');
@@ -28,8 +40,20 @@ test('a weak competency produces the full remediation chain', () => {
 });
 
 test('strong evidence keeps the plan short and says why', () => {
-  let records = addEvidence([], { competencyId: 'medication-safety', source: 'exam', sourceId: 'q', score: 95, atISO: NOW });
-  records = addEvidence(records, { competencyId: 'medication-safety', source: 'skill', sourceId: 's', score: 95, atISO: NOW });
+  let records = addEvidence([], {
+    competencyId: 'medication-safety',
+    source: 'exam',
+    sourceId: 'q',
+    score: 95,
+    atISO: NOW,
+  });
+  records = addEvidence(records, {
+    competencyId: 'medication-safety',
+    source: 'skill',
+    sourceId: 's',
+    score: 95,
+    atISO: NOW,
+  });
   const states = allStates(records, NOW);
   const plan = planFor('medication safety check before giving a drug', { states });
   expect(plan.steps.some((step) => step.kind === 'reassess')).toBe(false);
@@ -37,7 +61,9 @@ test('strong evidence keeps the plan short and says why', () => {
 });
 
 test('supporting agents are added for the named competency', () => {
-  const plan = planFor('How do I assess a deteriorating patient with a changing level of consciousness?');
+  const plan = planFor(
+    'How do I assess a deteriorating patient with a changing level of consciousness?',
+  );
   expect(plan.supportingAgents.length).toBeGreaterThanOrEqual(0);
   expect(plan.competencyIds.length).toBeGreaterThan(0);
 });

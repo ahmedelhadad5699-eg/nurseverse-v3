@@ -14,6 +14,7 @@
  */
 
 import type { ForumPost } from '../data/types';
+import { SPECIALTY_PATHWAY_COUNTS } from '../data/specialtyPathwayCounts';
 
 /** Minimal track shape this module needs (structural, so tests stay light). */
 export interface SpecialtyTrackLike {
@@ -77,7 +78,8 @@ export function deriveSpecialtyGroups(
       nameAr: track.nameAr,
       tagline: track.tagline,
       taglineAr: track.taglineAr,
-      lessonCount: track.lessons.length,
+      // Full pathway lessons (counts audit 2026-12-12), not the 2 intro lessons.
+      lessonCount: SPECIALTY_PATHWAY_COUNTS[track.id] ?? track.lessons.length,
       quizCount: track.quizSets.length,
       myPostCount: userPosts.filter((p) => p.tags.includes(id)).length,
       totalPostCount: visible.filter((p) => p.tags.includes(id)).length,

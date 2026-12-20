@@ -32,8 +32,8 @@ export const PREMIUM_FEATURES: PremiumFeature[] = [
   // --- Free today, and stays free ---
   {
     id: 'core-curriculum',
-    title: 'Full curriculum (18 levels · 718 lessons)',
-    titleAr: 'المنهج الكامل (18 مستوى · 718 درساً)',
+    title: 'Full curriculum (18 levels · 718 lessons + 33 specialty = 751 openable)',
+    titleAr: 'المنهج الكامل (18 مستوى · 718 درساً + 33 تخصصياً = 751 قابلاً للفتح)',
     description: 'Every lesson, English first with Arabic underneath.',
     descriptionAr: 'كل الدروس، بالإنجليزية أولاً والعربية تحتها.',
     tier: 'free',
@@ -74,7 +74,8 @@ export const PREMIUM_FEATURES: PremiumFeature[] = [
     id: 'cpd-self-tracking',
     title: 'CPD self-tracking log',
     titleAr: 'سجل تتبع ساعات التطوير المهني',
-    description: 'Your learning hours from real completed lessons and quizzes. Self-tracked, not accredited.',
+    description:
+      'Your learning hours from real completed lessons and quizzes. Self-tracked, not accredited.',
     descriptionAr: 'ساعات تعلمك من دروس واختبارات حقيقية أكملتها. تتبع ذاتي وليس معتمداً.',
     tier: 'free',
     status: 'available',
@@ -105,7 +106,8 @@ export const PREMIUM_FEATURES: PremiumFeature[] = [
     id: 'accredited-cpd-hours',
     title: 'Accredited CPD/CME hours',
     titleAr: 'ساعات تطوير مهني معتمدة',
-    description: 'Accredited hours through a licensed partner. Needs a partner before it can exist.',
+    description:
+      'Accredited hours through a licensed partner. Needs a partner before it can exist.',
     descriptionAr: 'ساعات معتمدة عبر شريك مرخص. تحتاج شريكاً قبل أن توجد.',
     tier: 'premium',
     status: 'planned',
@@ -148,11 +150,7 @@ export function premiumFeature(featureId: string): PremiumFeature | undefined {
 }
 
 export type PremiumGateReason =
-  | 'free'
-  | 'premium-active'
-  | 'premium-not-available'
-  | 'premium-required'
-  | 'unknown-feature';
+  'free' | 'premium-active' | 'premium-not-available' | 'premium-required' | 'unknown-feature';
 
 export interface PremiumGate {
   allowed: boolean;

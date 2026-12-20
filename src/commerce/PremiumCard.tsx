@@ -8,7 +8,7 @@
 import React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import Card from '../components/Card';
-import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { COLORS, FONT_SIZE, RADIUS, SPACING, TOUCH } from '../theme';
 import { useStore } from '../state/StoreContext';
 import { PREMIUM_FEATURES, canPurchasePremium, premiumGate } from './premium';
 import { blockerLabel } from './readiness';
@@ -27,7 +27,8 @@ export default function PremiumCard() {
           : 'Premium is not available yet. There is no subscription to buy and no payment is taken in this app — everything you can open today is free and stays free. Premium below is a plan, not a product.'}
       </Text>
       <Text style={styles.introAr}>
-        الاشتراك المميز غير متاح بعد — لا يوجد اشتراك للشراء ولا يتم أي دفع داخل التطبيق، وكل ما هو متاح اليوم مجاني وسيبقى مجانياً.
+        الاشتراك المميز غير متاح بعد — لا يوجد اشتراك للشراء ولا يتم أي دفع داخل التطبيق، وكل ما هو
+        متاح اليوم مجاني وسيبقى مجانياً.
       </Text>
 
       <Text style={styles.groupTitle}>Free — available now</Text>
@@ -61,7 +62,9 @@ export default function PremiumCard() {
           store.premiumInterest
             ? 'Remove my premium interest marker'
             : 'Mark that I am interested in premium'
-        } accessibilityRole="button">
+        }
+        accessibilityRole="button"
+      >
         <Text
           style={[
             styles.interestButtonText,
@@ -74,8 +77,8 @@ export default function PremiumCard() {
         </Text>
       </TouchableOpacity>
       <Text style={styles.note}>
-        This marker is saved on this device only. It is not sent anywhere, does not reserve a
-        price, and does not start a subscription.
+        This marker is saved on this device only. It is not sent anywhere, does not reserve a price,
+        and does not start a subscription.
       </Text>
       <Text style={styles.noteAr}>
         هذه العلامة محفوظة على هذا الجهاز فقط ولا تُرسل لأي مكان ولا تبدأ اشتراكاً.
@@ -105,8 +108,9 @@ const styles = StyleSheet.create({
   introAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: 4,
   },
   groupTitle: {
@@ -122,7 +126,13 @@ const styles = StyleSheet.create({
     borderBottomColor: COLORS.borderSoft,
   },
   rowTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700' },
-  rowAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, textAlign: 'right', marginTop: 2 },
+  rowAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: 2,
+  },
   rowBody: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 19, marginTop: 2 },
   statusLabel: {
     color: COLORS.warning,
@@ -131,6 +141,8 @@ const styles = StyleSheet.create({
     marginTop: 4,
   },
   interestButton: {
+    minHeight: TOUCH.min,
+    justifyContent: 'center',
     marginTop: SPACING.lg,
     borderRadius: RADIUS.pill,
     borderWidth: 1,
@@ -165,8 +177,9 @@ const styles = StyleSheet.create({
   noteAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.xs,
-    lineHeight: 17,
+    lineHeight: 20,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: 2,
   },
 });

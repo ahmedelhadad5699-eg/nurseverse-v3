@@ -9,6 +9,7 @@ import {
   daysBetween,
   dueByDeck,
   dueCards,
+  dueReviewedOutsideDecks,
   nextReviewFor,
 } from './studyCoach';
 import type { CardReview } from './studyCoach';
@@ -19,12 +20,7 @@ import {
   orderQuestions,
   recommendLessonForSet,
 } from './adaptiveQuiz';
-import {
-  computeStreak,
-  nextAction,
-  nextMilestone,
-  overallProgress,
-} from './progressAgent';
+import { computeStreak, nextAction, nextMilestone, overallProgress } from './progressAgent';
 import type { FlashcardDeck, Lesson, QuizQuestion } from '../data/types';
 
 const TODAY = '2026-12-02';
@@ -148,6 +144,24 @@ describe('studyCoach — dueCards', () => {
     };
     expect(dueCards(decks, reviews, TODAY)).toEqual([]);
   });
+
+  it('counts due reviewed lesson-deck cards outside the starter decks', () => {
+    const decks = [deck('d1', ['c1'])];
+    const mk = (cardId: string, nextReviewDay: string): CardReview => ({
+      cardId,
+      ease: 2.5,
+      intervalDays: 1,
+      repetitions: 1,
+      nextReviewDay,
+      lastReviewedDay: '2026-12-01',
+    });
+    const reviews = {
+      c1: mk('c1', '2026-12-01'), // in starter deck: not counted here
+      'lesson-card-1': mk('lesson-card-1', '2026-12-02'), // due today
+      'lesson-card-2': mk('lesson-card-2', '2026-12-09'), // future
+    };
+    expect(dueReviewedOutsideDecks(decks, reviews, TODAY)).toBe(1);
+  });
 });
 
 const question = (id: string): QuizQuestion => ({
@@ -162,12 +176,7 @@ const question = (id: string): QuizQuestion => ({
 describe('adaptiveQuiz', () => {
   it('puts previously-missed questions first, in original order', () => {
     const qs = [question('q1'), question('q2'), question('q3'), question('q4')];
-    expect(orderQuestions(qs, ['q3', 'q1']).map((q) => q.id)).toEqual([
-      'q1',
-      'q3',
-      'q2',
-      'q4',
-    ]);
+    expect(orderQuestions(qs, ['q3', 'q1']).map((q) => q.id)).toEqual(['q1', 'q3', 'q2', 'q4']);
   });
 
   it('returns the original order when nothing was missed', () => {
@@ -211,9 +220,7 @@ describe('adaptiveQuiz', () => {
 
 describe('progressAgent', () => {
   it('counts consecutive active days ending today', () => {
-    expect(
-      computeStreak(['2026-11-30', '2026-12-01', '2026-12-02'], TODAY),
-    ).toBe(3);
+    expect(computeStreak(['2026-11-30', '2026-12-01', '2026-12-02'], TODAY)).toBe(3);
   });
 
   it('keeps the streak alive when today is not active yet', () => {
@@ -262,10 +269,9 @@ describe('progressAgent', () => {
         streak: 3,
       }).kind,
     ).toBe('review');
-    expect(
-      nextAction({ dueCount: 0, nextLesson: { id: 'l1', title: 'L1' }, streak: 0 })
-        .kind,
-    ).toBe('lesson');
+    expect(nextAction({ dueCount: 0, nextLesson: { id: 'l1', title: 'L1' }, streak: 0 }).kind).toBe(
+      'lesson',
+    );
     expect(
       nextAction({
         dueCount: 0,

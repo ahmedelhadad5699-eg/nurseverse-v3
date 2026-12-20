@@ -1,0 +1,8 @@
+# Phase 27 review — 2026-12-09
+- Root cause (Ahmed screenshot, most screens "could not load", Learn tab): Learn/Curriculum was a lazy chunk; SW install precached all 51 chunks (~8 MB) saturating slow mobile data and starving on-demand chunk fetches; session-latch reload guard left Retry dead (re-importing stale hash).
+- Fix: Curriculum eager (Home/Welcome/SignIn/Learn = 4 eager, 53 lazy); precache entry+font only (lazy screens cache-first on first open); chunk auto-retry x2 backoff; reload guard timestamp-based (2 min) + Retry forces reload; shell v14 purges v13, content cache kept.
+- Publish constraint: entry must stay <~4.95 MB (413 above); More/PublicCertificate/ResetPassword/CreateAccount moved lazy to fit (entry 4,919,649 B). All-four-tabs eager (5,005,506 B) rejected 413.
+- Tests: full jest 194 suites/1,726 tests (3 initial failures: stale v13/registry expectations fixed, 1 flaky timeout passed on rerun); bundle-audit green (53 lazy/4 eager); tsc run before suite.
+- Publish gh-pages: lazy 9369088, entry 0139aaf, sw+404 b373f60, index 54e1204 last. Verified live after CDN lag: index AppEntry-e01a3484, sw shell-v14 precache 2 URLs, entry 200 4,919,649 B, 53/53 chunks 200, no Curriculum chunk (eager).
+- Honest scores: content 8.4, design 8.3, education 8.9, tech 9.2, community 3.6, monetization 3.2, global 7.1, avg ~7.0. Design/education/tech 10 today not honest: needs all-question explanations + voice completion + doctor review (education), real-user UX evidence (design), real-device testing (tech).
+- Pending: visible screenshots of main screens live (browser task by parent; subagent Chrome blocked by Hatch WebGL policy), Ahmed retest on device, source sync of changed files to main.

@@ -11,22 +11,25 @@
  * questions — a fresh device shows empty states that say so. Counts
  * come from real on-device items only. "Live" means the session's
  * question window is open right now (derived from its real start/end
- * timestamps); there is no audio/video stream and no multi-user sync
- * for this layer yet, and the copy says that instead of implying it.
+ * timestamps); there is no audio/video stream. Tip stories sync
+ * through forum_stories when the backend tables exist and the learner
+ * is signed in (Phase 21); until then they stay on this device and
+ * the copy says exactly that. Q&A sessions remain device-only.
  * Navy/cyan identity tokens only, English first, Arabic underneath.
  */
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import {
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
-} from 'react-native';
+import { ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import {
+  deleteRemoteStory,
+  fetchRemoteStories,
+  mergeRemoteStories,
+  publishRemoteStory,
+  type RemoteTipStory,
+} from './remote';
 import Card from '../components/Card';
 import EmptyState from '../components/EmptyState';
 import SectionHeader from '../components/SectionHeader';
@@ -90,6 +93,8 @@ function initials(name: string): string {
 
 export interface StoriesQaStore {
   loaded: boolean;
+  /** True only after a real server round-trip for stories succeeded. */
+  storiesSynced: boolean;
   state: StoriesQaState;
   /** Ticks every minute so expiry / live state re-derive honestly. */
   nowISO: string;
@@ -112,6 +117,7 @@ export interface StoriesQaStore {
 export function useStoriesQaStore(author = 'You'): StoriesQaStore {
   const [state, setState] = useState<StoriesQaState>(emptyStoriesQaState);
   const [loaded, setLoaded] = useState(false);
+  const [storiesSynced, setStoriesSynced] = useState(false);
   const [nowISO, setNowISO] = useState(() => new Date().toISOString());
   const hasLoadedRef = useRef(false);
   const stateRef = useRef(state);
@@ -121,10 +127,28 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
     let cancelled = false;
     (async () => {
       try {
-        const persisted = parseStoriesQaState(
-          await AsyncStorage.getItem(STORIES_QA_STORAGE_KEY),
-        );
+        const persisted = parseStoriesQaState(await AsyncStorage.getItem(STORIES_QA_STORAGE_KEY));
         if (!cancelled) setState(persisted);
+        // Phase 21: pull live server stories and merge (local wins by
+        // id, nothing local removed). Any failure — tables not applied
+        // yet, signed out, offline — leaves the device copy untouched
+        // and storiesSynced false, so the copy stays honest.
+        const remote = await fetchRemoteStories();
+        if (!cancelled && remote.ok) {
+          setStoriesSynced(true);
+          setState((prev) => ({
+            ...prev,
+            stories: mergeRemoteStories(prev.stories, remote.data, (story: RemoteTipStory) => ({
+              id: story.id,
+              author: story.mine ? author : 'NurseVerse member',
+              mine: story.mine,
+              text: story.text,
+              topic: story.topic,
+              createdAtISO: story.createdAtISO,
+              expiresAtISO: story.expiresAtISO,
+            })),
+          }));
+        }
       } catch {
         // Storage unavailable — start from the honest empty state.
       } finally {
@@ -162,6 +186,25 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
         const story = createTipStory(text, author, { topic });
         setState((prev) => addTipStory(prev, story));
         setNowISO(new Date().toISOString());
+        // Best-effort publish: on success the local copy adopts the
+        // server id/times; on any failure it simply stays device-only.
+        void publishRemoteStory(story.text, story.topic).then((result) => {
+          if (!result.ok) return;
+          setStoriesSynced(true);
+          setState((prev) => ({
+            ...prev,
+            stories: prev.stories.map((item) =>
+              item.id === story.id
+                ? {
+                    ...item,
+                    id: result.data.id,
+                    createdAtISO: result.data.createdAtISO,
+                    expiresAtISO: result.data.expiresAtISO,
+                  }
+                : item,
+            ),
+          }));
+        });
         return null;
       } catch (error) {
         return error instanceof Error ? error.message : 'That tip could not be posted.';
@@ -172,6 +215,9 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
 
   const deleteStory = useCallback((storyId: string) => {
     setState((prev) => removeTipStory(prev, storyId));
+    // Server copy too when it has one; local-only ids fail honestly
+    // inside deleteRemoteStory without a network call.
+    void deleteRemoteStory(storyId);
   }, []);
 
   const createSession = useCallback(
@@ -226,6 +272,7 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
 
   return {
     loaded,
+    storiesSynced,
     state,
     nowISO,
     addTip,
@@ -246,11 +293,14 @@ export function useStoriesQaStore(author = 'You'): StoriesQaStore {
 export function StoriesRailPanel({
   stories,
   nowISO,
+  storiesSynced = false,
   onAddTip,
   onDeleteStory,
 }: {
   stories: TipStory[];
   nowISO?: string;
+  /** True only after a real server round-trip; copy follows it. */
+  storiesSynced?: boolean;
   onAddTip: (text: string, topic?: string) => ActionResult;
   onDeleteStory?: (storyId: string) => void;
 }) {
@@ -277,14 +327,6 @@ export function StoriesRailPanel({
 
   return (
     <View>
-      <SectionHeader title={`Nursing tip stories${active.length > 0 ? ` (${active.length})` : ''}`} />
-      <Text style={styles.note}>
-        Short nursing tips that disappear 24 hours after posting. Saved on this device only until
-        community sync covers stories — nothing here is seeded or invented.
-      </Text>
-      <Text style={styles.noteAr}>
-        نصائح تمريض قصيرة تختفي بعد ٢٤ ساعة من نشرها. محفوظة على هذا الجهاز فقط حتى يشملها مزامنة المجتمع.
-      </Text>
       <ScrollView
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -296,13 +338,16 @@ export function StoriesRailPanel({
           onPress={() => setComposerOpen((open) => !open)}
           accessibilityRole="button"
           accessibilityState={{ expanded: composerOpen }}
-          accessibilityLabel={composerOpen ? 'Close add a tip' : 'Add a nursing tip story'}
+          accessibilityLabel={composerOpen ? 'إغلاق إنشاء القصة' : 'إنشاء قصة نصيحة تمريض'}
         >
-          <View style={[styles.storyCircle, styles.addCircle]}>
-            <Text style={styles.addGlyph}>+</Text>
+          <View style={styles.addCardTop}>
+            <Ionicons name="medical" size={54} color={COLORS.cyan} />
+            <Text style={styles.addCardBrandText}>NurseVerse</Text>
           </View>
-          <Text style={styles.railLabel}>Your tip</Text>
-          <Text style={styles.railMeta}>24h</Text>
+          <View style={styles.addPlus}>
+            <Ionicons name="add" size={26} color={COLORS.background} />
+          </View>
+          <Text style={styles.addCardLabel}>إنشاء قصة</Text>
         </TouchableOpacity>
         {active.map((story) => (
           <TouchableOpacity
@@ -314,17 +359,19 @@ export function StoriesRailPanel({
             accessibilityLabel={`Tip by ${story.author}: ${story.text}. ${storyTimeLeftLabel(story, now)}`}
           >
             <View
-              style={[
-                styles.storyCircle,
-                selectedId === story.id ? styles.storyCircleSelected : null,
-              ]}
+              style={[styles.storyCard, selectedId === story.id ? styles.storyCardSelected : null]}
             >
-              <Text style={styles.storyInitials}>{initials(story.author)}</Text>
+              <View style={styles.storyAvatar}>
+                <Text style={styles.storyInitials}>{initials(story.author)}</Text>
+              </View>
+              <Text style={styles.storyCardText} numberOfLines={4}>
+                {story.text}
+              </Text>
+              <Text style={styles.railLabel} numberOfLines={1}>
+                {story.mine ? 'أنت' : story.author}
+              </Text>
+              <Text style={styles.railMeta}>{storyTimeLeftLabel(story, now)}</Text>
             </View>
-            <Text style={styles.railLabel} numberOfLines={1}>
-              {story.mine ? 'You' : story.author}
-            </Text>
-            <Text style={styles.railMeta}>{storyTimeLeftLabel(story, now)}</Text>
           </TouchableOpacity>
         ))}
       </ScrollView>
@@ -371,12 +418,11 @@ export function StoriesRailPanel({
         </Card>
       ) : null}
 
-      {active.length === 0 && !composerOpen ? (
-        <EmptyState
-          title="No tip stories yet"
-          message="No one has posted a tip on this device in the last 24 hours. Tap “Your tip” to share the first real one — expired tips are removed, never recycled."
-        />
-      ) : null}
+      <Text style={styles.storiesNote}>
+        {storiesSynced
+          ? 'قصص نصائح حقيقية تختفي بعد 24 ساعة · متزامنة'
+          : 'قصص نصائح حقيقية تختفي بعد 24 ساعة · على هذا الجهاز حتى تفعيل المزامنة'}
+      </Text>
 
       {selected ? (
         <Card style={[styles.card, styles.selectedCard]}>
@@ -510,7 +556,7 @@ export function QaSessionsPanel({
   };
 
   return (
-    <View>
+    <View style={styles.qaPanel}>
       <SectionHeader
         title={`Live Q&A sessions${liveCount > 0 ? ` (${liveCount} live)` : ''}`}
         actionLabel={composerOpen ? 'Close' : 'Host a session'}
@@ -522,8 +568,9 @@ export function QaSessionsPanel({
         multi-user sync for sessions yet, and sessions live on this device.
       </Text>
       <Text style={styles.noteAr}>
-        استضف جلسة أسئلة محددة بوقت: الأسئلة تنتظر قبل الجلسة وأثناءها مرتبة بالتصويت الحقيقي. «مباشرة»
-        تعني أن نافذة الأسئلة مفتوحة الآن — لا يوجد بث صوت/فيديو أو مزامنة متعددة المستخدمين بعد.
+        استضف جلسة أسئلة محددة بوقت: الأسئلة تنتظر قبل الجلسة وأثناءها مرتبة بالتصويت الحقيقي.
+        «مباشرة» تعني أن نافذة الأسئلة مفتوحة الآن — لا يوجد بث صوت/فيديو أو مزامنة متعددة
+        المستخدمين بعد.
       </Text>
 
       {composerOpen ? (
@@ -796,16 +843,24 @@ export function QaSessionsPanel({
 /* Container: one-line integration for ForumScreen                     */
 /* ------------------------------------------------------------------ */
 
-export function StoriesQaPanels({ author = 'You' }: { author?: string }) {
+export function StoriesQaPanels({
+  author = 'You',
+  feedChildren,
+}: {
+  author?: string;
+  feedChildren?: React.ReactNode;
+}) {
   const store = useStoriesQaStore(author);
   return (
     <View>
       <StoriesRailPanel
         stories={store.state.stories}
         nowISO={store.nowISO}
+        storiesSynced={store.storiesSynced}
         onAddTip={store.addTip}
         onDeleteStory={store.deleteStory}
       />
+      {feedChildren}
       <QaSessionsPanel
         sessions={store.state.sessions}
         questions={store.state.questions}
@@ -826,17 +881,36 @@ const styles = StyleSheet.create({
   noteAr: {
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginBottom: SPACING.sm,
+  },
+  qaPanel: {
+    backgroundColor: COLORS.background,
+    marginHorizontal: 8,
+    marginTop: 8,
+    padding: 12,
+    borderRadius: 12,
   },
   card: { marginBottom: SPACING.sm },
   selectedCard: { borderColor: COLORS.cyan },
   liveCard: { borderColor: COLORS.cyan },
-  itemTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '700', lineHeight: 21, flexShrink: 1 },
+  itemTitle: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    fontWeight: '700',
+    lineHeight: 21,
+    flexShrink: 1,
+  },
   itemBody: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: 2 },
   itemMeta: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: 2 },
-  errorText: { color: COLORS.dangerText, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.sm },
+  errorText: {
+    color: COLORS.dangerText,
+    fontSize: FONT_SIZE.sm,
+    lineHeight: 20,
+    marginTop: SPACING.sm,
+  },
   charCount: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, textAlign: 'right', marginTop: 2 },
   multiline: { minHeight: 72, textAlignVertical: 'top', marginTop: SPACING.sm },
   submitButton: { marginTop: SPACING.md },
@@ -847,8 +921,86 @@ const styles = StyleSheet.create({
     marginTop: SPACING.md,
     marginBottom: SPACING.xs,
   },
-  rail: { flexDirection: 'row', gap: SPACING.md, paddingVertical: SPACING.sm },
-  railItem: { width: 72, minHeight: 44, alignItems: 'center' },
+  rail: {
+    direction: 'rtl',
+    flexDirection: 'row',
+    justifyContent: 'flex-start',
+    flexGrow: 1,
+    gap: 8,
+    paddingVertical: 8,
+    paddingHorizontal: 8,
+    backgroundColor: COLORS.surface,
+  },
+  railItem: {
+    width: 112,
+    height: 190,
+    borderRadius: 14,
+    backgroundColor: COLORS.surface,
+    borderWidth: 1,
+    borderColor: COLORS.borderSoft,
+    overflow: 'hidden',
+    alignItems: 'center',
+  },
+  addCardTop: {
+    width: '100%',
+    height: 128,
+    backgroundColor: COLORS.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  addCardBrand: { color: COLORS.cyan, fontSize: 54, fontWeight: '800' },
+  addCardBrandText: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '800' },
+  addPlus: {
+    width: 42,
+    height: 42,
+    borderRadius: 21,
+    backgroundColor: COLORS.cyan,
+    borderWidth: 4,
+    borderColor: COLORS.background,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: -21,
+  },
+  addCardLabel: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '800', marginTop: 4 },
+  storyCard: {
+    width: '100%',
+    height: '100%',
+    backgroundColor: COLORS.surface,
+    padding: 10,
+    alignItems: 'flex-end',
+  },
+  storyCardSelected: { borderWidth: 3, borderColor: COLORS.cyan },
+  storyAvatar: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    backgroundColor: COLORS.surface,
+    borderWidth: 3,
+    borderColor: COLORS.cyan,
+    alignItems: 'center',
+    justifyContent: 'center',
+    alignSelf: 'flex-end',
+  },
+  storyCardText: {
+    color: COLORS.text,
+    fontSize: FONT_SIZE.sm,
+    fontWeight: '700',
+    lineHeight: 19,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: 12,
+    flex: 1,
+  },
+  storiesNote: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.xs,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginBottom: 8,
+    paddingHorizontal: 12,
+    paddingTop: 6,
+    backgroundColor: COLORS.surface,
+  },
   storyCircle: {
     width: 60,
     height: 60,
@@ -861,16 +1013,16 @@ const styles = StyleSheet.create({
   },
   storyCircleSelected: { backgroundColor: COLORS.cyanDim },
   addCircle: { borderStyle: 'dashed', backgroundColor: COLORS.surface },
-  addGlyph: { color: COLORS.cyan, fontSize: FONT_SIZE.xl, fontWeight: '800' },
-  storyInitials: { color: COLORS.cyan, fontSize: FONT_SIZE.lg, fontWeight: '800' },
+  addGlyph: { color: COLORS.text, fontSize: 26, fontWeight: '800', lineHeight: 28 },
+  storyInitials: { color: COLORS.text, fontSize: FONT_SIZE.sm, fontWeight: '800' },
   railLabel: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xs,
-    fontWeight: '700',
-    marginTop: SPACING.xs,
-    maxWidth: 72,
+    fontWeight: '800',
+    maxWidth: 92,
+    textAlign: 'right',
   },
-  railMeta: { color: COLORS.mutedDark, fontSize: FONT_SIZE.xs, marginTop: 1 },
+  railMeta: { color: COLORS.textSoft, fontSize: FONT_SIZE.xs, marginTop: 1 },
   chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: SPACING.sm },
   chip: {
     minHeight: 44,

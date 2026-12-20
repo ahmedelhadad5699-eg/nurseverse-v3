@@ -1,5 +1,7 @@
 import { Linking } from 'react-native';
-import { OAUTH_REDIRECT, isBackendConfigured, webAppRedirectUrl } from './config';
+import { OAUTH_REDIRECT, SUPABASE_URL, isBackendConfigured, webAppRedirectUrl } from './config';
+import { isAllowedOAuthAuthorizeUrl } from '../security/safeUrl';
+import { GENERIC_AUTH_ERROR } from '../security/authHardening';
 import { getSupabase } from './supabase';
 import { parseOAuthReturn } from './oauthReturn';
 
@@ -11,7 +13,13 @@ export type SocialResult =
       name: string;
       email: string | null;
       /** Server session, so competency/owner code sees the same account. */
-      session: { accessToken: string; refreshToken?: string; userId: string; email: string } | null;
+      session: {
+        accessToken: string;
+        refreshToken?: string;
+        userId: string;
+        email: string;
+        provider?: 'google' | 'facebook';
+      } | null;
     }
   | { ok: false; reason: 'not-configured' | 'cancelled' | 'failed'; message: string };
 
@@ -24,7 +32,7 @@ export const PROVIDER_LABEL: Record<SocialProvider, string> = {
  * The OAuth return URL never names the provider, so remember which button
  * the learner tapped before the browser leaves for the provider page.
  * That is what lets a failed return say "Google sign-in didn't finish"
- * instead of blaming an email link. Web-only storage, short-lived, and
+ * instead of blaming an email link. Web-only sessionStorage (tab-scoped), short-lived, and
  * cleared as soon as the return is handled.
  */
 const PROVIDER_MEMORY_KEY = 'nurseverse.oauth-provider';
@@ -32,8 +40,8 @@ const PROVIDER_MEMORY_TTL_MS = 30 * 60 * 1000;
 
 export function rememberOAuthProvider(provider: SocialProvider): void {
   try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(
+    if (typeof window !== 'undefined' && window.sessionStorage) {
+      window.sessionStorage.setItem(
         PROVIDER_MEMORY_KEY,
         JSON.stringify({ provider, at: Date.now() }),
       );
@@ -45,12 +53,13 @@ export function rememberOAuthProvider(provider: SocialProvider): void {
 
 export function recalledOAuthProvider(): SocialProvider | null {
   try {
-    if (typeof window === 'undefined' || !window.localStorage) return null;
-    const raw = window.localStorage.getItem(PROVIDER_MEMORY_KEY);
+    if (typeof window === 'undefined' || !window.sessionStorage) return null;
+    const raw = window.sessionStorage.getItem(PROVIDER_MEMORY_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as { provider?: unknown; at?: unknown };
     if (parsed.provider !== 'google' && parsed.provider !== 'facebook') return null;
-    if (typeof parsed.at !== 'number' || Date.now() - parsed.at > PROVIDER_MEMORY_TTL_MS) return null;
+    if (typeof parsed.at !== 'number' || Date.now() - parsed.at > PROVIDER_MEMORY_TTL_MS)
+      return null;
     return parsed.provider;
   } catch {
     return null;
@@ -59,8 +68,8 @@ export function recalledOAuthProvider(): SocialProvider | null {
 
 export function clearRememberedOAuthProvider(): void {
   try {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.removeItem(PROVIDER_MEMORY_KEY);
+    if (typeof window !== 'undefined' && window.sessionStorage) {
+      window.sessionStorage.removeItem(PROVIDER_MEMORY_KEY);
     }
   } catch {
     // Nothing to clear if storage is unavailable.
@@ -76,7 +85,13 @@ export interface OAuthFinishError {
 export interface SocialIdentity {
   name: string;
   email: string | null;
-  session: { accessToken: string; refreshToken?: string; userId: string; email: string } | null;
+  session: {
+    accessToken: string;
+    refreshToken?: string;
+    userId: string;
+    email: string;
+    provider?: 'google' | 'facebook';
+  } | null;
 }
 
 interface Deps {
@@ -96,17 +111,21 @@ interface Deps {
  * about the user's provider account is stored beyond the name and email the
  * provider chose to share.
  */
-export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps> = {}): Promise<SocialResult> {
+export async function socialSignIn(
+  provider: SocialProvider,
+  deps: Partial<Deps> = {},
+): Promise<SocialResult> {
   const d: Deps = {
     configured: isBackendConfigured,
     authorizeUrl: async (p) => {
-      const supabase = getSupabase();
+      const supabase = await getSupabase();
       if (!supabase) return { error: 'Backend not configured' };
       const { data, error } = await supabase.auth.signInWithOAuth({
         provider: p,
         options: { redirectTo: webAppRedirectUrl() ?? OAUTH_REDIRECT, skipBrowserRedirect: true },
       });
-      if (error) return { error: error.message };
+      // Never echo the raw server message to the screen.
+      if (error) return { error: GENERIC_AUTH_ERROR };
       return { url: data?.url };
     },
     openUrl: (url) => {
@@ -134,7 +153,20 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
     return {
       ok: false,
       reason: 'failed',
-      message: auth.error ? `${PROVIDER_LABEL[provider]}: ${auth.error}` : `${PROVIDER_LABEL[provider]} could not start.`,
+      message: auth.error
+        ? `${PROVIDER_LABEL[provider]}: ${auth.error}`
+        : `${PROVIDER_LABEL[provider]} could not start.`,
+    };
+  }
+  // Open-redirect guard: only the Supabase project or the provider's
+  // own sign-in host may receive the learner from a sign-in button.
+  // Anything else (tampered/misconfigured authorize response, a
+  // javascript:/custom-scheme URL) is refused, never opened.
+  if (!isAllowedOAuthAuthorizeUrl(auth.url, SUPABASE_URL)) {
+    return {
+      ok: false,
+      reason: 'failed',
+      message: `${PROVIDER_LABEL[provider]} sign-in could not start safely. Try again, or sign in with email.`,
     };
   }
 
@@ -144,25 +176,45 @@ export async function socialSignIn(provider: SocialProvider, deps: Partial<Deps>
   try {
     await d.openUrl(auth.url);
   } catch {
-    return { ok: false, reason: 'failed', message: `Could not open the ${PROVIDER_LABEL[provider]} page.` };
+    return {
+      ok: false,
+      reason: 'failed',
+      message: `Could not open the ${PROVIDER_LABEL[provider]} page.`,
+    };
   }
 
   const returned = await d.waitForReturn();
   if (!returned) {
-    return { ok: false, reason: 'cancelled', message: `${PROVIDER_LABEL[provider]} sign-in was cancelled.` };
+    return {
+      ok: false,
+      reason: 'cancelled',
+      message: `${PROVIDER_LABEL[provider]} sign-in was cancelled.`,
+    };
   }
 
   const parsed = parseOAuthReturn(returned, webAppRedirectUrl() ?? OAUTH_REDIRECT);
   if (parsed.kind === 'error') {
-    return { ok: false, reason: 'failed', message: `${PROVIDER_LABEL[provider]}: ${parsed.message}` };
+    return {
+      ok: false,
+      reason: 'failed',
+      message: `${PROVIDER_LABEL[provider]}: ${parsed.message}`,
+    };
   }
   if (parsed.kind === 'none') {
-    return { ok: false, reason: 'failed', message: `${PROVIDER_LABEL[provider]} returned no sign-in.` };
+    return {
+      ok: false,
+      reason: 'failed',
+      message: `${PROVIDER_LABEL[provider]} returned no sign-in.`,
+    };
   }
 
   const finished = await d.finish(returned);
   if ('error' in finished) {
-    return { ok: false, reason: 'failed', message: `${PROVIDER_LABEL[provider]}: ${finished.error}` };
+    return {
+      ok: false,
+      reason: 'failed',
+      message: `${PROVIDER_LABEL[provider]}: ${finished.error}`,
+    };
   }
   return { ok: true, name: finished.name, email: finished.email, session: finished.session };
 }
@@ -208,7 +260,7 @@ async function finishSession(url: string): Promise<SocialIdentity | OAuthFinishE
     return { error: 'No sign-in code came back. Tap the provider button again to retry.' };
   }
 
-  const supabase = getSupabase();
+  const supabase = await getSupabase();
   if (!supabase) return { error: 'Backend not configured' };
 
   const { data: exchanged, error } = await supabase.auth.exchangeCodeForSession(parsed.code);
@@ -222,7 +274,8 @@ async function finishSession(url: string): Promise<SocialIdentity | OAuthFinishE
       error: verifierGone
         ? 'That sign-in attempt expired, or it was started in a different browser. Tap the provider button again and finish in this same browser.'
         : 'Sign-in could not be completed. Tap the provider button again to retry.',
-      detail: raw.slice(0, 180),
+      // Category only — the raw server text is not shown or stored.
+      detail: verifierGone ? 'code_exchange_expired_or_foreign' : 'code_exchange_failed',
     };
   }
 
@@ -230,6 +283,9 @@ async function finishSession(url: string): Promise<SocialIdentity | OAuthFinishE
   const user = data?.user;
   if (!user) return { error: 'Signed in, but the account details did not load.' };
 
+  const providerRaw = (user.app_metadata as { provider?: string } | undefined)?.provider;
+  if (providerRaw !== 'google' && providerRaw !== 'facebook')
+    return { error: 'Only Google or Facebook sign-in is allowed here.' };
   const meta = (user.user_metadata ?? {}) as Record<string, unknown>;
   const name =
     (typeof meta.full_name === 'string' && meta.full_name) ||
@@ -248,6 +304,7 @@ async function finishSession(url: string): Promise<SocialIdentity | OAuthFinishE
             refreshToken: session.refresh_token ?? undefined,
             userId: user.id,
             email: user.email,
+            provider: providerRaw,
           }
         : null,
   };

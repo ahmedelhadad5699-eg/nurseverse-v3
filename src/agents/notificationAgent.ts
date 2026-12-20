@@ -9,7 +9,7 @@
  * - streak at risk (no activity today and a live streak)
  * - milestones reached (lesson-completion % and streak days, from
  *   the Progress agent's own thresholds)
- * - new specialty tracks (the 6 real tracks, only while never opened)
+ * - new specialty tracks (the 10 real tracks, only while never opened)
  * - weakest quiz set to retry (last-attempt percentage below 100%)
  *
  * createdAt is derived, not invented: a due-review notification is
@@ -23,9 +23,9 @@
  * which of the current notifications are still unread.
  */
 
-import { SPECIALTY_TRACKS } from '../data/specialties';
+import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
 import type { FlashcardDeck } from '../data/types';
-import { dueByDeck, dueCards } from './studyCoach';
+import { dueByDeck, dueCards, dueReviewedOutsideDecks } from './studyCoach';
 import type { CardReview } from './studyCoach';
 import { computeStreak } from './progressAgent';
 import { buildReviewQueue, overdueDays } from './reviewQueue';
@@ -38,12 +38,7 @@ export const NOTIFICATION_READ_KEY = '@nurseverse/notifications/read-ids/v1';
 /** AsyncStorage key for the set of specialty track ids the user has opened. */
 export const SPECIALTY_OPENED_KEY = '@nurseverse/specialties/opened-ids/v1';
 
-export type NotificationKind =
-  | 'review'
-  | 'streak'
-  | 'milestone'
-  | 'specialty'
-  | 'quiz';
+export type NotificationKind = 'review' | 'streak' | 'milestone' | 'specialty' | 'quiz';
 
 export interface NotificationTarget {
   route: string;
@@ -101,8 +96,18 @@ export function notificationDayLabel(date: string, today: string): string {
   const diff = Math.round((t.getTime() - d.getTime()) / (24 * 60 * 60 * 1000));
   if (diff === 1) return 'Yesterday';
   const months = [
-    'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-    'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+    'Jan',
+    'Feb',
+    'Mar',
+    'Apr',
+    'May',
+    'Jun',
+    'Jul',
+    'Aug',
+    'Sep',
+    'Oct',
+    'Nov',
+    'Dec',
   ];
   return `${months[d.getUTCMonth()]} ${d.getUTCDate()}`;
 }
@@ -125,9 +130,7 @@ export function buildNotifications(input: NotificationInput): AppNotification[] 
   for (const group of groups) {
     const groupCards = due.filter((d) => d.deckId === group.deckId);
     // Most overdue card's real next-review day dates the notification.
-    const mostOverdue = groupCards.reduce((a, b) =>
-      a.overdueDays >= b.overdueDays ? a : b,
-    );
+    const mostOverdue = groupCards.reduce((a, b) => (a.overdueDays >= b.overdueDays ? a : b));
     const review = input.cardReviews[mostOverdue.card.id];
     const dueDay = review ? review.nextReviewDay : input.today;
     out.push({
@@ -144,11 +147,26 @@ export function buildNotifications(input: NotificationInput): AppNotification[] 
     });
   }
 
+  // 1a. Lesson-deck cards already studied and due today (outside
+  // the starter decks) — counts audit 2026-12-12.
+  const lessonDue = dueReviewedOutsideDecks(input.decks, input.cardReviews, input.today);
+  if (lessonDue > 0) {
+    out.push({
+      id: 'review:lesson-decks',
+      kind: 'review',
+      title: `Review due: ${lessonDue} lesson card${lessonDue === 1 ? '' : 's'}`,
+      titleAr: `مراجعة مستحقة: ${lessonDue} بطاقة دروس`,
+      body: `${lessonDue} flashcard${lessonDue === 1 ? '' : 's'} from your lessons ${lessonDue === 1 ? 'is' : 'are'} due for spaced repetition today.`,
+      bodyAr: 'بطاقات من دروسك مستحقة للمراجعة بالتكرار المتباعد اليوم.',
+      createdAt: atMidnight(input.today),
+      date: input.today,
+      route: 'Flashcards',
+    });
+  }
+
   // 1b. Smart Review: questions missed in quizzes that are due now. Dated on
   // the oldest due question's real due day, like the deck reviews above.
-  const smartDue = input.reviewItems
-    ? buildReviewQueue(input.reviewItems, input.today, 500)
-    : [];
+  const smartDue = input.reviewItems ? buildReviewQueue(input.reviewItems, input.today, 500) : [];
   if (smartDue.length) {
     const oldest = smartDue.reduce((a, b) =>
       overdueDays(a, input.today) >= overdueDays(b, input.today) ? a : b,
@@ -186,8 +204,7 @@ export function buildNotifications(input: NotificationInput): AppNotification[] 
 
   // 3. Milestones reached: lesson-completion % and streak days.
   const total = input.totalLessons;
-  const pct =
-    total > 0 ? Math.round((completed.size / total) * 100) : 0;
+  const pct = total > 0 ? Math.round((completed.size / total) * 100) : 0;
   for (const target of LESSON_MILESTONES) {
     if (pct >= target) {
       out.push({
@@ -219,8 +236,8 @@ export function buildNotifications(input: NotificationInput): AppNotification[] 
     }
   }
 
-  // 4. New specialty tracks: the 6 real tracks, only while never opened.
-  for (const track of SPECIALTY_TRACKS) {
+  // 4. New specialty tracks: the 10 real tracks, only while never opened.
+  for (const track of SPECIALTY_TRACK_INDEX) {
     if (opened.has(track.id)) continue;
     out.push({
       id: `specialty:${track.id}`,

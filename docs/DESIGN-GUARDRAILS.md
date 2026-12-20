@@ -253,6 +253,14 @@ Confusion risks that every agent must actively prevent:
 - Text contrast: body text on navy must stay at `COLORS.text`/`muted`
   levels or better; cyan-on-navy for large/bold or interactive text only;
   never muted-dark small text for essential information.
+- Hero gradient (`GRADIENTS.hero`, deepened 2026-12-10 — see
+  `docs/DESIGN-HERO-CONTRAST-2026-12-10.md`): small text on a hero must
+  use the `TYPE.hero*` presets (AA on every stop, incl. identity cyan at
+  4.92:1 worst-case). `COLORS.muted`/`mutedDark` never sit on a hero
+  (3.33:1 on the lightest stop); in-hero chips/banners use dark artwork
+  glass (`COLORS.surfaceArtwork`, `Pill tone="hero"`), never white/cyan
+  washes that lighten the ground under labels. Locked by
+  `src/theme.contrast.test.ts`.
 - Status is never color-only: pair color with label/icon (Completed,
   Locked, %, lock glyph).
 - Arabic text is right-aligned and must not be clipped by LTR layout;

@@ -103,6 +103,24 @@ describe('applyAttemptToReviews', () => {
     expect(next.q1.streak).toBe(0);
     expect(next.q1.dueDay).toBe(TODAY);
   });
+
+  it('queues a correct-but-guessed question for tomorrow without counting a miss', () => {
+    const next = applyAttemptToReviews({}, 'set-a', ['q1', 'q2'], [], TODAY, ['q1']);
+    expect(Object.keys(next)).toEqual(['q1']);
+    expect(next.q1).toMatchObject({ misses: 0, streak: 0, dueDay: '2026-12-05' });
+  });
+
+  it('a guessed-correct answer never advances or retires a tracked question', () => {
+    // Streak 2: one more confident correct would retire it as mastered.
+    const store = { q1: item({ misses: 3, streak: 2 }) };
+    const next = applyAttemptToReviews(store, 'set-a', ['q1'], [], TODAY, ['q1']);
+    expect(next.q1).toMatchObject({ misses: 3, streak: 0, dueDay: '2026-12-05' });
+  });
+
+  it('wrong wins if an id is somehow both wrong and fragile', () => {
+    const next = applyAttemptToReviews({}, 'set-a', ['q1'], ['q1'], TODAY, ['q1']);
+    expect(next.q1).toMatchObject({ misses: 1, dueDay: TODAY });
+  });
 });
 
 describe('buildReviewQueue', () => {
@@ -128,7 +146,9 @@ describe('buildReviewQueue', () => {
   });
 
   it('is empty when nothing is due', () => {
-    expect(buildReviewQueue({ x: item({ questionId: 'x', dueDay: '2027-01-01' }) }, TODAY)).toEqual([]);
+    expect(buildReviewQueue({ x: item({ questionId: 'x', dueDay: '2027-01-01' }) }, TODAY)).toEqual(
+      [],
+    );
   });
 });
 

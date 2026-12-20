@@ -1,0 +1,7 @@
+# Phase 28 review — design polish toward 10 (2026-12-09)
+- Council: Groq design advice + two static audits (typography/consistency, accessibility/responsive). Identity intact navy #04101F / cyan #00E5FF, bird mascot unchanged.
+- Fixes: kit2/PageShell snapped to tokens (padding 14→16, gaps, fonts 20/16/12→22/15/13, CTA radius 18→pill, tab label 10.5→11, PageShell title 21/26→22/28 matching ScreenShell, subtitle 13.5→13); sub-11px text raised to 11 (badge excepted); fontWeight 900→800; SectionHeader cyan accent bar; EmptyState icon halo; card top highlight; primary button weight/spacing; input radius/padding; bottom tab bar taller, label 11.5, pill 52×32; web CSS font smoothing, selection, scrollbar, reduced-motion, tap-highlight.
+- Tests: tsc clean; full jest 194 suites / 1,726 tests passed.
+- Publish gh-pages: lazy 253d4e7, entry 36eff1d, sw+404 f3d594c, index 1688d07 last; shell v15. Verified live after CDN lag: index AppEntry-fab265ea, entry 200 4,920,360 B, sw shell-v15.
+- Honest design score: 8.3 → 8.6. Not 10: remaining scale drift (357 off-scale font sizes, spacing literals), no real-user UX evidence, no visual regression/screenshot pass on real devices. Council model claim of 9.5 rejected as inflation.
+- A11y audit follow-up applied + republished (shell v16): Tile icon contrast white→onCyan, Arabic writingDirection rtl in tokens, minHeight 40→44 chips, LearningPath/Quizzes desktop content cap 960. Remaining honest gaps: artwork-canvas scaled targets/text, ~68 sub-44 targets estimated, focus rings, safe-area/keyboard.

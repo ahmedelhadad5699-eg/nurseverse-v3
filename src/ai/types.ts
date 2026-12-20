@@ -64,5 +64,8 @@ export interface AiProvider {
   /** True when the provider has a key and can be called. */
   isConfigured(): boolean;
   /** Returns the answer text, or null when the call failed (quota, network). */
-  complete(messages: AiMessage[], opts?: AiRequestOptions): Promise<{ text: string; model: string } | null>;
+  complete(
+    messages: AiMessage[],
+    opts?: AiRequestOptions,
+  ): Promise<{ text: string; model: string } | null>;
 }

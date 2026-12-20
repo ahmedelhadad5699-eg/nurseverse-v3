@@ -6,7 +6,11 @@ import { makeProxyProvider } from './providers';
 import { hasProxy } from './config';
 
 const originalFetch = global.fetch;
-const config = { url: 'https://example.supabase.co/functions/v1/ai-proxy', appKey: 'publishable-key', sessionId: 's-test' };
+const config = {
+  url: 'https://example.supabase.co/functions/v1/ai-proxy',
+  appKey: 'publishable-key',
+  sessionId: 's-test',
+};
 
 afterEach(() => {
   global.fetch = originalFetch;
@@ -19,6 +23,17 @@ describe('proxy provider', () => {
     expect(makeProxyProvider({ ...config, url: '' }).isConfigured()).toBe(false);
   });
 
+  it('refuses a non-https proxy url (app key must never go in clear text)', async () => {
+    const http = { ...config, url: 'http://example.supabase.co/functions/v1/ai-proxy' };
+    expect(makeProxyProvider(http).isConfigured()).toBe(false);
+    const fetchSpy = jest.fn();
+    global.fetch = fetchSpy as unknown as typeof fetch;
+    await expect(
+      makeProxyProvider(http).complete([{ role: 'user', content: 'hi' }]),
+    ).resolves.toBeNull();
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
   it('is off in a build that sets no proxy variables', () => {
     expect(hasProxy()).toBe(false);
   });
@@ -27,7 +42,10 @@ describe('proxy provider', () => {
     const calls: { url: string; init: RequestInit }[] = [];
     global.fetch = jest.fn(async (url: string, init: RequestInit) => {
       calls.push({ url, init });
-      return { ok: true, json: async () => ({ text: 'answer from the model', model: 'gemini-flash-lite-latest' }) } as unknown as Response;
+      return {
+        ok: true,
+        json: async () => ({ text: 'answer from the model', model: 'gemini-flash-lite-latest' }),
+      } as unknown as Response;
     }) as unknown as typeof fetch;
 
     const result = await makeProxyProvider(config).complete([{ role: 'user', content: 'hi' }]);
@@ -37,11 +55,16 @@ describe('proxy provider', () => {
     expect(headers['x-nv-session']).toBe('s-test');
     expect(headers.Authorization).toBe('Bearer publishable-key');
     expect(calls[0].url).toContain('/ai-proxy');
-    expect(JSON.parse(String(calls[0].init.body))).toMatchObject({ messages: [{ role: 'user', content: 'hi' }] });
+    expect(JSON.parse(String(calls[0].init.body))).toMatchObject({
+      messages: [{ role: 'user', content: 'hi' }],
+    });
   });
 
   it('returns null instead of throwing when the proxy refuses', async () => {
-    global.fetch = jest.fn(async () => ({ ok: false, json: async () => ({ error: 'rate_limited' }) }) as unknown as Response) as unknown as typeof fetch;
+    global.fetch = jest.fn(
+      async () =>
+        ({ ok: false, json: async () => ({ error: 'rate_limited' }) }) as unknown as Response,
+    ) as unknown as typeof fetch;
     expect(await makeProxyProvider(config).complete([{ role: 'user', content: 'hi' }])).toBeNull();
   });
 
@@ -53,7 +76,9 @@ describe('proxy provider', () => {
   });
 
   it('returns null when the proxy answers without text', async () => {
-    global.fetch = jest.fn(async () => ({ ok: true, json: async () => ({ text: '   ' }) }) as unknown as Response) as unknown as typeof fetch;
+    global.fetch = jest.fn(
+      async () => ({ ok: true, json: async () => ({ text: '   ' }) }) as unknown as Response,
+    ) as unknown as typeof fetch;
     expect(await makeProxyProvider(config).complete([{ role: 'user', content: 'hi' }])).toBeNull();
   });
 });

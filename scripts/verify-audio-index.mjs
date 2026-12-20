@@ -39,16 +39,26 @@ async function main() {
     text = await readFile(arg, 'utf8');
   } else {
     const res = await fetch(`${LIVE}?nv-audio-guard=${Date.now()}`);
-    if (!res.ok) { console.error(`FAIL audio index HTTP ${res.status}`); process.exit(1); }
+    if (!res.ok) {
+      console.error(`FAIL audio index HTTP ${res.status}`);
+      process.exit(1);
+    }
     text = await res.text();
   }
   let index;
-  try { index = JSON.parse(text); } catch { console.error('FAIL audio index is not JSON'); process.exit(1); }
+  try {
+    index = JSON.parse(text);
+  } catch {
+    console.error('FAIL audio index is not JSON');
+    process.exit(1);
+  }
   const tracks = countTracks(index);
   const lessons = index && typeof index === 'object' ? Object.keys(index).length : 0;
   if (tracks < MIN_TRACKS) {
-    console.error(`FAIL audio index: ${lessons} lessons / ${tracks} tracks (< ${MIN_TRACKS}). ` +
-      'Do NOT publish; restore from the voice pipeline source (nv-voice-publish/audio/index.json).');
+    console.error(
+      `FAIL audio index: ${lessons} lessons / ${tracks} tracks (< ${MIN_TRACKS}). ` +
+        'Do NOT publish; restore from the voice pipeline source (nv-voice-publish/audio/index.json).',
+    );
     process.exit(1);
   }
   console.log(`OK audio index: ${lessons} lessons / ${tracks} tracks (>= ${MIN_TRACKS})`);

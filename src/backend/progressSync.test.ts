@@ -186,20 +186,46 @@ describe('mergeSnapshots', () => {
         completedLessonIds: ['L1'],
         activityDays: ['2026-12-01'],
         quizAttempts: [
-          { setId: 's1', score: 4, total: 10, dateISO: '2026-12-01T08:00:00.000Z', wrongQuestionIds: ['q1'] },
+          {
+            setId: 's1',
+            score: 4,
+            total: 10,
+            dateISO: '2026-12-01T08:00:00.000Z',
+            wrongQuestionIds: ['q1'],
+          },
         ],
         reviewItems: [
-          { questionId: 'q1', setId: 's1', misses: 2, streak: 0, dueDay: '2026-12-01', lastSeenDay: '2026-12-01' },
+          {
+            questionId: 'q1',
+            setId: 's1',
+            misses: 2,
+            streak: 0,
+            dueDay: '2026-12-01',
+            lastSeenDay: '2026-12-01',
+          },
         ],
       },
       {
         completedLessonIds: ['L2'],
         activityDays: ['2026-12-02'],
         quizAttempts: [
-          { setId: 's1', score: 9, total: 10, dateISO: '2026-12-04T08:00:00.000Z', wrongQuestionIds: [] },
+          {
+            setId: 's1',
+            score: 9,
+            total: 10,
+            dateISO: '2026-12-04T08:00:00.000Z',
+            wrongQuestionIds: [],
+          },
         ],
         reviewItems: [
-          { questionId: 'q1', setId: 's1', misses: 2, streak: 1, dueDay: '2026-12-07', lastSeenDay: '2026-12-04' },
+          {
+            questionId: 'q1',
+            setId: 's1',
+            misses: 2,
+            streak: 1,
+            dueDay: '2026-12-07',
+            lastSeenDay: '2026-12-04',
+          },
         ],
       },
     );
@@ -214,10 +240,23 @@ describe('mergeSnapshots', () => {
       completedLessonIds: ['L1'],
       activityDays: ['2026-12-01'],
       quizAttempts: [
-        { setId: 's1', score: 4, total: 10, dateISO: '2026-12-01T08:00:00.000Z', wrongQuestionIds: [] },
+        {
+          setId: 's1',
+          score: 4,
+          total: 10,
+          dateISO: '2026-12-01T08:00:00.000Z',
+          wrongQuestionIds: [],
+        },
       ],
       reviewItems: [
-        { questionId: 'q1', setId: 's1', misses: 1, streak: 0, dueDay: '2026-12-01', lastSeenDay: '2026-12-01' },
+        {
+          questionId: 'q1',
+          setId: 's1',
+          misses: 1,
+          streak: 0,
+          dueDay: '2026-12-01',
+          lastSeenDay: '2026-12-01',
+        },
       ],
     };
     const merged = mergeSnapshots(local, { completedLessonIds: [], activityDays: [] });

@@ -192,16 +192,34 @@ describe('CPD self-tracking (goal 8)', () => {
       { completedLessonIds: ['lesson-b'], lessonMinutes, quizAttempts: {} },
       '2026-02-03T10:00:00.000Z',
     ).entries;
-    expect(mergeCpdLedger(ledger2, undone, '2026-02-03T10:00:00.000Z').map((e) => e.id)).toEqual(
-      ['lesson:lesson-b'],
-    );
+    expect(mergeCpdLedger(ledger2, undone, '2026-02-03T10:00:00.000Z').map((e) => e.id)).toEqual([
+      'lesson:lesson-b',
+    ]);
   });
 
   it('summary splits by kind/year and measures the personal target', () => {
     const entries = [
-      { id: 'lesson:a', kind: 'lesson' as const, sourceId: 'a', minutes: 600, dateISO: '2025-05-01T00:00:00.000Z' },
-      { id: 'lesson:b', kind: 'lesson' as const, sourceId: 'b', minutes: 900, dateISO: '2026-05-01T00:00:00.000Z' },
-      { id: 'quiz:q', kind: 'quiz' as const, sourceId: 'q', minutes: 60, dateISO: '2026-06-01T00:00:00.000Z' },
+      {
+        id: 'lesson:a',
+        kind: 'lesson' as const,
+        sourceId: 'a',
+        minutes: 600,
+        dateISO: '2025-05-01T00:00:00.000Z',
+      },
+      {
+        id: 'lesson:b',
+        kind: 'lesson' as const,
+        sourceId: 'b',
+        minutes: 900,
+        dateISO: '2026-05-01T00:00:00.000Z',
+      },
+      {
+        id: 'quiz:q',
+        kind: 'quiz' as const,
+        sourceId: 'q',
+        minutes: 60,
+        dateISO: '2026-06-01T00:00:00.000Z',
+      },
     ];
     const summary = summarizeCpd(entries, 30, new Date('2026-07-01T00:00:00Z'));
     expect(summary.totalMinutes).toBe(1560);
@@ -228,7 +246,13 @@ describe('CPD self-tracking (goal 8)', () => {
       JSON.stringify({
         annualTargetHours: 40,
         entries: [
-          { id: 'lesson:a', kind: 'lesson', sourceId: 'a', minutes: 30, dateISO: '2026-01-01T00:00:00.000Z' },
+          {
+            id: 'lesson:a',
+            kind: 'lesson',
+            sourceId: 'a',
+            minutes: 30,
+            dateISO: '2026-01-01T00:00:00.000Z',
+          },
           { id: 'bad', kind: 'lesson', sourceId: 'b', minutes: -5, dateISO: '2026-01-01' },
           { id: 'bad2', kind: 'magic', sourceId: 'c', minutes: 30, dateISO: '2026-01-01' },
           'junk',

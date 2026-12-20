@@ -64,9 +64,9 @@ describe('buildNotifications — Smart Review', () => {
 
   it('stays quiet when the queue is empty or absent', () => {
     expect(buildNotifications(baseInput()).some((n) => n.id === 'review:smart')).toBe(false);
-    expect(buildNotifications(baseInput({ reviewItems: {} })).some((n) => n.id === 'review:smart')).toBe(
-      false,
-    );
+    expect(
+      buildNotifications(baseInput({ reviewItems: {} })).some((n) => n.id === 'review:smart'),
+    ).toBe(false);
   });
 
   it('uses the singular form for one due question', () => {

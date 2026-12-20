@@ -141,11 +141,23 @@ export function agentById(id: AgentId | undefined): AgentProfile {
 }
 
 const ROUTES: { id: AgentId; re: RegExp }[] = [
-  { id: 'pharmacology', re: /\b(dose|dosage|drug|medicine|medication|insulin|antibiotic|mg|mcg|units|infusion rate|side effect|interaction)\b/i },
-  { id: 'anatomy', re: /\b(anatomy|physiolog\w*|structure|nerve|muscle|organ|blood supply|pathway)\b/i },
+  {
+    id: 'pharmacology',
+    re: /\b(dose|dosage|drug|medicine|medication|insulin|antibiotic|mg|mcg|units|infusion rate|side effect|interaction)\b/i,
+  },
+  {
+    id: 'anatomy',
+    re: /\b(anatomy|physiolog\w*|structure|nerve|muscle|organ|blood supply|pathway)\b/i,
+  },
   { id: 'exam', re: /\b(nclex|exam|question stem|best answer|priority|next generation)\b/i },
-  { id: 'skills', re: /\b(procedure|skill|step|checklist|catheter|injection|dressing|suction|ppe|hand hygiene)\b/i },
-  { id: 'clinical-reasoning', re: /\b(deteriorat|finding|assess|priority|differential|what should i do|interpret|abg|ecg)\b/i },
+  {
+    id: 'skills',
+    re: /\b(procedure|skill|step|checklist|catheter|injection|dressing|suction|ppe|hand hygiene)\b/i,
+  },
+  {
+    id: 'clinical-reasoning',
+    re: /\b(deteriorat|finding|assess|priority|differential|what should i do|interpret|abg|ecg)\b/i,
+  },
   { id: 'safety', re: /\b(safe|unsafe|error|harm|risk|escalat|report)\b/i },
   { id: 'curriculum', re: /\b(study plan|revise|revision|schedule|what should i study|weak)\b/i },
   { id: 'progress', re: /\b(my progress|my score|how am i doing|my streak|my mastery)\b/i },

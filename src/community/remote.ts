@@ -28,8 +28,24 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { getSupabase } from '../backend/supabase';
 import type { ForumPost, ForumReply } from '../data/types';
 import { GROUP_TAG_PREFIX, groupIdForTrack } from './groups';
-import { isReportReason, validatePost, validateReply, type ReportReason } from './moderation';
+import {
+  isReportReason,
+  POST_BODY_MAX,
+  POST_TITLE_MAX,
+  REPLY_BODY_MAX,
+  validatePost,
+  validateReply,
+  type ReportReason,
+} from './moderation';
+import { sanitizeUserText } from '../security/contentSanitize';
 import { isReactionKind, type ReactionKind } from './social';
+import {
+  derivePostType,
+  isPostType,
+  postTypeTag,
+  validatePollOptions,
+  type PostType,
+} from './postTypes';
 
 export type CommunityFailureReason =
   /** No Supabase URL/key in this build. */
@@ -44,8 +60,7 @@ export type CommunityFailureReason =
   | 'invalid';
 
 export type CommunityResult<T> =
-  | { ok: true; data: T }
-  | { ok: false; reason: CommunityFailureReason; message: string };
+  { ok: true; data: T } | { ok: false; reason: CommunityFailureReason; message: string };
 
 export interface CommunityRemoteDeps {
   /** undefined = real client from getSupabase(); null = not configured. */
@@ -73,6 +88,44 @@ export interface RemoteForumPost {
   /** Total likes recorded server-side (0 when the likes read failed). */
   likeCount: number;
   likedByMe: boolean;
+  imageUrl?: string | null;
+  videoUrl?: string | null;
+  feeling?: string | null;
+  tags?: string[];
+  authorName?: string;
+  /**
+   * v97 post type. Derived from the `type:<type>` tag (and post_type
+   * when the row carries it) — POST_SELECT deliberately does NOT name
+   * post_type, so reads keep working before db/schema-v5.9 is applied.
+   */
+  postType: PostType;
+  /** Poll option labels as created (createRemotePost only). */
+  pollOptions?: string[];
+  /** Server poll-option row ids aligned with pollOptions, when synced. */
+  pollOptionIds?: string[];
+  /**
+   * True only when the option rows really landed server-side. False
+   * pre-migration: the post still published, the poll stays on-device.
+   */
+  pollSynced?: boolean;
+}
+
+export interface RemotePollOption {
+  id: string;
+  label: string;
+  position: number;
+  /** Real server vote rows for this option. */
+  votes: number;
+}
+
+export interface RemotePoll {
+  postId: string;
+  options: RemotePollOption[];
+  totalVotes: number;
+  /** Option id I voted for, or null when I have not voted. */
+  myVote: string | null;
+  /** Index into options of my vote, or null. */
+  myVoteIndex: number | null;
 }
 
 export interface RemoteForumReply {
@@ -92,8 +145,7 @@ export interface RemoteForumFeed {
   myGroupSlugs: string[];
 }
 
-const UUID_PATTERN =
-  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 /** Server rows have uuid ids; on-device posts ('user-…') do not. */
 export function isRemoteId(id: string): boolean {
@@ -134,7 +186,9 @@ export function classifyCommunityError(error: PgErrorLike | null | undefined): {
   const code = error?.code ?? '';
   if (
     code === 'PGRST205' || // table not in schema cache
+    code === 'PGRST204' || // column not in schema cache
     code === '42P01' || // undefined_table
+    code === '42703' || // undefined_column
     /could not find the table|does not exist|schema cache/i.test(message)
   ) {
     return {
@@ -146,12 +200,29 @@ export function classifyCommunityError(error: PgErrorLike | null | undefined): {
   return { reason: 'refused', message };
 }
 
+/**
+ * True when the server rejected a write only because a column does not
+ * exist yet (db/schema-v5.9 not applied). createRemotePost retries the
+ * insert without post_type on exactly this error — never on an RLS or
+ * constraint refusal, which must stay an honest failure.
+ */
+export function isMissingColumnError(error: PgErrorLike | null | undefined): boolean {
+  if (!error) return false;
+  const code = error.code ?? '';
+  const message = error.message ?? '';
+  return (
+    code === 'PGRST204' ||
+    code === '42703' ||
+    /could not find the '[^']+' column|column .* does not exist/i.test(message)
+  );
+}
+
 type Resolved =
   | { ok: true; client: SupabaseClient; userId: string }
   | { ok: false; reason: CommunityFailureReason; message: string };
 
 async function resolve(deps: CommunityRemoteDeps): Promise<Resolved> {
-  const client = deps.client === undefined ? getSupabase() : deps.client;
+  const client = deps.client === undefined ? await getSupabase() : deps.client;
   if (!client) {
     return {
       ok: false,
@@ -230,8 +301,8 @@ export async function fetchCommunityGroups(
       ok: true,
       data: (data ?? []).map((row: { slug: string; name: string; name_ar: string }) => ({
         slug: row.slug,
-        name: row.name,
-        nameAr: row.name_ar ?? '',
+        name: sanitizeUserText(row.name, { maxLength: 120, singleLine: true }),
+        nameAr: sanitizeUserText(row.name_ar ?? '', { maxLength: 120, singleLine: true }),
       })),
     };
   });
@@ -309,15 +380,26 @@ interface PostRow {
   body: string;
   hidden: boolean;
   created_at: string;
+  image_url?: string | null;
+  video_url?: string | null;
+  feeling?: string | null;
+  tags?: string[];
+  post_type?: string | null;
 }
 
-const POST_SELECT = 'id,author_id,group_slug,title,body,hidden,created_at';
+// v97 resilience: post_type is NOT in this select. Naming a column that
+// does not exist yet (db/schema-v5.9 unapplied) would fail every feed
+// read; the type is derived from the `type:<type>` tag instead, which
+// createRemotePost always writes alongside post_type.
+const POST_SELECT =
+  'id,author_id,group_slug,title,body,hidden,created_at,image_url,video_url,feeling,tags';
 
 function mapPost(
   row: PostRow,
   userId: string,
   likeCount = 0,
   likedByMe = false,
+  knownPostType?: PostType,
 ): RemoteForumPost {
   return {
     id: row.id,
@@ -330,6 +412,11 @@ function mapPost(
     createdAtISO: row.created_at,
     likeCount,
     likedByMe,
+    imageUrl: row.image_url,
+    videoUrl: row.video_url,
+    feeling: row.feeling,
+    tags: row.tags || [],
+    postType: knownPostType ?? derivePostType({ tags: row.tags ?? [], post_type: row.post_type }),
   };
 }
 
@@ -373,37 +460,192 @@ export async function fetchForumPosts(
         }
       }
     }
+    const profs = await client
+      .from('public_profiles')
+      .select('id,display_name')
+      .in('id', [...new Set(rows.map((r) => r.author_id))]);
+    const names = new Map(((profs.data || []) as any[]).map((x) => [x.id, x.display_name]));
     return {
       ok: true,
-      data: rows.map((row) =>
-        mapPost(row, userId, likeCounts.get(row.id) ?? 0, likedByMe.has(row.id)),
-      ),
+      data: rows.map((row) => ({
+        ...mapPost(row, userId, likeCounts.get(row.id) ?? 0, likedByMe.has(row.id)),
+        authorName: names.get(row.author_id),
+      })),
     };
   });
 }
 
 export async function createRemotePost(
-  input: { title: string; body: string; groupSlug?: string | null },
+  input: {
+    title: string;
+    body: string;
+    groupSlug?: string | null;
+    imageUrl?: string | null;
+    videoUrl?: string | null;
+    feeling?: string | null;
+    tags?: string[];
+    /** v97 post type; defaults to 'discussion'. */
+    postType?: PostType;
+    /** v97 poll options — required (2–6) when postType is 'poll'. */
+    pollOptions?: string[];
+  },
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<RemoteForumPost>> {
   const validation = validatePost(input.title ?? '', input.body ?? '');
   if (!validation.ok) return fail('invalid', validation.errors.join(' '));
+  const postType: PostType = input.postType ?? 'discussion';
+  if (!isPostType(postType)) return fail('invalid', 'Unknown post type.');
+  let pollOptions: string[] = [];
+  if (postType === 'poll') {
+    const pollValidation = validatePollOptions(input.pollOptions);
+    if (!pollValidation.ok) return fail('invalid', pollValidation.errors.join(' '));
+    pollOptions = pollValidation.options;
+  }
+  // The type also travels as a tag in the existing tags column, so
+  // other clients derive it before db/schema-v5.9 adds post_type.
+  const tags = [
+    ...new Set([
+      ...(input.tags || []),
+      ...(postType !== 'discussion' ? [postTypeTag(postType)] : []),
+    ]),
+  ];
   return guarded(deps, async (client, userId) => {
-    const { data, error } = await client
+    const baseRow = {
+      author_id: userId,
+      group_slug: input.groupSlug?.trim() ? input.groupSlug.trim() : null,
+      title: input.title.trim(),
+      body: input.body.trim(),
+      image_url: input.imageUrl || null,
+      video_url: input.videoUrl || null,
+      feeling: input.feeling || null,
+      tags,
+    };
+    let inserted = await client
       .from('forum_posts')
-      .insert({
-        author_id: userId,
-        group_slug: input.groupSlug?.trim() ? input.groupSlug.trim() : null,
-        title: input.title.trim(),
-        body: input.body.trim(),
-      })
+      .insert({ ...baseRow, post_type: postType })
       .select(POST_SELECT)
       .single();
+    if (inserted.error && isMissingColumnError(inserted.error)) {
+      // Pre-migration server: publish without post_type; the type tag
+      // above still carries the type to every client.
+      inserted = await client.from('forum_posts').insert(baseRow).select(POST_SELECT).single();
+    }
+    if (inserted.error || !inserted.data) {
+      const c = classifyCommunityError(inserted.error);
+      return fail(c.reason, c.message);
+    }
+    const post = mapPost(inserted.data as PostRow, userId, 0, false, postType);
+    if (postType !== 'poll') return { ok: true, data: post };
+    // Poll option rows. A missing forum_poll_options table (v5.9 not
+    // applied) must not fail or duplicate the published post: report
+    // pollSynced=false and let the UI keep the poll honestly on-device.
+    const optionsInsert = await client
+      .from('forum_poll_options')
+      .insert(pollOptions.map((label, position) => ({ post_id: post.id, label, position })))
+      .select('id,label,position');
+    if (optionsInsert.error || !optionsInsert.data) {
+      return { ok: true, data: { ...post, pollOptions, pollSynced: false } };
+    }
+    const optionRows = [
+      ...(optionsInsert.data as { id: string; label: string; position: number }[]),
+    ].sort((a, b) => a.position - b.position);
+    return {
+      ok: true,
+      data: {
+        ...post,
+        pollOptions,
+        pollOptionIds: optionRows.map((row) => row.id),
+        pollSynced: true,
+      },
+    };
+  });
+}
+
+/**
+ * Real poll state from the server: options in position order, vote
+ * counts from actual forum_poll_votes rows, and my own vote. Fails
+ * honestly (backend-unavailable) while db/schema-v5.9 is unapplied —
+ * the UI then falls back to the on-device poll, labelled as such.
+ */
+export async function fetchPoll(
+  postId: string,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<RemotePoll>> {
+  if (!isRemoteId(postId)) {
+    return fail(
+      'invalid',
+      'That poll exists only on this device, so it has no server results yet.',
+    );
+  }
+  return guarded(deps, async (client, userId) => {
+    const optionsResult = await client
+      .from('forum_poll_options')
+      .select('id,label,position')
+      .eq('post_id', postId)
+      .order('position', { ascending: true });
+    if (optionsResult.error) {
+      const c = classifyCommunityError(optionsResult.error);
+      return fail(c.reason, c.message);
+    }
+    const optionRows = [
+      ...((optionsResult.data ?? []) as { id: string; label: string; position: number }[]),
+    ].sort((a, b) => a.position - b.position);
+    const votesResult = await client
+      .from('forum_poll_votes')
+      .select('option_id,user_id')
+      .eq('post_id', postId)
+      .limit(5000);
+    if (votesResult.error) {
+      const c = classifyCommunityError(votesResult.error);
+      return fail(c.reason, c.message);
+    }
+    const counts = new Map<string, number>();
+    let myVote: string | null = null;
+    for (const vote of (votesResult.data ?? []) as { option_id: string; user_id: string }[]) {
+      counts.set(vote.option_id, (counts.get(vote.option_id) ?? 0) + 1);
+      if (vote.user_id === userId) myVote = vote.option_id;
+    }
+    const options: RemotePollOption[] = optionRows.map((row) => ({
+      id: row.id,
+      label: sanitizeUserText(row.label, { maxLength: 80, singleLine: true }),
+      position: row.position,
+      votes: counts.get(row.id) ?? 0,
+    }));
+    const myVoteIndex = myVote ? options.findIndex((option) => option.id === myVote) : -1;
+    return {
+      ok: true,
+      data: {
+        postId,
+        options,
+        totalVotes: options.reduce((sum, option) => sum + option.votes, 0),
+        myVote,
+        myVoteIndex: myVoteIndex >= 0 ? myVoteIndex : null,
+      },
+    };
+  });
+}
+
+/** Cast or change my vote (one row per user per poll, upserted). */
+export async function votePoll(
+  postId: string,
+  optionId: string,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<{ postId: string; optionId: string }>> {
+  if (!isRemoteId(postId) || !isRemoteId(optionId)) {
+    return fail('invalid', 'That poll exists only on this device, so the vote cannot sync yet.');
+  }
+  return guarded(deps, async (client, userId) => {
+    const { error } = await client
+      .from('forum_poll_votes')
+      .upsert(
+        { post_id: postId, option_id: optionId, user_id: userId },
+        { onConflict: 'post_id,user_id' },
+      );
     if (error) {
       const c = classifyCommunityError(error);
       return fail(c.reason, c.message);
     }
-    return { ok: true, data: mapPost(data as PostRow, userId) };
+    return { ok: true, data: { postId, optionId } };
   });
 }
 
@@ -414,7 +656,10 @@ export async function setRemotePostHidden(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ postId: string; hidden: boolean }>> {
   if (!isRemoteId(postId)) {
-    return fail('invalid', 'That post exists only on this device, so there is nothing to hide on the server.');
+    return fail(
+      'invalid',
+      'That post exists only on this device, so there is nothing to hide on the server.',
+    );
   }
   return guarded(deps, async (client, userId) => {
     const { error } = await client
@@ -435,7 +680,10 @@ export async function deleteRemotePost(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ postId: string }>> {
   if (!isRemoteId(postId)) {
-    return fail('invalid', 'That post exists only on this device, so there is nothing to delete on the server.');
+    return fail(
+      'invalid',
+      'That post exists only on this device, so there is nothing to delete on the server.',
+    );
   }
   return guarded(deps, async (client, userId) => {
     const { error } = await client
@@ -508,8 +756,11 @@ export async function fetchForumReplies(
 export async function createRemoteReply(
   postId: string,
   body: string,
-  deps: CommunityRemoteDeps = {},
+  parentId?: string | null | CommunityRemoteDeps,
+  depsArg: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<RemoteForumReply>> {
+  const deps = parentId && typeof parentId === 'object' ? parentId : depsArg;
+  const parent = typeof parentId === 'string' ? parentId : null;
   if (!isRemoteId(postId)) {
     return fail('invalid', 'That post exists only on this device, so the reply cannot sync yet.');
   }
@@ -518,7 +769,12 @@ export async function createRemoteReply(
   return guarded(deps, async (client, userId) => {
     const { data, error } = await client
       .from('forum_replies')
-      .insert({ post_id: postId, author_id: userId, body: body.trim() })
+      .insert({
+        post_id: postId,
+        author_id: userId,
+        body: body.trim(),
+        parent_id: parent && isRemoteId(parent) ? parent : null,
+      })
       .select(REPLY_SELECT)
       .single();
     if (error) {
@@ -534,7 +790,10 @@ export async function deleteRemoteReply(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ replyId: string }>> {
   if (!isRemoteId(replyId)) {
-    return fail('invalid', 'That reply exists only on this device, so there is nothing to delete on the server.');
+    return fail(
+      'invalid',
+      'That reply exists only on this device, so there is nothing to delete on the server.',
+    );
   }
   return guarded(deps, async (client, userId) => {
     const { error } = await client
@@ -582,9 +841,7 @@ export async function likeRemotePost(
     return fail('invalid', 'That post exists only on this device, so the like cannot sync yet.');
   }
   return guarded(deps, async (client, userId) => {
-    const { error } = await client
-      .from('forum_likes')
-      .insert({ post_id: postId, user_id: userId });
+    const { error } = await client.from('forum_likes').insert({ post_id: postId, user_id: userId });
     if (error) {
       if (error.code === UNIQUE_VIOLATION) {
         return { ok: true, data: { postId, alreadyLiked: true } };
@@ -601,7 +858,10 @@ export async function unlikeRemotePost(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ postId: string }>> {
   if (!isRemoteId(postId)) {
-    return fail('invalid', 'That post exists only on this device, so there is no server like to remove.');
+    return fail(
+      'invalid',
+      'That post exists only on this device, so there is no server like to remove.',
+    );
   }
   return guarded(deps, async (client, userId) => {
     const { error } = await client
@@ -628,7 +888,10 @@ export async function reportRemotePost(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ postId: string; alreadyReported: boolean }>> {
   if (!isRemoteId(postId)) {
-    return fail('invalid', 'That post exists only on this device, so the report cannot be sent yet.');
+    return fail(
+      'invalid',
+      'That post exists only on this device, so the report cannot be sent yet.',
+    );
   }
   if (!isReportReason(reason)) return fail('invalid', 'Choose a report reason.');
   return guarded(deps, async (client, userId) => {
@@ -680,10 +943,7 @@ export async function fetchForumFeed(
         }
       }
     }
-    const [liked, groups] = await Promise.all([
-      fetchMyLikedPostIds(deps),
-      fetchMyGroupSlugs(deps),
-    ]);
+    const [liked, groups] = await Promise.all([fetchMyLikedPostIds(deps), fetchMyGroupSlugs(deps)]);
     return {
       ok: true,
       data: {
@@ -719,35 +979,42 @@ export function relativeTimeLabel(createdAtISO: string, nowMs = Date.now()): str
  * is labelled plainly as a NurseVerse member — a real author exists
  * server-side, but inventing their name would be fake data.
  */
-export function remotePostToForumPost(
-  remote: RemoteForumPost,
-  nowMs = Date.now(),
-): ForumPost {
+export function remotePostToForumPost(remote: RemoteForumPost, nowMs = Date.now()): ForumPost {
   return {
     id: remote.id,
-    author: remote.mine ? 'You' : 'NurseVerse member',
+    author: remote.mine ? 'You' : remote.authorName || 'NurseVerse member',
     role: 'Member',
     timeAgo: relativeTimeLabel(remote.createdAtISO, nowMs),
-    title: remote.title,
-    body: remote.body,
+    // Ingest-side sanitization: a row inserted straight through the
+    // API never passed the composer's validation, so strip spoofing/
+    // control characters and cap length before it reaches storage/UI.
+    title: sanitizeUserText(remote.title, { maxLength: POST_TITLE_MAX, singleLine: true }),
+    body: sanitizeUserText(remote.body, { maxLength: POST_BODY_MAX }),
     // Base likes exclude mine: ForumContext.effectiveLikes adds +1
     // while the post is in likedPostIds.
     likes: Math.max(0, remote.likeCount - (remote.likedByMe ? 1 : 0)),
     comments: 0,
-    tags: remote.groupSlug ? [groupIdFromSlug(remote.groupSlug)] : [],
+    // Keep (or restore) the type tag so derivePostType works on the
+    // local shape even for posts whose type came from post_type.
+    tags: [
+      ...new Set([
+        ...(remote.groupSlug ? [groupIdFromSlug(remote.groupSlug)] : []),
+        ...(remote.tags || []),
+        ...(remote.postType && remote.postType !== 'discussion'
+          ? [postTypeTag(remote.postType)]
+          : []),
+      ]),
+    ],
     mine: remote.mine,
     remote: true,
   };
 }
 
-export function remoteReplyToForumReply(
-  remote: RemoteForumReply,
-  nowMs = Date.now(),
-): ForumReply {
+export function remoteReplyToForumReply(remote: RemoteForumReply, nowMs = Date.now()): ForumReply {
   return {
     id: remote.id,
     author: remote.mine ? 'You' : 'NurseVerse member',
-    body: remote.body,
+    body: sanitizeUserText(remote.body, { maxLength: REPLY_BODY_MAX }),
     timeAgo: relativeTimeLabel(remote.createdAtISO, nowMs),
     likes: 0,
     mine: remote.mine,
@@ -800,7 +1067,10 @@ export async function setRemoteReaction(
   deps: CommunityRemoteDeps = {},
 ): Promise<CommunityResult<{ postId: string; kind: ReactionKind | null }>> {
   if (!isRemoteId(postId)) {
-    return fail('invalid', 'That post exists only on this device, so the reaction cannot sync yet.');
+    return fail(
+      'invalid',
+      'That post exists only on this device, so the reaction cannot sync yet.',
+    );
   }
   if (kind !== null && !isReactionKind(kind)) return fail('invalid', 'Unknown reaction.');
   return guarded(deps, async (client, userId) => {
@@ -834,11 +1104,7 @@ export async function setRemoteFollow(
     if (authorId === userId) return fail('invalid', 'You cannot follow yourself.');
     const query = follow
       ? client.from('forum_follows').insert({ follower_id: userId, followed_id: authorId })
-      : client
-          .from('forum_follows')
-          .delete()
-          .eq('follower_id', userId)
-          .eq('followed_id', authorId);
+      : client.from('forum_follows').delete().eq('follower_id', userId).eq('followed_id', authorId);
     const { error } = await query;
     if (error && error.code !== UNIQUE_VIOLATION) {
       const c = classifyCommunityError(error);
@@ -866,4 +1132,153 @@ export async function shareRemotePost(
     }
     return { ok: true, data: { postId, sharedPostId } };
   });
+}
+
+/* ------------------------------------------------------------------ */
+/* Tip stories sync (Phase 21 readiness)                               */
+/*                                                                     */
+/* db/schema-v5.6-forum-social.sql created forum_stories in Phase 19  */
+/* and its header claimed the tables "match the client calls          */
+/* exactly" — but no client call for stories existed, so applying    */
+/* the SQL would have changed nothing for stories. These typed calls */
+/* close that gap with the same honest-failure contract as the rest  */
+/* of this module: until Ahmed applies v5.4 + v5.6 and the learner   */
+/* is signed in, every call fails as backend-unavailable /           */
+/* not-signed-in and StoriesQaPanels keeps the local copy. Limits     */
+/* mirror the SQL checks (text 1–280, topic ≤60, 24h expiry) and     */
+/* stories.ts, so the client never sends a row the server must       */
+/* refuse. No author display name is invented: other learners'       */
+/* stories are labelled "NurseVerse member", like remote posts.      */
+/* ------------------------------------------------------------------ */
+
+export interface RemoteTipStory {
+  id: string;
+  authorId: string;
+  mine: boolean;
+  text: string;
+  topic?: string;
+  createdAtISO: string;
+  expiresAtISO: string;
+}
+
+interface StoryRow {
+  id: string;
+  author_id: string;
+  text: string;
+  topic: string | null;
+  hidden: boolean;
+  created_at: string;
+  expires_at: string;
+}
+
+function storyRowToRemote(row: StoryRow, userId: string): RemoteTipStory {
+  return {
+    id: row.id,
+    authorId: row.author_id,
+    mine: row.author_id === userId,
+    // Same ingest rule as posts: cap + strip spoofing characters.
+    text: sanitizeUserText(row.text, { maxLength: 280 }),
+    topic: row.topic ? sanitizeUserText(row.topic, { maxLength: 60, singleLine: true }) : undefined,
+    createdAtISO: row.created_at,
+    expiresAtISO: row.expires_at,
+  };
+}
+
+/** Publish one tip story. Returns the server row (uuid id, server times). */
+export async function publishRemoteStory(
+  text: string,
+  topic?: string,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<RemoteTipStory>> {
+  const cleanText = (text ?? '').trim();
+  const cleanTopic = (topic ?? '').trim();
+  if (cleanText.length < 1 || cleanText.length > 280) {
+    return fail('invalid', 'A tip story must be between 1 and 280 characters.');
+  }
+  if (cleanTopic.length > 60) {
+    return fail('invalid', 'A story topic must be 60 characters or fewer.');
+  }
+  return guarded(deps, async (client, userId) => {
+    const { data, error } = await client
+      .from('forum_stories')
+      .insert({ author_id: userId, text: cleanText, topic: cleanTopic || null })
+      .select('id,author_id,text,topic,hidden,created_at,expires_at')
+      .single();
+    if (error || !data) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    return { ok: true, data: storyRowToRemote(data as StoryRow, userId) };
+  });
+}
+
+/** Live (unexpired, unhidden) stories, newest first. RLS also enforces this. */
+export async function fetchRemoteStories(
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<RemoteTipStory[]>> {
+  return guarded(deps, async (client, userId) => {
+    const { data, error } = await client
+      .from('forum_stories')
+      .select('id,author_id,text,topic,hidden,created_at,expires_at')
+      .eq('hidden', false)
+      .order('created_at', { ascending: false })
+      .limit(100);
+    if (error) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    const now = Date.now();
+    const rows = ((data ?? []) as StoryRow[]).filter(
+      (row) => !row.hidden && Date.parse(row.expires_at) > now,
+    );
+    return { ok: true, data: rows.map((row) => storyRowToRemote(row, userId)) };
+  });
+}
+
+/** Delete my own story (RLS refuses anyone else's). Local-only ids never sync. */
+export async function deleteRemoteStory(
+  storyId: string,
+  deps: CommunityRemoteDeps = {},
+): Promise<CommunityResult<{ storyId: string }>> {
+  if (!isRemoteId(storyId)) {
+    return fail(
+      'invalid',
+      'That story exists only on this device, so there is nothing to delete on the server.',
+    );
+  }
+  return guarded(deps, async (client, userId) => {
+    const { error } = await client
+      .from('forum_stories')
+      .delete()
+      .eq('id', storyId)
+      .eq('author_id', userId);
+    if (error) {
+      const c = classifyCommunityError(error);
+      return fail(c.reason, c.message);
+    }
+    return { ok: true, data: { storyId } };
+  });
+}
+
+/**
+ * Merge server stories into the local list: local copies win by id
+ * (own author name survives), expired server rows are dropped, and
+ * nothing local is ever removed by a merge — on sync failure the
+ * caller simply does not call this.
+ */
+export function mergeRemoteStories<T extends { id: string }>(
+  local: T[],
+  remote: RemoteTipStory[],
+  mapRemote: (story: RemoteTipStory) => T,
+  nowMs = Date.now(),
+): T[] {
+  const seen = new Set(local.map((s) => s.id));
+  const merged = [...local];
+  for (const story of remote) {
+    if (seen.has(story.id)) continue;
+    if (Date.parse(story.expiresAtISO) <= nowMs) continue;
+    merged.push(mapRemote(story));
+    seen.add(story.id);
+  }
+  return merged;
 }

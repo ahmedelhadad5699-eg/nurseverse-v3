@@ -70,4 +70,4 @@ draft where unreviewed); camera live-stream needs an external service.
 
 ## Roadmap
 14 goals + build order in `ROADMAP.md` / guardrails §12. Decisions are
-recorded in `AGENTS.md`, guardrails, and dated `docs/REVIEW-*.md`.
+recorded in `AGENTS.md`, guardrails, and dated `docs/reviews/REVIEW-*.md`.

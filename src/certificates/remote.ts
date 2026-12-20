@@ -6,8 +6,21 @@
  * reading needs no account (a certificate anyone cannot check is a screenshot),
  * and there is no update path at all, so an issued record cannot be rewritten.
  */
-import type { Certificate, CertificateStatus, CertificateRequirementResult } from '../engine/certificate';
+import type {
+  Certificate,
+  CertificateStatus,
+  CertificateRequirementResult,
+} from '../engine/certificate';
 import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../backend/config';
+import { fetchWithTimeout } from '../reliability/fetchWithRetry';
+/** v94: every request here carries a 15s deadline, single attempt.
+ *  No retry — several of these are writes (issue certificate, record
+ *  review, invite/assign) and a blind retry could double-apply them.
+ *  A timeout throws into the existing honest catch in each caller. */
+const REMOTE_TIMEOUT_MS = 15_000;
+function timedFetch(fetchImpl: typeof fetch, url: string, init?: RequestInit): Promise<Response> {
+  return fetchWithTimeout(url, init, { fetchImpl, timeoutMs: REMOTE_TIMEOUT_MS });
+}
 
 export interface CertificateApi {
   url: string;
@@ -20,7 +33,10 @@ export function certificateApiConfig(): CertificateApi {
   // in src/backend/config.ts, or certificates silently report "not
   // configured" while sign-in and progress sync work. The publishable
   // key is public by design; RLS is the protection, not key secrecy.
-  const url = ((process.env.EXPO_PUBLIC_SUPABASE_URL ?? '').trim() || SUPABASE_URL).replace(/\/+$/, '');
+  const url = ((process.env.EXPO_PUBLIC_SUPABASE_URL ?? '').trim() || SUPABASE_URL).replace(
+    /\/+$/,
+    '',
+  );
   const key = (process.env.EXPO_PUBLIC_SUPABASE_APP_KEY ?? '').trim() || SUPABASE_ANON_KEY;
   return { url, key };
 }
@@ -84,7 +100,8 @@ function toRow(certificate: Certificate): CertificateRow {
   };
 }
 
-export type IssueRemoteResult = { ok: true; certificate: Certificate } | { ok: false; reason: string };
+export type IssueRemoteResult =
+  { ok: true; certificate: Certificate } | { ok: false; reason: string };
 
 /** Store a certificate the engine has already agreed to. The server refuses one for another user. */
 export async function storeCertificate(
@@ -93,12 +110,17 @@ export async function storeCertificate(
   fetchImpl: typeof fetch = fetch,
   config: CertificateApi = certificateApiConfig(),
 ): Promise<IssueRemoteResult> {
-  if (!config.url || !config.key) return { ok: false, reason: 'Certificates are not configured in this build.' };
-  if (!accessToken) return { ok: false, reason: 'Sign in to issue a certificate: a record nobody can check is not a record.' };
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Certificates are not configured in this build.' };
+  if (!accessToken)
+    return {
+      ok: false,
+      reason: 'Sign in to issue a certificate: a record nobody can check is not a record.',
+    };
   let res: Response;
   let body: unknown;
   try {
-    res = await fetchImpl(`${config.url}/rest/v1/certificates`, {
+    res = await timedFetch(fetchImpl, `${config.url}/rest/v1/certificates`, {
       method: 'POST',
       headers: {
         apikey: config.key,
@@ -114,15 +136,37 @@ export async function storeCertificate(
   }
   if (!res.ok) {
     const message = (body as { message?: string } | null)?.message;
-    if (res.status === 409) return { ok: false, reason: 'This exact certificate has already been issued.' };
-    if (res.status === 403) return { ok: false, reason: 'The server refused to issue this certificate for your account.' };
-    return { ok: false, reason: message ? `The certificate store refused it: ${message}` : 'The certificate store refused it.' };
+    if (res.status === 409)
+      return { ok: false, reason: 'This exact certificate has already been issued.' };
+    if (res.status === 403)
+      return {
+        ok: false,
+        reason: 'The server refused to issue this certificate for your account.',
+      };
+    return {
+      ok: false,
+      reason: message
+        ? `The certificate store refused it: ${message}`
+        : 'The certificate store refused it.',
+    };
   }
   const row = Array.isArray(body) ? (body[0] as CertificateRow) : (body as CertificateRow);
   return { ok: true, certificate: fromRow(row) };
 }
 
-/** Read one certificate by its public id. No account, no token: this is the employer's view. */
+/**
+ * Read one certificate by its public id. No account, no token: this is
+ * the employer's view.
+ *
+ * Security hardening (2026-12-11): prefer the verify_certificate RPC,
+ * which returns only the single record matching the public id, so the
+ * anon role never needs table-wide SELECT (which let anyone enumerate
+ * every certificate with the public key). The RPC ships in the hardened
+ * SQL Ahmed runs himself; until he runs it the RPC 404s, so any RPC
+ * miss falls back to the previous direct read — live behaviour is
+ * unchanged pre-SQL, and once OPTIONAL A revokes anon table SELECT the
+ * fallback simply returns nothing while the RPC keeps working.
+ */
 export async function fetchCertificate(
   publicId: string,
   fetchImpl: typeof fetch = fetch,
@@ -130,7 +174,28 @@ export async function fetchCertificate(
 ): Promise<Certificate | null> {
   if (!config.url || !config.key) return null;
   try {
-    const res = await fetchImpl(
+    const rpcRes = await timedFetch(fetchImpl, `${config.url}/rest/v1/rpc/verify_certificate`, {
+      method: 'POST',
+      headers: {
+        apikey: config.key,
+        Authorization: `Bearer ${config.key}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ p_public_id: publicId }),
+    });
+    if (rpcRes.ok) {
+      const rows = (await rpcRes.json().catch(() => null)) as CertificateRow[] | null;
+      if (Array.isArray(rows) && rows[0]) return fromRow(rows[0]);
+      // Empty RPC result: fall through to the direct read so a
+      // not-yet-deployed / case-mismatched RPC can never hide a
+      // certificate that the old path would have found.
+    }
+  } catch {
+    // RPC unreachable — fall through to the direct read below.
+  }
+  try {
+    const res = await timedFetch(
+      fetchImpl,
       `${config.url}/rest/v1/certificates?select=*&public_id=eq.${encodeURIComponent(publicId)}&limit=1`,
       { headers: { apikey: config.key } },
     );
@@ -150,7 +215,8 @@ export async function fetchMyCertificates(
 ): Promise<Certificate[]> {
   if (!config.url || !config.key) return [];
   try {
-    const res = await fetchImpl(
+    const res = await timedFetch(
+      fetchImpl,
       `${config.url}/rest/v1/certificates?select=*&learner_id=eq.${encodeURIComponent(learnerId)}&order=issued_at.desc`,
       { headers: { apikey: config.key } },
     );

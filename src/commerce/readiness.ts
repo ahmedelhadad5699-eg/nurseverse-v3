@@ -41,17 +41,20 @@ export const DEFAULT_OWNER_COMMERCE_SETTINGS: OwnerCommerceSettings = {
 };
 
 export type CommerceBlockerId =
-  | 'owner-approval'
-  | 'inventory'
-  | 'fulfilment'
-  | 'payment-provider'
-  | 'legal-tax'
-  | 'build-flag';
+  'owner-approval' | 'inventory' | 'fulfilment' | 'payment-provider' | 'legal-tax' | 'build-flag';
 
 export interface CommerceBlocker {
   id: CommerceBlockerId;
   labelEn: string;
   labelAr: string;
+  /**
+   * Phase 21: the exact next action that clears this gate, and whose
+   * it is. Readiness without a named next step is why monetization
+   * stayed a score instead of a plan; every blocker now carries one.
+   * No step here takes payment or invents a price.
+   */
+  nextStepEn: string;
+  nextStepAr: string;
 }
 
 const BLOCKERS: Record<CommerceBlockerId, CommerceBlocker> = {
@@ -59,31 +62,54 @@ const BLOCKERS: Record<CommerceBlockerId, CommerceBlocker> = {
     id: 'owner-approval',
     labelEn: 'Owner approval to sell has not been given.',
     labelAr: 'لم تتم الموافقة على البيع من المالك بعد.',
+    nextStepEn:
+      'Ahmed decides what may be sold first (premium, courses, or supplies) and flips this switch; nothing sells before that decision.',
+    nextStepAr:
+      'أحمد يقرر ما يباع أولاً (بريميوم أو كورسات أو مستلزمات) ويفعّل هذا المفتاح؛ لا بيع قبل هذا القرار.',
   },
   inventory: {
     id: 'inventory',
     labelEn: 'No real inventory is connected.',
     labelAr: 'لا يوجد مخزون حقيقي متصل بعد.',
+    nextStepEn:
+      'Ahmed (or a licensed supplier partner) provides real stock with real prices; reference catalog prices are never sold from.',
+    nextStepAr:
+      'أحمد (أو شريك توريد مرخص) يوفر مخزوناً حقيقياً بأسعار حقيقية؛ أسعار الكتالوج المرجعية لا يباع منها أبداً.',
   },
   fulfilment: {
     id: 'fulfilment',
     labelEn: 'No fulfilment or shipping path is connected.',
     labelAr: 'لا توجد وسيلة تنفيذ أو شحن متصلة بعد.',
+    nextStepEn:
+      'A real packing/shipping/returns path is contracted and tested with a dummy order before any learner can buy.',
+    nextStepAr: 'يتعاقد على مسار تعبئة/شحن/مرتجعات حقيقي ويختبر بطلب تجريبي قبل أن يشتري أي متعلم.',
   },
   'payment-provider': {
     id: 'payment-provider',
     labelEn: 'No payment provider is connected, so no payment can be taken.',
     labelAr: 'لا توجد بوابة دفع متصلة، لذلك لا يمكن تحصيل أي مبلغ.',
+    nextStepEn:
+      'Ahmed chooses and contracts a payment provider in his own name (this costs money, so it needs his explicit approval under the free-only rule); Muse then wires checkout behind the build flag.',
+    nextStepAr:
+      'أحمد يختار ويتعاقد مع بوابة دفع باسمه (هذا يكلف مالاً فيحتاج موافقته الصريحة تحت قاعدة المجاني فقط)؛ ثم يربط Muse الدفع خلف مفتاح الإصدار.',
   },
   'legal-tax': {
     id: 'legal-tax',
     labelEn: 'Legal, tax and refund setup is not complete.',
     labelAr: 'الإعداد القانوني والضريبي وسياسة الاسترداد غير مكتمل.',
+    nextStepEn:
+      'Business registration, tax handling, terms, privacy and a refund policy are in place for the country of sale; a lawyer/accountant review is the step for Ahmed, Muse prepares the drafts.',
+    nextStepAr:
+      'تسجيل النشاط والمعالجة الضريبية والشروط والخصوصية وسياسة الاسترداد جاهزة لبلد البيع؛ مراجعة محامٍ/محاسب خطوة أحمد، وMuse يجهز المسودات.',
   },
   'build-flag': {
     id: 'build-flag',
     labelEn: 'Checkout is disabled in this build.',
     labelAr: 'الدفع معطّل في هذا الإصدار من التطبيق.',
+    nextStepEn:
+      'Only after every gate above is green does Muse flip the checkout flag in a new build, with approval from Ahmed, and verify a real end-to-end purchase before announcing it.',
+    nextStepAr:
+      'فقط بعد اخضرار كل البوابات أعلاه يفعّل Muse مفتاح الدفع في إصدار جديد بموافقة أحمد ويتحقق من شراء حقيقي كامل قبل الإعلان.',
   },
 };
 

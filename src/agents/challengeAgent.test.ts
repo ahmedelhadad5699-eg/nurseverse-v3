@@ -7,6 +7,10 @@
 import {
   badgesFor,
   challengeStateFor,
+  weeklyChallengeFor,
+  weekStartFor,
+  xpLevelFor,
+  lastSevenDays,
   completeChallenge,
   dailyChallengeFor,
   hashDay,
@@ -38,9 +42,7 @@ describe('dailyChallengeFor — deterministic from the date', () => {
 
   it('gives a different challenge on a different day (spot check)', () => {
     const days = ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05'];
-    const picks = days.map(
-      (d) => dailyChallengeFor(new Date(`${d}T08:00:00.000Z`)).quizSetId,
-    );
+    const picks = days.map((d) => dailyChallengeFor(new Date(`${d}T08:00:00.000Z`)).quizSetId);
     expect(new Set(picks).size).toBeGreaterThan(1);
   });
 
@@ -67,10 +69,7 @@ describe('longestStreak', () => {
 
 describe('streakChallengeFor', () => {
   it('measures the current streak ending today', () => {
-    const streak = streakChallengeFor(
-      ['2026-12-01', '2026-12-02', '2026-12-03'],
-      TODAY,
-    );
+    const streak = streakChallengeFor(['2026-12-01', '2026-12-02', '2026-12-03'], TODAY);
     expect(streak.currentStreak).toBe(3);
     expect(streak.bestStreak).toBe(3);
     expect(streak.targetDays).toBe(7);
@@ -181,7 +180,14 @@ describe('completeChallenge + parseChallengeStore', () => {
   it('parseChallengeStore keeps valid completions', () => {
     const raw = JSON.stringify({
       completions: [
-        { id: 'daily-2026-12-03', kind: 'daily', day: TODAY, title: 'Daily Challenge', titleAr: 'تحدي اليوم', scorePct: 80 },
+        {
+          id: 'daily-2026-12-03',
+          kind: 'daily',
+          day: TODAY,
+          title: 'Daily Challenge',
+          titleAr: 'تحدي اليوم',
+          scorePct: 80,
+        },
       ],
     });
     expect(parseChallengeStore(raw).completions).toHaveLength(1);
@@ -198,7 +204,65 @@ describe('challengeStateFor', () => {
     expect(state.daily.day).toBe(TODAY);
     expect(state.dailyCompletedToday).toBe(false);
     expect(state.streak.currentStreak).toBe(2);
-    expect(state.badges).toHaveLength(4);
+    expect(state.badges).toHaveLength(12);
     expect(state.totalCompletions).toBe(0);
+  });
+});
+
+describe('weekly challenge + XP + last 7 days (2026-12-11 upgrade)', () => {
+  it('week starts Monday', () => {
+    expect(weekStartFor('2026-12-11')).toBe('2026-12-07'); // Friday -> Monday
+    expect(weekStartFor('2026-12-07')).toBe('2026-12-07');
+    expect(weekStartFor('2026-12-13')).toBe('2026-12-07'); // Sunday
+  });
+  it('counts only real in-week evidence', () => {
+    const w = weeklyChallengeFor(
+      {
+        completions: [
+          { id: 'daily-2026-12-08', kind: 'daily', day: '2026-12-08', title: 'D', titleAr: 'د' },
+        ],
+      },
+      ['2026-12-07', '2026-12-08', '2026-11-30'],
+      { a: { dateISO: '2026-12-09T10:00:00Z' }, b: { dateISO: '2026-11-01T10:00:00Z' } },
+      new Date('2026-12-11T08:00:00.000Z'),
+    );
+    expect(w.activeDays).toBe(2);
+    expect(w.dailyCompletions).toBe(1);
+    expect(w.quizAttemptsThisWeek).toBe(1);
+    expect(w.completed).toBe(false);
+  });
+  it('XP is zero with no evidence and tiers rise with real work', () => {
+    expect(
+      xpLevelFor({
+        store: { completions: [] },
+        activityDays: [],
+        quizBestScores: {},
+        completedLessonCount: 0,
+      }).xp,
+    ).toBe(0);
+    const xp = xpLevelFor({
+      store: { completions: [] },
+      activityDays: ['2026-12-11'],
+      quizBestScores: { a: 100 },
+      completedLessonCount: 30,
+    });
+    expect(xp.xp).toBe(355);
+    expect(xp.tier).toBe('Bronze');
+    expect(xp.xpToNext).toBe(445);
+  });
+  it('lastSevenDays flags real activity only', () => {
+    const days = lastSevenDays(['2026-12-11'], new Date('2026-12-11T08:00:00.000Z'));
+    expect(days).toHaveLength(7);
+    expect(days[6]).toEqual({ day: '2026-12-11', active: true });
+    expect(days.filter((d) => d.active)).toHaveLength(1);
+  });
+  it('new badges need real evidence', () => {
+    const badges = badgesFor({ completions: [] }, [], TODAY, {
+      quizBestScores: { a: 100 },
+      completedLessonCount: 25,
+    });
+    expect(badges.find((b) => b.id === 'perfect-quiz')?.earned).toBe(true);
+    expect(badges.find((b) => b.id === 'lessons-25')?.earned).toBe(true);
+    expect(badges.find((b) => b.id === 'quiz-master')?.earned).toBe(false);
   });
 });

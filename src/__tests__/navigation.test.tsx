@@ -31,7 +31,9 @@ import MoreScreen from '../screens/MoreScreen';
 import { ALL_DECKS } from '../data/catalog';
 
 /** Collect every rendered string from all <Text> nodes in the tree. */
-function allRenderedText(root: { findAllByType: (t: unknown) => Array<{ props: { children?: unknown } }> }): string[] {
+function allRenderedText(root: {
+  findAllByType: (t: unknown) => Array<{ props: { children?: unknown } }>;
+}): string[] {
   const out: string[] = [];
   const walk = (node: unknown): void => {
     if (typeof node === 'string') {
@@ -55,7 +57,11 @@ describe('AppNavigator', () => {
   });
 
   it('renders the Welcome splash when started without a signed-in profile', async () => {
-    let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
+    let renderer: {
+      root: Parameters<typeof allRenderedText>[0];
+      toJSON: () => unknown;
+      unmount: () => void;
+    } | null = null;
     await TestRenderer.act(async () => {
       renderer = TestRenderer.create(<AppNavigator initialRouteName="Welcome" />);
     });
@@ -76,7 +82,11 @@ describe('AppNavigator', () => {
   });
 
   it('renders without crashing and lands on the Home tab', async () => {
-    let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
+    let renderer: {
+      root: Parameters<typeof allRenderedText>[0];
+      toJSON: () => unknown;
+      unmount: () => void;
+    } | null = null;
     await TestRenderer.act(async () => {
       renderer = TestRenderer.create(<AppNavigator />);
     });
@@ -108,7 +118,11 @@ describe('AppNavigator', () => {
 
 describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () => {
   it('opens the public certificate screen when a verification link supplies an id', async () => {
-    let renderer: { root: Parameters<typeof allRenderedText>[0]; toJSON: () => unknown; unmount: () => void } | null = null;
+    let renderer: {
+      root: Parameters<typeof allRenderedText>[0];
+      toJSON: () => unknown;
+      unmount: () => void;
+    } | null = null;
     await TestRenderer.act(async () => {
       renderer = TestRenderer.create(<AppNavigator verifyId="NV-AAAA-AAAA" />);
     });
@@ -122,7 +136,8 @@ describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () 
   });
 
   it('shows real progress, the real deck count and links to real screens', () => {
-    let renderer: { root: Parameters<typeof allRenderedText>[0]; unmount: () => void } | null = null;
+    let renderer: { root: Parameters<typeof allRenderedText>[0]; unmount: () => void } | null =
+      null;
     TestRenderer.act(() => {
       renderer = TestRenderer.create(<MoreScreen />);
     });
@@ -136,7 +151,9 @@ describe('MoreScreen — no demo persona, no invented badges, no Soon rows', () 
     expect(joined).toContain('Level');
     expect(joined).toContain('% complete');
     // Real deck count from the catalog, not a stale hardcoded number.
-    expect(texts).toContain(`${ALL_DECKS.length} decks — flip, review and master`);
+    expect(texts).toContain(
+      `${ALL_DECKS.length} starter decks + a deck for every lesson — flip, review and master`,
+    );
     // No invented unread counts for screens that do not exist yet.
     expect(texts).not.toContain('3 new');
     expect(texts).not.toContain('5 new');

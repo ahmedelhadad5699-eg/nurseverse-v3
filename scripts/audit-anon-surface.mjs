@@ -29,11 +29,17 @@ const EXPECTED_READABLE = new Set(['certificates', 'clinical_reviews', 'clinical
 const dir = new URL('../db/', import.meta.url).pathname;
 const tables = new Set();
 for (const file of readdirSync(dir).filter((f) => f.endsWith('.sql'))) {
-  const sql = readFileSync(join(dir, file), 'utf8').replace(/--[^\n]*/g, '').toLowerCase();
-  for (const m of sql.matchAll(/create\s+table\s+(?:if\s+not\s+exists\s+)?(?:public\.)?([a-z_][a-z0-9_]*)/g)) {
+  const sql = readFileSync(join(dir, file), 'utf8')
+    .replace(/--[^\n]*/g, '')
+    .toLowerCase();
+  for (const m of sql.matchAll(
+    /create\s+table\s+(?:if\s+not\s+exists\s+)?(?:public\.)?([a-z_][a-z0-9_]*)/g,
+  )) {
     tables.add(m[1]);
   }
-  for (const m of sql.matchAll(/create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)/g)) {
+  for (const m of sql.matchAll(
+    /create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)/g,
+  )) {
     tables.add(m[1]);
   }
 }
@@ -51,10 +57,16 @@ const leaked = results.filter((r) => r.readable && !EXPECTED_READABLE.has(r.tabl
 const closed = results.filter((r) => !r.readable && EXPECTED_READABLE.has(r.table));
 
 for (const r of results) {
-  const mark = r.readable ? (EXPECTED_READABLE.has(r.table) ? 'open (by design)' : 'OPEN - UNEXPECTED') : 'refused';
+  const mark = r.readable
+    ? EXPECTED_READABLE.has(r.table)
+      ? 'open (by design)'
+      : 'OPEN - UNEXPECTED'
+    : 'refused';
   console.log(`${r.table.padEnd(26)} ${String(r.status).padEnd(4)} ${mark}`);
 }
 
-if (leaked.length) console.error(`\nUnexpected anon reads: ${leaked.map((r) => r.table).join(', ')}`);
-if (closed.length) console.error(`\nExpected public reads refused: ${closed.map((r) => r.table).join(', ')}`);
+if (leaked.length)
+  console.error(`\nUnexpected anon reads: ${leaked.map((r) => r.table).join(', ')}`);
+if (closed.length)
+  console.error(`\nExpected public reads refused: ${closed.map((r) => r.table).join(', ')}`);
 process.exit(leaked.length === 0 && closed.length === 0 ? 0 : 1);

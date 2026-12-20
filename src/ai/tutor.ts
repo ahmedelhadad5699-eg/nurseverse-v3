@@ -58,19 +58,20 @@ export function extractiveAnswer(question: string, citations: ContentCitation[])
   const lines: string[] = [`Here is what the NurseVerse content says about "${question.trim()}":`];
   for (const c of citations.slice(0, 3)) {
     const body = c.text.replace(/\s+/g, ' ').slice(0, 320);
-    lines.push(`\n• ${c.title}${c.section ? ` — ${c.section}` : ''} [${c.id}]\n  ${body}${c.text.length > 320 ? '…' : ''}`);
+    lines.push(
+      `\n• ${c.title}${c.section ? ` — ${c.section}` : ''} [${c.id}]\n  ${body}${c.text.length > 320 ? '…' : ''}`,
+    );
   }
-  lines.push('\nSources are listed below. Answers without a model are quotes from the lesson text.');
+  lines.push(
+    '\nSources are listed below. Answers without a model are quotes from the lesson text.',
+  );
   const notice = reviewNotice(citations);
   if (notice) lines.unshift(`Note: ${notice}`);
   return lines.join('\n');
 }
 
 /** Ask the tutor. Always resolves; falls back to an extractive answer. */
-export async function askTutor(
-  question: string,
-  opts: AiRequestOptions = {},
-): Promise<AiAnswer> {
+export async function askTutor(question: string, opts: AiRequestOptions = {}): Promise<AiAnswer> {
   // One experience, many specialists: the profile changes the instructions and
   // how much context is retrieved, never the grounding rules.
   const agent = agentById(opts.agentId as never);

@@ -16,9 +16,7 @@ export function productsInCategory(
 }
 
 /** Real per-category product counts, keyed by category display name. */
-export function categoryCounts(
-  products: StoreProduct[] = STORE_PRODUCTS,
-): Record<string, number> {
+export function categoryCounts(products: StoreProduct[] = STORE_PRODUCTS): Record<string, number> {
   const counts: Record<string, number> = {};
   for (const def of STORE_CATEGORY_DEFS) counts[def.name] = 0;
   for (const p of products) counts[p.category] = (counts[p.category] ?? 0) + 1;

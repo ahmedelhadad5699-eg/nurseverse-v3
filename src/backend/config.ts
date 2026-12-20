@@ -13,34 +13,22 @@
  * clients. Every table is protected by Row Level Security and the service
  * role key never leaves the dashboard.
  */
-export const SUPABASE_URL = 'https://tqdoaoubsiidslemwnpf.supabase.co';
-export const SUPABASE_ANON_KEY = 'sb_publishable_eV7zrNb_UedQ1r2_HzAYqg_kr93AAg9';
+export const SUPABASE_URL = 'https://bddrzagtzuhrhytthfwp.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_LK9MRlhCuIkg9a_dElbCaA_CfSw9gqZ';
 
 /**
- * Whether the Google and Facebook providers are switched on in the Supabase
- * project. Google is live: the provider is enabled in the project, its OAuth
- * client is saved, and nurseverse://oauth is an allowed redirect URL.
- * Facebook is enabled too (Meta app 1840267560348461, secret saved in
- * Supabase) but parked: the row shows "Coming soon" until the Meta app is Live.
- * Flip this to true then.
- *
- * Owner decision (Ahmed, 2026-12-07): keep the Facebook gate closed until
- * the Meta app is Live. Verified the same day without credentials:
- * GET /auth/v1/settings reports google:true and facebook:true, and both
- * /auth/v1/authorize endpoints 302 to the provider — so the Supabase side
- * is configured. But a Meta app in Development mode only lets its own
- * admins/developers/testers sign in; the general public gets a Facebook
- * "app not available" refusal. Enabling the button now would ship a
- * control that fails for real learners, so it stays honestly gated.
- * Setup checklist: docs/AUTH-PROVIDER-SETUP-AR.md.
+ * 2026-12-11: migrated to the new Supabase project NurseVerseV3
+ * (bddrzagtzuhrhytthfwp). Google/Facebook providers are NOT yet configured
+ * on the new project (no OAuth secrets available), so social sign-in is
+ * honestly gated off; email sign-in works. Flip these only after the
+ * providers are enabled in the new project and verified live.
  */
-export const SOCIAL_PROVIDERS_LIVE = true;
-/** Ahmed confirmed 2026-12-08: project in his account, Facebook ENABLED. */
-export const FACEBOOK_LIVE = true;
+export const SOCIAL_PROVIDERS_LIVE = false;
+export const FACEBOOK_LIVE = false;
 
 /** Why the Facebook row is gated, in words the learner can act on. */
 export const FACEBOOK_GATE_REASON =
-  'Facebook sign-in is waiting for Meta to approve the NurseVerse app for the public. Until then only the app team can use it, so it stays off here. Google and email sign-in work now.';
+  'Facebook and Google sign-in are not yet configured on the new NurseVerse backend, so they stay off here for now. Email sign-in works now.';
 
 /** Where the provider sends the user back on native. Declared in AndroidManifest.xml. */
 export const OAUTH_REDIRECT = 'nurseverse://oauth';
@@ -60,8 +48,29 @@ export const SUPABASE_AUTH_STORAGE_KEY = `sb-${SUPABASE_URL.replace(/^https?:\/\
  */
 export function webAppRedirectUrl(): string | null {
   if (typeof window === 'undefined' || !window.location || !window.location.origin) return null;
-  const path = (window.location.pathname || '/').replace(/index\.html$/, '');
-  return `${window.location.origin}${path.endsWith('/') ? path : `${path}/`}`;
+  const origin = window.location.origin;
+  // The return target is built from the live address, so validate it
+  // before handing it to Supabase as redirect_to: https only (http only
+  // for local development), no opaque origin, no backslash / control /
+  // protocol-relative path smuggling. Supabase's own redirect allow
+  // list in the dashboard is the server-side control; this keeps the
+  // client from ever asking for a target outside its own address.
+  let parsed: URL;
+  try {
+    parsed = new URL(origin);
+  } catch {
+    return null;
+  }
+  const isLocalhost = parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1';
+  if (parsed.protocol !== 'https:' && !(parsed.protocol === 'http:' && isLocalhost)) return null;
+  if (parsed.username || parsed.password) return null;
+  const rawPath = window.location.pathname || '/';
+  // eslint-disable-next-line no-control-regex
+  if (rawPath.length > 200 || /[\\\s\u0000-\u001f\u007f]/.test(rawPath) || rawPath.includes('//')) {
+    return null;
+  }
+  const path = rawPath.replace(/index\.html$/, '');
+  return `${origin}${path.endsWith('/') ? path : `${path}/`}`;
 }
 
 export function isBackendConfigured(url = SUPABASE_URL, key = SUPABASE_ANON_KEY): boolean {

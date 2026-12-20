@@ -11,7 +11,9 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const dir = new URL('../db/', import.meta.url).pathname;
-const files = readdirSync(dir).filter((f) => f.endsWith('.sql')).sort();
+const files = readdirSync(dir)
+  .filter((f) => f.endsWith('.sql'))
+  .sort();
 
 const tables = new Map();
 const anonGranted = new Map();
@@ -25,21 +27,31 @@ for (const file of files) {
     .replace(/--[^\n]*/g, '')
     .toLowerCase();
 
-  for (const m of sql.matchAll(/create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)/g)) {
+  for (const m of sql.matchAll(
+    /create\s+(?:or\s+replace\s+)?view\s+(?:public\.)?([a-z_][a-z0-9_]*)/g,
+  )) {
     viewNames.add(m[1]);
   }
-  for (const m of sql.matchAll(/create\s+table\s+(?:if\s+not\s+exists\s+)?(?:public\.)?([a-z_][a-z0-9_]*)/g)) {
+  for (const m of sql.matchAll(
+    /create\s+table\s+(?:if\s+not\s+exists\s+)?(?:public\.)?([a-z_][a-z0-9_]*)/g,
+  )) {
     if (!tables.has(m[1])) tables.set(m[1], { rls: 0, policies: 0, anonSelect: 0, anonWrite: 0 });
   }
-  for (const m of sql.matchAll(/alter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?(?:public\.)?([a-z_][a-z0-9_]*)\s+enable\s+row\s+level\s+security/g)) {
+  for (const m of sql.matchAll(
+    /alter\s+table\s+(?:if\s+exists\s+)?(?:only\s+)?(?:public\.)?([a-z_][a-z0-9_]*)\s+enable\s+row\s+level\s+security/g,
+  )) {
     if (!tables.has(m[1])) tables.set(m[1], { rls: 0, policies: 0, anonSelect: 0, anonWrite: 0 });
     tables.get(m[1]).rls += 1;
   }
-  for (const m of sql.matchAll(/create\s+policy\s+[a-z_0-9]+\s+on\s+(?:public\.)?([a-z_][a-z0-9_]*)/g)) {
+  for (const m of sql.matchAll(
+    /create\s+policy\s+[a-z_0-9]+\s+on\s+(?:public\.)?([a-z_][a-z0-9_]*)/g,
+  )) {
     if (!tables.has(m[1])) tables.set(m[1], { rls: 0, policies: 0, anonSelect: 0, anonWrite: 0 });
     tables.get(m[1]).policies += 1;
   }
-  for (const m of sql.matchAll(/grant\s+([a-z\s,]+)\s+on\s+(?:table\s+)?(?:public\.)?([a-z_][a-z0-9_]*)\s+to\s+([a-z\s,]+)/g)) {
+  for (const m of sql.matchAll(
+    /grant\s+([a-z\s,]+)\s+on\s+(?:table\s+)?(?:public\.)?([a-z_][a-z0-9_]*)\s+to\s+([a-z\s,]+)/g,
+  )) {
     const privs = m[1].trim();
     const table = m[2];
     const roles = m[3].split(',').map((r) => r.trim());
@@ -57,7 +69,8 @@ const rows = [...tables.entries()]
   .sort((a, b) => a.table.localeCompare(b.table));
 
 const problems = rows.filter(
-  (r) => !viewNames.has(r.table) && (r.rls === 0 || (r.policies === 0 && !DENY_ALL.includes(r.table))),
+  (r) =>
+    !viewNames.has(r.table) && (r.rls === 0 || (r.policies === 0 && !DENY_ALL.includes(r.table))),
 );
 
 if (process.argv.includes('--json')) {
@@ -74,7 +87,8 @@ if (process.argv.includes('--json')) {
     );
   }
   console.log(`\n${rows.length} tables, ${problems.length} without RLS or without a policy`);
-  for (const p of problems) console.log(`  MISSING: ${p.table} rls=${p.rls} policies=${p.policies}`);
+  for (const p of problems)
+    console.log(`  MISSING: ${p.table} rls=${p.rls} policies=${p.policies}`);
 }
 
 process.exit(problems.length === 0 ? 0 : 1);

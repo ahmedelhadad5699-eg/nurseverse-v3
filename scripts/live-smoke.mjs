@@ -200,13 +200,15 @@ async function main() {
     // The policy itself contains single quotes ('self'), so the
     // attribute value must be captured as double-quoted (the form
     // patch-web-html.mjs emits), not as [^"']+.
-    const csp = html.match(
-      /<meta[^>]+http-equiv="Content-Security-Policy"[^>]*content="([^"]+)"/i,
-    ) || html.match(/<meta[^>]+content="([^"]+)"[^>]*http-equiv="Content-Security-Policy"/i);
+    const csp =
+      html.match(/<meta[^>]+http-equiv="Content-Security-Policy"[^>]*content="([^"]+)"/i) ||
+      html.match(/<meta[^>]+content="([^"]+)"[^>]*http-equiv="Content-Security-Policy"/i);
     record(
       'CSP meta present',
       Boolean(csp) && /default-src\s+'self'/.test(csp[1]),
-      csp ? `${csp[1].split(';').filter(Boolean).length} directives` : 'no Content-Security-Policy meta tag',
+      csp
+        ? `${csp[1].split(';').filter(Boolean).length} directives`
+        : 'no Content-Security-Policy meta tag',
     );
 
     const entryMatch = html.match(/AppEntry-([0-9a-f]+)\.js/);
@@ -267,7 +269,11 @@ async function main() {
     const swUrl = bust(resolve('sw.js'));
     const res = await fetchWithTimeout(swUrl, { timeoutMs: opts.timeoutMs });
     swText = await res.text();
-    record('sw.js 200', res.status === 200, `${resolve('sw.js')} -> ${res.status}, ${swText.length} chars`);
+    record(
+      'sw.js 200',
+      res.status === 200,
+      `${resolve('sw.js')} -> ${res.status}, ${swText.length} chars`,
+    );
     if (res.status !== 200) swText = null;
   } catch (err) {
     record('sw.js 200', false, `${resolve('sw.js')} -> ${describeError(err)}`);
@@ -319,10 +325,7 @@ async function main() {
     });
     const bv = res.status === 200 ? await res.json().catch(() => null) : null;
     const shellVer = shellCache?.match(/-shell-(v\d+)$/)?.[1] ?? null;
-    const ok =
-      Boolean(bv?.build && bv?.shell) &&
-      bv.build === buildStamp &&
-      bv.shell === shellVer;
+    const ok = Boolean(bv?.build && bv?.shell) && bv.build === buildStamp && bv.shell === shellVer;
     record(
       'build-version matches index + sw',
       ok,
@@ -376,7 +379,9 @@ async function main() {
       ),
     );
   } else {
-    console.log(`live smoke: ${opts.base} (${startedAt.toISOString()}, cache-bust ${opts.cacheBust ? 'on' : 'off'})`);
+    console.log(
+      `live smoke: ${opts.base} (${startedAt.toISOString()}, cache-bust ${opts.cacheBust ? 'on' : 'off'})`,
+    );
     for (const check of checks) {
       console.log(`  ${check.ok ? 'PASS' : 'FAIL'}  ${check.name} — ${check.detail}`);
     }

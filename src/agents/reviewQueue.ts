@@ -79,10 +79,19 @@ export function overdueDays(item: ReviewItem, today: string): number {
   return daysBetween(item.dueDay, today);
 }
 
+/** Days until a correct-but-guessed (fragile) question returns. */
+export const FRAGILE_REVIEW_DAYS = 1;
+
 /**
  * Fold one quiz attempt into the review store: every missed question is
  * (re)scheduled for today, and every already-tracked question from the same
  * set that was answered correctly moves down the ladder.
+ *
+ * `fragileQuestionIds` (correct but rated "guessing", see
+ * src/engine/confidence.ts) are the exception: a guessed-correct answer
+ * is not evidence of mastery, so it enters/stays in the queue due
+ * tomorrow with its streak reset — it can never retire a question.
+ * Misses are untouched: guessing right is not a miss.
  */
 export function applyAttemptToReviews(
   items: Record<string, ReviewItem>,
@@ -90,17 +99,30 @@ export function applyAttemptToReviews(
   questionIds: string[],
   wrongQuestionIds: string[],
   today: string,
+  fragileQuestionIds: string[] = [],
 ): Record<string, ReviewItem> {
   const next: Record<string, ReviewItem> = { ...items };
   const wrong = new Set(wrongQuestionIds);
+  const fragile = new Set(fragileQuestionIds.filter((id) => id && !wrong.has(id)));
   for (const id of wrongQuestionIds) {
     if (!id) continue;
     const updated = reviewAfterAnswer(next[id], id, setId, false, today);
     if (updated) next[id] = updated;
     else delete next[id];
   }
+  for (const id of fragile) {
+    const prev = next[id];
+    next[id] = {
+      questionId: id,
+      setId: prev?.setId ?? setId,
+      misses: prev?.misses ?? 0,
+      streak: 0,
+      dueDay: addDays(today, FRAGILE_REVIEW_DAYS),
+      lastSeenDay: today,
+    };
+  }
   for (const id of questionIds) {
-    if (!id || wrong.has(id)) continue;
+    if (!id || wrong.has(id) || fragile.has(id)) continue;
     const prev = next[id];
     if (!prev) continue; // Never missed — nothing to review.
     const updated = reviewAfterAnswer(prev, id, prev.setId || setId, true, today);

@@ -27,10 +27,57 @@ type Passage = {
 };
 
 const STOP_WORDS = new Set([
-  'the', 'a', 'an', 'and', 'or', 'of', 'to', 'in', 'is', 'are', 'was', 'were', 'be', 'been',
-  'for', 'on', 'at', 'by', 'with', 'as', 'that', 'this', 'it', 'its', 'from', 'you', 'your',
-  'what', 'which', 'when', 'how', 'why', 'do', 'does', 'did', 'can', 'should', 'would',
-  'من', 'في', 'على', 'إلى', 'عن', 'أن', 'إن', 'هو', 'هي', 'ما', 'ماذا', 'كيف', 'لماذا',
+  'the',
+  'a',
+  'an',
+  'and',
+  'or',
+  'of',
+  'to',
+  'in',
+  'is',
+  'are',
+  'was',
+  'were',
+  'be',
+  'been',
+  'for',
+  'on',
+  'at',
+  'by',
+  'with',
+  'as',
+  'that',
+  'this',
+  'it',
+  'its',
+  'from',
+  'you',
+  'your',
+  'what',
+  'which',
+  'when',
+  'how',
+  'why',
+  'do',
+  'does',
+  'did',
+  'can',
+  'should',
+  'would',
+  'من',
+  'في',
+  'على',
+  'إلى',
+  'عن',
+  'أن',
+  'إن',
+  'هو',
+  'هي',
+  'ما',
+  'ماذا',
+  'كيف',
+  'لماذا',
 ]);
 
 export function tokenize(text: string): string[] {
@@ -47,7 +94,14 @@ let avgLength = 0;
 
 function addPassage(
   out: Passage[],
-  item: { id: string; kind: 'lesson' | 'question'; title: string; section?: string; text: string; stage: ClinicalStage },
+  item: {
+    id: string;
+    kind: 'lesson' | 'question';
+    title: string;
+    section?: string;
+    text: string;
+    stage: ClinicalStage;
+  },
 ): void {
   const terms = new Map<string, number>();
   const tokens = tokenize(item.text);
@@ -130,7 +184,7 @@ function score(passage: Passage, queryTerms: string[]): number {
     if (!tf) continue;
     const df = docFreq.get(term) ?? 0;
     const idf = Math.log(1 + (index!.length - df + 0.5) / (df + 0.5));
-    const norm = tf * (k1 + 1) / (tf + k1 * (1 - b + (b * passage.length) / (avgLength || 1)));
+    const norm = (tf * (k1 + 1)) / (tf + k1 * (1 - b + (b * passage.length) / (avgLength || 1)));
     total += idf * norm;
   }
   return total;

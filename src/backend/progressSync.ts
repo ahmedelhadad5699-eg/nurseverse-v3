@@ -83,7 +83,11 @@ export interface ReviewRow {
 }
 
 /** One row per finished lesson, ready for upsert. */
-export function lessonRows(userId: string, lessonIds: string[], completedAt: string | null = null): LessonRow[] {
+export function lessonRows(
+  userId: string,
+  lessonIds: string[],
+  completedAt: string | null = null,
+): LessonRow[] {
   const seen = new Set<string>();
   const rows: LessonRow[] = [];
   for (const id of lessonIds) {
@@ -96,7 +100,11 @@ export function lessonRows(userId: string, lessonIds: string[], completedAt: str
 }
 
 /** One row per active day; lessons counts the lessons finished that day. */
-export function dayRows(userId: string, days: string[], lessonsByDay: Record<string, number> = {}): DayRow[] {
+export function dayRows(
+  userId: string,
+  days: string[],
+  lessonsByDay: Record<string, number> = {},
+): DayRow[] {
   const seen = new Set<string>();
   const rows: DayRow[] = [];
   for (const day of days) {
@@ -223,13 +231,11 @@ export function mergeReviewItems(
       byQuestion.set(item.questionId, item);
     }
   }
-  return Array.from(byQuestion.values()).sort((a, b) =>
-    a.questionId.localeCompare(b.questionId),
-  );
+  return Array.from(byQuestion.values()).sort((a, b) => a.questionId.localeCompare(b.questionId));
 }
 
 async function currentUserId(): Promise<string | null> {
-  const supabase = getSupabase();
+  const supabase = await getSupabase();
   if (!supabase) return null;
   try {
     const { data, error } = await supabase.auth.getSession();
@@ -255,7 +261,7 @@ export async function pushProgress(
   const userId = await currentUserId();
   if (!userId) return { ...empty, error: 'not-signed-in' };
 
-  const supabase = getSupabase();
+  const supabase = await getSupabase();
   if (!supabase) return { ...empty, error: 'not-configured' };
 
   const lessons = lessonRows(userId, snapshot.completedLessonIds);
@@ -285,7 +291,9 @@ export async function pushProgress(
       pushedLessons = lessons.length;
     }
     if (days.length) {
-      const { error } = await supabase.from('activity_days').upsert(days, { onConflict: 'user_id,day' });
+      const { error } = await supabase
+        .from('activity_days')
+        .upsert(days, { onConflict: 'user_id,day' });
       if (error) {
         return {
           ok: false,
@@ -348,7 +356,7 @@ export async function pushProgress(
 export async function pullProgress(): Promise<ProgressSnapshot | null> {
   const userId = await currentUserId();
   if (!userId) return null;
-  const supabase = getSupabase();
+  const supabase = await getSupabase();
   if (!supabase) return null;
 
   try {

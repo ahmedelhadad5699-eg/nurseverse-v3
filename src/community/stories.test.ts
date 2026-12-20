@@ -135,10 +135,7 @@ describe('tip stories: 24h expiry derived from timestamps', () => {
     const old = story({ id: 'old', createdAtISO: at(-25 * HOUR), expiresAtISO: at(-HOUR) });
     const first = story({ id: 'first', createdAtISO: at(-2 * HOUR) });
     const second = story({ id: 'second', createdAtISO: at(-HOUR) });
-    expect(activeStories([old, first, second], NOW).map((s) => s.id)).toEqual([
-      'second',
-      'first',
-    ]);
+    expect(activeStories([old, first, second], NOW).map((s) => s.id)).toEqual(['second', 'first']);
     expect(pruneExpiredStories([old, first], NOW).map((s) => s.id)).toEqual(['first']);
   });
 });
@@ -198,15 +195,25 @@ describe('Q&A sessions: state derived from timestamps', () => {
   });
 
   it('sorts live first, then scheduled soonest, then ended most recent', () => {
-    const endedOld = session({ id: 'ended-old', startsAtISO: at(-5 * HOUR), endsAtISO: at(-4 * HOUR) });
+    const endedOld = session({
+      id: 'ended-old',
+      startsAtISO: at(-5 * HOUR),
+      endsAtISO: at(-4 * HOUR),
+    });
     const endedNew = session({ id: 'ended-new', startsAtISO: at(-2 * HOUR), endsAtISO: at(-HOUR) });
-    const scheduledFar = session({ id: 'sched-far', startsAtISO: at(5 * HOUR), endsAtISO: at(6 * HOUR) });
-    const scheduledSoon = session({ id: 'sched-soon', startsAtISO: at(HOUR), endsAtISO: at(2 * HOUR) });
+    const scheduledFar = session({
+      id: 'sched-far',
+      startsAtISO: at(5 * HOUR),
+      endsAtISO: at(6 * HOUR),
+    });
+    const scheduledSoon = session({
+      id: 'sched-soon',
+      startsAtISO: at(HOUR),
+      endsAtISO: at(2 * HOUR),
+    });
     const live = session({ id: 'live', startsAtISO: at(-30 * 60000), endsAtISO: at(30 * 60000) });
     expect(
-      sortQaSessions([endedOld, scheduledFar, live, endedNew, scheduledSoon], NOW).map(
-        (s) => s.id,
-      ),
+      sortQaSessions([endedOld, scheduledFar, live, endedNew, scheduledSoon], NOW).map((s) => s.id),
     ).toEqual(['live', 'sched-soon', 'sched-far', 'ended-new', 'ended-old']);
   });
 });
@@ -249,9 +256,7 @@ describe('Q&A questions: queue, upvotes, answers', () => {
     });
     const otherSession = question({ id: 'other', sessionId: 'qa-2', upvoteBase: 50 });
     expect(
-      questionsForSession([low, answered, highNew, otherSession, highOld], 'qa-1').map(
-        (q) => q.id,
-      ),
+      questionsForSession([low, answered, highNew, otherSession, highOld], 'qa-1').map((q) => q.id),
     ).toEqual(['high-old', 'high-new', 'low', 'answered']);
   });
 
@@ -333,10 +338,7 @@ describe('local store transitions', () => {
         session({ id: 'sched' }),
         session({ id: 'ended', startsAtISO: at(-3 * HOUR), endsAtISO: at(-2 * HOUR) }),
       ],
-      questions: [
-        question(),
-        question({ id: 'q-2', answeredAtISO: NOW }),
-      ],
+      questions: [question(), question({ id: 'q-2', answeredAtISO: NOW })],
     };
     expect(deriveStoriesQaSummary(state, NOW)).toEqual({
       activeStories: 1,
@@ -366,7 +368,10 @@ describe('persistence round-trip', () => {
   it('drops malformed items and orphaned questions from a corrupt save', () => {
     const raw = JSON.stringify({
       stories: [story(), { id: 7 }, null, story({ id: 'bad-date', createdAtISO: 'nope' })],
-      sessions: [session(), session({ id: 'inverted', startsAtISO: at(2 * HOUR), endsAtISO: at(HOUR) })],
+      sessions: [
+        session(),
+        session({ id: 'inverted', startsAtISO: at(2 * HOUR), endsAtISO: at(HOUR) }),
+      ],
       questions: [
         question(),
         question({ id: 'orphan', sessionId: 'gone' }),

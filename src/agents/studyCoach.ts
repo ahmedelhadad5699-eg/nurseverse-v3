@@ -142,6 +142,28 @@ export function dueCards(
   return due;
 }
 
+/**
+ * Reviewed cards due today that live OUTSIDE the given decks —
+ * i.e. lesson-derived deck cards the learner already studied.
+ * Counts audit 2026-12-12: due totals used to count only the
+ * starter decks, so lesson-deck reviews due today were invisible.
+ * Never-reviewed lesson cards are NOT counted (that would claim
+ * ~16,796 "due" cards nobody started).
+ */
+export function dueReviewedOutsideDecks(
+  decks: FlashcardDeck[],
+  reviews: Record<string, CardReview>,
+  today: string,
+): number {
+  const inDecks = new Set<string>();
+  for (const deck of decks) for (const card of deck.cards) inDecks.add(card.id);
+  let count = 0;
+  for (const [cardId, review] of Object.entries(reviews)) {
+    if (!inDecks.has(cardId) && review.nextReviewDay <= today) count += 1;
+  }
+  return count;
+}
+
 export interface DueByDeck {
   deckId: string;
   deckTitle: string;

@@ -91,7 +91,15 @@ describe('tutor review notice', () => {
   it('stays quiet when everything behind the answer is approved', () => {
     expect(
       reviewNotice([
-        { id: 'x', kind: 'lesson', title: 'x', text: 'x', score: 1, stage: 'approved', reviewRequired: false },
+        {
+          id: 'x',
+          kind: 'lesson',
+          title: 'x',
+          text: 'x',
+          score: 1,
+          stage: 'approved',
+          reviewRequired: false,
+        },
       ]),
     ).toBeUndefined();
   });

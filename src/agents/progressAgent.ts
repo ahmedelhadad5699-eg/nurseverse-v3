@@ -48,19 +48,14 @@ function addDays(day: string, n: number): string {
  */
 export function overallProgress(snapshot: ProgressSnapshot): number {
   const lessonPart =
-    snapshot.totalLessons > 0
-      ? snapshot.completedLessonIds.length / snapshot.totalLessons
-      : 0;
+    snapshot.totalLessons > 0 ? snapshot.completedLessonIds.length / snapshot.totalLessons : 0;
   const quizScores = Object.values(snapshot.quizBestScores);
   const quizPart =
-    quizScores.length > 0
-      ? quizScores.reduce((sum, s) => sum + s, 0) / quizScores.length / 100
-      : 0;
+    quizScores.length > 0 ? quizScores.reduce((sum, s) => sum + s, 0) / quizScores.length / 100 : 0;
   const decks = Object.values(snapshot.flashcardMastery);
   const flashPart =
     decks.length > 0
-      ? decks.reduce((sum, m) => sum + (m.total > 0 ? m.known / m.total : 0), 0) /
-        decks.length
+      ? decks.reduce((sum, m) => sum + (m.total > 0 ? m.known / m.total : 0), 0) / decks.length
       : 0;
   return Math.round((lessonPart * 0.5 + quizPart * 0.25 + flashPart * 0.25) * 100);
 }

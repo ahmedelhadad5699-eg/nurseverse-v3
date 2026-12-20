@@ -106,12 +106,7 @@ describe('order draft', () => {
       nowISO: '2026-12-06T12:00:00.000Z',
     });
     expect(ready?.status).toBe('ready-for-payment');
-    const reblocked = refreshOrderDraft(
-      ready,
-      ALL_OWNER_GATES,
-      false,
-      '2026-12-06T13:00:00.000Z',
-    );
+    const reblocked = refreshOrderDraft(ready, ALL_OWNER_GATES, false, '2026-12-06T13:00:00.000Z');
     expect(reblocked?.status).toBe('blocked');
     expect(reblocked?.blockerIds).toEqual(['build-flag']);
     expect(reblocked?.createdAtISO).toBe('2026-12-06T12:00:00.000Z');
@@ -155,5 +150,21 @@ describe('subscription intent', () => {
         nowISO: '2026-12-06T12:00:00.000Z',
       }),
     ).toEqual({ status: 'none', blockerIds: [], updatedAtISO: null });
+  });
+});
+
+describe('Phase 21 monetization next steps', () => {
+  it('every blocker carries an exact bilingual next step', () => {
+    const readiness = evaluateCommerceReadiness(DEFAULT_OWNER_COMMERCE_SETTINGS, false);
+    expect(readiness.ready).toBe(false);
+    expect(readiness.blockers).toHaveLength(6);
+    for (const blocker of readiness.blockers) {
+      expect(blocker.nextStepEn.length).toBeGreaterThan(40);
+      expect(blocker.nextStepAr.length).toBeGreaterThan(20);
+    }
+    // The payment step must name the free-only cost decision honestly.
+    const payment = readiness.blockers.find((b) => b.id === 'payment-provider');
+    expect(payment?.nextStepEn).toMatch(/costs money/);
+    expect(payment?.nextStepEn).toMatch(/Ahmed/);
   });
 });

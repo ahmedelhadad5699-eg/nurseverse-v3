@@ -149,10 +149,17 @@ describe('trending + search', () => {
 
   it('searches posts, groups and people together', () => {
     const groups = deriveSpecialtyGroups(
-      [{
-        id: 'icu', name: 'Critical Care', nameAr: 'عناية', tagline: 'ICU',
-        taglineAr: '', lessons: [{}], quizSets: [],
-      }],
+      [
+        {
+          id: 'icu',
+          name: 'Critical Care',
+          nameAr: 'عناية',
+          tagline: 'ICU',
+          taglineAr: '',
+          lessons: [{}],
+          quizSets: [],
+        },
+      ],
       [],
       [],
       [post({ id: 'a', tags: [groupIdForTrack('icu')] })],
@@ -164,7 +171,11 @@ describe('trending + search', () => {
     expect(result.posts).toHaveLength(1);
     expect(result.groups).toHaveLength(1);
     expect(searchCommunity('sara', posts, groups, people).people).toHaveLength(1);
-    expect(searchCommunity('', posts, groups, people)).toEqual({ posts: [], groups: [], people: [] });
+    expect(searchCommunity('', posts, groups, people)).toEqual({
+      posts: [],
+      groups: [],
+      people: [],
+    });
   });
 });
 
@@ -185,7 +196,10 @@ describe('notifications, moderation queue, sync queue', () => {
       () => false,
     );
     expect(queue[0]).toMatchObject({
-      postTitle: 'Reported post', status: 'open', hidden: true, isMine: false,
+      postTitle: 'Reported post',
+      status: 'open',
+      hidden: true,
+      isMine: false,
     });
   });
 

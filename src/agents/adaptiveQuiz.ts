@@ -31,10 +31,7 @@ export function orderQuestions(
 export type LessonRef = { id: string; title: string; quizSetId?: string };
 
 /** The lesson whose quizSetId matches this set, if one exists. */
-export function recommendLessonForSet(
-  setId: string,
-  lessons: LessonRef[],
-): LessonRef | undefined {
+export function recommendLessonForSet(setId: string, lessons: LessonRef[]): LessonRef | undefined {
   return lessons.find((lesson) => lesson.quizSetId === setId);
 }
 

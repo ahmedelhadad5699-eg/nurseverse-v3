@@ -18,10 +18,12 @@
  *   real upvotes, and can be marked answered by the host.
  *
  * Honest limits baked in:
- * - The v5.4 community backend has no tables for stories, sessions or
- *   questions yet, so this layer persists on this device only
- *   (AsyncStorage key below, wired in StoriesQaPanels). Nothing here
- *   claims multi-user sync, live viewers, or other learners' content.
+ * - Stories have a server table (forum_stories, schema v5.6) and a
+ *   sync client (remote.ts, Phase 21); until Ahmed applies v5.4+v5.6
+ *   and the learner signs in, stories persist on this device only
+ *   (AsyncStorage key below, wired in StoriesQaPanels) and the UI
+ *   says so. Sessions/questions have no server tables yet and remain
+ *   device-only. Nothing here claims live viewers.
  * - Upvotes follow the forum reaction model: `upvoteBase` is a stored
  *   count from elsewhere (0 for anything created on this device) and
  *   my own upvote adds exactly one. Counts are never invented.
@@ -29,7 +31,12 @@
  *   there is no audio/video stream behind it and the UI says so.
  */
 
-import { containsProfanity, countLinks, MAX_LINKS_PER_POST, type ValidationResult } from './moderation';
+import {
+  containsProfanity,
+  countLinks,
+  MAX_LINKS_PER_POST,
+  type ValidationResult,
+} from './moderation';
 
 /* ------------------------------------------------------------------ */
 /* Constants                                                           */
@@ -140,7 +147,9 @@ function checkText(
     errors.push(`${label} must be ${max} characters or fewer (currently ${value.length}).`);
   }
   if (containsProfanity(value)) {
-    errors.push(`${label} contains language that is not allowed in the community. Please rephrase.`);
+    errors.push(
+      `${label} contains language that is not allowed in the community. Please rephrase.`,
+    );
   }
   if (links && countLinks(value) > MAX_LINKS_PER_POST) {
     errors.push(`${label} may contain at most ${MAX_LINKS_PER_POST} links.`);
@@ -230,7 +239,9 @@ export function createTipStory(
   if (!validation.ok) throw new Error(validation.errors.join(' '));
   const nowISO = options.nowISO ?? new Date().toISOString();
   const created = Date.parse(nowISO);
-  const createdAtISO = Number.isFinite(created) ? new Date(created).toISOString() : new Date().toISOString();
+  const createdAtISO = Number.isFinite(created)
+    ? new Date(created).toISOString()
+    : new Date().toISOString();
   const topic = options.topic?.trim();
   return {
     id: options.id ?? makeId('story', createdAtISO),
@@ -323,7 +334,10 @@ export function isStoryActive(story: TipStory, nowISO: string = new Date().toISO
 }
 
 /** Milliseconds until expiry; 0 when already expired (never negative). */
-export function storyTimeLeftMs(story: TipStory, nowISO: string = new Date().toISOString()): number {
+export function storyTimeLeftMs(
+  story: TipStory,
+  nowISO: string = new Date().toISOString(),
+): number {
   const created = toMs(story.createdAtISO);
   const now = toMs(nowISO);
   if (!Number.isFinite(created) || !Number.isFinite(now)) return 0;
@@ -331,7 +345,10 @@ export function storyTimeLeftMs(story: TipStory, nowISO: string = new Date().toI
 }
 
 /** Short honest label like "23h left" / "45m left" / "Expired". */
-export function storyTimeLeftLabel(story: TipStory, nowISO: string = new Date().toISOString()): string {
+export function storyTimeLeftLabel(
+  story: TipStory,
+  nowISO: string = new Date().toISOString(),
+): string {
   const left = storyTimeLeftMs(story, nowISO);
   if (left <= 0) return 'Expired';
   const minutes = Math.ceil(left / 60000);
@@ -424,8 +441,7 @@ export function questionsForSession(questions: QaQuestion[], sessionId: string):
         return (a.answeredAtISO ?? '').localeCompare(b.answeredAtISO ?? '');
       }
       return (
-        questionUpvotes(b) - questionUpvotes(a) ||
-        a.createdAtISO.localeCompare(b.createdAtISO)
+        questionUpvotes(b) - questionUpvotes(a) || a.createdAtISO.localeCompare(b.createdAtISO)
       );
     });
 }

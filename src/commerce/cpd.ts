@@ -62,8 +62,7 @@ export interface CpdDiscovery {
   unknownLessonIds: string[];
 }
 
-const validMinutes = (value: number): boolean =>
-  Number.isFinite(value) && value > 0;
+const validMinutes = (value: number): boolean => Number.isFinite(value) && value > 0;
 
 /**
  * Entries implied by real progress right now. Lesson dates are the
@@ -156,10 +155,7 @@ const round1 = (value: number): number => Math.round(value * 10) / 10;
 
 export function clampAnnualTarget(hours: number): number {
   if (!Number.isFinite(hours)) return DEFAULT_ANNUAL_TARGET_HOURS;
-  return Math.min(
-    MAX_ANNUAL_TARGET_HOURS,
-    Math.max(MIN_ANNUAL_TARGET_HOURS, Math.round(hours)),
-  );
+  return Math.min(MAX_ANNUAL_TARGET_HOURS, Math.max(MIN_ANNUAL_TARGET_HOURS, Math.round(hours)));
 }
 
 export function summarizeCpd(
@@ -240,9 +236,7 @@ export function parseCpdLedger(raw: string | null): CpdLedger | null {
     return {
       entries,
       annualTargetHours: clampAnnualTarget(
-        typeof p.annualTargetHours === 'number'
-          ? p.annualTargetHours
-          : DEFAULT_ANNUAL_TARGET_HOURS,
+        typeof p.annualTargetHours === 'number' ? p.annualTargetHours : DEFAULT_ANNUAL_TARGET_HOURS,
       ),
     };
   } catch {

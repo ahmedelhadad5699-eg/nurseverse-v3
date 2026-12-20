@@ -35,7 +35,9 @@ const post = (overrides: Partial<ForumPost> = {}): ForumPost => ({
 
 describe('validatePost / validateReply', () => {
   it('accepts a normal clinical post', () => {
-    expect(validatePost('IV infiltration steps?', 'Swollen cool site, slow infusion.').ok).toBe(true);
+    expect(validatePost('IV infiltration steps?', 'Swollen cool site, slow infusion.').ok).toBe(
+      true,
+    );
     expect(validateReply('Stop the infusion and assess.').ok).toBe(true);
   });
 
@@ -63,7 +65,9 @@ describe('validatePost / validateReply', () => {
 
   it('does not block clinical vocabulary', () => {
     // Words containing listed substrings, and ordinary nursing terms, pass.
-    expect(validatePost('Assess the patient', 'Check anal tone, breast exam, Dickson sign.').ok).toBe(true);
+    expect(
+      validatePost('Assess the patient', 'Check anal tone, breast exam, Dickson sign.').ok,
+    ).toBe(true);
     expect(containsProfanity('class assessment, Scunthorpe protocol')).toBe(false);
   });
 
@@ -76,7 +80,11 @@ describe('validatePost / validateReply', () => {
 
 describe('upsertReport', () => {
   it('keeps one report per post, latest wins', () => {
-    const first = upsertReport([], { postId: 'p1', reason: 'Other', reportedAtISO: '2026-12-06T00:00:00Z' });
+    const first = upsertReport([], {
+      postId: 'p1',
+      reason: 'Other',
+      reportedAtISO: '2026-12-06T00:00:00Z',
+    });
     const second = upsertReport(first, {
       postId: 'p1',
       reason: 'Spam or advertising',
@@ -115,7 +123,7 @@ describe('deriveSpecialtyGroups', () => {
     expect(groups[0]).toMatchObject({
       id: 'specialty:icu',
       name: 'Critical Care (ICU)',
-      lessonCount: 2,
+      lessonCount: 51, // full ICU pathway, not the 2 intro lessons
       quizCount: 1,
       myPostCount: 0,
       joined: false,

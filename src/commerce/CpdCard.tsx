@@ -11,7 +11,7 @@ import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Card from '../components/Card';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
-import { LESSON_INDEX } from '../data/catalog-index';
+import { LESSON_INDEX } from '../data/lessonIndex';
 import { useProgressOptional } from '../state/ProgressContext';
 import { isFeatureEnabled } from '../config/featureFlags';
 import {
@@ -106,7 +106,9 @@ export default function CpdCard() {
 
   return (
     <Card style={styles.card}>
-      <Text style={styles.title} accessibilityRole="header">CPD hours — self-tracked</Text>
+      <Text style={styles.title} accessibilityRole="header">
+        CPD hours — self-tracked
+      </Text>
       <Text style={styles.titleAr}>ساعات التطوير المهني — تتبع ذاتي</Text>
       <Text style={styles.body}>
         {accredited
@@ -114,7 +116,8 @@ export default function CpdCard() {
           : 'These hours are self-tracked from your real learning on this device. They are not accredited CPD/CME hours — accreditation needs a licensed partner, which NurseVerse does not have yet.'}
       </Text>
       <Text style={styles.bodyAr}>
-        هذه الساعات متتبعة ذاتياً من تعلمك الحقيقي على هذا الجهاز، وليست ساعات معتمدة — الاعتماد يحتاج شريكاً مرخصاً غير موجود بعد.
+        هذه الساعات متتبعة ذاتياً من تعلمك الحقيقي على هذا الجهاز، وليست ساعات معتمدة — الاعتماد
+        يحتاج شريكاً مرخصاً غير موجود بعد.
       </Text>
 
       <View style={styles.statsRow}>
@@ -134,13 +137,26 @@ export default function CpdCard() {
         </View>
       </View>
 
-      <View style={styles.progressTrack} accessible accessibilityRole="progressbar" accessibilityLabel="CPD annual target progress" accessibilityValue={{ min: 0, max: 100, now: summary.targetPct, text: `${summary.targetPct}%` }}>
+      <View
+        style={styles.progressTrack}
+        accessible
+        accessibilityRole="progressbar"
+        accessibilityLabel="CPD annual target progress"
+        accessibilityValue={{
+          min: 0,
+          max: 100,
+          now: summary.targetPct,
+          text: `${summary.targetPct}%`,
+        }}
+      >
         <View style={[styles.progressFill, { width: `${summary.targetPct}%` }]} />
       </View>
       <Text style={styles.body}>
         {summary.targetPct}% of your personal {summary.annualTargetHours} h target for{' '}
         {summary.currentYear}
-        {summary.remainingHours > 0 ? ` — ${summary.remainingHours} h to go.` : ' — target reached.'}
+        {summary.remainingHours > 0
+          ? ` — ${summary.remainingHours} h to go.`
+          : ' — target reached.'}
       </Text>
 
       <View style={styles.targetRow}>
@@ -149,32 +165,37 @@ export default function CpdCard() {
           <TouchableOpacity
             style={styles.stepButton}
             onPress={() => setTargetHours((h) => clampAnnualTarget(h - 5))}
-            accessibilityLabel="Decrease annual CPD target by 5 hours" accessibilityRole="button">
+            accessibilityLabel="Decrease annual CPD target by 5 hours"
+            accessibilityRole="button"
+          >
             <Text style={styles.stepButtonText}>−</Text>
           </TouchableOpacity>
           <Text style={styles.stepValue}>{summary.annualTargetHours} h</Text>
           <TouchableOpacity
             style={styles.stepButton}
             onPress={() => setTargetHours((h) => clampAnnualTarget(h + 5))}
-            accessibilityLabel="Increase annual CPD target by 5 hours" accessibilityRole="button">
+            accessibilityLabel="Increase annual CPD target by 5 hours"
+            accessibilityRole="button"
+          >
             <Text style={styles.stepButtonText}>+</Text>
           </TouchableOpacity>
         </View>
       </View>
 
       <Text style={styles.note}>
-        How hours are counted: completed lessons use each lesson’s catalog duration; quizzes use
-        1 minute per question from your last recorded attempt per set. Lesson dates are when the
-        entry was first recorded here. Complete lessons and quizzes and this log updates from
-        your real progress — nothing is added for you.
+        How hours are counted: completed lessons use each lesson’s catalog duration; quizzes use 1
+        minute per question from your last recorded attempt per set. Lesson dates are when the entry
+        was first recorded here. Complete lessons and quizzes and this log updates from your real
+        progress — nothing is added for you.
       </Text>
       <Text style={styles.noteAr}>
-        طريقة الحساب: الدروس المكتملة بمدة الدرس في الكتالوج، والاختبارات بدقيقة لكل سؤال من آخر محاولة مسجلة.
+        طريقة الحساب: الدروس المكتملة بمدة الدرس في الكتالوج، والاختبارات بدقيقة لكل سؤال من آخر
+        محاولة مسجلة.
       </Text>
       {discovery.unknownLessonIds.length > 0 ? (
         <Text style={styles.note}>
-          {discovery.unknownLessonIds.length} completed item(s) are not in the current catalog
-          and are not counted.
+          {discovery.unknownLessonIds.length} completed item(s) are not in the current catalog and
+          are not counted.
         </Text>
       ) : null}
     </Card>
@@ -184,13 +205,20 @@ export default function CpdCard() {
 const styles = StyleSheet.create({
   card: { marginBottom: SPACING.md },
   title: { color: COLORS.text, fontSize: FONT_SIZE.lg, fontWeight: '800' },
-  titleAr: { color: COLORS.muted, fontSize: FONT_SIZE.sm, textAlign: 'right', marginTop: 2 },
+  titleAr: {
+    color: COLORS.muted,
+    fontSize: FONT_SIZE.sm,
+    textAlign: 'right',
+    writingDirection: 'rtl',
+    marginTop: 2,
+  },
   body: { color: COLORS.muted, fontSize: FONT_SIZE.sm, lineHeight: 20, marginTop: SPACING.sm },
   bodyAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.sm,
-    lineHeight: 20,
+    lineHeight: 22,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: 2,
   },
   statsRow: {
@@ -248,8 +276,9 @@ const styles = StyleSheet.create({
   noteAr: {
     color: COLORS.mutedDark,
     fontSize: FONT_SIZE.xs,
-    lineHeight: 17,
+    lineHeight: 20,
     textAlign: 'right',
+    writingDirection: 'rtl',
     marginTop: 2,
   },
 });

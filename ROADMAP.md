@@ -182,7 +182,7 @@ Build order: **now** 1/4/7/12 · **next** 5/6/3/8 · **later**
   now covered); Level 3 deepened to pilot parity; store/premium
   honesty pass. Multi-user sync gated on Ahmed applying
   `db/schema-v5.4-community-competitions.sql`. See
-  `docs/REVIEW-PHASE3-2026-12-06.md`.
+  `docs/reviews/REVIEW-PHASE3-2026-12-06.md`.
 - **Phase 4 — Commerce & credentials (3, 4, 8, 12):** premium
   subscription with real payment; course sales; supplies store with
   real inventory/fulfilment/partnerships; CPD/CME via licensed partner.

@@ -2,7 +2,7 @@ import { finishOAuthReturn, socialSignIn } from './socialAuth';
 
 const mockExchangeCodeForSession = jest.fn();
 jest.mock('./supabase', () => ({
-  getSupabase: () => ({
+  getSupabase: async () => ({
     auth: {
       exchangeCodeForSession: (...args: unknown[]) => mockExchangeCodeForSession(...args),
       getUser: async () => ({ data: { user: null } }),
@@ -39,9 +39,35 @@ describe('socialSignIn', () => {
         return { name: 'Basma Ahmed', email: 'basma@example.com', session: null };
       },
     });
-    expect(result).toEqual({ ok: true, name: 'Basma Ahmed', email: 'basma@example.com', session: null });
+    expect(result).toEqual({
+      ok: true,
+      name: 'Basma Ahmed',
+      email: 'basma@example.com',
+      session: null,
+    });
     expect(opened).toEqual(['https://accounts.google.com/o/oauth2/v2/auth?x=1']);
     expect(finished).toEqual([`${REDIRECT}?code=code-1`]);
+  });
+
+  it('refuses to open an authorize URL outside the Supabase/provider hosts', async () => {
+    const opened: string[] = [];
+    for (const url of [
+      'https://evil.example/auth',
+      'javascript:alert(1)',
+      'http://accounts.google.com/auth',
+    ]) {
+      const result = await socialSignIn('google', {
+        configured,
+        authorizeUrl: async () => ({ url }),
+        openUrl: async (u) => {
+          opened.push(u);
+        },
+        waitForReturn: async () => null,
+        finish: async () => ({ name: 'x', email: null, session: null }),
+      });
+      expect(result).toMatchObject({ ok: false, reason: 'failed' });
+    }
+    expect(opened).toEqual([]);
   });
 
   it('treats a closed browser as a cancellation, not an error', async () => {
@@ -55,15 +81,20 @@ describe('socialSignIn', () => {
     expect(result).toMatchObject({ ok: false, reason: 'cancelled' });
   });
 
-  it('passes the provider error message through', async () => {
+  it('words the provider error itself; URL text is never echoed', async () => {
     const result = await socialSignIn('google', {
       configured,
       authorizeUrl: async () => ({ url: 'https://accounts.google.com/x' }),
       openUrl: async () => undefined,
-      waitForReturn: async () => `${REDIRECT}?error=access_denied&error_description=User%20cancelled`,
+      waitForReturn: async () =>
+        `${REDIRECT}?error=access_denied&error_description=User%20cancelled`,
       finish: async () => ({ name: 'x', email: null, session: null }),
     });
-    expect(result).toEqual({ ok: false, reason: 'failed', message: 'Google: User cancelled' });
+    expect(result.ok).toBe(false);
+    if (!result.ok) {
+      expect(result.message).toMatch(/Google: Sign-in was cancelled/);
+      expect(result.message).not.toMatch(/User cancelled/);
+    }
   });
 
   it('reports a failure when the session cannot be finished', async () => {
@@ -100,7 +131,7 @@ describe('finishOAuthReturn (web boot return)', () => {
     const result = await finishOAuthReturn(
       'nurseverse://oauth?error=invalid_request&error_code=bad_oauth_state&error_description=OAuth+state+parameter+is+invalid',
     );
-    expect(result).toEqual({ error: 'OAuth state parameter is invalid' });
+    expect(result).toMatchObject({ error: expect.stringMatching(/expired/) });
   });
 
   it('refuses implicit-flow tokens (PKCE only, anti session-fixation)', async () => {
@@ -119,7 +150,7 @@ describe('finishOAuthReturn (web boot return)', () => {
     const result = await finishOAuthReturn('nurseverse://oauth?code=code-9');
     expect(result).toMatchObject({
       error: expect.stringMatching(/different browser/),
-      detail: expect.stringContaining('code verifier'),
+      detail: 'code_exchange_expired_or_foreign',
     });
   });
 });

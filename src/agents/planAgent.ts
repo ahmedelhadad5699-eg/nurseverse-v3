@@ -134,10 +134,7 @@ export interface PlanInput {
   weekOffset?: number;
 }
 
-const MONTHS = [
-  'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-  'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
-];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
@@ -185,9 +182,7 @@ export function nextUncompletedLessons<T extends { id: string }>(
   lessons: T[],
   completedLessonIds: ReadonlySet<string> | string[],
 ): T[] {
-  const done = completedLessonIds instanceof Set
-    ? completedLessonIds
-    : new Set(completedLessonIds);
+  const done = completedLessonIds instanceof Set ? completedLessonIds : new Set(completedLessonIds);
   return lessons.filter((lesson) => !done.has(lesson.id));
 }
 
@@ -288,13 +283,9 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
   // completion dates need to be stored.
   const firstUncompletedIdx = input.lessons.findIndex((l) => !completed.has(l.id));
   const blockStart =
-    firstUncompletedIdx < 0
-      ? 0
-      : Math.floor(firstUncompletedIdx / 7) * 7 + offset * 7;
+    firstUncompletedIdx < 0 ? 0 : Math.floor(firstUncompletedIdx / 7) * 7 + offset * 7;
   const weekLessons =
-    firstUncompletedIdx < 0
-      ? []
-      : input.lessons.slice(blockStart, blockStart + 7);
+    firstUncompletedIdx < 0 ? [] : input.lessons.slice(blockStart, blockStart + 7);
 
   const tasksByDate = new Map<string, PlanTask[]>();
   const push = (task: PlanTask) => {
@@ -312,7 +303,10 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
   // overdue cards land on today; cards already scheduled later this
   // week land on their own nextReviewDay. Future weeks only see cards
   // whose nextReviewDay actually falls in that week.
-  const reviewGroups = new Map<string, { deckId: string; deckTitle: string; cardIds: string[]; date: string }>();
+  const reviewGroups = new Map<
+    string,
+    { deckId: string; deckTitle: string; cardIds: string[]; date: string }
+  >();
   const inWeek = (d: string) => d >= weekStart && d <= weekEnd;
   for (const deck of input.decks) {
     for (const card of deck.cards) {
@@ -363,7 +357,13 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
   // Quiz tasks: weakest set on Wednesday, second-weakest (or the same
   // rotation) on Sunday as the weekly review quiz.
   const weakest = weakestQuizSets(input.quizSets, input.quizAttempts, 2);
-  const quizPlan: { set: PlanQuizSet; pct: number | null; date: string; title: string; titleAr: string }[] = [];
+  const quizPlan: {
+    set: PlanQuizSet;
+    pct: number | null;
+    date: string;
+    title: string;
+    titleAr: string;
+  }[] = [];
   if (weakest[0]) {
     quizPlan.push({
       ...weakest[0],
@@ -390,8 +390,7 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
   }
   for (const item of quizPlan) {
     const attempt = input.quizAttempts[item.set.id];
-    const done =
-      attempt !== undefined && attempt.dateISO.slice(0, 10) === item.date;
+    const done = attempt !== undefined && attempt.dateISO.slice(0, 10) === item.date;
     push({
       id: `quiz:${item.set.id}:${item.date}`,
       kind: 'quiz',
@@ -402,10 +401,7 @@ export function buildWeekPlan(input: PlanInput): WeekPlan {
         item.pct === null
           ? `${item.set.questionCount ?? 0} questions · your first try`
           : `${item.set.questionCount ?? 0} questions · last score ${item.pct}%`,
-      subtitleAr:
-        item.pct === null
-          ? 'أول محاولة لك في هذا الاختبار'
-          : `آخر نتيجة ${item.pct}%`,
+      subtitleAr: item.pct === null ? 'أول محاولة لك في هذا الاختبار' : `آخر نتيجة ${item.pct}%`,
       durationMin: Math.max(5, (item.set.questionCount ?? 0) * 2),
       setId: item.set.id,
       itemCount: item.set.questionCount ?? 0,

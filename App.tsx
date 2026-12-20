@@ -1,3 +1,8 @@
+// MUST be first: installs Metro's async-require (__loadBundleAsync) so
+// dynamic import() of lazy screen chunks can actually fetch them on web.
+// Without it every lazy screen threw "unknown module", spun, retried and
+// reloaded home — Ahmed's "many pages don't open" (2026-12-11).
+import '@expo/metro-runtime';
 import React, { useEffect, useRef, useState } from 'react';
 import {
   AccessibilityInfo,
@@ -11,13 +16,26 @@ import {
   View,
 } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
+import { StatusBar } from 'expo-status-bar';
+import {
+  SafeAreaProvider,
+  initialWindowMetrics,
+  useSafeAreaInsets,
+} from 'react-native-safe-area-context';
+import { safeEdgePaddings } from './src/ui/safeArea';
+import { bootAppearance } from './src/ui/appearance';
+bootAppearance();
 import AppNavigator from './src/navigation/AppNavigator';
+import ErrorBoundary from './src/reliability/ErrorBoundary';
+import { installGlobalErrorHandlers, recordError } from './src/reliability/errorLog';
+import { startPerfVitals } from './src/reliability/perfVitals';
 import { ProgressProvider } from './src/state/ProgressContext';
 import { StoreProvider } from './src/state/StoreContext';
 import { ForumProvider } from './src/state/ForumContext';
 import { ProfileProvider, useProfile } from './src/state/ProfileContext';
-import { OwnerProvider } from './src/state/OwnerContext';
-import { COLORS } from './src/theme';
+import { isFeatureEnabled } from './src/config/featureFlags';
+import { startStudyReminderScheduler } from './src/reminders/reminderWorker';
+import { CONTENT_WIDTH, COLORS } from './src/theme';
 import { parseVerifyHash } from './src/engine/certificate';
 import {
   cleanAuthUrl,
@@ -28,6 +46,7 @@ import {
   type AuthLinkError,
 } from './src/student/authLinks';
 import { sessionFromAccessToken } from './src/student/remote';
+import { secureLocalSecret } from './src/security/authHardening';
 import { loadValidStudentSession, saveStudentSession } from './src/student/account';
 import {
   clearRememberedOAuthProvider,
@@ -44,7 +63,8 @@ import {
  * time the profile gate has finished loading, the SPA has already been through a
  * render or two and reading it later loses the link.
  */
-const BOOT_HASH: string = typeof window !== 'undefined' && window.location ? window.location.hash ?? '' : '';
+const BOOT_HASH: string =
+  typeof window !== 'undefined' && window.location ? (window.location.hash ?? '') : '';
 const BOOT_VERIFY_ID: string | null = parseVerifyHash(BOOT_HASH);
 /** A recovery link lands on the set-a-new-password screen, not on Home. */
 const BOOT_RECOVERY = parseRecoveryLink(BOOT_HASH);
@@ -54,7 +74,7 @@ const BOOT_CONFIRMATION = parseConfirmationLink(BOOT_HASH);
 const BOOT_URL: string =
   typeof window !== 'undefined' && window.location ? window.location.href : '';
 const BOOT_SEARCH: string =
-  typeof window !== 'undefined' && window.location ? window.location.search ?? '' : '';
+  typeof window !== 'undefined' && window.location ? (window.location.search ?? '') : '';
 const BOOT_OAUTH_CODE = /[?&]code=/.test(BOOT_URL);
 /**
  * The provider the learner last tapped, remembered before the browser left
@@ -104,6 +124,8 @@ const BOOT_LESSON: string | null =
   typeof window !== 'undefined' && window.location
     ? new URLSearchParams(window.location.search).get('lesson')
     : null;
+// Owner Console removed from the platform entirely (Ahmed, 2026-12-11):
+// it lives as a separate standalone page outside this app/bundle.
 
 // The layouts are pixel-matched to the owner's artwork, so system font size
 // is honoured only up to 1.15x; beyond that the live text would spill out of
@@ -112,7 +134,6 @@ const TextAny = Text as unknown as { defaultProps?: Record<string, unknown> };
 // Phase 8 QA: no global font-scaling cap — Dynamic Type / large text
 // must work for low-vision learners; layouts wrap instead.
 const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown> };
-
 
 /**
  * First-launch gating. "Signed in" means the on-device profile is
@@ -123,12 +144,18 @@ const InputAny = TextInput as unknown as { defaultProps?: Record<string, unknown
  */
 function GatedNavigator() {
   const { loaded, profile, signedIn, createProfile } = useProfile();
+  // Boot/auth/loading chrome sits outside the navigator, so it reads the
+  // root provider's insets itself (notch / home indicator / PWA cover).
+  const insets = useSafeAreaInsets();
+  const bootPadding = safeEdgePaddings({ top: 24, bottom: 24, left: 16, right: 16 }, insets);
   // A failed auth return (OAuth or email link) is shown as what it is, with
   // a working retry / way out — never a silent landing on Home or Welcome.
   const [bootError, setBootError] = useState<AuthLinkError | null>(
     BOOT_AUTH_ERROR ?? BOOT_IMPLICIT_ERROR,
   );
   const [forceWelcome, setForceWelcome] = useState(false);
+  const [serverSessionChecked, setServerSessionChecked] = useState(false);
+  const [hasServerSession, setHasServerSession] = useState(false);
   const [retryBusy, setRetryBusy] = useState(false);
   const entrance = useRef(new Animated.Value(0)).current;
 
@@ -174,63 +201,80 @@ function GatedNavigator() {
     if (!loaded) return;
     let cancelled = false;
     void (async () => {
-      if (BOOT_CONFIRMATION) {
-        const session = await sessionFromAccessToken(
-          BOOT_CONFIRMATION.accessToken,
-          BOOT_CONFIRMATION.refreshToken,
-        );
-        if (cancelled) return;
-        if (session) {
-          await saveStudentSession(session);
-        } else {
-          setBootError({
-            code: 'confirmation_session_failed',
-            kind: 'email-link',
-            provider: null,
-            title: 'That link did not work',
-            message:
-              'Your email link was accepted but the session could not be loaded. Sign in with your email and password — your account is confirmed.',
-            messageAr: 'الرابط اتقبل بس الجلسة ماتحمّلتش. سجّل دخولك بالإيميل وكلمة السر.',
-            detail: 'confirmation_session_failed',
-          });
-        }
-        return;
-      }
-      if (BOOT_OAUTH_CODE && !BOOT_AUTH_ERROR) {
-        const identity = await finishOAuthReturn(BOOT_URL);
-        clearRememberedOAuthProvider();
-        if (cancelled) return;
-        if (!identity || 'error' in identity) {
-          const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : 'Social';
-          setBootError({
-            code: 'oauth_finish_failed',
-            kind: 'oauth',
-            provider: BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null,
-            title: `${who} sign-in didn't finish`,
-            message:
-              identity && 'error' in identity
-                ? identity.error
-                : 'Sign-in came back without completing. Tap the provider button again to retry.',
-            messageAr: 'تسجيل الدخول ماكملش. جرّب تاني من نفس المتصفح.',
-            detail: identity && 'error' in identity ? (identity.detail ?? null) : null,
-          });
+      try {
+        if (BOOT_CONFIRMATION) {
+          const session = await sessionFromAccessToken(
+            BOOT_CONFIRMATION.accessToken,
+            BOOT_CONFIRMATION.refreshToken,
+          );
+          if (cancelled) return;
+          if (session) {
+            await saveStudentSession(session);
+            setHasServerSession(true);
+            if (!profile)
+              createProfile({
+                name: session.email,
+                email: session.email,
+                role: 'Nursing Student',
+                academic: {},
+                localPin: secureLocalSecret(),
+              });
+          } else {
+            setBootError({
+              code: 'confirmation_session_failed',
+              kind: 'email-link',
+              provider: null,
+              title: 'That link did not work',
+              message:
+                'Your email link was accepted but the session could not be loaded. Sign in with your email and password — your account is confirmed.',
+              messageAr: 'الرابط اتقبل بس الجلسة ماتحمّلتش. سجّل دخولك بالإيميل وكلمة السر.',
+              detail: 'confirmation_session_failed',
+            });
+          }
           return;
         }
-        if (identity.session) await saveStudentSession(identity.session);
-        if (!profile) {
-          createProfile({
-            name: identity.name || 'NurseVerse user',
-            email: identity.email ?? undefined,
-            role: 'Nursing Student',
-            academic: {},
-            localPin: String(Math.floor(100000 + Math.random() * 900000)),
-          });
+        if (BOOT_OAUTH_CODE && !BOOT_AUTH_ERROR) {
+          const identity = await finishOAuthReturn(BOOT_URL);
+          clearRememberedOAuthProvider();
+          if (cancelled) return;
+          if (!identity || 'error' in identity) {
+            const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : 'Social';
+            setBootError({
+              code: 'oauth_finish_failed',
+              kind: 'oauth',
+              provider: BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null,
+              title: `${who} sign-in didn't finish`,
+              message:
+                identity && 'error' in identity
+                  ? identity.error
+                  : 'Sign-in came back without completing. Tap the provider button again to retry.',
+              messageAr: 'تسجيل الدخول ماكملش. جرّب تاني من نفس المتصفح.',
+              detail: identity && 'error' in identity ? (identity.detail ?? null) : null,
+            });
+            return;
+          }
+          if (identity.session) {
+            await saveStudentSession(identity.session);
+            setHasServerSession(true);
+          }
+          if (!profile) {
+            createProfile({
+              name: identity.name || 'NurseVerse user',
+              email: identity.email ?? undefined,
+              role: 'Nursing Student',
+              academic: {},
+              localPin: secureLocalSecret(),
+            });
+          }
+          return;
         }
-        return;
+        if (BOOT_AUTH_ERROR || BOOT_IMPLICIT_ERROR) clearRememberedOAuthProvider();
+        // Renew a stored session that is about to expire, once per launch.
+        const stored = await loadValidStudentSession();
+        if (!cancelled) setHasServerSession(!!stored);
+      } finally {
+        if (!cancelled) setServerSessionChecked(true);
       }
-      if (BOOT_AUTH_ERROR || BOOT_IMPLICIT_ERROR) clearRememberedOAuthProvider();
-      // Renew a stored session that is about to expire, once per launch.
-      await loadValidStudentSession();
     })();
     return () => {
       cancelled = true;
@@ -274,7 +318,7 @@ function GatedNavigator() {
     return (
       <ScrollView
         style={styles.bootScroll}
-        contentContainerStyle={styles.bootScrollContent}
+        contentContainerStyle={[styles.bootScrollContent, bootPadding]}
         accessibilityLiveRegion="assertive"
       >
         <Animated.View
@@ -295,9 +339,15 @@ function GatedNavigator() {
             accessibilityLabel="NurseVerse V3"
             accessibilityRole="image"
           />
-          <View style={styles.bootIconDisc} accessible={false} importantForAccessibility="no-hide-descendants">
+          <View
+            style={styles.bootIconDisc}
+            accessible={false}
+            importantForAccessibility="no-hide-descendants"
+          >
             <Ionicons
-              name={bootError.kind === 'email-link' ? 'mail-unread-outline' : 'refresh-circle-outline'}
+              name={
+                bootError.kind === 'email-link' ? 'mail-unread-outline' : 'refresh-circle-outline'
+              }
               size={30}
               color={COLORS.cyan}
             />
@@ -364,39 +414,100 @@ function GatedNavigator() {
   if (BOOT_RECOVERY) {
     return <AppNavigator recoveryToken={BOOT_RECOVERY.accessToken} initialRouteName="Main" />;
   }
-  if (!loaded) {
+  if (!loaded || !serverSessionChecked) {
     return (
-      <View style={styles.loading}>
+      <View style={[styles.loading, bootPadding]}>
         <Image
           source={require('./assets/brand/logo.png')}
           style={{ width: 220, height: 165 }}
           resizeMode="contain"
-          accessibilityLabel="NurseVerse V3" accessibilityRole="image" />
-        <Text style={styles.loadingSub} accessibilityLiveRegion="polite" accessibilityLabel="Loading NurseVerse">Loading…</Text>
+          accessibilityLabel="NurseVerse V3"
+          accessibilityRole="image"
+        />
+        <Text
+          style={styles.loadingSub}
+          accessibilityLiveRegion="polite"
+          accessibilityLabel="Loading NurseVerse"
+        >
+          Loading…
+        </Text>
       </View>
     );
   }
   return (
     <AppNavigator
-      initialRouteName={!forceWelcome && profile && signedIn ? 'Main' : 'Welcome'}
-      initialLessonId={BOOT_LESSON}
+      initialRouteName={
+        !forceWelcome && profile && signedIn && hasServerSession ? 'Main' : 'Welcome'
+      }
+      initialLessonId={profile && signedIn && hasServerSession ? BOOT_LESSON : null}
     />
   );
 }
 
 export default function App() {
+  // Phase 22: local study-reminder timer for the open app. It never
+  // prompts for permission and shows nothing unless the learner has
+  // already granted it (src/reminders/reminderWorker.ts).
+  useEffect(() => {
+    if (!isFeatureEnabled('studyReminders')) return undefined;
+    return startStudyReminderScheduler();
+  }, []);
+  // Free error monitoring: scrubbed crashes go to the capped on-device
+  // log only. External sending is opt-in/off by default in Settings
+  // (src/reliability/errorLog.ts) — nothing leaves the device here.
+  useEffect(() => installGlobalErrorHandlers(), []);
+  // Local Web Vitals (web only): real LCP/CLS/INP/FCP/TTFB measured in
+  // this browser, stored on-device only, never sent. Started at idle so
+  // it can never block first paint; buffered entries recover early
+  // metrics. No-op on native (src/reliability/perfVitals.ts).
+  useEffect(() => {
+    if (typeof document === 'undefined') return undefined;
+    let stop: (() => void) | undefined;
+    const start = () => {
+      stop = startPerfVitals();
+    };
+    const idle = globalThis as {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (typeof idle.requestIdleCallback === 'function') {
+      const id = idle.requestIdleCallback(start, { timeout: 3000 });
+      return () => {
+        idle.cancelIdleCallback?.(id);
+        stop?.();
+      };
+    }
+    const timer = setTimeout(start, 1500);
+    return () => {
+      clearTimeout(timer);
+      stop?.();
+    };
+  }, []);
   return (
-    <ProgressProvider>
-      <StoreProvider>
-        <ForumProvider>
-          <ProfileProvider>
-            <OwnerProvider>
-              <GatedNavigator />
-            </OwnerProvider>
-          </ProfileProvider>
-        </ForumProvider>
-      </StoreProvider>
-    </ProgressProvider>
+    // Root safe-area provider: every shell/tab bar/drawer below reads
+    // real device insets from here (native notch + home indicator, web
+    // env(safe-area-inset-*) once patch-web-html sets viewport-fit=cover).
+    // initialWindowMetrics avoids a first-frame jump on native; it is
+    // null on web, where the provider measures CSS env() instead.
+    // StatusBar light: native status text/icons must read on locked navy.
+    <SafeAreaProvider initialMetrics={initialWindowMetrics}>
+      <StatusBar style="light" />
+      <ErrorBoundary
+        onError={(error, componentStack) => {
+          void recordError(error, { source: 'error-boundary', componentStack });
+        }}
+      >
+        <ProgressProvider>
+          <StoreProvider>
+            <ForumProvider>
+              <ProfileProvider>
+                <GatedNavigator />
+              </ProfileProvider>
+            </ForumProvider>
+          </StoreProvider>
+        </ProgressProvider>
+      </ErrorBoundary>
+    </SafeAreaProvider>
   );
 }
 
@@ -433,7 +544,7 @@ const styles = StyleSheet.create({
   },
   bootCard: {
     width: '100%',
-    maxWidth: 560,
+    maxWidth: CONTENT_WIDTH.narrow,
     alignItems: 'center',
     backgroundColor: COLORS.surface,
     borderWidth: 1,

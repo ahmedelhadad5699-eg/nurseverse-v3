@@ -6,3 +6,9 @@ __pycache__/
 
 # generated curriculum JSON for the web build (scripts/gen-content-json.gen.ts)
 public/content/
+
+# local scratch / backups / publish records (never commit)
+.p*-audio/
+.p*-audio-backup-*.tgz
+.voice-audit/
+dist.muse-github-snapshot-sync.json

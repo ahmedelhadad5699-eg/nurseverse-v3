@@ -1,5 +1,10 @@
 import { ALL_LESSONS, ALL_QUIZ_SETS } from '../src/data/catalog.ts';
-import { coverage, coverageByLevel, lessonEvidence, questionEvidence } from '../src/content/evidenceMeta.ts';
+import {
+  coverage,
+  coverageByLevel,
+  lessonEvidence,
+  questionEvidence,
+} from '../src/content/evidenceMeta.ts';
 import { SOURCES } from '../src/content/sources.ts';
 
 const lessons = ALL_LESSONS;
@@ -14,4 +19,7 @@ console.log(`sources: ${SOURCES.length}`);
 console.log(`lessons: ${lc.withSource}/${lc.total} (${lc.sourcePct}%)`);
 console.log(`questions: ${qc.withSource}/${qc.total} (${qc.sourcePct}%)`);
 console.log('level,total,withSource,pct');
-for (const row of coverageByLevel(lessons)) console.log(`L${String(row.level).padStart(2, '0')},${row.lessons},${row.lessonsWithSource},${row.pct}`);
+for (const row of coverageByLevel(lessons))
+  console.log(
+    `L${String(row.level).padStart(2, '0')},${row.lessons},${row.lessonsWithSource},${row.pct}`,
+  );

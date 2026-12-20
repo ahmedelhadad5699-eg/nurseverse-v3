@@ -1,14 +1,18 @@
 # AI security (Phase 6.5)
 
-The rule: **no model key ever reaches the browser.** A key inside a public static
-bundle is a public key, so the web build carries none.
+The rule: **no model key ever reaches the client** — browser bundle or APK.
+A key inside a shipped artifact is extractable by anyone who downloads it,
+so no build carries one. (2026-12-11: the direct Groq/OpenRouter/Google
+client providers and the APK workflow's `EXPO_PUBLIC_GOOGLE_AI_KEY`
+injection were removed; the proxy below is the only model path, with
+extractive fallback when it is unconfigured or unreachable. Guarded by
+`src/security/clientSecrets.test.ts`.)
 
 ## Where the key lives
 
 | Place | Key | Notes |
 | --- | --- | --- |
 | Supabase Edge Function secret `GOOGLE_AI_KEY` | Gemini key | set with `supabase secrets set`, server-side only |
-| GitHub Actions secret `EXPO_PUBLIC_GOOGLE_AI_KEY` | Gemini key | only the private Android build, inlined at build time |
 | Local `/home/sandbox/.nv-ai.env` | Gemini key | outside the repository, mode 600 |
 | Repository | none | verified by search; no key in any commit |
 
