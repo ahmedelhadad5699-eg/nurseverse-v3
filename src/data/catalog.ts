@@ -44,47 +44,12 @@ import { LEVEL_03_CONTENT } from './curriculum-content/level-03';
 import { LEVEL_03_QUIZZES } from './curriculum-content/level-03';
 import { LEVEL_01_EXT_CONTENT } from './curriculum-content/level-01-ext';
 import { LEVEL_01_EXT_QUIZZES } from './curriculum-content/level-01-ext';
-import { LESSON_ENRICHMENT } from './enrichment';
+import { applyEnrichmentToLesson } from './enrichment/apply';
+import { balancedQuizSet } from './questionAudit';
+import { expansionSetsForLessons } from './questionExpansion';
+import { enrichLessonQuality } from '../content/contentQuality';
 
-export const ALL_LESSONS = orderLessons(fixLessonLevels([
-  ...LESSONS,
-  ...LEVEL_01_CONTENT_WAVE1,
-  ...LEVEL_01_EXT_CONTENT,
-  ...LEVEL_07_CONTENT,
-  ...LEVEL_08_CONTENT,
-  ...LEVEL_09_CONTENT,
-  ...LEVEL_10_CONTENT,
-  ...LEVEL_11_CONTENT,
-  ...LEVEL_12_CONTENT,
-  ...LEVEL_13_CONTENT,
-  ...LEVEL_14_CONTENT,
-  ...LEVEL_15_CONTENT,
-  ...LEVEL_16_CONTENT,
-  ...LEVEL_17_CONTENT,
-  ...LEVEL_18_CONTENT,
-  ...LEVEL_04_CONTENT,
-  ...LEVEL_02_CONTENT,
-  ...LEVEL_05_CONTENT,
-  ...LEVEL_06_CONTENT,
-  ...LEVEL_03_CONTENT,
-  ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
-], OLD_LEVEL_TITLE).map((l) => ({ ...l, level: newLevel(l.level) })).map((l) => {
-  // Phase 13 completeness enrichment: fill only fields the base lesson lacks.
-  const e = LESSON_ENRICHMENT[l.id];
-  if (!e) return l;
-  return {
-    ...l,
-    caseStudy: l.caseStudy ?? e.caseStudy,
-    learningObjectives: l.learningObjectives?.length ? l.learningObjectives : e.learningObjectives,
-    summary: l.summary ?? e.summary,
-    references: l.references?.length ? l.references : e.references,
-    sections: [...l.sections, ...(e.extraSection ? [e.extraSection] : []), ...(e.extraSections ?? [])],
-  };
-}));
-
-export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
-
-export const ALL_QUIZ_SETS = fixQuizLevels([
+const RAW_QUIZ_SETS = fixQuizLevels([
   ...QUIZ_SETS,
   ...LEVEL_01_QUIZZES_WAVE1,
   ...LEVEL_07_QUIZZES,
@@ -107,6 +72,66 @@ export const ALL_QUIZ_SETS = fixQuizLevels([
   ...LEVEL_01_EXT_QUIZZES,
   ...SPECIALTY_TRACKS.flatMap((track) => track.quizSets),
 ]).map((q) => (q.level ? { ...q, level: newLevel(q.level) } : q));
+
+/**
+ * Answer-position balancing at catalog load (see questionAudit header):
+ * the catalog copy matches what the repository hands every runtime
+ * surface, so scripts/tests grade the same option order learners see.
+ * Idempotent — the repository re-balancing this copy is a no-op.
+ */
+const AUTHORED_QUIZ_SETS = RAW_QUIZ_SETS.map(balancedQuizSet);
+
+const RAW_LESSONS = orderLessons(fixLessonLevels([
+  ...LESSONS,
+  ...LEVEL_01_CONTENT_WAVE1,
+  ...LEVEL_01_EXT_CONTENT,
+  ...LEVEL_07_CONTENT,
+  ...LEVEL_08_CONTENT,
+  ...LEVEL_09_CONTENT,
+  ...LEVEL_10_CONTENT,
+  ...LEVEL_11_CONTENT,
+  ...LEVEL_12_CONTENT,
+  ...LEVEL_13_CONTENT,
+  ...LEVEL_14_CONTENT,
+  ...LEVEL_15_CONTENT,
+  ...LEVEL_16_CONTENT,
+  ...LEVEL_17_CONTENT,
+  ...LEVEL_18_CONTENT,
+  ...LEVEL_04_CONTENT,
+  ...LEVEL_02_CONTENT,
+  ...LEVEL_05_CONTENT,
+  ...LEVEL_06_CONTENT,
+  ...LEVEL_03_CONTENT,
+  ...SPECIALTY_TRACKS.flatMap((track) => track.lessons),
+], OLD_LEVEL_TITLE).map((l) => ({ ...l, level: newLevel(l.level) })).map(applyEnrichmentToLesson));
+
+/**
+ * Lesson quality enrichment at catalog load (see contentQuality):
+ * derivable §5 fields filled verbatim; authored values win. The
+ * repository applies the same enrichment per chunk at runtime.
+ */
+const QUIZ_SET_BY_ID = new Map(AUTHORED_QUIZ_SETS.map((set) => [set.id, set]));
+export const ALL_LESSONS = RAW_LESSONS.map(
+  (lesson) =>
+    enrichLessonQuality(
+      lesson,
+      lesson.quizSetId ? QUIZ_SET_BY_ID.get(lesson.quizSetId) ?? null : null,
+    ).lesson,
+);
+
+/**
+ * Mastery Expansion (2026-12-11): +18,024 questions generated
+ * deterministically from each lesson's own bilingual key points and
+ * clinical case (see questionExpansion.ts), taking the bank from
+ * 8,746 authored to 26,770. The repository generates the
+ * identical sets per chunk at runtime, so content chunks do not grow.
+ */
+export const ALL_QUIZ_SETS = [
+  ...AUTHORED_QUIZ_SETS,
+  ...expansionSetsForLessons(ALL_LESSONS).map(balancedQuizSet),
+];
+
+export const LESSON_NUMBER = buildLessonNumbers(ALL_LESSONS);
 
 export const ALL_DECKS = [
   ...FLASHCARD_DECKS,

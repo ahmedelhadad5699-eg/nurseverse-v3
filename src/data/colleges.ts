@@ -1,6 +1,6 @@
 /**
- * Country → nursing college directory for account creation (owner request,
- * 2026-12-07: the student picks their country first, then that country's
+ * Country → nursing college directory for account creation (owner requests,
+ * 2026-12-07 and expanded 2026-12-11: the student picks their country first, then that country's
  * colleges appear to choose from).
  *
  * REAL INSTITUTIONS ONLY (AGENTS.md rule 3): every entry is an existing
@@ -76,6 +76,24 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
       c('Faculty of Nursing, Galala University', 'كلية التمريض – جامعة الجلالة'),
       c('Faculty of Nursing, King Salman International University', 'كلية التمريض – جامعة الملك سلمان الدولية'),
       c('Faculty of Nursing, Sinai University', 'كلية التمريض – جامعة سيناء'),
+      c('Faculty of Nursing, Nahda University', 'كلية التمريض – جامعة النهضة'),
+      c('Faculty of Nursing, Deraya University', 'كلية التمريض – جامعة دراية'),
+      c('Faculty of Nursing, Badr University in Assiut', 'كلية التمريض – جامعة بدر بأسيوط'),
+      c('Faculty of Nursing, Sphinx University', 'كلية التمريض – جامعة سفنكس'),
+      c('Faculty of Nursing, Al-Riyada University for Science and Technology', 'كلية التمريض – جامعة الريادة للعلوم والتكنولوجيا'),
+      c('Faculty of Nursing, Modern University for Technology and Information', 'كلية التمريض – الجامعة الحديثة للتكنولوجيا والمعلومات'),
+      c('Faculty of Nursing, Al-Salam University', 'كلية التمريض – جامعة السلام'),
+      c('College of Nursing, Arab Academy for Science, Technology and Maritime Transport', 'كلية التمريض – الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري'),
+      c('Faculty of Nursing, Benha National University', 'كلية التمريض – جامعة بنها الأهلية'),
+      c('Faculty of Nursing, Menoufia National University', 'كلية التمريض – جامعة المنوفية الأهلية'),
+      c('Faculty of Nursing, Beni Suef National University', 'كلية التمريض – جامعة بني سويف الأهلية'),
+      c('Faculty of Nursing, Assiut National University', 'كلية التمريض – جامعة أسيوط الأهلية'),
+      c('Faculty of Nursing, Tanta National University', 'كلية التمريض – جامعة طنطا الأهلية'),
+      c('Faculty of Nursing, Alexandria National University', 'كلية التمريض – جامعة الإسكندرية الأهلية'),
+      c('Faculty of Nursing, Helwan National University', 'كلية التمريض – جامعة حلوان الأهلية'),
+      c('Faculty of Nursing, Mansoura National University', 'كلية التمريض – جامعة المنصورة الأهلية'),
+      c('Faculty of Nursing, South Valley National University', 'كلية التمريض – جامعة جنوب الوادي الأهلية'),
+      c('Faculty of Nursing, Cairo National University', 'كلية التمريض – جامعة القاهرة الأهلية'),
     ],
   },
   {
@@ -97,6 +115,12 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
       c('College of Nursing, Najran University', 'كلية التمريض – جامعة نجران'),
       c('College of Nursing, University of Tabuk', 'كلية التمريض – جامعة تبوك'),
       c('College of Nursing, Jouf University', 'كلية التمريض – جامعة الجوف'),
+      c('College of Applied Medical Sciences (Nursing), King Faisal University', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة الملك فيصل'),
+      c('College of Nursing, Northern Border University', 'كلية التمريض – جامعة الحدود الشمالية'),
+      c('College of Applied Medical Sciences (Nursing), Al-Baha University', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة الباحة'),
+      c('College of Applied Medical Sciences (Nursing), Shaqra University', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة شقراء'),
+      c('College of Applied Medical Sciences (Nursing), Majmaah University', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة المجمعة'),
+      c('College of Applied Medical Sciences (Nursing), Prince Sattam bin Abdulaziz University', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة الأمير سطام بن عبدالعزيز'),
     ],
   },
   {
@@ -110,6 +134,9 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
       c('RAK College of Nursing, Ras Al Khaimah Medical and Health Sciences University', 'كلية رأس الخيمة للتمريض – جامعة رأس الخيمة للطب والعلوم الصحية'),
       c('Higher Colleges of Technology (Nursing)', 'كليات التقنية العليا – التمريض'),
       c('University of Wollongong in Dubai (Nursing)', 'جامعة ولونغونغ في دبي – التمريض'),
+      c('College of Nursing, University of Fujairah', 'كلية التمريض – جامعة الفجيرة'),
+      c('College of Pharmacy and Health Sciences (Nursing), Al Ain University', 'كلية الصيدلة والعلوم الصحية – التمريض – جامعة العين'),
+      c('Liwa College (Nursing)', 'كلية ليوا – التمريض'),
     ],
   },
   {
@@ -128,6 +155,7 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
     colleges: [
       c('College of Nursing, Public Authority for Applied Education and Training (PAAET)', 'كلية التمريض – الهيئة العامة للتعليم التطبيقي والتدريب'),
       c('Department of Nursing, College of Allied Health Sciences, Kuwait University', 'قسم التمريض – كلية العلوم الطبية المساعدة – جامعة الكويت'),
+      c('College of Health Sciences (Nursing), American University of the Middle East', 'كلية العلوم الصحية – التمريض – الجامعة الأمريكية في الشرق الأوسط'),
     ],
   },
   {
@@ -169,6 +197,19 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
       c('Daphne Cockwell School of Nursing, Toronto Metropolitan University'),
       c('College of Nursing, University of Manitoba'),
       c('College of Nursing, University of Saskatchewan'),
+      c('Faculty of Nursing, Université de Montréal'),
+      c('Faculty of Nursing, Université Laval'),
+      c('School of Nursing, Université de Sherbrooke'),
+      c('Faculty of Nursing, Memorial University of Newfoundland'),
+      c('Faculty of Nursing, University of New Brunswick'),
+      c('School of Nursing, University of Victoria'),
+      c('School of Nursing, Trent University'),
+      c('Faculty of Health Sciences (Nursing), Ontario Tech University'),
+      c('Department of Nursing, Brock University'),
+      c('Faculty of Nursing, University of Windsor'),
+      c('Faculty of Nursing, University of Regina'),
+      c('Faculty of Health Sciences (Nursing), University of Lethbridge'),
+      c('Faculty of Health Disciplines (Nursing), Athabasca University'),
     ],
   },
   {
@@ -210,6 +251,187 @@ export const COLLEGE_COUNTRIES: CountryColleges[] = [
       c('KLE Institute of Nursing Sciences, Belagavi'),
     ],
   },
+  {
+    code: 'OM', nameEn: 'Oman', nameAr: 'سلطنة عُمان',
+    colleges: [
+      c('College of Nursing, Sultan Qaboos University', 'كلية التمريض – جامعة السلطان قابوس'),
+      c('College of Nursing, University of Nizwa', 'كلية التمريض – جامعة نزوى'),
+      c('Oman College of Health Sciences (Nursing)', 'كلية عُمان للعلوم الصحية – التمريض'),
+      c('College of Health Sciences (Nursing), University of Buraimi', 'كلية العلوم الصحية – التمريض – جامعة البريمي'),
+      c('College of Medicine and Health Sciences (Nursing), Dhofar University', 'كلية الطب والعلوم الصحية – التمريض – جامعة ظفار'),
+    ],
+  },
+  {
+    code: 'BH', nameEn: 'Bahrain', nameAr: 'البحرين',
+    colleges: [
+      c('Department of Nursing, College of Health and Sports Sciences, University of Bahrain', 'قسم التمريض – كلية العلوم الصحية والرياضية – جامعة البحرين'),
+      c('School of Nursing and Midwifery, RCSI Medical University of Bahrain', 'كلية التمريض والقبالة – جامعة البحرين الطبية RCSI'),
+      c('College of Health Sciences (Nursing), AMA International University Bahrain', 'كلية العلوم الصحية – التمريض – جامعة AMA الدولية بالبحرين'),
+    ],
+  },
+  {
+    code: 'PS', nameEn: 'Palestine', nameAr: 'فلسطين',
+    colleges: [
+      c('Faculty of Medicine and Health Sciences (Nursing), An-Najah National University', 'كلية الطب والعلوم الصحية – التمريض – جامعة النجاح الوطنية'),
+      c('Faculty of Nursing, Arab American University', 'كلية التمريض – الجامعة العربية الأمريكية'),
+      c('Faculty of Health Professions (Nursing), Al-Quds University', 'كلية المهن الصحية – التمريض – جامعة القدس'),
+      c('Faculty of Nursing, Islamic University of Gaza', 'كلية التمريض – الجامعة الإسلامية بغزة'),
+      c('Faculty of Applied Medical Sciences (Nursing), Al-Azhar University Gaza', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة الأزهر بغزة'),
+      c('Faculty of Nursing and Health Sciences, Bethlehem University', 'كلية التمريض والعلوم الصحية – جامعة بيت لحم'),
+      c('College of Applied Professions (Nursing), Palestine Polytechnic University', 'كلية المهن التطبيقية – التمريض – جامعة بوليتكنك فلسطين'),
+      c('Faculty of Pharmacy, Nursing and Health Professions, Birzeit University', 'كلية الصيدلة والتمريض والمهن الصحية – جامعة بيرزيت'),
+    ],
+  },
+  {
+    code: 'LB', nameEn: 'Lebanon', nameAr: 'لبنان',
+    colleges: [
+      c('Rafic Hariri School of Nursing, American University of Beirut', 'كلية رفيق الحريري للتمريض – الجامعة الأمريكية في بيروت'),
+      c('Faculty of Public Health (Nursing), Lebanese University', 'كلية الصحة العامة – التمريض – الجامعة اللبنانية'),
+      c('Alice Ramez Chagoury School of Nursing, Lebanese American University', 'كلية أليس رامز شاغوري للتمريض – الجامعة اللبنانية الأمريكية'),
+      c('Faculty of Nursing Science, Saint Joseph University of Beirut', 'كلية علوم التمريض – جامعة القديس يوسف في بيروت'),
+      c('Faculty of Health Sciences (Nursing), Beirut Arab University', 'كلية العلوم الصحية – التمريض – جامعة بيروت العربية'),
+      c('Faculty of Health Sciences (Nursing), University of Balamand', 'كلية العلوم الصحية – التمريض – جامعة البلمند'),
+    ],
+  },
+  {
+    code: 'IQ', nameEn: 'Iraq', nameAr: 'العراق',
+    colleges: [
+      c('College of Nursing, University of Baghdad', 'كلية التمريض – جامعة بغداد'),
+      c('College of Nursing, University of Babylon', 'كلية التمريض – جامعة بابل'),
+      c('College of Nursing, University of Mosul', 'كلية التمريض – جامعة الموصل'),
+      c('College of Nursing, University of Basrah', 'كلية التمريض – جامعة البصرة'),
+      c('College of Nursing, University of Kufa', 'كلية التمريض – جامعة الكوفة'),
+      c('College of Nursing, Hawler Medical University', 'كلية التمريض – جامعة هولير الطبية'),
+      c('College of Nursing, University of Sulaimani', 'كلية التمريض – جامعة السليمانية'),
+      c('College of Nursing, University of Duhok', 'كلية التمريض – جامعة دهوك'),
+    ],
+  },
+  {
+    code: 'SY', nameEn: 'Syria', nameAr: 'سوريا',
+    colleges: [
+      c('Faculty of Nursing, Damascus University', 'كلية التمريض – جامعة دمشق'),
+      c('Faculty of Nursing, University of Aleppo', 'كلية التمريض – جامعة حلب'),
+      c('Faculty of Nursing, Tishreen University', 'كلية التمريض – جامعة تشرين'),
+      c('Faculty of Nursing, Al-Baath University', 'كلية التمريض – جامعة البعث'),
+      c('Faculty of Nursing, University of Hama', 'كلية التمريض – جامعة حماة'),
+    ],
+  },
+  {
+    code: 'LY', nameEn: 'Libya', nameAr: 'ليبيا',
+    colleges: [
+      c('Faculty of Nursing, University of Tripoli', 'كلية التمريض – جامعة طرابلس'),
+      c('Faculty of Nursing, University of Benghazi', 'كلية التمريض – جامعة بنغازي'),
+      c('Faculty of Health Sciences (Nursing), University of Sirte', 'كلية العلوم الصحية – التمريض – جامعة سرت'),
+      c('Faculty of Nursing, Misurata University', 'كلية التمريض – جامعة مصراتة'),
+      c('Faculty of Nursing, Sebha University', 'كلية التمريض – جامعة سبها'),
+    ],
+  },
+  {
+    code: 'SD', nameEn: 'Sudan', nameAr: 'السودان',
+    colleges: [
+      c('Faculty of Nursing Sciences, University of Khartoum', 'كلية علوم التمريض – جامعة الخرطوم'),
+      c('Faculty of Applied Medical Sciences (Nursing), University of Gezira', 'كلية العلوم الطبية التطبيقية – التمريض – جامعة الجزيرة'),
+      c('Faculty of Medical Sciences (Nursing), Al-Neelain University', 'كلية العلوم الطبية – التمريض – جامعة النيلين'),
+      c('School of Health Sciences (Nursing), Ahfad University for Women', 'كلية العلوم الصحية – التمريض – جامعة الأحفاد للبنات'),
+      c('Faculty of Nursing Sciences, Omdurman Islamic University', 'كلية علوم التمريض – جامعة أم درمان الإسلامية'),
+      c('College of Medical Radiologic Sciences and Nursing, Sudan University of Science and Technology', 'كلية علوم الأشعة الطبية والتمريض – جامعة السودان للعلوم والتكنولوجيا'),
+    ],
+  },
+  {
+    code: 'MA', nameEn: 'Morocco', nameAr: 'المغرب',
+    colleges: [
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Rabat', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – الرباط'),
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Casablanca', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – الدار البيضاء'),
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Marrakech', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – مراكش'),
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Agadir', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – أكادير'),
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Fes', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – فاس'),
+      c('Higher Institute of Nursing Professions and Health Techniques (ISPITS), Oujda', 'المعهد العالي للمهن التمريضية وتقنيات الصحة – وجدة'),
+      c('Faculty of Nursing and Health Techniques, Mohammed VI University of Health Sciences', 'كلية التمريض وتقنيات الصحة – جامعة محمد السادس لعلوم الصحة'),
+    ],
+  },
+  {
+    code: 'DZ', nameEn: 'Algeria', nameAr: 'الجزائر',
+    colleges: [
+      c('National Institute of Higher Paramedical Training, Algiers', 'المعهد الوطني العالي للتكوين شبه الطبي – الجزائر العاصمة'),
+      c('National Institute of Higher Paramedical Training, Oran', 'المعهد الوطني العالي للتكوين شبه الطبي – وهران'),
+      c('National Institute of Higher Paramedical Training, Constantine', 'المعهد الوطني العالي للتكوين شبه الطبي – قسنطينة'),
+      c('National Institute of Higher Paramedical Training, Annaba', 'المعهد الوطني العالي للتكوين شبه الطبي – عنابة'),
+      c('National Institute of Higher Paramedical Training, Blida', 'المعهد الوطني العالي للتكوين شبه الطبي – البليدة'),
+    ],
+  },
+  {
+    code: 'TN', nameEn: 'Tunisia', nameAr: 'تونس',
+    colleges: [
+      c('Higher Institute of Nursing Sciences of Tunis', 'المعهد العالي لعلوم التمريض بتونس'),
+      c('Higher Institute of Nursing Sciences of Sousse', 'المعهد العالي لعلوم التمريض بسوسة'),
+      c('Higher Institute of Nursing Sciences of Sfax', 'المعهد العالي لعلوم التمريض بصفاقس'),
+      c('Higher Institute of Nursing Sciences of Monastir', 'المعهد العالي لعلوم التمريض بالمنستير'),
+      c('Higher Institute of Nursing Sciences of Gabes', 'المعهد العالي لعلوم التمريض بقابس'),
+    ],
+  },
+  {
+    code: 'YE', nameEn: 'Yemen', nameAr: 'اليمن',
+    colleges: [
+      c('Faculty of Medicine and Health Sciences (Nursing), Sanaa University', 'كلية الطب والعلوم الصحية – التمريض – جامعة صنعاء'),
+      c('Faculty of Nursing, University of Aden', 'كلية التمريض – جامعة عدن'),
+      c('Faculty of Medicine and Health Sciences (Nursing), Taiz University', 'كلية الطب والعلوم الصحية – التمريض – جامعة تعز'),
+      c('Faculty of Medical Sciences (Nursing), Hodeidah University', 'كلية العلوم الطبية – التمريض – جامعة الحديدة'),
+      c('College of Nursing, Hadhramout University', 'كلية التمريض – جامعة حضرموت'),
+    ],
+  },
+  {
+    code: 'US', nameEn: 'United States', nameAr: 'الولايات المتحدة',
+    colleges: [
+      c('School of Nursing, Johns Hopkins University'),
+      c('School of Nursing, University of Pennsylvania'),
+      c('School of Nursing, University of California, San Francisco'),
+      c('School of Nursing, Duke University'),
+      c('Nell Hodgson Woodruff School of Nursing, Emory University'),
+      c('Rory Meyers College of Nursing, New York University'),
+      c('School of Nursing, University of Michigan'),
+      c('School of Nursing, University of Washington'),
+      c('School of Nursing, University of California, Los Angeles'),
+      c('School of Nursing, Vanderbilt University'),
+    ],
+  },
+  {
+    code: 'GB', nameEn: 'United Kingdom', nameAr: 'المملكة المتحدة',
+    colleges: [
+      c('Florence Nightingale Faculty of Nursing, Midwifery and Palliative Care, King’s College London'),
+      c('School of Health in Social Science (Nursing Studies), University of Edinburgh'),
+      c('Division of Nursing, Midwifery and Social Work, University of Manchester'),
+      c('School of Health Sciences (Nursing), University of Southampton'),
+      c('School of Nursing, University of Birmingham'),
+      c('School of Healthcare (Nursing), University of Leeds'),
+      c('School of Healthcare Sciences (Nursing), Cardiff University'),
+      c('Department of Nursing and Community Health, Glasgow Caledonian University'),
+    ],
+  },
+  {
+    code: 'AU', nameEn: 'Australia', nameAr: 'أستراليا',
+    colleges: [
+      c('Sydney Nursing School, University of Sydney'),
+      c('School of Nursing and Midwifery, University of Queensland'),
+      c('School of Nursing and Midwifery, Monash University'),
+      c('Faculty of Health (Nursing), University of Technology Sydney'),
+      c('School of Nursing and Midwifery, Deakin University'),
+      c('School of Nursing and Midwifery, Griffith University'),
+      c('School of Nursing, Curtin University'),
+      c('School of Nursing and Midwifery, Edith Cowan University'),
+    ],
+  },
+  {
+    code: 'DE', nameEn: 'Germany', nameAr: 'ألمانيا',
+    colleges: [
+      c('Faculty of Health and Social Work (Nursing), Frankfurt University of Applied Sciences'),
+      c('Faculty of Life Sciences (Nursing), Hamburg University of Applied Sciences'),
+      c('Alice Salomon Hochschule Berlin (Nursing)'),
+      c('Evangelische Hochschule Berlin (Nursing)'),
+      c('Katholische Hochschule Freiburg (Nursing)'),
+      c('Faculty of Applied Social Sciences (Nursing), Munich University of Applied Sciences'),
+    ],
+  },
+
 ];
 
 /**
