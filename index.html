@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
   <head>
-    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-unCxAtMyTHiuAy94muAZ4vD8eonlDgvK+EvBGnEyDmA=' 'sha256-WjVKets4ZGXT+qI7D9nqzh9XqPCRvbeiJdzx55wMP5Y=' 'sha256-2xC4b0DFzct6P/k17eSPfVIE4KOjWyrMDYYxIfyqevs=' 'sha256-WE4hqV66WR4ud4yOiwE4UDjzG61mVESj8aFYsAgZhIk='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://bddrzagtzuhrhytthfwp.supabase.co wss://bddrzagtzuhrhytthfwp.supabase.co https://rxnav.nlm.nih.gov https://api.fda.gov; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" /><script id="nv-early-errors">
+    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rueA3CuLxXhp5MDlscERutUpybdS6tq9WB2AfTQvs40=' 'sha256-2xC4b0DFzct6P/k17eSPfVIE4KOjWyrMDYYxIfyqevs=' 'sha256-gCQLMjBdLr6fvdi4/+U7ubDWbbGIYShTSNqE/vg1nS0=' 'sha256-bnuEVIn1Oa77aCHbi8ON1kfcjR8QRGkY9K1H21d0ElE='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://bddrzagtzuhrhytthfwp.supabase.co wss://bddrzagtzuhrhytthfwp.supabase.co https://rxnav.nlm.nih.gov https://api.fda.gov; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" /><script id="nv-early-errors">
 (function () {
-  window.__nvBuild = '57be07d14300abb008f409cae54ffc62-v104';
+  window.__nvBuild = '57be07d14300abb008f409cae54ffc62-v105';
   if (window.__nvEarlyErrors) return;
   window.__nvEarlyErrors = [];
   function push(source, err, message) {
@@ -59,6 +59,90 @@
     <!-- The root element for your Expo app. -->
     <div id="root" tabindex="-1"></div>
   <script src="/nurseverse-v3/_expo/static/js/web/AppEntry-57be07d14300abb008f409cae54ffc62.js" defer></script>
+
+
+<script>
+(function () {
+  var base = '/nurseverse-v3';
+  function fix(a) {
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) !== '/' || href.indexOf(base + '/') === 0) return;
+    a.setAttribute('href', base + href);
+  }
+  function scan() {
+    var links = document.querySelectorAll('a[href^="/"]');
+    for (var i = 0; i < links.length; i += 1) fix(links[i]);
+  }
+  function fixTree(node) {
+    if (!node || node.nodeType !== 1) return;
+    if (node.tagName === 'A') fix(node);
+    if (!node.querySelectorAll) return;
+    var links = node.querySelectorAll('a[href^="/"]');
+    for (var i = 0; i < links.length; i += 1) fix(links[i]);
+  }
+  document.addEventListener('DOMContentLoaded', scan);
+  if (document.readyState !== 'loading') scan();
+  new MutationObserver(function (mutations) {
+    for (var i = 0; i < mutations.length; i += 1) {
+      var added = mutations[i].addedNodes;
+      for (var j = 0; j < added.length; j += 1) fixTree(added[j]);
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+
+<script id="nv-prefetch-chunks">
+(function(){
+var urls=["/nurseverse-v3/_expo/static/js/web/ProfileScreen-400afda0a5de323ff9df62fe69175ae2.js","/nurseverse-v3/_expo/static/js/web/SettingsScreen-3fcbf1db2d3b1923262f1a6384b3a12e.js","/nurseverse-v3/_expo/static/js/web/StudyPlanScreen-5f939457c6f97be627d9fd32b6c1336a.js","/nurseverse-v3/_expo/static/js/web/QuizRunnerScreen-cf465d56e0a8ce9eeaf0a71419ce3782.js","/nurseverse-v3/_expo/static/js/web/DiseasesScreen-5ced3fba5781c14fd81cac73ffa4c6eb.js","/nurseverse-v3/_expo/static/js/web/SpecialtiesScreen-62d27c2d94b40595e77168f35e1858fb.js","/nurseverse-v3/_expo/static/js/web/LibraryScreen-e8462b03602a072b24fa54b218080bb1.js","/nurseverse-v3/_expo/static/js/web/MessagesScreen-664a4def3ac511a52830c787c8ae458a.js","/nurseverse-v3/_expo/static/js/web/ReviewScreen-c532158fea3780978a6a36f57b320c46.js","/nurseverse-v3/_expo/static/js/web/ExamScreen-8d69d2973b1dc63de78bbabcfd72d1cd.js","/nurseverse-v3/_expo/static/js/web/NclexDiagnosticScreen-bac6c7019aee1bc44966cce04c967706.js","/nurseverse-v3/_expo/static/js/web/StoreScreen-88d8f17715a59e78b8ff1d9c88e817aa.js","/nurseverse-v3/_expo/static/js/web/DKACarePlanScreen-da4f27efa83698c716462b920ee955a4.js","/nurseverse-v3/_expo/static/js/web/PassportScreen-00c75302e3d6c3ea5e7f735d02f29194.js","/nurseverse-v3/_expo/static/js/web/CompetencyScreen-560c3f98cb50d808d8e68bcf76952ef7.js","/nurseverse-v3/_expo/static/js/web/SkillsLabScreen-c574172da3dff70defde776b6344a921.js","/nurseverse-v3/_expo/static/js/web/ExamCoursesScreen-7bb42417a8d39421687ffec05e8bcc2a.js","/nurseverse-v3/_expo/static/js/web/VirtualPatientScreen-8545c0b5445747a616df486fc38cff31.js","/nurseverse-v3/_expo/static/js/web/BodyMapScreen-9c013c1744399ec3bdf38937ff353dc9.js","/nurseverse-v3/_expo/static/js/web/HospitalScreen-4f616b32cafd0b782becd2a0bdb26bf8.js","/nurseverse-v3/_expo/static/js/web/SkillGalaxyScreen-d3c0052c77679631bf7f4dc6b7ca3ddb.js","/nurseverse-v3/_expo/static/js/web/ClinicalCasesScreen-fe457af7db818768b2d9d3e3e6843016.js","/nurseverse-v3/_expo/static/js/web/InstructorScreen-f5c8fcf06ef212bcf50356de3e59be0e.js","/nurseverse-v3/_expo/static/js/web/TutorScreen-21472a1a149398402f317e9f0f5ad03d.js","/nurseverse-v3/_expo/static/js/web/WardV2Screen-5b7734764287f2936212e47213336ece.js","/nurseverse-v3/_expo/static/js/web/GeneratedCaseScreen-732a0753a741e0094e7208a747b1ef11.js","/nurseverse-v3/_expo/static/js/web/AnalyticsScreen-4ffcc1a55fe2173d78a374cfb2470923.js","/nurseverse-v3/_expo/static/js/web/PartnersScreen-1946c955a9830cc5b4adb1d3f2a342c7.js","/nurseverse-v3/_expo/static/js/web/CertificateScreen-a2605e208715711a9d91ae52c287b12b.js","/nurseverse-v3/_expo/static/js/web/AuthoringScreen-e8079161a56d751f1d51a59100f2fec3.js","/nurseverse-v3/_expo/static/js/web/SimulationLabScreen-d7c81b5c71fd66486ccd37c76c4f5071.js","/nurseverse-v3/_expo/static/js/web/ClinicalCoachScreen-d9e8c47d3487deaad85882024d1fb54f.js","/nurseverse-v3/_expo/static/js/web/ChallengesScreen-813d90432e0b7b7edd9c6969344c677a.js","/nurseverse-v3/_expo/static/js/web/DoctorChannelsScreen-92f478bfddf5a62ffe0641749b3b0932.js"];
+var i=0,retried={};
+function conn(){return navigator.connection||{}}
+function blocked(){var c=conn();return document.hidden||navigator.onLine===false||c.saveData||/(^|-)2g$/.test(c.effectiveType||'')}
+function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function step(){
+  if(i>=urls.length)return;
+  if(blocked()){setTimeout(step,3000);return}
+  var url=urls[i];
+  var go=function(){
+    fetch(url,{priority:'low'}).then(function(res){
+      if(!res.ok)throw new Error('prefetch '+res.status);
+      return res.arrayBuffer();
+    }).then(function(){i+=1;setTimeout(step,250)}).catch(function(){
+      if(!retried[url]){retried[url]=1;setTimeout(step,2000)}
+      else{i+=1;setTimeout(step,250)}
+    });
+  };
+  // Repeat visit: chunks already in the SW cache need no fetch at
+  // all. The SW would answer cache-first anyway, but that still
+  // round-trips the worker and materialises each body via
+  // arrayBuffer() (~764 KB total) on every launch. Read-only
+  // caches.match on our own hashed chunk URLs is safe on the shared
+  // Pages origin. A miss/error falls through to the real fetch.
+  if(window.caches&&caches.match){
+    caches.match(url).then(function(hit){
+      if(hit){i+=1;setTimeout(step,50)}else go();
+    }).catch(go);
+  }else go();
+}
+function start(){
+  var begin=function(){setTimeout(step,1500)};
+  if(!('serviceWorker' in navigator)){begin();return}
+  if(navigator.serviceWorker.controller){begin();return}
+  var done=false;
+  var go=function(){if(!done){done=true;begin()}};
+  navigator.serviceWorker.addEventListener('controllerchange',go);
+  // 30s cap, not 5s: first-install registration is deferred to
+  // load+idle (see SW_REGISTER) and install then precaches the
+  // entry+font before claiming, so control can legitimately arrive
+  // well after 5s on slow data. Starting earlier would fetch chunks
+  // uncontrolled — bypassing the SW cache this prefetch exists to
+  // fill — and compete with the precache. If the worker never
+  // controls (blocked/failed), prefetch still runs after the cap
+  // and at least warms the HTTP cache.
+  setTimeout(go,30000);
+}
+if(document.readyState==='complete')start();else window.addEventListener('load',start);
+})();
+</script>
 
 <script>
 (function () {
@@ -136,7 +220,7 @@
   });
   function register() {
     navigator.serviceWorker
-      .register('/nurseverse-v3/sw.js?v=57be07d14300abb008f409cae54ffc62-v104', { updateViaCache: 'none' })
+      .register('/nurseverse-v3/sw.js?v=57be07d14300abb008f409cae54ffc62-v105', { updateViaCache: 'none' })
       .then(function (reg) {
         var lastCheck = 0;
         function check() {
@@ -194,89 +278,6 @@ window.nurseverseInstall = function () {
   promptEvent.prompt();
   return promptEvent.userChoice.then(function (choice) { return choice.outcome; });
 };
-</script>
-
-<script>
-(function () {
-  var base = '/nurseverse-v3';
-  function fix(a) {
-    var href = a.getAttribute('href');
-    if (!href || href.charAt(0) !== '/' || href.indexOf(base + '/') === 0) return;
-    a.setAttribute('href', base + href);
-  }
-  function scan() {
-    var links = document.querySelectorAll('a[href^="/"]');
-    for (var i = 0; i < links.length; i += 1) fix(links[i]);
-  }
-  function fixTree(node) {
-    if (!node || node.nodeType !== 1) return;
-    if (node.tagName === 'A') fix(node);
-    if (!node.querySelectorAll) return;
-    var links = node.querySelectorAll('a[href^="/"]');
-    for (var i = 0; i < links.length; i += 1) fix(links[i]);
-  }
-  document.addEventListener('DOMContentLoaded', scan);
-  if (document.readyState !== 'loading') scan();
-  new MutationObserver(function (mutations) {
-    for (var i = 0; i < mutations.length; i += 1) {
-      var added = mutations[i].addedNodes;
-      for (var j = 0; j < added.length; j += 1) fixTree(added[j]);
-    }
-  }).observe(document.documentElement, { childList: true, subtree: true });
-})();
-</script>
-
-<script id="nv-prefetch-chunks">
-(function(){
-var urls=["/nurseverse-v3/_expo/static/js/web/ProfileScreen-400afda0a5de323ff9df62fe69175ae2.js","/nurseverse-v3/_expo/static/js/web/SettingsScreen-3fcbf1db2d3b1923262f1a6384b3a12e.js","/nurseverse-v3/_expo/static/js/web/StudyPlanScreen-5f939457c6f97be627d9fd32b6c1336a.js","/nurseverse-v3/_expo/static/js/web/QuizRunnerScreen-cf465d56e0a8ce9eeaf0a71419ce3782.js","/nurseverse-v3/_expo/static/js/web/DiseasesScreen-5ced3fba5781c14fd81cac73ffa4c6eb.js","/nurseverse-v3/_expo/static/js/web/SpecialtiesScreen-62d27c2d94b40595e77168f35e1858fb.js","/nurseverse-v3/_expo/static/js/web/LibraryScreen-e8462b03602a072b24fa54b218080bb1.js","/nurseverse-v3/_expo/static/js/web/MessagesScreen-a6d8a72c5b751bc7c7db4006d049064c.js","/nurseverse-v3/_expo/static/js/web/ReviewScreen-c532158fea3780978a6a36f57b320c46.js","/nurseverse-v3/_expo/static/js/web/ExamScreen-8d69d2973b1dc63de78bbabcfd72d1cd.js","/nurseverse-v3/_expo/static/js/web/NclexDiagnosticScreen-bac6c7019aee1bc44966cce04c967706.js","/nurseverse-v3/_expo/static/js/web/StoreScreen-b87b59248a6ea2c9de09d463fe308f5c.js","/nurseverse-v3/_expo/static/js/web/DKACarePlanScreen-da4f27efa83698c716462b920ee955a4.js","/nurseverse-v3/_expo/static/js/web/PassportScreen-00c75302e3d6c3ea5e7f735d02f29194.js","/nurseverse-v3/_expo/static/js/web/CompetencyScreen-560c3f98cb50d808d8e68bcf76952ef7.js","/nurseverse-v3/_expo/static/js/web/SkillsLabScreen-c574172da3dff70defde776b6344a921.js","/nurseverse-v3/_expo/static/js/web/ExamCoursesScreen-7bb42417a8d39421687ffec05e8bcc2a.js","/nurseverse-v3/_expo/static/js/web/VirtualPatientScreen-8545c0b5445747a616df486fc38cff31.js","/nurseverse-v3/_expo/static/js/web/BodyMapScreen-9c013c1744399ec3bdf38937ff353dc9.js","/nurseverse-v3/_expo/static/js/web/HospitalScreen-4f616b32cafd0b782becd2a0bdb26bf8.js","/nurseverse-v3/_expo/static/js/web/SkillGalaxyScreen-d3c0052c77679631bf7f4dc6b7ca3ddb.js","/nurseverse-v3/_expo/static/js/web/ClinicalCasesScreen-fe457af7db818768b2d9d3e3e6843016.js","/nurseverse-v3/_expo/static/js/web/InstructorScreen-f5c8fcf06ef212bcf50356de3e59be0e.js","/nurseverse-v3/_expo/static/js/web/TutorScreen-21472a1a149398402f317e9f0f5ad03d.js","/nurseverse-v3/_expo/static/js/web/WardV2Screen-5b7734764287f2936212e47213336ece.js","/nurseverse-v3/_expo/static/js/web/GeneratedCaseScreen-732a0753a741e0094e7208a747b1ef11.js","/nurseverse-v3/_expo/static/js/web/AnalyticsScreen-4ffcc1a55fe2173d78a374cfb2470923.js","/nurseverse-v3/_expo/static/js/web/PartnersScreen-1946c955a9830cc5b4adb1d3f2a342c7.js","/nurseverse-v3/_expo/static/js/web/CertificateScreen-a2605e208715711a9d91ae52c287b12b.js","/nurseverse-v3/_expo/static/js/web/AuthoringScreen-e8079161a56d751f1d51a59100f2fec3.js","/nurseverse-v3/_expo/static/js/web/SimulationLabScreen-d7c81b5c71fd66486ccd37c76c4f5071.js","/nurseverse-v3/_expo/static/js/web/ClinicalCoachScreen-d9e8c47d3487deaad85882024d1fb54f.js","/nurseverse-v3/_expo/static/js/web/ChallengesScreen-813d90432e0b7b7edd9c6969344c677a.js","/nurseverse-v3/_expo/static/js/web/DoctorChannelsScreen-92f478bfddf5a62ffe0641749b3b0932.js"];
-var i=0,retried={};
-function conn(){return navigator.connection||{}}
-function blocked(){var c=conn();return document.hidden||navigator.onLine===false||c.saveData||/(^|-)2g$/.test(c.effectiveType||'')}
-function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
-function step(){
-  if(i>=urls.length)return;
-  if(blocked()){setTimeout(step,3000);return}
-  var url=urls[i];
-  var go=function(){
-    fetch(url,{priority:'low'}).then(function(res){
-      if(!res.ok)throw new Error('prefetch '+res.status);
-      return res.arrayBuffer();
-    }).then(function(){i+=1;setTimeout(step,250)}).catch(function(){
-      if(!retried[url]){retried[url]=1;setTimeout(step,2000)}
-      else{i+=1;setTimeout(step,250)}
-    });
-  };
-  // Repeat visit: chunks already in the SW cache need no fetch at
-  // all. The SW would answer cache-first anyway, but that still
-  // round-trips the worker and materialises each body via
-  // arrayBuffer() (~764 KB total) on every launch. Read-only
-  // caches.match on our own hashed chunk URLs is safe on the shared
-  // Pages origin. A miss/error falls through to the real fetch.
-  if(window.caches&&caches.match){
-    caches.match(url).then(function(hit){
-      if(hit){i+=1;setTimeout(step,50)}else go();
-    }).catch(go);
-  }else go();
-}
-function start(){
-  var begin=function(){setTimeout(step,1500)};
-  if(!('serviceWorker' in navigator)){begin();return}
-  if(navigator.serviceWorker.controller){begin();return}
-  var done=false;
-  var go=function(){if(!done){done=true;begin()}};
-  navigator.serviceWorker.addEventListener('controllerchange',go);
-  // 30s cap, not 5s: first-install registration is deferred to
-  // load+idle (see SW_REGISTER) and install then precaches the
-  // entry+font before claiming, so control can legitimately arrive
-  // well after 5s on slow data. Starting earlier would fetch chunks
-  // uncontrolled — bypassing the SW cache this prefetch exists to
-  // fill — and compete with the precache. If the worker never
-  // controls (blocked/failed), prefetch still runs after the cap
-  // and at least warms the HTTP cache.
-  setTimeout(go,30000);
-}
-if(document.readyState==='complete')start();else window.addEventListener('load',start);
-})();
 </script>
 </body>
 </html>
