@@ -1,4 +1,4055 @@
 {
-  "note": "Reviewed narration tracks that may be published. Empty means narration is withdrawn: audio/index.json must be empty and no tracks may be published. Each entry needs a named human reviewer before it can go on this list. See scripts/narration-guard.mjs.",
-  "tracks": []
+ "note": "Reviewed narration tracks that may be published. 2026-12-23: 450 tracks verified against current lesson scripts (anchored intro/title/outro transcript; new tracks also script-coverage + WPM checks; quarantined mismatches excluded). sha256 is of the published .mp3.b64 file, as checked by scripts/narration-guard.mjs. Fixed original voice only (EN Kore en-us-female, AR ar-eg-advisor-4 ar-eg-female), EN/AR separate. Remaining lessons stay unpublished until verified and added here.",
+ "tracks": [
+  {
+   "track": "audio/NV-L01-001-ar.mp3.b64",
+   "sha256": "80d65d855e10f04aac7a16cefa603cc7a6c97fe049b0b3c87210b85ff5b9e491",
+   "lesson": "NV-L01-001",
+   "lang": "ar",
+   "mp3_sha256": "278d89435c8220f5bf77d2a28e4474bd3c5bcb6b8f5fb29990993711ea435567",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-001-en.mp3.b64",
+   "sha256": "80b74e63e7b05a5e6cc9ed70d273376946e2a5c531dcc1471187d4ee7b3104d9",
+   "lesson": "NV-L01-001",
+   "lang": "en",
+   "mp3_sha256": "9c72dea0463a55b4679890732cccc982444eb5d577f63fd9f432926f9e74439e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-002-ar.mp3.b64",
+   "sha256": "2b6ef420fff16a4a2a350245d94b9343465f955bdf6cb1c4369f9f5db9ada395",
+   "lesson": "NV-L01-002",
+   "lang": "ar",
+   "mp3_sha256": "dec9889e77fd40097df92467a91dbcecc869ccaf9fa51175caf7efbe319fef65",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-002-en.mp3.b64",
+   "sha256": "2333e6433ba8c711e814c618e17a9596c80417fef31ab09d48179411df57fc72",
+   "lesson": "NV-L01-002",
+   "lang": "en",
+   "mp3_sha256": "f71c4303025817afb6133775b35855cbcc7a57d480c4fcc25f04b546ac6168a7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-003-ar.mp3.b64",
+   "sha256": "5fa8d8d26fda62d8a10b04de2d570b3fd32949a0e619491ea495ee6b68630494",
+   "lesson": "NV-L01-003",
+   "lang": "ar",
+   "mp3_sha256": "a6e43c3aea97e46b13c27c559f10f0372b4bd32dc1a2236a9b818d7b2c5a559c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-003-en.mp3.b64",
+   "sha256": "dc8ef2589bf9662c0f31df5836683e1ffcff4fdaf1b77a1247b57b74a55253d4",
+   "lesson": "NV-L01-003",
+   "lang": "en",
+   "mp3_sha256": "e7ab626e8f37a78349aca489eca2f9e7e64ffc7a9da1af4e7776ae3ea509051b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-004-ar.mp3.b64",
+   "sha256": "34f06f1153de3b473857852d33c482b2415d20b47c233c99bd9d7b8d07a34ad9",
+   "lesson": "NV-L01-004",
+   "lang": "ar",
+   "mp3_sha256": "adc14a8e6efe43c5246ac879f938f301e348a13bf0f309d6cde333813fed3f32",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-004-en.mp3.b64",
+   "sha256": "5f09d34455546a54cecd2ab9e911cf8e6f02a2c0476c3942daad8ca47e1af66c",
+   "lesson": "NV-L01-004",
+   "lang": "en",
+   "mp3_sha256": "921b4d7c84c008c54f6fbc8dd83204c04eafeb108dd90c6fc37c0e3f37709645",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-005-ar.mp3.b64",
+   "sha256": "5bebe4d7825e967579343e9598d9aee2d11fdff1ab95fd29023cfcfdccbce4a5",
+   "lesson": "NV-L01-005",
+   "lang": "ar",
+   "mp3_sha256": "5792aa13c13aa4ad50ec5599bd2dc8d7909d108d24c1dabee7fd0de2a50f9b52",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-005-en.mp3.b64",
+   "sha256": "7cfa9ed7efde06a8be6ea414c48e506c6a9b8882268340080927688599d379fc",
+   "lesson": "NV-L01-005",
+   "lang": "en",
+   "mp3_sha256": "fb8164c3ae372c67a3251c8d6916cd949660e99db59665dce8d991c049f437ed",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-006-ar.mp3.b64",
+   "sha256": "7abdf8e1bc4277663b9ffdb5da860513e40f50465f99979f93964cebbfd2adc6",
+   "lesson": "NV-L01-006",
+   "lang": "ar",
+   "mp3_sha256": "307a14c99cf99c08a0ed59575f4888c0a28f41865d966f64dace34a8e159e25a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-006-en.mp3.b64",
+   "sha256": "62ce20f5cd410de7d02d688190cae3a9b3d3c864a6d03c98bf758ead995e2bcd",
+   "lesson": "NV-L01-006",
+   "lang": "en",
+   "mp3_sha256": "93d408495649871d0813e999969b9179e400973fb1450ad0d533ed9353de81e1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-007-ar.mp3.b64",
+   "sha256": "15b267721f790bd6260a55f20e2c2e5037cf11b641382a5bad4c847e7e288a98",
+   "lesson": "NV-L01-007",
+   "lang": "ar",
+   "mp3_sha256": "00983c6f0bb10d8a32fce40d07ed13df52d7925d09858a56f3b6720d8ca3127b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-007-en.mp3.b64",
+   "sha256": "91e1d91f42d7196b2aea402ccc4d69900e33a2e1078d3323c261faca3f95ff73",
+   "lesson": "NV-L01-007",
+   "lang": "en",
+   "mp3_sha256": "7847f108cccb60759626d7a990d86d63f7e52ac8b7755a4d3edd854172ba8619",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-008-ar.mp3.b64",
+   "sha256": "bbb298a31df6d52494294bd22ec0655d56dd39b20af53867dcc6c646b351b9d4",
+   "lesson": "NV-L01-008",
+   "lang": "ar",
+   "mp3_sha256": "54b377628dcea7baa3d08e7c008709b67fdddd2badbf6d28ff0197914f9a9726",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-008-en.mp3.b64",
+   "sha256": "8f08c8b29f72b4b3347e8b5e2cee944f1fbc26f2f9f1798d25de4270b054a5e5",
+   "lesson": "NV-L01-008",
+   "lang": "en",
+   "mp3_sha256": "89afa8b15513aa8e9a9abb5958775b9e4ff9e14d0ef54469dd83b163e02d8b94",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-009-ar.mp3.b64",
+   "sha256": "7c0c06b06533485840a08344248a5180d59c47fd9fc0c3ec8bc44c280cb5a86a",
+   "lesson": "NV-L01-009",
+   "lang": "ar",
+   "mp3_sha256": "b9f7a786321c0f7003aaf3a882f0d1aeb9e64cfe86dba4af5299be604d4a9d94",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-009-en.mp3.b64",
+   "sha256": "8bde798632f02a1511b2609eba31c351b89b2af882fb32c1b84ba082c4cff2a9",
+   "lesson": "NV-L01-009",
+   "lang": "en",
+   "mp3_sha256": "54baceaa0898a24cf38a950b61829e8b79a9cd69c29f180a6bc9aadde9643d09",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-010-ar.mp3.b64",
+   "sha256": "7ce631fdc052d40d8e3faf56456605699cea6286f55b2130a3ea4a6995442d8c",
+   "lesson": "NV-L01-010",
+   "lang": "ar",
+   "mp3_sha256": "f2f99e5399b26ae9f1531608afc01cd8d2ac4928285c64d48dc53c1b115f55f7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-010-en.mp3.b64",
+   "sha256": "c8f8ff9e1eb8eb8b26fbb54d08ab3783a20fe0c441a85088b7f601b22406ca5a",
+   "lesson": "NV-L01-010",
+   "lang": "en",
+   "mp3_sha256": "4fac43cb06cb108e739df58f1e5c4d78a5227bc98aac1087955b61ee35248a36",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-011-ar.mp3.b64",
+   "sha256": "777244f05842542c768367aa1af7f69edd9abbc608793f2cdae8e0cec1ff9eff",
+   "lesson": "NV-L01-011",
+   "lang": "ar",
+   "mp3_sha256": "cdc55502b4374861ec5b2edfe8a4aff6ed733d2eb2532e485fce3a05f5965f88",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-011-en.mp3.b64",
+   "sha256": "fafc6bdb7620761267adb283974681906e8e6ed6df7906b907bf9f1197b60eef",
+   "lesson": "NV-L01-011",
+   "lang": "en",
+   "mp3_sha256": "7298605745413cac0adad22ed5ccc59d462f9deb987bf63fe6b2b722c9586119",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-012-ar.mp3.b64",
+   "sha256": "32303c81eaeb02cf867e043b1d678dc6d8de665d32666352cb009464cf50b023",
+   "lesson": "NV-L01-012",
+   "lang": "ar",
+   "mp3_sha256": "bec6a10320713edaf2d148084514b65b88ec0b4819b4bbd1fcf7a1507501b51b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-012-en.mp3.b64",
+   "sha256": "73d6b48ad692d2dd2726ff9806e8814ee296a58b73e8719faddbb91380e9fcb6",
+   "lesson": "NV-L01-012",
+   "lang": "en",
+   "mp3_sha256": "d519cb975eb915bac4a9e55262e43a53a13d0ca4dcbd80a6b297733b349eb858",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-013-ar.mp3.b64",
+   "sha256": "4fd81c7003db4165bdf70bddba1bf74a4da7a415de0a7d35665371c43eb0881d",
+   "lesson": "NV-L01-013",
+   "lang": "ar",
+   "mp3_sha256": "7d362fda5f6c69432b614ec4b72739c3924af1c270e71d19a751e956b6ce2567",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-013-en.mp3.b64",
+   "sha256": "37d66ed0e8187dded02edf74b6c45c8a8e8bc2d6f99252e7f203bb7a51f667a8",
+   "lesson": "NV-L01-013",
+   "lang": "en",
+   "mp3_sha256": "542325131f1afab566d05abc65bde050afaf81627646245a4adca3e22cd94e81",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-014-ar.mp3.b64",
+   "sha256": "4fd8de9bb1dd07da412a390230665b6879ef792d57fe200bd58df4c849acaa3d",
+   "lesson": "NV-L01-014",
+   "lang": "ar",
+   "mp3_sha256": "c4f00f48d8f54d060d9e32622f749a65ebd02f30a2e8f05eea2db9dd9eb0d0e4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-014-en.mp3.b64",
+   "sha256": "f9cc08fecac7196591740b265a3c7b98f1452dfeeb2e743647f95236a9ec04cf",
+   "lesson": "NV-L01-014",
+   "lang": "en",
+   "mp3_sha256": "b42369fd72b72d395c489000025eb481e694e979b49fa548b925c849a57bc5bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-015-ar.mp3.b64",
+   "sha256": "ac9e0b976661246606debfaf6939985b7ffd2761a56e82596e46aab9ad0f500c",
+   "lesson": "NV-L01-015",
+   "lang": "ar",
+   "mp3_sha256": "a67051b1e2698d82368f101936f1433d6313272523f7b3530668b732e2817505",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-015-en.mp3.b64",
+   "sha256": "f1ef971dbd2f8534357477654c0beb69f92c888804321e9d1905b3320234c2e7",
+   "lesson": "NV-L01-015",
+   "lang": "en",
+   "mp3_sha256": "0f1cff736352de66ac37dc557917796c8c56773854bccf2ebd164b72a23913bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-016-ar.mp3.b64",
+   "sha256": "f36d2bd9b43b2d2116d65ff5e5048b3e76baf9618547fb89d2c61787ae3712a9",
+   "lesson": "NV-L01-016",
+   "lang": "ar",
+   "mp3_sha256": "0012ded1e91495049baac527878ca4a82b3aeed921d81cc0325a8b5cebead1db",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-016-en.mp3.b64",
+   "sha256": "def4b41981b932c9d805b0f58cc45c5343c5227fc1266d6bd5e5cc570c0bcb4b",
+   "lesson": "NV-L01-016",
+   "lang": "en",
+   "mp3_sha256": "ace7668723d0aab92154972e828c801746d17da9eff8d3c00811407945058603",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-017-ar.mp3.b64",
+   "sha256": "366a4edac9504923a3355b49e7a4d51adfc34161c63ea78c4c121f51c3b65d80",
+   "lesson": "NV-L01-017",
+   "lang": "ar",
+   "mp3_sha256": "ae378d2206ffe58d86263ab5dc115b985758552e3c8137a685fbf6870b900701",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-017-en.mp3.b64",
+   "sha256": "40267f2684d723af848fd366799292a3859d1ea24179208bffac1e69f472bb58",
+   "lesson": "NV-L01-017",
+   "lang": "en",
+   "mp3_sha256": "59bef6df6fa99c7e100744a4715fdfc4edddadf0efa269644e1bc9127f22eb0a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-018-ar.mp3.b64",
+   "sha256": "3f2959b0ca09ebadac2daf78f6c1b2ab858b8d0d438b1bcf0a2088e16c4e71a5",
+   "lesson": "NV-L01-018",
+   "lang": "ar",
+   "mp3_sha256": "c9864df5bff8735d39faaa478ebe63e132a5dc2a40eae5e5aeef4e1ded0a905f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-018-en.mp3.b64",
+   "sha256": "c07b3a1c4edd49cd8cbf56689f06716e259d35883916f5c94c725693afb13438",
+   "lesson": "NV-L01-018",
+   "lang": "en",
+   "mp3_sha256": "6c0610115f53436223e62c2b091e1c8d892a1085b83a37dccb05659835876778",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-019-ar.mp3.b64",
+   "sha256": "445ed0f3083e9eeafa2130afff7e85e43c6a5c5b1f862efc8afb2ae68f51bfdd",
+   "lesson": "NV-L01-019",
+   "lang": "ar",
+   "mp3_sha256": "511caf8c5aaa7c3003f40e5555d8fae8da461ac8a70a7d7880f72fbdec9b0721",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-019-en.mp3.b64",
+   "sha256": "d8b0777fc56f37c6ea290575a5dac3a3ba2d7d3190a8751111a3f50c86f09264",
+   "lesson": "NV-L01-019",
+   "lang": "en",
+   "mp3_sha256": "b1029d89908b25437dac926949f13bb39ad4f1b83abbf0d7d8126030d4f0db34",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-020-ar.mp3.b64",
+   "sha256": "31a687ab5911bd267e62c9861b01e5331c2353da20e5f6789b24b068b3ce18d7",
+   "lesson": "NV-L01-020",
+   "lang": "ar",
+   "mp3_sha256": "6b9ec07bf389fca9b74f6cdbf4e271933b1ce92c6c2b39268e61a69a2a18d538",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-020-en.mp3.b64",
+   "sha256": "f72710b9163e39570fbcf0a94b6c0237e165900f775579fbee59484c2d93e236",
+   "lesson": "NV-L01-020",
+   "lang": "en",
+   "mp3_sha256": "4d38809def57877cabafd98790920fd9f4d0b002d87b162da3bf184fb6b35214",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-021-ar.mp3.b64",
+   "sha256": "95f950a289d3ac67ec5e348428182e8cd904c3bdff6d3cbfa4546e5e41e02741",
+   "lesson": "NV-L01-021",
+   "lang": "ar",
+   "mp3_sha256": "ae7f661aef828c98666801a4f3ae97148329303aa25635d4be103765c21c0402",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-021-en.mp3.b64",
+   "sha256": "157ff47bcb204b08ca777d9251aac8701c7b9ef0863a002bce5af0081656e52f",
+   "lesson": "NV-L01-021",
+   "lang": "en",
+   "mp3_sha256": "0983450eb111a56a857e9f321e0c1af43976153fe17a64195a751e1e920a20a6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-022-ar.mp3.b64",
+   "sha256": "f9d734139672fcff2e5213f7c89dce307d977d7ae8b75c8a591e6c69454e9874",
+   "lesson": "NV-L01-022",
+   "lang": "ar",
+   "mp3_sha256": "99fbe859f851fc6f61225974084b277930516914fa4e6a94fa9bb7d02251c6d8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-022-en.mp3.b64",
+   "sha256": "8f1c1f0d6a91c46775d51e13826fc8e44b9556890cdfd5579b69e7c258efaecf",
+   "lesson": "NV-L01-022",
+   "lang": "en",
+   "mp3_sha256": "8c32eb9c42ebbbb21fcd61162926505e9714a78c0e4db4eefb66ba19ac200f5d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-023-ar.mp3.b64",
+   "sha256": "2c9a365ea1dc7fae1587c420052609c07c900339d3f08407c712debef4680ee5",
+   "lesson": "NV-L01-023",
+   "lang": "ar",
+   "mp3_sha256": "4128e9fa42a090a73f5b0f5a24e5e039dc01547cfb87847979a6747870843842",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-023-en.mp3.b64",
+   "sha256": "e73b22ced15f56544a7d5dd02aa428019a32f8dfc6b47771ffd182905a4d7adc",
+   "lesson": "NV-L01-023",
+   "lang": "en",
+   "mp3_sha256": "1b4561d928cb7e8c33275e6da86523d75cdcd56734279811b13e1865c7761318",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-024-ar.mp3.b64",
+   "sha256": "3e65cbcc6bb7b4bed99985b2944af83b05fbe4eab31470e601b2b75a84c6adc7",
+   "lesson": "NV-L01-024",
+   "lang": "ar",
+   "mp3_sha256": "622f5d9cab9b015844fe3723554ed2f9c356542a1cf436077abe11c29be656dc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-024-en.mp3.b64",
+   "sha256": "68c3b2edaffb5e8dbec0f014b1a62773f4d0dcf9c178279f4a14520f6d4b1033",
+   "lesson": "NV-L01-024",
+   "lang": "en",
+   "mp3_sha256": "8aa42f8f553afb03813b557f0542135f8b869ab4f2e094b117a0f54fa7a02159",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-025-ar.mp3.b64",
+   "sha256": "c84fec27ae91c1fc78ff0ff149c5bf29ea3eda401fa9170453cbb87ea790d65f",
+   "lesson": "NV-L01-025",
+   "lang": "ar",
+   "mp3_sha256": "62d979005f168772e5b6759cf87a72f7fff07085b7d89671307e17a23349e2e8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-025-en.mp3.b64",
+   "sha256": "2d9dfb6de5d274bd46487ca9db173821ac31b243c4db0489dbdcf214d0712b82",
+   "lesson": "NV-L01-025",
+   "lang": "en",
+   "mp3_sha256": "e9880ca4297bc0ff2a5f417e075dc33ee92db4d3c1174f73eab2ec5b10de3905",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-026-ar.mp3.b64",
+   "sha256": "e2ab85e6e285a9d2fbe1e72c240234afbd9e658fdaf48bd9fecca706e931c298",
+   "lesson": "NV-L01-026",
+   "lang": "ar",
+   "mp3_sha256": "b012704ec0aefd3a277530d7c359ed2b9d356f60bf0171fad998a6a179a57b31",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-026-en.mp3.b64",
+   "sha256": "2cff24b7ba264aefdbd16e1dab3acf400bb70462bce07e5b8e4cc5d658a13cab",
+   "lesson": "NV-L01-026",
+   "lang": "en",
+   "mp3_sha256": "d7b407ed39ca5701135c6ddbb5ac19e68a25dabfeb84a3183a39eb78e8512a97",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-027-ar.mp3.b64",
+   "sha256": "02810d66fe3e81e00cd3ca0278783ca72462fcdcfab764227439b69b221b2814",
+   "lesson": "NV-L01-027",
+   "lang": "ar",
+   "mp3_sha256": "3f596246bf9011e973fa7fdf8fa31331557dcdd3a7386e070b3a6afe6bab9ad8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-027-en.mp3.b64",
+   "sha256": "b6623675a7c295f786efd4ed98f344fed9354ad97243ec46ea10e12e069200a1",
+   "lesson": "NV-L01-027",
+   "lang": "en",
+   "mp3_sha256": "b15d4c4b7d2fc8d602917342a0d5690b1cf3c56d5ec72389a16a891e48ab06b5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-028-ar.mp3.b64",
+   "sha256": "db52fde57013b75242eeb8f456369e28db023ef4481ab4cdbc0630a0b51bc000",
+   "lesson": "NV-L01-028",
+   "lang": "ar",
+   "mp3_sha256": "cf10058efa9a9406e19a38fb6588dc91f6ca552ab51cdfc6adeba2fe85225bd5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L01-028-en.mp3.b64",
+   "sha256": "80b7552d769762b76cdf3b1d2f2d3d68ce527b73b91b91ae65a24f13a2c21dd6",
+   "lesson": "NV-L01-028",
+   "lang": "en",
+   "mp3_sha256": "59e7a47639feb50a84ac359c69f7b70636c645c498f5dfe25818f7d365015043",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-029-ar.mp3.b64",
+   "sha256": "74483d7181580b61ee239950018d662a6b3bc4c4acbb01fe8c90ebe6364bf934",
+   "lesson": "NV-L01-029",
+   "lang": "ar",
+   "mp3_sha256": "fe702e27bc6b8c8737765177a0841e8f9730aab439e89575438341b9be5a7df2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-029-en.mp3.b64",
+   "sha256": "4671c80eed45997b2eab317b2044590d27a4e2da18566b0a2464ae1f6121d450",
+   "lesson": "NV-L01-029",
+   "lang": "en",
+   "mp3_sha256": "b04a6e622eb0504a204ca49205389e6514c21b7180158c594f388638800ec606",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-030-ar.mp3.b64",
+   "sha256": "79380c00e061a7f2d9056366081816b2dee1bd7c151acb621954b237f95a5a9c",
+   "lesson": "NV-L01-030",
+   "lang": "ar",
+   "mp3_sha256": "405bc501fa3b7bd30c902598ac6f9b34865356e696efe6298b134198813f1ff1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L01-030-en.mp3.b64",
+   "sha256": "b1c794649593ac83f6b238ee31ede925c2ebdcd5377294dad8dbdcbe44f14d28",
+   "lesson": "NV-L01-030",
+   "lang": "en",
+   "mp3_sha256": "e223412f949906a87c8e5ac53e4abea9a7d2914ecc7a4c2f22c30ab96fb2009d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L02-001-ar.mp3.b64",
+   "sha256": "fe0654000a2c66ee40410168984a77e291c30520ca607d6e177559a30a46498f",
+   "lesson": "NV-L02-001",
+   "lang": "ar",
+   "mp3_sha256": "71baede9e640eb5cbc856726b20482f64cce01f3092925322ffd1bafa30623ab",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-001-en.mp3.b64",
+   "sha256": "85dedcaea579ddca5dc060786763e8024331d8106953285105b03bd0a4f348da",
+   "lesson": "NV-L02-001",
+   "lang": "en",
+   "mp3_sha256": "a9dc4d2e845164a54122b28d93c4154f6cbe060b10a19e69276637c7b99c3381",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-002-ar.mp3.b64",
+   "sha256": "d4d2aa20cc8bca884836f86a54924c4dada0af0d55fbf21cf1544a06ff7100de",
+   "lesson": "NV-L02-002",
+   "lang": "ar",
+   "mp3_sha256": "c07aba3c26b67e57572bef68a6213b4a081efb1624a6c0a7a581abc2724cec73",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-002-en.mp3.b64",
+   "sha256": "badde22a05f19d22887f2cb7ffe8c2ff2603d7c63bf020427aee7f7972a0265b",
+   "lesson": "NV-L02-002",
+   "lang": "en",
+   "mp3_sha256": "af52074ed3d24c3bf4f4a7dbb10b0d22dc1b169b9b59e71dae11998e3286f3ea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-003-ar.mp3.b64",
+   "sha256": "ffa2cecfa50e7483e44a88fd5b07cd10c1ba17009aa5faba18b075d6e35c804a",
+   "lesson": "NV-L02-003",
+   "lang": "ar",
+   "mp3_sha256": "643884483a4777b851232f969a55fb5d1b5c0067339c87833e0dbbb16a549192",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-003-en.mp3.b64",
+   "sha256": "49acbf2fbb13daa6b03c423894d30ce702fec856d9afd1f5307c8d9b82b55e65",
+   "lesson": "NV-L02-003",
+   "lang": "en",
+   "mp3_sha256": "9c099e93e4e0c627bb96f36c3c64a1b4e4d21205051cbbfded7a3db245442833",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-004-ar.mp3.b64",
+   "sha256": "5346976a35833031682ead3047665fec19f3f5d1e76195f6a00ad1aaa07852e0",
+   "lesson": "NV-L02-004",
+   "lang": "ar",
+   "mp3_sha256": "34dc44471e125871c8a483f17038ef965b5bb7dffebaf61c4aba5769fc73ce93",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-004-en.mp3.b64",
+   "sha256": "f0fbcbd5657429d51e705de42046373e91792235ebcf7c57ad535190eee08a0f",
+   "lesson": "NV-L02-004",
+   "lang": "en",
+   "mp3_sha256": "9a6d35eeacb7c83d466d147fb39ef5aeed6b232eda540118e0cdb7300f06bf19",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-005-en.mp3.b64",
+   "sha256": "0577281c6f9139563c5f907aaf4296b24791be368f53880b43ec9d603f6c2769",
+   "lesson": "NV-L02-005",
+   "lang": "en",
+   "mp3_sha256": "fa987aaf9b4b906949be3dc745ef61df4fb6a83db698f8e0d44df1bad493a2ab",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-006-en.mp3.b64",
+   "sha256": "d798776271fc5c553aac2148b1864facf280a4392ef7460aa4f9b89413b50b67",
+   "lesson": "NV-L02-006",
+   "lang": "en",
+   "mp3_sha256": "f373b2d0d3b45001cd02a8031ade1bf96b3249ae1101feffdf0d87559a7d256f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-007-ar.mp3.b64",
+   "sha256": "7b74382c042548ebb607f1dcddc0642813d6ea1ee16789756413a1114bb5e80d",
+   "lesson": "NV-L02-007",
+   "lang": "ar",
+   "mp3_sha256": "d4402e9bc8d1d15d06ee021040d0f0c5b0cfbcc44790bcbb3de8ceb911661a38",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-007-en.mp3.b64",
+   "sha256": "06bd179fb5fc8d8eebbdb71abf471bc585a0ec495d683ceea334eefac1eda945",
+   "lesson": "NV-L02-007",
+   "lang": "en",
+   "mp3_sha256": "1c079ba8ee96987fa81512fdf1bac9b7faaac027011164a7fcf3b7ac8806619f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-008-ar.mp3.b64",
+   "sha256": "ba4993ada0eec7990eed86c44747036280751290ff9b1c6109a5db329e8c7012",
+   "lesson": "NV-L02-008",
+   "lang": "ar",
+   "mp3_sha256": "fae10f51e2aa3353b61af90aa39852f0e76a3170219252875dace73a5996a999",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-008-en.mp3.b64",
+   "sha256": "276b4241450206148d733a377d9c08cc790b888136190f871bd8e997f754da94",
+   "lesson": "NV-L02-008",
+   "lang": "en",
+   "mp3_sha256": "ba6561a19ba4014698d4cb58ebdad9f95f2e6d5d34db0157a8655f62d6eefd54",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-009-ar.mp3.b64",
+   "sha256": "01650d9500ad63038abca88ca6a43080070d1a2374a44c0b13ba33dda905e9f3",
+   "lesson": "NV-L02-009",
+   "lang": "ar",
+   "mp3_sha256": "73c3f7aa9890caf1937561f7bae570ebf1e8864af04fc1b438d6cb4ab7de31e0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-009-en.mp3.b64",
+   "sha256": "d709458c7902b434c83e0750cf14dbdc6b66e9b6d436e473bcae3669e4bd7cb9",
+   "lesson": "NV-L02-009",
+   "lang": "en",
+   "mp3_sha256": "712365c292a8135dbc8eb74c7230f48548a5ff4d517b862d4cec68bc9c56280e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-010-ar.mp3.b64",
+   "sha256": "10d1944dbefdffa7c652301f0e74397a95c147ddb345e286bac0c1b04fdc01cf",
+   "lesson": "NV-L02-010",
+   "lang": "ar",
+   "mp3_sha256": "841a372d88ea23e87ebf8c62d77eb9389b7bd44ce299f0a7fb3748932dac6251",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-010-en.mp3.b64",
+   "sha256": "133848ca3b400df3ceb8eab863b352a53aa40639b4ee7b902458363c6a16d8ec",
+   "lesson": "NV-L02-010",
+   "lang": "en",
+   "mp3_sha256": "fc1511996b88f5f4f42868183c7fcf992a26b94eb5a7598e6f12e3868e6c6d39",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-011-ar.mp3.b64",
+   "sha256": "228c12219f3edfbc2eb94e9ee4583bd3b41d528508f7c7ab2aab33b74dac7844",
+   "lesson": "NV-L02-011",
+   "lang": "ar",
+   "mp3_sha256": "c700b3af1c58af81e4d59d774c4594ea46178396a6bf3d2ebbf850ce805fbf5e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-011-en.mp3.b64",
+   "sha256": "aa7dbee734a55dbdefae618c85f053cae293a2742be7a30d496e7c9600a17a34",
+   "lesson": "NV-L02-011",
+   "lang": "en",
+   "mp3_sha256": "e8e9e2e21d3cf8c1c889a1872f8cdd12f3c9c7333c5585428574b1e538c373d1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-012-ar.mp3.b64",
+   "sha256": "b41499ea6b5b3c5034c8c1281d3c642cb4e5de87d619db2aabe0c827b6abeafb",
+   "lesson": "NV-L02-012",
+   "lang": "ar",
+   "mp3_sha256": "4d4ba2ad370ff60953ebe32f5d291131d195e3e74ac988299d01451fb48b6bac",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-012-en.mp3.b64",
+   "sha256": "d42eb499a74e253a1ee7a545cc64fd2896a8d9ef71666c91d778b307b723a43c",
+   "lesson": "NV-L02-012",
+   "lang": "en",
+   "mp3_sha256": "279f2f4cf0fd8c244306268f76dca30c219da02412f9d3f550b09072dc7946e7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-013-ar.mp3.b64",
+   "sha256": "82267cf6523e3862338da38b6ab53c5dc9a5fc11cffc38ade83f87de2dfc773b",
+   "lesson": "NV-L02-013",
+   "lang": "ar",
+   "mp3_sha256": "3cc20e91aa048ba766ec3b16af0ff593f94b111ae1ddab86d2b2a014f6cd99b5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-013-en.mp3.b64",
+   "sha256": "f37e7e314c0569c7224c019fc47f5f03daa3408295767f068c0f51447983b510",
+   "lesson": "NV-L02-013",
+   "lang": "en",
+   "mp3_sha256": "6cf6bae3247a7de9eea2aa77899e35e6a26ae001f6b560128b4db9937a9d3e51",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-014-ar.mp3.b64",
+   "sha256": "6199fd531b40a3814211823d7c38fc2f1700dc0ed8c83fa07830e786e70f347e",
+   "lesson": "NV-L02-014",
+   "lang": "ar",
+   "mp3_sha256": "7db1b6f670490f86f4429454cb4c6010b2cdeb2371f4e068682f0ad61bbf8e6a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-014-en.mp3.b64",
+   "sha256": "e5d83bf4b13102b46145d2c0c2b2f9e2cc3926d75b519e3560c7f96a0d39486a",
+   "lesson": "NV-L02-014",
+   "lang": "en",
+   "mp3_sha256": "b3649cf486d0108c5b6c693971e8b64e55133d194f9a01fec76493263fe749f4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-015-ar.mp3.b64",
+   "sha256": "a0de9e62233902e284eebe05abbc323d4deb57977fab7bf0b2190f276cab58d4",
+   "lesson": "NV-L02-015",
+   "lang": "ar",
+   "mp3_sha256": "5c8edb9d315248dc48f386ffc617eafc80d6593396d18d9f68c0b1a49f8f9f63",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-015-en.mp3.b64",
+   "sha256": "c51fb7d6186ae407e692e10cfb0186e4cba8959cca8c9ccccd75aeeb7c9d6031",
+   "lesson": "NV-L02-015",
+   "lang": "en",
+   "mp3_sha256": "73f3a143e395e5d0e88872dbbfc8722440c84e91d57c4c684d58e52c3faf3078",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-016-ar.mp3.b64",
+   "sha256": "1ed97d9650d7cd5e68ea630004e6e7b1e0c85e313344ff827fd5df0609003f01",
+   "lesson": "NV-L02-016",
+   "lang": "ar",
+   "mp3_sha256": "65161503cbade7600aa07ac57e0ea16389c02d087cc8be4cfd0932ee1cd4acea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-016-en.mp3.b64",
+   "sha256": "42a9ff6f05778d2b24de3eec452806e40dfeed02e46f4770a59893260967e1b6",
+   "lesson": "NV-L02-016",
+   "lang": "en",
+   "mp3_sha256": "05a5eb96a6dda27305e127986fc00b42c9ed697a491c5ffbd5d44b73c17ba454",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-017-ar.mp3.b64",
+   "sha256": "1c02901c88fd7509ec3e2e9929efba32f70497e6b33d6b1b14509018c4a223d7",
+   "lesson": "NV-L02-017",
+   "lang": "ar",
+   "mp3_sha256": "35c3258d406a38ad5a276fe26cfedcd1e7f1b6aef4a8ff53a9ce9d0c4f564dad",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-018-ar.mp3.b64",
+   "sha256": "cdf21e5e840f0d861077697defdbc49762ef02a5c017db84dd26e42eb15b95b0",
+   "lesson": "NV-L02-018",
+   "lang": "ar",
+   "mp3_sha256": "fd2577fdbea874e7d873c1d3a16c28172afdc2ed8e3e49fe0b82d862b5553792",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-018-en.mp3.b64",
+   "sha256": "7c562cbad5582e99e63175d91be7cfec215674e0d8fcb675e6a236ae93bca031",
+   "lesson": "NV-L02-018",
+   "lang": "en",
+   "mp3_sha256": "f6fc727a5778fdddaa6c083a82f0b2cf9994c125005badaabb55bf8d3c79d3bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-019-ar.mp3.b64",
+   "sha256": "024b4cf55408dd1b4e6cb41674eb886ddb174f8528d831e727665f91c4549375",
+   "lesson": "NV-L02-019",
+   "lang": "ar",
+   "mp3_sha256": "296120bae912a837c48b42838fbcc794bc070b1fa59b2a21ea769767ff39246b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-019-en.mp3.b64",
+   "sha256": "35969c2647420fb9e5b15ac4792d55aad707fabc1e09a8582a97f46d1485f5a5",
+   "lesson": "NV-L02-019",
+   "lang": "en",
+   "mp3_sha256": "a4f801770c6bf98bb732bd13e7392571ff76303d981c1fdc9a2d3496dd9ef9d1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-020-ar.mp3.b64",
+   "sha256": "55792cc8aff6c75b6f433fbb8683559255fd5ec9dd1082e8cc21117135cd185a",
+   "lesson": "NV-L02-020",
+   "lang": "ar",
+   "mp3_sha256": "00ce18849b601dcfc04a1445182fedf039f48bf6b8777aaff60d7c7b1d500954",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-020-en.mp3.b64",
+   "sha256": "aa6170e294002f39fb421bb8c492f048cd8ed63213b38bf8e717101dbc3968bc",
+   "lesson": "NV-L02-020",
+   "lang": "en",
+   "mp3_sha256": "096641a89638a406faa496253d13b0801d0fdff014f16f002fa4508ad8dd2bbf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-021-ar.mp3.b64",
+   "sha256": "efb8f97f3b2da959ccb3852e8c75347466ccb72d4512fad0e79c28ac8054088a",
+   "lesson": "NV-L02-021",
+   "lang": "ar",
+   "mp3_sha256": "da75af57a4b91df4a23a7ce4192a397a9b5ce9ab63b78044ceed052fdedca8bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-021-en.mp3.b64",
+   "sha256": "d7fe119fd4e0da3f10826ad847f37f65a0038e50364bbbce49b716cc826408ef",
+   "lesson": "NV-L02-021",
+   "lang": "en",
+   "mp3_sha256": "1f00c88068bbb5d7a9e3b0c7a22895692ef7324c777591313f995cb0a91b0f42",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-022-en.mp3.b64",
+   "sha256": "2c170965e7839e59f38718e563183d486222c03444190cca7a1ede1647ee7c72",
+   "lesson": "NV-L02-022",
+   "lang": "en",
+   "mp3_sha256": "e9dee8f17dd922ab7a40f68a2e435fc1288ec127fbd7722fceed0f3716f47717",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-023-ar.mp3.b64",
+   "sha256": "f093586c2d27d1bf05dd939e8a8e06ea1e3ecffefa3a9229966b619c0afe42f3",
+   "lesson": "NV-L02-023",
+   "lang": "ar",
+   "mp3_sha256": "36af09ffe2364751deddbe1a3692faa8ec9cc9c2d066b9f7cbd0bcb3b226522a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-023-en.mp3.b64",
+   "sha256": "74ea095c2872cf2ab9cdabf715314e22853e6be7e2e6ac99aeba89197d4b99ec",
+   "lesson": "NV-L02-023",
+   "lang": "en",
+   "mp3_sha256": "14a3663c1730535754480dbf47ae66f3e1bb13946591e5df7e0bfc2b1c6f4683",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-024-ar.mp3.b64",
+   "sha256": "c29ffa07d9bcf648e7bb51e37b17a8fde8dab5ed29dc8a1d51abf9a4a02f2307",
+   "lesson": "NV-L02-024",
+   "lang": "ar",
+   "mp3_sha256": "3c1728393df87ca5dbf18402685d1694cf9551791d480e703a4b8324ef17754f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-024-en.mp3.b64",
+   "sha256": "bf43afa23db0aa30511274f8eee1f890b7151697fae0be870ab4cc8193b4e4b3",
+   "lesson": "NV-L02-024",
+   "lang": "en",
+   "mp3_sha256": "80e52366382ae1867eabd5bc02bbefc185f1a37b41a4b3fc3174a3c43f27f819",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-025-ar.mp3.b64",
+   "sha256": "569fa3ffdca49f0f5e0f45e5be3b78a260b5b78e7cc2e9cf0a61144811690c2d",
+   "lesson": "NV-L02-025",
+   "lang": "ar",
+   "mp3_sha256": "d531fd1df97dfa29ea1228045259dd96915e353b20e3738d1673d3e310ba1cfe",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-025-en.mp3.b64",
+   "sha256": "684578b1e247e3d6bfe0a68e3300c6c8ed6d8357af2ebd3b0ae1cbb784a04687",
+   "lesson": "NV-L02-025",
+   "lang": "en",
+   "mp3_sha256": "42921ea837df4db4c654b383c1cbdb7ae0fad9541cd6e67533aa9ecc6db2562f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-026-ar.mp3.b64",
+   "sha256": "ae954bba6fd1e957062c21bc08443a84f53ab279b3329722b28d7cd80acce57f",
+   "lesson": "NV-L02-026",
+   "lang": "ar",
+   "mp3_sha256": "a328a2e6ed98b0c7fb0a88af186252641746170e1f5cc77d7a3493d96bba6514",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-026-en.mp3.b64",
+   "sha256": "ed0e8b565dec2467aefb8e50d357ac2c77b05fd8731fe4b64af043bae791acd4",
+   "lesson": "NV-L02-026",
+   "lang": "en",
+   "mp3_sha256": "05c4067161d7e58add80964d21b66ef17642a4a1245e3cf4378afb7eee9cec6f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-027-ar.mp3.b64",
+   "sha256": "20e152dede1c81c71f47b41f15e1d6dfd2840d1e0522d346983c13e7f92416d8",
+   "lesson": "NV-L02-027",
+   "lang": "ar",
+   "mp3_sha256": "690a04bacc8a6a18497792a3f75199eb687916a4520f077c3641625826a32e3a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-028-ar.mp3.b64",
+   "sha256": "d2ce4895d5010d17967cc348f0e9d935f04c4dd96d2bee8b45ed0e31a4bd001a",
+   "lesson": "NV-L02-028",
+   "lang": "ar",
+   "mp3_sha256": "27e0d5fb03c7936f18e75169be1b3fd92941a40fef699fc81a5f19b895feae99",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-028-en.mp3.b64",
+   "sha256": "9fd81963bacbeb902905c7af56f263b6666a9f1ae939cd5d6643cc5a1db62353",
+   "lesson": "NV-L02-028",
+   "lang": "en",
+   "mp3_sha256": "898c66af90edd6c239eaf2245f3a1268a670d74e07958b77ff7c9d41404585b2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-029-ar.mp3.b64",
+   "sha256": "670731993a2e3b6186c4926eb4bd087c3db1492ada5d20e13e2a248ec6ad0293",
+   "lesson": "NV-L02-029",
+   "lang": "ar",
+   "mp3_sha256": "b09f876dee9158b8e4b3268400acfcc8067980790c1a22adad411f3b778193d2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-029-en.mp3.b64",
+   "sha256": "b05a8d89ba83f9a9c98850fcdc1920f428ee45402e37a678106d07963846f1f2",
+   "lesson": "NV-L02-029",
+   "lang": "en",
+   "mp3_sha256": "a475ee7187fd8865b2aa867b97943a80854b0b644fe7a8e7110cbdedcdf75b22",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-030-ar.mp3.b64",
+   "sha256": "cebc29abc39672ad78b63ee370d58bf951819a5b2247c00cf74ce19c2a88f7ef",
+   "lesson": "NV-L02-030",
+   "lang": "ar",
+   "mp3_sha256": "a22dc36b3fffdb68b399743e799b69d4159042592abd731ca38c51bf86986996",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-030-en.mp3.b64",
+   "sha256": "749b46755c8d67bd77bb1aaf300b96606400ed0d9c76ec71b453065626320b03",
+   "lesson": "NV-L02-030",
+   "lang": "en",
+   "mp3_sha256": "8355e4d8f32d78e62ef9eabd2e3df1fd500ae865f80f258366b59bac2502be2f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-031-ar.mp3.b64",
+   "sha256": "47516f96485c76ab80ce59ce69265f513673a6f6d99370600d1ee239bbf223f3",
+   "lesson": "NV-L02-031",
+   "lang": "ar",
+   "mp3_sha256": "4484ddba16938a04dc45dfa2df2f4402b1fff80fc389acf54f7944535241b5fc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-031-en.mp3.b64",
+   "sha256": "2dbc256487c037345d1fdf024b318891b4576c861bf4b8fba603308ab17c2245",
+   "lesson": "NV-L02-031",
+   "lang": "en",
+   "mp3_sha256": "1d306633840c693cab61dd225c3bb5f5167cb96c9f4d129901246a4576be5dcf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-032-ar.mp3.b64",
+   "sha256": "91ecf34a4fd4feed40b9109a590c70475cd89c44f368b9814773284cb2b4d6e0",
+   "lesson": "NV-L02-032",
+   "lang": "ar",
+   "mp3_sha256": "4321829c27482633f9e142e77abd6b6be17f84ad8767028041545a4c6c83b091",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L02-032-en.mp3.b64",
+   "sha256": "4d71a3c1354ab8774ad0fe9c42bc33d8be11c24ac8c7c6947d37eff8ac02d5ad",
+   "lesson": "NV-L02-032",
+   "lang": "en",
+   "mp3_sha256": "b76aebebe9e350cb4f1677882515d430c0390665c00c1b6b1e3fa66215494e15",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-001-ar.mp3.b64",
+   "sha256": "de2719f5c1ec3736568cbd58320a7a26d6e78d2cb9570e78b6bf3c5353d74907",
+   "lesson": "NV-L03-001",
+   "lang": "ar",
+   "mp3_sha256": "3bd93788525636df97eab2747497572a9b2209d44e0ec4391ba3ed101c02f4ae",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-001-en.mp3.b64",
+   "sha256": "6ece116958fadae96d55f639a16219e5e3748dc5fef36c759965371139927064",
+   "lesson": "NV-L03-001",
+   "lang": "en",
+   "mp3_sha256": "a73cac05f339d543e15ef44d581f2230042215dabc22bd2e6f4c19a33f9ef5c2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-002-ar.mp3.b64",
+   "sha256": "cb138a7f582ed9eee51b958104d51ccc42624c56e1649aede952608e0a3baba1",
+   "lesson": "NV-L03-002",
+   "lang": "ar",
+   "mp3_sha256": "d2bc219c0fb1c2dac9f8f0bf57a656a8a4a027ef667da2b7dfd2b6a520a0eddf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-002-en.mp3.b64",
+   "sha256": "62de913d79efd18c332d3470dfb8684c952146a1ff3969a2b6530a45666ecce0",
+   "lesson": "NV-L03-002",
+   "lang": "en",
+   "mp3_sha256": "8a7faea37ba7c693a061b4bf8f0bae5aa8caa6729c2aa63872ab69ab72846279",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-003-ar.mp3.b64",
+   "sha256": "002e84aa2f7367225f9ac1de5496f9cee002b3d4035c4777b7b414ba0559f71a",
+   "lesson": "NV-L03-003",
+   "lang": "ar",
+   "mp3_sha256": "3f91a094e7f603b45b12bf443217dd5092f42e8e7ff5d846694798399d6aee36",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-003-en.mp3.b64",
+   "sha256": "14a5cd51d546c8ab62071856a7cc71e34fd242331515d66c6d4b0434ed10ead7",
+   "lesson": "NV-L03-003",
+   "lang": "en",
+   "mp3_sha256": "5429d1dceff936ef3cef3bc5d984174fa4ca6b3e1d5277698feea692d49691bc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-004-en.mp3.b64",
+   "sha256": "af21f018c10f1774dfc52952c84caa49a1ea4c7ae00ea5322a03e9a1c9846c03",
+   "lesson": "NV-L03-004",
+   "lang": "en",
+   "mp3_sha256": "f330640e550d01c4003929132806ed2b1e2707d9fe953343566a567daa96b50b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-005-en.mp3.b64",
+   "sha256": "f2385e985bdb30f78462035f7f77f447cd479eda53b20557071fed21d35b056e",
+   "lesson": "NV-L03-005",
+   "lang": "en",
+   "mp3_sha256": "dc40f0e48fb2a365e3347b795773f508c2b8d32b4230db9d1a2714f6d387a063",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-006-ar.mp3.b64",
+   "sha256": "f818cb2a1fdbdd65acc25bd146413c7870d6a26899cf29b8224765cf29371095",
+   "lesson": "NV-L03-006",
+   "lang": "ar",
+   "mp3_sha256": "4fda60fbeef5bd0db10e5e41a0298f4e4857f0ed3ec4620f503696e8d66f42ef",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-006-en.mp3.b64",
+   "sha256": "65d2dfe51d11572956eb2b3e4c59074b19b9b5ff55d2cde328d7cce044dc842f",
+   "lesson": "NV-L03-006",
+   "lang": "en",
+   "mp3_sha256": "170ddf74802ef6e9037a7eb2cce149fb31eb013a5f82ef0ae7e6f1757fabadb8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-007-ar.mp3.b64",
+   "sha256": "72325fc2d430e5dbf72dcde42868118472a6b02de429e68d7809cd7e6d557845",
+   "lesson": "NV-L03-007",
+   "lang": "ar",
+   "mp3_sha256": "09759716044240f9e7ef427af990134ba16ee97133a28a0d1e76c5d38189ea9b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-007-en.mp3.b64",
+   "sha256": "214929e96188779c19ef150d48cc87a90c7486d98a1242e42f17f32d41a85849",
+   "lesson": "NV-L03-007",
+   "lang": "en",
+   "mp3_sha256": "16b9fa5de8a122584c2318c51669f0301f22e333aceeba4eb432c72af8ba0ac1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-008-ar.mp3.b64",
+   "sha256": "d077e59deda8b898bb050180eb9d6db7c392843f7c0dcf3e15200cc0f5d27514",
+   "lesson": "NV-L03-008",
+   "lang": "ar",
+   "mp3_sha256": "0a8bafd01dbcd71f68fc351f159d29498557edb5c8d816116f48ebe7fd57b6aa",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-008-en.mp3.b64",
+   "sha256": "11383b98aaf0594b323927490c95d59d9d524b0ea2cfb890c8eea9dd488aaefc",
+   "lesson": "NV-L03-008",
+   "lang": "en",
+   "mp3_sha256": "85e1e9da7ec64423e677ffeaf93c49b2ce59babe012425f606d40db3a6542220",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-009-ar.mp3.b64",
+   "sha256": "940f04cc2de64e33bfae204e371cd921c07b248d5c8cb09d1f4d9dc2a42694e6",
+   "lesson": "NV-L03-009",
+   "lang": "ar",
+   "mp3_sha256": "9571c325e2363be443c9bd3b0982f93db9a348dc16215a0b6803b1667dc96dea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-009-en.mp3.b64",
+   "sha256": "21374abb626a5fa54c3e6abf494a782c1966bb9c45408b4d1ecb9ad5220fa533",
+   "lesson": "NV-L03-009",
+   "lang": "en",
+   "mp3_sha256": "4ce031a5b0d9bcd67bf255bb110784ad716dbd8a49292af4e0bd6de2e9d18d76",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-010-ar.mp3.b64",
+   "sha256": "34bdb68ef8b525d211285f3afc4eae8e6945ec7a158b9ebb59451814523b6215",
+   "lesson": "NV-L03-010",
+   "lang": "ar",
+   "mp3_sha256": "747151d138cd54aea8aa8a338733ae4a9112178b96ffb60283823840c8286b70",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-010-en.mp3.b64",
+   "sha256": "c20b0e4d2c0d6e082a8e298a65733d80abcc7e1bd611f6d20c0fd2353d7a818c",
+   "lesson": "NV-L03-010",
+   "lang": "en",
+   "mp3_sha256": "25f37d2ebbe77a8f1ac4892672b1c514b54ebde0650b004f3c1dd70d35bfaeb4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-011-ar.mp3.b64",
+   "sha256": "430c0b5587d56a3a4f89b8161bdc57b8f1b2128dc20621dc9207660767aff8b7",
+   "lesson": "NV-L03-011",
+   "lang": "ar",
+   "mp3_sha256": "152a06cff80f23f6154a079f4bdbe3c6306d72884f0c3078a2ce405e689c5cbb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-011-en.mp3.b64",
+   "sha256": "c0bebc97c844b5ca6f0b29c2e22d7fbbb055f221ff34a6b7411f958ca180545a",
+   "lesson": "NV-L03-011",
+   "lang": "en",
+   "mp3_sha256": "01c0a008f85ff41a2daf8c757abb518192db3b15d0dd58db54af281a9325bbbe",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-012-ar.mp3.b64",
+   "sha256": "bc071f8b0dc854ba9b4da5562687ea6c5716a3771b48217818665ec3e9c70683",
+   "lesson": "NV-L03-012",
+   "lang": "ar",
+   "mp3_sha256": "e4585a217c3b9866e4f2a17d4bcd6fd0e054e0b20407a0276c14d55d9221faee",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-012-en.mp3.b64",
+   "sha256": "ced530869faf7ee1a56a372f00067f4e6af876e040d75616f9c936f64eed170e",
+   "lesson": "NV-L03-012",
+   "lang": "en",
+   "mp3_sha256": "978122493c43c4893b9dfbe765363719d32277fbbb51dd63997d18d0950420c5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-013-ar.mp3.b64",
+   "sha256": "ff363e1d7e0de9cb9531fc2f0c4d3cd49a3b08897a2ae14d2f1b1b4722a806ea",
+   "lesson": "NV-L03-013",
+   "lang": "ar",
+   "mp3_sha256": "d9a30496ced30b9e6e5eda16916972285244672d477b7d4010e64cbd157055b9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-013-en.mp3.b64",
+   "sha256": "6c4ce1318a718668de60f347507020b2b19c06ff78a836ff6964fdfcdfbf2440",
+   "lesson": "NV-L03-013",
+   "lang": "en",
+   "mp3_sha256": "4917a056364e4d8677a3357756a238960fcf01a87743d3a51af75e823cf913bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-014-ar.mp3.b64",
+   "sha256": "29a5cc7781f97bb7293e51610270564b9828d402043098c41b5b014981e52f41",
+   "lesson": "NV-L03-014",
+   "lang": "ar",
+   "mp3_sha256": "66a411701f5919f2c64658c0bbcf09aa3dbbae160dc40cea2b5c8c516cef68b6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-014-en.mp3.b64",
+   "sha256": "c839de7401e02ae7fe08224aecb6e5ce597285c2a89e4a81095c39846f3dca03",
+   "lesson": "NV-L03-014",
+   "lang": "en",
+   "mp3_sha256": "96c30cc7c32417e171e0b7a53ac2e0180597f460972592acad1d1f61482039e5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-015-ar.mp3.b64",
+   "sha256": "4c2b874005f4e9186a88e8db849f9af182ba7cd18b1c65e57660cbaca5ddf5ca",
+   "lesson": "NV-L03-015",
+   "lang": "ar",
+   "mp3_sha256": "3c2ac7ad76c6d9536a32eb6d165c76722e60ff0d33b61adb85dcd2ac9a71a087",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-015-en.mp3.b64",
+   "sha256": "b020b368c900c7de59e6e11dca57d6ab039a9f4c26b5e3446f02c58c8255cdfe",
+   "lesson": "NV-L03-015",
+   "lang": "en",
+   "mp3_sha256": "0586e4a7b50b9afaf5b549010550f356b934613b95a182cdb9913f17a8d93ed6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-016-ar.mp3.b64",
+   "sha256": "0055383d3caadc561889b065b74ae5a8310254e429feb265b75c2eb1190ff2ac",
+   "lesson": "NV-L03-016",
+   "lang": "ar",
+   "mp3_sha256": "ee8bc87815f40b3bfade86f47f026ad4e8ad13e2b481d5b438dc455bdcdc2a21",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-016-en.mp3.b64",
+   "sha256": "42de8f0beab64568a6646b133d0896e65c87dddb932f9407803eb78193292aa1",
+   "lesson": "NV-L03-016",
+   "lang": "en",
+   "mp3_sha256": "ac0aeca929590411df75891c769da080a008fecebfc4978267fbb0aff176351c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-017-ar.mp3.b64",
+   "sha256": "056a4f02be5df7da6b1716c86cfbe21d62fb1585bd2c88ca3385a0102ad919e0",
+   "lesson": "NV-L03-017",
+   "lang": "ar",
+   "mp3_sha256": "b6b2cf5b8e416d1e29cfb00ec3a98619879c0f16196a777b2dba7304e3ab7345",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-017-en.mp3.b64",
+   "sha256": "6471770b2666f32e9be468c320e2754cd3bdb9e96342e81917864fabe2b359ed",
+   "lesson": "NV-L03-017",
+   "lang": "en",
+   "mp3_sha256": "40051fa8572fdb8c7b7ddf56eec04c799f0dc892a27c65690aeb812ba22487f5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-018-ar.mp3.b64",
+   "sha256": "0b2da849ad937741565d89b64c57ec884c7ed474c7c517335c46c9b43517fd31",
+   "lesson": "NV-L03-018",
+   "lang": "ar",
+   "mp3_sha256": "cecc6bc6594a3f605c9c0c532b3044ca26689d1129e9135a87a327634ea31ebe",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-018-en.mp3.b64",
+   "sha256": "d96c398f432c7724b4fb97092a55bfdb0f3fa99fa9847cba5db17450cc9f2eb2",
+   "lesson": "NV-L03-018",
+   "lang": "en",
+   "mp3_sha256": "905a3f44425bdae357fa7e6261a83f81d0acd45c5e9f0f4833da691af98b6665",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-019-ar.mp3.b64",
+   "sha256": "ab429307b852996e92d387a526c468486cb5084071334ac5a3b4bfa633348273",
+   "lesson": "NV-L03-019",
+   "lang": "ar",
+   "mp3_sha256": "c6d4e4a79a4f7e38952af393a58e5d298af59ee3f869a1ee29813a65f28b2613",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-019-en.mp3.b64",
+   "sha256": "d2bcb7d9882bc2b4af02eb5b5ea9ee6d941e16bb1c759d10ef1ff3c493275abd",
+   "lesson": "NV-L03-019",
+   "lang": "en",
+   "mp3_sha256": "749e484534eef29dd40e61263ece20bead88895381c26f873473720f68caef2b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-020-ar.mp3.b64",
+   "sha256": "7928dca851c0371736178185a12472567c30f090f5ed51f79e938efa5066257d",
+   "lesson": "NV-L03-020",
+   "lang": "ar",
+   "mp3_sha256": "89542b3bc4f592700dde0b8ec21c1f6b312dd2a85c8680fac3c1a1f1b3fef75c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-020-en.mp3.b64",
+   "sha256": "240f3a627da4b480478257f812493e69a77b43cdfc07f451702a1150eceb5946",
+   "lesson": "NV-L03-020",
+   "lang": "en",
+   "mp3_sha256": "edfb529ec2b08f7ee1ba3598d0263e898c2f627841467056a8ecd575443edfdd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-021-ar.mp3.b64",
+   "sha256": "bf6fdc1d04ebc68b7540aaed1f21416c9320adc5b20b52a42c7df389d8e87067",
+   "lesson": "NV-L03-021",
+   "lang": "ar",
+   "mp3_sha256": "000ca6a6a42a135074edd7d263701d6348760daaedf7997e99fab26c3361f77e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-021-en.mp3.b64",
+   "sha256": "5f093dffbd86b95c4dad9e635045e5afe3bf85e96e0ba28ba62b439754fb4f37",
+   "lesson": "NV-L03-021",
+   "lang": "en",
+   "mp3_sha256": "99840af4f99597ee060c9c91791177db97d9dad6b3dac612aba7f55547978ad1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-022-ar.mp3.b64",
+   "sha256": "0b9af34bc085b99d85121fe083ed405db6168d5dff9ed270c098f02b5a9ae0ac",
+   "lesson": "NV-L03-022",
+   "lang": "ar",
+   "mp3_sha256": "9e369153ab74ff37ed80efe6db8e3c191642b845298e3cd2feb7995a6ccb11b6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-022-en.mp3.b64",
+   "sha256": "9ff7eb4c67ee2d16873c5d7985239ea0b2f2e2985800ce4b51deb582c635952e",
+   "lesson": "NV-L03-022",
+   "lang": "en",
+   "mp3_sha256": "f29ed46cb7a3c291ae0116be9766042f55d85dea8ddc4ced973997e298f80765",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-023-ar.mp3.b64",
+   "sha256": "fb8d76885ad3fdcf3654abdf78c4afe3206ee31d4e9fbe194af91f1439d9f83e",
+   "lesson": "NV-L03-023",
+   "lang": "ar",
+   "mp3_sha256": "5d835d9d3e40dae996da083214c8fe4035d4bc21596fa3f152a59ea00b398ad2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-023-en.mp3.b64",
+   "sha256": "3fd0b97f09327204045ce27cf51e1f94879e1956c0be5e6988d21b7465bd264b",
+   "lesson": "NV-L03-023",
+   "lang": "en",
+   "mp3_sha256": "9239355d55d288383fa501dde49b48bd4f17fdcb1336577b1eb1bd270a4c53c3",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-024-ar.mp3.b64",
+   "sha256": "e998662aa57ca12fc390e4b457b19c1ce3f953fd60a7373dc5a20e7a6dd71612",
+   "lesson": "NV-L03-024",
+   "lang": "ar",
+   "mp3_sha256": "08470c2009f981146b01f337417415e6a383829a5e9b6052d817e07eb57f7aa7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-024-en.mp3.b64",
+   "sha256": "3f9ace0fa41e6f2ff6f6262be8837ae632c8997530818089b8b1ee70e9433a19",
+   "lesson": "NV-L03-024",
+   "lang": "en",
+   "mp3_sha256": "55212b19914c40a9452f83fd70d0e8f197796e18af028f3dc7a2f331b8cc745f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-025-ar.mp3.b64",
+   "sha256": "698cf5f07abaaf71566cbedd3cb035911752766f794a0d76c8a0534a1978dd30",
+   "lesson": "NV-L03-025",
+   "lang": "ar",
+   "mp3_sha256": "ecf15b0d7ad3ee330d1073b65d7a2ee39022d4377d9d5330e638ac3876143e69",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-025-en.mp3.b64",
+   "sha256": "3709b7a02adc8076c8ec32d2d3da5e2a08e14c289f00d87eb228b4aebfa2febb",
+   "lesson": "NV-L03-025",
+   "lang": "en",
+   "mp3_sha256": "a82cd15674f85f6a0638efb032908c1e3768fafb50efe40fadfc25e003f12c83",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-026-en.mp3.b64",
+   "sha256": "d3c8697c53d91cc04bd27ccd2d1743eff4fdadc6256ed9f9732c689043e509d7",
+   "lesson": "NV-L03-026",
+   "lang": "en",
+   "mp3_sha256": "3d370986e514a146dd7f997e1d710b5674fb564e555ea590a2e2125bd5723bb9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-027-ar.mp3.b64",
+   "sha256": "311bfeddb4d93c4a743c332f2d4361cd75890bfbfb6c125f6516791d0a80def2",
+   "lesson": "NV-L03-027",
+   "lang": "ar",
+   "mp3_sha256": "115a000946d055e2731d301002a2932679e83e4c238a06c828b35190f23f18df",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-027-en.mp3.b64",
+   "sha256": "7b4698c70ee28a022abb340563e66d8b99be98b16b08b2c6ec7dd2f30209e724",
+   "lesson": "NV-L03-027",
+   "lang": "en",
+   "mp3_sha256": "b19b47c2a4d412cfee019e2e1660fe21b584b709e14765f8fc64a8c6aec6ff82",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-028-ar.mp3.b64",
+   "sha256": "ae4da6ab390c617ce19b625194fe06b7721f28535436999e2cd88fdefd167483",
+   "lesson": "NV-L03-028",
+   "lang": "ar",
+   "mp3_sha256": "e1e943122b3184c36ca059f777f92f33ae8d3ec4d5189fb0cbff892685a95a7f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-028-en.mp3.b64",
+   "sha256": "e3e7c5488e75f9684a424489cc2cfba774621a6cff558e49590e75ab53c45a41",
+   "lesson": "NV-L03-028",
+   "lang": "en",
+   "mp3_sha256": "1f15bd2437b08caa877b015ad32a61da5f2a288044189a7f7fd3cbe9a238a776",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-029-ar.mp3.b64",
+   "sha256": "fcdde8829b3f193905732ab27c4c75b121aaae3af5386453a04db069d5b0b7d8",
+   "lesson": "NV-L03-029",
+   "lang": "ar",
+   "mp3_sha256": "1351686e0cdd7d76ee5ca634b6904eac0d6e4d913b92dad2f8ac4ff118c0eb97",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-029-en.mp3.b64",
+   "sha256": "020b2121e9829283bb7e2766bc223fd79c4a9e3af00ca532b0398298206e3964",
+   "lesson": "NV-L03-029",
+   "lang": "en",
+   "mp3_sha256": "d579525c50b55a1cbed1e2a8d007850e84de9daf40c8df977f62de659d6a111b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-030-ar.mp3.b64",
+   "sha256": "365e167d4a2c3e96a8838e5875a7aabd6c20970ecc2fa3d9cf47a54fb9149294",
+   "lesson": "NV-L03-030",
+   "lang": "ar",
+   "mp3_sha256": "bff28664647db9daec6509f8cd770382e5146046541b6b6c657e6c7f61a9b239",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-030-en.mp3.b64",
+   "sha256": "3229c039237e49b18987b9acadcf27e0f0d0067604ee58304a9452cce8f9583d",
+   "lesson": "NV-L03-030",
+   "lang": "en",
+   "mp3_sha256": "039120a5e3cdc67dca55332b63e19e8beb82de4ca0678bd1ab47483df94754b8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-031-ar.mp3.b64",
+   "sha256": "fd0fd71f1bf569eb0233c73d7411d421b69044146e114b6e9338f42575e31691",
+   "lesson": "NV-L03-031",
+   "lang": "ar",
+   "mp3_sha256": "91315e44e7a68d04f84537ec6f75d1f838e25b64bbfdb15bac92b2faf58b9d05",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-031-en.mp3.b64",
+   "sha256": "8395c0305444660be00c6f43f11cd396dfc8c07addb3113acd1afc76a800fb36",
+   "lesson": "NV-L03-031",
+   "lang": "en",
+   "mp3_sha256": "df74db885f50ccdfecf0ad586f7c15ede66cd3f6d5c6e60e2d0345ec061bb9ce",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-032-ar.mp3.b64",
+   "sha256": "62cec49059379894563f8a7312f82db91f3c5a5791b48b417a6bb32ce8262fab",
+   "lesson": "NV-L03-032",
+   "lang": "ar",
+   "mp3_sha256": "16bd811e3d5b37a1e403aa295b22ab468d336a8c6c0c4202cb90833ae21aef9b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-032-en.mp3.b64",
+   "sha256": "6fdcc9cc7bc578b1d508ccca8be300f1d16a02b848973996037b58872bdbe6f6",
+   "lesson": "NV-L03-032",
+   "lang": "en",
+   "mp3_sha256": "54fd4ef9fb305b62a9c99dd283c467f2c4a914bf3e413f7f07cefa1077ce146c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-033-ar.mp3.b64",
+   "sha256": "014b192dbfa06df3d80c361c12f72029ac5671ba9257b9b081b52cc7ebe9dc00",
+   "lesson": "NV-L03-033",
+   "lang": "ar",
+   "mp3_sha256": "131bafd7d64ed40c1e475b90402058e3a71ff893b71c4574cbf3a341b5c87068",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-033-en.mp3.b64",
+   "sha256": "1775b6e972d20c02396503a19b4a983b9fd0825e6e920763f935eb8e89e5c16e",
+   "lesson": "NV-L03-033",
+   "lang": "en",
+   "mp3_sha256": "b7607629e4bb18abe0261d750e1f0f67b457a439c428b2a99513ac5df231aa76",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-034-ar.mp3.b64",
+   "sha256": "515b9faf79ba8e63d264a483acf32f6b22ddd8aab547f09a7c17c09152538332",
+   "lesson": "NV-L03-034",
+   "lang": "ar",
+   "mp3_sha256": "d144985a5e71a94a975ae84d5685f3029e79096bbc0341332cfe2771377a9a88",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-034-en.mp3.b64",
+   "sha256": "21eba691eda093d210781160302712a2defb069893fbf50ccb160240b6a3a85a",
+   "lesson": "NV-L03-034",
+   "lang": "en",
+   "mp3_sha256": "2474f9a0a460de19c88417082ae4d30a21438dc2717b2a3e8bb60287f788ad88",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-035-ar.mp3.b64",
+   "sha256": "1281b43f78f49cc0195597eb314c400d17a0c949207dcdfea860b63fe3f22af9",
+   "lesson": "NV-L03-035",
+   "lang": "ar",
+   "mp3_sha256": "6bf706f318439666f46327c4e55ad23b2b577612d3bb40434c1100ee0b7f3c8a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-035-en.mp3.b64",
+   "sha256": "5dea6356bbc0ea28e3a8dc2b790ba35f8178aff11e1183a41800b9baa7296dd9",
+   "lesson": "NV-L03-035",
+   "lang": "en",
+   "mp3_sha256": "f00c1b263d4bb97cf80a668abcb5569f86dc77fd80667eafef401f23d1cdb434",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-036-ar.mp3.b64",
+   "sha256": "77d96254b6cc7d98798f65202c9bd1e420993d254f92d4bc9b094c2982918b6e",
+   "lesson": "NV-L03-036",
+   "lang": "ar",
+   "mp3_sha256": "4cbcb9d466ff71d30bbf83bfdd77ef817df9529ec2573e0d8ff0df40f66ea7db",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L03-036-en.mp3.b64",
+   "sha256": "0630b0a02c8c3968b788c74ee48593499939a4f59a2fcc6df6a84e4a1055c4ac",
+   "lesson": "NV-L03-036",
+   "lang": "en",
+   "mp3_sha256": "057f5f579be99d9096fd3fce9452cb337155040ae67c41d3db9869755e1f06aa",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-001-ar.mp3.b64",
+   "sha256": "9875cdd19ce7ebd63bd0c87c367d81ef2732a70c4efc5b840540bef00c69907b",
+   "lesson": "NV-L04-001",
+   "lang": "ar",
+   "mp3_sha256": "649e9a499ab830bdd11727e12ccca88578dfbf1f81d093ea304e25a4bc3d5978",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-001-en.mp3.b64",
+   "sha256": "f0298969b2492ab7b6d7e8cb203282b712d0225d7654e2a9ee59e60ed6387dbc",
+   "lesson": "NV-L04-001",
+   "lang": "en",
+   "mp3_sha256": "d8b3e7bf95ee97426149f3951cc6e1d9d77ae63c400643f79ff6098d0281d6b7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-002-ar.mp3.b64",
+   "sha256": "53ac2418f5882cb70a3a6782467a6a5ad4d35e3d3263d5a0cf83f5a8470a1d0c",
+   "lesson": "NV-L04-002",
+   "lang": "ar",
+   "mp3_sha256": "2c24e85d064dfaf556d225252360f6513558269107f3407453a1fdf0aa4020e2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-002-en.mp3.b64",
+   "sha256": "80c80ae07610cc27c1c3aa135cb03abbb84aeb2ab217a9589fcd0bd80945d8ff",
+   "lesson": "NV-L04-002",
+   "lang": "en",
+   "mp3_sha256": "df9cd3e617ffce9e8760672a80eaa37150d5fbb7f23ef32be781fc4f6d5c72d9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-003-ar.mp3.b64",
+   "sha256": "541fcb7db48b780b0b2d2ebf137e80226e059a19d8dbd0dba381084c15794138",
+   "lesson": "NV-L04-003",
+   "lang": "ar",
+   "mp3_sha256": "9c8f296ae74fd20336923e074d823dd6c4e6170b65f1d110e0b66bf8f3d94928",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-003-en.mp3.b64",
+   "sha256": "e7dafec1e5944e5a29ed62a77a730ddb3c7bc8e73c33bd739934eab082a388fc",
+   "lesson": "NV-L04-003",
+   "lang": "en",
+   "mp3_sha256": "469268b9c601f21d5709356ac26d9dfa0e714e5c5a7cf839b96e6c2c96031d04",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-004-ar.mp3.b64",
+   "sha256": "defd726737e685406f2633514e07a79a9bf04be5390db7f30c6b6a5231bf13b7",
+   "lesson": "NV-L04-004",
+   "lang": "ar",
+   "mp3_sha256": "f70d099123752ffb69a4ea62b9ca67afcd3abb816cd958f8908e9338452f8c1b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-004-en.mp3.b64",
+   "sha256": "950f084287ab9cba81a7f43662c4ace8e457c5f3873dd4c6b198559a7c8769ae",
+   "lesson": "NV-L04-004",
+   "lang": "en",
+   "mp3_sha256": "22a10b0db2a989f24c31e97aef3da11619dd8e2262f9c5fb2ff18e03c8628ae6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-005-ar.mp3.b64",
+   "sha256": "0d05673e3a587a97a3acadcd4103dead12db5637edcbb33f52db2bac34e24360",
+   "lesson": "NV-L04-005",
+   "lang": "ar",
+   "mp3_sha256": "492bd890355608a05471beee2f4a0371916a74d4d124dc6c38268eeabf922b2a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-005-en.mp3.b64",
+   "sha256": "74f819065b7a6c32373a447115372b710e3f3409fa0b5648e4fae70a7ae7cefb",
+   "lesson": "NV-L04-005",
+   "lang": "en",
+   "mp3_sha256": "25773aa7ec9bd0945d0b06275478997a731af988aac2a75a5534b187c82898cf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-006-ar.mp3.b64",
+   "sha256": "10a565ad06267f980efa77ad49f9c469b249ddbf9b846a1dedad41f218278778",
+   "lesson": "NV-L04-006",
+   "lang": "ar",
+   "mp3_sha256": "bac85fd67e68ab3e35be2cf05ef9e623da788bd4df86865380fe6ac9b791d428",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-006-en.mp3.b64",
+   "sha256": "48ee50269d45abc3bd45cdb54b2e50019307adfe5825a9de30fc8e43fb1b7c8c",
+   "lesson": "NV-L04-006",
+   "lang": "en",
+   "mp3_sha256": "775dcb9f6f1d785ed75289966734004c95962f3c8f121a135dec94bc98cb2694",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-007-ar.mp3.b64",
+   "sha256": "be865c31dda1e30ca4bfcdd7a9770d7f9f4e80222bb9b473a356226b7f7491d8",
+   "lesson": "NV-L04-007",
+   "lang": "ar",
+   "mp3_sha256": "aa0d10117a5126b1dcdb17bdb4f6b12e8cb07aff6815ddeff0f2d63532a9b9d2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-007-en.mp3.b64",
+   "sha256": "fb7c7b5c958eb582226e35c0f6575547890d4e805c4112ce092a3f3bdcba2f65",
+   "lesson": "NV-L04-007",
+   "lang": "en",
+   "mp3_sha256": "c8c60b9cf5c99287ffde566c105f61224a56187e98a997669935ca687575b6b7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-008-ar.mp3.b64",
+   "sha256": "16590c21112cf4ddb864098884322e208c391257beb72ae9be7a4e810cac799a",
+   "lesson": "NV-L04-008",
+   "lang": "ar",
+   "mp3_sha256": "f331ec2186c86c674a33e1d14186fb1265a9d71986eac5a1af68a4d4a5c4bc6a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-008-en.mp3.b64",
+   "sha256": "bc3babdb7b27fb932a8552ba7fbd262a37028ba31cce4d92e73aa35017cdf706",
+   "lesson": "NV-L04-008",
+   "lang": "en",
+   "mp3_sha256": "f2929ffee94d0cef4eca59eaa3e7c930000abc52516d9a0b1fbb9c3b3e4ed1c5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-009-ar.mp3.b64",
+   "sha256": "f270fefbc6297aabecc4da23394ef56ac4419284c8848a1d4e2c866dc0c054aa",
+   "lesson": "NV-L04-009",
+   "lang": "ar",
+   "mp3_sha256": "7bb63108d6a4147816fcd65998bd3932fde3c36b05c508f5c3334ed13a0ca02b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-009-en.mp3.b64",
+   "sha256": "c287c08c9a751d8dda7568da5df4caefa41f6b8c1ac58f652936bb6a1c331788",
+   "lesson": "NV-L04-009",
+   "lang": "en",
+   "mp3_sha256": "865998eba6998e40904b725de5bd935be2d53cbb4bbd1ab6af672e47098ebf87",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-010-ar.mp3.b64",
+   "sha256": "f14a4676064d67b331aee41e5bec20422a1248c4516e4a50524dbfe733c57028",
+   "lesson": "NV-L04-010",
+   "lang": "ar",
+   "mp3_sha256": "5ed1ed515e5476936fcc558e0200cc1ee14fcd6ab278f934bf12e2b094eb2f04",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-010-en.mp3.b64",
+   "sha256": "1ebce27bdc5105d5c1328b2242ae9cb206b7d1abbcbffaa1945b805c00b2c4b6",
+   "lesson": "NV-L04-010",
+   "lang": "en",
+   "mp3_sha256": "8156edcd97088b224c8787d11c72cd8811f71d07d3b22fd6b17449e03d8c222d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-011-ar.mp3.b64",
+   "sha256": "0fea3292a7d4fb05b44087f1634aa01c99ae67314b7a7b309f4d505c00e879f7",
+   "lesson": "NV-L04-011",
+   "lang": "ar",
+   "mp3_sha256": "dfe74d5a0d7d829dde200d20c9b7267ab6b2436c291c312ee4c44714cc0e60f6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-011-en.mp3.b64",
+   "sha256": "ab7ab4bec8e00bc13cd63be58f829bae689d4971a8ca25b3d80483c6704f8e6d",
+   "lesson": "NV-L04-011",
+   "lang": "en",
+   "mp3_sha256": "311aa484fb2fc88c5d8687f45ad310a161de011226dfe07e4a890962e65e4510",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-012-ar.mp3.b64",
+   "sha256": "6f8a2241a7e851ff8e67c1fff8bf76f40a53245c03af54cd3965ffca3069e282",
+   "lesson": "NV-L04-012",
+   "lang": "ar",
+   "mp3_sha256": "f40fea0ce98612d63de75bbe9c26d8ee85df7919686ebad5bf93e8ac5aeaf0fb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-012-en.mp3.b64",
+   "sha256": "3c96dd10079f50476ea1f47e753cfdc8272222faeb521ab89984067f14f16c34",
+   "lesson": "NV-L04-012",
+   "lang": "en",
+   "mp3_sha256": "14ae0c7382869108c43fb3eafc56f38342b2f526a626f7a91d63f4b19b804a39",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-013-ar.mp3.b64",
+   "sha256": "c857f0dd3ff35c6b65830600d18419c016b957c097885772c6e938a923ba41f8",
+   "lesson": "NV-L04-013",
+   "lang": "ar",
+   "mp3_sha256": "ee63e35460e6510e801e2a7e614e05f0e2e517ce43ce1166efa445872e98661d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-013-en.mp3.b64",
+   "sha256": "b06f4073812935e7016eaac86890d3845a4c1dafdadce009bcbf20da54126a66",
+   "lesson": "NV-L04-013",
+   "lang": "en",
+   "mp3_sha256": "4789f6733244adc8f1b106329cb6c1697609b694868b18e83d35fba8c7f867ea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-014-ar.mp3.b64",
+   "sha256": "3374db554a3ceaabcd885372410256836cf6c3b2a57af03fc18ce05f23258048",
+   "lesson": "NV-L04-014",
+   "lang": "ar",
+   "mp3_sha256": "645038d13ac07497cebc5517a53d36b51d76de9e60994868c0082360802ad284",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-014-en.mp3.b64",
+   "sha256": "bf3d328d4faa3aa88c4d3e82efa01452aa0446f81a6f4f496a8148a343d74097",
+   "lesson": "NV-L04-014",
+   "lang": "en",
+   "mp3_sha256": "02f5b6a340b86a5e465a2dbc4b39c0d1611e89901ff7b63df0047d27f0b5078c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-015-ar.mp3.b64",
+   "sha256": "5437c70ee32df1dbfd6f5c8e3dc849f5037f2560e5af26425baf86033183e6e2",
+   "lesson": "NV-L04-015",
+   "lang": "ar",
+   "mp3_sha256": "c53fd232503760ebbbc3cc4ebcda423125fc48d77388149320c1f01377708d8b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-015-en.mp3.b64",
+   "sha256": "74f6f59d3516478357cfbe88633ed7ceab14132083eb3eee01b7edd29e7fe315",
+   "lesson": "NV-L04-015",
+   "lang": "en",
+   "mp3_sha256": "fb9e8474210d9b27e1c9931ac8e3925bf6efc5038c663364eec2d0a7e89f217f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-016-ar.mp3.b64",
+   "sha256": "c8140455970e39a6010a9c26b50902491d039ac2890fbcf1415d280e8130f887",
+   "lesson": "NV-L04-016",
+   "lang": "ar",
+   "mp3_sha256": "c1cfba3c4733acb19b82311b8cc560913f7d002413b84ef7d35d88a30f41c03a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-016-en.mp3.b64",
+   "sha256": "151d9fc86f0e2dbad6b59c6f1c819ca0e381d039a229506028420380380072cd",
+   "lesson": "NV-L04-016",
+   "lang": "en",
+   "mp3_sha256": "823bada157724b528592e932b38f0a8c616a815bd19c3bfedd42bfcffdc1b0f5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-017-ar.mp3.b64",
+   "sha256": "ee627c54d8523a5fa3578c7276ddeea510661a8d24e30757bca339148a9e5ac3",
+   "lesson": "NV-L04-017",
+   "lang": "ar",
+   "mp3_sha256": "441bfaa1cd9dd177386b44f633f8b71e0573eb18d448e7b17093030b5ace5ef4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-017-en.mp3.b64",
+   "sha256": "0d68995a66b00a29ab1ab8cad064cc0e413d21ae8ba9ba045c407f9905986a8f",
+   "lesson": "NV-L04-017",
+   "lang": "en",
+   "mp3_sha256": "8ef16f7efc8eb6f3a97b1b2b7c64d63d279affb3bf65bb5335292d904873f5ec",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-018-ar.mp3.b64",
+   "sha256": "56550ce3c3176d9ddca599c9594623e76dca179e14149ac58bd775269d4da704",
+   "lesson": "NV-L04-018",
+   "lang": "ar",
+   "mp3_sha256": "141ce179bffa6b2ebfbcde9ee8b053ccc25789aa895001d6bcf02b1d36701866",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-018-en.mp3.b64",
+   "sha256": "e0452d33002cb87236216f41bda524152b2ecfc114de03f36d73346183248164",
+   "lesson": "NV-L04-018",
+   "lang": "en",
+   "mp3_sha256": "33506d81d368b5b631011bc1294944f692713a0a95f653142bd3b28b782c7c15",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-019-ar.mp3.b64",
+   "sha256": "95e3963f32c52a103b1f01a7f75940cc18df9e882b397d2f9be757d19ce184b3",
+   "lesson": "NV-L04-019",
+   "lang": "ar",
+   "mp3_sha256": "93eeabe640c8a4591b5047867e920023b7afa3aecfa62353dbae8596743b126a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-019-en.mp3.b64",
+   "sha256": "27ddcf797bac523a23a4414fa40dd0519ebe808da3b8313fbd0eeee66ba5c8d1",
+   "lesson": "NV-L04-019",
+   "lang": "en",
+   "mp3_sha256": "b2906bae2f0932f58b27783af32ca5aa5c609c8ec54f3337dfa48f16ce9007ff",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-020-ar.mp3.b64",
+   "sha256": "d90b8054a0fc7be3e5747572e118c772be9d896f98521519f6a9f4142a17f0ae",
+   "lesson": "NV-L04-020",
+   "lang": "ar",
+   "mp3_sha256": "f74cb35131bdb28d0e8541b2a3c9083968c4268b3c27ef5281b527f8b593a4f9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-020-en.mp3.b64",
+   "sha256": "4a817bea61ae800b308ba925327ae402fae687514cc4e4424b96b64a6ccf21bc",
+   "lesson": "NV-L04-020",
+   "lang": "en",
+   "mp3_sha256": "69c76d6fb9642f7dc0da1d23777a5f9b5e38cf6f411ab5975713af6924d1d0a0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-021-en.mp3.b64",
+   "sha256": "46d50989da2a7ad50132803db4e23207e2a400afa66a6ef20e789fd71d922051",
+   "lesson": "NV-L04-021",
+   "lang": "en",
+   "mp3_sha256": "2f9de8089c02af0452d789e12adff3ace3c3c33e05127012748b1460fb0e0677",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-022-ar.mp3.b64",
+   "sha256": "1560d2b3a5bb70b31b7c329ea15de2f4f048befc7f8102e1d409ba3d4b51029f",
+   "lesson": "NV-L04-022",
+   "lang": "ar",
+   "mp3_sha256": "37de8844d9a9956759d3ecf52d803a6a7f4a564ab86f15fb43a90ae36a2834dc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-022-en.mp3.b64",
+   "sha256": "cd6ded2a31b086ebf41336babf581266c2f6fe76d4f739134f0fd10df031bb9e",
+   "lesson": "NV-L04-022",
+   "lang": "en",
+   "mp3_sha256": "cedbb2e57c010c2ae3462862210743f51ad3c73943abcaeafdba5b0a00602c13",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-023-en.mp3.b64",
+   "sha256": "c8d214b3655f0733d0e02935b3a6d67a6e8f63b41aaf7d68cc8a14b1c28eacc3",
+   "lesson": "NV-L04-023",
+   "lang": "en",
+   "mp3_sha256": "8af63da5f2a8444a1e5c5b7852f4bbf0906f20b224f649d1a435c0f365af42dd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-024-ar.mp3.b64",
+   "sha256": "567a0bab76759509c1c0848f2b0c19b3ef088e369eec97e3644d23577627eee6",
+   "lesson": "NV-L04-024",
+   "lang": "ar",
+   "mp3_sha256": "45aff9e796dda784ce58d78ea83d2f520cfe9ab033625a8cd92e63e4fadaddea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-024-en.mp3.b64",
+   "sha256": "af768dc7b763e6bb9159a5da2c5bbc6f4b1443f42d4df49601b44342761e42c6",
+   "lesson": "NV-L04-024",
+   "lang": "en",
+   "mp3_sha256": "8bbbc629ce5c90b1b52e09e4695c7eede6b61020184577c6f4d79c1d0e682134",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-025-ar.mp3.b64",
+   "sha256": "f6afb995ddb0e9d2af4d42be3d6b7d7e3a0f3c215c70f55a1cbfd229ad3f53a1",
+   "lesson": "NV-L04-025",
+   "lang": "ar",
+   "mp3_sha256": "f1e0ef044344423af7bcab5a7b765f172888539836dbaea8a203e2c83360aa53",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-025-en.mp3.b64",
+   "sha256": "da998f4945ca47cf9a56b59f5cabbb24ef4a01dd01467e1491e12e9f33346724",
+   "lesson": "NV-L04-025",
+   "lang": "en",
+   "mp3_sha256": "ace453ac9b182ec218c5396cdf807b920a55f7a2e126428eeb24f12fe2315897",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-026-ar.mp3.b64",
+   "sha256": "e88b92e983a6e4e5531759f6d997ad4caf9e938c10d2b72d23bfb1cba6f33f19",
+   "lesson": "NV-L04-026",
+   "lang": "ar",
+   "mp3_sha256": "362973b8053c1993a59b869f05b3d90a876230322035fbf5298112a9fdefb7e0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-026-en.mp3.b64",
+   "sha256": "0073f7930bacafbf229eb3f83ed734ef3a3beba6d0416f3a75e7da7888682828",
+   "lesson": "NV-L04-026",
+   "lang": "en",
+   "mp3_sha256": "552daec6ea892e91f26cc4a23895fb69c3a3764db2fa034b5738f5a6145cc664",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L04-027-en.mp3.b64",
+   "sha256": "e32b17b344866d348128a69838363d10b781ae376759563b455346fadcddb216",
+   "lesson": "NV-L04-027",
+   "lang": "en",
+   "mp3_sha256": "de0b10af995c7b950ea58dfc14669d430e52871f3594bcb6e5ff9c7807039d61",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L06-001-ar.mp3.b64",
+   "sha256": "da07355cfc0a44ccfcaf8996529dfb905c18dc6efc75151136e903e98d48e4b4",
+   "lesson": "NV-L06-001",
+   "lang": "ar",
+   "mp3_sha256": "31e10994d2ee95603ba71873d12d810f8c5db2092d3b2893415b365e10466b61",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-002-ar.mp3.b64",
+   "sha256": "3f3f38ab75b203ce6da0c274e9fbfb9d40e40643687e52c6767fa7ef9d6f72c7",
+   "lesson": "NV-L06-002",
+   "lang": "ar",
+   "mp3_sha256": "a0d68a10aec3325f9051100cf2030a062150283295932e00e8488a6bb82e2459",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-003-ar.mp3.b64",
+   "sha256": "b2a256907fad8fdfae2474d3db3b0d67be1e2625e70477a592d2b5c9ea974b9d",
+   "lesson": "NV-L06-003",
+   "lang": "ar",
+   "mp3_sha256": "6f1c6cff109edb262afc1da1f0b4823185aa41a308fadd1819c3d2dc55d97e93",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-004-ar.mp3.b64",
+   "sha256": "11bbb26c8ba0ab50b7c2b33947c9fd543545cfbecccf4420e71b66f561b9a30c",
+   "lesson": "NV-L06-004",
+   "lang": "ar",
+   "mp3_sha256": "a8ac731d4cfe7a7c988e7c4fa1bca55d71b455c06711ffbfedd26d2d1eea497a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-005-ar.mp3.b64",
+   "sha256": "fb98b04a7cf82c635c97907b29ae11bd65b6db06e505e50df40518aecb01f632",
+   "lesson": "NV-L06-005",
+   "lang": "ar",
+   "mp3_sha256": "685f7cd005bc95b71570793468f19ba88e26214fb4a1f87e55486bfc8543cab0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-006-ar.mp3.b64",
+   "sha256": "55ad7cbce64a818782410d4adbb4c1bbc144d16fb0a107964c7e91ef6af43fb4",
+   "lesson": "NV-L06-006",
+   "lang": "ar",
+   "mp3_sha256": "8e077bd94d151d73e75f4879054c4c56252cb847330545e7ddbfb157c07a6cb2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-007-ar.mp3.b64",
+   "sha256": "c7de69a8ce31700285d8b516fdabc3bcb95024e4dd04c39c7d52799df62504d4",
+   "lesson": "NV-L06-007",
+   "lang": "ar",
+   "mp3_sha256": "138a0049a77bea401c888d34f565e31759161cb1cac5fb76404c1c956839fe17",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-008-ar.mp3.b64",
+   "sha256": "b788f75a9d0e35773969d12de3896ab064514a029b9dff7d72d54ff2d9a27ca1",
+   "lesson": "NV-L06-008",
+   "lang": "ar",
+   "mp3_sha256": "0616acfb7a4642e188e36764399902c5218b8ed1d6bca435d0145a93d47c8c85",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-009-ar.mp3.b64",
+   "sha256": "c9434a71749f1f6598545786d48b5f8c389ba4be3672d56b0117779d27ae57f6",
+   "lesson": "NV-L06-009",
+   "lang": "ar",
+   "mp3_sha256": "ac652f25e927ea889db366e5c031e859496a8b55ef356227ff408bcb2759b188",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-010-ar.mp3.b64",
+   "sha256": "b9990fc4e464d6fe5d94fdf47d938501bf2601da474ff402022d25c76b8c17e1",
+   "lesson": "NV-L06-010",
+   "lang": "ar",
+   "mp3_sha256": "8965864c7a20044cdf9a9f34c3b63f9e3c2d96a7021b262e292438ea220b8704",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-011-ar.mp3.b64",
+   "sha256": "4519580318dd3c537461b4b3e720c6d6a8cde0606bd8fb7171c8c1c20cec5e06",
+   "lesson": "NV-L06-011",
+   "lang": "ar",
+   "mp3_sha256": "0ef711e0f57e96ef4c1be092958d35e8837ad97bf131a977919de052934d6d7a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-012-ar.mp3.b64",
+   "sha256": "1e5abfa89e8b596b17be709c28ab365bd1643d56f4bbd82fee508a890232ecfd",
+   "lesson": "NV-L06-012",
+   "lang": "ar",
+   "mp3_sha256": "b9bd2037bf00e3fc6d21ad73cc4fd6fb86b813b2e6c1f173f1e24ba6a85f501b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-013-ar.mp3.b64",
+   "sha256": "98c8f0da805a9e69685f04f2b7438cee156f8662fcbd63e68cc8b18608b36cfd",
+   "lesson": "NV-L06-013",
+   "lang": "ar",
+   "mp3_sha256": "9ca94a375bcd0ae3a843ea69bd4bf16a5f411bf39940b47a31179fa893701595",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-014-ar.mp3.b64",
+   "sha256": "ade5ebc29ad75270784940c9d5ac2191874c4d5283c800fcba68599aa359a91e",
+   "lesson": "NV-L06-014",
+   "lang": "ar",
+   "mp3_sha256": "52d623fb92dcf48e7f1946cf1f5d921d18c317eaa5eb94a178d551d0509d3bc4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-015-ar.mp3.b64",
+   "sha256": "7133a41283325c784a26df5c52f9a03e484a1a274ce2cda5082980759a241606",
+   "lesson": "NV-L06-015",
+   "lang": "ar",
+   "mp3_sha256": "8cfc32a57fe4645ac4cf3ba19b81675810aa1c9299e2337ab54935cc750e5e8d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-016-ar.mp3.b64",
+   "sha256": "0da1997566f59020003ddd87d08ce572fd7ce76dfca85492f259f68f6373eb36",
+   "lesson": "NV-L06-016",
+   "lang": "ar",
+   "mp3_sha256": "1ddb06a6b3c4f93c8e8ab3216d28beb01906280a0df1b46f6859072ff027eebc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-017-ar.mp3.b64",
+   "sha256": "fd5079875208934866a4315f5508ba98e77b780e02c41d7ce66c145c06dc0302",
+   "lesson": "NV-L06-017",
+   "lang": "ar",
+   "mp3_sha256": "c843059e62fcd2f450b523227bf6ba1e93081abfd6f6b3486569c4112506a6d3",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-018-ar.mp3.b64",
+   "sha256": "d038035c4c4dd7c9ae973bf8cc8c19d5b12b7e432d6ef5b7f36b6ac3af0968bf",
+   "lesson": "NV-L06-018",
+   "lang": "ar",
+   "mp3_sha256": "7c08bc5b934cf3c90b4c0cd558f77d17ba52349de9d59dbdd482e80c24a641c8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-019-ar.mp3.b64",
+   "sha256": "8b7c234c136c30ac652541fbc9e633adbac9bef00494cb9fa2cbbf163a2e4c9d",
+   "lesson": "NV-L06-019",
+   "lang": "ar",
+   "mp3_sha256": "bef6de4da1c78ab1ec797b25f028186b80ab556ebf35e6fb79d52902b3fe36f6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L06-020-ar.mp3.b64",
+   "sha256": "856df4df84040c664b4a88df62e263850f612f3383801acd6c1d2e97ede9d10a",
+   "lesson": "NV-L06-020",
+   "lang": "ar",
+   "mp3_sha256": "b9e692da05aa9b5ae4db79d80e02cee3085335146cf17c802144b18e2e45eba6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-019-en.mp3.b64",
+   "sha256": "084c3b8d93e824ea90712d2f0b739c34023657c3c152968f49cc32ffcdf87291",
+   "lesson": "NV-L08-019",
+   "lang": "en",
+   "mp3_sha256": "f12dea5671ed0c2841ca079b7a7d53cc019be0fe03fcc1c51e3c3d7375ad466f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-020-en.mp3.b64",
+   "sha256": "cfebf351cb2d25657ecab9d4fb7e11d951bdda39a120fe4199d1c0bf29a4e0c0",
+   "lesson": "NV-L08-020",
+   "lang": "en",
+   "mp3_sha256": "0b31085000abd24a11f2a1e8590f98220f7528e76bfd3711b5e5f362cdc5a3b6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-021-en.mp3.b64",
+   "sha256": "97fc635e18eae45425d509dc201ad59d7ee479bc83ad4cbd5767d5cb856ab9d0",
+   "lesson": "NV-L08-021",
+   "lang": "en",
+   "mp3_sha256": "a8703d3dc8429cad4d2c1c1c56216f1dfb11f7b6f5b51f7f9d655102b1fcd4ce",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-022-en.mp3.b64",
+   "sha256": "26aad4fb9429217d90d74cecf1b9805c3235e4bc58a23431128aa9958c540b63",
+   "lesson": "NV-L08-022",
+   "lang": "en",
+   "mp3_sha256": "1d9d77eec0b07f190e862396b0b425f824eddaa9f465b498940f2ce7bc90d91c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-023-en.mp3.b64",
+   "sha256": "716f50d927ee0903f0369a52ce57db5216d0b62ed264ad3ebefd0f695a8c3259",
+   "lesson": "NV-L08-023",
+   "lang": "en",
+   "mp3_sha256": "56669cfde141538086e516cc906df6e0d86fe79816d970dc913eb3453cee8230",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-024-en.mp3.b64",
+   "sha256": "7be157a282fbaa3cc7f41e721d4f234cc623ff4605a376ef2e2d11cf93ce260b",
+   "lesson": "NV-L08-024",
+   "lang": "en",
+   "mp3_sha256": "fce997888e43c15d586c16730150a5369f9a3845aa6aaf54fc17ccc68ed20939",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-025-en.mp3.b64",
+   "sha256": "9e951c210beaeb8eb27277c8186100fc32cbebbb79fd8bda6473982175a16342",
+   "lesson": "NV-L08-025",
+   "lang": "en",
+   "mp3_sha256": "5467ff8b85e1c3e1aec770cfafe82e536755ab0799dbdc3f67581073c8580068",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-026-en.mp3.b64",
+   "sha256": "94e2fc0b383c14ac4b1c0e99e3f3db6b93433dc5a51d8bf45d71b520971f840c",
+   "lesson": "NV-L08-026",
+   "lang": "en",
+   "mp3_sha256": "09f0143912e0fb36a11e74e17a3997c94b33cbca69e2ce683aafd2bda0b64c9a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-027-en.mp3.b64",
+   "sha256": "2b12514f72c93cfd70719af9b053b53b32ebd95f8d3b107f0836187f3886a130",
+   "lesson": "NV-L08-027",
+   "lang": "en",
+   "mp3_sha256": "cc3b8ad800f7374dd511e164646264613d3732206a96d445b1698b9d20d5d84a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-028-en.mp3.b64",
+   "sha256": "b10fdd8f8e0cc19e78e715f761dbd397e3f1a4e83e1d686a18c89a00e94b5221",
+   "lesson": "NV-L08-028",
+   "lang": "en",
+   "mp3_sha256": "906d24ecc20879e2c139353545f77becfaabfc7fa0020c5bd3ec60e07c662a1e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/NV-L08-029-en.mp3.b64",
+   "sha256": "f80327960954fd2f15f0bda38144098db88db2b4df13a6244ea76e712a1c1bf9",
+   "lesson": "NV-L08-029",
+   "lang": "en",
+   "mp3_sha256": "2e295a1bd9eb61e78cb56a130c5fb8805f888486f64d9cdbe10dc46cc63cf522",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-030-en.mp3.b64",
+   "sha256": "4bb115347077379b6d6fef49664959d0110f5e2aedca8c61dab0a949c7f8491d",
+   "lesson": "NV-L08-030",
+   "lang": "en",
+   "mp3_sha256": "bf1b0911d45f77f14668aeee210d53d34b64171063d295d4cc6a0cc83ccaaaab",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-031-en.mp3.b64",
+   "sha256": "10ba59fac4a85ab98dac0977dcaee60ae2c5d2634e7750fd1fd1c4ac7163003a",
+   "lesson": "NV-L08-031",
+   "lang": "en",
+   "mp3_sha256": "d942ed8cb00e370069ec5fbddc4a7c11507a546007ecf185b76b611b2e81dd87",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-032-en.mp3.b64",
+   "sha256": "e93ad4ed40d897a09ba274f3a938f8d48826ca55916c48cd59e19ecbff99940b",
+   "lesson": "NV-L08-032",
+   "lang": "en",
+   "mp3_sha256": "767652b31adab516bed721d89b17e049f2b55a3a1c53aa135a8fa137f2be452f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-033-en.mp3.b64",
+   "sha256": "59507ee1e8358f6a70bc56eec6c1855a3a5599049adccdab4ceac9752c94ed3a",
+   "lesson": "NV-L08-033",
+   "lang": "en",
+   "mp3_sha256": "5e3566a28dbeb3975b32d6ac80f44f2163282404e206736d8c943465ea254300",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-034-en.mp3.b64",
+   "sha256": "bf9dca2181e148fa21d28e34bc2c8ba3d2d13df0c853114697fed36944ec8979",
+   "lesson": "NV-L08-034",
+   "lang": "en",
+   "mp3_sha256": "0a5da3d95fcf0febf5da962da37450db7982c2f95b01e1c7dd6f17661e3fc012",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-035-en.mp3.b64",
+   "sha256": "9113efc7bd249e7cfaea2ec0872268987a470e0b1277127dfe72e6e34caf2164",
+   "lesson": "NV-L08-035",
+   "lang": "en",
+   "mp3_sha256": "556d67c59c1c4800ffb93ad3868380da5ac6a268390f5b2249e69ca03dcd662f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-036-en.mp3.b64",
+   "sha256": "258774228f7975af675279e55fd64f6e73b867d0d6e1728a54334baf5f07e9e6",
+   "lesson": "NV-L08-036",
+   "lang": "en",
+   "mp3_sha256": "8c02d43382f7ad1e372cec5c753c5aaff218642dd70025c26b26be0d6a575ba8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-037-en.mp3.b64",
+   "sha256": "3c0715734a5ddd8de509d442f5972b5a235cc6d7e1712bdcd212dee9ecad5739",
+   "lesson": "NV-L08-037",
+   "lang": "en",
+   "mp3_sha256": "bf3c9aaa4c5c11bc5bbe6bc632927d165cae1306f9534f6ba24fe249ff9a6c53",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L08-038-en.mp3.b64",
+   "sha256": "c3ee5f0a4c1d1fd812b222fcf195fb2da6852093cfaec7e797d48d1d9dde733f",
+   "lesson": "NV-L08-038",
+   "lang": "en",
+   "mp3_sha256": "7cae0b4f95d3398153829d7e2d024058d256fc11e74c472427fd0ceeec96202b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-001-en.mp3.b64",
+   "sha256": "6e2116ce63734e9fc61da7264e3e932846e19e333ad8bd287d51f14a33a8974a",
+   "lesson": "NV-L09-001",
+   "lang": "en",
+   "mp3_sha256": "d0b9fb7245d1cb21d264b31f1ac792f646726cfb8385153f58b9974780284806",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-002-en.mp3.b64",
+   "sha256": "85a6d407ebb2dcc350f8cfea390c8cccd8de90934a87a9587228af47c1bc4429",
+   "lesson": "NV-L09-002",
+   "lang": "en",
+   "mp3_sha256": "580b50d3a69ba5be0bf7bb09c5a86a448777f3789bfd3380d66806703d49e3e5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-003-en.mp3.b64",
+   "sha256": "d53f1b86c1341c0b382775710490b1c1ceb2f04490fa3d8774b2dae00a2d4c46",
+   "lesson": "NV-L09-003",
+   "lang": "en",
+   "mp3_sha256": "38525c3bc40f12070da15f4a07f315837d8a25e060d1927859c5b57eddef22a5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-004-en.mp3.b64",
+   "sha256": "754049f2961934e4c40e74c10b71bcd3d7551c2279c2d8f1be396da5b1c655d8",
+   "lesson": "NV-L09-004",
+   "lang": "en",
+   "mp3_sha256": "ece9fe7ca071a737c96bfd2f190b17cc1d82f502cf27725072dd71e54875b9f9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-005-en.mp3.b64",
+   "sha256": "460ee7433c3eaf8f463bc27db19c00b149041502e50733adff107585cfb57743",
+   "lesson": "NV-L09-005",
+   "lang": "en",
+   "mp3_sha256": "35aee5cf2e5249dcd08944206fae97547ee4a484e3f82d79abc8868357711465",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-006-en.mp3.b64",
+   "sha256": "eb71a17fee49b69ab237eab89cc448917f37e059d3be28d7b99f655ee4018505",
+   "lesson": "NV-L09-006",
+   "lang": "en",
+   "mp3_sha256": "b05ed92ab1e0066099cc8ecc6ecfa8ba68da977687b9bf0aeca8e736b03dfada",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-007-en.mp3.b64",
+   "sha256": "dea6fec8874059c7f56e0db5218aef52bf6874c9bf38fa2ba0e906ced8a61422",
+   "lesson": "NV-L09-007",
+   "lang": "en",
+   "mp3_sha256": "918582d0e0d94a84f8178a5967eabec04d403d61b2fb21ad2fe4b25e23377975",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-008-en.mp3.b64",
+   "sha256": "b7646b3db2399920d74b89e711d68dc41f8cb05d2f63ae53c73caad539643be5",
+   "lesson": "NV-L09-008",
+   "lang": "en",
+   "mp3_sha256": "a0e69400cb5e77ed78af0c88fdadd0ce385a3d097f197c0615f1d448c7b4a6d2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-009-en.mp3.b64",
+   "sha256": "30502e7edab147746f670c8a93f50b8c407c59afd03e74d0c8f98c3f4195922c",
+   "lesson": "NV-L09-009",
+   "lang": "en",
+   "mp3_sha256": "721a812b6e2d862de817b7550afcc48e92db92af17c1f99224e0f4f3f21f6b8c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-010-en.mp3.b64",
+   "sha256": "3109a4713e5fea4f3a329dbd9b15d70c6b8e009ea667460c9d47577e1e94167f",
+   "lesson": "NV-L09-010",
+   "lang": "en",
+   "mp3_sha256": "c1fc11ad259bd243920efc5ac2f05dc16b2c739585b7619d9e065582f3485e6c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-011-en.mp3.b64",
+   "sha256": "8f38097b22b83f949dfbe77cdf9f91cc9f38ed58b46e39c60eb2ef8a8c9cd728",
+   "lesson": "NV-L09-011",
+   "lang": "en",
+   "mp3_sha256": "9760e96ae3851d98500cdf6680497dd8ea772147b0839f7496fc6338ca8a4bbb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-012-en.mp3.b64",
+   "sha256": "ef30c1935d9d67ddaece517dd6b07178d06a10e962fe48603cd58968e63b09b5",
+   "lesson": "NV-L09-012",
+   "lang": "en",
+   "mp3_sha256": "cd37d5e0492fe04aff011c7a9dd4c22da5713cf3d0b43971eedc49896251bdea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-013-en.mp3.b64",
+   "sha256": "8f1f4ded52a23bafeb1933065bbf67947032b9a27e612c47dd8033fdf67e56df",
+   "lesson": "NV-L09-013",
+   "lang": "en",
+   "mp3_sha256": "b78de9307f9101bbaacb1175f3b140dc500beea133f9782a3dc35daf1e04600f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-014-en.mp3.b64",
+   "sha256": "ab5e59238ce9201e7e33946296b93d25c393b1a41003ec16c7e38e4df1c5c86b",
+   "lesson": "NV-L09-014",
+   "lang": "en",
+   "mp3_sha256": "2329efd1e5740767335733957802ec25cbe4b03a66b272ebea78bdae76c2c976",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-015-en.mp3.b64",
+   "sha256": "cd397a3fda0f5823915b34d3cc17905f68efa45a3023a366e11f978f17f4a835",
+   "lesson": "NV-L09-015",
+   "lang": "en",
+   "mp3_sha256": "fb677a5418a4747d0ddb3c2f9f272ffd5779794b19c2dc2742f29164c96d7088",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-016-en.mp3.b64",
+   "sha256": "45f1643ac7cffa845ce57ee1869395cb3d22dd78ce6c17475b445611864f5321",
+   "lesson": "NV-L09-016",
+   "lang": "en",
+   "mp3_sha256": "a7504357ea9e58621adc07056968a518db71f916954a43807f17ae08ea87c5f5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-017-en.mp3.b64",
+   "sha256": "41b75d3f4ddd107a46c500434621fd353d98b026ae8134fbd6c33c26b206310c",
+   "lesson": "NV-L09-017",
+   "lang": "en",
+   "mp3_sha256": "051ad951bbb6550355b7f0de5ffd006dc890975d4ec61ad07b9fb24f34f8bcbb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-018-en.mp3.b64",
+   "sha256": "6adf33b66db39b4d1b1d354cbe3b7f62f162cd319de664df7aa65ba6d7efae70",
+   "lesson": "NV-L09-018",
+   "lang": "en",
+   "mp3_sha256": "fa2a4c9e7669991a633bd85c489805b4427ff0f87fc8e95312ad8f04907fcdd1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-019-en.mp3.b64",
+   "sha256": "fc014c54757ae2ac056bfdef21ef3dcf1bedd7f30a9c75d9bce1552ff4ec9036",
+   "lesson": "NV-L09-019",
+   "lang": "en",
+   "mp3_sha256": "334468b368cf1df989b38cf66f40416929ab19a2b190d22594a9cb6c5eb62f82",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L09-020-en.mp3.b64",
+   "sha256": "d252546d75160e096afd73d6db08954743fcc5858d544cf5ed9a0cc386307976",
+   "lesson": "NV-L09-020",
+   "lang": "en",
+   "mp3_sha256": "d568e70893eeba8f06b1edfc1091e9cbddf0c1b7bdb9208b2075df9f5249525c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-021-ar.mp3.b64",
+   "sha256": "70f2c9ce1587307333ad3e392cf0acbeccb3a6d7a12ddc9f69269cf152b51178",
+   "lesson": "NV-L10-021",
+   "lang": "ar",
+   "mp3_sha256": "c07e0d2d3d8fc7dca45d7f90f761fb1825e2951cf22eabfe4f0bb8d788606704",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-022-ar.mp3.b64",
+   "sha256": "a938a8fd58b43ed69d234fd45f2e72d4efd9a8c7b0d24c859ecacd9d22cf045a",
+   "lesson": "NV-L10-022",
+   "lang": "ar",
+   "mp3_sha256": "7ec45cbe26eb549846796a070da8148235a804a6bf1413589365f31a369f6aa5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-023-ar.mp3.b64",
+   "sha256": "e50896380ab57c037c33144fe808383bc5ecbaad953d241e7b5587ed001068b6",
+   "lesson": "NV-L10-023",
+   "lang": "ar",
+   "mp3_sha256": "28feb87208e71a7f7e73597992d8ff50f26b5f5cf36da57053216859541c89a0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-024-ar.mp3.b64",
+   "sha256": "cebe297a0295e39788d137de58a9a98cc3bdf0c23669c25f59b0aa987ed7c183",
+   "lesson": "NV-L10-024",
+   "lang": "ar",
+   "mp3_sha256": "98cab9bb9dbe9f797dfd1227aed01816c2df117779658d52dbfe0696acdf2711",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-025-ar.mp3.b64",
+   "sha256": "b31cf032491254abffa5316148a1a203f7f1bf883fa2c2b9134143a35e212e63",
+   "lesson": "NV-L10-025",
+   "lang": "ar",
+   "mp3_sha256": "8e391d535b682fc1b928a363db2629e3aef366ad6bd102bd2c79c8cafe2cd5d2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-026-ar.mp3.b64",
+   "sha256": "fb14cc1a0198cc3d1b717afc089b3363512dc09c420fafe670a476fafdd23f20",
+   "lesson": "NV-L10-026",
+   "lang": "ar",
+   "mp3_sha256": "0f1e4fb717305362df0320986584d85c6c36fbe26d629ca348df91b1b03f1e63",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-027-ar.mp3.b64",
+   "sha256": "d2f9e7e7765fb243f7eb5391d0142645ab79b3e54d74dfa2e2881214998c808a",
+   "lesson": "NV-L10-027",
+   "lang": "ar",
+   "mp3_sha256": "f25c3fc69e42d151a1ee7f4ef8d02fca00bbdf1cb772c796ef0a785fe1b625c0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-028-ar.mp3.b64",
+   "sha256": "d06e8e910b2ebce76708370da7ce83e89baa12e9e4feb97c4938a1cb1e1d2407",
+   "lesson": "NV-L10-028",
+   "lang": "ar",
+   "mp3_sha256": "cf11a2b9be54a987ab1f376d55334dfe89c9b78dfcd851db27d3b782ca33eabc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-029-ar.mp3.b64",
+   "sha256": "9c3ee58453ac0f7596814628c77ac7a70e36b99e418d9054f29930acdaa4a409",
+   "lesson": "NV-L10-029",
+   "lang": "ar",
+   "mp3_sha256": "df3a5b844716f8a4cba7848b7c2d054531c942f64200206e9737e1b767fc6f14",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-030-ar.mp3.b64",
+   "sha256": "5654db9fe73cde928dac7af4497f06ee2526803b558dad13f893e3f6ac883aa7",
+   "lesson": "NV-L10-030",
+   "lang": "ar",
+   "mp3_sha256": "1392c4e62b8bc8e0078094af12d17e93c3efecda48f62a5285dc538ca5d60146",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-031-ar.mp3.b64",
+   "sha256": "35738decca3ab4c03bf8edfda9d3512bb7e5552396b2404c142859ef7e6dd832",
+   "lesson": "NV-L10-031",
+   "lang": "ar",
+   "mp3_sha256": "38932770c019998e9170d9c7495f80898fa76c2d7b514b1d3aae0f8e058c08f7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-032-ar.mp3.b64",
+   "sha256": "72b0561e071d6c55f344eef0f68c262c3b69cd36214599a1ad4b8566170fbb7a",
+   "lesson": "NV-L10-032",
+   "lang": "ar",
+   "mp3_sha256": "5c8ea13d36cc95f61fa926a090ffb0db06ed0e375932a6d7459ed2929975762a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-033-ar.mp3.b64",
+   "sha256": "5d9d0889441f4c0330a3179311a2c430552e6a66d96406b94dff905104f28943",
+   "lesson": "NV-L10-033",
+   "lang": "ar",
+   "mp3_sha256": "caad2c60b1678ffd1bf9701f8f364847ec30043d731c8b78bae353d319d35e62",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-034-ar.mp3.b64",
+   "sha256": "4a66e28e1081f412e6ec1f3babdbd470c93b4e71d1d527f46d065f40e82f1774",
+   "lesson": "NV-L10-034",
+   "lang": "ar",
+   "mp3_sha256": "13d23e986136f8fc72097a8756c85ef91fd57ca3e86da2a7bec037885f74808e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-035-ar.mp3.b64",
+   "sha256": "554b86004db01fff00bdeedb1a7536e2dcdf294d7f212f98fc70bd6756d89ec3",
+   "lesson": "NV-L10-035",
+   "lang": "ar",
+   "mp3_sha256": "9822b9160af6fb9144bccef3901bd26952222397179d98a9b0f78e21917c53bd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-036-ar.mp3.b64",
+   "sha256": "232d5abaeccc9c54c82dae59ed0a132239baf0d745828ef9c61fec78e55c610d",
+   "lesson": "NV-L10-036",
+   "lang": "ar",
+   "mp3_sha256": "c08a1614666d3da7efd1d226c4da8c1c8fd05899b07fdbaf8b8a9dc39cbdbb68",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-037-ar.mp3.b64",
+   "sha256": "c2b4bc366b4c71c070e915914ab6bca91621ae9bde176f1dfb9ddd5a165d1f92",
+   "lesson": "NV-L10-037",
+   "lang": "ar",
+   "mp3_sha256": "49c46aff854997d6d46bb067295723145806794d6764f57c362f71bae1d33b3a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-038-ar.mp3.b64",
+   "sha256": "19872a36a19019bae99ad0b5c57decaa136c6b9b6d2a9e1630ee1ddf66929700",
+   "lesson": "NV-L10-038",
+   "lang": "ar",
+   "mp3_sha256": "afd28fe08d5e9b728f10ba4fcb9a31ddfa18742c1850db764570438480c64b1a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-039-ar.mp3.b64",
+   "sha256": "62ba05a68e68572004d44d0adf4f010e4c74dbda25b6f9dec5f2cc81727ebe8a",
+   "lesson": "NV-L10-039",
+   "lang": "ar",
+   "mp3_sha256": "4085866642b4f23f646e501e0c087025b3c37c3fa8338dfb07bfc1e06e611439",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L10-040-ar.mp3.b64",
+   "sha256": "4ae0b7b023bd3a4954de18682d14fe26477ce476b9839a043e2cd388641ad2ac",
+   "lesson": "NV-L10-040",
+   "lang": "ar",
+   "mp3_sha256": "8d7a049c709c339ff338fabc92fc38ee5c4bba75970bf32c1adf5a1b70409e21",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-001-ar.mp3.b64",
+   "sha256": "25b33dab862c6b72fdfe6043d5f4ffd46c0344be1761381c442e6496d3f2225c",
+   "lesson": "NV-L11-001",
+   "lang": "ar",
+   "mp3_sha256": "2857ad2ae1b72ed5283d3dc7ff239c0ed88f89344654a9954768d809769d3546",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-002-ar.mp3.b64",
+   "sha256": "165effda22139da18c9f7b361e76155cfa1b893890d014ff9ab6bb6c3f60bbe6",
+   "lesson": "NV-L11-002",
+   "lang": "ar",
+   "mp3_sha256": "030e231cb05f3cbe1e18e37a3ce3075ac4e153521f973337aa91e7793474bdb9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-003-ar.mp3.b64",
+   "sha256": "5e35809f3917335747102cb3f87d49c1fa461671ce3b87a4b7cc311a576ecca3",
+   "lesson": "NV-L11-003",
+   "lang": "ar",
+   "mp3_sha256": "e9ec786d9b00226301f3e481b8f3bbd6f41194210838062cad3f81f51da9f3ac",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-004-ar.mp3.b64",
+   "sha256": "3cb3b3a0f8a74dab61514b7cf8a54a3d9aa73a35d333ea0bc8850914720b77f1",
+   "lesson": "NV-L11-004",
+   "lang": "ar",
+   "mp3_sha256": "d2273d2837002472f3c0943936f08a27c40914cfb2de99d4dda273d79ea84f84",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-005-ar.mp3.b64",
+   "sha256": "c3d89087ea3c6dd1c53027fffea49390a0546326e444f6cfd9455d601b6e69a9",
+   "lesson": "NV-L11-005",
+   "lang": "ar",
+   "mp3_sha256": "1d16014e906f7fe1b3e3544f0003584c84606cff91b4da96e786f7f23ac557aa",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-006-ar.mp3.b64",
+   "sha256": "e1408668bb03be81505342ad4a0fb8f5951462e6bb261c4ca710ece8f3d20756",
+   "lesson": "NV-L11-006",
+   "lang": "ar",
+   "mp3_sha256": "ec0b3dd5f00df8d09737ca977901b5b46553b002ef1d22cbb68d282d964d949c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-007-ar.mp3.b64",
+   "sha256": "8283191f1acbb0d9c1187c7eff42584e233194b7edf81d4149b212face799b5a",
+   "lesson": "NV-L11-007",
+   "lang": "ar",
+   "mp3_sha256": "f7268ec2d9d0fb12fc3e4cc1fbf0def3e42cea5995505ad992ef27ff979c7d96",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-008-ar.mp3.b64",
+   "sha256": "25f41098814a087dd5e01e548beb62450ba17999cf140ffcd97e211ce6b8db97",
+   "lesson": "NV-L11-008",
+   "lang": "ar",
+   "mp3_sha256": "cf40edd2d53d8f84e839ef68d06113a671439fa39a29748b7bfd060af8c86190",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-009-ar.mp3.b64",
+   "sha256": "bdb6cd5bce6cc709329ffeed020841af6a558cbf286587ddc5f6a1cea538204a",
+   "lesson": "NV-L11-009",
+   "lang": "ar",
+   "mp3_sha256": "e4325e2636921f5fe5850044f4ac532e9846a403e79ad9f600b94f07bfc0e6ea",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-010-ar.mp3.b64",
+   "sha256": "5ff19043a28d50e6f7ca84f33fe6bd55d666673e393aacfa214e72011b94076a",
+   "lesson": "NV-L11-010",
+   "lang": "ar",
+   "mp3_sha256": "5c733ae60457c69442e9caf1321fad9973d94a9ecfa0bd973241620a03c6e702",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-011-ar.mp3.b64",
+   "sha256": "7286c542b593b7116b93d7796d5c369f343a493a3eed9496aa3d30cf5b434e67",
+   "lesson": "NV-L11-011",
+   "lang": "ar",
+   "mp3_sha256": "4d686b9e2492549e8fbfa7c5122927bb22769a8e0f57881f8eae4d7506e716e4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-012-ar.mp3.b64",
+   "sha256": "dcec2d6b36e14f781df73f8a4678cd52125dda15e2ee54cf9614446f383c7135",
+   "lesson": "NV-L11-012",
+   "lang": "ar",
+   "mp3_sha256": "3b72dfc7fcaf72f4385784590c7bfa2cc79010ab15750b94c523f26e5a7c33dd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-013-ar.mp3.b64",
+   "sha256": "203fb9bc1ded34e26acbaeeda01867c3ab38b2b1357525497e49ce128f2c3637",
+   "lesson": "NV-L11-013",
+   "lang": "ar",
+   "mp3_sha256": "c946f103a7ce4c52a86ee2faa7f54cce1c40e73d44a7c8ca81754933d6964d32",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-014-ar.mp3.b64",
+   "sha256": "89bcb44df54899e2cc89a5c665afbabf1bf71db93cd1b308b8cc0e7f9b6529d6",
+   "lesson": "NV-L11-014",
+   "lang": "ar",
+   "mp3_sha256": "29d094db1dcff99877fe9ddc4788f0702a869b9acdf20ca331504c2b019f2f24",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-015-ar.mp3.b64",
+   "sha256": "a2817d10cd75b4d91fde0efd597b37ff04e8d9fe14f1a593aa81390233313d3f",
+   "lesson": "NV-L11-015",
+   "lang": "ar",
+   "mp3_sha256": "c3f46d650215feb46064e9dd51511c28400d868b48ff5dd85851e7b935cc9fae",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-016-ar.mp3.b64",
+   "sha256": "6abfd4470b08f7c5cfc0a3bf36682cd032bf7e760acb73ce7c9eaf3904894e92",
+   "lesson": "NV-L11-016",
+   "lang": "ar",
+   "mp3_sha256": "7a85ddb389a4796a3e7dd8d66f81d2eff4e83dd9d588441252c34b4149e5d29b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-017-ar.mp3.b64",
+   "sha256": "257e4862582cbd3a9cd5857fc56506dbb71c30a2dac6f6025d91b94668f83d13",
+   "lesson": "NV-L11-017",
+   "lang": "ar",
+   "mp3_sha256": "6f3a5c9590fd6fde9361485614553d41b454bfcb0db917bae8ebb56dfd3a92ab",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L11-018-ar.mp3.b64",
+   "sha256": "bd2deb4553e888937e89c80760209f5eb465b0d507f105688549a80fb03e8cbc",
+   "lesson": "NV-L11-018",
+   "lang": "ar",
+   "mp3_sha256": "21fb0048c0bdb6c3fe811597a77af028aabd65e8b4eae6705b100b952bd45e65",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-001-ar.mp3.b64",
+   "sha256": "548b6002b6e4d53555d7cc3db86ef5d0a7d18418dacb25900374bfc45555fb9e",
+   "lesson": "NV-L12-001",
+   "lang": "ar",
+   "mp3_sha256": "2b913e55fe255a8228ec1f63a98234be8fd4355322b991c9f79daf1ca4dde7b4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-002-ar.mp3.b64",
+   "sha256": "65495d2418d83aa40b31dbbf466f189b306ca65dc08af0490138b0c4c34ba42e",
+   "lesson": "NV-L12-002",
+   "lang": "ar",
+   "mp3_sha256": "ede4bc0a99262161105b3efb6a7efc39c6733bac995aa522c5a8b487de139f40",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-003-ar.mp3.b64",
+   "sha256": "e64f37c3bba516eeb5e3e83832de919d73d27043c7107151033c3e3dc0225348",
+   "lesson": "NV-L12-003",
+   "lang": "ar",
+   "mp3_sha256": "acb49aca5c4ee47aa0190b227dd9ab9dc45b7c095364468d140cc5bfa3fb85ab",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-004-ar.mp3.b64",
+   "sha256": "462d9c1de4f671644cc47a79715f44f09336f5113c64650f92efa0ee67e3319a",
+   "lesson": "NV-L12-004",
+   "lang": "ar",
+   "mp3_sha256": "0698d335a9f896507610fd6a955054b8cdb4b079f6928c43ac20728158732345",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-005-ar.mp3.b64",
+   "sha256": "3eec41d4fe2a2085857e5d356a7988ac00ab104365e50e47a21d692acbd3aeac",
+   "lesson": "NV-L12-005",
+   "lang": "ar",
+   "mp3_sha256": "9d0a6014e2a25cf5ff8153e566ea7d26efdd926c8a470ba4062efe3a1d7a7849",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-006-ar.mp3.b64",
+   "sha256": "e6abae885ab16c789c952e249187b62d439aa1cb668aa6e42d549a9b2329362f",
+   "lesson": "NV-L12-006",
+   "lang": "ar",
+   "mp3_sha256": "396746e1f5ed1fdc6693fc0fab82087656ca97aa98972567f24d900c9fbec4e2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-007-ar.mp3.b64",
+   "sha256": "935db04aafd9207cd7aa6e9df4770574b16e0d2c5ede85724ae2c1d74832ceb6",
+   "lesson": "NV-L12-007",
+   "lang": "ar",
+   "mp3_sha256": "834eb78fbf6797df3a26e7f30b624d21b156adb94abec3aca0ff49059f3a4919",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-008-ar.mp3.b64",
+   "sha256": "9100d620cc3451f088ded2eb6078bf07a9b58177bd6fb55424316ac439be9c28",
+   "lesson": "NV-L12-008",
+   "lang": "ar",
+   "mp3_sha256": "808a8c0cea6a3a801ece1bf5e2bb5c43424130dec82069ccfcb6a39e0b2626c8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-009-ar.mp3.b64",
+   "sha256": "441408270361d2e818a1d76b836e73b9fc3f48d9850c47e5f8726eaca6069d58",
+   "lesson": "NV-L12-009",
+   "lang": "ar",
+   "mp3_sha256": "80467c8037a3ecde2e1c0c667de389987a1d8b701d2714f63f805dad333dc1b4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-010-ar.mp3.b64",
+   "sha256": "9113fedce553e7e48ffff613d478643e522657ae5b1aed0e9c6520ce607c3f08",
+   "lesson": "NV-L12-010",
+   "lang": "ar",
+   "mp3_sha256": "23491373045eb2c7770d0447366a1fe6dcf6a8ab59e3538f6632277b2e1abe51",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-011-ar.mp3.b64",
+   "sha256": "030bfbae1a479ca955af3569d084a79744f7f3abe5a0ceda30e1fbdc1bf9bb76",
+   "lesson": "NV-L12-011",
+   "lang": "ar",
+   "mp3_sha256": "1a025dcc07118ffa9883b31045e8f92015f43632a2894cf2e7e04fefc60f52fd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-012-ar.mp3.b64",
+   "sha256": "ce9f67041c67469e26004fea2b7701ffdb88cfa5680069ceb99d484b546de64e",
+   "lesson": "NV-L12-012",
+   "lang": "ar",
+   "mp3_sha256": "ce66c7eacabccedc60f05355ca30fa045979ebd40ccee233e263b6a04b8ee1c7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-013-ar.mp3.b64",
+   "sha256": "d7327c341ca6e71eb370c0cdf0912d76b1068bcfa2ea4c75309f7aa057a112cc",
+   "lesson": "NV-L12-013",
+   "lang": "ar",
+   "mp3_sha256": "89935ad28c7202f1585cb1e1ffd0186692b8df5bed8c20ba01cecf2bef99988f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-014-ar.mp3.b64",
+   "sha256": "44228e70118ada03c4cb02f6e6a2965eb2569e7f04ae086aeb25c9bd0e6f11fe",
+   "lesson": "NV-L12-014",
+   "lang": "ar",
+   "mp3_sha256": "30e74c7f616fafcf01f0171cdcce357bc0882e8d269090e6b30113040727edb6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-015-ar.mp3.b64",
+   "sha256": "d3fd091458259caaaddf1fb01fb052b5410dba7175fb5fbf6c0932540113b129",
+   "lesson": "NV-L12-015",
+   "lang": "ar",
+   "mp3_sha256": "de5faef331998bfe834c1d9dae93ad1a493d3d2ac7ad06f9bd65d492e8019ef5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-016-ar.mp3.b64",
+   "sha256": "4e4243d9738c3640445ab1cc203c55031c29db2a3c89f824a093d6c527c58cb7",
+   "lesson": "NV-L12-016",
+   "lang": "ar",
+   "mp3_sha256": "21569d6af063a4179d91f750f1e64c0239d0faa2c7aa85566afb0d0c633ee252",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-017-ar.mp3.b64",
+   "sha256": "96a369b3cc129883b4118fbfbedb7985d0b75c9a11b2a8c813acf8f4b5293a29",
+   "lesson": "NV-L12-017",
+   "lang": "ar",
+   "mp3_sha256": "317bbbae4473bba884b600e3467ac835954d7cd54ce0953d393adefb36c28451",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-018-ar.mp3.b64",
+   "sha256": "39cecf0f2a4de92063f1d0cf76909e07e1280d1c9ea6e11a08150a9ec7f2a179",
+   "lesson": "NV-L12-018",
+   "lang": "ar",
+   "mp3_sha256": "a2c3deeae7405f3b580fe5e86918f44eb5085e4ef383f6e2b5cbd81d0b3d8033",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-019-ar.mp3.b64",
+   "sha256": "6a3aca052c384825642367a73fc465c3af558f44be70b4668101c525c0eb852c",
+   "lesson": "NV-L12-019",
+   "lang": "ar",
+   "mp3_sha256": "1ee75dbacf3bc0956b6d735d3072e25a0a6fed61b5f8f5fd6eb8e2e671f2e2f0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L12-020-ar.mp3.b64",
+   "sha256": "ded919ae46f82a3ce7c50b1b5f3881b633f5ec4812456db6567fa62e0fa2b813",
+   "lesson": "NV-L12-020",
+   "lang": "ar",
+   "mp3_sha256": "a156914165547455f0e274f94bf7a46665fced8282e6cd6d894f7f441787ac3a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-001-en.mp3.b64",
+   "sha256": "cc6f4d0a06d760593f6fdbacf962c0bae9d76ba689692454447fd7ef6947e5a8",
+   "lesson": "NV-L13-001",
+   "lang": "en",
+   "mp3_sha256": "5cf03d908eabc066762522df5d920599a66adcd3d4362c779849516bdc8e7083",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-002-en.mp3.b64",
+   "sha256": "c8e4850f71e5de004295c33310aa8229162107ae5c2cb94cc543bc87c74363eb",
+   "lesson": "NV-L13-002",
+   "lang": "en",
+   "mp3_sha256": "3e7808b8237cdee51a21c2a341176df761bf8b3a69d5b8e2e10841955952eb8b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-003-en.mp3.b64",
+   "sha256": "fe0a2849fa2884b7ad83b6a2978558f54b207f56c417ff5174f8a14419ca5fb0",
+   "lesson": "NV-L13-003",
+   "lang": "en",
+   "mp3_sha256": "9298fe0bde45c6be2b6b0c4eef7e4a87931013934365d21857ae2a3089da7caf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-004-en.mp3.b64",
+   "sha256": "9cf766bec4129a7089df1ac7f5ef0e3ba8086d3635b15fb8232aabeec76be5d9",
+   "lesson": "NV-L13-004",
+   "lang": "en",
+   "mp3_sha256": "10d10f22e3df0abccc03aab0570b5a2f472d0aaf995aa45ea53c8ef03edeb544",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-005-en.mp3.b64",
+   "sha256": "df684596d521bd079c9d34f7deb18e808a098036213570d0b71bf22c41806ca9",
+   "lesson": "NV-L13-005",
+   "lang": "en",
+   "mp3_sha256": "ecbeb451962888e519d93920324e7c197101706cb9b722bfe9c8d3da56ab8665",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-006-en.mp3.b64",
+   "sha256": "295efbef60cb6da1da3b27a1201bf70aaeab3911278625a7474c42c6c0529382",
+   "lesson": "NV-L13-006",
+   "lang": "en",
+   "mp3_sha256": "281a33476a0161c3dec5c7feda2c24e618679176f8b7be7234f166371d3512cb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-007-en.mp3.b64",
+   "sha256": "dcd0d045bf81adfa1c6881a6626cbccfb09c7f8003acd1f065927898015634a3",
+   "lesson": "NV-L13-007",
+   "lang": "en",
+   "mp3_sha256": "f0bdb219ddb5ff0685cd6cd76f1cf40b6091193730ecbd4f96e8595ecd7c653f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-008-en.mp3.b64",
+   "sha256": "098c216366903e9458fcc9daa614bce0b9ab5c44ac3a0cb0a0ea631b7ef32f85",
+   "lesson": "NV-L13-008",
+   "lang": "en",
+   "mp3_sha256": "2eaf187942ec1c8ebab3286b128685de4db8fe8a658d121b2d191eba178bd0ae",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-009-en.mp3.b64",
+   "sha256": "3c9aec93c7fdde0201f224ee6142f76a0eb61191c09be99820d2990b84a31350",
+   "lesson": "NV-L13-009",
+   "lang": "en",
+   "mp3_sha256": "35de99a96c54cf77a194ec46bd0429b1fa60330a05f943d52775818edd5df6b9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-010-en.mp3.b64",
+   "sha256": "2c44f5acb5b35cf4bc31ec7730da2d07033682cd10a1ec8af1038177186af497",
+   "lesson": "NV-L13-010",
+   "lang": "en",
+   "mp3_sha256": "9807f4c2b3e49ebeb3fd1e201ce4ca1efb6151eced1f54a397a851732abdd472",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-011-en.mp3.b64",
+   "sha256": "992d9431f773903b1b48691bceb17ffc530d21595f24ec3ea9791a35dcaca57a",
+   "lesson": "NV-L13-011",
+   "lang": "en",
+   "mp3_sha256": "93713e7b8907ff3eb511dfb712b10ab956f8ff489b08f984205505fe51d8aa19",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-012-en.mp3.b64",
+   "sha256": "e70f876b8fa8bf3743111326cb6ea03c42454695a25fbc9fe2c6b58b290b8c45",
+   "lesson": "NV-L13-012",
+   "lang": "en",
+   "mp3_sha256": "15cf03c7ae62cda79ab027f58c196b1469e5ad399823bed9257990aaf497f012",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-013-en.mp3.b64",
+   "sha256": "5e6f5016a81bec6518ed5d8bece8eb0a31bc6f3475af54808fee6d153b1ddaf8",
+   "lesson": "NV-L13-013",
+   "lang": "en",
+   "mp3_sha256": "c3c50a10520b9a293c532582b5158a76d911dcf5ae542411152d0b4412bcf7f2",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-014-en.mp3.b64",
+   "sha256": "19de9bf35f1874475246e1dd914b8c0955958f216efa47ab71fc32e44ed7b9c0",
+   "lesson": "NV-L13-014",
+   "lang": "en",
+   "mp3_sha256": "4ba14615882aec6bbed926e6843246cacb485ab232eaeb9c59786d2576f022d7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-015-en.mp3.b64",
+   "sha256": "1b245b8e06a46f4595ea523f16a7a873e98b523b962ac35311b63a4b36868bc9",
+   "lesson": "NV-L13-015",
+   "lang": "en",
+   "mp3_sha256": "97adf55a4b9b87d3d29c0caf875cd50ec1e42437c252b63b243afe9eb672b328",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-016-en.mp3.b64",
+   "sha256": "93bfdc32cbe46cc053e15fdf0eb7de11207fde46c982090348d6915bc5b58038",
+   "lesson": "NV-L13-016",
+   "lang": "en",
+   "mp3_sha256": "dfb77f68cf9d5a884bfa968b61256055aa976d2044a55b200b9bc17e4587210f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-017-en.mp3.b64",
+   "sha256": "3c18224d8b3cf947da8a672e4b6c329836d482e876847ae67ddd798ae9972c73",
+   "lesson": "NV-L13-017",
+   "lang": "en",
+   "mp3_sha256": "d53a1b2c23596a1e8fbecd49ff9574529bd480fcb90a36d35cbd14fab3d950cd",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L13-018-en.mp3.b64",
+   "sha256": "d130d232549e93103c1ba0178c7773016e30456e524c034a1cf1947d80775a45",
+   "lesson": "NV-L13-018",
+   "lang": "en",
+   "mp3_sha256": "54ed8404bc7de324451a8ed79fd2907181a01602386c23d1b9dd1b24b1d7e60d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-019-en.mp3.b64",
+   "sha256": "5c52f8046fd7cd403adab396adc7692f7ff5586023b5638b4d6a85acd639803f",
+   "lesson": "NV-L15-019",
+   "lang": "en",
+   "mp3_sha256": "facf20dca1aef247099689bfcfdd02275f7090dcb0fbf7130e24036c998ca651",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-020-en.mp3.b64",
+   "sha256": "cc1909f0bc61e6ae5b75e0069de00ec2f95614d99d80fe61d15a76356b46c7e9",
+   "lesson": "NV-L15-020",
+   "lang": "en",
+   "mp3_sha256": "6f215ceb4085e712ae6d6f9e3d6b65d4f8951a1a27498c33d4c20c8f3afd0fe8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-021-en.mp3.b64",
+   "sha256": "45729537388ffe019fc45c48e589eabb922948a918055b9987a2f54e7a72902d",
+   "lesson": "NV-L15-021",
+   "lang": "en",
+   "mp3_sha256": "0d2be4ec72b01ce02b19fbb6c9a93cb0c5bca2e1fade1832dd3b177c413c5929",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-022-en.mp3.b64",
+   "sha256": "3de46d9271cf35823027efd3bde55539cc49c0d19dc43fe508c2ff5566704abe",
+   "lesson": "NV-L15-022",
+   "lang": "en",
+   "mp3_sha256": "a283ee1885c2f96f3d5862066b343d5ab85b91fc20267011b4d7271adb8d6176",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-023-en.mp3.b64",
+   "sha256": "9f13c731acb204868b8bb41f206f1a2acbc9c530cb4815d49114ae5902fe8132",
+   "lesson": "NV-L15-023",
+   "lang": "en",
+   "mp3_sha256": "dbc8209b0f5f81c38b8dea3a763a031b7b7fd300e4227af7660e9f243dab5582",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-024-en.mp3.b64",
+   "sha256": "29db068826501540a84229370aa0ecff0c474f388b04717def03ae489682c55c",
+   "lesson": "NV-L15-024",
+   "lang": "en",
+   "mp3_sha256": "f1c70fe3e1e5ce67007c07b858f233a8d23973871421819a9c11fc04bad9e0e3",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-025-en.mp3.b64",
+   "sha256": "6187844beb19965076729b05f6048d3cd57df91839c7244bb138b15510e3c46a",
+   "lesson": "NV-L15-025",
+   "lang": "en",
+   "mp3_sha256": "e0e85e63d0f7bbf4c8fce55fb86581c45202399926de5903358ba867ce4431c4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-026-en.mp3.b64",
+   "sha256": "dbd6d50201495760dda1659ee15e67ef86ffb55389e0c40153268048df714c9b",
+   "lesson": "NV-L15-026",
+   "lang": "en",
+   "mp3_sha256": "1fbb7ca50c1b056315ecbd10dc9b02de13c32625d16ddd47037d43d0845bafef",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-027-en.mp3.b64",
+   "sha256": "d978bc3b9270265ea56978638f0658aec538305f2c99cac7e21cb5039c3480ac",
+   "lesson": "NV-L15-027",
+   "lang": "en",
+   "mp3_sha256": "feab9d085844b2c04c29c2d38337d90b4b3b3e8f64777c32b4e869c2abc92527",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-028-en.mp3.b64",
+   "sha256": "b7734b544135e3265dba798baf2f914470437f2aba8e5760fa48cdbbb94375e1",
+   "lesson": "NV-L15-028",
+   "lang": "en",
+   "mp3_sha256": "a9697a662ef23d708f7e4f06d3fe69a589a9ce62e53ad88413e091aece40fbd0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-029-en.mp3.b64",
+   "sha256": "b6a8071b29f329382dea8f1fc5c1b5b1abb3253e55d70c859b76d18442bf426c",
+   "lesson": "NV-L15-029",
+   "lang": "en",
+   "mp3_sha256": "d5ade9cc78980113b06262a16f7e4ad8846d1eb496f8488bf976146e78a01e4c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-030-en.mp3.b64",
+   "sha256": "af472a44a8dea6da9f956aff27ec3cb9dee410d01eaa1832b3757ac3afadfe56",
+   "lesson": "NV-L15-030",
+   "lang": "en",
+   "mp3_sha256": "b7127f93acb27334c445e0423177d0eb3c7349716f91e787fe48f510430e3f23",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-031-en.mp3.b64",
+   "sha256": "e66f87b63c26516291bf57dd49486eee8838d72e6543eef504ed9b24f918e3b4",
+   "lesson": "NV-L15-031",
+   "lang": "en",
+   "mp3_sha256": "38b6c0b284809458903cdbc978d73caaaffe66dabbd963bf58bd38663b856f1c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-032-en.mp3.b64",
+   "sha256": "3ec83fddef5c0c97cddacaf993b6e7f056e571af7f98a223334df4aefda8d35c",
+   "lesson": "NV-L15-032",
+   "lang": "en",
+   "mp3_sha256": "e5bd2d4ed551535a5860590f122e67768253a97bf8c38b751fbe8437ce0e037b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-033-en.mp3.b64",
+   "sha256": "5df74fc768eaeb65ae64f423dcb9f50c738787d4f3dc754e2f39db16309cd79f",
+   "lesson": "NV-L15-033",
+   "lang": "en",
+   "mp3_sha256": "866248d1169588368880b875252856cb1e8545fab0fdae72e4985cb0889b46e4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-034-en.mp3.b64",
+   "sha256": "fc59d913e9cf242a3fd25826080aa67c10e898267c18b824ccb09dc95ea37f10",
+   "lesson": "NV-L15-034",
+   "lang": "en",
+   "mp3_sha256": "60225d20ec59642e157436ab0570b0445efe781cee67f0168c9652e569c6044c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-035-en.mp3.b64",
+   "sha256": "425a063769cb472fdba38626db5fb6830a8220168d4c1ef6244200721c29823c",
+   "lesson": "NV-L15-035",
+   "lang": "en",
+   "mp3_sha256": "c6179ac8247d7ddd32a6e6e26494b4cfc018c1bd840576bad13eef376b41b800",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-036-en.mp3.b64",
+   "sha256": "91891abbedce851b85dd3d2bf2f21783e7ca616713a07091c0ca86185b9511c0",
+   "lesson": "NV-L15-036",
+   "lang": "en",
+   "mp3_sha256": "95c16000b3732e38dd8d13357822b8e517bb4ddc19a36e4b53a6613fd05b03ba",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-037-en.mp3.b64",
+   "sha256": "53710989f90e0309dab7eb2e8efd7c6677bca1d3b3dccdf4ae61533737f1efa0",
+   "lesson": "NV-L15-037",
+   "lang": "en",
+   "mp3_sha256": "74338193abaeb52bfa9a93f34f026c77074f1f6ddd830a5b34a376471cc6b306",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L15-038-en.mp3.b64",
+   "sha256": "abdad642698e8c7d6434cac0ff48d3a03e0bee24e23d8cad8ee54c6d450d4f38",
+   "lesson": "NV-L15-038",
+   "lang": "en",
+   "mp3_sha256": "50ab78adac2e112862a4d55821e411d2016c36b933a09c8bc0871395e72c943e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-001-en.mp3.b64",
+   "sha256": "86b2a1bdec8a9c93f8d1dd2f044bb0ccf875cb7566ea59d1f4c3b8b8c21a40a7",
+   "lesson": "NV-L16-001",
+   "lang": "en",
+   "mp3_sha256": "f44d8494f0174da49e009ade8528d2726a015074a2b34fd2ff1b89e4089b7e58",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-002-en.mp3.b64",
+   "sha256": "31c1255d40fc15128a2e25b2d46eaba04e93a808b8c4415350ba557f6bd4aa0f",
+   "lesson": "NV-L16-002",
+   "lang": "en",
+   "mp3_sha256": "7f4dedb7467c1886711a544639b68540269b25b3e01eba31b0f4ff380a48fdfb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-003-en.mp3.b64",
+   "sha256": "4b107f3e0cd53a062561875bddb68489f5dddceb239a9dc8deccf33682e06799",
+   "lesson": "NV-L16-003",
+   "lang": "en",
+   "mp3_sha256": "4afd85262a3a051338114bfbe22bc2242eee7efec5283646d92712d04f64b893",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-004-en.mp3.b64",
+   "sha256": "5a4e36251f49746307d024335108df6644f59b9e6cc4cdf0ae705afda1610fcc",
+   "lesson": "NV-L16-004",
+   "lang": "en",
+   "mp3_sha256": "13c5f5acd96db1f4c44a6cc2f43e8732502433acf1fc89a731612341849159e4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-005-en.mp3.b64",
+   "sha256": "d899634fccedce5d481eb698664dedccc6611ea595bc9cd06cd742f81a51e7dd",
+   "lesson": "NV-L16-005",
+   "lang": "en",
+   "mp3_sha256": "8935598ae2bc94f179c3fd4238992dbfb609dc31da69d1be24a1f2117a79396b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-006-en.mp3.b64",
+   "sha256": "c6290f7bd3ea9c093da513afd11ad780619acb8101d5b1b7a3d59a6e2628d3e3",
+   "lesson": "NV-L16-006",
+   "lang": "en",
+   "mp3_sha256": "313f8ea2dd39cc10a53d4f498665093da1192d63c4eead11058cea3ed39800d6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-007-en.mp3.b64",
+   "sha256": "6284a17fe1145fd6923d35b54f5000d10a4febe94685505d172512dcf3faccc9",
+   "lesson": "NV-L16-007",
+   "lang": "en",
+   "mp3_sha256": "3fe1890cf66f8330001af0651ad02b9d02ebd902e2d7a0ad27e70bae86318192",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-008-en.mp3.b64",
+   "sha256": "e364350a8d3dde221e00091a67f88f4de0205115d61dadb526d66171f0b4a6f2",
+   "lesson": "NV-L16-008",
+   "lang": "en",
+   "mp3_sha256": "9f61d0514f1c19db6c966cfaa0fdfe8ee08155b5b92c45209cde7da9c2c480b0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-009-en.mp3.b64",
+   "sha256": "cb9ca46383604e0f4c57cf214da73e0d881d635d04778e0a61201e484b118cea",
+   "lesson": "NV-L16-009",
+   "lang": "en",
+   "mp3_sha256": "c61c52c420cce54078579f89cdccfe4ca8850c7bce5b64353881d08c897025b9",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-010-en.mp3.b64",
+   "sha256": "563725aacd115cc55d09129162958762b5e147c78da5349e01b8e73bb996fc6b",
+   "lesson": "NV-L16-010",
+   "lang": "en",
+   "mp3_sha256": "f29f4335f0e36983789f01fdb8157f9ebced493c82019c18950cc5de23ef6efb",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-011-en.mp3.b64",
+   "sha256": "3a8c5047e1011e4e710f5c855887991d29e79c45a210b3f72ed2bd071bdcdb06",
+   "lesson": "NV-L16-011",
+   "lang": "en",
+   "mp3_sha256": "895a69629dab7acf22480e91e05f0618eeba15747ef14c7738d8bc48e5242533",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-012-en.mp3.b64",
+   "sha256": "c0d6792812a9e00a2954a910188460ac9d1cb0b5872e6163f2753a578d3f8599",
+   "lesson": "NV-L16-012",
+   "lang": "en",
+   "mp3_sha256": "011ef061040e20ff5f246c91d0b75e0e71efba4593c415dbbd7b315e190679e0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-013-en.mp3.b64",
+   "sha256": "3894816712caf6c1f905b53000cf0fb28ecbe6d6ebba675536af61ee24259534",
+   "lesson": "NV-L16-013",
+   "lang": "en",
+   "mp3_sha256": "20d636cb4c855c71fb394f3914996a3e7ea4f65a24b59395ad778dccd9c8d268",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-014-en.mp3.b64",
+   "sha256": "da7fde141ef742eae24ae4335b333ec1139fd4c4da9e8569f832770e292afa01",
+   "lesson": "NV-L16-014",
+   "lang": "en",
+   "mp3_sha256": "3cce13c8dc59a0ed2f4da0b8ab79840926843a06f3f5586b7c35a4da04a99db7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-015-en.mp3.b64",
+   "sha256": "82d7846ccf1679ccfb48fc71a290657bc8a31dc7755ed2cd8fee1ba1bb4a00ec",
+   "lesson": "NV-L16-015",
+   "lang": "en",
+   "mp3_sha256": "c85bd05bccde411c2037f14c05033e589778458226c9e95ed65ff714ca81758c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-016-en.mp3.b64",
+   "sha256": "665fe64dd9ad4b902cc7b7ef2f2c25793227f5265473d14e2e10ab2dae2b5790",
+   "lesson": "NV-L16-016",
+   "lang": "en",
+   "mp3_sha256": "02be7cf416746bc5b06feae1a6a86be4de211a299ef426f8b7d0d4381bb3754c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-017-en.mp3.b64",
+   "sha256": "ea1216b9bcb0a580ebcdd0f927a14767f9a6d4bec280e6daccf409002f3102a5",
+   "lesson": "NV-L16-017",
+   "lang": "en",
+   "mp3_sha256": "ff9cd0a345688bd1aa948be79f185e2c1bd86b4dd4d16aa10b3f34f4256ec1db",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-018-en.mp3.b64",
+   "sha256": "f92ebc7555cbf0772c8209a7e718aa70b4c3cf01b564dd498ba5b6d59864f624",
+   "lesson": "NV-L16-018",
+   "lang": "en",
+   "mp3_sha256": "1d70e3074a6ab46a1c902c87d1da9173d525ee4361359b3d22384b883622280d",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-019-en.mp3.b64",
+   "sha256": "e990bf8d603b7a78d89aa9b4e81b33c2ec6a52f9704320cb08fad775d424cccd",
+   "lesson": "NV-L16-019",
+   "lang": "en",
+   "mp3_sha256": "4c0cc2882f29a9aeca70df64fffcfaa78e5e199475fe2912bbf13325e13833d6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L16-020-en.mp3.b64",
+   "sha256": "b738566b3fda126cbcb8c09c619c9b57d785f258e9bb05c158988f393e750086",
+   "lesson": "NV-L16-020",
+   "lang": "en",
+   "mp3_sha256": "aa569e93d7adfbbf5fa105caca227661db57c9bc957255d2fbbf17ea0a0927e1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-001-ar.mp3.b64",
+   "sha256": "d33600ab3333175a1a1f4207e69b934efe53dd8ef52b4efa4b5fa379b19070a5",
+   "lesson": "NV-L18-001",
+   "lang": "ar",
+   "mp3_sha256": "213149630c81b8eb40fb6ffb1172d679b86ed54501d6fbf3679f111563106e55",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-002-ar.mp3.b64",
+   "sha256": "529d3e76161701780f303a4f692bc56f12310f6153048be1db9239358da43a5a",
+   "lesson": "NV-L18-002",
+   "lang": "ar",
+   "mp3_sha256": "9898b84c50022a8fc44fa3387a252a538ad7ee6c6e2b2483160f9ecc50c9232e",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-003-ar.mp3.b64",
+   "sha256": "e7ee4d8f230dbaf3503adf11a4c1eacc45e29b0f9a63b7bef86a946c4c26b047",
+   "lesson": "NV-L18-003",
+   "lang": "ar",
+   "mp3_sha256": "2496ae1295e29e38c1e7d420804f55d0fd150a8f13a5758414d4484e1999b62c",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-004-ar.mp3.b64",
+   "sha256": "5853dc0a9b34d92862fed2ba5de68c7aad2991c6d61c64040e79d3b554ea8168",
+   "lesson": "NV-L18-004",
+   "lang": "ar",
+   "mp3_sha256": "378cadc7840be0fc154624a83e42cd4c501e631ba9f2f47d0316f01ca106a51b",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-005-ar.mp3.b64",
+   "sha256": "c21552c7f24cdecc2221295813549b6ec15ced6d2c45f7e49acb54b039877f2f",
+   "lesson": "NV-L18-005",
+   "lang": "ar",
+   "mp3_sha256": "d0ff5378c5cc8a827f4874e207afdce3ab128b92fa8ec7c2cdd234bea1faf5d0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-006-ar.mp3.b64",
+   "sha256": "c846f72f49cf7dcfd5279f574b987ce7ba08586eca5b357eab5d7bd3b3141ce0",
+   "lesson": "NV-L18-006",
+   "lang": "ar",
+   "mp3_sha256": "9fb5ce35eda41c62c5a915fa4b58cf7567dfad6088d5cef1b32dcb4440d6f049",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-007-ar.mp3.b64",
+   "sha256": "dbb38f70796c5e20b2006c9bb9aa8251bfc539ce77c3cd86ec77bdc480041300",
+   "lesson": "NV-L18-007",
+   "lang": "ar",
+   "mp3_sha256": "0ecb052de1faf942fb83b1bb79ece63475521bc83519ca23fb751a6fb0ecd0cc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-008-ar.mp3.b64",
+   "sha256": "392f54dfb8150bb9433d36b0dc9311f4d1e6f4fde2db900e2fa95f5ab0304cfa",
+   "lesson": "NV-L18-008",
+   "lang": "ar",
+   "mp3_sha256": "c4d59b37e985fcdb981103ffce4ff4effa5c8e5f74bb069f2eeddda1bf7a42f7",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-009-ar.mp3.b64",
+   "sha256": "d1580fd07bbf5b8257146353456158f1ca3edc114abf896d6b5003a1f4e911d6",
+   "lesson": "NV-L18-009",
+   "lang": "ar",
+   "mp3_sha256": "509b5d894ebf60f65e5181029be54e9d462853b6e1cc2c1bf9cb5ea7e748f4b5",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-010-ar.mp3.b64",
+   "sha256": "3e5a638b341b82976364e3480c2847abb0790042eff36ff8443bcee9ca0572c8",
+   "lesson": "NV-L18-010",
+   "lang": "ar",
+   "mp3_sha256": "8207102d473896aa22a3995c18912785e6848d3ea066f7fdf51b2464478faa42",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-011-ar.mp3.b64",
+   "sha256": "1792ae22736774b1337bedfa6441a9ad98da474cd22ae12b00c1b6d4cc652cb2",
+   "lesson": "NV-L18-011",
+   "lang": "ar",
+   "mp3_sha256": "28dcc85a23e7d9d65c7094e01e978749313007f5d4d06ec433084c28c974f63a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-012-ar.mp3.b64",
+   "sha256": "e1391d6852bd00c907a4b42eb674feb1884f1f9e2cfae5d49eef36477d116cef",
+   "lesson": "NV-L18-012",
+   "lang": "ar",
+   "mp3_sha256": "39fa2c8cd5e52b0a1259c966ca9721c5913e4c01c7cb6f4b60b1607d4b8064fc",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-013-ar.mp3.b64",
+   "sha256": "bfda0a1a5a7615e3f8a3400dc292658290c9e1b22dca7938126d3a095616aa58",
+   "lesson": "NV-L18-013",
+   "lang": "ar",
+   "mp3_sha256": "4803a8959aaa938ac86b2fd87379f2f721f59dc75a2ab992b11b6817994c8683",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-014-ar.mp3.b64",
+   "sha256": "96f47a3263bb5398c4cba24290c388cec222b395097c7af66f5846f41ab4f978",
+   "lesson": "NV-L18-014",
+   "lang": "ar",
+   "mp3_sha256": "b16f5521f0243f9bc41604f400a996b0f5b31930ca1e74cb33ebf41db39c58aa",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-015-ar.mp3.b64",
+   "sha256": "c0ca1606436101e7c9bbf0947ef6a216ff542101df7d3dddeecae5daf3b04d50",
+   "lesson": "NV-L18-015",
+   "lang": "ar",
+   "mp3_sha256": "13bb3f23231f805d0b955c5b8062fe20538f91101860f4a9a7bbc7737f21a4cf",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-016-ar.mp3.b64",
+   "sha256": "0a9a7f9084bf8c9117d6be98d6987c21d902034a944031e726b8fc361d386fdb",
+   "lesson": "NV-L18-016",
+   "lang": "ar",
+   "mp3_sha256": "c536f81882bf03aa235e1451ceec0b6caa4538be1621a2e1652f11a3917b75d8",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-017-ar.mp3.b64",
+   "sha256": "c9a8542e7c69a31c133da0f087deeabd955d4331e984cc48539807e8ee31b5f9",
+   "lesson": "NV-L18-017",
+   "lang": "ar",
+   "mp3_sha256": "eaae5c4fc6230fe0b72df5c426331de70f837b8c9b7496f68833020445617cb6",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-018-ar.mp3.b64",
+   "sha256": "0e4c3a2ea40390311edc90323011fc47a4c06eb862901c92c1926c87bf484142",
+   "lesson": "NV-L18-018",
+   "lang": "ar",
+   "mp3_sha256": "de0d3f57a84b03f3ac4e3c56ae77c84c1375d73dd1fc95e906306a8709b7b00f",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-019-ar.mp3.b64",
+   "sha256": "007512e69b402ed775bf0cd8a69627069c83f4bba0a8955707e419eb932710af",
+   "lesson": "NV-L18-019",
+   "lang": "ar",
+   "mp3_sha256": "8c364f292fc8a5f638a2300b6705708bbccf748303f9e9fbfcd12a1e301c5b6a",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/NV-L18-020-ar.mp3.b64",
+   "sha256": "58b91aa43efa064ad0846e18d89440decc87afa1d0f5bc8fd56f956f4282a066",
+   "lesson": "NV-L18-020",
+   "lang": "ar",
+   "mp3_sha256": "f923a3a8d342e7a927cc1cc4377ef37c4ce301c8a9c5e8a3189f1796c9ad6173",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/anat-01-ar.mp3.b64",
+   "sha256": "8edee8ff428117fab813944da7f2368dfee98f2a8b37486f82eb6f60c1cb8642",
+   "lesson": "anat-01",
+   "lang": "ar",
+   "mp3_sha256": "a50fc908540ec01cae292a95357ea3b996fc8b9250e8a0d6a2244b569cbbd541",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/anat-01-en.mp3.b64",
+   "sha256": "93d1dca3be59060af8c0db8188a7a854f27077523ef871dcb59d9ebcc70c422d",
+   "lesson": "anat-01",
+   "lang": "en",
+   "mp3_sha256": "fd7ef4d6ab94f26b11602c321a0a6edf3755b1db7c30716e7c0f5c8df87074ac",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/anat-02-ar.mp3.b64",
+   "sha256": "1f7c2dfa8201c8553cd9a106d93a490e6a8e71ce4c5261e3ba2aaa7fa5bcd465",
+   "lesson": "anat-02",
+   "lang": "ar",
+   "mp3_sha256": "482823f3b4c7d7d0b330f053cdc3f7e61b03b55094ba988a2121ca2da64f15c4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/anat-02-en.mp3.b64",
+   "sha256": "aaae0c0dd508eb041e7056b99c4aa0013c94eb791db16b57237ea30d46b1c18a",
+   "lesson": "anat-02",
+   "lang": "en",
+   "mp3_sha256": "64fd39bdcac2c0b965f162997bdb91779986125a78c534a77f155265462f0920",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/found-01-ar.mp3.b64",
+   "sha256": "cc74199e72b0d4ee56d15250521eee8e592efd8675e5d67b1476eb61f73d1572",
+   "lesson": "found-01",
+   "lang": "ar",
+   "mp3_sha256": "4eae3b1e0c06dc68681b570fc9ab7278cff3f5cd1652fea321d549783be955f1",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/found-01-en.mp3.b64",
+   "sha256": "dfbf9a064e874891cc7b46cfe626bb960366deb5c85127ee708636cdb4c5d9b5",
+   "lesson": "found-01",
+   "lang": "en",
+   "mp3_sha256": "0c11c3027391be1291eafb95c47a7bf20c1bc095246e9e49d10dac1d063914a3",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/found-02-ar.mp3.b64",
+   "sha256": "af397ef2c67663a99b8dce336ac305025292dac973010bc9cc32374e4987a655",
+   "lesson": "found-02",
+   "lang": "ar",
+   "mp3_sha256": "9fe7eca466fd0bdb8f54c5973fc4fc15294ff7d381bcca9ae92d45572e704297",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/found-02-en.mp3.b64",
+   "sha256": "32b0d02a9ef1df06a1f7068b8600279fd7f6696769223bf0ded27d14079e3549",
+   "lesson": "found-02",
+   "lang": "en",
+   "mp3_sha256": "93ac570d685f16b0252ae37a23c8326d5bb169677c63322a7a805ae701ba6952",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/home-01-en.mp3.b64",
+   "sha256": "382e323e010728f4bd77d36c6a8d2d74d5ebecdaf9b5a05ddd3259ca2c3daa10",
+   "lesson": "home-01",
+   "lang": "en",
+   "mp3_sha256": "85a6cbc16c15d4e8a09070f000f6f9e27f1d9883e0b224c562bbad6f6b6e86d0",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/home-02-en.mp3.b64",
+   "sha256": "6fe8795f1cf2230ed93e732ff95073dcde27f6420490e81a5cf507be40ca171c",
+   "lesson": "home-02",
+   "lang": "en",
+   "mp3_sha256": "1f75158045a86fdec002b49d89425c02a0c97ba84f933d99321f90ef102ebc73",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/micro-01-ar.mp3.b64",
+   "sha256": "b13159c0173835ac11ea26b92033c45556b3694d212222430bfa492cea9e014c",
+   "lesson": "micro-01",
+   "lang": "ar",
+   "mp3_sha256": "5b5a613118c4ac198ca0654f179967e2fe5e787e41914e0e531892f79b85b595",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/micro-01-en.mp3.b64",
+   "sha256": "755b8e9d49e6d7e900999559da4cded47882653c0fb4b3a1f1b05401828c6835",
+   "lesson": "micro-01",
+   "lang": "en",
+   "mp3_sha256": "4caf30a014e03f0d404acc88ae72e21e51d584cbd024533690fe1fc69a2cd2c4",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/micro-02-en.mp3.b64",
+   "sha256": "d4fb8a839182ef1d3b2bdc2feecae84ef4a686bf3418ae470bd0673c74ca7362",
+   "lesson": "micro-02",
+   "lang": "en",
+   "mp3_sha256": "7a19547eb73069ff8ad0a25ea1e8e1083c0a7d3d77070fb964f9f3139431ff25",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "2026-12-23 anchored+coverage"
+  },
+  {
+   "track": "audio/neph-01-ar.mp3.b64",
+   "sha256": "7393131fd7c885434b3589025bb9f407106eb7f255bd252c2da2a7320e18b69d",
+   "lesson": "neph-01",
+   "lang": "ar",
+   "mp3_sha256": "9567886d9f8e4df00fdbb1685b2830686c5754461f296e197b053525786987ec",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  },
+  {
+   "track": "audio/neph-02-ar.mp3.b64",
+   "sha256": "45c128119add3b324a535bd07132cb3eb6134291a7f4986546f59af49870473e",
+   "lesson": "neph-02",
+   "lang": "ar",
+   "mp3_sha256": "8f35dcb322150b190c504ce95313b1ed46d67a91a01634155aad2213fcecee60",
+   "reviewer": "Ahmed (owner, ordered 2026-12-23)",
+   "verification": "anchored-record"
+  }
+ ]
 }
