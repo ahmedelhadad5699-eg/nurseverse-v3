@@ -78,7 +78,10 @@
 // resumed poll/clinical-case draft restores as what it was.
 // v104 (2026-12-21): owner-only gate — every non-owner account is stopped
 // with 'The platform is currently under development.' (Ahmed's order).
-const SHELL_CACHE = 'nurseverse-v3-shell-v107';
+// v109 (2026-12-23): accumulated v108 community sync/safety, store,
+// messages, learning/search, bilingual offline page + notification-target
+// hardening, owner-gate fixes on Analytics/Certificates/Authoring.
+const SHELL_CACHE = 'nurseverse-v3-shell-v109';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -116,7 +119,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-9c99c435476ea06e52fd7123bccfde09.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-0d6ae901699c7c1ba84a5271cb8967cf.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -198,6 +201,29 @@ function offlineResponse() {
   });
 }
 
+// Navigation fallback when no shell is cached yet (first visit
+// offline): a bare English text line read as a broken site. This is
+// the locked identity (navy #04101F / cyan #00E5FF), English first
+// with Arabic underneath, and a real retry link — no script needed.
+function offlinePageResponse() {
+  const html =
+    '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+    '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<title>NurseVerse V3 — Offline</title></head>' +
+    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#04101F;color:#E8F4FF;font-family:system-ui,sans-serif;padding:24px;box-sizing:border-box">' +
+    '<main style="max-width:420px;text-align:center;border:1px solid rgba(0,229,255,.35);border-radius:20px;padding:32px 24px;background:#0A1B2E">' +
+    '<p style="color:#00E5FF;letter-spacing:2px;font-size:12px;font-weight:700;margin:0">NURSEVERSE V3</p>' +
+    '<h1 style="font-size:24px;margin:12px 0 8px">You are offline</h1>' +
+    '<p style="color:#8FB0CC;line-height:1.6;margin:0">NurseVerse has not been downloaded on this device yet. Reconnect once and open the app — after that, your lessons work offline.</p>' +
+    '<p dir="rtl" lang="ar" style="color:#8FB0CC;line-height:1.9;margin:12px 0 0">أنت غير متصل بالإنترنت. لم تُنزَّل NurseVerse على هذا الجهاز بعد — اتصل مرة واحدة وافتح التطبيق، وبعدها تعمل دروسك بدون إنترنت.</p>' +
+    '<p style="margin:24px 0 0"><a href="./" style="display:inline-block;background:#00E5FF;color:#04101F;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:24px">Try again · حاول مرة أخرى</a></p>' +
+    '</main></body></html>';
+  return new Response(html, {
+    status: 503,
+    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+  });
+}
+
 // Content types a route may cache. A 200 with the wrong type (HTML
 // error page for a .json, captive-portal page for audio) is returned
 // to the page but never stored, so it cannot poison later launches.
@@ -264,14 +290,35 @@ function stampedCopy(res) {
 // (or opens it) instead of doing nothing.
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
+  // Honour a target URL the notification carries (e.g. a lesson link),
+  // but only inside this app's scope: notification data must never
+  // become an open redirect to another site on the shared origin.
+  const scope = (self.registration && self.registration.scope) || self.location.href;
+  let target = scope;
+  try {
+    const raw = event.notification.data && event.notification.data.url;
+    if (typeof raw === 'string' && raw) {
+      const resolved = new URL(raw, scope);
+      if (resolved.href.startsWith(scope)) target = resolved.href;
+    }
+  } catch {
+    target = scope;
+  }
   event.waitUntil(
     self.clients
       .matchAll({ type: 'window', includeUncontrolled: true })
-      .then((clients) => {
-        for (const client of clients) {
-          if ('focus' in client) return client.focus();
+      .then(async (clients) => {
+        const inScope = clients.filter((client) => client.url.startsWith(scope));
+        for (const client of inScope) {
+          if (client.url === target && 'focus' in client) return client.focus();
         }
-        return self.clients.openWindow('./');
+        for (const client of inScope) {
+          if ('navigate' in client && 'focus' in client) {
+            await client.navigate(target).catch(() => undefined);
+            return client.focus();
+          }
+        }
+        return self.clients.openWindow(target);
       })
   );
 });
@@ -317,7 +364,7 @@ self.addEventListener('fetch', (event) => {
         );
         const cache = await cachePromise;
         const shell = (await cache.match('./index.html')) || (await cache.match('./'));
-        if (!shell) return network.catch(() => offlineResponse());
+        if (!shell) return network.catch(() => offlinePageResponse());
         const networkOrShell = network.catch(() => shell);
         // Explicit cache-bust link (?v=88): the learner was sent here
         // BECAUSE the cached shell is stale — never let the timeout
