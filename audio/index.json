@@ -1,1 +1,1564 @@
-{}
+{
+ "NV-L01-001": {
+  "ar": "audio/NV-L01-001-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 63,
+  "en": "audio/NV-L01-001-en.mp3.b64"
+ },
+ "NV-L01-002": {
+  "ar": "audio/NV-L01-002-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 63,
+  "en": "audio/NV-L01-002-en.mp3.b64"
+ },
+ "NV-L01-003": {
+  "ar": "audio/NV-L01-003-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 70,
+  "en": "audio/NV-L01-003-en.mp3.b64"
+ },
+ "NV-L01-004": {
+  "ar": "audio/NV-L01-004-ar.mp3.b64",
+  "durationAr": 47,
+  "durationEn": 64,
+  "en": "audio/NV-L01-004-en.mp3.b64"
+ },
+ "NV-L01-005": {
+  "ar": "audio/NV-L01-005-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 67,
+  "en": "audio/NV-L01-005-en.mp3.b64"
+ },
+ "NV-L01-006": {
+  "ar": "audio/NV-L01-006-ar.mp3.b64",
+  "durationAr": 45,
+  "durationEn": 59,
+  "en": "audio/NV-L01-006-en.mp3.b64"
+ },
+ "NV-L01-007": {
+  "ar": "audio/NV-L01-007-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 66,
+  "en": "audio/NV-L01-007-en.mp3.b64"
+ },
+ "NV-L01-008": {
+  "ar": "audio/NV-L01-008-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 63,
+  "en": "audio/NV-L01-008-en.mp3.b64"
+ },
+ "NV-L01-009": {
+  "ar": "audio/NV-L01-009-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 74,
+  "en": "audio/NV-L01-009-en.mp3.b64"
+ },
+ "NV-L01-010": {
+  "ar": "audio/NV-L01-010-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 65,
+  "en": "audio/NV-L01-010-en.mp3.b64"
+ },
+ "NV-L01-011": {
+  "ar": "audio/NV-L01-011-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 67,
+  "en": "audio/NV-L01-011-en.mp3.b64"
+ },
+ "NV-L01-012": {
+  "ar": "audio/NV-L01-012-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 65,
+  "en": "audio/NV-L01-012-en.mp3.b64"
+ },
+ "NV-L01-013": {
+  "ar": "audio/NV-L01-013-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 59,
+  "en": "audio/NV-L01-013-en.mp3.b64"
+ },
+ "NV-L01-014": {
+  "ar": "audio/NV-L01-014-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 63,
+  "en": "audio/NV-L01-014-en.mp3.b64"
+ },
+ "NV-L01-015": {
+  "ar": "audio/NV-L01-015-ar.mp3.b64",
+  "durationAr": 48,
+  "durationEn": 65,
+  "en": "audio/NV-L01-015-en.mp3.b64"
+ },
+ "NV-L01-016": {
+  "ar": "audio/NV-L01-016-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 67,
+  "en": "audio/NV-L01-016-en.mp3.b64"
+ },
+ "NV-L01-017": {
+  "ar": "audio/NV-L01-017-ar.mp3.b64",
+  "durationAr": 45,
+  "durationEn": 62,
+  "en": "audio/NV-L01-017-en.mp3.b64"
+ },
+ "NV-L01-018": {
+  "ar": "audio/NV-L01-018-ar.mp3.b64",
+  "durationAr": 47,
+  "durationEn": 68,
+  "en": "audio/NV-L01-018-en.mp3.b64"
+ },
+ "NV-L01-019": {
+  "ar": "audio/NV-L01-019-ar.mp3.b64",
+  "durationAr": 47,
+  "durationEn": 68,
+  "en": "audio/NV-L01-019-en.mp3.b64"
+ },
+ "NV-L01-020": {
+  "ar": "audio/NV-L01-020-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 71,
+  "en": "audio/NV-L01-020-en.mp3.b64"
+ },
+ "NV-L01-021": {
+  "ar": "audio/NV-L01-021-ar.mp3.b64",
+  "durationAr": 59,
+  "durationEn": 72,
+  "en": "audio/NV-L01-021-en.mp3.b64"
+ },
+ "NV-L01-022": {
+  "ar": "audio/NV-L01-022-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 70,
+  "en": "audio/NV-L01-022-en.mp3.b64"
+ },
+ "NV-L01-023": {
+  "ar": "audio/NV-L01-023-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 69,
+  "en": "audio/NV-L01-023-en.mp3.b64"
+ },
+ "NV-L01-024": {
+  "ar": "audio/NV-L01-024-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 66,
+  "en": "audio/NV-L01-024-en.mp3.b64"
+ },
+ "NV-L01-025": {
+  "ar": "audio/NV-L01-025-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 76,
+  "en": "audio/NV-L01-025-en.mp3.b64"
+ },
+ "NV-L01-026": {
+  "ar": "audio/NV-L01-026-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 74,
+  "en": "audio/NV-L01-026-en.mp3.b64"
+ },
+ "NV-L01-027": {
+  "ar": "audio/NV-L01-027-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 71,
+  "en": "audio/NV-L01-027-en.mp3.b64"
+ },
+ "NV-L01-028": {
+  "ar": "audio/NV-L01-028-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 71,
+  "en": "audio/NV-L01-028-en.mp3.b64"
+ },
+ "NV-L01-029": {
+  "ar": "audio/NV-L01-029-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 71,
+  "en": "audio/NV-L01-029-en.mp3.b64"
+ },
+ "NV-L01-030": {
+  "ar": "audio/NV-L01-030-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 70,
+  "en": "audio/NV-L01-030-en.mp3.b64"
+ },
+ "NV-L02-001": {
+  "ar": "audio/NV-L02-001-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 61,
+  "en": "audio/NV-L02-001-en.mp3.b64"
+ },
+ "NV-L02-002": {
+  "ar": "audio/NV-L02-002-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 62,
+  "en": "audio/NV-L02-002-en.mp3.b64"
+ },
+ "NV-L02-003": {
+  "ar": "audio/NV-L02-003-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 66,
+  "en": "audio/NV-L02-003-en.mp3.b64"
+ },
+ "NV-L02-004": {
+  "ar": "audio/NV-L02-004-ar.mp3.b64",
+  "durationAr": 48,
+  "durationEn": 65,
+  "en": "audio/NV-L02-004-en.mp3.b64"
+ },
+ "NV-L02-005": {
+  "durationEn": 61,
+  "en": "audio/NV-L02-005-en.mp3.b64"
+ },
+ "NV-L02-006": {
+  "durationEn": 65,
+  "en": "audio/NV-L02-006-en.mp3.b64"
+ },
+ "NV-L02-007": {
+  "ar": "audio/NV-L02-007-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 66,
+  "en": "audio/NV-L02-007-en.mp3.b64"
+ },
+ "NV-L02-008": {
+  "ar": "audio/NV-L02-008-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 64,
+  "en": "audio/NV-L02-008-en.mp3.b64"
+ },
+ "NV-L02-009": {
+  "ar": "audio/NV-L02-009-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 64,
+  "en": "audio/NV-L02-009-en.mp3.b64"
+ },
+ "NV-L02-010": {
+  "ar": "audio/NV-L02-010-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 76,
+  "en": "audio/NV-L02-010-en.mp3.b64"
+ },
+ "NV-L02-011": {
+  "ar": "audio/NV-L02-011-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 73,
+  "en": "audio/NV-L02-011-en.mp3.b64"
+ },
+ "NV-L02-012": {
+  "ar": "audio/NV-L02-012-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 72,
+  "en": "audio/NV-L02-012-en.mp3.b64"
+ },
+ "NV-L02-013": {
+  "ar": "audio/NV-L02-013-ar.mp3.b64",
+  "durationAr": 60,
+  "durationEn": 71,
+  "en": "audio/NV-L02-013-en.mp3.b64"
+ },
+ "NV-L02-014": {
+  "ar": "audio/NV-L02-014-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 79,
+  "en": "audio/NV-L02-014-en.mp3.b64"
+ },
+ "NV-L02-015": {
+  "ar": "audio/NV-L02-015-ar.mp3.b64",
+  "durationAr": 58,
+  "durationEn": 71,
+  "en": "audio/NV-L02-015-en.mp3.b64"
+ },
+ "NV-L02-016": {
+  "ar": "audio/NV-L02-016-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 66,
+  "en": "audio/NV-L02-016-en.mp3.b64"
+ },
+ "NV-L02-017": {
+  "ar": "audio/NV-L02-017-ar.mp3.b64",
+  "durationAr": 53
+ },
+ "NV-L02-018": {
+  "ar": "audio/NV-L02-018-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 72,
+  "en": "audio/NV-L02-018-en.mp3.b64"
+ },
+ "NV-L02-019": {
+  "ar": "audio/NV-L02-019-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 74,
+  "en": "audio/NV-L02-019-en.mp3.b64"
+ },
+ "NV-L02-020": {
+  "ar": "audio/NV-L02-020-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 77,
+  "en": "audio/NV-L02-020-en.mp3.b64"
+ },
+ "NV-L02-021": {
+  "ar": "audio/NV-L02-021-ar.mp3.b64",
+  "durationAr": 91,
+  "durationEn": 97,
+  "en": "audio/NV-L02-021-en.mp3.b64"
+ },
+ "NV-L02-022": {
+  "durationEn": 70,
+  "en": "audio/NV-L02-022-en.mp3.b64"
+ },
+ "NV-L02-023": {
+  "ar": "audio/NV-L02-023-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 74,
+  "en": "audio/NV-L02-023-en.mp3.b64"
+ },
+ "NV-L02-024": {
+  "ar": "audio/NV-L02-024-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 71,
+  "en": "audio/NV-L02-024-en.mp3.b64"
+ },
+ "NV-L02-025": {
+  "ar": "audio/NV-L02-025-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 64,
+  "en": "audio/NV-L02-025-en.mp3.b64"
+ },
+ "NV-L02-026": {
+  "ar": "audio/NV-L02-026-ar.mp3.b64",
+  "durationAr": 67,
+  "durationEn": 65,
+  "en": "audio/NV-L02-026-en.mp3.b64"
+ },
+ "NV-L02-027": {
+  "ar": "audio/NV-L02-027-ar.mp3.b64",
+  "durationAr": 70
+ },
+ "NV-L02-028": {
+  "ar": "audio/NV-L02-028-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 69,
+  "en": "audio/NV-L02-028-en.mp3.b64"
+ },
+ "NV-L02-029": {
+  "ar": "audio/NV-L02-029-ar.mp3.b64",
+  "durationAr": 58,
+  "durationEn": 77,
+  "en": "audio/NV-L02-029-en.mp3.b64"
+ },
+ "NV-L02-030": {
+  "ar": "audio/NV-L02-030-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 74,
+  "en": "audio/NV-L02-030-en.mp3.b64"
+ },
+ "NV-L02-031": {
+  "ar": "audio/NV-L02-031-ar.mp3.b64",
+  "durationAr": 60,
+  "durationEn": 78,
+  "en": "audio/NV-L02-031-en.mp3.b64"
+ },
+ "NV-L02-032": {
+  "ar": "audio/NV-L02-032-ar.mp3.b64",
+  "durationAr": 58,
+  "durationEn": 72,
+  "en": "audio/NV-L02-032-en.mp3.b64"
+ },
+ "NV-L03-001": {
+  "ar": "audio/NV-L03-001-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 70,
+  "en": "audio/NV-L03-001-en.mp3.b64"
+ },
+ "NV-L03-002": {
+  "ar": "audio/NV-L03-002-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 68,
+  "en": "audio/NV-L03-002-en.mp3.b64"
+ },
+ "NV-L03-003": {
+  "ar": "audio/NV-L03-003-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 74,
+  "en": "audio/NV-L03-003-en.mp3.b64"
+ },
+ "NV-L03-004": {
+  "durationEn": 76,
+  "en": "audio/NV-L03-004-en.mp3.b64"
+ },
+ "NV-L03-005": {
+  "durationEn": 69,
+  "en": "audio/NV-L03-005-en.mp3.b64"
+ },
+ "NV-L03-006": {
+  "ar": "audio/NV-L03-006-ar.mp3.b64",
+  "durationAr": 62,
+  "durationEn": 76,
+  "en": "audio/NV-L03-006-en.mp3.b64"
+ },
+ "NV-L03-007": {
+  "ar": "audio/NV-L03-007-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 77,
+  "en": "audio/NV-L03-007-en.mp3.b64"
+ },
+ "NV-L03-008": {
+  "ar": "audio/NV-L03-008-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 68,
+  "en": "audio/NV-L03-008-en.mp3.b64"
+ },
+ "NV-L03-009": {
+  "ar": "audio/NV-L03-009-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 70,
+  "en": "audio/NV-L03-009-en.mp3.b64"
+ },
+ "NV-L03-010": {
+  "ar": "audio/NV-L03-010-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 81,
+  "en": "audio/NV-L03-010-en.mp3.b64"
+ },
+ "NV-L03-011": {
+  "ar": "audio/NV-L03-011-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 72,
+  "en": "audio/NV-L03-011-en.mp3.b64"
+ },
+ "NV-L03-012": {
+  "ar": "audio/NV-L03-012-ar.mp3.b64",
+  "durationAr": 59,
+  "durationEn": 69,
+  "en": "audio/NV-L03-012-en.mp3.b64"
+ },
+ "NV-L03-013": {
+  "ar": "audio/NV-L03-013-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 67,
+  "en": "audio/NV-L03-013-en.mp3.b64"
+ },
+ "NV-L03-014": {
+  "ar": "audio/NV-L03-014-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 63,
+  "en": "audio/NV-L03-014-en.mp3.b64"
+ },
+ "NV-L03-015": {
+  "ar": "audio/NV-L03-015-ar.mp3.b64",
+  "durationAr": 58,
+  "durationEn": 69,
+  "en": "audio/NV-L03-015-en.mp3.b64"
+ },
+ "NV-L03-016": {
+  "ar": "audio/NV-L03-016-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 70,
+  "en": "audio/NV-L03-016-en.mp3.b64"
+ },
+ "NV-L03-017": {
+  "ar": "audio/NV-L03-017-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 70,
+  "en": "audio/NV-L03-017-en.mp3.b64"
+ },
+ "NV-L03-018": {
+  "ar": "audio/NV-L03-018-ar.mp3.b64",
+  "durationAr": 63,
+  "durationEn": 76,
+  "en": "audio/NV-L03-018-en.mp3.b64"
+ },
+ "NV-L03-019": {
+  "ar": "audio/NV-L03-019-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 64,
+  "en": "audio/NV-L03-019-en.mp3.b64"
+ },
+ "NV-L03-020": {
+  "ar": "audio/NV-L03-020-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 64,
+  "en": "audio/NV-L03-020-en.mp3.b64"
+ },
+ "NV-L03-021": {
+  "ar": "audio/NV-L03-021-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 69,
+  "en": "audio/NV-L03-021-en.mp3.b64"
+ },
+ "NV-L03-022": {
+  "ar": "audio/NV-L03-022-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 63,
+  "en": "audio/NV-L03-022-en.mp3.b64"
+ },
+ "NV-L03-023": {
+  "ar": "audio/NV-L03-023-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 68,
+  "en": "audio/NV-L03-023-en.mp3.b64"
+ },
+ "NV-L03-024": {
+  "ar": "audio/NV-L03-024-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 68,
+  "en": "audio/NV-L03-024-en.mp3.b64"
+ },
+ "NV-L03-025": {
+  "ar": "audio/NV-L03-025-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 68,
+  "en": "audio/NV-L03-025-en.mp3.b64"
+ },
+ "NV-L03-026": {
+  "durationEn": 73,
+  "en": "audio/NV-L03-026-en.mp3.b64"
+ },
+ "NV-L03-027": {
+  "ar": "audio/NV-L03-027-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 76,
+  "en": "audio/NV-L03-027-en.mp3.b64"
+ },
+ "NV-L03-028": {
+  "ar": "audio/NV-L03-028-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 75,
+  "en": "audio/NV-L03-028-en.mp3.b64"
+ },
+ "NV-L03-029": {
+  "ar": "audio/NV-L03-029-ar.mp3.b64",
+  "durationAr": 59,
+  "durationEn": 77,
+  "en": "audio/NV-L03-029-en.mp3.b64"
+ },
+ "NV-L03-030": {
+  "ar": "audio/NV-L03-030-ar.mp3.b64",
+  "durationAr": 56,
+  "durationEn": 66,
+  "en": "audio/NV-L03-030-en.mp3.b64"
+ },
+ "NV-L03-031": {
+  "ar": "audio/NV-L03-031-ar.mp3.b64",
+  "durationAr": 61,
+  "durationEn": 72,
+  "en": "audio/NV-L03-031-en.mp3.b64"
+ },
+ "NV-L03-032": {
+  "ar": "audio/NV-L03-032-ar.mp3.b64",
+  "durationAr": 58,
+  "durationEn": 66,
+  "en": "audio/NV-L03-032-en.mp3.b64"
+ },
+ "NV-L03-033": {
+  "ar": "audio/NV-L03-033-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 69,
+  "en": "audio/NV-L03-033-en.mp3.b64"
+ },
+ "NV-L03-034": {
+  "ar": "audio/NV-L03-034-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 74,
+  "en": "audio/NV-L03-034-en.mp3.b64"
+ },
+ "NV-L03-035": {
+  "ar": "audio/NV-L03-035-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 75,
+  "en": "audio/NV-L03-035-en.mp3.b64"
+ },
+ "NV-L03-036": {
+  "ar": "audio/NV-L03-036-ar.mp3.b64",
+  "durationAr": 55,
+  "durationEn": 75,
+  "en": "audio/NV-L03-036-en.mp3.b64"
+ },
+ "NV-L04-001": {
+  "ar": "audio/NV-L04-001-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 66,
+  "en": "audio/NV-L04-001-en.mp3.b64"
+ },
+ "NV-L04-002": {
+  "ar": "audio/NV-L04-002-ar.mp3.b64",
+  "durationAr": 48,
+  "durationEn": 60,
+  "en": "audio/NV-L04-002-en.mp3.b64"
+ },
+ "NV-L04-003": {
+  "ar": "audio/NV-L04-003-ar.mp3.b64",
+  "durationAr": 53,
+  "durationEn": 61,
+  "en": "audio/NV-L04-003-en.mp3.b64"
+ },
+ "NV-L04-004": {
+  "ar": "audio/NV-L04-004-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 57,
+  "en": "audio/NV-L04-004-en.mp3.b64"
+ },
+ "NV-L04-005": {
+  "ar": "audio/NV-L04-005-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 56,
+  "en": "audio/NV-L04-005-en.mp3.b64"
+ },
+ "NV-L04-006": {
+  "ar": "audio/NV-L04-006-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 57,
+  "en": "audio/NV-L04-006-en.mp3.b64"
+ },
+ "NV-L04-007": {
+  "ar": "audio/NV-L04-007-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 63,
+  "en": "audio/NV-L04-007-en.mp3.b64"
+ },
+ "NV-L04-008": {
+  "ar": "audio/NV-L04-008-ar.mp3.b64",
+  "durationAr": 49,
+  "durationEn": 69,
+  "en": "audio/NV-L04-008-en.mp3.b64"
+ },
+ "NV-L04-009": {
+  "ar": "audio/NV-L04-009-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 58,
+  "en": "audio/NV-L04-009-en.mp3.b64"
+ },
+ "NV-L04-010": {
+  "ar": "audio/NV-L04-010-ar.mp3.b64",
+  "durationAr": 54,
+  "durationEn": 57,
+  "en": "audio/NV-L04-010-en.mp3.b64"
+ },
+ "NV-L04-011": {
+  "ar": "audio/NV-L04-011-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 51,
+  "en": "audio/NV-L04-011-en.mp3.b64"
+ },
+ "NV-L04-012": {
+  "ar": "audio/NV-L04-012-ar.mp3.b64",
+  "durationAr": 48,
+  "durationEn": 72,
+  "en": "audio/NV-L04-012-en.mp3.b64"
+ },
+ "NV-L04-013": {
+  "ar": "audio/NV-L04-013-ar.mp3.b64",
+  "durationAr": 48,
+  "durationEn": 59,
+  "en": "audio/NV-L04-013-en.mp3.b64"
+ },
+ "NV-L04-014": {
+  "ar": "audio/NV-L04-014-ar.mp3.b64",
+  "durationAr": 42,
+  "durationEn": 54,
+  "en": "audio/NV-L04-014-en.mp3.b64"
+ },
+ "NV-L04-015": {
+  "ar": "audio/NV-L04-015-ar.mp3.b64",
+  "durationAr": 50,
+  "durationEn": 64,
+  "en": "audio/NV-L04-015-en.mp3.b64"
+ },
+ "NV-L04-016": {
+  "ar": "audio/NV-L04-016-ar.mp3.b64",
+  "durationAr": 47,
+  "durationEn": 58,
+  "en": "audio/NV-L04-016-en.mp3.b64"
+ },
+ "NV-L04-017": {
+  "ar": "audio/NV-L04-017-ar.mp3.b64",
+  "durationAr": 52,
+  "durationEn": 58,
+  "en": "audio/NV-L04-017-en.mp3.b64"
+ },
+ "NV-L04-018": {
+  "ar": "audio/NV-L04-018-ar.mp3.b64",
+  "durationAr": 46,
+  "durationEn": 55,
+  "en": "audio/NV-L04-018-en.mp3.b64"
+ },
+ "NV-L04-019": {
+  "ar": "audio/NV-L04-019-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 52,
+  "en": "audio/NV-L04-019-en.mp3.b64"
+ },
+ "NV-L04-020": {
+  "ar": "audio/NV-L04-020-ar.mp3.b64",
+  "durationAr": 44,
+  "durationEn": 50,
+  "en": "audio/NV-L04-020-en.mp3.b64"
+ },
+ "NV-L04-021": {
+  "durationEn": 61,
+  "en": "audio/NV-L04-021-en.mp3.b64"
+ },
+ "NV-L04-022": {
+  "ar": "audio/NV-L04-022-ar.mp3.b64",
+  "durationAr": 40,
+  "durationEn": 55,
+  "en": "audio/NV-L04-022-en.mp3.b64"
+ },
+ "NV-L04-023": {
+  "durationEn": 54,
+  "en": "audio/NV-L04-023-en.mp3.b64"
+ },
+ "NV-L04-024": {
+  "ar": "audio/NV-L04-024-ar.mp3.b64",
+  "durationAr": 45,
+  "durationEn": 61,
+  "en": "audio/NV-L04-024-en.mp3.b64"
+ },
+ "NV-L04-025": {
+  "ar": "audio/NV-L04-025-ar.mp3.b64",
+  "durationAr": 51,
+  "durationEn": 56,
+  "en": "audio/NV-L04-025-en.mp3.b64"
+ },
+ "NV-L04-026": {
+  "ar": "audio/NV-L04-026-ar.mp3.b64",
+  "durationAr": 42,
+  "durationEn": 57,
+  "en": "audio/NV-L04-026-en.mp3.b64"
+ },
+ "NV-L04-027": {
+  "durationEn": 51,
+  "en": "audio/NV-L04-027-en.mp3.b64"
+ },
+ "NV-L06-001": {
+  "ar": "audio/NV-L06-001-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L06-002": {
+  "ar": "audio/NV-L06-002-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L06-003": {
+  "ar": "audio/NV-L06-003-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L06-004": {
+  "ar": "audio/NV-L06-004-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L06-005": {
+  "ar": "audio/NV-L06-005-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L06-006": {
+  "ar": "audio/NV-L06-006-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L06-007": {
+  "ar": "audio/NV-L06-007-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L06-008": {
+  "ar": "audio/NV-L06-008-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L06-009": {
+  "ar": "audio/NV-L06-009-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L06-010": {
+  "ar": "audio/NV-L06-010-ar.mp3.b64",
+  "durationAr": 45
+ },
+ "NV-L06-011": {
+  "ar": "audio/NV-L06-011-ar.mp3.b64",
+  "durationAr": 47
+ },
+ "NV-L06-012": {
+  "ar": "audio/NV-L06-012-ar.mp3.b64",
+  "durationAr": 43
+ },
+ "NV-L06-013": {
+  "ar": "audio/NV-L06-013-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L06-014": {
+  "ar": "audio/NV-L06-014-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L06-015": {
+  "ar": "audio/NV-L06-015-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L06-016": {
+  "ar": "audio/NV-L06-016-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L06-017": {
+  "ar": "audio/NV-L06-017-ar.mp3.b64",
+  "durationAr": 45
+ },
+ "NV-L06-018": {
+  "ar": "audio/NV-L06-018-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L06-019": {
+  "ar": "audio/NV-L06-019-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L06-020": {
+  "ar": "audio/NV-L06-020-ar.mp3.b64",
+  "durationAr": 47
+ },
+ "NV-L08-019": {
+  "durationEn": 60,
+  "en": "audio/NV-L08-019-en.mp3.b64"
+ },
+ "NV-L08-020": {
+  "durationEn": 59,
+  "en": "audio/NV-L08-020-en.mp3.b64"
+ },
+ "NV-L08-021": {
+  "durationEn": 60,
+  "en": "audio/NV-L08-021-en.mp3.b64"
+ },
+ "NV-L08-022": {
+  "durationEn": 52,
+  "en": "audio/NV-L08-022-en.mp3.b64"
+ },
+ "NV-L08-023": {
+  "durationEn": 60,
+  "en": "audio/NV-L08-023-en.mp3.b64"
+ },
+ "NV-L08-024": {
+  "durationEn": 58,
+  "en": "audio/NV-L08-024-en.mp3.b64"
+ },
+ "NV-L08-025": {
+  "durationEn": 52,
+  "en": "audio/NV-L08-025-en.mp3.b64"
+ },
+ "NV-L08-026": {
+  "durationEn": 72,
+  "en": "audio/NV-L08-026-en.mp3.b64"
+ },
+ "NV-L08-027": {
+  "durationEn": 69,
+  "en": "audio/NV-L08-027-en.mp3.b64"
+ },
+ "NV-L08-028": {
+  "durationEn": 64,
+  "en": "audio/NV-L08-028-en.mp3.b64"
+ },
+ "NV-L08-029": {
+  "durationEn": 62,
+  "en": "audio/NV-L08-029-en.mp3.b64"
+ },
+ "NV-L08-030": {
+  "durationEn": 57,
+  "en": "audio/NV-L08-030-en.mp3.b64"
+ },
+ "NV-L08-031": {
+  "durationEn": 58,
+  "en": "audio/NV-L08-031-en.mp3.b64"
+ },
+ "NV-L08-032": {
+  "durationEn": 63,
+  "en": "audio/NV-L08-032-en.mp3.b64"
+ },
+ "NV-L08-033": {
+  "durationEn": 54,
+  "en": "audio/NV-L08-033-en.mp3.b64"
+ },
+ "NV-L08-034": {
+  "durationEn": 62,
+  "en": "audio/NV-L08-034-en.mp3.b64"
+ },
+ "NV-L08-035": {
+  "durationEn": 61,
+  "en": "audio/NV-L08-035-en.mp3.b64"
+ },
+ "NV-L08-036": {
+  "durationEn": 68,
+  "en": "audio/NV-L08-036-en.mp3.b64"
+ },
+ "NV-L08-037": {
+  "durationEn": 59,
+  "en": "audio/NV-L08-037-en.mp3.b64"
+ },
+ "NV-L08-038": {
+  "durationEn": 59,
+  "en": "audio/NV-L08-038-en.mp3.b64"
+ },
+ "NV-L09-001": {
+  "durationEn": 58,
+  "en": "audio/NV-L09-001-en.mp3.b64"
+ },
+ "NV-L09-002": {
+  "durationEn": 65,
+  "en": "audio/NV-L09-002-en.mp3.b64"
+ },
+ "NV-L09-003": {
+  "durationEn": 61,
+  "en": "audio/NV-L09-003-en.mp3.b64"
+ },
+ "NV-L09-004": {
+  "durationEn": 66,
+  "en": "audio/NV-L09-004-en.mp3.b64"
+ },
+ "NV-L09-005": {
+  "durationEn": 66,
+  "en": "audio/NV-L09-005-en.mp3.b64"
+ },
+ "NV-L09-006": {
+  "durationEn": 62,
+  "en": "audio/NV-L09-006-en.mp3.b64"
+ },
+ "NV-L09-007": {
+  "durationEn": 63,
+  "en": "audio/NV-L09-007-en.mp3.b64"
+ },
+ "NV-L09-008": {
+  "durationEn": 59,
+  "en": "audio/NV-L09-008-en.mp3.b64"
+ },
+ "NV-L09-009": {
+  "durationEn": 57,
+  "en": "audio/NV-L09-009-en.mp3.b64"
+ },
+ "NV-L09-010": {
+  "durationEn": 62,
+  "en": "audio/NV-L09-010-en.mp3.b64"
+ },
+ "NV-L09-011": {
+  "durationEn": 66,
+  "en": "audio/NV-L09-011-en.mp3.b64"
+ },
+ "NV-L09-012": {
+  "durationEn": 59,
+  "en": "audio/NV-L09-012-en.mp3.b64"
+ },
+ "NV-L09-013": {
+  "durationEn": 66,
+  "en": "audio/NV-L09-013-en.mp3.b64"
+ },
+ "NV-L09-014": {
+  "durationEn": 60,
+  "en": "audio/NV-L09-014-en.mp3.b64"
+ },
+ "NV-L09-015": {
+  "durationEn": 56,
+  "en": "audio/NV-L09-015-en.mp3.b64"
+ },
+ "NV-L09-016": {
+  "durationEn": 55,
+  "en": "audio/NV-L09-016-en.mp3.b64"
+ },
+ "NV-L09-017": {
+  "durationEn": 55,
+  "en": "audio/NV-L09-017-en.mp3.b64"
+ },
+ "NV-L09-018": {
+  "durationEn": 61,
+  "en": "audio/NV-L09-018-en.mp3.b64"
+ },
+ "NV-L09-019": {
+  "durationEn": 68,
+  "en": "audio/NV-L09-019-en.mp3.b64"
+ },
+ "NV-L09-020": {
+  "durationEn": 68,
+  "en": "audio/NV-L09-020-en.mp3.b64"
+ },
+ "NV-L10-021": {
+  "ar": "audio/NV-L10-021-ar.mp3.b64",
+  "durationAr": 43
+ },
+ "NV-L10-022": {
+  "ar": "audio/NV-L10-022-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L10-023": {
+  "ar": "audio/NV-L10-023-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L10-024": {
+  "ar": "audio/NV-L10-024-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L10-025": {
+  "ar": "audio/NV-L10-025-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L10-026": {
+  "ar": "audio/NV-L10-026-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L10-027": {
+  "ar": "audio/NV-L10-027-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L10-028": {
+  "ar": "audio/NV-L10-028-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L10-029": {
+  "ar": "audio/NV-L10-029-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L10-030": {
+  "ar": "audio/NV-L10-030-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L10-031": {
+  "ar": "audio/NV-L10-031-ar.mp3.b64",
+  "durationAr": 36
+ },
+ "NV-L10-032": {
+  "ar": "audio/NV-L10-032-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L10-033": {
+  "ar": "audio/NV-L10-033-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L10-034": {
+  "ar": "audio/NV-L10-034-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L10-035": {
+  "ar": "audio/NV-L10-035-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L10-036": {
+  "ar": "audio/NV-L10-036-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L10-037": {
+  "ar": "audio/NV-L10-037-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L10-038": {
+  "ar": "audio/NV-L10-038-ar.mp3.b64",
+  "durationAr": 45
+ },
+ "NV-L10-039": {
+  "ar": "audio/NV-L10-039-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L10-040": {
+  "ar": "audio/NV-L10-040-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L11-001": {
+  "ar": "audio/NV-L11-001-ar.mp3.b64",
+  "durationAr": 37
+ },
+ "NV-L11-002": {
+  "ar": "audio/NV-L11-002-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L11-003": {
+  "ar": "audio/NV-L11-003-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L11-004": {
+  "ar": "audio/NV-L11-004-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L11-005": {
+  "ar": "audio/NV-L11-005-ar.mp3.b64",
+  "durationAr": 47
+ },
+ "NV-L11-006": {
+  "ar": "audio/NV-L11-006-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L11-007": {
+  "ar": "audio/NV-L11-007-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L11-008": {
+  "ar": "audio/NV-L11-008-ar.mp3.b64",
+  "durationAr": 45
+ },
+ "NV-L11-009": {
+  "ar": "audio/NV-L11-009-ar.mp3.b64",
+  "durationAr": 43
+ },
+ "NV-L11-010": {
+  "ar": "audio/NV-L11-010-ar.mp3.b64",
+  "durationAr": 43
+ },
+ "NV-L11-011": {
+  "ar": "audio/NV-L11-011-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L11-012": {
+  "ar": "audio/NV-L11-012-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L11-013": {
+  "ar": "audio/NV-L11-013-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L11-014": {
+  "ar": "audio/NV-L11-014-ar.mp3.b64",
+  "durationAr": 50
+ },
+ "NV-L11-015": {
+  "ar": "audio/NV-L11-015-ar.mp3.b64",
+  "durationAr": 49
+ },
+ "NV-L11-016": {
+  "ar": "audio/NV-L11-016-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L11-017": {
+  "ar": "audio/NV-L11-017-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L11-018": {
+  "ar": "audio/NV-L11-018-ar.mp3.b64",
+  "durationAr": 45
+ },
+ "NV-L12-001": {
+  "ar": "audio/NV-L12-001-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L12-002": {
+  "ar": "audio/NV-L12-002-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L12-003": {
+  "ar": "audio/NV-L12-003-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L12-004": {
+  "ar": "audio/NV-L12-004-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L12-005": {
+  "ar": "audio/NV-L12-005-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L12-006": {
+  "ar": "audio/NV-L12-006-ar.mp3.b64",
+  "durationAr": 36
+ },
+ "NV-L12-007": {
+  "ar": "audio/NV-L12-007-ar.mp3.b64",
+  "durationAr": 37
+ },
+ "NV-L12-008": {
+  "ar": "audio/NV-L12-008-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L12-009": {
+  "ar": "audio/NV-L12-009-ar.mp3.b64",
+  "durationAr": 37
+ },
+ "NV-L12-010": {
+  "ar": "audio/NV-L12-010-ar.mp3.b64",
+  "durationAr": 38
+ },
+ "NV-L12-011": {
+  "ar": "audio/NV-L12-011-ar.mp3.b64",
+  "durationAr": 37
+ },
+ "NV-L12-012": {
+  "ar": "audio/NV-L12-012-ar.mp3.b64",
+  "durationAr": 37
+ },
+ "NV-L12-013": {
+  "ar": "audio/NV-L12-013-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L12-014": {
+  "ar": "audio/NV-L12-014-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L12-015": {
+  "ar": "audio/NV-L12-015-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L12-016": {
+  "ar": "audio/NV-L12-016-ar.mp3.b64",
+  "durationAr": 43
+ },
+ "NV-L12-017": {
+  "ar": "audio/NV-L12-017-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L12-018": {
+  "ar": "audio/NV-L12-018-ar.mp3.b64",
+  "durationAr": 36
+ },
+ "NV-L12-019": {
+  "ar": "audio/NV-L12-019-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L12-020": {
+  "ar": "audio/NV-L12-020-ar.mp3.b64",
+  "durationAr": 40
+ },
+ "NV-L13-001": {
+  "durationEn": 75,
+  "en": "audio/NV-L13-001-en.mp3.b64"
+ },
+ "NV-L13-002": {
+  "durationEn": 65,
+  "en": "audio/NV-L13-002-en.mp3.b64"
+ },
+ "NV-L13-003": {
+  "durationEn": 69,
+  "en": "audio/NV-L13-003-en.mp3.b64"
+ },
+ "NV-L13-004": {
+  "durationEn": 56,
+  "en": "audio/NV-L13-004-en.mp3.b64"
+ },
+ "NV-L13-005": {
+  "durationEn": 66,
+  "en": "audio/NV-L13-005-en.mp3.b64"
+ },
+ "NV-L13-006": {
+  "durationEn": 56,
+  "en": "audio/NV-L13-006-en.mp3.b64"
+ },
+ "NV-L13-007": {
+  "durationEn": 59,
+  "en": "audio/NV-L13-007-en.mp3.b64"
+ },
+ "NV-L13-008": {
+  "durationEn": 56,
+  "en": "audio/NV-L13-008-en.mp3.b64"
+ },
+ "NV-L13-009": {
+  "durationEn": 57,
+  "en": "audio/NV-L13-009-en.mp3.b64"
+ },
+ "NV-L13-010": {
+  "durationEn": 63,
+  "en": "audio/NV-L13-010-en.mp3.b64"
+ },
+ "NV-L13-011": {
+  "durationEn": 60,
+  "en": "audio/NV-L13-011-en.mp3.b64"
+ },
+ "NV-L13-012": {
+  "durationEn": 57,
+  "en": "audio/NV-L13-012-en.mp3.b64"
+ },
+ "NV-L13-013": {
+  "durationEn": 61,
+  "en": "audio/NV-L13-013-en.mp3.b64"
+ },
+ "NV-L13-014": {
+  "durationEn": 64,
+  "en": "audio/NV-L13-014-en.mp3.b64"
+ },
+ "NV-L13-015": {
+  "durationEn": 64,
+  "en": "audio/NV-L13-015-en.mp3.b64"
+ },
+ "NV-L13-016": {
+  "durationEn": 61,
+  "en": "audio/NV-L13-016-en.mp3.b64"
+ },
+ "NV-L13-017": {
+  "durationEn": 53,
+  "en": "audio/NV-L13-017-en.mp3.b64"
+ },
+ "NV-L13-018": {
+  "durationEn": 53,
+  "en": "audio/NV-L13-018-en.mp3.b64"
+ },
+ "NV-L15-019": {
+  "durationEn": 67,
+  "en": "audio/NV-L15-019-en.mp3.b64"
+ },
+ "NV-L15-020": {
+  "durationEn": 64,
+  "en": "audio/NV-L15-020-en.mp3.b64"
+ },
+ "NV-L15-021": {
+  "durationEn": 72,
+  "en": "audio/NV-L15-021-en.mp3.b64"
+ },
+ "NV-L15-022": {
+  "durationEn": 64,
+  "en": "audio/NV-L15-022-en.mp3.b64"
+ },
+ "NV-L15-023": {
+  "durationEn": 61,
+  "en": "audio/NV-L15-023-en.mp3.b64"
+ },
+ "NV-L15-024": {
+  "durationEn": 56,
+  "en": "audio/NV-L15-024-en.mp3.b64"
+ },
+ "NV-L15-025": {
+  "durationEn": 58,
+  "en": "audio/NV-L15-025-en.mp3.b64"
+ },
+ "NV-L15-026": {
+  "durationEn": 61,
+  "en": "audio/NV-L15-026-en.mp3.b64"
+ },
+ "NV-L15-027": {
+  "durationEn": 60,
+  "en": "audio/NV-L15-027-en.mp3.b64"
+ },
+ "NV-L15-028": {
+  "durationEn": 61,
+  "en": "audio/NV-L15-028-en.mp3.b64"
+ },
+ "NV-L15-029": {
+  "durationEn": 74,
+  "en": "audio/NV-L15-029-en.mp3.b64"
+ },
+ "NV-L15-030": {
+  "durationEn": 72,
+  "en": "audio/NV-L15-030-en.mp3.b64"
+ },
+ "NV-L15-031": {
+  "durationEn": 65,
+  "en": "audio/NV-L15-031-en.mp3.b64"
+ },
+ "NV-L15-032": {
+  "durationEn": 66,
+  "en": "audio/NV-L15-032-en.mp3.b64"
+ },
+ "NV-L15-033": {
+  "durationEn": 63,
+  "en": "audio/NV-L15-033-en.mp3.b64"
+ },
+ "NV-L15-034": {
+  "durationEn": 63,
+  "en": "audio/NV-L15-034-en.mp3.b64"
+ },
+ "NV-L15-035": {
+  "durationEn": 61,
+  "en": "audio/NV-L15-035-en.mp3.b64"
+ },
+ "NV-L15-036": {
+  "durationEn": 70,
+  "en": "audio/NV-L15-036-en.mp3.b64"
+ },
+ "NV-L15-037": {
+  "durationEn": 60,
+  "en": "audio/NV-L15-037-en.mp3.b64"
+ },
+ "NV-L15-038": {
+  "durationEn": 59,
+  "en": "audio/NV-L15-038-en.mp3.b64"
+ },
+ "NV-L16-001": {
+  "durationEn": 60,
+  "en": "audio/NV-L16-001-en.mp3.b64"
+ },
+ "NV-L16-002": {
+  "durationEn": 62,
+  "en": "audio/NV-L16-002-en.mp3.b64"
+ },
+ "NV-L16-003": {
+  "durationEn": 55,
+  "en": "audio/NV-L16-003-en.mp3.b64"
+ },
+ "NV-L16-004": {
+  "durationEn": 61,
+  "en": "audio/NV-L16-004-en.mp3.b64"
+ },
+ "NV-L16-005": {
+  "durationEn": 59,
+  "en": "audio/NV-L16-005-en.mp3.b64"
+ },
+ "NV-L16-006": {
+  "durationEn": 50,
+  "en": "audio/NV-L16-006-en.mp3.b64"
+ },
+ "NV-L16-007": {
+  "durationEn": 54,
+  "en": "audio/NV-L16-007-en.mp3.b64"
+ },
+ "NV-L16-008": {
+  "durationEn": 63,
+  "en": "audio/NV-L16-008-en.mp3.b64"
+ },
+ "NV-L16-009": {
+  "durationEn": 55,
+  "en": "audio/NV-L16-009-en.mp3.b64"
+ },
+ "NV-L16-010": {
+  "durationEn": 58,
+  "en": "audio/NV-L16-010-en.mp3.b64"
+ },
+ "NV-L16-011": {
+  "durationEn": 52,
+  "en": "audio/NV-L16-011-en.mp3.b64"
+ },
+ "NV-L16-012": {
+  "durationEn": 49,
+  "en": "audio/NV-L16-012-en.mp3.b64"
+ },
+ "NV-L16-013": {
+  "durationEn": 47,
+  "en": "audio/NV-L16-013-en.mp3.b64"
+ },
+ "NV-L16-014": {
+  "durationEn": 49,
+  "en": "audio/NV-L16-014-en.mp3.b64"
+ },
+ "NV-L16-015": {
+  "durationEn": 50,
+  "en": "audio/NV-L16-015-en.mp3.b64"
+ },
+ "NV-L16-016": {
+  "durationEn": 56,
+  "en": "audio/NV-L16-016-en.mp3.b64"
+ },
+ "NV-L16-017": {
+  "durationEn": 56,
+  "en": "audio/NV-L16-017-en.mp3.b64"
+ },
+ "NV-L16-018": {
+  "durationEn": 52,
+  "en": "audio/NV-L16-018-en.mp3.b64"
+ },
+ "NV-L16-019": {
+  "durationEn": 53,
+  "en": "audio/NV-L16-019-en.mp3.b64"
+ },
+ "NV-L16-020": {
+  "durationEn": 55,
+  "en": "audio/NV-L16-020-en.mp3.b64"
+ },
+ "NV-L18-001": {
+  "ar": "audio/NV-L18-001-ar.mp3.b64",
+  "durationAr": 56
+ },
+ "NV-L18-002": {
+  "ar": "audio/NV-L18-002-ar.mp3.b64",
+  "durationAr": 47
+ },
+ "NV-L18-003": {
+  "ar": "audio/NV-L18-003-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L18-004": {
+  "ar": "audio/NV-L18-004-ar.mp3.b64",
+  "durationAr": 48
+ },
+ "NV-L18-005": {
+  "ar": "audio/NV-L18-005-ar.mp3.b64",
+  "durationAr": 39
+ },
+ "NV-L18-006": {
+  "ar": "audio/NV-L18-006-ar.mp3.b64",
+  "durationAr": 42
+ },
+ "NV-L18-007": {
+  "ar": "audio/NV-L18-007-ar.mp3.b64",
+  "durationAr": 44
+ },
+ "NV-L18-008": {
+  "ar": "audio/NV-L18-008-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L18-009": {
+  "ar": "audio/NV-L18-009-ar.mp3.b64",
+  "durationAr": 41
+ },
+ "NV-L18-010": {
+  "ar": "audio/NV-L18-010-ar.mp3.b64",
+  "durationAr": 54
+ },
+ "NV-L18-011": {
+  "ar": "audio/NV-L18-011-ar.mp3.b64",
+  "durationAr": 56
+ },
+ "NV-L18-012": {
+  "ar": "audio/NV-L18-012-ar.mp3.b64",
+  "durationAr": 49
+ },
+ "NV-L18-013": {
+  "ar": "audio/NV-L18-013-ar.mp3.b64",
+  "durationAr": 51
+ },
+ "NV-L18-014": {
+  "ar": "audio/NV-L18-014-ar.mp3.b64",
+  "durationAr": 53
+ },
+ "NV-L18-015": {
+  "ar": "audio/NV-L18-015-ar.mp3.b64",
+  "durationAr": 51
+ },
+ "NV-L18-016": {
+  "ar": "audio/NV-L18-016-ar.mp3.b64",
+  "durationAr": 46
+ },
+ "NV-L18-017": {
+  "ar": "audio/NV-L18-017-ar.mp3.b64",
+  "durationAr": 56
+ },
+ "NV-L18-018": {
+  "ar": "audio/NV-L18-018-ar.mp3.b64",
+  "durationAr": 55
+ },
+ "NV-L18-019": {
+  "ar": "audio/NV-L18-019-ar.mp3.b64",
+  "durationAr": 50
+ },
+ "NV-L18-020": {
+  "ar": "audio/NV-L18-020-ar.mp3.b64",
+  "durationAr": 55
+ },
+ "anat-01": {
+  "ar": "audio/anat-01-ar.mp3.b64",
+  "durationAr": 57,
+  "durationEn": 64,
+  "en": "audio/anat-01-en.mp3.b64"
+ },
+ "anat-02": {
+  "ar": "audio/anat-02-ar.mp3.b64",
+  "durationAr": 66,
+  "durationEn": 87,
+  "en": "audio/anat-02-en.mp3.b64"
+ },
+ "found-01": {
+  "ar": "audio/found-01-ar.mp3.b64",
+  "durationAr": 65,
+  "durationEn": 79,
+  "en": "audio/found-01-en.mp3.b64"
+ },
+ "found-02": {
+  "ar": "audio/found-02-ar.mp3.b64",
+  "durationAr": 94,
+  "durationEn": 94,
+  "en": "audio/found-02-en.mp3.b64"
+ },
+ "home-01": {
+  "durationEn": 63,
+  "en": "audio/home-01-en.mp3.b64"
+ },
+ "home-02": {
+  "durationEn": 68,
+  "en": "audio/home-02-en.mp3.b64"
+ },
+ "micro-01": {
+  "ar": "audio/micro-01-ar.mp3.b64",
+  "durationAr": 67,
+  "durationEn": 70,
+  "en": "audio/micro-01-en.mp3.b64"
+ },
+ "micro-02": {
+  "durationEn": 70,
+  "en": "audio/micro-02-en.mp3.b64"
+ },
+ "neph-01": {
+  "ar": "audio/neph-01-ar.mp3.b64",
+  "durationAr": 57
+ },
+ "neph-02": {
+  "ar": "audio/neph-02-ar.mp3.b64",
+  "durationAr": 50
+ }
+}
