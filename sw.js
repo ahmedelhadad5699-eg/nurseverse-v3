@@ -81,7 +81,32 @@
 // v109 (2026-12-23): accumulated v108 community sync/safety, store,
 // messages, learning/search, bilingual offline page + notification-target
 // hardening, owner-gate fixes on Analytics/Certificates/Authoring.
-const SHELL_CACHE = 'nurseverse-v3-shell-v109';
+// v110 (2026-12-23): accumulated post-v109 integrity fixes (community,
+// certificates, instructor, authoring, analytics, review, exam,
+// calculator, quiz/clinical-case double-tap score guards).
+// v111 (2026-12-24): flashcard deck run integrity — frozen due-list
+// snapshot in review mode, double-tap grade guard, fresh run on deck
+// switch. Includes the unpublished v110 fixes above.
+// v112 (2026-12-24): brand logo embedded as data URI for web — the
+// binary logo.png never reached gh-pages, so boot/loading/owner-gate,
+// kit2 Logo, shell header and store brand row showed a broken image.
+// v113 (2026-12-24): Community/DiseaseDetail chunks (<=256 KB) join the
+// background prefetch last, after every <=128 KB screen chunk.
+// v114 (2026-12-24): per-screen error boundary for eager screens too —
+// a render crash in a tab/auth/lesson screen no longer takes the
+// whole shell down with it.
+// v115 (2026-12-25): coded welcome screen — the owner-rejected raster
+// design image (binary never on gh-pages) no longer gates the front door.
+// v116 (2026-12-25): shell polling (version check, SW update check,
+// chunk prefetch) pauses while hidden/offline and resumes on
+// visible/online — no mobile-data burn in the background. Bump
+// purges the v115 shell so phones pick up the new shell scripts.
+// v117 (2026-12-25): instant static boot splash in the shell HTML —
+// first paint on slow data is the locked navy/cyan identity with a
+// loading ring instead of a blank navy page while the entry bundle
+// downloads; removed on app mount, 45s hard fallback. Bump purges
+// the v116 shell so phones pick up the new shell HTML/scripts.
+const SHELL_CACHE = 'nurseverse-v3-shell-v117';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -119,7 +144,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-0d6ae901699c7c1ba84a5271cb8967cf.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf","/nurseverse-v3/assets/assets/brand/logo.58e42c8c89217564f94bfcf233379ac1.png"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-1f52f5782b8783ab013a0e6855fa5c2b.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
