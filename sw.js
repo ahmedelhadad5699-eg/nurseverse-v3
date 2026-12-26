@@ -106,7 +106,14 @@
 // loading ring instead of a blank navy page while the entry bundle
 // downloads; removed on app mount, 45s hard fallback. Bump purges
 // the v116 shell so phones pick up the new shell HTML/scripts.
-const SHELL_CACHE = 'nurseverse-v3-shell-v117';
+// v118 (2026-12-25): PWA home-screen shortcuts (manifest shortcuts ->
+// ?go=community|quizzes|flashcards|dictionary) land on the real
+// screens via an allowlist; signed-out learners still hit Welcome.
+// Bump purges the v117 shell so phones pick up the new manifest/entry.
+// v119 (2026-12-26): brand mark platform-split (brandMark.web.ts data
+// URI) so the web bundle no longer references the binary
+// icon-transparent.png that 404'd live. Bump purges the v118 shell.
+const SHELL_CACHE = 'nurseverse-v3-shell-v119';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -144,7 +151,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-1f52f5782b8783ab013a0e6855fa5c2b.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-32397a3e7bc390d530ac0d842c4d40f1.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
