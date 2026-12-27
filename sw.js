@@ -127,7 +127,7 @@
 // v122 (2026-12-27): owner revert — Welcome and theme font tokens back
 // exactly to the approved pre-measures v119 layout/sizes. Bump purges
 // the v121 shell so phones pick up the reverted entry immediately.
-const SHELL_CACHE = 'nurseverse-v3-shell-v123';
+const SHELL_CACHE = 'nurseverse-v3-shell-v124';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
