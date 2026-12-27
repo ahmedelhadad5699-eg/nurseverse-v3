@@ -113,6 +113,14 @@
 // v119 (2026-12-26): brand mark platform-split (brandMark.web.ts data
 // URI) so the web bundle no longer references the binary
 // icon-transparent.png that 404'd live. Bump purges the v118 shell.
+// v120 (2026-12-26): SW-only loading/freshness tuning (faster cached
+// shell on slow networks — instant on 2G/save-data, see navTimeoutMs;
+// audio/content indexes revalidate in 15 min
+// so newly published verified narration reaches learners the same
+// session). No SHELL_CACHE bump on purpose: shell HTML/scripts are
+// unchanged, and a bump would purge every prefetched screen chunk
+// (~1.35 MB re-download) for a worker-logic-only change. The byte
+// change alone triggers the normal SW update check.
 const SHELL_CACHE = 'nurseverse-v3-shell-v119';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
@@ -125,7 +133,25 @@ const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './pri
 // dead 4G) must not hold a learner with a cached shell hostage:
 // after this long the cached shell serves and the network response,
 // if it eventually arrives, still refreshes the cached shell.
-const NAV_TIMEOUT_MS = 4000;
+// 2500, not 4000 (v120): a returning learner on slow 4G stared at a
+// blank wait for 4s before the cached shell served, even though the
+// shell + entry are already on the device. The fresh shell still
+// refreshes the cache in the background and the page-side version
+// check reloads once if a new build landed meanwhile.
+const NAV_TIMEOUT_MS = 2500;
+// On a 2G-class connection (or save-data) even 2.5s is pure blank
+// wait: the fresh shell cannot realistically beat the cached one, so
+// serve the cached shell instantly. Freshness is not lost — the
+// network fetch still refreshes the cached shell under waitUntil,
+// the page-side version check reloads with ?v=<build> if a new build
+// landed (and ?v= navigations always wait for the network below),
+// and the SW update check still runs. Browsers without
+// navigator.connection (Safari) keep the plain 2.5s race.
+function navTimeoutMs() {
+  const conn = (self.navigator && self.navigator.connection) || {};
+  if (conn.saveData || /^(slow-)?2g$/.test(conn.effectiveType || '')) return 0;
+  return NAV_TIMEOUT_MS;
+}
 // Stale-while-revalidate freshness windows. Without one, EVERY open
 // of a downloaded lesson re-downloaded its whole content chunk
 // (~0.8-1.4 MB JSON) in the background, competing with the audio /
@@ -134,6 +160,14 @@ const NAV_TIMEOUT_MS = 4000;
 // before, so unhashed chunks still never pin stale curriculum for
 // more than a few hours. Legal/manifest get a shorter window.
 const CONTENT_MAX_AGE_MS = 6 * 60 * 60 * 1000;
+// v120: the small indexes that POINT at content (audio/index.json,
+// content/manifest.json) revalidate after 15 minutes, not 6 hours.
+// Under the 6h window a learner who opened a lesson shortly before a
+// narration publish kept the old track index for hours with no
+// revalidation triggered, so newly verified tracks stayed invisible
+// ("voice still not complete"). Both files are tiny, SWR still serves
+// the cached copy instantly, and the big chunks keep the 6h window.
+const INDEX_MAX_AGE_MS = 15 * 60 * 1000;
 // Narration audio: SWR with a 7-day freshness window. Cache-first
 // forever meant a corrected re-recording never reached a learner who
 // had already heard the old track; inside the window playback is
@@ -403,6 +437,9 @@ self.addEventListener('fetch', (event) => {
         // race serve that stale shell again; wait for the network,
         // cached shell only if the network actually fails.
         if (url.searchParams.has('v')) return networkOrShell;
+        // 2G / save-data: cached shell now, network refreshes the
+        // cache in the background (see navTimeoutMs).
+        if (navTimeoutMs() === 0) return shell;
         if (typeof setTimeout !== 'function') return networkOrShell;
         // Hung network + cached shell: serve the shell after
         // NAV_TIMEOUT_MS instead of a blank wait. A fast network
@@ -429,7 +466,18 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.pathname.includes('/content/') || url.pathname.endsWith('/audio/index.json')) {
+  if (
+    url.pathname.endsWith('/audio/index.json') ||
+    url.pathname.endsWith('/content/manifest.json')
+  ) {
+    staleWhileRevalidate(event, CONTENT_CACHE, INDEX_MAX_AGE_MS, [
+      'application/json',
+      'text/plain',
+    ]);
+    return;
+  }
+
+  if (url.pathname.includes('/content/')) {
     staleWhileRevalidate(event, CONTENT_CACHE, CONTENT_MAX_AGE_MS, ['application/json', 'text/plain']);
     return;
   }
