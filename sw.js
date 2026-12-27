@@ -121,10 +121,13 @@
 // unchanged, and a bump would purge every prefetched screen chunk
 // (~1.35 MB re-download) for a worker-logic-only change. The byte
 // change alone triggers the normal SW update check.
-// v121 (2026-12-27): restored Welcome interface at original Android-
-// suitable professional sizes (Ahmed approved preview). Bump purges
-// the v119 shell so phones pick up the new entry/Welcome layout.
-const SHELL_CACHE = 'nurseverse-v3-shell-v121';
+// v121 (2026-12-27): Welcome global-measures/distribution layout —
+// REJECTED by Ahmed on his phone the same day («رجع واجهه المنصة زى
+// الاول خالص»).
+// v122 (2026-12-27): owner revert — Welcome and theme font tokens back
+// exactly to the approved pre-measures v119 layout/sizes. Bump purges
+// the v121 shell so phones pick up the reverted entry immediately.
+const SHELL_CACHE = 'nurseverse-v3-shell-v122';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -188,7 +191,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-6bce3a466d70c23df41e8af409ceb058.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-4cf1a08f878b9bb1e3c217e6e3f72c4d.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
