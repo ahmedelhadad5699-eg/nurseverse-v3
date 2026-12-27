@@ -153,9 +153,17 @@ const NAV_TIMEOUT_MS = 2500;
 // landed (and ?v= navigations always wait for the network below),
 // and the SW update check still runs. Browsers without
 // navigator.connection (Safari) keep the plain 2.5s race.
+// v125 (2026-12-27): 3G gets a shorter race (1200ms). A fresh shell
+// fetch on real 3G rarely beats 1.2s, so returning learners waited the
+// full 2.5s for a shell already on their device; freshness is kept the
+// same way as the 2G shortcut (background refresh + version-check
+// reload, ?v= always waits for network). Worker-logic only, so no
+// SHELL_CACHE bump (same rule as v120).
+const NAV_TIMEOUT_3G_MS = 1200;
 function navTimeoutMs() {
   const conn = (self.navigator && self.navigator.connection) || {};
   if (conn.saveData || /^(slow-)?2g$/.test(conn.effectiveType || '')) return 0;
+  if (conn.effectiveType === '3g') return NAV_TIMEOUT_3G_MS;
   return NAV_TIMEOUT_MS;
 }
 // Stale-while-revalidate freshness windows. Without one, EVERY open
@@ -455,7 +463,7 @@ self.addEventListener('fetch', (event) => {
         // update check picks up the new worker from there.
         return Promise.race([
           networkOrShell,
-          new Promise((resolve) => setTimeout(() => resolve(shell), NAV_TIMEOUT_MS)),
+          new Promise((resolve) => setTimeout(() => resolve(shell), navTimeoutMs())),
         ]);
       })()
     );
