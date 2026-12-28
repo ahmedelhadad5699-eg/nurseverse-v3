@@ -140,7 +140,7 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v129';
+const SHELL_CACHE = 'nurseverse-v3-shell-v130';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -415,7 +415,13 @@ self.addEventListener('install', (event) => {
         const precacheWelcomeArtwork = async () => {
           const content = await caches.open(CONTENT_CACHE);
           for (const url of WELCOME_PRECACHE) {
-            const types = ['application/octet-stream', 'text/plain'];
+            // Types/marker from precacheExpectation: welcome.html
+            // (v19, Ahmed's file as-is) is text/html with the
+            // NurseVerse marker — judging it by the .b64 artwork
+            // types condemned the good copy as poisoned and
+            // re-downloaded 1.5 MB on every install.
+            const expected = precacheExpectation(url);
+            const types = expected.types;
             const existing = await content.match(url).catch(() => undefined);
             if (existing && !isPoisonedCopy(existing, types)) continue;
             if (existing) await content.delete(url).catch(() => undefined);
@@ -423,10 +429,13 @@ self.addEventListener('install', (event) => {
             if (legacy && !isPoisonedCopy(legacy, types)) continue;
             const res = await fetch(new Request(url, { cache: 'default' }));
             if (!res.ok) throw new Error(`precache ${url}: ${res.status}`);
-            if (!cacheableType(res, precacheExpectation(url).types)) {
+            if (!cacheableType(res, types)) {
               throw new Error(
                 `precache ${url}: wrong type ${res.headers.get('content-type')}`
               );
+            }
+            if (expected.marker && !(await hasMarker(res, expected.marker))) {
+              throw new Error(`precache ${url}: foreign document`);
             }
             await content.put(url, stampedCopy(res));
           }
@@ -776,6 +785,9 @@ function precacheExpectation(url) {
   if (/\/(privacy|terms|data-deletion)\.html$/.test(url)) {
     return { types: ['text/html'], marker: LEGAL_DOC_MARKER };
   }
+  if (url.endsWith('/welcome.html') || url === './welcome.html') {
+    return { types: ['text/html'], marker: LEGAL_DOC_MARKER };
+  }
   if (url.endsWith('/manifest.json')) {
     return { types: ['application/manifest+json', 'application/json'] };
   }
@@ -1112,6 +1124,14 @@ self.addEventListener('fetch', (event) => {
     // cached copy offline instead of the app shell.
     if (/\/(privacy|terms|data-deletion)\.html$/.test(url.pathname)) {
       staleWhileRevalidate(event, SHELL_CACHE, SHELL_DOC_MAX_AGE_MS, ['text/html'], undefined, undefined, true, LEGAL_DOC_MARKER);
+      return;
+    }
+    // Welcome v19 frame document: owned by CONTENT_CACHE
+    // (welcomeContentCache) so shell bumps never purge/re-download
+    // its 1.5 MB; offline the frame paints Ahmed's file, not the
+    // app shell recursively. Marker keeps a portal page out.
+    if (url.pathname.endsWith('/welcome.html')) {
+      staleWhileRevalidate(event, CONTENT_CACHE, SHELL_DOC_MAX_AGE_MS, ['text/html'], undefined, SHELL_CACHE, true, LEGAL_DOC_MARKER);
       return;
     }
     event.respondWith(
