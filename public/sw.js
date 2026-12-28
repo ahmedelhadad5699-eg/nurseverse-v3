@@ -140,7 +140,7 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v130';
+const SHELL_CACHE = 'nurseverse-v3-shell-v131';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser

@@ -270,14 +270,16 @@ if (/<div id="root"(?! tabindex)/.test(html)) {
 // stale-chunk rescue box appears), with a hard timeout so it can
 // never trap the learner. Upgrade in place on re-patch, like the
 // shell scripts, so re-running never duplicates it.
-// Owner directive 2026-12-27: loading shows a professional ECG trace in
+// Owner 2026-12-29: all real code, zero raster — identity radial navy,
+// drawn heart-plus logo, Verse cyan, ECG, cyan progress bar, footer;
+// inline SVG/CSS only (<8KB). Owner directive 2026-12-27: ECG trace in
 // the locked identity (cyan #00E5FF on navy #04101F) instead of the
 // circular spinner — inline SVG/CSS only, no library or image fetch, so
 // it paints instantly on slow mobile data. The trace draws itself
 // (stroke-dashoffset), a brighter pulse head travels along it, and
 // prefers-reduced-motion shows the full trace still.
 const BOOT_STYLE =
-  '<style id="nv-boot-style">#nv-boot{position:fixed;inset:0;z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#04101F;color:#E8F4FF;font-family:system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box;pointer-events:none;}#nv-boot .nv-boot-heart{width:34px;height:34px;filter:drop-shadow(0 0 6px rgba(0,229,255,.55));}#nv-boot .nv-boot-ecg{width:min(320px,82vw);height:auto;overflow:visible;}#nv-boot .nv-ecg-base{fill:none;stroke:rgba(0,229,255,.18);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;}#nv-boot .nv-ecg-line{fill:none;stroke:#00E5FF;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 5px rgba(0,229,255,.8));animation:nv-ecg-draw 2.4s ease-in-out infinite;}#nv-boot .nv-ecg-head{fill:none;stroke:#E8F4FF;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 90;stroke-dashoffset:110;filter:drop-shadow(0 0 7px rgba(0,229,255,.95));animation:nv-ecg-head 2.4s ease-in-out infinite;}@keyframes nv-ecg-draw{0%{stroke-dashoffset:100;opacity:1}55%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}@keyframes nv-ecg-head{0%{stroke-dashoffset:110;opacity:0}8%{opacity:1}55%{stroke-dashoffset:10;opacity:1}62%,100%{stroke-dashoffset:10;opacity:0}}#nv-boot .nv-boot-name{color:#00E5FF;font-weight:800;letter-spacing:2px;font-size:15px;}#nv-boot .nv-boot-sub{color:#8FB0CC;font-size:14px;line-height:1.7;}@media (prefers-reduced-motion:reduce){#nv-boot .nv-ecg-line,#nv-boot .nv-ecg-head{animation:none;stroke-dashoffset:0;opacity:1;}#nv-boot .nv-ecg-head{display:none;}}</style>';
+  '<style id="nv-boot-style">#nv-boot{position:fixed;inset:0;z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(120% 70% at 50% 18%,#06345e 0%,#021c38 45%,#010a1e 100%);color:#f5faff;font-family:system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box;pointer-events:none;overflow:hidden}#nv-boot:before,#nv-boot:after{content:"";position:absolute;left:-10%;right:-10%;height:180px;border-top:2px solid rgba(0,240,248,.5);border-radius:50%;pointer-events:none}#nv-boot:before{top:-120px;transform:rotate(-4deg)}#nv-boot:after{bottom:-130px;transform:rotate(-3deg);border-top-color:rgba(0,240,248,.75)}#nv-boot .nv-boot-heart{width:76px;height:76px;filter:drop-shadow(0 0 14px rgba(0,229,255,.65))}#nv-boot .nv-boot-name{font-size:34px;font-weight:800;letter-spacing:.5px}#nv-boot .nv-boot-name b{color:#00f0f8}#nv-boot .nv-boot-tag{color:#bed7eb;font-size:11px;font-weight:700;letter-spacing:4px;margin-top:-8px}#nv-boot .nv-boot-ecg{width:min(320px,82vw);height:auto;overflow:visible}#nv-boot .nv-ecg-base{fill:none;stroke:rgba(0,229,255,.18);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}#nv-boot .nv-ecg-line{fill:none;stroke:#00f0f8;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 5px rgba(0,229,255,.8));animation:nv-ecg-draw 2.4s ease-in-out infinite}#nv-boot .nv-ecg-head{fill:none;stroke:#e8f4ff;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 90;stroke-dashoffset:110;filter:drop-shadow(0 0 7px rgba(0,229,255,.95));animation:nv-ecg-head 2.4s ease-in-out infinite}@keyframes nv-ecg-draw{0%{stroke-dashoffset:100;opacity:1}55%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}@keyframes nv-ecg-head{0%{stroke-dashoffset:110;opacity:0}8%{opacity:1}55%{stroke-dashoffset:10;opacity:1}62%,100%{stroke-dashoffset:10;opacity:0}}#nv-boot .nv-boot-sub{color:#bed7eb;font-size:15px;line-height:1.7}#nv-boot .nv-boot-bar{width:min(280px,72vw);height:6px;border-radius:3px;background:rgba(0,195,230,.22);overflow:hidden}#nv-boot .nv-boot-bar i{display:block;height:100%;width:42%;border-radius:3px;background:linear-gradient(90deg,#00fbfc,#00e7fb);animation:nv-boot-slide 1.5s ease-in-out infinite}@keyframes nv-boot-slide{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}#nv-boot .nv-boot-foot{position:absolute;bottom:34px;left:0;right:0;color:#8fb0cc;font-size:11px;font-weight:700;letter-spacing:3px}@media (prefers-reduced-motion:reduce){#nv-boot .nv-ecg-line,#nv-boot .nv-ecg-head,#nv-boot .nv-boot-bar i{animation:none;stroke-dashoffset:0;opacity:1}#nv-boot .nv-ecg-head{display:none}}</style>';
 if (html.includes('id="nv-boot-style"')) {
   html = html.replace(/<style id="nv-boot-style">[\s\S]*?<\/style>/, BOOT_STYLE);
 } else {
@@ -286,7 +288,7 @@ if (html.includes('id="nv-boot-style"')) {
 const ECG_PATH =
   'M2 42 H58 q6-10 12 0 H92 l6 6 8-34 9 42 7-14 h34 q7-12 14 0 H318';
 const BOOT_OVERLAY =
-  `<div id="nv-boot" role="status" aria-label="Loading NurseVerse"><svg class="nv-boot-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.7-9.2C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 6.8C19.5 16.1 12 21 12 21z" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8v6M9 11h6" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="nv-boot-ecg" viewBox="0 0 320 80" aria-hidden="true"><path class="nv-ecg-base" d="${ECG_PATH}"/><path class="nv-ecg-line" pathLength="100" d="${ECG_PATH}"/><path class="nv-ecg-head" pathLength="100" d="${ECG_PATH}"/></svg><div class="nv-boot-name">NURSEVERSE V3</div><div class="nv-boot-sub">Loading your nursing platform…<br><span lang="ar" dir="rtl">جاري تحميل منصة التمريض…</span></div></div>`;
+  `<div id="nv-boot" role="status" aria-label="Loading NurseVerse"><svg class="nv-boot-heart" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86 C30 68 14 54 14 36 C14 22 24 13 36 13 C43 13 48 17 50 22 C52 17 57 13 64 13 C76 13 86 22 86 36 C86 54 70 68 50 86 Z" fill="none" stroke="#00f0f8" stroke-width="5" stroke-linejoin="round"/><path d="M50 34 V58 M38 46 H62" stroke="#00f0f8" stroke-width="6" stroke-linecap="round"/><path d="M74 78 A34 34 0 0 0 88 30" fill="none" stroke="#e8f4ff" stroke-width="3.4" stroke-linecap="round"/><circle cx="89" cy="27" r="4.4" fill="none" stroke="#e8f4ff" stroke-width="3"/><circle cx="72" cy="82" r="4.4" fill="#e8f4ff"/></svg><div class="nv-boot-name">Nurse<b>Verse</b> V3</div><div class="nv-boot-tag">GLOBAL NURSING EDUCATION</div><svg class="nv-boot-ecg" viewBox="0 0 320 80" aria-hidden="true"><path class="nv-ecg-base" d="${ECG_PATH}"/><path class="nv-ecg-line" pathLength="100" d="${ECG_PATH}"/><path class="nv-ecg-head" pathLength="100" d="${ECG_PATH}"/></svg><div class="nv-boot-sub">Loading your nursing platform…<br><span lang="ar" dir="rtl">جاري تحميل منصة التمريض…</span></div><div class="nv-boot-bar"><i></i></div><div class="nv-boot-foot">BETTER NURSES &bull; HEALTHIER TOMORROWS</div></div>`;
 html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
 html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 
@@ -307,7 +309,7 @@ html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v130';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v131';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -806,7 +808,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v130' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v131' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',
