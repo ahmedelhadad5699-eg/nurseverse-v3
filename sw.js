@@ -140,7 +140,7 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v131';
+const SHELL_CACHE = 'nurseverse-v3-shell-v132';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -200,7 +200,7 @@ const NAV_TIMEOUT_3G_MS = 1200;
 // so serving the old shell here cannot loop, and the next launch
 // gets the fresh shell. 8s is generous for a ~24 KB document — a
 // live connection that slow is effectively hung for navigation.
-const NAV_BUST_TIMEOUT_MS = 8000;
+const NAV_BUST_TIMEOUT_MS = 4000;
 function navTimeoutMs() {
   const conn = (self.navigator && self.navigator.connection) || {};
   if (conn.saveData || /^(slow-)?2g$/.test(conn.effectiveType || '')) return 0;
@@ -1173,6 +1173,8 @@ self.addEventListener('fetch', (event) => {
             .catch(() => undefined)
         );
         if (!shell) return network.catch(() => offlinePageResponse());
+        // v132: browser reports offline — cached shell NOW, no race.
+        if (self.navigator && self.navigator.onLine === false) return shell;
         // v126: a resolved error response is not a shell. A transient
         // Pages/CDN 5xx — or a mis-served non-HTML document for an app
         // route — used to win the race and replace the working app
