@@ -140,7 +140,7 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v132';
+const SHELL_CACHE = 'nurseverse-v3-shell-v133';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -1131,7 +1131,33 @@ self.addEventListener('fetch', (event) => {
     // its 1.5 MB; offline the frame paints Ahmed's file, not the
     // app shell recursively. Marker keeps a portal page out.
     if (url.pathname.endsWith('/welcome.html')) {
-      staleWhileRevalidate(event, CONTENT_CACHE, SHELL_DOC_MAX_AGE_MS, ['text/html'], undefined, SHELL_CACHE, true, LEGAL_DOC_MARKER);
+      // v133 (Ahmed 2026-12-29: welcome buttons real, linked to the
+      // platform): network-first so a republished welcome (button
+      // destinations) reaches the phone on the next load instead of
+      // after the 1h SWR window; cached copy still paints offline.
+      event.respondWith(
+        (async () => {
+          const cache = await caches.open(CONTENT_CACHE);
+          try {
+            const res = await fetch(req, { cache: 'no-store' });
+            if (res.status === 200 && cacheableType(res, ['text/html'])) {
+              const copy = stampedCopy(res);
+              event.waitUntil(
+                (async () => {
+                  if (await hasMarker(res, LEGAL_DOC_MARKER)) {
+                    await putWithQuotaRetry(cache, req, copy, undefined);
+                  }
+                })().catch(() => undefined)
+              );
+            }
+            return res;
+          } catch (err) {
+            const cached = await cache.match(req).catch(() => undefined);
+            if (cached && !isPoisonedCopy(cached, ['text/html'])) return cached;
+            throw err;
+          }
+        })()
+      );
       return;
     }
     event.respondWith(
