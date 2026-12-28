@@ -140,14 +140,14 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v127';
+const SHELL_CACHE = 'nurseverse-v3-shell-v128';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
 // fetches online from the manifest. Precaching it made the install
 // download compete with the entry bundle on a first visit for no
 // offline-shell benefit. icon-192 stays (apple-touch / small icon).
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './privacy.html', './terms.html', './data-deletion.html', './welcome-artwork.b64'];
+const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './privacy.html', './terms.html', './data-deletion.html', './welcome-v18-hero.b64'];
 // Navigation network-first, but a hung connection (captive portal,
 // dead 4G) must not hold a learner with a cached shell hostage:
 // after this long the cached shell serves and the network response,
@@ -286,7 +286,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-b5224501299d9dd15eb5e51262f85651.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-6c3d40b1a14293d6b724f91e63d4fe94.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -1230,12 +1230,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // v126: welcome artwork (base64 WebP text, ~99 KB) — the signed-out
-  // front door. SWR in the shell cache: instant/offline paint, 1h
+  // v126: welcome artwork (base64 WebP text) — the signed-out front
+  // door. SWR in the shell cache: instant/offline paint, 1h
   // revalidation so an owner-approved artwork change lands same-day.
   // GitHub Pages serves .b64 as application/octet-stream; an HTML
   // error page for it is returned but never cached (cacheableType).
-  if (url.pathname.endsWith('/welcome-artwork.b64')) {
+  // v127: the route covers every welcome-*.b64 piece. v128: Ahmed's
+  // v18 welcome hero (welcome-v18-hero.b64) ships in the SHELL
+  // precache above, so the signed-out front door paints offline;
+  // this SWR route revalidates it hourly.
+  if (/\/welcome-[^/]+\.b64$/.test(url.pathname)) {
     staleWhileRevalidate(
       event,
       SHELL_CACHE,
@@ -1329,13 +1333,19 @@ self.addEventListener('fetch', (event) => {
             // the v56 bump purges any stale copy, and caching them
             // keeps the install prompt / favicon working offline
             // instead of a network fetch on every launch after the
-            // 10-minute HTTP cache expires.
+            // 10-minute HTTP cache expires. icon-192 belongs here
+            // too (icon192RuntimeCache): it is precached, but that
+            // entry is non-critical — if it failed at install or
+            // was evicted as poisoned above, a runtime fetch never
+            // re-cached it, so the apple-touch / notification icon
+            // re-downloaded on every use and was dead offline.
             if (
               res.ok &&
               cacheableType(res, assetTypes) &&
               (url.pathname.includes('/_expo/') ||
                 url.pathname.includes('/assets/') ||
                 url.pathname.endsWith('/icon-512.png') ||
+                url.pathname.endsWith('/icon-192.png') ||
                 url.pathname.endsWith('/favicon.ico'))
             ) {
               event.waitUntil(
