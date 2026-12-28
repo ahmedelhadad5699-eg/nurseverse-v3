@@ -140,14 +140,29 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v128';
+const SHELL_CACHE = 'nurseverse-v3-shell-v129';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
 // fetches online from the manifest. Precaching it made the install
 // download compete with the entry bundle on a first visit for no
 // offline-shell benefit. icon-192 stays (apple-touch / small icon).
-const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './privacy.html', './terms.html', './data-deletion.html', './welcome-v18-hero.b64'];
+const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './privacy.html', './terms.html', './data-deletion.html'];
+// welcomeContentCache (2026-12-28): Ahmed's v18 welcome hero
+// (welcome-v18-hero.b64, 1,512,216 B base64) was shell-precached in
+// v128 with cache:'reload', so every shell bump purged it and install
+// re-downloaded the whole hero past the HTTP cache, competing with the
+// entry bundle on a slow connection. It is version-named and unchanged
+// across builds, so like lesson images/chunks (v126) it now lives in
+// CONTENT_CACHE, which shell bumps never purge: install precaches it
+// there only when no copy exists (HTTP-cache reuse, never reload),
+// legacy shell copies migrate with no network (activate + runtime
+// fallback), and the SWR route below owns it in content. Offline
+// signed-out paint is unchanged; only the re-download is gone.
+const WELCOME_PRECACHE = ['./welcome.html']; // v19: Ahmed's welcome file as-is (hero embedded)
+function isWelcomeArtwork(pathname) {
+  return /\/welcome-[^/]+\.b64$/.test(pathname);
+}
 // Navigation network-first, but a hung connection (captive portal,
 // dead 4G) must not hold a learner with a cached shell hostage:
 // after this long the cached shell serves and the network response,
@@ -286,7 +301,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-6c3d40b1a14293d6b724f91e63d4fe94.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-53e71c28466f9fb545edd7a42d868b6f.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -390,9 +405,36 @@ self.addEventListener('install', (event) => {
         const shellDocs = entries
           .filter(({ url }) => isShellDoc(url))
           .sort((a, b) => (a.url === './index.html' ? -1 : b.url === './index.html' ? 1 : 0));
-        return Promise.allSettled(
-          firstWave.map(({ url, mode }) => addWithRetry(url, mode))
-        ).then(async (results) => {
+        // Welcome hero into CONTENT_CACHE (welcomeContentCache):
+        // skipped with zero network when a content or legacy shell
+        // copy already exists (activate/runtime migrates the shell
+        // copy), fetched cache:'default' otherwise — the name is
+        // versioned, so an HTTP-cache copy is the same artwork first
+        // paint just downloaded. Non-critical: a failure leaves the
+        // runtime SWR route to fetch it on the welcome screen.
+        const precacheWelcomeArtwork = async () => {
+          const content = await caches.open(CONTENT_CACHE);
+          for (const url of WELCOME_PRECACHE) {
+            const types = ['application/octet-stream', 'text/plain'];
+            const existing = await content.match(url).catch(() => undefined);
+            if (existing && !isPoisonedCopy(existing, types)) continue;
+            if (existing) await content.delete(url).catch(() => undefined);
+            const legacy = await c.match(url).catch(() => undefined);
+            if (legacy && !isPoisonedCopy(legacy, types)) continue;
+            const res = await fetch(new Request(url, { cache: 'default' }));
+            if (!res.ok) throw new Error(`precache ${url}: ${res.status}`);
+            if (!cacheableType(res, precacheExpectation(url).types)) {
+              throw new Error(
+                `precache ${url}: wrong type ${res.headers.get('content-type')}`
+              );
+            }
+            await content.put(url, stampedCopy(res));
+          }
+        };
+        return Promise.allSettled([
+          ...firstWave.map(({ url, mode }) => addWithRetry(url, mode)),
+          precacheWelcomeArtwork(),
+        ]).then(async (results) => {
           const criticalPrecacheFailed = firstWave.filter(
             ({ url }, i) => isCritical(url) && results[i].status === 'rejected'
           );
@@ -445,16 +487,19 @@ self.addEventListener('activate', (event) => {
             if (
               !/\/(content|audio)\//.test(pathname) &&
               !isLessonImage(pathname) &&
-              !isAppChunk(pathname)
+              !isAppChunk(pathname) &&
+              !isWelcomeArtwork(pathname)
             )
               continue;
             const rescueTypes = isAppChunk(pathname)
               ? ['javascript']
               : isLessonImage(pathname)
                 ? ['image/']
-                : pathname.includes('/audio/')
-                  ? ['audio/', 'application/octet-stream', 'text/plain']
-                  : ['application/json', 'text/plain'];
+                : isWelcomeArtwork(pathname)
+                  ? ['application/octet-stream', 'text/plain']
+                  : pathname.includes('/audio/')
+                    ? ['audio/', 'application/octet-stream', 'text/plain']
+                    : ['application/json', 'text/plain'];
             // A poisoned content copy (portal HTML stored as a
             // pack/track/chunk/image before the type guards) is not
             // "already rescued": skipping on its mere presence
@@ -551,9 +596,18 @@ self.addEventListener('activate', (event) => {
         const content = await caches.open(CONTENT_CACHE);
         for (const req of await shellCache.keys()) {
           const pathname = new URL(req.url).pathname;
-          if (!isLessonImage(pathname) && !isAppChunk(pathname)) continue;
+          if (
+            !isLessonImage(pathname) &&
+            !isAppChunk(pathname) &&
+            !isWelcomeArtwork(pathname)
+          )
+            continue;
           try {
-            const types = isAppChunk(pathname) ? ['javascript'] : ['image/'];
+            const types = isAppChunk(pathname)
+              ? ['javascript']
+              : isLessonImage(pathname)
+                ? ['image/']
+                : ['application/octet-stream', 'text/plain'];
             const existing = await content.match(req, { ignoreSearch: true });
             const existingPoisoned = existing && isPoisonedCopy(existing, types);
             const res = await shellCache.match(req);
@@ -585,7 +639,9 @@ self.addEventListener('activate', (event) => {
                 stampedCopy(res),
                 isAppChunk(pathname)
                   ? { maxEntries: CHUNK_CACHE_MAX, isEntry: isAppChunk }
-                  : { maxEntries: IMAGE_CACHE_MAX, isEntry: isLessonImage }
+                  : isLessonImage(pathname)
+                    ? { maxEntries: IMAGE_CACHE_MAX, isEntry: isLessonImage }
+                    : undefined
               );
             }
             await shellCache.delete(req);
@@ -1231,22 +1287,21 @@ self.addEventListener('fetch', (event) => {
   }
 
   // v126: welcome artwork (base64 WebP text) — the signed-out front
-  // door. SWR in the shell cache: instant/offline paint, 1h
-  // revalidation so an owner-approved artwork change lands same-day.
-  // GitHub Pages serves .b64 as application/octet-stream; an HTML
-  // error page for it is returned but never cached (cacheableType).
-  // v127: the route covers every welcome-*.b64 piece. v128: Ahmed's
-  // v18 welcome hero (welcome-v18-hero.b64) ships in the SHELL
-  // precache above, so the signed-out front door paints offline;
-  // this SWR route revalidates it hourly.
-  if (/\/welcome-[^/]+\.b64$/.test(url.pathname)) {
+  // door. SWR: instant/offline paint, 1h revalidation so an
+  // owner-approved artwork change lands same-day. GitHub Pages
+  // serves .b64 as application/octet-stream; an HTML error page for
+  // it is returned but never cached (cacheableType). v127: the route
+  // covers every welcome-*.b64 piece. welcomeContentCache: owned by
+  // CONTENT_CACHE now (shell bumps must not purge the 1.5 MB hero);
+  // a legacy shell copy serves and migrates with no re-download.
+  if (isWelcomeArtwork(url.pathname)) {
     staleWhileRevalidate(
       event,
-      SHELL_CACHE,
+      CONTENT_CACHE,
       SHELL_DOC_MAX_AGE_MS,
       ['application/octet-stream', 'text/plain'],
       undefined,
-      undefined,
+      SHELL_CACHE,
       true
     );
     return;
