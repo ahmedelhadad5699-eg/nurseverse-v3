@@ -45,7 +45,7 @@ const SITE_URL = 'https://ahmedelhadad5699-eg.github.io/nurseverse-v3';
 // attach an https image (validated in src/community/social.ts);
 // media-src does not: lesson audio is same-origin or a blob: URL
 // (NarrationPlayer), so no https media origin is ever needed.
-// frame-src 'none': the app embeds no iframe/WebView content (OAuth
+// frame-src 'self': only the owner's own welcome.html frame (v19); no external iframe (OAuth
 // is a top-level redirect), so no frame may be planted inside it.
 // upgrade-insecure-requests: any stray http subresource is upgraded
 // rather than loaded in cleartext. Deliberate consequence for the
@@ -62,7 +62,7 @@ const CSP =
   'wss://bddrzagtzuhrhytthfwp.supabase.co ' +
   'https://rxnav.nlm.nih.gov https://api.fda.gov; ' +
   "worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; " +
-  "frame-src 'none'; base-uri 'self'; form-action 'self'; " +
+  "frame-src 'self'; base-uri 'self'; form-action 'self'; " +
   'upgrade-insecure-requests';
 const CSP_TAG = `<meta http-equiv="Content-Security-Policy" content="${CSP}" />`;
 if (html.includes('Content-Security-Policy')) {
@@ -147,26 +147,41 @@ const fontHref = BASE_PATH + '/' + fontFile.replace(/^dist\//, '');
   if (!html.includes('as="font"')) HEAD_TAGS.push(tag);
 }
 
-// 4a. preload the brand logo (boot splash + auth/home headers render it
-// at <=220pt; the 147 KB asset is otherwise only discovered after the
-// entry bundle executes, so the first screen Ahmed sees can sit
-// logo-less on slow data). Low priority like the font: it must not
-// steal bandwidth from the entry bundle. It also joins the SW precache
-// below so offline relaunches keep their branding.
+// 4a. brand logo (boot splash + auth/home headers render it at
+// <=220pt). Since v112 the logo is embedded in the entry bundle as a
+// data URI (src/ui/brandLogo.ts) because the binary logo.png never
+// reached gh-pages through the text-only publish pipeline and every
+// logo rendered broken live — so there is no asset to preload or
+// precache. Fail loud unless the inline logo is really in the entry
+// bundle (or, if a future export emits the asset again, preload it
+// low-priority and precache it as before).
 const logoFile = existsSync('dist/assets')
   ? findAsset('dist/assets', /^logo\.[0-9a-f]+\.png$/)
   : null;
-if (!logoFile) {
-  console.error(
-    'patch-web-html: brand logo not found under dist/assets — export layout changed? Refusing to publish without logo preload/precache.',
-  );
-  process.exit(1);
-}
-const logoHref = BASE_PATH + '/' + logoFile.replace(/^dist\//, '');
-if (!html.includes('as="image"')) {
-  HEAD_TAGS.push(
-    `<link rel="preload" href="${logoHref}" as="image" type="image/png" fetchpriority="low" />`,
-  );
+let logoHref = null;
+if (logoFile) {
+  logoHref = BASE_PATH + '/' + logoFile.replace(/^dist\//, '');
+  if (!html.includes('as="image"')) {
+    HEAD_TAGS.push(
+      `<link rel="preload" href="${logoHref}" as="image" type="image/png" fetchpriority="low" />`,
+    );
+  }
+} else {
+  const logoSrc = readFileSync('src/ui/brandLogo.ts', 'utf8');
+  const marker = logoSrc.match(/'([A-Za-z0-9+/=]{40,})'/)?.[1]?.slice(0, 40);
+  const entryFile = existsSync('dist/_expo/static/js/web')
+    ? readdirSync('dist/_expo/static/js/web').find((f) => /^AppEntry-.*\.js$/.test(f))
+    : null;
+  const entryText = entryFile
+    ? readFileSync(joinPath('dist/_expo/static/js/web', entryFile), 'utf8')
+    : '';
+  if (!marker || !entryText.includes(marker)) {
+    console.error(
+      'patch-web-html: brand logo neither emitted as an asset nor embedded in the entry bundle — refusing to publish a logo-less shell.',
+    );
+    process.exit(1);
+  }
+  console.log('patch-web-html: brand logo embedded inline in entry bundle (no preload needed)');
 }
 
 // 4b. preload the entry bundle at high priority. Expo puts its
@@ -246,6 +261,35 @@ if (/<div id="root"(?! tabindex)/.test(html)) {
   html = html.replace('<div id="root"', '<div id="root" tabindex="-1"');
 }
 
+// v117 instant boot splash: the entry bundle is ~886 KB gzip, so on
+// slow mobile data first paint was a blank navy page for seconds —
+// indistinguishable from a broken site. This static, identity-locked
+// overlay (navy #04101F / cyan #00E5FF, no image fetch to compete
+// with the bundle) paints with the HTML itself; the shell script
+// below removes it the moment the app mounts into #root (or the
+// stale-chunk rescue box appears), with a hard timeout so it can
+// never trap the learner. Upgrade in place on re-patch, like the
+// shell scripts, so re-running never duplicates it.
+// Owner directive 2026-12-27: loading shows a professional ECG trace in
+// the locked identity (cyan #00E5FF on navy #04101F) instead of the
+// circular spinner — inline SVG/CSS only, no library or image fetch, so
+// it paints instantly on slow mobile data. The trace draws itself
+// (stroke-dashoffset), a brighter pulse head travels along it, and
+// prefers-reduced-motion shows the full trace still.
+const BOOT_STYLE =
+  '<style id="nv-boot-style">#nv-boot{position:fixed;inset:0;z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#04101F;color:#E8F4FF;font-family:system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box;pointer-events:none;}#nv-boot .nv-boot-heart{width:34px;height:34px;filter:drop-shadow(0 0 6px rgba(0,229,255,.55));}#nv-boot .nv-boot-ecg{width:min(320px,82vw);height:auto;overflow:visible;}#nv-boot .nv-ecg-base{fill:none;stroke:rgba(0,229,255,.18);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;}#nv-boot .nv-ecg-line{fill:none;stroke:#00E5FF;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 5px rgba(0,229,255,.8));animation:nv-ecg-draw 2.4s ease-in-out infinite;}#nv-boot .nv-ecg-head{fill:none;stroke:#E8F4FF;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 90;stroke-dashoffset:110;filter:drop-shadow(0 0 7px rgba(0,229,255,.95));animation:nv-ecg-head 2.4s ease-in-out infinite;}@keyframes nv-ecg-draw{0%{stroke-dashoffset:100;opacity:1}55%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}@keyframes nv-ecg-head{0%{stroke-dashoffset:110;opacity:0}8%{opacity:1}55%{stroke-dashoffset:10;opacity:1}62%,100%{stroke-dashoffset:10;opacity:0}}#nv-boot .nv-boot-name{color:#00E5FF;font-weight:800;letter-spacing:2px;font-size:15px;}#nv-boot .nv-boot-sub{color:#8FB0CC;font-size:14px;line-height:1.7;}@media (prefers-reduced-motion:reduce){#nv-boot .nv-ecg-line,#nv-boot .nv-ecg-head{animation:none;stroke-dashoffset:0;opacity:1;}#nv-boot .nv-ecg-head{display:none;}}</style>';
+if (html.includes('id="nv-boot-style"')) {
+  html = html.replace(/<style id="nv-boot-style">[\s\S]*?<\/style>/, BOOT_STYLE);
+} else {
+  html = html.replace('</head>', `${BOOT_STYLE}</head>`);
+}
+const ECG_PATH =
+  'M2 42 H58 q6-10 12 0 H92 l6 6 8-34 9 42 7-14 h34 q7-12 14 0 H318';
+const BOOT_OVERLAY =
+  `<div id="nv-boot" role="status" aria-label="Loading NurseVerse"><svg class="nv-boot-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.9-9.7-9.2C.7 8.6 2.6 5 6.1 5c2 0 3.4 1.1 4.2 2.4h3.4C14.5 6.1 15.9 5 17.9 5c3.5 0 5.4 3.6 3.8 6.8C19.5 16.1 12 21 12 21z" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8v6M9 11h6" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="nv-boot-ecg" viewBox="0 0 320 80" aria-hidden="true"><path class="nv-ecg-base" d="${ECG_PATH}"/><path class="nv-ecg-line" pathLength="100" d="${ECG_PATH}"/><path class="nv-ecg-head" pathLength="100" d="${ECG_PATH}"/></svg><div class="nv-boot-name">NURSEVERSE V3</div><div class="nv-boot-sub">Loading your nursing platform…<br><span lang="ar" dir="rtl">جاري تحميل منصة التمريض…</span></div></div>`;
+html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
+html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
+
 // Phase 26 hard-refresh rescue. The old registration (plain sw.js URL,
 // on window load, nothing else) left stuck devices stuck: no update
 // check while a PWA sat resumed in memory, the HTTP cache (GitHub
@@ -263,7 +307,7 @@ if (/<div id="root"(?! tabindex)/.test(html)) {
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v100';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v129';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -317,6 +361,27 @@ if (html.includes('id="nv-early-errors"')) {
 
 const SW_REGISTER = `\n<script>
 (function () {
+  // v117: remove the static boot splash as soon as the app mounts
+  // (first child of #root — app loading splash or stale-chunk rescue
+  // box alike). Hard 45s fallback: the overlay must never outlive a
+  // failed boot and hide the rescue UI.
+  (function () {
+    var boot = document.getElementById('nv-boot');
+    var root = document.getElementById('root');
+    if (!boot) return;
+    var done = false;
+    function dismiss() {
+      if (done) return;
+      done = true;
+      if (boot.parentNode) boot.parentNode.removeChild(boot);
+    }
+    if (!root || root.firstChild) { dismiss(); return; }
+    var observer = new MutationObserver(function () {
+      if (root.firstChild) { observer.disconnect(); dismiss(); }
+    });
+    observer.observe(root, { childList: true });
+    setTimeout(function () { observer.disconnect(); dismiss(); }, 45000);
+  })();
   // Entry chunk 404 (stale index/chunk map): reload once per session
   // to pick up the fresh shell; if it still fails, show an honest
   // retry instead of a blank navy page. Never loops.
@@ -361,6 +426,11 @@ const SW_REGISTER = `\n<script>
     var build = window.__nvBuild;
     if (!build || build === 'dev') return;
     function checkVersion() {
+      // v116: a hidden/backgrounded tab (or offline phone) must not
+      // burn mobile data polling every minute for a build it cannot
+      // show yet. visibilitychange/online below re-check the moment
+      // the learner actually returns, so freshness is unchanged.
+      if (document.hidden || navigator.onLine === false) return;
       fetch('${BASE_PATH}/build-version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (v) {
@@ -380,6 +450,7 @@ const SW_REGISTER = `\n<script>
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible') checkVersion();
     });
+    window.addEventListener('online', checkVersion);
   })();
   if (!('serviceWorker' in navigator)) return;
   var hadController = !!navigator.serviceWorker.controller;
@@ -395,6 +466,10 @@ const SW_REGISTER = `\n<script>
       .then(function (reg) {
         var lastCheck = 0;
         function check() {
+          // v116: same hidden/offline guard as the version check —
+          // no update fetch while backgrounded; visible/online
+          // re-checks immediately on return.
+          if (document.hidden || navigator.onLine === false) return;
           // Throttle to one check a minute: visibilitychange fires on
           // every app switch, but the old 15-minute throttle left an
           // open page on the previous build long after publishing
@@ -408,6 +483,7 @@ const SW_REGISTER = `\n<script>
         document.addEventListener('visibilitychange', function () {
           if (document.visibilityState === 'visible') check();
         });
+        window.addEventListener('online', check);
         setInterval(check, 60 * 1000);
       })
       .catch(function () {});
@@ -458,7 +534,7 @@ window.nurseverseInstall = function () {
 // Always upgrade in place: the previous guard skipped re-injection
 // when any updateViaCache block existed, so a re-patched dist kept
 // the old registration code (and its update throttle) forever.
-html = html.replace(/<script>[\s\S]*?__nurseverseInstallPrompt[\s\S]*?<\/script>\n?/, '');
+html = html.replace(/\n*<script>[\s\S]*?__nurseverseInstallPrompt[\s\S]*?<\/script>\n?/, '');
 html = html.replace('</body>', `${SW_REGISTER}</body>`);
 
 // GitHub Pages serves this app from a sub-path (/nurseverse-v3). The tab bar
@@ -502,9 +578,14 @@ const LINK_FIX = `\n<script>
 })();
 </script>\n`;
 
-if (!html.includes("var base = '" + BASE_PATH + "'")) {
-  html = html.replace('</body>', `${LINK_FIX}</body>`);
-}
+// Always upgrade in place (same rule as SW_REGISTER/prefetch): a
+// re-patch must produce byte-identical shell scripts in a fixed
+// order, never rotate/duplicate them or pin a previous build's copy.
+html = html.replace(
+  /\n*<script>\n\(function \(\) \{\n {2}var base = '\/nurseverse-v3';[\s\S]*?<\/script>\n?/,
+  '',
+);
+html = html.replace('</body>', `${LINK_FIX}</body>`);
 
 // Phase 34 (Ahmed: most pages still not opening via link): lazy screen
 // chunks failed on his 4G / stale shell. After first paint, fetch the
@@ -543,6 +624,9 @@ const PREFETCH_PRIORITY = [
   'StudyPlanScreen',
   'QuizRunnerScreen',
   'DiseasesScreen',
+  // Nursing Audio Dictionary (2026-12-23): Tools next-hop like Drug
+  // Reference; prefetched only while its chunk stays <=128 KB.
+  'NursingDictionaryScreen',
   'SpecialtiesScreen',
   'SpecialtyDetailScreen',
   'LibraryScreen',
@@ -556,6 +640,15 @@ const PREFETCH_PRIORITY = [
   'DKACarePlanScreen',
 ];
 const PREFETCH_MAX_BYTES = 128 * 1024;
+// v113: Community (~216 KB) and DiseaseDetail (~256 KB) are high-traffic
+// next hops that the 128 KB cap silently excluded despite their priority
+// listing, so tapping them always waited on a cold chunk fetch. They are
+// prefetched LAST (after every <=128 KB chunk, so they never starve the
+// small next hops) under a hard 256 KB cap, with the same sequential,
+// low-priority, hidden/offline/save-data/2G guards. SpecialtyDetail
+// (~366 KB) and CodeBlueSim (~519 KB) stay on-demand.
+const PREFETCH_LARGE_MAX_BYTES = 256 * 1024;
+const PREFETCH_LARGE_SCREENS = ['CommunityScreen', 'DiseaseDetailScreen'];
 const chunkDir = 'dist/_expo/static/js/web';
 if (!existsSync(chunkDir)) {
   // Not fatal (a single-bundle export needs no prefetch), but never
@@ -564,7 +657,12 @@ if (!existsSync(chunkDir)) {
     `patch-web-html: WARNING ${chunkDir} not found — no screen-chunk prefetch injected.`,
   );
 }
-if (existsSync(chunkDir) && !html.includes('nv-prefetch-chunks')) {
+if (existsSync(chunkDir)) {
+  // Always upgrade in place (like SW_REGISTER above): the old
+  // includes-guard meant re-patching an existing dist kept the
+  // previous build's prefetch script forever, so shell-only fixes
+  // to it (v116 hidden/offline pause) would never reach phones.
+  html = html.replace(/\n*<script id="nv-prefetch-chunks">[\s\S]*?<\/script>\n?/, '');
   const rank = (f) => {
     const i = PREFETCH_PRIORITY.findIndex((name) => f.startsWith(`${name}-`));
     return i === -1 ? PREFETCH_PRIORITY.length : i;
@@ -572,25 +670,40 @@ if (existsSync(chunkDir) && !html.includes('nv-prefetch-chunks')) {
   const chunks = readdirSync(chunkDir)
     .filter((f) => f.endsWith('.js') && f.includes('Screen-'))
     .map((f) => ({ f, size: statSync(joinPath(chunkDir, f)).size }))
-    .filter((c) => c.size <= PREFETCH_MAX_BYTES)
-    .sort((a, b) => rank(a.f) - rank(b.f) || a.size - b.size)
+    .filter(
+      (c) =>
+        c.size <= PREFETCH_MAX_BYTES ||
+        (c.size <= PREFETCH_LARGE_MAX_BYTES &&
+          PREFETCH_LARGE_SCREENS.some((name) => c.f.startsWith(`${name}-`))),
+    )
+    .sort(
+      (a, b) =>
+        Number(a.size > PREFETCH_MAX_BYTES) - Number(b.size > PREFETCH_MAX_BYTES) ||
+        rank(a.f) - rank(b.f) ||
+        a.size - b.size,
+    )
     .map((c) => `${BASE_PATH}/_expo/static/js/web/${c.f}`);
   const PREFETCH = `\n<script id="nv-prefetch-chunks">
 (function(){
 var urls=${JSON.stringify(chunks)};
-var i=0,retried={};
+var i=0,retried={},busy=false,started=false;
 function conn(){return navigator.connection||{}}
 function blocked(){var c=conn();return document.hidden||navigator.onLine===false||c.saveData||/(^|-)2g$/.test(c.effectiveType||'')}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function step(){
-  if(i>=urls.length)return;
-  if(blocked()){setTimeout(step,3000);return}
+  if(!started||busy||i>=urls.length)return;
+  // v116: while hidden/offline/save-data, wake every 15s instead of
+  // 3s (visibility/online listeners below resume instantly on
+  // return, so no chunk waits longer than before in practice).
+  if(blocked()){setTimeout(step,15000);return}
+  busy=true;
   var url=urls[i];
   var go=function(){
     fetch(url,{priority:'low'}).then(function(res){
       if(!res.ok)throw new Error('prefetch '+res.status);
       return res.arrayBuffer();
-    }).then(function(){i+=1;setTimeout(step,250)}).catch(function(){
+    }).then(function(){busy=false;i+=1;setTimeout(step,250)}).catch(function(){
+      busy=false;
       if(!retried[url]){retried[url]=1;setTimeout(step,2000)}
       else{i+=1;setTimeout(step,250)}
     });
@@ -603,12 +716,14 @@ function step(){
   // Pages origin. A miss/error falls through to the real fetch.
   if(window.caches&&caches.match){
     caches.match(url).then(function(hit){
-      if(hit){i+=1;setTimeout(step,50)}else go();
+      if(hit){busy=false;i+=1;setTimeout(step,50)}else go();
     }).catch(go);
   }else go();
 }
+document.addEventListener('visibilitychange',function(){if(!document.hidden)step()});
+window.addEventListener('online',step);
 function start(){
-  var begin=function(){setTimeout(step,1500)};
+  var begin=function(){started=true;setTimeout(step,1500)};
   if(!('serviceWorker' in navigator)){begin();return}
   if(navigator.serviceWorker.controller){begin();return}
   var done=false;
@@ -629,7 +744,7 @@ if(document.readyState==='complete')start();else window.addEventListener('load',
 </script>\n`;
   html = html.replace('</body>', `${PREFETCH}</body>`);
   console.log(
-    `injected sequential prefetch for ${chunks.length} screen chunks (<=128KB, priority first)`,
+    `injected sequential prefetch for ${chunks.length} screen chunks (<=128KB priority first, named <=256KB high-traffic last)`,
   );
 }
 
@@ -691,7 +806,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v100' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v129' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',
@@ -724,7 +839,7 @@ if (!existsSync(swPath)) {
   // data — the learner's tap competed with 50 background downloads.
   // v56: + brand logo (147 KB, hashed) so offline boot/auth screens
   // keep their branding; still nothing lazy.
-  const precache = [...new Set([...scriptSrcs, fontHref, logoHref])];
+  const precache = [...new Set([...scriptSrcs, fontHref, ...(logoHref ? [logoHref] : [])])];
   if (scriptSrcs.length === 0) {
     console.error(
       'patch-web-html: no _expo script in dist/index.html — precache would be empty. Refusing to publish.',
