@@ -140,7 +140,7 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v125';
+const SHELL_CACHE = 'nurseverse-v3-shell-v127';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -286,7 +286,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-4e1189a4a81845ff1caaf3871c69d69b.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-b5224501299d9dd15eb5e51262f85651.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
