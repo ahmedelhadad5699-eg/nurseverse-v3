@@ -309,7 +309,7 @@ html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v131';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v132';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -382,7 +382,31 @@ const SW_REGISTER = `\n<script>
       if (root.firstChild) { observer.disconnect(); dismiss(); }
     });
     observer.observe(root, { childList: true });
-    setTimeout(function () { observer.disconnect(); dismiss(); }, 45000);
+    // v132 (Ahmed 2026-12-29: loading stood forever on his phone):
+    // never trap the learner on the splash. After 12s unmounted (or
+    // immediately when the browser reports offline), keep the identity
+    // splash but add a clear Arabic message + retry button.
+    var warned = false;
+    function warn() {
+      if (done || warned) return;
+      warned = true;
+      boot.style.pointerEvents = 'auto';
+      var msg = document.createElement('div');
+      msg.setAttribute('lang', 'ar'); msg.setAttribute('dir', 'rtl');
+      msg.setAttribute('style', 'color:#e8f4ff;font-size:16px;line-height:1.8;max-width:320px');
+      msg.textContent = navigator.onLine === false
+        ? 'مفيش اتصال بالإنترنت دلوقتي. المنصة هتفتح من النسخة المحفوظة لو موجودة، أو اتأكد من النت وحاول تاني.'
+        : 'التحميل طول عن المعتاد. اتأكد من النت وحاول تاني.';
+      var btn = document.createElement('button');
+      btn.textContent = 'إعادة المحاولة · Retry';
+      btn.setAttribute('style', 'border:1px solid #00f0f8;background:linear-gradient(90deg,#00fbfc,#00e7fb);color:#02101f;border-radius:999px;padding:12px 28px;font-weight:800;font-size:16px;cursor:pointer');
+      btn.addEventListener('click', function () { window.location.reload(); });
+      boot.appendChild(msg); boot.appendChild(btn);
+    }
+    if (navigator.onLine === false) setTimeout(warn, 2500);
+    window.addEventListener('offline', warn);
+    setTimeout(warn, 12000);
+    setTimeout(function () { observer.disconnect(); if (!warned) dismiss(); }, 45000);
   })();
   // Entry chunk 404 (stale index/chunk map): reload once per session
   // to pick up the fresh shell; if it still fails, show an honest
@@ -808,7 +832,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v131' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v132' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',
