@@ -448,13 +448,6 @@ self.addEventListener('activate', (event) => {
               !isAppChunk(pathname)
             )
               continue;
-            if (await content.match(req, { ignoreSearch: true })) continue;
-            const res = await old.match(req);
-            if (!res) continue;
-            // A poisoned legacy copy (portal HTML stored as a chunk/
-            // image/pack/track before the type guards) is dropped
-            // with its stale cache, never rescued stamped-fresh into
-            // the content cache (see isPoisonedCopy).
             const rescueTypes = isAppChunk(pathname)
               ? ['javascript']
               : isLessonImage(pathname)
@@ -462,7 +455,29 @@ self.addEventListener('activate', (event) => {
                 : pathname.includes('/audio/')
                   ? ['audio/', 'application/octet-stream', 'text/plain']
                   : ['application/json', 'text/plain'];
-            if (isPoisonedCopy(res, rescueTypes)) continue;
+            // A poisoned content copy (portal HTML stored as a
+            // pack/track/chunk/image before the type guards) is not
+            // "already rescued": skipping on its mere presence
+            // deleted the good stale copy with its cache and kept
+            // the poison — dead offline until a re-download, the
+            // same condemnation moveLegacyShellEntries refuses for
+            // the shell cache. The good stale copy replaces the
+            // poison below; poison on both sides drops both.
+            const existing = await content.match(req, { ignoreSearch: true });
+            const rescueExistingPoisoned =
+              existing && isPoisonedCopy(existing, rescueTypes);
+            if (existing && !rescueExistingPoisoned) continue;
+            const res = await old.match(req);
+            if (!res) continue;
+            // A poisoned legacy copy is dropped with its stale
+            // cache, never rescued stamped-fresh into the content
+            // cache (see isPoisonedCopy).
+            if (isPoisonedCopy(res, rescueTypes)) {
+              if (rescueExistingPoisoned) {
+                await content.delete(req).catch(() => undefined);
+              }
+              continue;
+            }
             // v126: stamp rescued hashed entries (chunks/images).
             // Unstamped copies read as infinitely stale to SWR, so
             // the first open after an upgrade re-downloaded every
