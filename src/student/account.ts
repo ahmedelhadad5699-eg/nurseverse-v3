@@ -51,17 +51,26 @@ export async function saveStudentSession(session: StudentSession | null): Promis
   // client's session) works for email accounts too, not only social ones.
   // Before this, an email learner's progress never synced while the UI
   // implied it did. Best effort: a failure leaves competency sync intact.
+  // NOT awaited (Ahmed 2026-12-29: «المنصة مش بتفتح»): at boot the app
+  // sits on plain navy until the session check finishes, and this bridge
+  // loads the supabase-js chunk then makes an auth call (20s deadline) —
+  // awaiting it kept the platform blank long after the session itself
+  // was already renewed and stored above. The record is persisted
+  // before this point; sync reads the bridged session on its next round.
   if (session?.refreshToken) {
-    try {
-      await (
-        await getSupabase()
-      )?.auth.setSession({
-        access_token: session.accessToken,
-        refresh_token: session.refreshToken,
-      });
-    } catch {
-      // Offline or refused — the next sign-in bridges again.
-    }
+    const { accessToken, refreshToken } = session;
+    void (async () => {
+      try {
+        await (
+          await getSupabase()
+        )?.auth.setSession({
+          access_token: accessToken,
+          refresh_token: refreshToken,
+        });
+      } catch {
+        // Offline or refused — the next sign-in bridges again.
+      }
+    })();
   }
 }
 
@@ -111,7 +120,12 @@ export async function loadValidStudentSession(
   const expiresAt = stored.expiresAt ?? jwtExpiryMs(stored.accessToken);
   const expiring = typeof expiresAt === 'number' && expiresAt - now < 60_000;
   if (!expiring) return stored;
-  const renewed = await refreshStudentSession(stored);
+  // Boot deadline (Ahmed 2026-12-29: «المنصة مش بتفتح»): the app shows
+  // plain navy until this check settles, so a stalled refresh must not
+  // hold the first interface for the full 15s account deadline. 6s is
+  // ample for one token call; on timeout the expired-token path below
+  // still applies honestly.
+  const renewed = await refreshStudentSession(stored, fetch, undefined, 6_000);
   if (!renewed) {
     if (typeof expiresAt === 'number' && expiresAt <= now) {
       // Access token is dead and renewal failed: forget everything.

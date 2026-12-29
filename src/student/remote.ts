@@ -425,25 +425,62 @@ export async function setNewPassword(
   }
 }
 
-/** The student's own competency rows, as the server holds them. */
-export async function fetchMyRecords(
+export type FetchMyRecordsResult =
+  { ok: true; records: CompetencyRecord[] } | { ok: false; reason: string };
+
+function isCompetencyRecord(value: unknown): value is CompetencyRecord {
+  if (!value || typeof value !== 'object') return false;
+  const row = value as Record<string, unknown>;
+  return (
+    typeof row.student_id === 'string' &&
+    typeof row.competency_id === 'string' &&
+    row.competency_id.length > 0 &&
+    typeof row.score === 'number' &&
+    Number.isFinite(row.score) &&
+    typeof row.evidence_count === 'number' &&
+    Number.isFinite(row.evidence_count) &&
+    typeof row.updated_at === 'string'
+  );
+}
+
+/**
+ * The student's own competency rows, as the server holds them — with
+ * failure kept distinct from a proven empty record. Treating a failed
+ * read as [] told a signed-in learner "No competency record on the
+ * server yet" when the check never happened, and wiped the last proven
+ * list after a sync whose re-read failed.
+ */
+export async function fetchMyRecordsResult(
   session: StudentSession,
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
-): Promise<CompetencyRecord[]> {
-  if (!config.url || !config.key) return [];
+): Promise<FetchMyRecordsResult> {
+  if (!config.url || !config.key)
+    return { ok: false, reason: 'Accounts are not configured in this build.' };
   try {
     const res = await timedFetch(
       fetchImpl,
       `${config.url}/rest/v1/competency_records?select=student_id,competency_id,score,evidence_count,updated_at&order=competency_id.asc`,
       { headers: { apikey: config.key, Authorization: `Bearer ${session.accessToken}` } },
     );
-    if (!res.ok) return [];
-    const body = await res.json();
-    return Array.isArray(body) ? (body as CompetencyRecord[]) : [];
+    if (!res.ok) return { ok: false, reason: 'Could not read your synced competency record.' };
+    const body: unknown = await res.json();
+    if (!Array.isArray(body) || !body.every(isCompetencyRecord))
+      return { ok: false, reason: 'Could not read your synced competency record.' };
+    return { ok: true, records: body };
   } catch {
-    return [];
+    return { ok: false, reason: 'Could not read your synced competency record.' };
   }
+}
+
+/** The student's own competency rows; [] when unreadable. Prefer the Result form. */
+export async function fetchMyRecords(
+  session: StudentSession,
+  fetchImpl: typeof fetch = fetch,
+  config: ReviewApi = apiConfig(),
+): Promise<CompetencyRecord[]> {
+  const result = await fetchMyRecordsResult(session, fetchImpl, config);
+  return result.ok ? result.records : [];
 }
 
 /** The name and email an instructor sees for this student. */
@@ -605,6 +642,7 @@ export async function refreshStudentSession(
   session: StudentSession,
   fetchImpl: typeof fetch = fetch,
   config: ReviewApi = apiConfig(),
+  timeoutMs: number = ACCOUNT_TIMEOUT_MS,
 ): Promise<StudentSession | null> {
   if (!config.url || !config.key || !session.refreshToken) return null;
   try {
@@ -616,6 +654,7 @@ export async function refreshStudentSession(
         headers: authHeaders(config),
         body: JSON.stringify({ refresh_token: session.refreshToken }),
       },
+      timeoutMs,
     );
     if (!res.ok) return null;
     const body = (await res.json().catch(() => null)) as AuthTokenBody | null;
