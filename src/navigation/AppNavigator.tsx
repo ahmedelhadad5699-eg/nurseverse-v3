@@ -80,7 +80,6 @@ import {
   ResetPasswordScreen,
   LegalScreen,
 } from './screens';
-import { parseVerifyHash } from '../engine/certificate';
 import {
   WebBackHistorySync,
   canGoBackFromState,
@@ -523,15 +522,6 @@ export interface AppNavigatorProps {
   initialRouteName?: 'Main' | 'Welcome' | 'SignIn' | 'CreateAccount';
 }
 
-/**
- * A verification link (`#/verify/NV-XXXX-XXXX`) has to open the certificate
- * without an account, so the hash decides the first screen when it is present.
- */
-function verifyIdFromLocation(): string | null {
-  if (typeof window === 'undefined' || !window.location) return null;
-  return parseVerifyHash(window.location.hash ?? '');
-}
-
 export default function AppNavigator({
   initialRouteName = 'Main',
   verifyId: bootVerifyId = null,
@@ -539,7 +529,11 @@ export default function AppNavigator({
   initialLessonId = null,
   initialShortcut = null,
 }: AppNavigatorProps) {
-  const verifyId = bootVerifyId ?? verifyIdFromLocation();
+  // Owner-only gate (Ahmed, 2026-12-29): App.tsx decides whether a
+  // verify link may open (owner device only) and passes verifyId
+  // explicitly; the navigator must not re-read the hash itself and
+  // bypass that gate for a non-owner.
+  const verifyId = bootVerifyId;
   const reducedMotion = useReducedMotion();
   const { width } = useWindowDimensions();
   // Deepest focused route, tracked for the desktop persistent sidebar's

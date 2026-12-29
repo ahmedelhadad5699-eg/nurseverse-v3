@@ -1,32 +1,29 @@
 /**
  * Platform entry gate.
  *
- * History: Ahmed ordered owner-only entry on 2026-12-21, with a one-day
- * guest opening on 2026-12-22. On 2026-12-28 Ahmed lifted the owner-only
- * gate: "anyone registered on the platform can enter" — every registered,
- * confirmed account (confirmed Gmail / Google / Facebook, enforced by the
- * registration policy and Supabase) may sign in and use the platform.
- * Owner/admin privileges stay with the owner alone (isOwnerEmail and the
- * server-side role checks are unchanged); this gate no longer blocks
- * registered learners.
+ * Latest owner decision (Ahmed, 2026-12-29): «اقفل المنصة متفتحش غير
+ * عند المالك فقط» — owner only. Every other visitor, registered or
+ * not, sees «المنصة تحت التطوير حالياً». This supersedes the
+ * 2026-12-28 open-to-registered order and the one-day guest opening
+ * ordered earlier on 2026-12-29. Honest limit: this is a client gate
+ * on a static GitHub Pages build; Supabase RLS/role checks still
+ * govern data, and the published JS bundle itself is downloadable —
+ * hiding the source origin needs the private-source split.
  */
 export const OWNER_EMAIL = 'ahmedmohamedelhadad0102627@gmail.com';
 
 export const OWNER_ONLY_MESSAGE = 'The platform is currently under development.';
-export const OWNER_ONLY_MESSAGE_AR = 'المنصة حالياً قيد التطوير.';
+export const OWNER_ONLY_MESSAGE_AR = 'المنصة تحت التطوير حالياً.';
 
 /**
- * Development mode: Ahmed ordered it on 2026-12-29 («وقت التطوير تظهر
- * المنصة قيد التطوير الان»), then ended it the same day: «ولا خلاص
- * خليها تفتح لاى حد مسجل عليها» — the platform opens for anyone
- * registered on it, and the «قيد التطوير الآن» screen is removed.
- * Signed-out visitors see Welcome with real Sign in / Create account;
- * any registered account signs in and enters. Kept false; only Ahmed
- * can turn it back on.
+ * Development mode ON by Ahmed's latest order (2026-12-29): only the
+ * owner enters; everyone else sees the development notice with a real
+ * Sign in entry (so the owner can sign in), and a signed-in non-owner
+ * is blocked with the same notice. Only Ahmed can turn it off.
  */
-export const DEVELOPMENT_MODE = false;
+export const DEVELOPMENT_MODE = true;
 export const DEVELOPMENT_MESSAGE = 'The platform is currently under development.';
-export const DEVELOPMENT_MESSAGE_AR = 'المنصة قيد التطوير الآن';
+export const DEVELOPMENT_MESSAGE_AR = 'المنصة تحت التطوير حالياً';
 
 export function isOwnerDevice(input: {
   signedIn?: boolean;
@@ -48,7 +45,9 @@ export function showsDevelopmentNotice(input: {
   profileEmail?: string | null;
 }): boolean {
   if (isOwnerDevice(input)) return false;
-  return DEVELOPMENT_MODE && !(input.signedIn && input.hasServerSession);
+  // Ahmed (2026-12-29, latest order): owner only. Every other visitor,
+  // registered or not, sees «المنصة تحت التطوير حالياً».
+  return DEVELOPMENT_MODE;
 }
 
 /**
@@ -65,22 +64,23 @@ export function showsDevelopmentNotice(input: {
 export const GUEST_OPEN_START_UTC = Date.UTC(2026, 11, 29, 12, 43, 0);
 export const GUEST_OPEN_END_UTC = Date.UTC(2026, 11, 30, 12, 43, 0);
 
-export function isGuestOpenDay(now: Date = new Date()): boolean {
-  const t = now.getTime();
-  return t >= GUEST_OPEN_START_UTC && t < GUEST_OPEN_END_UTC;
+export function isGuestOpenDay(_now: Date = new Date()): boolean {
+  // Superseded the same day by Ahmed's owner-only order (2026-12-29):
+  // the one-day guest opening is closed immediately.
+  return false;
 }
 
 /**
- * Entry allowed for any registered account (Ahmed, 2026-12-28). Callers
- * pass the account email around sign-in/registration; the confirmed-email
- * and provider rules are enforced by the registration policy + Supabase,
- * not here. An empty email still cannot enter.
+ * Entry allowed for the owner only (Ahmed, 2026-12-29 latest order).
+ * Sign-in/registration callers use this to stop non-owners with the
+ * development notice instead of entering the platform.
  */
 export function canEnterPlatform(
   email: string | null | undefined,
   now: Date = new Date(),
 ): boolean {
-  return isGuestOpenDay(now) || (typeof email === 'string' && email.trim().length > 0);
+  void now;
+  return isOwnerEmail(email);
 }
 
 export function isOwnerEmail(email: string | null | undefined): boolean {
@@ -88,17 +88,22 @@ export function isOwnerEmail(email: string | null | undefined): boolean {
 }
 
 /**
- * Boot decision: since Ahmed lifted the owner-only gate (2026-12-28), no
- * signed-in registered account is blocked at boot. Kept as a function so
- * the boot call site and its tests stay explicit about the policy.
+ * Boot decision (Ahmed, 2026-12-29 latest order): a signed-in/session
+ * non-owner is blocked at boot with the development notice.
  */
 export function isBlockedNonOwner(
-  _input: {
+  input: {
     sessionEmail?: string | null;
     profileEmail?: string | null;
     signedIn?: boolean;
   },
   _now: Date = new Date(),
 ): boolean {
-  return false;
+  if (isOwnerDevice(input)) return false;
+  // A signed-in/session non-owner is blocked with the development
+  // notice; a signed-out visitor is handled by showsDevelopmentNotice.
+  return Boolean(
+    (input.sessionEmail && !isOwnerEmail(input.sessionEmail)) ||
+      (input.signedIn && input.profileEmail && !isOwnerEmail(input.profileEmail)),
+  );
 }

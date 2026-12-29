@@ -368,7 +368,8 @@ function GatedNavigator() {
 
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
-  if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
+  if (BOOT_VERIFY_ID && ownerDevice)
+    return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
   if (bootError && !ownerDevice) {
     const canRetry = bootError.kind === 'oauth' && BOOT_PROVIDER !== null;
     const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null;
@@ -569,14 +570,6 @@ function GatedNavigator() {
             style={({ pressed }) => [styles.bootPrimary, pressed && styles.bootPressed]}
           >
             <Text style={styles.bootPrimaryText}>Sign in</Text>
-          </Pressable>
-          <Pressable
-            onPress={() => setEntryRoute('CreateAccount')}
-            accessibilityRole="button"
-            accessibilityLabel="Create account"
-            style={({ pressed }) => [styles.bootSecondary, pressed && styles.bootPressed]}
-          >
-            <Text style={styles.bootSecondaryText}>Create account</Text>
           </Pressable>
         </View>
       </ScrollView>

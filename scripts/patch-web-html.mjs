@@ -76,7 +76,7 @@ if (html.includes('Content-Security-Policy')) {
 }
 
 const HEAD_TAGS = [
-  '<style>html{scroll-padding-top:16px;scroll-padding-bottom:88px;}html,body{background-color:#030D19;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}::selection{background:rgba(0,242,254,.35);color:#C9D8F5;}:focus-visible{outline:2px solid #00F2FE !important;outline-offset:2px;border-radius:6px;}::-webkit-scrollbar{width:10px;height:10px;}::-webkit-scrollbar-track{background:#030D19;}::-webkit-scrollbar-thumb{background:#08224A;border-radius:8px;border:2px solid #030D19;}::-webkit-scrollbar-thumb:hover{background:rgba(0,242,254,.55);} .nv-skip{position:absolute;left:12px;top:-72px;min-height:44px;display:inline-flex;align-items:center;gap:6px;z-index:9999;background:#030D19;color:#00F2FE;border:1px solid #00F2FE;border-radius:10px;padding:10px 16px;font:700 14px system-ui,sans-serif;text-decoration:none;transition:top .15s ease;}.nv-skip:focus-visible{top:12px;} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0ms !important;scroll-behavior:auto !important;}}</style>',
+  '<style>html{scroll-padding-top:16px;scroll-padding-bottom:88px;}html,body{background-color:#030D19;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}body{-webkit-touch-callout:none;}body *:not(input):not(textarea):not([contenteditable]){-webkit-user-select:none;user-select:none;}img{-webkit-user-drag:none;}@media print{body{display:none !important;}}:focus-visible{outline:2px solid #00F2FE !important;outline-offset:2px;border-radius:6px;}::-webkit-scrollbar{width:10px;height:10px;}::-webkit-scrollbar-track{background:#030D19;}::-webkit-scrollbar-thumb{background:#08224A;border-radius:8px;border:2px solid #030D19;}::-webkit-scrollbar-thumb:hover{background:rgba(0,242,254,.55);} .nv-skip{position:absolute;left:12px;top:-72px;min-height:44px;display:inline-flex;align-items:center;gap:6px;z-index:9999;background:#030D19;color:#00F2FE;border:1px solid #00F2FE;border-radius:10px;padding:10px 16px;font:700 14px system-ui,sans-serif;text-decoration:none;transition:top .15s ease;}.nv-skip:focus-visible{top:12px;} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0ms !important;scroll-behavior:auto !important;}}</style>',
   '<meta property="og:title" content="NurseVerse V3 — Global Nursing Education" />',
   '<meta property="og:description" content="751 openable nursing lessons (718-lesson curriculum + 33 specialty), English first with Arabic underneath, NCLEX diagnostics and clinical simulations." />',
   '<meta property="og:type" content="website" />',
@@ -93,7 +93,11 @@ const HEAD_TAGS = [
   // and no iOS auto-linking of clinical numbers as phone numbers.
   '<meta name="color-scheme" content="dark" />',
   '<meta name="format-detection" content="telephone=no" />',
-  '<meta name="referrer" content="strict-origin-when-cross-origin" />',
+  '<meta name="referrer" content="no-referrer" />',
+  // Owner-only (Ahmed, 2026-12-29): no indexing/archiving/snippets/images
+  // by search or AI crawlers that honour robots directives.
+  '<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex" />',
+  '<meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex" />',
   '<meta property="og:site_name" content="NurseVerse V3" />',
   `<meta property="og:url" content="${SITE_URL}/" />`,
   `<meta property="og:image" content="${SITE_URL}/icon-512.png" />`,
@@ -287,7 +291,7 @@ html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #030D19 / cyan #00F2FE / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v154';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v155';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -794,6 +798,29 @@ if(document.readyState==='complete')start();else window.addEventListener('load',
   );
 }
 
+
+// Owner-only content guard (Ahmed, 2026-12-29: «اقفل المنصة متفتحش
+// غير عند المالك فقط ... مستحيل اى برنامج ذكاء اصطناعي يستنسخه و
+// ممنوع اى اسكرين شوت»). Honest limit: a web page cannot stop an OS
+// screenshot, a camera photo, or downloading the published JS bundle
+// on static GitHub Pages — that needs private/server-side hosting.
+// This is the maximum client-side deterrence: no context menu, no
+// copy/cut/drag (form fields exempt so sign-in still works), no
+// print/save/view-source shortcuts, PrintScreen/print raises a
+// shield, external embedding is refused, and robots directives ask
+// search/AI crawlers not to index/archive the shell.
+html = html.replace(/<meta (?:name|property)="(?:og:[^"]+|twitter:[^"]+|description|referrer|robots|googlebot)"[^>]*>/gi, '');
+for (const tag of [
+  '<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex" />',
+  '<meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex" />',
+  '<meta name="referrer" content="no-referrer" />',
+]) {
+  if (!html.includes(tag)) html = html.replace('</head>', `${tag}</head>`);
+}
+const CONTENT_GUARD = `\n<script id="nv-content-guard">\n(function () {\n  try {\n    if (window.top !== window.self) {\n      try { window.top.location.replace(window.self.location.href); } catch (e) {\n        document.documentElement.style.display = 'none';\n      }\n      return;\n    }\n  } catch (e) {}\n  function inField(t) {\n    return t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);\n  }\n  ['contextmenu', 'copy', 'cut', 'dragstart', 'selectstart'].forEach(function (name) {\n    document.addEventListener(name, function (event) {\n      if (!inField(event.target)) event.preventDefault();\n    }, true);\n  });\n  var shield = null;\n  function showShield() {\n    if (shield) return;\n    shield = document.createElement('div');\n    shield.setAttribute('style', 'position:fixed;inset:0;z-index:2147483647;background:#030D19;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-family:sans-serif;font-size:20px;font-weight:700;padding:24px');\n    shield.textContent = 'المنصة تحت التطوير حالياً';\n    document.body.appendChild(shield);\n    setTimeout(function () { if (shield) { shield.remove(); shield = null; } }, 1600);\n  }\n  document.addEventListener('keydown', function (event) {\n    var key = String(event.key || '').toLowerCase();\n    if (key === 'printscreen') {\n      showShield();\n      try { if (navigator.clipboard) navigator.clipboard.writeText(''); } catch (e) {}\n      return;\n    }\n    if ((event.ctrlKey || event.metaKey) && (key === 'p' || key === 's' || key === 'u')) {\n      event.preventDefault();\n      showShield();\n    }\n  }, true);\n  window.addEventListener('beforeprint', showShield);\n})();\n</script>\n`;
+html = html.replace(/\n*<script id="nv-content-guard">[\s\S]*?<\/script>\n?/, '');
+html = html.replace('</body>', `${CONTENT_GUARD}</body>`);
+
 // Fail loud if any inline shell script does not parse: template-literal
 // escape eating shipped a SyntaxError that killed SW registration on
 // every load (2026-12-11). Parse-only check, never executed here.
@@ -852,7 +879,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v154' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v155' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',

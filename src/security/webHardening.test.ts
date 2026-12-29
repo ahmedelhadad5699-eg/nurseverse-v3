@@ -35,13 +35,34 @@ describe('shell CSP (scripts/patch-web-html.mjs)', () => {
   });
 });
 
+describe('owner-only content guard (Ahmed 2026-12-29)', () => {
+  it('shell asks crawlers/AI not to index and blocks copy/print/embed', () => {
+    expect(patch).toContain('noindex,nofollow,noarchive,nosnippet,noimageindex');
+    expect(patch).toContain('nv-content-guard');
+    expect(patch).toContain("'contextmenu', 'copy', 'cut', 'dragstart', 'selectstart'");
+    expect(patch).toContain('beforeprint');
+    expect(patch).toContain('@media print{body{display:none !important;}}');
+  });
+  it('robots.txt disallows all crawlers including AI bots', () => {
+    const robots = readFileSync(join(root, 'public', 'robots.txt'), 'utf8');
+    expect(robots).toContain('User-agent: *\nDisallow: /');
+    expect(robots).toContain('User-agent: GPTBot');
+    expect(robots).toContain('User-agent: ClaudeBot');
+  });
+  it('welcome.html carries the same invisible guard', () => {
+    const welcome = readFileSync(join(root, 'public', 'welcome.html'), 'utf8');
+    expect(welcome).toContain('nv-content-guard');
+    expect(welcome).toContain('noindex,nofollow,noarchive,nosnippet,noimageindex');
+  });
+});
+
 describe('service worker cache-poisoning gates (public/sw.js)', () => {
   it('only HTML navigations become the cached shell', () => {
     expect(sw).toContain("cacheableType(res, ['text/html'])");
   });
 
   it('SWR routes cache only their expected content types', () => {
-    expect(sw).toContain("['audio/', 'application/octet-stream']");
+    expect(sw).toContain("['audio/', 'application/octet-stream', 'text/plain']");
     expect(sw).toContain("['application/json', 'text/plain']");
     expect(sw).toContain('application/manifest+json');
   });
