@@ -27,8 +27,8 @@ function sourceFiles(dir: string): string[] {
 
 describe('Phase 9 identity tokens and contrast', () => {
   it('keeps the locked navy/cyan identity in COLORS, SHELL, and UI', () => {
-    expect(COLORS.background).toBe('#04101F');
-    expect(COLORS.cyan).toBe('#00E5FF');
+    expect(COLORS.background).toBe('#030D19');
+    expect(COLORS.cyan).toBe('#00F2FE');
     expect(SHELL.headerBg).toBe(COLORS.background);
     expect(SHELL.drawerBg).toBe(COLORS.background);
     expect(SHELL.accent).toBe(COLORS.cyan);
@@ -78,7 +78,7 @@ describe('Phase 9 identity tokens and contrast', () => {
       for (const literal of literals) {
         // The locked pair may appear in explanatory comments/learner copy;
         // every actual style color must come from src/theme.ts tokens.
-        if (literal.toUpperCase() !== '#04101F' && literal.toUpperCase() !== '#00E5FF') {
+        if (literal.toUpperCase() !== '#030D19' && literal.toUpperCase() !== '#00F2FE') {
           offenders.push(`${path.relative(root, file)}: ${literal}`);
         }
       }

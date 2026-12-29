@@ -7,7 +7,7 @@
  * device. No fake members, posts or progress. The weekly opt-in is
  * stored locally only (this device, this week) — it claims no
  * leaderboard, prize or other participants.
- * Identity: navy #04101F / cyan #00E5FF via theme tokens only.
+ * Identity: navy #030D19 / cyan #00F2FE via theme tokens only.
  * English first, Arabic underneath.
  *
  * Front C additions (mentions, reputation/badges, report queue) read

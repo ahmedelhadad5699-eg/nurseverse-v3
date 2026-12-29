@@ -7,7 +7,7 @@
  * difficulty recommendation. No other learners, ranks or leaderboard
  * entries exist on this device and the card says so. English first,
  * Arabic underneath (right-aligned). Identity tokens only
- * (#04101F / #00E5FF via src/theme.ts).
+ * (#030D19 / #00F2FE via src/theme.ts).
  */
 import React, { useMemo } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';

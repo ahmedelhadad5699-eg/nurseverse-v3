@@ -24,6 +24,7 @@ import HeartPulse from 'lucide-react-native/icons/heart-pulse';
 import IdCard from 'lucide-react-native/icons/id-card';
 import Info from 'lucide-react-native/icons/info';
 import Layers from 'lucide-react-native/icons/layers';
+import Languages from 'lucide-react-native/icons/languages';
 import Library from 'lucide-react-native/icons/library';
 import Mail from 'lucide-react-native/icons/mail';
 import MessagesSquare from 'lucide-react-native/icons/messages-square';
@@ -39,6 +40,7 @@ import Settings from 'lucide-react-native/icons/settings';
 import ShieldCheck from 'lucide-react-native/icons/shield-check';
 import ShoppingBag from 'lucide-react-native/icons/shopping-bag';
 import Sparkles from 'lucide-react-native/icons/sparkles';
+import Star from 'lucide-react-native/icons/star';
 import Stethoscope from 'lucide-react-native/icons/stethoscope';
 import Target from 'lucide-react-native/icons/target';
 import TestTube from 'lucide-react-native/icons/test-tube';
@@ -48,6 +50,7 @@ import User from 'lucide-react-native/icons/user';
 import UserRound from 'lucide-react-native/icons/user-round';
 import Users from 'lucide-react-native/icons/users';
 import Video from 'lucide-react-native/icons/video';
+import Volume2 from 'lucide-react-native/icons/volume-2';
 import Weight from 'lucide-react-native/icons/weight';
 import type { LucideIcon as LucideIconComponent } from 'lucide-react-native';
 import { COLORS } from '../theme';
@@ -55,7 +58,7 @@ import { COLORS } from '../theme';
 /**
  * Lucide icons (ISC/MIT-licensed open source, free-only rule) behind one
  * wrapper so screens never import icon sets directly and every glyph
- * inherits the locked identity tokens (cyan #00E5FF on navy) by default.
+ * inherits the locked identity tokens (cyan #00F2FE on navy) by default.
  * Only icons actually used are registered here. Each icon is imported
  * from its own `lucide-react-native/icons/<name>` subpath: Metro does
  * not tree-shake the package barrel, so a named import from
@@ -88,6 +91,7 @@ const ICONS = {
   'heart-pulse': HeartPulse,
   'id-card': IdCard,
   info: Info,
+  languages: Languages,
   layers: Layers,
   library: Library,
   mail: Mail,
@@ -104,6 +108,7 @@ const ICONS = {
   'shield-check': ShieldCheck,
   'shopping-bag': ShoppingBag,
   sparkles: Sparkles,
+  star: Star,
   stethoscope: Stethoscope,
   target: Target,
   'test-tube': TestTube,
@@ -113,6 +118,7 @@ const ICONS = {
   'user-round': UserRound,
   users: Users,
   video: Video,
+  'volume-2': Volume2,
   weight: Weight,
 } satisfies Record<string, LucideIconComponent>;
 

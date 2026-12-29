@@ -152,7 +152,7 @@
 // background refresh + version check still land new builds.
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v143';
+const SHELL_CACHE = 'nurseverse-v3-shell-v144';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -721,20 +721,20 @@ function offlineResponse() {
 
 // Navigation fallback when no shell is cached yet (first visit
 // offline): a bare English text line read as a broken site. This is
-// the locked identity (navy #04101F / cyan #00E5FF), English first
+// the locked identity (navy #030D19 / cyan #00F2FE), English first
 // with Arabic underneath, and a real retry link — no script needed.
 function offlinePageResponse(retryHref) {
   const html =
     '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<title>NurseVerse V3 — Offline</title></head>' +
-    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#04101F;color:#E8F4FF;font-family:system-ui,sans-serif;padding:24px;box-sizing:border-box">' +
-    '<main style="max-width:420px;text-align:center;border:1px solid rgba(0,229,255,.35);border-radius:20px;padding:32px 24px;background:#0A1B2E">' +
-    '<p style="color:#00E5FF;letter-spacing:2px;font-size:12px;font-weight:700;margin:0">NURSEVERSE V3</p>' +
+    '<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#030D19;color:#C9D8F5;font-family:system-ui,sans-serif;padding:24px;box-sizing:border-box">' +
+    '<main style="max-width:420px;text-align:center;border:1px solid rgba(0,242,254,.35);border-radius:20px;padding:32px 24px;background:#051B30">' +
+    '<p style="color:#00F2FE;letter-spacing:2px;font-size:12px;font-weight:700;margin:0">NURSEVERSE V3</p>' +
     '<h1 style="font-size:24px;margin:12px 0 8px">You are offline</h1>' +
-    '<p style="color:#8FB0CC;line-height:1.6;margin:0">NurseVerse has not been downloaded on this device yet. Reconnect once and open the app — after that, your lessons work offline.</p>' +
-    '<p dir="rtl" lang="ar" style="color:#8FB0CC;line-height:1.9;margin:12px 0 0">أنت غير متصل بالإنترنت. لم تُنزَّل NurseVerse على هذا الجهاز بعد — اتصل مرة واحدة وافتح التطبيق، وبعدها تعمل دروسك بدون إنترنت.</p>' +
-    '<p style="margin:24px 0 0"><a href="' + (retryHref || './') + '" style="display:inline-block;background:#00E5FF;color:#04101F;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:24px">Try again · حاول مرة أخرى</a></p>' +
+    '<p style="color:#B8C6F9;line-height:1.6;margin:0">NurseVerse has not been downloaded on this device yet. Reconnect once and open the app — after that, your lessons work offline.</p>' +
+    '<p dir="rtl" lang="ar" style="color:#B8C6F9;line-height:1.9;margin:12px 0 0">أنت غير متصل بالإنترنت. لم تُنزَّل NurseVerse على هذا الجهاز بعد — اتصل مرة واحدة وافتح التطبيق، وبعدها تعمل دروسك بدون إنترنت.</p>' +
+    '<p style="margin:24px 0 0"><a href="' + (retryHref || './') + '" style="display:inline-block;background:#00F2FE;color:#030D19;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:24px">Try again · حاول مرة أخرى</a></p>' +
     '</main></body></html>';
   return new Response(html, {
     status: 503,

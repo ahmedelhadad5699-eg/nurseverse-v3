@@ -99,7 +99,7 @@ export default function Chip({
         // Focus last so caller style cannot erase it. A selected chip is
         // filled identity cyan, so a cyan ring was 1.00:1 (invisible);
         // white contrasts the navy outside the chip (19.11:1 on
-        // #04101F), cyan is used on the navy unselected fill.
+        // #030D19), cyan is used on the navy unselected fill.
         focused && !disabled ? { borderColor: selected ? COLORS.white : COLORS.cyan } : null,
       ]}
       onPress={onPress}

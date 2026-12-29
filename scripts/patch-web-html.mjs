@@ -76,12 +76,12 @@ if (html.includes('Content-Security-Policy')) {
 }
 
 const HEAD_TAGS = [
-  '<style>html{scroll-padding-top:16px;scroll-padding-bottom:88px;}html,body{background-color:#04101F;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}::selection{background:rgba(0,229,255,.35);color:#E8F4FF;}:focus-visible{outline:2px solid #00E5FF !important;outline-offset:2px;border-radius:6px;}::-webkit-scrollbar{width:10px;height:10px;}::-webkit-scrollbar-track{background:#04101F;}::-webkit-scrollbar-thumb{background:#123049;border-radius:8px;border:2px solid #04101F;}::-webkit-scrollbar-thumb:hover{background:rgba(0,229,255,.55);} .nv-skip{position:absolute;left:12px;top:-72px;min-height:44px;display:inline-flex;align-items:center;gap:6px;z-index:9999;background:#04101F;color:#00E5FF;border:1px solid #00E5FF;border-radius:10px;padding:10px 16px;font:700 14px system-ui,sans-serif;text-decoration:none;transition:top .15s ease;}.nv-skip:focus-visible{top:12px;} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0ms !important;scroll-behavior:auto !important;}}</style>',
+  '<style>html{scroll-padding-top:16px;scroll-padding-bottom:88px;}html,body{background-color:#030D19;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}::selection{background:rgba(0,242,254,.35);color:#C9D8F5;}:focus-visible{outline:2px solid #00F2FE !important;outline-offset:2px;border-radius:6px;}::-webkit-scrollbar{width:10px;height:10px;}::-webkit-scrollbar-track{background:#030D19;}::-webkit-scrollbar-thumb{background:#08224A;border-radius:8px;border:2px solid #030D19;}::-webkit-scrollbar-thumb:hover{background:rgba(0,242,254,.55);} .nv-skip{position:absolute;left:12px;top:-72px;min-height:44px;display:inline-flex;align-items:center;gap:6px;z-index:9999;background:#030D19;color:#00F2FE;border:1px solid #00F2FE;border-radius:10px;padding:10px 16px;font:700 14px system-ui,sans-serif;text-decoration:none;transition:top .15s ease;}.nv-skip:focus-visible{top:12px;} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0ms !important;scroll-behavior:auto !important;}}</style>',
   '<meta property="og:title" content="NurseVerse V3 — Global Nursing Education" />',
   '<meta property="og:description" content="751 openable nursing lessons (718-lesson curriculum + 33 specialty), English first with Arabic underneath, NCLEX diagnostics and clinical simulations." />',
   '<meta property="og:type" content="website" />',
   `<link rel="manifest" href="${BASE_PATH}/manifest.json" />`,
-  '<meta name="theme-color" content="#04101F" />',
+  '<meta name="theme-color" content="#030D19" />',
   '<meta name="description" content="NurseVerse V3 — Global Nursing Education. 718-lesson curriculum, NCLEX diagnostics, clinical simulations and competency training, English first with Arabic underneath." />',
   `<link rel="apple-touch-icon" href="${BASE_PATH}/icon-192.png" />`,
   '<meta name="mobile-web-app-capable" content="yes" />',
@@ -263,7 +263,7 @@ if (/<div id="root"(?! tabindex)/.test(html)) {
 
 // v136 (Ahmed 2026-12-29: no loading screen at all, no neon
 // lights): the static boot splash is REMOVED completely. The shell
-// paints plain navy (#04101F body) and the app opens directly on
+// paints plain navy (#030D19 body) and the app opens directly on
 // the first interface (Welcome). Strip any splash left by an older
 // patch so re-patching an old dist cannot bring it back. Only the
 // invisible stuck-boot rescue in the shell script below remains.
@@ -286,8 +286,8 @@ html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
 // Shell suffix: a shell-only release (v90 update rescue) keeps the same
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
-// #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v141';
+// #030D19 / cyan #00F2FE / logo / mascot unchanged (Ahmed, 2026-12-18).
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v144';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -401,7 +401,7 @@ const SW_REGISTER = `\n<script>
       if (done || warned || rescuing) return;
       warned = true;
       var box = document.createElement('div');
-      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#04101F;color:#e8f4ff;font-family:sans-serif;padding:24px;text-align:center');
+      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#030D19;color:#e8f4ff;font-family:sans-serif;padding:24px;text-align:center');
       var msg = document.createElement('div');
       msg.setAttribute('lang', 'ar'); msg.setAttribute('dir', 'rtl');
       msg.setAttribute('style', 'font-size:16px;line-height:1.8;max-width:320px');
@@ -411,7 +411,7 @@ const SW_REGISTER = `\n<script>
       box.appendChild(msg);
       var btn = document.createElement('button');
       btn.textContent = '\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u00b7 Retry';
-      btn.setAttribute('style', 'border:1px solid #00E5FF;background:transparent;color:#00E5FF;border-radius:12px;padding:12px 28px;font-weight:700;font-size:16px;cursor:pointer');
+      btn.setAttribute('style', 'border:1px solid #00F2FE;background:transparent;color:#00F2FE;border-radius:12px;padding:12px 28px;font-weight:700;font-size:16px;cursor:pointer');
       btn.addEventListener('click', function () {
         if (navigator.onLine === false) window.location.reload();
         else clearShellAndReload();
@@ -446,14 +446,14 @@ const SW_REGISTER = `\n<script>
     var root = document.getElementById('root');
     if (root && !root.firstChild) {
       var box = document.createElement('div');
-      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#04101F;color:#fff;font-family:sans-serif;padding:24px;text-align:center');
+      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#030D19;color:#fff;font-family:sans-serif;padding:24px;text-align:center');
       var en = document.createElement('div');
       en.textContent = 'This screen could not load. Check your connection and try again.';
       var ar = document.createElement('div');
       ar.textContent = 'الشاشة دي ما اتحملتش. اتأكد من النت وحاول تاني.';
       var btn = document.createElement('button');
       btn.textContent = 'Retry · إعادة المحاولة';
-      btn.setAttribute('style', 'border:1px solid #00E5FF;background:transparent;color:#00E5FF;border-radius:12px;padding:10px 20px;font-weight:700');
+      btn.setAttribute('style', 'border:1px solid #00F2FE;background:transparent;color:#00F2FE;border-radius:12px;padding:10px 20px;font-weight:700');
       btn.addEventListener('click', function () {
         try { sessionStorage.removeItem('nv-stale-reload'); } catch (e) {}
         window.location.reload();
@@ -853,7 +853,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v141' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v144' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',

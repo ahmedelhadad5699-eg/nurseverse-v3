@@ -13,7 +13,7 @@ import {
 
 /**
  * NurseVerse V3 — native UI design tokens.
- * Locked identity: navy #04101F, cyan #00E5FF. Phase 9 unified this
+ * Locked identity: navy #030D19, cyan #00F2FE. Phase 9 unified this
  * compatibility object with src/theme.ts so UI and COLORS cannot drift.
  * Elevation pass (guardrails §13): the legacy keys below keep their exact
  * values; richer scales are exposed additively (UI.type / UI.elevation /

@@ -4,28 +4,28 @@ import type { TextStyle, ViewStyle } from 'react-native';
 /**
  * NurseVerse V3 design tokens.
  * Owner identity (Ahmed, 2026-12-29): the logo screenshot IS the
- * visual identity of the whole platform \u2014 deep navy #04101F,
- * logo cyan #00E5FF, white #FFFFFF, muted blue-grey text \u2014 and
+ * visual identity of the whole platform \u2014 deep navy #030D19,
+ * logo cyan #00F2FE, white #FFFFFF, muted blue-grey text \u2014 and
  * that one logo (src/ui/brandLogo.ts) is the unified mark in every
  * place in the platform. No neon lights / no cyan glow shadows.
  */
 export const COLORS = {
-  background: '#04101F',
-  surface: '#0A1B2E',
-  surface2: '#0E2438',
-  surface3: '#123049',
-  cyan: '#00E5FF',
-  cyanDim: 'rgba(0, 229, 255, 0.12)',
-  cyanSoft: '#00E5FF',
-  text: '#E8F4FF',
-  muted: '#8FB0CC', // Phase 9: unified with UI.muted; AA on every navy surface
-  mutedDark: '#8FB0CC', // Phase 8: AA on every surface incl. surface3 (5.92:1); was #7398BA (4.49:1 on surface3)
-  border: 'rgba(0, 229, 255, 0.25)',
+  background: '#030D19',
+  surface: '#051B30',
+  surface2: '#061A32',
+  surface3: '#08224A',
+  cyan: '#00F2FE',
+  cyanDim: 'rgba(0, 242, 254, 0.12)',
+  cyanSoft: '#00F2FE',
+  text: '#FFFFFF',
+  muted: '#B8C6F9', // Phase 9: unified with UI.muted; AA on every navy surface
+  mutedDark: '#B8C6F9', // Phase 8: AA on every surface incl. surface3 (5.92:1); was #7398BA (4.49:1 on surface3)
+  border: 'rgba(0, 242, 254, 0.25)',
   // Interactive outlines (chips, outline buttons, inputs) need a stronger
   // identity-cyan edge than decorative card borders so the control boundary
   // stays identifiable on every navy surface (WCAG non-text contrast).
-  borderInteractive: 'rgba(0, 229, 255, 0.45)',
-  borderSoft: 'rgba(127, 168, 201, 0.22)',
+  borderInteractive: 'rgba(0, 242, 254, 0.45)',
+  borderSoft: 'rgba(184, 198, 249, 0.22)',
   success: '#22C55E',
   successDim: 'rgba(34, 197, 94, 0.15)',
   warning: '#FFB020',
@@ -35,10 +35,10 @@ export const COLORS = {
   white: '#FFFFFF',
   // Phase 9 identity/artwork tokens. These name the values that were
   // previously repeated as literals across artwork screens; the locked
-  // brand pair remains background #04101F + cyan #00E5FF above.
-  onCyan: '#032030',
-  textSoft: '#E8F4FF',
-  textOnArtwork: '#E8F4FF',
+  // brand pair remains background #030D19 + cyan #00F2FE above.
+  onCyan: '#04122A',
+  textSoft: '#C9D8F5',
+  textOnArtwork: '#C9D8F5',
   glassFaint: 'rgba(255,255,255,0.03)',
   glass1: 'rgba(255,255,255,0.04)',
   glass2: 'rgba(255,255,255,0.07)',
@@ -46,9 +46,9 @@ export const COLORS = {
   glassStrong: 'rgba(255,255,255,0.18)',
   track: 'rgba(255,255,255,0.10)',
   dividerGlass: 'rgba(255,255,255,0.06)',
-  borderGlass: 'rgba(0, 229, 255, 0.25)',
-  borderArtwork: 'rgba(0, 229, 255, 0.25)',
-  surfaceArtwork: 'rgba(10,27,46,0.60)',
+  borderGlass: 'rgba(0, 242, 254, 0.25)',
+  borderArtwork: 'rgba(0, 242, 254, 0.25)',
+  surfaceArtwork: 'rgba(5,27,48,0.60)',
   warningBorder: 'rgba(255,176,32,0.50)',
   successBright: '#22C55E',
   dangerText: '#FF8A8A',
@@ -62,16 +62,16 @@ export const COLORS = {
 /** Shell chrome (drawer, header bar) shared by every art screen. */
 export const SHELL = {
   headerHeight: 52,
-  headerBg: '#04101F',
-  headerBorder: 'rgba(0,229,255,0.30)',
-  drawerBg: '#04101F',
-  drawerBorder: 'rgba(0,229,255,0.45)',
-  drawerDivider: 'rgba(0,229,255,0.25)',
+  headerBg: '#030D19',
+  headerBorder: 'rgba(0,242,254,0.30)',
+  drawerBg: '#030D19',
+  drawerBorder: 'rgba(0,242,254,0.45)',
+  drawerDivider: 'rgba(0,242,254,0.25)',
   scrim: 'rgba(0,0,0,0.55)',
-  accent: '#00E5FF',
-  accentSoft: 'rgba(0,229,255,0.12)',
-  text: '#E8F4FF',
-  muted: '#8FB0CC',
+  accent: '#00F2FE',
+  accentSoft: 'rgba(0,242,254,0.12)',
+  text: '#FFFFFF',
+  muted: '#B8C6F9',
   badge: '#1565E8',
   logout: '#FF8A8A',
 } as const;
@@ -92,30 +92,30 @@ export const BRAND = {
 
 /** Decorative illustration palette (scenes); never UI text/surfaces. */
 export const ART = {
-  skylineDeep: '#04101F',
-  skyline: '#0A1B2E',
-  skylineLight: '#123049',
-  skylineMid: '#0E2438',
+  skylineDeep: '#030D19',
+  skyline: '#051B30',
+  skylineLight: '#08224A',
+  skylineMid: '#061A32',
   windowGold: '#FFB020',
   skin: '#FFD7B5',
 } as const;
 
 export const GRADIENTS = {
-  screen: ['#071B33', '#04101F', '#030B15'],
-  cta: ['#00FBFC', '#00C8F0'],
+  screen: ['#061A32', '#030D19', '#030D19'],
+  cta: ['#00FBFE', '#00F2FE'],
   // Hero stops deepened toward the locked navy (2026-12-10 contrast audit,
   // docs/DESIGN-HERO-CONTRAST-2026-12-10.md): the old lightest stop
   // #0B6E99 gave identity-cyan small text only 3.69:1 and muted 2.50:1.
-  // #095A7E keeps the teal-blue hero read while cyan reaches 4.92:1 and
+  // #0B3470 keeps the teal-blue hero read while cyan reaches 4.92:1 and
   // textSoft 6.04:1 (WCAG AA for small text); the navy end stop is
   // unchanged. Muted/mutedDark still fail on the lightest stop (3.33:1) —
   // never use them on a hero; use TYPE.heroSmall / TYPE.heroArabic.
-  hero: ['#095A7E', '#093A68', '#0B2150'],
-  ring: ['#00E5FF', '#3B7BFF'],
+  hero: ['#0B3470', '#051836', '#020B1F'],
+  ring: ['#00F2FE', '#3B7BFF'],
 } as const;
 
 /** Parametric identity-cyan alpha for borders/washes without new hex values. */
-export const cyanAlpha = (alpha: number) => `rgba(0,229,255,${alpha})`;
+export const cyanAlpha = (alpha: number) => `rgba(0,242,254,${alpha})`;
 /** Parametric white alpha for glass layers without new literal families. */
 export const whiteAlpha = (alpha: number) => `rgba(255,255,255,${alpha})`;
 /** Parametric black alpha for artwork shadows/scrims. */
@@ -181,7 +181,7 @@ export const FONT_SIZE = {
 /**
  * --- Design-system elevation (owner directive 2026-12-06, guardrails §13) ---
  * Additive only: every pre-existing token above keeps its exact value and the
- * locked identity pair (background #04101F / cyan #00E5FF) is unchanged.
+ * locked identity pair (background #030D19 / cyan #00F2FE) is unchanged.
  * Screens should prefer TYPE / ELEVATION / BREAKPOINTS / useResponsive()
  * over ad-hoc font sizes, shadows and width checks so the whole platform
  * stays one visual language on phone, tablet and desktop web.

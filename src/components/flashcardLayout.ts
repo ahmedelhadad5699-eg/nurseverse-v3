@@ -14,7 +14,7 @@ import { FONT_SIZE, NARROW_WIDTH, SPACING } from '../theme';
  * - Learning text itself is never font-capped (guardrails §8); the
  *   layout grows/scrolls around it. Only chrome hints are capped,
  *   via FONT_SCALE_CAP in FlashcardView.
- * Identity is untouched: navy #04101F / cyan #00E5FF via theme tokens.
+ * Identity is untouched: navy #030D19 / cyan #00F2FE via theme tokens.
  */
 export interface FlashcardLayout {
   narrow: boolean;

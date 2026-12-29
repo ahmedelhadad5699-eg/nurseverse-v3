@@ -57,7 +57,7 @@ describe('reduced motion', () => {
     expect(patch).toContain('animation-iteration-count:1');
     expect(patch).toContain('scroll-padding-bottom:88px');
     expect(patch).toContain('overflow-x:clip');
-    expect(patch).toContain(':focus-visible{outline:2px solid #00E5FF');
+    expect(patch).toContain(':focus-visible{outline:2px solid #00F2FE');
   });
 });
 

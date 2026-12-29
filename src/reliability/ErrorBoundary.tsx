@@ -6,7 +6,7 @@
  * corrupt persisted record a parser let through — white-screened the
  * whole app with no retry and no way out. This boundary contains a
  * crash to its subtree, shows an honest bilingual fallback in the
- * locked identity (navy #04101F / cyan #00E5FF via theme tokens), and
+ * locked identity (navy #030D19 / cyan #00F2FE via theme tokens), and
  * offers a working retry that remounts the children. It never shows
  * error details/stack to the learner and never fakes recovered data:
  * retry simply re-renders; persisted state is untouched.
@@ -20,6 +20,7 @@
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { COLORS, FONT_SIZE, RADIUS, SPACING } from '../theme';
+import { recordError } from './errorLog';
 
 export interface ErrorBoundaryProps {
   children: React.ReactNode;
@@ -127,3 +128,50 @@ const styles = StyleSheet.create({
   buttonLabel: { color: COLORS.onCyan, fontSize: FONT_SIZE.md, fontWeight: '700' },
   buttonLabelAr: { color: COLORS.onCyan, fontSize: FONT_SIZE.sm },
 });
+
+/**
+ * Per-screen render boundary for every route (v114).
+ *
+ * Lazy web screens already render inside a boundary in
+ * screens.web.tsx, but eager screens (tabs, auth front door,
+ * LearningPath/LessonDetail, DrugReference...) relied on the root
+ * boundary in App.tsx: one render throw there took the whole shell
+ * (tabs, drawer, navigation state) down with it. Wrapping at
+ * resolveScreen() in AppNavigator contains a crash to the one
+ * screen on web and native alike, with the same honest bilingual
+ * fallback + retry, while the shell stays alive to navigate away.
+ * Lives in this module (not a new file) so the web chunk graph —
+ * and therefore every other chunk hash — is unchanged.
+ *
+ * Identity must be stable: React Navigation remounts a screen whose
+ * component type changes between renders, so wrapped components are
+ * cached per route (and re-wrapped only if the underlying component
+ * itself changes, e.g. HMR in development).
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type AnyScreen = React.ComponentType<any>;
+
+const screenBoundaryCache = new Map<string, { component: AnyScreen; wrapped: AnyScreen }>();
+
+export function wrapScreen(route: string, Component: AnyScreen): AnyScreen {
+  const hit = screenBoundaryCache.get(route);
+  if (hit && hit.component === Component) return hit.wrapped;
+  function BoundedScreen(props: Record<string, unknown>) {
+    // resetKeys on the route key: opening the same screen again with
+    // fresh params auto-recovers instead of sticking on the fallback.
+    const routeKey = (props.route as { key?: unknown } | undefined)?.key;
+    return (
+      <ErrorBoundary
+        resetKeys={[typeof routeKey === 'string' ? routeKey : route]}
+        onError={(error, componentStack) => {
+          void recordError(error, { source: 'error-boundary', componentStack });
+        }}
+      >
+        <Component {...props} />
+      </ErrorBoundary>
+    );
+  }
+  BoundedScreen.displayName = `Bounded(${route})`;
+  screenBoundaryCache.set(route, { component: Component, wrapped: BoundedScreen });
+  return BoundedScreen;
+}

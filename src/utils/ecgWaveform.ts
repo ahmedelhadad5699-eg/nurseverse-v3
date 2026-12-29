@@ -5,7 +5,7 @@
  * motif, hero band, Code Blue monitor) so the trace a learner sees
  * decoratively is the same P-QRS-T shape they are taught to read.
  * Pure functions, no React, no colours — callers stroke the path with
- * the locked identity cyan (`COLORS.cyan`, #00E5FF on navy #04101F).
+ * the locked identity cyan (`COLORS.cyan`, #00F2FE on navy #030D19).
  *
  * Morphology (lead-II style, amplitude normalised so R = 1, baseline
  * = 0, time in seconds from P-wave onset). Intervals/amplitudes sit

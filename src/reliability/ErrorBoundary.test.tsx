@@ -59,7 +59,7 @@ describe('ErrorBoundary', () => {
     expect(onError).toHaveBeenCalledTimes(1);
     const fallback = root.findByProps({ testID: 'nv-error-boundary' });
     const style = Object.assign({}, ...([] as unknown[]).concat(fallback.props.style));
-    expect(style.backgroundColor).toBe(COLORS.background); // locked #04101F
+    expect(style.backgroundColor).toBe(COLORS.background); // locked #030D19
   });
 
   it('retry remounts children and recovers', () => {

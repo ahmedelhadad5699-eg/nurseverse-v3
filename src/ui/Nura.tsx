@@ -10,7 +10,7 @@ import { NURA_POSE_URI } from './nuraPoses';
  * medical accent, white uniform, stethoscope — replacing the earlier
  * SVG companion he rejected). Poses are cropped from the owner's sheet
  * into transparent PNGs embedded in src/ui/nuraPoses.ts; blues were
- * harmonised toward the locked identity navy #04101F / cyan #00E5FF
+ * harmonised toward the locked identity navy #030D19 / cyan #00F2FE
  * and she sits on a soft cyan glow disc from theme tokens.
  *
  * Interactive, Duolingo-style: screens drive her state (correct ->

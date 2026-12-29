@@ -11,7 +11,7 @@
  *   every lesson stays open; the gate never locks content and is not
  *   a certification or pass guarantee.
  *
- * Identity tokens only (navy #04101F / cyan #00E5FF), responsive
+ * Identity tokens only (navy #030D19 / cyan #00F2FE), responsive
  * wrapping layout, labelled controls.
  */
 

@@ -2,8 +2,8 @@
  * NurseVerse V3 — App navigator.
  *
  * NavigationContainer + bottom tabs (dark theme) with a nested native
- * stack for detail screens. Header: #04101F background, white title,
- * #00E5FF tint.
+ * stack for detail screens. Header: #030D19 background, white title,
+ * #00F2FE tint.
  *
  * First launch is gated in App.tsx: no signed-in profile → the stack
  * starts at `Welcome`; otherwise it starts at `Main` (the tabs).
@@ -19,6 +19,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { enableScreens } from 'react-native-screens';
 import type { RootStackParamList, TabParamList } from './types';
+import type { BootShortcutTarget } from './bootShortcut';
 import {
   HomeScreen,
   MoreScreen,
@@ -58,6 +59,7 @@ import {
   DKACarePlanScreen,
   DiseasesScreen,
   DrugReferenceScreen,
+  NursingDictionaryScreen,
   DiseaseDetailScreen,
   StoreScreen,
   ForumScreen,
@@ -96,6 +98,7 @@ import {
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { tabBarSafeLayout } from '../ui/safeArea';
 import { PersistentSidebar } from '../components/SideDrawer';
+import { wrapScreen } from '../reliability/ErrorBoundary';
 import {
   contentAreaWidth,
   showPersistentSidebar,
@@ -125,7 +128,9 @@ const Tab = createBottomTabNavigator<TabParamList>();
  * RootStackParamList / TabParamList has a real screen — there is no
  * placeholder fallback anymore.
  */
-function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): React.ComponentType {
+function resolveRawScreen(
+  route: keyof RootStackParamList | keyof TabParamList,
+): React.ComponentType {
   switch (route) {
     case 'Home':
       return HomeScreen;
@@ -155,6 +160,8 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
       return DiseasesScreen;
     case 'DrugReference':
       return DrugReferenceScreen;
+    case 'NursingDictionary':
+      return NursingDictionaryScreen;
     case 'Store':
       return StoreScreen;
     case 'Forum':
@@ -246,6 +253,18 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
   }
 }
 
+/**
+ * v114: every route renders inside its own error boundary, eager
+ * screens included. Before this, a render throw in an eager screen
+ * (tabs, auth, LessonDetail) hit the root boundary and took the
+ * whole shell down; lazy web screens were already contained in
+ * screens.web.tsx. wrapScreen caches per route so component
+ * identity stays stable across renders (no remounts).
+ */
+function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): React.ComponentType {
+  return wrapScreen(route, resolveRawScreen(route));
+}
+
 const TAB_ICONS: Record<string, [string, string]> = {
   Home: ['home', 'home-outline'],
   Learn: ['book', 'book-outline'],
@@ -320,6 +339,7 @@ const ROUTE_TITLES: Record<string, string> = {
   DKACarePlan: 'DKA Care Plan',
   Diseases: 'Diseases',
   DrugReference: 'Drug Reference',
+  NursingDictionary: 'Nursing Audio Dictionary',
   Store: 'Store',
   Forum: 'Forum',
   Specialties: 'Specialties',
@@ -491,6 +511,8 @@ export interface AppNavigatorProps {
   verifyId?: string | null;
   /** A lesson id from a shared link (?lesson=NV-L04-001); opens that lesson once. */
   initialLessonId?: string | null;
+  /** A PWA shortcut target (?go=community, see bootShortcut.ts); opens once, lesson links win. */
+  initialShortcut?: BootShortcutTarget | null;
   /** Set from a recovery link: start on the set-a-new-password screen with this token. */
   recoveryToken?: string | null;
   /**
@@ -515,6 +537,7 @@ export default function AppNavigator({
   verifyId: bootVerifyId = null,
   recoveryToken = null,
   initialLessonId = null,
+  initialShortcut = null,
 }: AppNavigatorProps) {
   const verifyId = bootVerifyId ?? verifyIdFromLocation();
   const reducedMotion = useReducedMotion();
@@ -576,6 +599,14 @@ export default function AppNavigator({
     );
     return () => clearTimeout(t);
   }, [initialLessonId, verifyId, recoveryToken]);
+  React.useEffect(() => {
+    if (!initialShortcut || initialLessonId || verifyId || recoveryToken) return;
+    const t = setTimeout(
+      () => navRef.current?.navigate(initialShortcut.name, initialShortcut.params),
+      0,
+    );
+    return () => clearTimeout(t);
+  }, [initialShortcut, initialLessonId, verifyId, recoveryToken]);
   const sidebarNav = React.useMemo(
     () => ({ navigate: (name: string, params?: object) => navRef.current?.navigate(name, params) }),
     [],
@@ -878,6 +909,11 @@ export default function AppNavigator({
               name="DrugReference"
               component={resolveScreen('DrugReference')}
               options={{ headerShown: false, title: 'Drug Reference' }}
+            />
+            <Stack.Screen
+              name="NursingDictionary"
+              component={resolveScreen('NursingDictionary')}
+              options={{ headerShown: false, title: 'Nursing Audio Dictionary' }}
             />
             <Stack.Screen
               name="Store"

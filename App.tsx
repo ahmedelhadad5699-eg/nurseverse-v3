@@ -22,9 +22,11 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 import { safeEdgePaddings } from './src/ui/safeArea';
+import { BRAND_LOGO_SOURCE } from './src/ui/brandLogo';
 import { bootAppearance } from './src/ui/appearance';
 bootAppearance();
 import AppNavigator from './src/navigation/AppNavigator';
+import { parseBootShortcut } from './src/navigation/bootShortcut';
 import ErrorBoundary from './src/reliability/ErrorBoundary';
 import { installGlobalErrorHandlers, recordError } from './src/reliability/errorLog';
 import { startPerfVitals } from './src/reliability/perfVitals';
@@ -46,7 +48,18 @@ import {
 } from './src/student/authLinks';
 import { sessionFromAccessToken } from './src/student/remote';
 import { secureLocalSecret } from './src/security/authHardening';
-import { loadValidStudentSession, saveStudentSession } from './src/student/account';
+import {
+  loadValidStudentSession,
+  saveStudentSession,
+  signOutEverywhere,
+} from './src/student/account';
+import {
+  GUEST_OPEN_END_UTC,
+  OWNER_ONLY_MESSAGE,
+  OWNER_ONLY_MESSAGE_AR,
+  isBlockedNonOwner,
+  isGuestOpenDay,
+} from './src/security/ownerGate';
 import {
   clearRememberedOAuthProvider,
   finishOAuthReturn,
@@ -123,6 +136,11 @@ const BOOT_LESSON: string | null =
   typeof window !== 'undefined' && window.location
     ? new URLSearchParams(window.location.search).get('lesson')
     : null;
+/** PWA home-screen shortcut (`?go=community` etc., manifest shortcuts). */
+const BOOT_SHORTCUT =
+  typeof window !== 'undefined' && window.location
+    ? parseBootShortcut(window.location.search)
+    : null;
 // Owner Console removed from the platform entirely (Ahmed, 2026-12-11):
 // it lives as a separate standalone page outside this app/bundle.
 
@@ -140,7 +158,7 @@ const BOOT_LESSON: string | null =
  * at Welcome, otherwise at Main (the tabs).
  */
 function GatedNavigator() {
-  const { loaded, profile, signedIn, createProfile } = useProfile();
+  const { loaded, profile, signedIn, createProfile, signOut } = useProfile();
   // Boot/auth/loading chrome sits outside the navigator, so it reads the
   // root provider's insets itself (notch / home indicator / PWA cover).
   const insets = useSafeAreaInsets();
@@ -153,7 +171,19 @@ function GatedNavigator() {
   const [forceWelcome, setForceWelcome] = useState(false);
   const [serverSessionChecked, setServerSessionChecked] = useState(false);
   const [hasServerSession, setHasServerSession] = useState(false);
+  const [sessionEmail, setSessionEmail] = useState<string | null>(null);
   const [retryBusy, setRetryBusy] = useState(false);
+  // One-day guest opening (Ahmed, 2026-12-22 Africa/Cairo only): anyone
+  // enters without login today; at Cairo midnight the owner-only gate
+  // returns automatically, even in an already-open tab.
+  const [nowMs, setNowMs] = useState(() => Date.now());
+  const guestOpen = isGuestOpenDay(new Date(nowMs));
+  useEffect(() => {
+    const ms = GUEST_OPEN_END_UTC - Date.now();
+    if (ms <= 0) return undefined;
+    const timer = setTimeout(() => setNowMs(Date.now()), ms + 250);
+    return () => clearTimeout(timer);
+  }, []);
   const entrance = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
@@ -208,6 +238,7 @@ function GatedNavigator() {
           if (session) {
             await saveStudentSession(session);
             setHasServerSession(true);
+            setSessionEmail(session.email);
             if (!profile)
               createProfile({
                 name: session.email,
@@ -253,6 +284,7 @@ function GatedNavigator() {
           if (identity.session) {
             await saveStudentSession(identity.session);
             setHasServerSession(true);
+            setSessionEmail(identity.session.email);
           }
           if (!profile) {
             createProfile({
@@ -268,7 +300,10 @@ function GatedNavigator() {
         if (BOOT_AUTH_ERROR || BOOT_IMPLICIT_ERROR) clearRememberedOAuthProvider();
         // Renew a stored session that is about to expire, once per launch.
         const stored = await loadValidStudentSession();
-        if (!cancelled) setHasServerSession(!!stored);
+        if (!cancelled) {
+          setHasServerSession(!!stored);
+          setSessionEmail(stored?.email ?? null);
+        }
       } finally {
         if (!cancelled) setServerSessionChecked(true);
       }
@@ -330,7 +365,7 @@ function GatedNavigator() {
           ]}
         >
           <Image
-            source={require('./assets/brand/logo.png')}
+            source={BRAND_LOGO_SOURCE}
             style={styles.bootLogo}
             resizeMode="contain"
             accessibilityLabel="NurseVerse V3"
@@ -417,12 +452,74 @@ function GatedNavigator() {
     // the first interface (Welcome) \u2014 no logo, no Loading text.
     return <View style={[styles.loading, bootPadding]} />;
   }
+  // Owner-only gate (Ahmed, 2026-12-21), lifted for guests/non-owners
+  // only on 2026-12-22 Africa/Cairo (see ownerGate.ts expiry). After
+  // that day every account except the owner is stopped here again.
+  if (
+    isBlockedNonOwner(
+      {
+        sessionEmail,
+        profileEmail: profile?.email ?? null,
+        signedIn,
+      },
+      new Date(nowMs),
+    )
+  ) {
+    return (
+      <ScrollView
+        style={styles.bootScroll}
+        contentContainerStyle={[styles.bootScrollContent, bootPadding]}
+        accessibilityLiveRegion="assertive"
+      >
+        <View style={styles.bootCard}>
+          <Image
+            source={BRAND_LOGO_SOURCE}
+            style={styles.bootLogo}
+            resizeMode="contain"
+            accessibilityLabel="NurseVerse V3"
+            accessibilityRole="image"
+          />
+          <View
+            style={styles.bootIconDisc}
+            accessible={false}
+            importantForAccessibility="no-hide-descendants"
+          >
+            <Ionicons name="lock-closed-outline" size={30} color={COLORS.cyan} />
+          </View>
+          <Text style={styles.bootTitle} accessibilityRole="header">
+            Under development
+          </Text>
+          <Text style={styles.bootBody}>{OWNER_ONLY_MESSAGE}</Text>
+          <Text style={styles.bootBodyAr}>{OWNER_ONLY_MESSAGE_AR}</Text>
+          <Pressable
+            onPress={() => {
+              void signOutEverywhere();
+              setSessionEmail(null);
+              setHasServerSession(false);
+              signOut();
+              setForceWelcome(true);
+            }}
+            accessibilityRole="button"
+            accessibilityLabel="Sign out"
+            style={({ pressed }) => [styles.bootPrimary, pressed && styles.bootPressed]}
+          >
+            <Text style={styles.bootPrimaryText}>Sign out</Text>
+          </Pressable>
+        </View>
+      </ScrollView>
+    );
+  }
   return (
     <AppNavigator
       initialRouteName={
-        !forceWelcome && profile && signedIn && hasServerSession ? 'Main' : 'Welcome'
+        !forceWelcome && (guestOpen || (profile && signedIn && hasServerSession))
+          ? 'Main'
+          : 'Welcome'
       }
-      initialLessonId={profile && signedIn && hasServerSession ? BOOT_LESSON : null}
+      initialLessonId={guestOpen || (profile && signedIn && hasServerSession) ? BOOT_LESSON : null}
+      initialShortcut={
+        guestOpen || (profile && signedIn && hasServerSession) ? BOOT_SHORTCUT : null
+      }
     />
   );
 }
@@ -513,7 +610,7 @@ const styles = StyleSheet.create({
   },
   // Auth retry screen: fluid from a 320px phone to desktop — full width on
   // small screens, a centred max-width card on tablet/desktop, scrollable
-  // so large text never clips. Identity tokens only (#04101F / #00E5FF).
+  // so large text never clips. Identity tokens only (#030D19 / #00F2FE).
   bootScroll: {
     flex: 1,
     backgroundColor: COLORS.background,

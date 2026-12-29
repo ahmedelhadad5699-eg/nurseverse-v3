@@ -19,8 +19,8 @@ import { useReducedMotion } from '../hooks/useReducedMotion';
  * hand-roll Pressable/TouchableOpacity + sharedStyles.primaryButton
  * combos; pick a variant/size here so touch size, focus ring, press
  * feedback, disabled/loading semantics and label contrast stay identical
- * everywhere. Tokens only — no new hex (identity navy #04101F / cyan
- * #00E5FF stay locked in src/theme.ts).
+ * everywhere. Tokens only — no new hex (identity navy #030D19 / cyan
+ * #00F2FE stay locked in src/theme.ts).
  *
  * Variants (all label/background pairs are WCAG AA for normal text):
  * - primary:   cyan fill, onCyan label (guardrails primary CTA)

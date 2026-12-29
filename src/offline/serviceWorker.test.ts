@@ -827,8 +827,8 @@ describe('service worker cache correctness (Phase 25)', () => {
     const offlineHtml = await noShell!.text();
     expect(offlineHtml).toContain('You are offline');
     expect(offlineHtml).toContain('dir="rtl"');
-    expect(offlineHtml).toContain('#04101F');
-    expect(offlineHtml).toContain('#00E5FF');
+    expect(offlineHtml).toContain('#030D19');
+    expect(offlineHtml).toContain('#00F2FE');
 
     const shell = await storage.open(SHELL_CACHE);
     await shell.put('./index.html', new Response('nurseverse shell __nvBuild'));

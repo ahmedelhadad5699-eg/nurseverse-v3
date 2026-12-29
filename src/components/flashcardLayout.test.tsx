@@ -61,8 +61,8 @@ describe('flashcardLayout', () => {
   });
 
   it('identity tokens stay locked navy/cyan', () => {
-    expect(COLORS.background).toBe('#04101F');
-    expect(COLORS.cyan).toBe('#00E5FF');
+    expect(COLORS.background).toBe('#030D19');
+    expect(COLORS.cyan).toBe('#00F2FE');
   });
 });
 

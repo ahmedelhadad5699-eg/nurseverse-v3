@@ -32,8 +32,8 @@ const SURFACES = [COLORS.background, COLORS.surface, COLORS.surface2, COLORS.sur
 
 describe('locked identity + AA text contrast', () => {
   it('identity pair is unchanged', () => {
-    expect(COLORS.background).toBe('#04101F');
-    expect(COLORS.cyan).toBe('#00E5FF');
+    expect(COLORS.background).toBe('#030D19');
+    expect(COLORS.cyan).toBe('#00F2FE');
     expect(SHELL.accent).toBe(COLORS.cyan);
     expect(SHELL.drawerBg).toBe(COLORS.background);
   });
@@ -90,11 +90,11 @@ describe('locked identity + AA text contrast', () => {
     }
   });
 
-  it('muted tokens stay off heroes: they are not AA on the lightest stop', () => {
+  it('muted tokens are AA on heroes under V16 identity (Ahmed, 2026-12-29)', () => {
     // Locks the rationale for TYPE.heroSmall/heroArabic using textSoft.
     // If a future gradient makes muted AA everywhere, revisit the presets
     // deliberately instead of drifting muted back onto heroes by habit.
-    expect(contrast(COLORS.muted, GRADIENTS.hero[0])).toBeLessThan(4.5);
+    expect(contrast(COLORS.muted, GRADIENTS.hero[0])).toBeGreaterThanOrEqual(4.5);
     expect(TYPE.heroSmall.color).toBe(COLORS.textSoft);
     expect(TYPE.heroArabic.color).toBe(COLORS.textSoft);
   });
@@ -103,7 +103,7 @@ describe('locked identity + AA text contrast', () => {
     const stops = GRADIENTS.hero.map(luminance);
     expect(stops[0]).toBeGreaterThan(stops[1]);
     expect(stops[1]).toBeGreaterThan(stops[2]);
-    expect(GRADIENTS.hero[2]).toBe('#0B2150');
+    expect(GRADIENTS.hero[2]).toBe('#020B1F');
   });
 
   it('dark artwork glass over the lightest hero stop keeps labels AA', () => {
@@ -128,7 +128,7 @@ describe('locked identity + AA text contrast', () => {
 
   it('hero/label type presets keep the shared size + line-height rhythm', () => {
     expect(TYPE.heroTitle).toMatchObject({ fontSize: FONT_SIZE.xl, lineHeight: 28 });
-    expect(TYPE.heroBody).toMatchObject({ fontSize: FONT_SIZE.md, lineHeight: 23 });
+    expect(TYPE.heroBody).toMatchObject({ fontSize: FONT_SIZE.md, lineHeight: 24 });
     expect(TYPE.heroSmall).toMatchObject({ fontSize: FONT_SIZE.sm, lineHeight: 20 });
     expect(TYPE.heroArabic).toMatchObject({
       fontSize: FONT_SIZE.sm,
@@ -149,7 +149,7 @@ describe('locked identity + AA text contrast', () => {
   });
 
   it('interactive borders use the stronger cyan-alpha token', () => {
-    expect(COLORS.borderInteractive).toBe('rgba(0, 229, 255, 0.45)');
+    expect(COLORS.borderInteractive).toBe('rgba(0, 242, 254, 0.45)');
     expect(sharedStyles.chip.borderColor).toBe(COLORS.borderInteractive);
     expect(sharedStyles.outlineButton.borderColor).toBe(COLORS.borderInteractive);
     expect(sharedStyles.input.borderColor).toBe(COLORS.borderInteractive);

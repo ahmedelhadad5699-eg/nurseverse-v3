@@ -7,12 +7,12 @@
  * debriefRemediation, strengths, disclaimer) renders first, then
  * three short prompts (what went well / hardest moment /
  * first action next time), English first with Arabic underneath.
- * Answers save into learner progress on this device
+ * Answers save into learner progress (synced to the signed-in account)
  * (ProgressContext.simulationReflections) — private study notes,
  * never scored. The learner's previous reflection for the scenario
  * is shown so the next run starts from their own plan.
  *
- * Identity tokens only (navy #04101F / cyan #00E5FF via src/theme),
+ * Identity tokens only (navy #030D19 / cyan #00F2FE via src/theme),
  * full-width responsive layout, labelled inputs for accessibility.
  */
 
@@ -107,7 +107,7 @@ export default function DebriefReflection({
       </Text>
       <Text style={sharedStyles.arabicText}>تأمل قبل إعادة المحاولة</Text>
       <Text style={styles.intro}>
-        Writing your own debrief turns this score into a plan. Saved on this device only, never
+        Writing your own debrief turns this score into a plan. Private to your account, never
         scored.
       </Text>
 
@@ -250,7 +250,7 @@ export default function DebriefReflection({
       </Pressable>
       {savedAt ? (
         <Text style={styles.savedLine} accessibilityLiveRegion="polite">
-          Reflection saved to your learner progress on this device.
+          Reflection saved to your learner progress (syncs when signed in).
         </Text>
       ) : null}
     </View>
