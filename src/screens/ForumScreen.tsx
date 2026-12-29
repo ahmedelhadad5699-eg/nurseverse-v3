@@ -16,6 +16,8 @@ import type { RootStackParamList, TabParamList } from '../navigation/types';
 import { SPECIALTY_TRACK_INDEX } from '../data/specialtyIndex';
 import type { ForumPost } from '../data/types';
 import { COLORS, FONT_SIZE, RADIUS, SPACING, sharedStyles } from '../theme';
+import { BRAND_MARK_SOURCE } from '../ui/brandMark';
+import { HalfCircles } from '../ui/kit2';
 import { useForum } from '../state/ForumContext';
 import { useProfileOptional } from '../state/ProfileContext';
 import { deriveSpecialtyGroups } from '../community/groups';
@@ -137,6 +139,13 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
   const [replyingTo, setReplyingTo] = useState<
     Record<string, { parentId: string; author: string } | undefined>
   >({});
+  const [editingReply, setEditingReply] = useState<{
+    postId: string;
+    replyId: string;
+    draft: string;
+    error: string;
+    saving: boolean;
+  } | null>(null);
   const [mineOnly, setMineOnly] = useState(false);
   const [withImageOnly, setWithImageOnly] = useState(false);
   const [activeDraftId, setActiveDraftId] = useState<string | null>(null);
@@ -241,6 +250,11 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       groupId: newGroupId,
       tagsText: newTags,
       imageUri: imageUri || undefined,
+      // v102: type + poll options ride along, so resuming a poll or
+      // clinical-case draft restores it as what it was, not a plain
+      // discussion with the options lost.
+      postType: postType !== 'discussion' ? postType : undefined,
+      pollOptions: postType === 'poll' ? pollOptionDrafts : undefined,
       updatedAtISO: new Date().toISOString(),
     };
     if (!isMeaningfulDraft(draft) && !activeDraftId) return;
@@ -250,6 +264,8 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       draft.groupId,
       draft.tagsText,
       draft.imageUri,
+      draft.postType,
+      draft.pollOptions,
     ]);
     if (sig === lastDraftSigRef.current) return;
     const timer = setTimeout(() => {
@@ -261,7 +277,17 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       );
     }, 500);
     return () => clearTimeout(timer);
-  }, [composerOpen, activeDraftId, newTitle, newBody, newGroupId, newTags, imageUri]);
+  }, [
+    composerOpen,
+    activeDraftId,
+    newTitle,
+    newBody,
+    newGroupId,
+    newTags,
+    imageUri,
+    postType,
+    pollOptionDrafts,
+  ]);
 
   const forum = useForum();
   const { profile } = useProfileOptional();
@@ -494,12 +520,20 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       draft.groupId,
       draft.tagsText,
       draft.imageUri,
+      draft.postType,
+      draft.pollOptions,
     ]);
     setNewTitle(draft.title);
     setNewBody(draft.body);
     setNewGroupId(draft.groupId);
     setNewTags(draft.tagsText);
     setImageUri(draft.imageUri ?? '');
+    setPostType(draft.postType ?? 'discussion');
+    setPollOptionDrafts(
+      draft.postType === 'poll' && draft.pollOptions && draft.pollOptions.length >= 2
+        ? draft.pollOptions
+        : ['', ''],
+    );
     setComposerError('');
     setComposerOpen(true);
   };
@@ -514,6 +548,8 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
       setNewTags('');
       setImageUri('');
       setNewGroupId(undefined);
+      setPostType('discussion');
+      setPollOptionDrafts(['', '']);
       setComposerOpen(false);
     }
   };
@@ -535,6 +571,31 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
     setReplyingTo((prev) => ({ ...prev, [postId]: undefined }));
   };
 
+  const saveReplyEdit = async () => {
+    if (!editingReply || editingReply.saving) return;
+    const validation = validateReply(editingReply.draft);
+    if (!validation.ok) {
+      setEditingReply({ ...editingReply, error: validation.errors.join(' ') });
+      return;
+    }
+    setEditingReply({ ...editingReply, saving: true, error: '' });
+    const ok = await forum.editReply(editingReply.postId, editingReply.replyId, editingReply.draft);
+    if (ok) {
+      setEditingReply(null);
+    } else {
+      setEditingReply((prev) =>
+        prev
+          ? {
+              ...prev,
+              saving: false,
+              error:
+                'Edit saved on this device — it will sync automatically when you are signed in and connected. Other learners still see the original until then.',
+            }
+          : prev,
+      );
+    }
+  };
+
   const renderReplyNode = (post: ForumPost, node: ReplyNode, depth: number): React.ReactNode => (
     <View key={node.reply.id} style={[styles.replyCard, { marginLeft: Math.min(depth, 4) * 16 }]}>
       <View style={styles.replyHeader}>
@@ -542,16 +603,67 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           {node.reply.author} · {node.reply.timeAgo}
         </Text>
         {node.reply.mine !== false ? (
-          <Button
-            variant="danger"
-            size="sm"
-            label="Delete"
-            onPress={() => forum.deleteReply(post.id, node.reply.id)}
-            accessibilityLabel="Delete comment"
-          />
+          <>
+            <Button
+              variant="ghost"
+              size="sm"
+              label="Edit"
+              onPress={() =>
+                setEditingReply({
+                  postId: post.id,
+                  replyId: node.reply.id,
+                  draft: node.reply.body,
+                  error: '',
+                  saving: false,
+                })
+              }
+              accessibilityLabel="Edit comment"
+            />
+            <Button
+              variant="danger"
+              size="sm"
+              label="Delete"
+              onPress={() => forum.deleteReply(post.id, node.reply.id)}
+              accessibilityLabel="Delete comment"
+            />
+          </>
         ) : null}
       </View>
-      <Text style={styles.replyBody}>{node.reply.body}</Text>
+      {editingReply?.replyId === node.reply.id ? (
+        <>
+          <TextInput
+            style={sharedStyles.input}
+            value={editingReply.draft}
+            onChangeText={(text) =>
+              setEditingReply((prev) => (prev ? { ...prev, draft: text, error: '' } : prev))
+            }
+            placeholder="Edit your comment..."
+            placeholderTextColor={COLORS.mutedDark}
+            maxLength={REPLY_BODY_MAX}
+            multiline
+            accessibilityLabel="Edit your comment"
+          />
+          {editingReply.error ? <Text style={styles.charCount}>{editingReply.error}</Text> : null}
+          <View style={styles.replyingRow}>
+            <Button
+              variant="primary"
+              size="sm"
+              label={editingReply.saving ? 'Saving…' : 'Save edit'}
+              onPress={() => void saveReplyEdit()}
+              accessibilityLabel="Save comment edit"
+            />
+            <Button
+              variant="ghost"
+              size="sm"
+              label="Cancel"
+              onPress={() => setEditingReply(null)}
+              accessibilityLabel="Cancel comment edit"
+            />
+          </View>
+        </>
+      ) : (
+        <Text style={styles.replyBody}>{node.reply.body}</Text>
+      )}
       <Button
         variant="ghost"
         size="sm"
@@ -663,7 +775,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
           <View style={styles.socialHeader}>
             <View style={styles.socialBrand}>
               <Image
-                source={require('../../assets/brand/icon-transparent.png')}
+                source={BRAND_MARK_SOURCE}
                 style={[styles.socialLogo, compactBrand && styles.socialLogoCompact]}
                 resizeMode="contain"
                 accessibilityRole="image"
@@ -1052,6 +1164,9 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     <Text style={styles.authorName}>{draftPreview(draft)}</Text>
                     <Text style={styles.roleText}>
                       Updated {draft.updatedAtISO.slice(0, 10)}
+                      {draft.postType
+                        ? ` · ${POST_TYPE_META[draft.postType].labelAr} ${POST_TYPE_META[draft.postType].labelEn}`
+                        : ''}
                       {draft.id === activeDraftId ? ' · open now' : ''}
                     </Text>
                   </View>
@@ -2272,7 +2387,8 @@ export default function ForumScreen({ navigation }: ForumScreenProps) {
     navigation?.navigate('Community' as never);
   }, [navigation]);
   return (
-    <View style={styles.page}>
+    <View style={[styles.page, { overflow: 'hidden' }]}>
+      <HalfCircles />
       <Text style={[styles.filterToggleText, { textAlign: 'center', padding: SPACING.xl }]}>
         Opening Community…
       </Text>

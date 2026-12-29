@@ -2,7 +2,6 @@ import React from 'react';
 import {
   ActivityIndicator,
   Image,
-  Platform,
   Pressable,
   StyleSheet,
   Text,
@@ -15,7 +14,8 @@ import { LinearGradient } from 'expo-linear-gradient';
 import Svg, { Circle, Defs, LinearGradient as SG, Path, Stop } from 'react-native-svg';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { UI } from './kit';
-import { BRAND_MARK_DATA_URI } from './brandMarkData';
+import { BRAND_MARK_SOURCE } from './brandMark';
+import { BRAND_LOGO_SOURCE } from './brandLogo';
 import {
   COLORS,
   CATEGORY,
@@ -49,24 +49,15 @@ const HERO_ECG_PATH = ecgStripPath({
 
 export { UI };
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
-const LOGO = require('../../assets/brand/logo.png');
-const BRAND_MARK_ASSET = require('../../assets/brand/icon-transparent.png');
-// Web: inline data URI — the binary asset cannot reach gh-pages through
-// the text-only publish pipeline (see brandMarkData.ts).
-const BRAND_MARK = Platform.OS === 'web' ? { uri: BRAND_MARK_DATA_URI } : BRAND_MARK_ASSET;
 
-export function Screen({
-  children,
-  contentWidth,
-}: {
-  children: React.ReactNode;
-  contentWidth?: number;
-}) {
+/**
+ * Owner decision 2026-12-29: the translucent half-circles behind the
+ * cards apply on every interface. One shared component, same geometry
+ * and alpha everywhere, flat translucent cyan — no neon glow.
+ */
+export function HalfCircles() {
   return (
-    <LinearGradient
-      colors={[...GRADIENTS.screen]}
-      style={{ flex: 1, overflow: 'hidden', minWidth: 0 }}
-    >
+    <>
       <View
         pointerEvents="none"
         accessible={false}
@@ -95,6 +86,23 @@ export function Screen({
           backgroundColor: cyanAlpha(0.07),
         }}
       />
+    </>
+  );
+}
+
+export function Screen({
+  children,
+  contentWidth,
+}: {
+  children: React.ReactNode;
+  contentWidth?: number;
+}) {
+  return (
+    <LinearGradient
+      colors={[...GRADIENTS.screen]}
+      style={{ flex: 1, overflow: 'hidden', minWidth: 0 }}
+    >
+      <HalfCircles />
       {contentWidth ? (
         <View
           style={{
@@ -116,7 +124,7 @@ export function Screen({
 export function Logo({ h = 40 }: { h?: number }) {
   return (
     <Image
-      source={LOGO}
+      source={BRAND_LOGO_SOURCE}
       style={{ height: h, width: h * 1.33, maxWidth: '100%', flexShrink: 1 }}
       resizeMode="contain"
       accessibilityRole="image"
@@ -885,7 +893,7 @@ export function BrandMark({ size = 96 }: { size?: number }) {
           }}
         />
         <Image
-          source={BRAND_MARK}
+          source={BRAND_MARK_SOURCE}
           resizeMode="contain"
           accessible={false}
           importantForAccessibility="no-hide-descendants"

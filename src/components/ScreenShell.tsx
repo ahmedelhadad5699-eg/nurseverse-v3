@@ -4,6 +4,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import type { StyleProp, ViewStyle } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { safeEdgePadding } from '../ui/safeArea';
+import { HalfCircles } from '../ui/kit2';
 import {
   COLORS,
   CONTENT_WIDTH,
@@ -86,6 +87,7 @@ export default function ScreenShell({
   };
   return (
     <View style={styles.root}>
+      <HalfCircles />
       <View style={styles.header}>
         <View style={[styles.headerInner, edgePadding]}>
           <View style={styles.headerLeft}>
@@ -158,6 +160,7 @@ const styles = StyleSheet.create({
     flex: 1,
     width: '100%',
     minWidth: 0,
+    overflow: 'hidden',
     backgroundColor: COLORS.background,
   },
   header: {

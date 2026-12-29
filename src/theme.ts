@@ -16,10 +16,10 @@ export const COLORS = {
   surface3: '#123049',
   cyan: '#00E5FF',
   cyanDim: 'rgba(0, 229, 255, 0.12)',
-  cyanSoft: '#4DEFFF',
+  cyanSoft: '#00E5FF',
   text: '#E8F4FF',
   muted: '#8FB0CC', // Phase 9: unified with UI.muted; AA on every navy surface
-  mutedDark: '#84B0D4', // Phase 8: AA on every surface incl. surface3 (5.92:1); was #7398BA (4.49:1 on surface3)
+  mutedDark: '#8FB0CC', // Phase 8: AA on every surface incl. surface3 (5.92:1); was #7398BA (4.49:1 on surface3)
   border: 'rgba(0, 229, 255, 0.25)',
   // Interactive outlines (chips, outline buttons, inputs) need a stronger
   // identity-cyan edge than decorative card borders so the control boundary
@@ -37,8 +37,8 @@ export const COLORS = {
   // previously repeated as literals across artwork screens; the locked
   // brand pair remains background #04101F + cyan #00E5FF above.
   onCyan: '#032030',
-  textSoft: '#CFE9FF',
-  textOnArtwork: '#E3F0FC',
+  textSoft: '#E8F4FF',
+  textOnArtwork: '#E8F4FF',
   glassFaint: 'rgba(255,255,255,0.03)',
   glass1: 'rgba(255,255,255,0.04)',
   glass2: 'rgba(255,255,255,0.07)',
@@ -46,17 +46,17 @@ export const COLORS = {
   glassStrong: 'rgba(255,255,255,0.18)',
   track: 'rgba(255,255,255,0.10)',
   dividerGlass: 'rgba(255,255,255,0.06)',
-  borderGlass: 'rgba(160,200,235,0.16)',
-  borderArtwork: 'rgba(60,200,235,0.38)',
-  surfaceArtwork: 'rgba(8,38,68,0.60)',
+  borderGlass: 'rgba(0, 229, 255, 0.25)',
+  borderArtwork: 'rgba(0, 229, 255, 0.25)',
+  surfaceArtwork: 'rgba(10,27,46,0.60)',
   warningBorder: 'rgba(255,176,32,0.50)',
-  successBright: '#34D399',
+  successBright: '#22C55E',
   dangerText: '#FF8A8A',
   // Filled destructive controls/badges: white text on this red is 5.67:1
   // (WCAG AA); white on COLORS.danger was only 3.21:1.
   dangerButton: '#C81E3A',
   badgeDanger: '#C81E3A',
-  streak: '#FF7A18',
+  streak: '#FFB020',
 } as const;
 
 /** Shell chrome (drawer, header bar) shared by every art screen. */
@@ -71,14 +71,14 @@ export const SHELL = {
   accent: '#00E5FF',
   accentSoft: 'rgba(0,229,255,0.12)',
   text: '#E8F4FF',
-  muted: '#9FC0E0',
+  muted: '#8FB0CC',
   badge: '#1565E8',
   logout: '#FF8A8A',
 } as const;
 
 /** Category accents are subordinate to the locked navy/cyan identity. */
 export const CATEGORY = {
-  violet: '#8B5CF6',
+  violet: '#3B7BFF',
   blue: '#3B7BFF',
   indigo: '#5A50D2',
   badgeBlue: '#1565E8',
@@ -92,17 +92,17 @@ export const BRAND = {
 
 /** Decorative illustration palette (scenes); never UI text/surfaces. */
 export const ART = {
-  skylineDeep: '#0B2A57',
-  skyline: '#12396B',
-  skylineLight: '#1A4A85',
-  skylineMid: '#0F2F5C',
-  windowGold: '#FFD76A',
+  skylineDeep: '#04101F',
+  skyline: '#0A1B2E',
+  skylineLight: '#123049',
+  skylineMid: '#0E2438',
+  windowGold: '#FFB020',
   skin: '#FFD7B5',
 } as const;
 
 export const GRADIENTS = {
   screen: ['#071B33', '#04101F', '#030B15'],
-  cta: ['#2CF0FF', '#00C2E6'],
+  cta: ['#00FBFC', '#00C8F0'],
   // Hero stops deepened toward the locked navy (2026-12-10 contrast audit,
   // docs/DESIGN-HERO-CONTRAST-2026-12-10.md): the old lightest stop
   // #0B6E99 gave identity-cyan small text only 3.69:1 and muted 2.50:1.
@@ -111,7 +111,7 @@ export const GRADIENTS = {
   // unchanged. Muted/mutedDark still fail on the lightest stop (3.33:1) —
   // never use them on a hero; use TYPE.heroSmall / TYPE.heroArabic.
   hero: ['#095A7E', '#093A68', '#0B2150'],
-  ring: ['#2CF0FF', '#4C7DFF'],
+  ring: ['#00E5FF', '#3B7BFF'],
 } as const;
 
 /** Parametric identity-cyan alpha for borders/washes without new hex values. */
@@ -169,6 +169,8 @@ export const RADIUS = {
 export const FONT_SIZE = {
   xs: 11,
   sm: 13,
+  // Owner revert 2026-12-27 («رجع واجهه المنصة زى الاول خالص»): back to
+  // the approved pre-global-measures values md 15 / xxl 28.
   md: 15,
   lg: 18,
   xl: 22,
@@ -218,7 +220,7 @@ export const TYPE = {
   h1: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xxl,
-    lineHeight: 34,
+    lineHeight: 40,
     fontWeight: FONT_WEIGHT.extrabold,
     letterSpacing: LETTER_SPACING.tight,
   },
@@ -232,13 +234,13 @@ export const TYPE = {
   title: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
-    lineHeight: 21,
+    lineHeight: 24,
     fontWeight: FONT_WEIGHT.bold,
   },
   body: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
-    lineHeight: 23,
+    lineHeight: 24,
     fontWeight: FONT_WEIGHT.regular,
   },
   bodySmall: {
@@ -306,7 +308,7 @@ export const TYPE = {
   heroBody: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
-    lineHeight: 23,
+    lineHeight: 24,
     fontWeight: FONT_WEIGHT.regular,
   },
   heroSmall: {
@@ -626,7 +628,7 @@ export const sharedStyles = StyleSheet.create({
     backgroundColor: COLORS.background,
   },
   screenContent: {
-    paddingHorizontal: SPACING.lg,
+    paddingHorizontal: SPACING.xl,
     paddingBottom: SPACING.xxxl,
   },
   card: {
@@ -738,7 +740,7 @@ export const sharedStyles = StyleSheet.create({
     minHeight: TOUCH.cta,
     backgroundColor: COLORS.cyan,
     borderRadius: RADIUS.pill,
-    paddingVertical: 14,
+    paddingVertical: SPACING.lg,
     paddingHorizontal: SPACING.xl,
     alignItems: 'center',
     justifyContent: 'center',
@@ -747,16 +749,16 @@ export const sharedStyles = StyleSheet.create({
   primaryButtonText: {
     color: COLORS.background,
     fontSize: FONT_SIZE.md,
-    lineHeight: 21,
+    lineHeight: 24,
     fontWeight: '800',
     letterSpacing: 0.2,
   },
   outlineButton: {
-    minHeight: TOUCH.comfortable,
+    minHeight: TOUCH.cta,
     borderWidth: 1,
     borderColor: COLORS.borderInteractive,
     borderRadius: RADIUS.pill,
-    paddingVertical: 12,
+    paddingVertical: SPACING.lg,
     paddingHorizontal: SPACING.xl,
     alignItems: 'center',
     justifyContent: 'center',
@@ -774,7 +776,7 @@ export const sharedStyles = StyleSheet.create({
     borderColor: COLORS.borderInteractive,
     borderRadius: RADIUS.lg,
     paddingHorizontal: SPACING.lg,
-    paddingVertical: 12,
+    paddingVertical: SPACING.lg,
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
   },
@@ -788,12 +790,13 @@ export const sharedStyles = StyleSheet.create({
   heading: {
     color: COLORS.text,
     fontSize: FONT_SIZE.xxl,
+    lineHeight: 40,
     fontWeight: '800',
   },
   bodyText: {
     color: COLORS.text,
     fontSize: FONT_SIZE.md,
-    lineHeight: 22,
+    lineHeight: 24,
   },
   arabicText: {
     color: COLORS.muted,
