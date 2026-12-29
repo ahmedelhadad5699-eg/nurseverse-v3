@@ -147,9 +147,12 @@
 // now auto-rescues a boot that has not mounted in 12s by deleting
 // only nurseverse-v3-shell-* and reloading once cache-busted
 // (scripts/patch-web-html.mjs, nv-boot-rescue).
+// v142 (2026-12-29): Ahmed: sign-in hangs a bit. Navigation race
+// 2500->900ms (3G 1200->700) so the cached shell serves sooner;
+// background refresh + version check still land new builds.
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v141';
+const SHELL_CACHE = 'nurseverse-v3-shell-v142';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -181,7 +184,7 @@ function isWelcomeArtwork(pathname) {
 // shell + entry are already on the device. The fresh shell still
 // refreshes the cache in the background and the page-side version
 // check reloads once if a new build landed meanwhile.
-const NAV_TIMEOUT_MS = 2500;
+const NAV_TIMEOUT_MS = 900;
 // On a 2G-class connection (or save-data) even 2.5s is pure blank
 // wait: the fresh shell cannot realistically beat the cached one, so
 // serve the cached shell instantly. Freshness is not lost — the
@@ -196,7 +199,7 @@ const NAV_TIMEOUT_MS = 2500;
 // same way as the 2G shortcut (background refresh + version-check
 // reload, ?v= always waits for network). Worker-logic only, so no
 // SHELL_CACHE bump (same rule as v120).
-const NAV_TIMEOUT_3G_MS = 1200;
+const NAV_TIMEOUT_3G_MS = 700;
 // v126: a cache-bust navigation (?v=<build>, sent by the page-side
 // version check because the cached shell is stale) waits for the
 // network past the normal race — but not forever. On a hung
