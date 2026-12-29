@@ -10,13 +10,13 @@ import { BRAND_LOGO_DATA_URI, BRAND_LOGO_SOURCE } from './brandLogo';
  * direct binary require, which renders broken live.
  */
 describe('brand logo web source', () => {
-  it('embeds a real 440x346 PNG data URI', () => {
+  it('embeds a real 440x330 PNG data URI', () => {
     expect(BRAND_LOGO_DATA_URI.startsWith('data:image/png;base64,')).toBe(true);
     const bytes = Buffer.from(BRAND_LOGO_DATA_URI.split(',')[1], 'base64');
     // PNG signature + IHDR width/height.
     expect([...bytes.subarray(0, 8)]).toEqual([137, 80, 78, 71, 13, 10, 26, 10]);
     expect(bytes.readUInt32BE(16)).toBe(440);
-    expect(bytes.readUInt32BE(20)).toBe(346);
+    expect(bytes.readUInt32BE(20)).toBe(330);
     expect(bytes.length).toBeLessThan(32 * 1024);
   });
 

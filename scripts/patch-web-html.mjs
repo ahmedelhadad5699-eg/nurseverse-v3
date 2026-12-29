@@ -287,7 +287,7 @@ html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #030D19 / cyan #00F2FE / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v150';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v151';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -558,44 +558,11 @@ window.__nurseverseInstallPrompt = null;
 window.addEventListener('beforeinstallprompt', function (event) {
   event.preventDefault();
   window.__nurseverseInstallPrompt = event;
-  // v148: show a real Install button the moment Chrome says the
-  // app is installable, so installing never depends on finding
-  // "Install app" in the browser menu (the menu's other entry
-  // creates only a shortcut). Hidden when already installed /
-  // standalone, and for 7 days after a dismiss.
-  try {
-    if (window.matchMedia('(display-mode: standalone)').matches) return;
-    if (Number(localStorage.getItem('nv-install-dismissed') || 0) > Date.now() - 7 * 864e5) return;
-  } catch (e) {}
-  if (document.getElementById('nv-install-bar')) return;
-  var bar = document.createElement('div');
-  bar.id = 'nv-install-bar';
-  bar.setAttribute('style', 'position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9998;display:flex;align-items:center;gap:10px;background:#051B30;border:1px solid #00F2FE;border-radius:16px;padding:12px 14px;font-family:system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.45)');
-  var txt = document.createElement('div');
-  txt.setAttribute('style', 'flex:1;color:#fff;font-size:14px;font-weight:700;line-height:1.35');
-  txt.textContent = 'ثبّت تطبيق NurseVerse على موبايلك · Install the NurseVerse app';
-  var btn = document.createElement('button');
-  btn.textContent = 'تثبيت التطبيق';
-  btn.setAttribute('style', 'border:0;background:#00F2FE;color:#030D19;border-radius:12px;padding:11px 16px;font-weight:800;font-size:14px;cursor:pointer;min-height:44px');
-  btn.addEventListener('click', function () {
-    bar.remove();
-    if (window.nurseverseInstall) window.nurseverseInstall();
-  });
-  var x = document.createElement('button');
-  x.textContent = '×';
-  x.setAttribute('aria-label', 'إغلاق');
-  x.setAttribute('style', 'border:0;background:transparent;color:#B8C6F9;font-size:22px;cursor:pointer;min-width:44px;min-height:44px');
-  x.addEventListener('click', function () {
-    try { localStorage.setItem('nv-install-dismissed', String(Date.now())); } catch (e) {}
-    bar.remove();
-  });
-  bar.appendChild(txt); bar.appendChild(btn); bar.appendChild(x);
-  (document.body || document.documentElement).appendChild(bar);
+  // Ahmed (2026-12-29): no install box/bar on screen, ever. The prompt
+  // is only captured silently so Settings can offer Install on request.
 });
 window.addEventListener('appinstalled', function () {
   window.__nurseverseInstallPrompt = null;
-  var bar = document.getElementById('nv-install-bar');
-  if (bar) bar.remove();
 });
 window.nurseverseInstall = function () {
   var promptEvent = window.__nurseverseInstallPrompt;
@@ -885,7 +852,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v150' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v151' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',

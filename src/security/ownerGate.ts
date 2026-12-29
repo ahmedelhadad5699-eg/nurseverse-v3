@@ -27,10 +27,26 @@ export const DEVELOPMENT_MODE = true;
 export const DEVELOPMENT_MESSAGE = 'The platform is currently under development.';
 export const DEVELOPMENT_MESSAGE_AR = 'المنصة قيد التطوير الآن';
 
+export function isOwnerDevice(input: {
+  signedIn?: boolean;
+  sessionEmail?: string | null;
+  profileEmail?: string | null;
+}): boolean {
+  // Ahmed (owner, 2026-12-29): «المنصة متقفلش قدامى انا المالك ابدا» —
+  // the platform must never lock in front of the owner. A server session
+  // in his name, or his signed-in on-device profile, always enters, even
+  // if the session check is slow, expired, or failed. Server-side RLS
+  // and role checks still govern data/privileges; this only opens the UI.
+  return isOwnerEmail(input.sessionEmail) || (!!input.signedIn && isOwnerEmail(input.profileEmail));
+}
+
 export function showsDevelopmentNotice(input: {
   signedIn?: boolean;
   hasServerSession?: boolean;
+  sessionEmail?: string | null;
+  profileEmail?: string | null;
 }): boolean {
+  if (isOwnerDevice(input)) return false;
   return DEVELOPMENT_MODE && !(input.signedIn && input.hasServerSession);
 }
 

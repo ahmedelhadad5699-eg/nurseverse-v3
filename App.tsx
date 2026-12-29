@@ -61,6 +61,7 @@ import {
   OWNER_ONLY_MESSAGE_AR,
   isBlockedNonOwner,
   isGuestOpenDay,
+  isOwnerDevice,
   showsDevelopmentNotice,
 } from './src/security/ownerGate';
 import {
@@ -184,6 +185,14 @@ function GatedNavigator() {
   // returns automatically, even in an already-open tab.
   const [nowMs, setNowMs] = useState(() => Date.now());
   const guestOpen = isGuestOpenDay(new Date(nowMs));
+  // Ahmed (owner, 2026-12-29): the platform must never lock in front of
+  // him — his signed-in profile or server session always enters, even
+  // while the session check is pending or if it fails/expired.
+  const ownerDevice = isOwnerDevice({
+    signedIn,
+    sessionEmail,
+    profileEmail: profile?.email ?? null,
+  });
   useEffect(() => {
     const ms = GUEST_OPEN_END_UTC - Date.now();
     if (ms <= 0) return undefined;
@@ -360,7 +369,7 @@ function GatedNavigator() {
   // A verification link outranks the profile gate: an employer with no account
   // still has to see the record.
   if (BOOT_VERIFY_ID) return <AppNavigator verifyId={BOOT_VERIFY_ID} initialRouteName="Main" />;
-  if (bootError) {
+  if (bootError && !ownerDevice) {
     const canRetry = bootError.kind === 'oauth' && BOOT_PROVIDER !== null;
     const who = BOOT_PROVIDER ? PROVIDER_LABEL[BOOT_PROVIDER] : null;
     return (
@@ -462,7 +471,7 @@ function GatedNavigator() {
   if (BOOT_RECOVERY) {
     return <AppNavigator recoveryToken={BOOT_RECOVERY.accessToken} initialRouteName="Main" />;
   }
-  if (!loaded || !serverSessionChecked) {
+  if (!loaded || (!serverSessionChecked && !ownerDevice)) {
     // v136 (Ahmed 2026-12-29: no loading screen at all, no neon):
     // plain navy only while fonts/session settle, then straight to
     // the first interface (Welcome) \u2014 no logo, no Loading text.
@@ -529,7 +538,12 @@ function GatedNavigator() {
   // registered accounts; everyone else first sees «المنصة قيد التطوير
   // الآن» with real Sign in / Create account entry. Signed-in
   // registered accounts go straight in below.
-  if (!entryRoute && !guestOpen && showsDevelopmentNotice({ signedIn, hasServerSession })) {
+  if (!entryRoute && !guestOpen && showsDevelopmentNotice({
+        signedIn,
+        hasServerSession,
+        sessionEmail,
+        profileEmail: profile?.email ?? null,
+      })) {
     return (
       <ScrollView
         style={styles.bootScroll}
@@ -572,17 +586,17 @@ function GatedNavigator() {
     <AppNavigator
       initialRouteName={
         entryRoute ??
-        (!forceWelcome && (guestOpen || (profile && signedIn && hasServerSession))
+        (!forceWelcome && (guestOpen || ownerDevice || (profile && signedIn && hasServerSession))
           ? 'Main'
           : 'Welcome')
       }
       initialLessonId={
-        !entryRoute && (guestOpen || (profile && signedIn && hasServerSession))
+        !entryRoute && (guestOpen || ownerDevice || (profile && signedIn && hasServerSession))
           ? BOOT_LESSON
           : null
       }
       initialShortcut={
-        !entryRoute && (guestOpen || (profile && signedIn && hasServerSession))
+        !entryRoute && (guestOpen || ownerDevice || (profile && signedIn && hasServerSession))
           ? BOOT_SHORTCUT
           : null
       }
