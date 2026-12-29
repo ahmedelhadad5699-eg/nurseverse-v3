@@ -149,7 +149,7 @@
 // (scripts/patch-web-html.mjs, nv-boot-rescue).
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v136';
+const SHELL_CACHE = 'nurseverse-v3-shell-v137';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
