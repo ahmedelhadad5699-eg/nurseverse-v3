@@ -309,7 +309,7 @@ html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v132';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v134';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -375,6 +375,10 @@ const SW_REGISTER = `\n<script>
     function dismiss() {
       if (done) return;
       done = true;
+      // v134: a successful mount clears the boot-rescue flag, so a
+      // later stuck launch in the same session can rescue once again
+      // (the flag only blocks a loop within one stuck boot).
+      try { sessionStorage.removeItem('nv-boot-rescue'); } catch (e) {}
       if (boot.parentNode) boot.parentNode.removeChild(boot);
     }
     if (!root || root.firstChild) { dismiss(); return; }
@@ -383,29 +387,87 @@ const SW_REGISTER = `\n<script>
     });
     observer.observe(root, { childList: true });
     // v132 (Ahmed 2026-12-29: loading stood forever on his phone):
-    // never trap the learner on the splash. After 12s unmounted (or
-    // immediately when the browser reports offline), keep the identity
-    // splash but add a clear Arabic message + retry button.
+    // never trap the learner on the splash.
+    // v134 (Ahmed 2026-12-29: platform would not open after v133,
+    // while every live file answered 200 — a stale/poisoned saved
+    // shell on the phone is the likely cause, and a plain reload
+    // just re-read it): if the app still has not mounted after 12s
+    // and the browser is online, rescue automatically ONCE per
+    // session+build — delete ONLY the shell caches
+    // (nurseverse-v3-shell-*; the content cache with downloaded
+    // lessons/audio and all account/local data stay untouched),
+    // then reload once with a cache-bust query so the fresh shell
+    // is fetched. Offline never deletes the shell (it is the only
+    // copy that can open without a connection), and a second stuck
+    // boot in the same session shows the manual retry instead of
+    // looping; that button runs the same shell-only clear by hand.
     var warned = false;
-    function warn() {
-      if (done || warned) return;
-      warned = true;
+    var rescuing = false;
+    function rescueFlagged() {
+      try {
+        return sessionStorage.getItem('nv-boot-rescue') === String(window.__nvBuild || '1');
+      } catch (e) {
+        return /[?&]nvrescue=/.test(window.location.search);
+      }
+    }
+    function clearShellAndReload() {
+      if (rescuing || done) return;
+      rescuing = true;
+      try {
+        sessionStorage.setItem('nv-boot-rescue', String(window.__nvBuild || '1'));
+      } catch (e) {}
+      var finished = false;
+      function finish() {
+        if (finished) return;
+        finished = true;
+        if (done) return;
+        var url = new URL(window.location.href);
+        url.searchParams.set('v', String(window.__nvBuild || ''));
+        url.searchParams.set('nvrescue', String(Date.now()));
+        window.location.replace(url.toString());
+      }
+      // A hung Cache Storage API must not trap the splash either.
+      setTimeout(finish, 3000);
+      if (!window.caches || !caches.keys) { finish(); return; }
+      caches.keys().then(function (keys) {
+        return Promise.all(keys.filter(function (k) {
+          return k.indexOf('nurseverse-v3-shell-') === 0;
+        }).map(function (k) { return caches.delete(k); }));
+      }).then(finish, finish);
+    }
+    function note(text) {
       boot.style.pointerEvents = 'auto';
       var msg = document.createElement('div');
       msg.setAttribute('lang', 'ar'); msg.setAttribute('dir', 'rtl');
       msg.setAttribute('style', 'color:#e8f4ff;font-size:16px;line-height:1.8;max-width:320px');
-      msg.textContent = navigator.onLine === false
-        ? 'مفيش اتصال بالإنترنت دلوقتي. المنصة هتفتح من النسخة المحفوظة لو موجودة، أو اتأكد من النت وحاول تاني.'
-        : 'التحميل طول عن المعتاد. اتأكد من النت وحاول تاني.';
+      msg.textContent = text;
+      boot.appendChild(msg);
+    }
+    function warn() {
+      if (done || warned || rescuing) return;
+      warned = true;
+      note(navigator.onLine === false
+        ? 'مفيش اتصال بالإنترنت دلوقتي. المنصة هتفتح من النسخة المحفوظة لو موجودة، أو حاول تاني لما النت يرجع.'
+        : 'المنصة لسه ما فتحتش. دوس إعادة المحاولة وهننضّف النسخة المحفوظة من الشل بس — دروسك وصوتك وحسابك زي ما هما.');
       var btn = document.createElement('button');
       btn.textContent = 'إعادة المحاولة · Retry';
       btn.setAttribute('style', 'border:1px solid #00f0f8;background:linear-gradient(90deg,#00fbfc,#00e7fb);color:#02101f;border-radius:999px;padding:12px 28px;font-weight:800;font-size:16px;cursor:pointer');
-      btn.addEventListener('click', function () { window.location.reload(); });
-      boot.appendChild(msg); boot.appendChild(btn);
+      btn.addEventListener('click', function () {
+        if (navigator.onLine === false) window.location.reload();
+        else clearShellAndReload();
+      });
+      boot.appendChild(btn);
+    }
+    function stuck() {
+      if (done || rescuing) return;
+      if (navigator.onLine === false || rescueFlagged()) { warn(); return; }
+      warned = true;
+      note('المنصة ما فتحتش من النسخة المحفوظة، فبننضّف الشل القديم وبنعيد التحميل مرة واحدة تلقائياً… دروسك وصوتك وحسابك مش هيتمسوا.');
+      clearShellAndReload();
     }
     if (navigator.onLine === false) setTimeout(warn, 2500);
     window.addEventListener('offline', warn);
-    setTimeout(warn, 12000);
+    setTimeout(stuck, 12000);
     setTimeout(function () { observer.disconnect(); if (!warned) dismiss(); }, 45000);
   })();
   // Entry chunk 404 (stale index/chunk map): reload once per session
@@ -832,7 +894,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v133' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v134' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',

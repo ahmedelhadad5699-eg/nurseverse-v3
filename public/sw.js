@@ -140,7 +140,14 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v133';
+// v134 (2026-12-29): Ahmed's phone would not open the platform after
+// v133 while every live file answered 200 — a stale/poisoned saved
+// shell is the likely cause. Bump purges the v133 shell on activate
+// (content cache with lessons/audio untouched), and the shell HTML
+// now auto-rescues a boot that has not mounted in 12s by deleting
+// only nurseverse-v3-shell-* and reloading once cache-busted
+// (scripts/patch-web-html.mjs, nv-boot-rescue).
+const SHELL_CACHE = 'nurseverse-v3-shell-v134';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -198,7 +205,7 @@ const NAV_TIMEOUT_3G_MS = 1200;
 // refreshes the cached shell under waitUntil if it ever lands, the
 // version check reloads at most once per build (sessionStorage),
 // so serving the old shell here cannot loop, and the next launch
-// gets the fresh shell. 8s is generous for a ~24 KB document — a
+// gets the fresh shell. 4s is generous for a ~24 KB document — a
 // live connection that slow is effectively hung for navigation.
 const NAV_BUST_TIMEOUT_MS = 4000;
 function navTimeoutMs() {
@@ -422,11 +429,24 @@ self.addEventListener('install', (event) => {
             // re-downloaded 1.5 MB on every install.
             const expected = precacheExpectation(url);
             const types = expected.types;
+            // welcomePoisonEvict: type alone cannot condemn a
+            // text/html welcome copy, so a captive-portal page
+            // cached as welcome.html before the marker guard counted
+            // as "already precached" and install never healed it —
+            // it then served inside the trusted frame on every
+            // offline/2G launch. An existing/legacy copy must prove
+            // the marker (prefix sniff; the title sits in the first
+            // bytes) or it is evicted and the real file fetched.
+            const genuine = async (copy) =>
+              !!copy &&
+              !isPoisonedCopy(copy, types) &&
+              (!expected.marker || (await hasMarkerPrefix(copy, expected.marker)));
             const existing = await content.match(url).catch(() => undefined);
-            if (existing && !isPoisonedCopy(existing, types)) continue;
+            if (await genuine(existing)) continue;
             if (existing) await content.delete(url).catch(() => undefined);
             const legacy = await c.match(url).catch(() => undefined);
-            if (legacy && !isPoisonedCopy(legacy, types)) continue;
+            if (await genuine(legacy)) continue;
+            if (legacy) await c.delete(url).catch(() => undefined);
             const res = await fetch(new Request(url, { cache: 'default' }));
             if (!res.ok) throw new Error(`precache ${url}: ${res.status}`);
             if (!cacheableType(res, types)) {
@@ -698,7 +718,7 @@ function offlineResponse() {
 // offline): a bare English text line read as a broken site. This is
 // the locked identity (navy #04101F / cyan #00E5FF), English first
 // with Arabic underneath, and a real retry link — no script needed.
-function offlinePageResponse() {
+function offlinePageResponse(retryHref) {
   const html =
     '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
     '<meta name="viewport" content="width=device-width, initial-scale=1">' +
@@ -709,7 +729,7 @@ function offlinePageResponse() {
     '<h1 style="font-size:24px;margin:12px 0 8px">You are offline</h1>' +
     '<p style="color:#8FB0CC;line-height:1.6;margin:0">NurseVerse has not been downloaded on this device yet. Reconnect once and open the app — after that, your lessons work offline.</p>' +
     '<p dir="rtl" lang="ar" style="color:#8FB0CC;line-height:1.9;margin:12px 0 0">أنت غير متصل بالإنترنت. لم تُنزَّل NurseVerse على هذا الجهاز بعد — اتصل مرة واحدة وافتح التطبيق، وبعدها تعمل دروسك بدون إنترنت.</p>' +
-    '<p style="margin:24px 0 0"><a href="./" style="display:inline-block;background:#00E5FF;color:#04101F;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:24px">Try again · حاول مرة أخرى</a></p>' +
+    '<p style="margin:24px 0 0"><a href="' + (retryHref || './') + '" style="display:inline-block;background:#00E5FF;color:#04101F;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:24px">Try again · حاول مرة أخرى</a></p>' +
     '</main></body></html>';
   return new Response(html, {
     status: 503,
@@ -761,6 +781,33 @@ function hasMarker(res, marker) {
 }
 function isShellDocument(res) {
   return hasMarker(res, SHELL_MARKER);
+}
+// Marker proof from the first bytes only: the welcome document is
+// 1.2 MB with its NurseVerse title at byte ~195, so reading a whole
+// clone to prove it is ours would wait for the full download before
+// the frame may paint (welcomeRaceCache). Sniff a 16 KB prefix of a
+// clone instead; the original body stays untouched for the page.
+async function hasMarkerPrefix(res, marker) {
+  try {
+    const body = res.clone().body;
+    if (!body || typeof body.getReader !== 'function') return hasMarker(res, marker);
+    const reader = body.getReader();
+    const decoder = new TextDecoder();
+    let text = '';
+    while (text.length < 16384) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      text += decoder.decode(value, { stream: true });
+      if (text.includes(marker)) {
+        reader.cancel().catch(() => undefined);
+        return true;
+      }
+    }
+    reader.cancel().catch(() => undefined);
+    return text.includes(marker);
+  } catch {
+    return false;
+  }
 }
 // v126: the legal pages (privacy/terms/data-deletion) are the one
 // remaining text/html SWR route, so a captive-portal page answering
@@ -1053,7 +1100,33 @@ function staleWhileRevalidate(
         event.waitUntil(network.catch(() => undefined));
         return cached;
       }
-      return network;
+      // swrMissHungGuard: on a cache miss this returned the network
+      // promise as-is, so a hung connection (dead 4G, a portal that
+      // never answers) left the screen spinner / audio player
+      // waiting forever on every SWR route (content, audio, chunks,
+      // images, legal pages) — a network *failure* already answered
+      // the honest offline 503 the app can retry from, but silence
+      // never did. First bytes get the cache-bust cap (headers only;
+      // the body streams after the answer); past it, or known
+      // offline, the offline answer serves — the identity page with
+      // a retry for a legal-page navigation, the plain 503
+      // otherwise. The background fetch stays under waitUntil and
+      // still caches the genuine copy if it lands, so the retry
+      // succeeds instead of looping.
+      const offlineAnswer = () =>
+        req.mode === 'navigate'
+          ? offlinePageResponse('./' + (new URL(req.url).pathname.split('/').pop() || ''))
+          : offlineResponse();
+      event.waitUntil(network.catch(() => undefined));
+      if (self.navigator && self.navigator.onLine === false) return offlineAnswer();
+      if (typeof setTimeout !== 'function') return network;
+      let hungTimer;
+      return Promise.race([
+        network,
+        new Promise((resolve) => {
+          hungTimer = setTimeout(() => resolve(offlineAnswer()), NAV_BUST_TIMEOUT_MS);
+        }),
+      ]).finally(() => clearTimeout(hungTimer));
     })
   );
 }
@@ -1135,27 +1208,100 @@ self.addEventListener('fetch', (event) => {
       // platform): network-first so a republished welcome (button
       // destinations) reaches the phone on the next load instead of
       // after the 1h SWR window; cached copy still paints offline.
+      // welcomeRaceCache: network-first must not mean network-only —
+      // the uncapped fetch held the front door hostage on a hung/slow
+      // connection (full 1.2 MB before first paint, cached copy on
+      // the device ignored) and a transient 5xx / captive-portal 200
+      // replaced Ahmed's welcome inside the frame. Same treatment as
+      // the shell navigation race: a fast genuine fresh copy wins;
+      // offline / 2G / save-data / past the nav timeout / 5xx /
+      // foreign HTML serves the cached welcome while the network
+      // still refreshes it in the background for the next launch.
       event.respondWith(
         (async () => {
           const cache = await caches.open(CONTENT_CACHE);
-          try {
-            const res = await fetch(req, { cache: 'no-store' });
-            if (res.status === 200 && cacheableType(res, ['text/html'])) {
-              const copy = stampedCopy(res);
-              event.waitUntil(
-                (async () => {
-                  if (await hasMarker(res, LEGAL_DOC_MARKER)) {
-                    await putWithQuotaRetry(cache, req, copy, undefined);
-                  }
-                })().catch(() => undefined)
-              );
-            }
-            return res;
-          } catch (err) {
-            const cached = await cache.match(req).catch(() => undefined);
-            if (cached && !isPoisonedCopy(cached, ['text/html'])) return cached;
-            throw err;
+          const cachedRaw = await cache.match(req).catch(() => undefined);
+          // welcomePoisonEvict: a cached copy must prove it is
+          // Ahmed's file, not just claim text/html — a portal page
+          // cached before the marker guard otherwise wins every
+          // offline/2G/slow launch inside the trusted frame (dead
+          // buttons, foreign sign-in). Prefix sniff only, so paint
+          // never waits on the full 1.2 MB; a foreign copy is
+          // evicted, not just skipped, or it would be re-probed and
+          // re-served on the next launch.
+          let cached =
+            cachedRaw && cacheableType(cachedRaw, ['text/html']) ? cachedRaw : undefined;
+          if (cached && !(await hasMarkerPrefix(cached, LEGAL_DOC_MARKER))) {
+            await cache.delete(req).catch(() => undefined);
+            cached = undefined;
           }
+          const network = fetch(req, { cache: 'no-store' });
+          event.waitUntil(
+            network
+              .then(async (res) => {
+                if (res.status !== 200 || !cacheableType(res, ['text/html'])) return;
+                const copy = stampedCopy(res);
+                if (await hasMarkerPrefix(res, LEGAL_DOC_MARKER)) {
+                  await putWithQuotaRetry(cache, req, copy, undefined);
+                }
+              })
+              .catch(() => undefined)
+          );
+          const networkOrCached = network
+            .then(async (res) => {
+              // welcomeNoCacheGuard: with no genuine cached copy
+              // (first frame load, evicted poison, cleared storage)
+              // the network answer was returned as-is, so a
+              // transient 5xx or captive-portal 200 painted a
+              // foreign sign-in / dead error page inside Ahmed's
+              // trusted frame. Only a genuine NurseVerse document
+              // may paint there; anything else falls back to the
+              // cached copy, or to the identity offline page (retry
+              // reloads ./welcome.html) when there is none.
+              const fallback = cached || offlinePageResponse('./welcome.html');
+              if (res.status >= 500 || !cacheableType(res, ['text/html'])) return fallback;
+              if (!(await hasMarkerPrefix(res, LEGAL_DOC_MARKER))) return fallback;
+              return res;
+            })
+            .catch(() => cached || offlinePageResponse('./welcome.html'));
+          if (!cached) {
+            // welcomeHungGuard: no genuine cached copy used to mean
+            // waiting on the network with no cap — a hung connection
+            // (dead 4G, a portal that never answers) left the front
+            // door blank forever, because welcomeNoCacheGuard only
+            // runs once the network answers. Known-offline paints the
+            // identity offline page at once; otherwise first bytes
+            // get the cache-bust cap (NAV_BUST_TIMEOUT_MS — generous
+            // for headers + marker prefix, the 1.2 MB body streams
+            // after paint), then the offline page with its retry.
+            // The background fetch above still caches the genuine
+            // welcome if it ever lands, so the retry paints Ahmed's
+            // file instead of looping on the offline page.
+            if (self.navigator && self.navigator.onLine === false) {
+              return offlinePageResponse('./welcome.html');
+            }
+            if (typeof setTimeout !== 'function') return networkOrCached;
+            let hungTimer;
+            return Promise.race([
+              networkOrCached,
+              new Promise((resolve) => {
+                hungTimer = setTimeout(
+                  () => resolve(offlinePageResponse('./welcome.html')),
+                  NAV_BUST_TIMEOUT_MS
+                );
+              }),
+            ]).finally(() => clearTimeout(hungTimer));
+          }
+          if (self.navigator && self.navigator.onLine === false) return cached;
+          if (navTimeoutMs() === 0) return cached;
+          if (typeof setTimeout !== 'function') return networkOrCached;
+          let timer;
+          return Promise.race([
+            networkOrCached,
+            new Promise((resolve) => {
+              timer = setTimeout(() => resolve(cached), navTimeoutMs());
+            }),
+          ]).finally(() => clearTimeout(timer));
         })()
       );
       return;
@@ -1198,7 +1344,48 @@ self.addEventListener('fetch', (event) => {
             })
             .catch(() => undefined)
         );
-        if (!shell) return network.catch(() => offlinePageResponse());
+        // Direct document navigations (manifest.json, an icon) are
+        // not app routes and keep their real response.
+        const lastSegment = url.pathname.split('/').pop() || '';
+        const isAppRouteNavigation =
+          !lastSegment.includes('.') || lastSegment === 'index.html';
+        if (!shell) {
+          if (!isAppRouteNavigation) {
+            return network.catch(() => offlinePageResponse());
+          }
+          // shellNoCacheGuard: every capped path below assumed a
+          // cached shell exists. With none (first visit under this
+          // worker, cleared storage, evicted poison) the network
+          // answer was returned as-is with no cap — a transient 5xx
+          // painted a dead error page as the app and a hung
+          // connection left the launch blank forever. A 5xx /
+          // non-HTML answer, known-offline, or a network hung past
+          // the cache-bust cap paints the identity offline page
+          // instead; the background fetch above still caches the
+          // genuine shell if it lands, so the retry opens the app.
+          // A foreign HTML 200 still returns as-is: with no shell on
+          // the device it may be the captive-portal sign-in the
+          // learner needs to get online at all (legal-page rule).
+          if (self.navigator && self.navigator.onLine === false) {
+            return offlinePageResponse();
+          }
+          const networkOrOffline = network
+            .then((res) => {
+              if (res.status >= 500 || !cacheableType(res, ['text/html'])) {
+                return offlinePageResponse();
+              }
+              return res;
+            })
+            .catch(() => offlinePageResponse());
+          if (typeof setTimeout !== 'function') return networkOrOffline;
+          let hungTimer;
+          return Promise.race([
+            networkOrOffline,
+            new Promise((resolve) => {
+              hungTimer = setTimeout(() => resolve(offlinePageResponse()), NAV_BUST_TIMEOUT_MS);
+            }),
+          ]).finally(() => clearTimeout(hungTimer));
+        }
         // v132: browser reports offline — cached shell NOW, no race.
         if (self.navigator && self.navigator.onLine === false) return shell;
         // v126: a resolved error response is not a shell. A transient
@@ -1212,11 +1399,6 @@ self.addEventListener('fetch', (event) => {
         // A 404 stays untouched: Pages serves SPA deep links as
         // 404.html with a 404 status and the fresh shell body, and
         // that fresh shell must keep winning over the cached one.
-        // Direct document navigations (manifest.json, an icon) are
-        // not app routes and keep their real response.
-        const lastSegment = url.pathname.split('/').pop() || '';
-        const isAppRouteNavigation =
-          !lastSegment.includes('.') || lastSegment === 'index.html';
         const networkOrShell = network
           .then(async (res) => {
             if (!isAppRouteNavigation) return res;
