@@ -152,7 +152,11 @@
 // background refresh + version check still land new builds.
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v151';
+// v152/v153 (Ahmed 2026-12-29): development mode ended — platform
+// opens for anyone registered, «قيد التطوير الآن» screen removed,
+// and anyone may enter as guest for one day only (to 2026-12-30
+// 14:43 Africa/Cairo), then registered-only entry returns.
+const SHELL_CACHE = 'nurseverse-v3-shell-v153';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser

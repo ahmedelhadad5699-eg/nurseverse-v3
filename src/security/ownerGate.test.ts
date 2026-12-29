@@ -64,16 +64,16 @@ describe('open to registered accounts (Ahmed 2026-12-28)', () => {
   });
 });
 
-describe('one-day guest opening 2026-12-22 Africa/Cairo (Ahmed)', () => {
-  it('opens exactly at Cairo midnight and closes at next Cairo midnight', () => {
-    expect(isGuestOpenDay(new Date('2026-12-21T21:59:59.999Z'))).toBe(false);
-    expect(isGuestOpenDay(new Date('2026-12-21T22:00:00.000Z'))).toBe(true);
-    expect(isGuestOpenDay(new Date('2026-12-22T21:59:59.999Z'))).toBe(true);
-    expect(isGuestOpenDay(new Date('2026-12-22T22:00:00.000Z'))).toBe(false);
+describe('one-day guest opening 2026-12-29 (Ahmed: anyone for one day only)', () => {
+  it('opens at his order time and closes exactly 24 hours later', () => {
+    expect(isGuestOpenDay(new Date('2026-12-29T12:42:59.999Z'))).toBe(false);
+    expect(isGuestOpenDay(new Date('2026-12-29T12:43:00.000Z'))).toBe(true);
+    expect(isGuestOpenDay(new Date('2026-12-30T12:42:59.999Z'))).toBe(true);
+    expect(isGuestOpenDay(new Date('2026-12-30T12:43:00.000Z'))).toBe(false);
   });
-  it('anyone/guest enters on the open day; registered accounts enter after', () => {
-    const open = new Date('2026-12-22T10:00:00Z');
-    const after = new Date('2026-12-22T22:00:01Z');
+  it('anyone/guest enters during the day; registered accounts enter after', () => {
+    const open = new Date('2026-12-29T15:00:00Z');
+    const after = new Date('2026-12-30T12:43:01Z');
     expect(canEnterPlatform(null, open)).toBe(true);
     expect(canEnterPlatform('learner@gmail.com', open)).toBe(true);
     expect(isBlockedNonOwner({ sessionEmail: 'learner@gmail.com', signedIn: true }, open)).toBe(
@@ -89,12 +89,19 @@ describe('one-day guest opening 2026-12-22 Africa/Cairo (Ahmed)', () => {
   });
 });
 
-describe('development mode (Ahmed 2026-12-29)', () => {
-  it('shows «قيد التطوير الآن» to anyone not signed in registered', () => {
+describe('development mode ended (Ahmed 2026-12-29: open to any registered)', () => {
+  it('never shows «قيد التطوير الآن» — anyone registered may enter', () => {
     expect(DEVELOPMENT_MESSAGE_AR).toBe('المنصة قيد التطوير الآن');
-    expect(showsDevelopmentNotice({ signedIn: false, hasServerSession: false })).toBe(true);
-    expect(showsDevelopmentNotice({ signedIn: true, hasServerSession: false })).toBe(true);
-    expect(showsDevelopmentNotice({})).toBe(true);
+    expect(showsDevelopmentNotice({ signedIn: false, hasServerSession: false })).toBe(false);
+    expect(showsDevelopmentNotice({ signedIn: true, hasServerSession: false })).toBe(false);
+    expect(showsDevelopmentNotice({})).toBe(false);
+    expect(
+      showsDevelopmentNotice({
+        signedIn: true,
+        hasServerSession: false,
+        profileEmail: 'learner@gmail.com',
+      }),
+    ).toBe(false);
   });
   it('registered signed-in accounts enter without the notice', () => {
     expect(showsDevelopmentNotice({ signedIn: true, hasServerSession: true })).toBe(false);
@@ -108,10 +115,10 @@ describe('development mode (Ahmed 2026-12-29)', () => {
     // Owner server session alone also enters.
     expect(isOwnerDevice({ sessionEmail: OWNER_EMAIL })).toBe(true);
     expect(showsDevelopmentNotice({ sessionEmail: OWNER_EMAIL })).toBe(false);
-    // Non-owner without a server session still sees the notice.
+    // Development mode ended: non-owner sees no notice either.
     expect(
       showsDevelopmentNotice({ signedIn: true, hasServerSession: false, profileEmail: 'learner@gmail.com' }),
-    ).toBe(true);
+    ).toBe(false);
     expect(isOwnerDevice({ signedIn: false, profileEmail: OWNER_EMAIL })).toBe(false);
   });
 });
