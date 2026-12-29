@@ -44,9 +44,11 @@ export const BUDGETS = [
   // Entry raw: actual 2,918,636 B (+7.9% headroom); also keeps real
   // margin under the ~4.95 MB publish limit noted in bundle-audit.mjs.
   { id: 'entry-raw', label: 'entry bundle (raw)', limit: 3_150_000 },
-  // Entry gzip: actual 827,870 B (+8.7%). What GitHub Pages actually
-  // transfers (gzip) on the critical path to first paint.
-  { id: 'entry-gzip', label: 'entry bundle (gzip)', limit: 900_000 },
+  // Entry gzip: actual 906,411 B at v149 (Ahmed's logo/icon + colours
+  // + development gate grew the entry past the old 900k cap; raised
+  // ~5% with the reason recorded, per this script's own rule). What
+  // GitHub Pages actually transfers (gzip) to first paint.
+  { id: 'entry-gzip', label: 'entry bundle (gzip)', limit: 950_000 },
   // All JS chunks: actual 13,891,452 B (+8.0%). Total code a
   // fully-exploring learner downloads.
   { id: 'total-js', label: 'all JS chunks (raw)', limit: 15_000_000 },

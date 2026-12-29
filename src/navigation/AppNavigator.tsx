@@ -520,7 +520,7 @@ export interface AppNavigatorProps {
    * signed in and 'Main' otherwise; defaults to 'Main' (e.g. tests
    * rendering the navigator on its own).
    */
-  initialRouteName?: 'Main' | 'Welcome';
+  initialRouteName?: 'Main' | 'Welcome' | 'SignIn' | 'CreateAccount';
 }
 
 /**
@@ -550,8 +550,10 @@ export default function AppNavigator({
       ? 'PublicCertificate'
       : recoveryToken
         ? 'ResetPassword'
-        : initialRouteName === 'Welcome'
-          ? 'Welcome'
+        : initialRouteName === 'Welcome' ||
+            initialRouteName === 'SignIn' ||
+            initialRouteName === 'CreateAccount'
+          ? initialRouteName
           : 'Home',
   );
   const desktopSidebar = showPersistentSidebar(width) && !sidebarHiddenForRoute(currentRoute);
@@ -652,7 +654,7 @@ export default function AppNavigator({
                 ? 'PublicCertificate'
                 : recoveryToken
                   ? 'ResetPassword'
-                  : initialRouteName) as 'Main' | 'Welcome'
+                  : initialRouteName) as 'Main' | 'Welcome' | 'SignIn' | 'CreateAccount'
             }
             screenOptions={{
               // Phase 20 perf: freeze blurred stack screens (see tabs).

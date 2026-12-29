@@ -54,11 +54,14 @@ import {
   signOutEverywhere,
 } from './src/student/account';
 import {
+  DEVELOPMENT_MESSAGE,
+  DEVELOPMENT_MESSAGE_AR,
   GUEST_OPEN_END_UTC,
   OWNER_ONLY_MESSAGE,
   OWNER_ONLY_MESSAGE_AR,
   isBlockedNonOwner,
   isGuestOpenDay,
+  showsDevelopmentNotice,
 } from './src/security/ownerGate';
 import {
   clearRememberedOAuthProvider,
@@ -169,6 +172,9 @@ function GatedNavigator() {
     BOOT_AUTH_ERROR ?? BOOT_IMPLICIT_ERROR,
   );
   const [forceWelcome, setForceWelcome] = useState(false);
+  // Development notice entry (Ahmed, 2026-12-29): which real auth route
+  // the visitor chose from the «قيد التطوير الآن» screen.
+  const [entryRoute, setEntryRoute] = useState<'SignIn' | 'CreateAccount' | null>(null);
   const [serverSessionChecked, setServerSessionChecked] = useState(false);
   const [hasServerSession, setHasServerSession] = useState(false);
   const [sessionEmail, setSessionEmail] = useState<string | null>(null);
@@ -227,6 +233,14 @@ function GatedNavigator() {
   useEffect(() => {
     if (!loaded) return;
     let cancelled = false;
+    // Boot deadline (Ahmed 2026-12-29: «المنصة مش بتفتح»): never sit
+    // on plain navy waiting for the session check. After 5s the first
+    // interface shows anyway (development notice / Welcome, with real
+    // Sign in); when the check settles it still updates the session
+    // state and a registered learner goes straight in.
+    const bootDeadline = setTimeout(() => {
+      if (!cancelled) setServerSessionChecked(true);
+    }, 5_000);
     void (async () => {
       try {
         if (BOOT_CONFIRMATION) {
@@ -305,11 +319,13 @@ function GatedNavigator() {
           setSessionEmail(stored?.email ?? null);
         }
       } finally {
+        clearTimeout(bootDeadline);
         if (!cancelled) setServerSessionChecked(true);
       }
     })();
     return () => {
       cancelled = true;
+      clearTimeout(bootDeadline);
     };
     // Boot links are captured once; profile is read for the OAuth branch.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -509,16 +525,66 @@ function GatedNavigator() {
       </ScrollView>
     );
   }
+  // Development mode (Ahmed, 2026-12-29): platform opens only for
+  // registered accounts; everyone else first sees «المنصة قيد التطوير
+  // الآن» with real Sign in / Create account entry. Signed-in
+  // registered accounts go straight in below.
+  if (!entryRoute && !guestOpen && showsDevelopmentNotice({ signedIn, hasServerSession })) {
+    return (
+      <ScrollView
+        style={styles.bootScroll}
+        contentContainerStyle={[styles.bootScrollContent, bootPadding]}
+        accessibilityLiveRegion="assertive"
+      >
+        <View style={styles.bootCard}>
+          <Image
+            source={BRAND_LOGO_SOURCE}
+            style={styles.bootLogo}
+            resizeMode="contain"
+            accessibilityLabel="NurseVerse V3"
+            accessibilityRole="image"
+          />
+          <Text style={styles.bootTitle} accessibilityRole="header">
+            {DEVELOPMENT_MESSAGE_AR}
+          </Text>
+          <Text style={styles.bootBody}>{DEVELOPMENT_MESSAGE}</Text>
+          <Pressable
+            onPress={() => setEntryRoute('SignIn')}
+            accessibilityRole="button"
+            accessibilityLabel="Sign in"
+            style={({ pressed }) => [styles.bootPrimary, pressed && styles.bootPressed]}
+          >
+            <Text style={styles.bootPrimaryText}>Sign in</Text>
+          </Pressable>
+          <Pressable
+            onPress={() => setEntryRoute('CreateAccount')}
+            accessibilityRole="button"
+            accessibilityLabel="Create account"
+            style={({ pressed }) => [styles.bootSecondary, pressed && styles.bootPressed]}
+          >
+            <Text style={styles.bootSecondaryText}>Create account</Text>
+          </Pressable>
+        </View>
+      </ScrollView>
+    );
+  }
   return (
     <AppNavigator
       initialRouteName={
-        !forceWelcome && (guestOpen || (profile && signedIn && hasServerSession))
+        entryRoute ??
+        (!forceWelcome && (guestOpen || (profile && signedIn && hasServerSession))
           ? 'Main'
-          : 'Welcome'
+          : 'Welcome')
       }
-      initialLessonId={guestOpen || (profile && signedIn && hasServerSession) ? BOOT_LESSON : null}
+      initialLessonId={
+        !entryRoute && (guestOpen || (profile && signedIn && hasServerSession))
+          ? BOOT_LESSON
+          : null
+      }
       initialShortcut={
-        guestOpen || (profile && signedIn && hasServerSession) ? BOOT_SHORTCUT : null
+        !entryRoute && (guestOpen || (profile && signedIn && hasServerSession))
+          ? BOOT_SHORTCUT
+          : null
       }
     />
   );

@@ -1,9 +1,11 @@
 import {
+  DEVELOPMENT_MESSAGE_AR,
   OWNER_EMAIL,
   canEnterPlatform,
   isBlockedNonOwner,
   isGuestOpenDay,
   isOwnerEmail,
+  showsDevelopmentNotice,
 } from './ownerGate';
 
 describe('open to registered accounts (Ahmed 2026-12-28)', () => {
@@ -83,5 +85,17 @@ describe('one-day guest opening 2026-12-22 Africa/Cairo (Ahmed)', () => {
     expect(isBlockedNonOwner({ sessionEmail: 'learner@gmail.com', signedIn: true }, after)).toBe(
       false,
     );
+  });
+});
+
+describe('development mode (Ahmed 2026-12-29)', () => {
+  it('shows «قيد التطوير الآن» to anyone not signed in registered', () => {
+    expect(DEVELOPMENT_MESSAGE_AR).toBe('المنصة قيد التطوير الآن');
+    expect(showsDevelopmentNotice({ signedIn: false, hasServerSession: false })).toBe(true);
+    expect(showsDevelopmentNotice({ signedIn: true, hasServerSession: false })).toBe(true);
+    expect(showsDevelopmentNotice({})).toBe(true);
+  });
+  it('registered signed-in accounts enter without the notice', () => {
+    expect(showsDevelopmentNotice({ signedIn: true, hasServerSession: true })).toBe(false);
   });
 });

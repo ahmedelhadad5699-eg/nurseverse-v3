@@ -16,6 +16,25 @@ export const OWNER_ONLY_MESSAGE = 'The platform is currently under development.'
 export const OWNER_ONLY_MESSAGE_AR = 'المنصة حالياً قيد التطوير.';
 
 /**
+ * Development mode (Ahmed, 2026-12-29): the platform opens only for
+ * registered accounts; while development is ongoing, anyone who is not
+ * signed in with a registered server session first sees
+ * «المنصة قيد التطوير الآن» with real Sign in / Create account entry.
+ * Registered signed-in accounts enter normally. Flip to false (and
+ * publish) when Ahmed ends the development period.
+ */
+export const DEVELOPMENT_MODE = true;
+export const DEVELOPMENT_MESSAGE = 'The platform is currently under development.';
+export const DEVELOPMENT_MESSAGE_AR = 'المنصة قيد التطوير الآن';
+
+export function showsDevelopmentNotice(input: {
+  signedIn?: boolean;
+  hasServerSession?: boolean;
+}): boolean {
+  return DEVELOPMENT_MODE && !(input.signedIn && input.hasServerSession);
+}
+
+/**
  * Ahmed's one-day open access (2026-12-22, Africa/Cairo): anyone may use
  * the platform as a guest, without login, for that Cairo calendar day
  * only. Cairo is UTC+2 on this date, so the open interval is
