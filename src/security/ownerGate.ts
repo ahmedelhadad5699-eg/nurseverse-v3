@@ -16,14 +16,15 @@ export const OWNER_ONLY_MESSAGE = 'The platform is currently under development.'
 export const OWNER_ONLY_MESSAGE_AR = 'المنصة حالياً قيد التطوير.';
 
 /**
- * Development mode (Ahmed, 2026-12-29): the platform opens only for
- * registered accounts; while development is ongoing, anyone who is not
- * signed in with a registered server session first sees
- * «المنصة قيد التطوير الآن» with real Sign in / Create account entry.
- * Registered signed-in accounts enter normally. Flip to false (and
- * publish) when Ahmed ends the development period.
+ * Development mode: Ahmed ordered it on 2026-12-29 («وقت التطوير تظهر
+ * المنصة قيد التطوير الان»), then ended it the same day: «ولا خلاص
+ * خليها تفتح لاى حد مسجل عليها» — the platform opens for anyone
+ * registered on it, and the «قيد التطوير الآن» screen is removed.
+ * Signed-out visitors see Welcome with real Sign in / Create account;
+ * any registered account signs in and enters. Kept false; only Ahmed
+ * can turn it back on.
  */
-export const DEVELOPMENT_MODE = true;
+export const DEVELOPMENT_MODE = false;
 export const DEVELOPMENT_MESSAGE = 'The platform is currently under development.';
 export const DEVELOPMENT_MESSAGE_AR = 'المنصة قيد التطوير الآن';
 
@@ -51,16 +52,18 @@ export function showsDevelopmentNotice(input: {
 }
 
 /**
- * Ahmed's one-day open access (2026-12-22, Africa/Cairo): anyone may use
- * the platform as a guest, without login, for that Cairo calendar day
- * only. Cairo is UTC+2 on this date, so the open interval is
- * [2026-12-21T22:00:00Z, 2026-12-22T22:00:00Z). At 2026-12-23 00:00
- * Africa/Cairo the previous owner-only gate returns automatically in
- * this same build — no unattended publish needed. Honest limit: this
- * is a client gate using the device clock; Supabase RLS is unchanged.
+ * Ahmed's one-day open access: first 2026-12-22 (Africa/Cairo calendar
+ * day), then again 2026-12-29 «اى حد يقدر يدخل لمدة يوم» — anyone may
+ * enter as a guest, without login, for one day only: 24 hours from his
+ * order at 14:43 Africa/Cairo (UTC+2), i.e. the interval
+ * [2026-12-29T12:43:00Z, 2026-12-30T12:43:00Z). When it ends, entry
+ * returns automatically in this same build to registered accounts
+ * (Welcome + Sign in) — no unattended publish needed, and no
+ * development screen. Honest limit: this is a client gate using the
+ * device clock; Supabase RLS is unchanged.
  */
-export const GUEST_OPEN_START_UTC = Date.UTC(2026, 11, 21, 22, 0, 0);
-export const GUEST_OPEN_END_UTC = Date.UTC(2026, 11, 22, 22, 0, 0);
+export const GUEST_OPEN_START_UTC = Date.UTC(2026, 11, 29, 12, 43, 0);
+export const GUEST_OPEN_END_UTC = Date.UTC(2026, 11, 30, 12, 43, 0);
 
 export function isGuestOpenDay(now: Date = new Date()): boolean {
   const t = now.getTime();
