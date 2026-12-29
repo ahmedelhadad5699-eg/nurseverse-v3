@@ -261,36 +261,14 @@ if (/<div id="root"(?! tabindex)/.test(html)) {
   html = html.replace('<div id="root"', '<div id="root" tabindex="-1"');
 }
 
-// v117 instant boot splash: the entry bundle is ~886 KB gzip, so on
-// slow mobile data first paint was a blank navy page for seconds —
-// indistinguishable from a broken site. This static, identity-locked
-// overlay (navy #04101F / cyan #00E5FF, no image fetch to compete
-// with the bundle) paints with the HTML itself; the shell script
-// below removes it the moment the app mounts into #root (or the
-// stale-chunk rescue box appears), with a hard timeout so it can
-// never trap the learner. Upgrade in place on re-patch, like the
-// shell scripts, so re-running never duplicates it.
-// Owner 2026-12-29: all real code, zero raster — identity radial navy,
-// drawn heart-plus logo, Verse cyan, ECG, cyan progress bar, footer;
-// inline SVG/CSS only (<8KB). Owner directive 2026-12-27: ECG trace in
-// the locked identity (cyan #00E5FF on navy #04101F) instead of the
-// circular spinner — inline SVG/CSS only, no library or image fetch, so
-// it paints instantly on slow mobile data. The trace draws itself
-// (stroke-dashoffset), a brighter pulse head travels along it, and
-// prefers-reduced-motion shows the full trace still.
-const BOOT_STYLE =
-  '<style id="nv-boot-style">#nv-boot{position:fixed;inset:0;z-index:9998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(120% 70% at 50% 18%,#06345e 0%,#021c38 45%,#010a1e 100%);color:#f5faff;font-family:system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box;pointer-events:none;overflow:hidden}#nv-boot:before,#nv-boot:after{content:"";position:absolute;left:-10%;right:-10%;height:180px;border-top:2px solid rgba(0,240,248,.5);border-radius:50%;pointer-events:none}#nv-boot:before{top:-120px;transform:rotate(-4deg)}#nv-boot:after{bottom:-130px;transform:rotate(-3deg);border-top-color:rgba(0,240,248,.75)}#nv-boot .nv-boot-heart{width:76px;height:76px;filter:drop-shadow(0 0 14px rgba(0,229,255,.65))}#nv-boot .nv-boot-name{font-size:34px;font-weight:800;letter-spacing:.5px}#nv-boot .nv-boot-name b{color:#00f0f8}#nv-boot .nv-boot-tag{color:#bed7eb;font-size:11px;font-weight:700;letter-spacing:4px;margin-top:-8px}#nv-boot .nv-boot-ecg{width:min(320px,82vw);height:auto;overflow:visible}#nv-boot .nv-ecg-base{fill:none;stroke:rgba(0,229,255,.18);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}#nv-boot .nv-ecg-line{fill:none;stroke:#00f0f8;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 5px rgba(0,229,255,.8));animation:nv-ecg-draw 2.4s ease-in-out infinite}#nv-boot .nv-ecg-head{fill:none;stroke:#e8f4ff;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 90;stroke-dashoffset:110;filter:drop-shadow(0 0 7px rgba(0,229,255,.95));animation:nv-ecg-head 2.4s ease-in-out infinite}@keyframes nv-ecg-draw{0%{stroke-dashoffset:100;opacity:1}55%{stroke-dashoffset:0;opacity:1}80%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}@keyframes nv-ecg-head{0%{stroke-dashoffset:110;opacity:0}8%{opacity:1}55%{stroke-dashoffset:10;opacity:1}62%,100%{stroke-dashoffset:10;opacity:0}}#nv-boot .nv-boot-sub{color:#bed7eb;font-size:15px;line-height:1.7}#nv-boot .nv-boot-bar{width:min(280px,72vw);height:6px;border-radius:3px;background:rgba(0,195,230,.22);overflow:hidden}#nv-boot .nv-boot-bar i{display:block;height:100%;width:42%;border-radius:3px;background:linear-gradient(90deg,#00fbfc,#00e7fb);animation:nv-boot-slide 1.5s ease-in-out infinite}@keyframes nv-boot-slide{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}#nv-boot .nv-boot-foot{position:absolute;bottom:34px;left:0;right:0;color:#8fb0cc;font-size:11px;font-weight:700;letter-spacing:3px}@media (prefers-reduced-motion:reduce){#nv-boot .nv-ecg-line,#nv-boot .nv-ecg-head,#nv-boot .nv-boot-bar i{animation:none;stroke-dashoffset:0;opacity:1}#nv-boot .nv-ecg-head{display:none}}</style>';
-if (html.includes('id="nv-boot-style"')) {
-  html = html.replace(/<style id="nv-boot-style">[\s\S]*?<\/style>/, BOOT_STYLE);
-} else {
-  html = html.replace('</head>', `${BOOT_STYLE}</head>`);
-}
-const ECG_PATH =
-  'M2 42 H58 q6-10 12 0 H92 l6 6 8-34 9 42 7-14 h34 q7-12 14 0 H318';
-const BOOT_OVERLAY =
-  `<div id="nv-boot" role="status" aria-label="Loading NurseVerse"><svg class="nv-boot-heart" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86 C30 68 14 54 14 36 C14 22 24 13 36 13 C43 13 48 17 50 22 C52 17 57 13 64 13 C76 13 86 22 86 36 C86 54 70 68 50 86 Z" fill="none" stroke="#00f0f8" stroke-width="5" stroke-linejoin="round"/><path d="M50 34 V58 M38 46 H62" stroke="#00f0f8" stroke-width="6" stroke-linecap="round"/><path d="M74 78 A34 34 0 0 0 88 30" fill="none" stroke="#e8f4ff" stroke-width="3.4" stroke-linecap="round"/><circle cx="89" cy="27" r="4.4" fill="none" stroke="#e8f4ff" stroke-width="3"/><circle cx="72" cy="82" r="4.4" fill="#e8f4ff"/></svg><div class="nv-boot-name">Nurse<b>Verse</b> V3</div><div class="nv-boot-tag">GLOBAL NURSING EDUCATION</div><svg class="nv-boot-ecg" viewBox="0 0 320 80" aria-hidden="true"><path class="nv-ecg-base" d="${ECG_PATH}"/><path class="nv-ecg-line" pathLength="100" d="${ECG_PATH}"/><path class="nv-ecg-head" pathLength="100" d="${ECG_PATH}"/></svg><div class="nv-boot-sub">Loading your nursing platform…<br><span lang="ar" dir="rtl">جاري تحميل منصة التمريض…</span></div><div class="nv-boot-bar"><i></i></div><div class="nv-boot-foot">BETTER NURSES &bull; HEALTHIER TOMORROWS</div></div>`;
+// v136 (Ahmed 2026-12-29: no loading screen at all, no neon
+// lights): the static boot splash is REMOVED completely. The shell
+// paints plain navy (#04101F body) and the app opens directly on
+// the first interface (Welcome). Strip any splash left by an older
+// patch so re-patching an old dist cannot bring it back. Only the
+// invisible stuck-boot rescue in the shell script below remains.
+html = html.replace(/<style id="nv-boot-style">[\s\S]*?<\/style>/, '');
 html = html.replace(/<div id="nv-boot"[\s\S]*?<\/div><\/div>/, '');
-html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 
 // Phase 26 hard-refresh rescue. The old registration (plain sw.js URL,
 // on window load, nothing else) left stuck devices stuck: no update
@@ -309,7 +287,7 @@ html = html.replace(/(<body[^>]*>)/i, `$1${BOOT_OVERLAY}`);
 // entry hash, so the stamp must still change or the version check and
 // the sw.js?v= URL would see 'no update'. Identity untouched: navy
 // #04101F / cyan #00E5FF / logo / mascot unchanged (Ahmed, 2026-12-18).
-const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v134';
+const BUILD_STAMP = (html.match(/AppEntry-([0-9a-f]+)\.js/)?.[1] ?? 'dev') + '-v136';
 
 // Early error buffer + build stamp (error monitoring). The app's own
 // handlers (src/reliability/errorLog.ts) install from a React effect,
@@ -363,44 +341,29 @@ if (html.includes('id="nv-early-errors"')) {
 
 const SW_REGISTER = `\n<script>
 (function () {
-  // v117: remove the static boot splash as soon as the app mounts
-  // (first child of #root — app loading splash or stale-chunk rescue
-  // box alike). Hard 45s fallback: the overlay must never outlive a
-  // failed boot and hide the rescue UI.
+  // v136 (Ahmed 2026-12-29: \u00ab\u062f\u064a \u0645\u0634 \u0639\u0627\u0648\u0632\u0647\u0627 \u062e\u0627\u0644\u0635\u00bb, no neon lights): NO loading
+  // screen at all \u2014 the shell paints plain navy and the app opens
+  // directly on the first interface (Welcome). Only the invisible
+  // stuck-boot rescue remains: if the app has not mounted after 12s
+  // online, delete ONLY the shell caches (nurseverse-v3-shell-*;
+  // lessons/audio/account data untouched) and reload once
+  // cache-busted, flagged per session+build so it cannot loop.
+  // Offline never deletes the shell; a second stuck boot shows a
+  // plain retry box (failure UI only, no loading screen, no glow).
   (function () {
-    var boot = document.getElementById('nv-boot');
     var root = document.getElementById('root');
-    if (!boot) return;
+    if (!root) return;
     var done = false;
     function dismiss() {
       if (done) return;
       done = true;
-      // v134: a successful mount clears the boot-rescue flag, so a
-      // later stuck launch in the same session can rescue once again
-      // (the flag only blocks a loop within one stuck boot).
       try { sessionStorage.removeItem('nv-boot-rescue'); } catch (e) {}
-      if (boot.parentNode) boot.parentNode.removeChild(boot);
     }
-    if (!root || root.firstChild) { dismiss(); return; }
+    if (root.firstChild) { dismiss(); return; }
     var observer = new MutationObserver(function () {
       if (root.firstChild) { observer.disconnect(); dismiss(); }
     });
     observer.observe(root, { childList: true });
-    // v132 (Ahmed 2026-12-29: loading stood forever on his phone):
-    // never trap the learner on the splash.
-    // v134 (Ahmed 2026-12-29: platform would not open after v133,
-    // while every live file answered 200 — a stale/poisoned saved
-    // shell on the phone is the likely cause, and a plain reload
-    // just re-read it): if the app still has not mounted after 12s
-    // and the browser is online, rescue automatically ONCE per
-    // session+build — delete ONLY the shell caches
-    // (nurseverse-v3-shell-*; the content cache with downloaded
-    // lessons/audio and all account/local data stay untouched),
-    // then reload once with a cache-bust query so the fresh shell
-    // is fetched. Offline never deletes the shell (it is the only
-    // copy that can open without a connection), and a second stuck
-    // boot in the same session shows the manual retry instead of
-    // looping; that button runs the same shell-only clear by hand.
     var warned = false;
     var rescuing = false;
     function rescueFlagged() {
@@ -426,7 +389,6 @@ const SW_REGISTER = `\n<script>
         url.searchParams.set('nvrescue', String(Date.now()));
         window.location.replace(url.toString());
       }
-      // A hung Cache Storage API must not trap the splash either.
       setTimeout(finish, 3000);
       if (!window.caches || !caches.keys) { finish(); return; }
       caches.keys().then(function (keys) {
@@ -435,40 +397,37 @@ const SW_REGISTER = `\n<script>
         }).map(function (k) { return caches.delete(k); }));
       }).then(finish, finish);
     }
-    function note(text) {
-      boot.style.pointerEvents = 'auto';
-      var msg = document.createElement('div');
-      msg.setAttribute('lang', 'ar'); msg.setAttribute('dir', 'rtl');
-      msg.setAttribute('style', 'color:#e8f4ff;font-size:16px;line-height:1.8;max-width:320px');
-      msg.textContent = text;
-      boot.appendChild(msg);
-    }
     function warn() {
       if (done || warned || rescuing) return;
       warned = true;
-      note(navigator.onLine === false
-        ? 'مفيش اتصال بالإنترنت دلوقتي. المنصة هتفتح من النسخة المحفوظة لو موجودة، أو حاول تاني لما النت يرجع.'
-        : 'المنصة لسه ما فتحتش. دوس إعادة المحاولة وهننضّف النسخة المحفوظة من الشل بس — دروسك وصوتك وحسابك زي ما هما.');
+      var box = document.createElement('div');
+      box.setAttribute('style', 'min-height:100%;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#04101F;color:#e8f4ff;font-family:sans-serif;padding:24px;text-align:center');
+      var msg = document.createElement('div');
+      msg.setAttribute('lang', 'ar'); msg.setAttribute('dir', 'rtl');
+      msg.setAttribute('style', 'font-size:16px;line-height:1.8;max-width:320px');
+      msg.textContent = navigator.onLine === false
+        ? '\u0645\u0641\u064a\u0634 \u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u062f\u0644\u0648\u0642\u062a\u064a. \u0627\u0644\u0645\u0646\u0635\u0629 \u0647\u062a\u0641\u062a\u062d \u0645\u0646 \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0645\u062d\u0641\u0648\u0638\u0629 \u0644\u0648 \u0645\u0648\u062c\u0648\u062f\u0629\u060c \u0623\u0648 \u062d\u0627\u0648\u0644 \u062a\u0627\u0646\u064a \u0644\u0645\u0627 \u0627\u0644\u0646\u062a \u064a\u0631\u062c\u0639.'
+        : '\u0627\u0644\u0645\u0646\u0635\u0629 \u0644\u0633\u0647 \u0645\u0627 \u0641\u062a\u062d\u062a\u0634. \u062f\u0648\u0633 \u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0648\u0647\u0646\u0646\u0636\u0651\u0641 \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0645\u062d\u0641\u0648\u0638\u0629 \u0645\u0646 \u0627\u0644\u0634\u0644 \u0628\u0633 \u2014 \u062f\u0631\u0648\u0633\u0643 \u0648\u0635\u0648\u062a\u0643 \u0648\u062d\u0633\u0627\u0628\u0643 \u0632\u064a \u0645\u0627 \u0647\u0645\u0627.';
+      box.appendChild(msg);
       var btn = document.createElement('button');
-      btn.textContent = 'إعادة المحاولة · Retry';
-      btn.setAttribute('style', 'border:1px solid #00f0f8;background:linear-gradient(90deg,#00fbfc,#00e7fb);color:#02101f;border-radius:999px;padding:12px 28px;font-weight:800;font-size:16px;cursor:pointer');
+      btn.textContent = '\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u00b7 Retry';
+      btn.setAttribute('style', 'border:1px solid #00E5FF;background:transparent;color:#00E5FF;border-radius:12px;padding:12px 28px;font-weight:700;font-size:16px;cursor:pointer');
       btn.addEventListener('click', function () {
         if (navigator.onLine === false) window.location.reload();
         else clearShellAndReload();
       });
-      boot.appendChild(btn);
+      box.appendChild(btn);
+      root.appendChild(box);
     }
     function stuck() {
       if (done || rescuing) return;
       if (navigator.onLine === false || rescueFlagged()) { warn(); return; }
-      warned = true;
-      note('المنصة ما فتحتش من النسخة المحفوظة، فبننضّف الشل القديم وبنعيد التحميل مرة واحدة تلقائياً… دروسك وصوتك وحسابك مش هيتمسوا.');
       clearShellAndReload();
     }
     if (navigator.onLine === false) setTimeout(warn, 2500);
     window.addEventListener('offline', warn);
     setTimeout(stuck, 12000);
-    setTimeout(function () { observer.disconnect(); if (!warned) dismiss(); }, 45000);
+    setTimeout(function () { observer.disconnect(); }, 45000);
   })();
   // Entry chunk 404 (stale index/chunk map): reload once per session
   // to pick up the fresh shell; if it still fails, show an honest
@@ -894,7 +853,7 @@ writeFileSync(path, html);
 writeFileSync('dist/404.html', html);
 writeFileSync(
   'dist/build-version.json',
-  JSON.stringify({ build: BUILD_STAMP, shell: 'v134' }) + '\n',
+  JSON.stringify({ build: BUILD_STAMP, shell: 'v136' }) + '\n',
 );
 console.log(
   'patched dist/index.html + dist/404.html (dark background, manifest, service worker, base-path links, focus-visible)',

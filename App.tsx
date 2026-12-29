@@ -412,24 +412,10 @@ function GatedNavigator() {
     return <AppNavigator recoveryToken={BOOT_RECOVERY.accessToken} initialRouteName="Main" />;
   }
   if (!loaded || !serverSessionChecked) {
-    return (
-      <View style={[styles.loading, bootPadding]}>
-        <Image
-          source={require('./assets/brand/logo.png')}
-          style={{ width: 220, height: 165 }}
-          resizeMode="contain"
-          accessibilityLabel="NurseVerse V3"
-          accessibilityRole="image"
-        />
-        <Text
-          style={styles.loadingSub}
-          accessibilityLiveRegion="polite"
-          accessibilityLabel="Loading NurseVerse"
-        >
-          Loading…
-        </Text>
-      </View>
-    );
+    // v136 (Ahmed 2026-12-29: no loading screen at all, no neon):
+    // plain navy only while fonts/session settle, then straight to
+    // the first interface (Welcome) \u2014 no logo, no Loading text.
+    return <View style={[styles.loading, bootPadding]} />;
   }
   return (
     <AppNavigator

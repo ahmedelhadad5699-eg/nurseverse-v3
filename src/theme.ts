@@ -3,8 +3,11 @@ import type { TextStyle, ViewStyle } from 'react-native';
 
 /**
  * NurseVerse V3 design tokens.
- * Design language from the reference screenshots: deep navy background,
- * glowing cyan accent, rounded cards with subtle cyan borders.
+ * Owner identity (Ahmed, 2026-12-29): the logo screenshot IS the
+ * visual identity of the whole platform \u2014 deep navy #04101F,
+ * logo cyan #00E5FF, white #FFFFFF, muted blue-grey text \u2014 and
+ * that one logo (src/ui/brandLogo.ts) is the unified mark in every
+ * place in the platform. No neon lights / no cyan glow shadows.
  */
 export const COLORS = {
   background: '#04101F',
@@ -111,7 +114,7 @@ export const GRADIENTS = {
   ring: ['#2CF0FF', '#4C7DFF'],
 } as const;
 
-/** Parametric identity-cyan alpha for glows/borders without new hex values. */
+/** Parametric identity-cyan alpha for borders/washes without new hex values. */
 export const cyanAlpha = (alpha: number) => `rgba(0,229,255,${alpha})`;
 /** Parametric white alpha for glass layers without new literal families. */
 export const whiteAlpha = (alpha: number) => `rgba(255,255,255,${alpha})`;
@@ -321,7 +324,7 @@ export const TYPE = {
   },
 } as const satisfies Record<string, TextStyle>;
 
-/** Depth: soft navy drop + restrained identity-cyan glow (never a new palette). */
+/** Depth: soft navy drop only \u2014 no neon glow (Ahmed, 2026-12-29). */
 export const ELEVATION = {
   flat: {
     shadowColor: COLORS.background,
@@ -345,14 +348,14 @@ export const ELEVATION = {
     elevation: 6,
   },
   glow: {
-    shadowColor: COLORS.cyan,
+    shadowColor: COLORS.background,
     shadowOffset: { width: 0, height: 0 },
     shadowOpacity: 0.28,
     shadowRadius: 18,
     elevation: 6,
   },
   cta: {
-    shadowColor: COLORS.cyan,
+    shadowColor: COLORS.background,
     shadowOffset: { width: 0, height: 6 },
     shadowOpacity: 0.32,
     shadowRadius: 16,

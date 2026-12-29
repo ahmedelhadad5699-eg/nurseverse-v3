@@ -1200,12 +1200,12 @@ describe('service worker cache correctness (Phase 25)', () => {
     // Prefetch block upgrades in place on re-patch, never pinned to
     // the previous build by an includes-guard.
     expect(patch).toContain('nv-prefetch-chunks">[\\s\\S]*?');
-    // v117: instant boot splash paints with the shell HTML and is
-    // removed on app mount with a hard fallback, never trapping the
-    // learner over the stale-chunk rescue UI.
-    expect(patch).toContain('id="nv-boot"');
-    expect(patch).toContain("document.getElementById('nv-boot')");
-    expect(patch).toContain('45000');
+    // v136 (Ahmed 2026-12-29: no loading screen at all, no neon):
+    // the static boot splash is removed completely and stripped on
+    // re-patch; the app opens directly on the first interface.
+    expect(patch).not.toContain('Loading your nursing platform');
+    expect(patch).not.toContain('BOOT_OVERLAY');
+    expect(patch).toContain('no loading screen at all');
     // v134 boot rescue (Ahmed: platform would not open after v133
     // while live files were all 200): a boot unmounted after 12s
     // online deletes ONLY the shell caches and reloads once

@@ -147,7 +147,9 @@
 // now auto-rescues a boot that has not mounted in 12s by deleting
 // only nurseverse-v3-shell-* and reloading once cache-busted
 // (scripts/patch-web-html.mjs, nv-boot-rescue).
-const SHELL_CACHE = 'nurseverse-v3-shell-v134';
+// v136 (Ahmed 2026-12-29): loading screen removed completely;
+// shell bump purges the old shell (with the splash) from phones.
+const SHELL_CACHE = 'nurseverse-v3-shell-v136';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
