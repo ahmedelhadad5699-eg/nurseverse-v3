@@ -28,9 +28,15 @@ import {
   GMAIL_ONLY_MESSAGE_AR,
   isGmailAddress,
 } from '../security/registrationPolicy';
+import { OWNER_ONLY_MESSAGE, canEnterPlatform } from '../security/ownerGate';
 import { FACEBOOK_LIVE, isBackendConfigured, SOCIAL_PROVIDERS_LIVE } from '../backend/config';
 import { socialSignIn, type SocialProvider } from '../backend/socialAuth';
 import { saveStudentSession } from '../student/account';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import {
+  clearPendingRegistration,
+  savePendingRegistration,
+} from '../student/pendingRegistration';
 import { COLORS, BRAND, cyanAlpha, whiteAlpha, FONT_SIZE, SPACING, RADIUS } from '../theme';
 import {
   findCollege,
@@ -322,8 +328,8 @@ function SelectorCard({
           paddingHorizontal: SPACING.lg,
           paddingVertical: SPACING.md,
           opacity: locked ? 0.65 : 1,
-          shadowColor: UI.cyan,
-          shadowOpacity: highlighted ? 0.22 : 0,
+          shadowColor: COLORS.background,
+          shadowOpacity: 0,
           shadowRadius: 12,
           shadowOffset: { width: 0, height: 4 },
         },
@@ -562,8 +568,8 @@ function PickerPanel({ children }: { children: React.ReactNode }) {
           backgroundColor: COLORS.surface,
           padding: SPACING.md,
           gap: SPACING.sm,
-          shadowColor: UI.cyan,
-          shadowOpacity: 0.16,
+          shadowColor: COLORS.background,
+          shadowOpacity: 0,
           shadowRadius: 16,
           shadowOffset: { width: 0, height: 6 },
         }}
@@ -729,6 +735,10 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       setStep(1);
       return;
     }
+    if (!canEnterPlatform(email)) {
+      setOutcome({ kind: 'error', message: OWNER_ONLY_MESSAGE });
+      return;
+    }
     setBusy(true);
     setOutcome(null);
     const result = await signUpStudent(email, pin);
@@ -739,6 +749,7 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     }
     if (result.session) {
       saveLocalProfile();
+      void clearPendingRegistration(AsyncStorage);
       await saveStudentSession(result.session);
       // Name/email the instructor sees; role/academic details stay on-device.
       void saveStudentProfile(result.session, name);
@@ -746,6 +757,20 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
       navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
       return;
     }
+    // Confirmation pending: keep the non-secret registration details on
+    // this device so the first sign-in after the emailed link builds
+    // the real profile instead of a bare email-named one. The password
+    // is never part of the pending record.
+    await savePendingRegistration(AsyncStorage, {
+      name,
+      email: email.trim(),
+      phone: phone || undefined,
+      dateOfBirth: dateOfBirth || undefined,
+      gender: gender || undefined,
+      country: country || undefined,
+      role: role ?? 'Other',
+      academic,
+    });
     setOutcome({ kind: 'check-email', email: email.trim() });
   };
   const unavailable = (what: string) => setNotice(`${what} is not available yet.`);
@@ -765,6 +790,10 @@ export default function CreateAccountScreen({ navigation }: CreateAccountScreenP
     }
     if (!result.session) {
       setNotice('Sign-in did not create a confirmed session, so entry stays closed. Try again.');
+      return;
+    }
+    if (!canEnterPlatform(result.session.email)) {
+      setNotice(OWNER_ONLY_MESSAGE);
       return;
     }
     await saveStudentSession(result.session);

@@ -72,16 +72,16 @@ export const SHELL = {
   accentSoft: 'rgba(0,242,254,0.12)',
   text: '#FFFFFF',
   muted: '#B8C6F9',
-  badge: '#1565E8',
+  badge: '#08224A',
   logout: '#FF8A8A',
 } as const;
 
 /** Category accents are subordinate to the locked navy/cyan identity. */
 export const CATEGORY = {
-  violet: '#3B7BFF',
-  blue: '#3B7BFF',
-  indigo: '#5A50D2',
-  badgeBlue: '#1565E8',
+  violet: '#00F2FE',
+  blue: '#00F2FE',
+  indigo: '#08224A',
+  badgeBlue: '#08224A',
 } as const;
 
 /** Third-party brand marks keep their exact published colors. */
@@ -111,7 +111,7 @@ export const GRADIENTS = {
   // unchanged. Muted/mutedDark still fail on the lightest stop (3.33:1) —
   // never use them on a hero; use TYPE.heroSmall / TYPE.heroArabic.
   hero: ['#0B3470', '#051836', '#020B1F'],
-  ring: ['#00F2FE', '#3B7BFF'],
+  ring: ['#00F2FE', '#00BFE8'],
 } as const;
 
 /** Parametric identity-cyan alpha for borders/washes without new hex values. */
@@ -352,9 +352,9 @@ export const ELEVATION = {
   glow: {
     shadowColor: COLORS.background,
     shadowOffset: { width: 0, height: 0 },
-    shadowOpacity: 0.28,
-    shadowRadius: 18,
-    elevation: 6,
+    shadowOpacity: 0,
+    shadowRadius: 0,
+    elevation: 0,
   },
   cta: {
     shadowColor: COLORS.background,

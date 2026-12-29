@@ -761,14 +761,13 @@ const s = StyleSheet.create({
     shadowOpacity: 0,
     elevation: 0,
   },
-  glow: { borderColor: cyanAlpha(0.45), boxShadow: `0 0 24px ${cyanAlpha(0.18)}` } as ViewStyle,
+  glow: { borderColor: cyanAlpha(0.45) } as ViewStyle,
   hero: {
     borderRadius: RADIUS.hero,
     padding: SPACING.xl,
     overflow: 'hidden',
     maxWidth: '100%',
     minWidth: 0,
-    boxShadow: `0 12px 30px ${cyanAlpha(0.3)}`,
   } as ViewStyle,
   cta: {
     minHeight: TOUCH.cta,
@@ -786,7 +785,6 @@ const s = StyleSheet.create({
     borderRadius: RADIUS.pill,
     minWidth: 0,
     maxWidth: '100%',
-    boxShadow: `0 8px 22px ${cyanAlpha(0.3)}`,
   } as ViewStyle,
   ctaT: {
     fontSize: FONT_SIZE.md,
@@ -868,7 +866,6 @@ export function BrandMark({ size = 96 }: { size?: number }) {
           borderRadius: size / 2,
           borderWidth: 1,
           borderColor: cyanAlpha(0.45),
-          boxShadow: `0 10px 28px ${cyanAlpha(0.28)}, inset 0 0 0 1px ${whiteAlpha(0.06)}`,
         } as ViewStyle
       }
     >

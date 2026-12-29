@@ -307,9 +307,9 @@ export function Nura({
           left: size * 0.04,
           top: size * 0.04,
           borderRadius: size * 0.46,
-          backgroundColor: cyanAlpha(0.1),
+          backgroundColor: 'transparent',
           borderWidth: 1,
-          borderColor: cyanAlpha(0.35),
+          borderColor: 'transparent',
         }}
       />
       {bubble && tappable ? (

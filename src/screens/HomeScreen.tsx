@@ -493,7 +493,6 @@ function Inner({ navigation }: HomeScreenProps) {
               paddingLeft: SPACING.lg,
               paddingRight: SPACING.xs,
               gap: SPACING.md,
-              boxShadow: searchFocused ? `0 0 18px ${cyanAlpha(0.25)}` : undefined,
             } as ViewStyle
           }
         >
@@ -658,7 +657,6 @@ function Inner({ navigation }: HomeScreenProps) {
                   height: '100%',
                   backgroundColor: UI.cyan,
                   borderRadius: 5,
-                  boxShadow: `0 0 12px ${cyanAlpha(0.55)}`,
                 } as ViewStyle
               }
             />
@@ -1083,7 +1081,6 @@ function Inner({ navigation }: HomeScreenProps) {
                     backgroundColor: isCur ? COLORS.cyanDim : whiteAlpha(0.05),
                     padding: SPACING.md,
                     minHeight: isWide ? 138 : 132,
-                    boxShadow: isCur ? `0 8px 22px ${cyanAlpha(0.22)}` : undefined,
                   } as ViewStyle,
                   pressFx({ pressed }),
                 ]}

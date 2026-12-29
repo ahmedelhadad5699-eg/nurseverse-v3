@@ -231,7 +231,7 @@ export default function AppShell({
             h={56}
             style={{
               borderRadius: RADIUS.xl,
-              backgroundColor: cyanAlpha(0.14),
+              backgroundColor: 'transparent',
               borderWidth: 1,
               borderColor: cyanAlpha(0.45),
               pointerEvents: 'none',
