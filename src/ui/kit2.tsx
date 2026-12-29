@@ -70,6 +70,8 @@ export function HalfCircles() {
           height: 260,
           borderRadius: 130,
           backgroundColor: cyanAlpha(0.1),
+          pointerEvents: 'none',
+          zIndex: 0,
         }}
       />
       <View
@@ -84,6 +86,8 @@ export function HalfCircles() {
           height: 240,
           borderRadius: 120,
           backgroundColor: cyanAlpha(0.07),
+          pointerEvents: 'none',
+          zIndex: 0,
         }}
       />
     </>

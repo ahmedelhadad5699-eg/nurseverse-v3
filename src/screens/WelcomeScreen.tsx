@@ -520,22 +520,37 @@ function welcomeHtmlUrl(): string {
 
 export default function WelcomeScreen({ navigation }: Props) {
   if (Platform.OS !== 'web') return <WelcomeScreenNative navigation={navigation} />;
-  const onLoad = (event: { currentTarget: HTMLIFrameElement }) => {
-    const doc = event.currentTarget.contentDocument;
+  const attach = (frame: HTMLIFrameElement | null) => {
+    const doc = frame?.contentDocument;
     if (!doc) return;
     doc.querySelectorAll('a[href="#CreateAccount"], a[href="#SignIn"]').forEach((a) => {
-      a.addEventListener('click', (e) => {
+      const link = a as HTMLAnchorElement & { __nvRouted?: boolean };
+      if (link.__nvRouted) return;
+      link.__nvRouted = true;
+      link.addEventListener('click', (e) => {
         e.preventDefault();
         navigation?.navigate(
-          a.getAttribute('href') === '#CreateAccount' ? 'CreateAccount' : 'SignIn',
+          link.getAttribute('href') === '#CreateAccount' ? 'CreateAccount' : 'SignIn',
         );
       });
     });
   };
+  const onLoad = (event: { currentTarget: HTMLIFrameElement }) => attach(event.currentTarget);
   return React.createElement('iframe', {
     src: welcomeHtmlUrl(),
     title: 'Welcome to NurseVerse V3',
     onLoad,
+    ref: (frame: HTMLIFrameElement | null) => {
+      attach(frame);
+      if (frame) {
+        let tries = 0;
+        const timer = setInterval(() => {
+          attach(frame);
+          tries += 1;
+          if (tries >= 20) clearInterval(timer);
+        }, 250);
+      }
+    },
     style: {
       border: 0,
       width: '100%',
