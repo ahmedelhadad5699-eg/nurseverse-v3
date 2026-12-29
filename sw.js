@@ -152,7 +152,7 @@
 // background refresh + version check still land new builds.
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v146';
+const SHELL_CACHE = 'nurseverse-v3-shell-v147';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -313,7 +313,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-c2ffd52d0d12562026f0e1a6ae92681d.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-501b2d7e44a7ce13095f22753e3b63ce.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -1196,6 +1196,25 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+
+  // v147 (Ahmed 2026-12-29: apply his logo + app icon exactly): the
+  // publish pipeline is text-only, so his icon ships as .b64 beside
+  // the old PNG and is decoded here; every icon-192/512 request gets
+  // his exact icon bytes.
+  if (/\/icon-(192|512)\.png$/.test(url.pathname)) {
+    event.respondWith(
+      fetch(url.pathname + '.b64')
+        .then((r) => r.text())
+        .then((b64) => {
+          const bin = atob(b64.trim());
+          const bytes = new Uint8Array(bin.length);
+          for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+          return new Response(bytes, { headers: { 'Content-Type': 'image/png' } });
+        })
+        .catch(() => fetch(req))
+    );
+    return;
+  }
 
   if (req.mode === 'navigate') {
     // Legal pages are real documents, not app routes: serve their own
