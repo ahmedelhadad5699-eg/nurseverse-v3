@@ -149,7 +149,7 @@
 // (scripts/patch-web-html.mjs, nv-boot-rescue).
 // v136 (Ahmed 2026-12-29): loading screen removed completely;
 // shell bump purges the old shell (with the splash) from phones.
-const SHELL_CACHE = 'nurseverse-v3-shell-v140';
+const SHELL_CACHE = 'nurseverse-v3-shell-v141';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -310,7 +310,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-9de7763bee603205d5af57790b8ed5e5.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-31d290660cc161fe86cc1d7c5ff559eb.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
