@@ -24,6 +24,26 @@ describe('background chunk prefetch (Phase 67)', () => {
     expect(patch).not.toContain("!f.startsWith('AppEntry-')");
   });
 
+  it('prefetches named high-traffic chunks up to 256 KB last, never the big ones', () => {
+    // v113: Community/DiseaseDetail exceeded 128 KB and were silently
+    // excluded despite their priority listing.
+    expect(patch).toContain('PREFETCH_LARGE_MAX_BYTES = 256 * 1024');
+    expect(patch).toContain("PREFETCH_LARGE_SCREENS = ['CommunityScreen', 'DiseaseDetailScreen']");
+    expect(patch).toContain('c.size <= PREFETCH_LARGE_MAX_BYTES');
+    // Large chunks sort after every small chunk so they never starve
+    // the small next hops Ahmed taps first.
+    expect(patch).toContain(
+      'Number(a.size > PREFETCH_MAX_BYTES) - Number(b.size > PREFETCH_MAX_BYTES)',
+    );
+    // SpecialtyDetail/CodeBlueSim stay on-demand: not in the large list.
+    const large = patch.slice(
+      patch.indexOf('PREFETCH_LARGE_SCREENS'),
+      patch.indexOf('const chunkDir'),
+    );
+    expect(large).not.toContain('SpecialtyDetailScreen');
+    expect(large).not.toContain('CodeBlueSimScreen');
+  });
+
   it('is truly sequential: consumes each body and checks ok before the next fetch', () => {
     expect(patch).toContain('res.arrayBuffer()');
     expect(patch).toContain('if(!res.ok)throw');
@@ -57,7 +77,11 @@ describe('service worker chunk handling (Phase 67)', () => {
 
   it('never blocks a chunk response on the cache write', () => {
     expect(sw).not.toContain('await cache.put(req, res.clone())');
-    expect(sw).toContain('event.waitUntil(cache.put(req, res.clone())');
+    // v126: the fallback write is stamped (entry-bundle prune age)
+    // and quota-retried, but still runs under waitUntil, never awaited.
+    expect(sw).toContain(
+      'putWithQuotaRetry(\n                  cache,\n                  req,\n                  stampedCopy(res),',
+    );
   });
 
   it('never caches a stale-shell 404 chunk', () => {
@@ -89,5 +113,24 @@ describe('early error buffer + build stamp (patch-web-html)', () => {
     expect(block).not.toContain('sendBeacon');
     // Resource-load errors stay with the stale-chunk rescue, not the log.
     expect(block).toContain('event.target.tagName');
+  });
+});
+
+describe('service worker loading/freshness tuning (v120)', () => {
+  it('serves the cached shell after 2.5s on a hung/slow network, not 4s', () => {
+    expect(sw).toContain('const NAV_TIMEOUT_MS = 900;');
+  });
+
+  it('revalidates the small audio/content indexes in 15 min, chunks stay 6h', () => {
+    expect(sw).toContain('const INDEX_MAX_AGE_MS = 15 * 60 * 1000;');
+    expect(sw).toContain('const CONTENT_MAX_AGE_MS = 6 * 60 * 60 * 1000;');
+    // The index route must win over the generic /content/ route, or
+    // content/manifest.json falls back to the 6h window and newly
+    // published verified narration stays invisible for hours.
+    const indexRoute = sw.indexOf("url.pathname.endsWith('/audio/index.json')");
+    const contentRoute = sw.indexOf("url.pathname.includes('/content/')");
+    expect(indexRoute).toBeGreaterThan(-1);
+    expect(contentRoute).toBeGreaterThan(indexRoute);
+    expect(sw).toContain("url.pathname.endsWith('/content/manifest.json')");
   });
 });
