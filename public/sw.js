@@ -156,7 +156,9 @@
 // opens for anyone registered, «قيد التطوير الآن» screen removed,
 // and anyone may enter as guest for one day only (to 2026-12-30
 // 14:43 Africa/Cairo), then registered-only entry returns.
-const SHELL_CACHE = 'nurseverse-v3-shell-v153';
+// v154 (Ahmed 2026-12-29): Learning Path level icon back to the
+// previous transparent brand mark; app icon unchanged.
+const SHELL_CACHE = 'nurseverse-v3-shell-v154';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
