@@ -140,7 +140,14 @@
 // same-day. Worker-logic only, no SHELL_CACHE bump (v120 rule): the
 // byte change installs the new worker, which precaches the artwork
 // into the existing shell cache without purging prefetched chunks.
-const SHELL_CACHE = 'nurseverse-v3-shell-v133';
+// v134 (2026-12-29): Ahmed's phone would not open the platform after
+// v133 while every live file answered 200 — a stale/poisoned saved
+// shell is the likely cause. Bump purges the v133 shell on activate
+// (content cache with lessons/audio untouched), and the shell HTML
+// now auto-rescues a boot that has not mounted in 12s by deleting
+// only nurseverse-v3-shell-* and reloading once cache-busted
+// (scripts/patch-web-html.mjs, nv-boot-rescue).
+const SHELL_CACHE = 'nurseverse-v3-shell-v134';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
