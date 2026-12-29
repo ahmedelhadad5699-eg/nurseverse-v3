@@ -6,12 +6,20 @@ import {
   Pressable,
   ScrollView,
   Text,
-  TextInput,
   View,
 } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
+import Ionicons from '@expo/vector-icons/Ionicons';
 import type { AuthNavigation } from '../navigation/authRoutes';
-import { CONTENT_WIDTH, COLORS } from '../theme';
+import {
+  CONTENT_WIDTH,
+  COLORS,
+  BRAND,
+  cyanAlpha,
+  whiteAlpha,
+  FONT_SIZE,
+  SPACING,
+  RADIUS,
+} from '../theme';
 import { useProfileOptional } from '../state/ProfileContext';
 import {
   FACEBOOK_GATE_REASON,
@@ -35,27 +43,17 @@ import {
 import { secureLocalSecret } from '../security/authHardening';
 import { GMAIL_ONLY_MESSAGE, isGmailAddress } from '../security/registrationPolicy';
 import { OWNER_ONLY_MESSAGE, canEnterPlatform } from '../security/ownerGate';
-import {
-  EyeIcon,
-  FacebookIcon,
-  GoogleIcon,
-  IdentityBackground,
-  LockIcon,
-  LogoMark,
-  MailIcon,
-  ShieldIcon,
-} from '../components/identityArt';
-import { HalfCircles } from '../ui/kit2';
+import { CTA, Glass, Input, Logo, Screen, UI } from '../ui/kit2';
+import Button from '../components/Button';
 
 interface SignInScreenProps {
   navigation?: AuthNavigation;
 }
 
 /**
- * Welcome Back / Sign In in the locked identity (owner 2026-12-29: all real
- * code, zero raster images — background/heart-globe/logo/icons drawn as
- * SVG in components/identityArt, real Text/TextInput/Pressable over it).
- * Behavior unchanged:
+ * Welcome Back / Sign In — previous design restored by owner order
+ * 2026-12-29. The heart-on-globe sign-in design was removed from source
+ * permanently and must not be reintroduced in any publish. Behavior:
  *
  * Two identities, kept in step:
  * - The on-device profile unlocks with the account password (only its
@@ -211,37 +209,15 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
     navigation?.reset({ index: 0, routes: [{ name: 'Main' }] });
   };
 
-  const fieldStyle = {
-    flexDirection: 'row' as const,
-    alignItems: 'center' as const,
-    gap: 12,
-    minHeight: 56,
-    borderRadius: 14,
-    borderWidth: 1,
-    borderColor: 'rgba(0,195,230,0.45)',
-    backgroundColor: 'rgba(2,26,54,0.59)',
-    paddingHorizontal: 16,
-  };
-  const inputStyle = {
-    flex: 1,
-    minWidth: 0,
-    color: '#F5FAFF',
-    fontSize: 16,
-    paddingVertical: 14,
-    outlineStyle: 'none' as never,
-  };
-
   return (
-    <View style={{ flex: 1, overflow: 'hidden', backgroundColor: '#010A1E' }}>
-      <IdentityBackground />
-      <HalfCircles />
+    <Screen>
       <ScrollView
         contentContainerStyle={{
           flexGrow: 1,
+          justifyContent: 'center',
           alignItems: 'center',
-          paddingHorizontal: 20,
-          paddingTop: 44,
-          paddingBottom: 28,
+          paddingHorizontal: SPACING.lg,
+          paddingVertical: SPACING.xxl,
         }}
         keyboardShouldPersistTaps="handled"
         style={{ flex: 1 }}
@@ -250,361 +226,360 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
           style={{
             width: '100%',
             maxWidth: CONTENT_WIDTH.narrow,
+            gap: SPACING.lg,
             opacity: entrance,
             transform: [
               { translateY: entrance.interpolate({ inputRange: [0, 1], outputRange: [14, 0] }) },
             ],
           }}
         >
-          {/* Header: drawn heart-plus logo + real text (attachment geometry) */}
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14, paddingLeft: 18 }}>
-            <LogoMark size={58} />
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: SPACING.lg }}>
+            <Logo h={54} />
             <View style={{ flex: 1, minWidth: 0 }}>
-              <Text style={{ color: '#F5FAFF', fontSize: 30, fontWeight: '800' }}>
-                Nurse<Text style={{ color: '#00F0F8' }}>Verse</Text> V3
+              <Text style={{ color: UI.text, fontSize: FONT_SIZE.lg, fontWeight: '700' }}>
+                Learn Today <Text style={{ color: UI.cyan }}>Care Tomorrow</Text>
               </Text>
-              <Text
-                style={{ color: '#BED7EB', fontSize: 10, fontWeight: '700', letterSpacing: 3.2, marginTop: 3 }}
-              >
-                GLOBAL NURSING EDUCATION
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, marginTop: SPACING.xxs }}>
+                Your global platform for nursing education and professional growth.
               </Text>
             </View>
           </View>
 
-          <View style={{ marginTop: 34, paddingLeft: 6, maxWidth: 250 }}>
-            <Text style={{ color: '#F5FAFF', fontSize: 24, lineHeight: 30 }}>Learn Today</Text>
-            <Text style={{ color: '#00F0F8', fontSize: 24, fontWeight: '800', lineHeight: 30 }}>
-              Care Tomorrow
+          <Glass glow style={{ gap: SPACING.lg, padding: SPACING.xl }}>
+            <Text
+              accessibilityRole="header"
+              style={{ color: UI.text, fontSize: FONT_SIZE.xxl, fontWeight: '800' }}
+            >
+              Welcome <Text style={{ color: UI.cyan }}>Back</Text>
             </Text>
-            <Text style={{ color: '#BED7EB', fontSize: 13, lineHeight: 18, marginTop: 8 }}>
-              Your global platform for{'\n'}nursing education and{'\n'}professional growth.
+            <Text
+              style={{
+                color: UI.muted,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 20,
+                textAlign: 'right',
+                writingDirection: 'rtl',
+              }}
+            >
+              أهلاً بيك من تاني — كمّل رحلتك في التمريض
             </Text>
-            <View style={{ width: 44, height: 3, borderRadius: 2, backgroundColor: '#00F0F8', marginTop: 12 }} />
-          </View>
-
-          {/* breathing room so the drawn heart-on-globe shows, as in the attachment */}
-          <View style={{ height: 92 }} />
-
-          {/* Welcome Back card: dark navy glass, cyan border (identity tokens) */}
-          <View
-            style={{
-              borderRadius: 20,
-              borderWidth: 1,
-              borderColor: 'rgba(0,195,230,0.47)',
-              backgroundColor: 'rgba(0,20,45,0.78)',
-              paddingHorizontal: 20,
-              paddingVertical: 22,
-              gap: 14,
-            }}
-          >
-            <View>
-              <Text accessibilityRole="header" style={{ color: '#F5FAFF', fontSize: 34, fontWeight: '800' }}>
-                Welcome <Text style={{ color: '#00F0F8' }}>Back</Text>
-              </Text>
-              <Text style={{ color: '#BED7EB', fontSize: 15, marginTop: 6 }}>
-                Sign in to continue your nursing journey.
-              </Text>
-              <Text
-                style={{
-                  color: '#BED7EB',
-                  fontSize: 13,
-                  marginTop: 4,
-                  textAlign: 'right',
-                  writingDirection: 'rtl',
-                }}
-              >
-                أهلاً بيك من تاني — كمّل رحلتك في التمريض
-              </Text>
-            </View>
-
             {error ? (
               <View
                 accessibilityLiveRegion="assertive"
                 style={{
+                  flexDirection: 'row',
+                  gap: SPACING.md,
+                  alignItems: 'flex-start',
                   backgroundColor: COLORS.dangerDim,
                   borderWidth: 1,
                   borderColor: COLORS.danger,
                   borderRadius: 14,
-                  padding: 14,
+                  padding: SPACING.md,
                 }}
               >
-                <Text style={{ color: COLORS.dangerText, fontSize: 14, fontWeight: '700', lineHeight: 19 }}>
+                <Ionicons
+                  name="alert-circle-outline"
+                  size={20}
+                  color={COLORS.dangerText}
+                  accessible={false}
+                  importantForAccessibility="no-hide-descendants"
+                />
+                <Text
+                  style={{
+                    flex: 1,
+                    minWidth: 0,
+                    color: COLORS.dangerText,
+                    fontSize: FONT_SIZE.sm,
+                    fontWeight: '700',
+                    lineHeight: 19,
+                  }}
+                >
                   {error}
                 </Text>
               </View>
-            ) : null}
+            ) : (
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.md, lineHeight: 20 }}>
+                Sign in to continue your nursing journey.
+              </Text>
+            )}
 
-            <View style={fieldStyle}>
-              <MailIcon />
-              <TextInput
-                value={identifier}
-                onChangeText={(v) => {
-                  setIdentifier(v);
-                  setError(null);
-                }}
-                placeholder="Gmail Address (@gmail.com)"
-                placeholderTextColor="#9FC0E0"
-                keyboardType="email-address"
-                autoCapitalize="none"
-                autoComplete="email"
-                accessibilityLabel="Gmail Address"
-                style={inputStyle}
-              />
-            </View>
-            <View style={fieldStyle}>
-              <LockIcon />
-              <TextInput
-                value={pin}
-                onChangeText={(v) => {
-                  setPin(v);
-                  setError(null);
-                }}
-                placeholder="Password"
-                placeholderTextColor="#9FC0E0"
-                secureTextEntry={!showPin}
-                autoComplete="current-password"
-                accessibilityLabel="Password"
-                onSubmitEditing={handleSignIn}
-                style={inputStyle}
-              />
-              <Pressable
-                onPress={() => setShowPin((p) => !p)}
-                accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}
-                accessibilityRole="button"
-                style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
-              >
-                <EyeIcon slashed={!showPin} />
-              </Pressable>
-            </View>
+            <Input
+              icon="mail-outline"
+              value={identifier}
+              onChangeText={(v) => {
+                setIdentifier(v);
+                setError(null);
+              }}
+              placeholder="Gmail Address (@gmail.com)"
+            />
+            <Input
+              icon="lock-closed-outline"
+              value={pin}
+              onChangeText={(v) => {
+                setPin(v);
+                setError(null);
+              }}
+              placeholder="Password"
+              secure={!showPin}
+              onSubmitEditing={handleSignIn}
+              right={
+                <Pressable
+                  onPress={() => setShowPin((p) => !p)}
+                  accessibilityLabel={showPin ? 'Hide PIN' : 'Show PIN'}
+                  accessibilityRole="button"
+                  style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
+                >
+                  <Ionicons
+                    name={showPin ? 'eye-outline' : 'eye-off-outline'}
+                    size={20}
+                    color={UI.muted}
+                  />
+                </Pressable>
+              }
+            />
 
-            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap' }}>
+            <View
+              style={{
+                flexDirection: 'row',
+                alignItems: 'center',
+                gap: SPACING.sm,
+                flexWrap: 'wrap',
+              }}
+            >
               <Pressable
                 onPress={() => setRememberMe((p) => !p)}
                 accessibilityRole="checkbox"
                 accessibilityLabel="Remember me"
                 accessibilityState={{ checked: rememberMe }}
-                style={{ flexDirection: 'row', alignItems: 'center', gap: 9, minHeight: 44 }}
+                style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}
               >
                 <View
                   style={{
                     width: 22,
                     height: 22,
-                    borderRadius: 6,
+                    borderRadius: RADIUS.xs,
                     borderWidth: 2,
-                    borderColor: '#00F0F8',
+                    borderColor: UI.cyan,
                     alignItems: 'center',
                     justifyContent: 'center',
-                    backgroundColor: rememberMe ? 'rgba(0,240,248,0.16)' : 'transparent',
+                    backgroundColor: rememberMe ? cyanAlpha(0.14) : 'transparent',
                   }}
                 >
-                  {rememberMe ? (
-                    <Text style={{ color: '#00F0F8', fontSize: 14, fontWeight: '800', lineHeight: 16 }}>✓</Text>
-                  ) : null}
+                  {rememberMe ? <Ionicons name="checkmark" size={15} color={UI.cyan} /> : null}
                 </View>
-                <Text style={{ color: '#F5FAFF', fontSize: 15 }}>Remember me</Text>
               </Pressable>
+              <Text style={{ color: UI.text, fontSize: FONT_SIZE.sm }}>Remember me</Text>
               <View style={{ flex: 1 }} />
-              <Pressable
-                onPress={() => setShowForgotHelp((p) => !p)}
+              <Button
+                variant="ghost"
+                size="sm"
+                label="Forgot password?"
                 accessibilityLabel="Forgot password?"
-                accessibilityRole="button"
                 accessibilityState={{ expanded: showForgotHelp }}
-                style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: 4 }}
-              >
-                <Text style={{ color: '#00F0F8', fontSize: 15, fontWeight: '700' }}>Forgot password?</Text>
-              </Pressable>
+                onPress={() => setShowForgotHelp((p) => !p)}
+                style={{ paddingHorizontal: SPACING.xs }}
+              />
             </View>
 
-            <Pressable
+            <CTA
+              label={busySignIn ? 'Signing in...' : 'Sign In'}
+              trailing="arrow-forward"
               onPress={handleSignIn}
               disabled={busySignIn}
-              accessibilityRole="button"
-              accessibilityLabel="Sign In"
-              accessibilityState={{ disabled: busySignIn, busy: busySignIn }}
-              style={({ pressed }) => ({ opacity: busySignIn ? 0.6 : pressed ? 0.88 : 1 })}
-            >
-              <LinearGradient
-                colors={['#00FBFC', '#00C8F0']}
-                start={{ x: 0, y: 0 }}
-                end={{ x: 1, y: 0 }}
-                style={{
-                  minHeight: 56,
-                  borderRadius: 16,
+            />
+          </Glass>
+
+          {showForgotHelp ? (
+            <Glass style={{ gap: SPACING.md }}>
+              <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '700' }}>
+                Reset your password
+              </Text>
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 17 }}>
+                We email a one-time link to the address on your account. Open it and choose a new
+                password. This project sends at most 2 emails an hour, so a refusal here tells you
+                when to try again.
+              </Text>
+              <Input
+                icon="mail-outline"
+                value={resetEmail}
+                onChangeText={(v) => {
+                  setResetEmail(v);
+                  setResetMessage(null);
+                }}
+                placeholder="Gmail address on the account"
+                keyboardType="email-address"
+              />
+              {resetMessage ? (
+                <Text style={{ color: COLORS.warning, fontSize: FONT_SIZE.sm, lineHeight: 17 }}>
+                  {resetMessage}
+                </Text>
+              ) : null}
+              <CTA
+                label={resetBusy ? 'Sending...' : 'Send reset link'}
+                trailing="arrow-forward"
+                onPress={() => {
+                  if (resetBusy) return;
+                  const email = (resetEmail || identifier).trim();
+                  if (!isGmailAddress(email)) {
+                    setResetMessage(GMAIL_ONLY_MESSAGE);
+                    return;
+                  }
+                  setResetBusy(true);
+                  setResetMessage(null);
+                  void requestPasswordReset(email).then((result) => {
+                    setResetBusy(false);
+                    setResetMessage(
+                      result.ok
+                        ? `If ${email} has an account, a reset link is on its way. Open it on this device and choose a new password.`
+                        : result.reason,
+                    );
+                  });
+                }}
+              />
+            </Glass>
+          ) : (
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: SPACING.md }}>
+              <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
+              <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm }}>OR</Text>
+              <View style={{ flex: 1, height: 1, backgroundColor: COLORS.borderSoft }} />
+            </View>
+          )}
+
+          {/* Social rows: real OAuth when configured, honest pill until then
+            (2026-12-11: providers not yet configured on new project). */}
+          {[
+            {
+              label: 'Continue with Facebook',
+              sub: FACEBOOK_LIVE ? 'Fast, secure sign-in' : 'Not yet available',
+              subAr: FACEBOOK_LIVE ? 'تسجيل دخول سريع وآمن' : 'غير متاح حالياً',
+              icon: 'logo-facebook' as const,
+              color: BRAND.facebook,
+              provider: 'facebook' as SocialProvider,
+            },
+            {
+              label: 'Continue with Google',
+              sub: SOCIAL_PROVIDERS_LIVE ? 'Fast, secure sign-in' : 'Not yet available',
+              subAr: SOCIAL_PROVIDERS_LIVE ? 'تسجيل دخول سريع وآمن' : 'غير متاح حالياً',
+              icon: 'logo-google' as const,
+              color: BRAND.google,
+              provider: 'google' as SocialProvider,
+            },
+          ].map((row) => {
+            const ready = providerReady(row.provider);
+            const busy = busyProvider === row.provider;
+            return (
+              <Pressable
+                key={row.label}
+                onPress={() => handleSocial(row.provider)}
+                disabled={busyProvider !== null}
+                accessibilityRole="button"
+                accessibilityLabel={
+                  ready
+                    ? row.label
+                    : `${row.label} — ${row.provider === 'facebook' ? 'coming soon, not yet available' : 'unavailable'}, not available yet`
+                }
+                accessibilityState={{ disabled: busyProvider !== null, busy }}
+                style={({ pressed }) => ({
                   flexDirection: 'row',
                   alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 14,
-                }}
+                  gap: SPACING.md,
+                  minHeight: 64,
+                  borderRadius: 18,
+                  borderWidth: 1,
+                  borderColor: ready ? cyanAlpha(0.45) : UI.line,
+                  backgroundColor: whiteAlpha(0.05),
+                  paddingHorizontal: SPACING.lg,
+                  paddingVertical: SPACING.md,
+                  opacity: busyProvider && !busy ? 0.5 : pressed ? 0.82 : 1,
+                  transform: [{ scale: pressed ? 0.985 : 1 }],
+                })}
               >
-                {busySignIn ? <ActivityIndicator color="#FFFFFF" /> : null}
-                <Text style={{ color: '#FFFFFF', fontSize: 19, fontWeight: '800' }}>
-                  {busySignIn ? 'Signing in...' : 'Sign In'}
-                </Text>
-                <Text style={{ color: '#FFFFFF', fontSize: 18, fontWeight: '700' }}>→</Text>
-              </LinearGradient>
-            </Pressable>
-
-            {showForgotHelp ? (
-              <View style={{ gap: 12 }}>
-                <Text style={{ color: '#F5FAFF', fontSize: 16, fontWeight: '700' }}>
-                  Reset your password
-                </Text>
-                <Text style={{ color: '#BED7EB', fontSize: 13, lineHeight: 18 }}>
-                  We email a one-time link to the address on your account. Open it and choose a new
-                  password. This project sends at most 2 emails an hour, so a refusal here tells you
-                  when to try again.
-                </Text>
-                <View style={fieldStyle}>
-                  <MailIcon />
-                  <TextInput
-                    value={resetEmail}
-                    onChangeText={(v) => {
-                      setResetEmail(v);
-                      setResetMessage(null);
-                    }}
-                    placeholder="Gmail address on the account"
-                    placeholderTextColor="#9FC0E0"
-                    keyboardType="email-address"
-                    autoCapitalize="none"
-                    accessibilityLabel="Gmail address on the account"
-                    style={inputStyle}
-                  />
-                </View>
-                {resetMessage ? (
-                  <Text style={{ color: COLORS.warning, fontSize: 13, lineHeight: 18 }}>{resetMessage}</Text>
-                ) : null}
-                <Pressable
-                  disabled={resetBusy}
-                  accessibilityRole="button"
-                  accessibilityLabel="Send reset link"
-                  onPress={() => {
-                    if (resetBusy) return;
-                    const email = (resetEmail || identifier).trim();
-                    if (!isGmailAddress(email)) {
-                      setResetMessage(GMAIL_ONLY_MESSAGE);
-                      return;
-                    }
-                    setResetBusy(true);
-                    setResetMessage(null);
-                    void requestPasswordReset(email).then((result) => {
-                      setResetBusy(false);
-                      setResetMessage(
-                        result.ok
-                          ? `If ${email} has an account, a reset link is on its way. Open it on this device and choose a new password.`
-                          : result.reason,
-                      );
-                    });
-                  }}
-                  style={({ pressed }) => ({ opacity: resetBusy ? 0.6 : pressed ? 0.88 : 1 })}
-                >
-                  <LinearGradient
-                    colors={['#00FBFC', '#00C8F0']}
-                    start={{ x: 0, y: 0 }}
-                    end={{ x: 1, y: 0 }}
-                    style={{ minHeight: 50, borderRadius: 14, alignItems: 'center', justifyContent: 'center' }}
-                  >
-                    <Text style={{ color: '#FFFFFF', fontSize: 16, fontWeight: '800' }}>
-                      {resetBusy ? 'Sending...' : 'Send reset link'}
-                    </Text>
-                  </LinearGradient>
-                </Pressable>
-              </View>
-            ) : (
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-                <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(159,192,224,0.4)' }} />
-                <Text style={{ color: '#BED7EB', fontSize: 14 }}>OR</Text>
-                <View style={{ flex: 1, height: 1, backgroundColor: 'rgba(159,192,224,0.4)' }} />
-              </View>
-            )}
-
-            {/* Social rows: official drawn marks; honestly gated until OAuth
-                secrets are enabled (2026-12-11, backend/config.ts). */}
-            {[
-              {
-                label: 'Continue with Facebook',
-                sub: FACEBOOK_LIVE ? 'Fast, secure sign-in' : 'Not yet available',
-                provider: 'facebook' as SocialProvider,
-              },
-              {
-                label: 'Continue with Google',
-                sub: SOCIAL_PROVIDERS_LIVE ? 'Fast, secure sign-in' : 'Not yet available',
-                provider: 'google' as SocialProvider,
-              },
-            ].map((row) => {
-              const ready = providerReady(row.provider);
-              const busy = busyProvider === row.provider;
-              return (
-                <Pressable
-                  key={row.label}
-                  onPress={() => handleSocial(row.provider)}
-                  disabled={busyProvider !== null}
-                  accessibilityRole="button"
-                  accessibilityLabel={
-                    ready
-                      ? row.label
-                      : `${row.label} — ${row.provider === 'facebook' ? 'coming soon, not yet available' : 'unavailable'}, not available yet`
-                  }
-                  accessibilityState={{ disabled: busyProvider !== null, busy }}
-                  style={({ pressed }) => ({
-                    flexDirection: 'row',
-                    alignItems: 'center',
-                    gap: 14,
-                    minHeight: 58,
-                    borderRadius: 14,
+                <View
+                  accessible={false}
+                  importantForAccessibility="no-hide-descendants"
+                  style={{
+                    width: 42,
+                    height: 42,
+                    borderRadius: 21,
+                    backgroundColor: whiteAlpha(0.08),
                     borderWidth: 1,
-                    borderColor: 'rgba(0,195,230,0.45)',
-                    backgroundColor: 'rgba(2,26,54,0.59)',
-                    paddingHorizontal: 16,
-                    paddingVertical: 9,
-                    opacity: busyProvider && !busy ? 0.5 : pressed ? 0.85 : 1,
-                  })}
+                    borderColor: UI.line,
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
                 >
-                  {row.provider === 'facebook' ? <FacebookIcon /> : <GoogleIcon />}
-                  <View style={{ flex: 1, minWidth: 0 }}>
-                    <Text style={{ color: '#F5FAFF', fontSize: 16 }}>
-                      {busy ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
-                    </Text>
-                    {!ready ? (
-                      <Text style={{ color: '#FFBE50', fontSize: 11, textAlign: 'right', marginTop: 2 }}>
-                        {row.sub}
-                      </Text>
-                    ) : null}
-                  </View>
-                  {busy ? (
-                    <ActivityIndicator color="#00F0F8" accessibilityLabel={`Opening ${PROVIDER_LABEL[row.provider]}`} />
-                  ) : ready ? (
-                    <Text style={{ color: '#00F0F8', fontSize: 18 }}>→</Text>
-                  ) : (
-                    <Text
-                      style={{
-                        color: COLORS.warning,
-                        fontSize: 11,
-                        fontWeight: '700',
-                        backgroundColor: COLORS.warningDim,
-                        paddingHorizontal: 10,
-                        paddingVertical: 6,
-                        borderRadius: 10,
-                        overflow: 'hidden',
-                      }}
-                    >
-                      {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
-                    </Text>
-                  )}
-                </Pressable>
-              );
-            })}
-
-            <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', flexWrap: 'wrap' }}>
-              <Text style={{ color: '#BED7EB', fontSize: 15 }}>New to NurseVerse? </Text>
-              <Pressable
-                onPress={() => navigation?.navigate('CreateAccount')}
-                accessibilityRole="button"
-                accessibilityLabel="Create account"
-                style={{ minHeight: 44, justifyContent: 'center' }}
-              >
-                <Text style={{ color: '#00F0F8', fontSize: 15, fontWeight: '700' }}>Create account →</Text>
+                  <Ionicons name={row.icon} size={22} color={row.color} />
+                </View>
+                <View style={{ flex: 1, minWidth: 0 }}>
+                  <Text style={{ color: UI.text, fontSize: FONT_SIZE.md, fontWeight: '700' }}>
+                    {busy ? `Opening ${PROVIDER_LABEL[row.provider]}…` : row.label}
+                  </Text>
+                  <Text
+                    style={{
+                      color: UI.muted,
+                      fontSize: FONT_SIZE.sm,
+                      lineHeight: 16,
+                      marginTop: 1,
+                    }}
+                  >
+                    {ready ? row.sub : row.provider === 'facebook' ? row.sub : 'Not available yet'}
+                  </Text>
+                  <Text
+                    style={{
+                      color: UI.muted,
+                      fontSize: FONT_SIZE.xs,
+                      lineHeight: 16,
+                      textAlign: 'right',
+                      writingDirection: 'rtl',
+                    }}
+                  >
+                    {row.subAr}
+                  </Text>
+                </View>
+                {busy ? (
+                  <ActivityIndicator
+                    color={UI.cyan}
+                    accessibilityLabel={`Opening ${PROVIDER_LABEL[row.provider]}`}
+                  />
+                ) : ready ? (
+                  <Ionicons
+                    name="chevron-forward"
+                    size={20}
+                    color={UI.cyan}
+                    accessible={false}
+                    importantForAccessibility="no-hide-descendants"
+                  />
+                ) : (
+                  <Text
+                    style={{
+                      color: COLORS.warning,
+                      fontSize: FONT_SIZE.xs,
+                      fontWeight: '700',
+                      backgroundColor: COLORS.warningDim,
+                      paddingHorizontal: SPACING.md,
+                      paddingVertical: SPACING.sm,
+                      borderRadius: RADIUS.md,
+                      overflow: 'hidden',
+                      flexShrink: 1,
+                      textAlign: 'center',
+                    }}
+                  >
+                    {row.provider === 'facebook' ? 'Coming soon' : 'Unavailable'}
+                  </Text>
+                )}
               </Pressable>
-            </View>
+            );
+          })}
+
+          <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center' }}>
+            <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm }}>New to NurseVerse? </Text>
+            <Button
+              variant="ghost"
+              size="sm"
+              label="Create account →"
+              onPress={() => navigation?.navigate('CreateAccount')}
+              style={{ paddingHorizontal: SPACING.xs }}
+            />
           </View>
 
           <View
@@ -612,15 +587,23 @@ export default function SignInScreen({ navigation }: SignInScreenProps) {
               flexDirection: 'row',
               justifyContent: 'center',
               alignItems: 'center',
-              gap: 10,
-              marginTop: 26,
+              gap: SPACING.sm,
             }}
           >
-            <ShieldIcon />
-            <Text style={{ color: '#BED7EB', fontSize: 14 }}>Safe &nbsp;·&nbsp; Secure &nbsp;·&nbsp; Trusted</Text>
+            <Ionicons name="shield-checkmark-outline" size={16} color={UI.cyan} />
+            <Text
+              style={{
+                color: UI.muted,
+                fontSize: FONT_SIZE.sm,
+                flexShrink: 1,
+                textAlign: 'center',
+              }}
+            >
+              Offline-first · Progress & competency sync when signed in
+            </Text>
           </View>
         </Animated.View>
       </ScrollView>
-    </View>
+    </Screen>
   );
 }

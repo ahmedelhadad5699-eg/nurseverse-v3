@@ -10,6 +10,8 @@ import { Text } from 'react-native';
 // @ts-expect-error — react-test-renderer has no bundled type declarations.
 import TestRenderer from 'react-test-renderer';
 import SignInScreen from './SignInScreen';
+import { existsSync, readFileSync } from 'fs';
+import { join } from 'path';
 
 type Node = {
   props: Record<string, unknown> & { children?: unknown; style?: unknown };
@@ -77,5 +79,15 @@ describe('SignInScreen social rows', () => {
       expect(styleFn({ pressed: false }).minHeight).toBeGreaterThanOrEqual(44);
     });
     unmount();
+  });
+});
+
+
+describe('SignInScreen owner design lock (2026-12-29)', () => {
+  it('never reintroduces the removed heart-on-globe sign-in design', () => {
+    const source = readFileSync(join(__dirname, 'SignInScreen.tsx'), 'utf8');
+    expect(source).not.toContain('identityArt');
+    expect(source).not.toContain('IdentityBackground');
+    expect(existsSync(join(__dirname, '../components/identityArt.tsx'))).toBe(false);
   });
 });
