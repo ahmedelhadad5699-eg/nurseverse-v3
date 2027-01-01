@@ -91,3 +91,22 @@ describe('Welcome screen touch targets (public/welcome.html)', () => {
     for (const m of hits) expect(Number(m[1])).toBeGreaterThanOrEqual(114);
   });
 });
+
+describe('Android app manifest permissions (android/app/src/main/AndroidManifest.xml)', () => {
+  const appManifest = readFileSync(root('android/app/src/main/AndroidManifest.xml'), 'utf8');
+  const debugManifest = readFileSync(root('android/app/src/debug/AndroidManifest.xml'), 'utf8');
+
+  it('does not ask release users for the draw-over-apps permission', () => {
+    // Only the React Native dev menu needs it, and that lives in the debug manifest.
+    expect(appManifest).not.toContain('android.permission.SYSTEM_ALERT_WINDOW');
+  });
+
+  it('keeps the draw-over-apps permission in the debug build for the dev menu', () => {
+    expect(debugManifest).toContain('android.permission.SYSTEM_ALERT_WINDOW');
+  });
+
+  it('keeps internet access and vibration, which the app uses', () => {
+    expect(appManifest).toContain('android.permission.INTERNET');
+    expect(appManifest).toContain('android.permission.VIBRATE');
+  });
+});
