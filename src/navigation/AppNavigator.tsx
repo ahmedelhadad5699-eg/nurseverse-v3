@@ -267,11 +267,28 @@ function resolveScreen(route: keyof RootStackParamList | keyof TabParamList): Re
 const TAB_ICONS: Record<string, [string, string]> = {
   Home: ['home', 'home-outline'],
   Learn: ['book', 'book-outline'],
-  Quizzes: ['help-circle', 'help-circle-outline'],
-  Flashcards: ['albums', 'albums-outline'],
-  Tools: ['construct', 'construct-outline'],
+  StoreTab: ['cart', 'cart-outline'],
+  ForumTab: ['chatbubbles', 'chatbubbles-outline'],
   More: ['grid', 'grid-outline'],
 };
+
+/**
+ * Bottom tab bar (guardrails §4): Home · Learn · Store · Forum · More.
+ * Store and Forum are their own tab routes (StoreTab/ForumTab) so the
+ * stack routes named Store/Forum keep working for every navigate('Store')
+ * call. Quizzes, Flashcards and Tools left the bar in PR2 and are now
+ * stack routes, reached from the drawer and the More screen.
+ */
+export const TAB_LABELS: Record<string, string> = {
+  Home: 'Home',
+  Learn: 'Learn',
+  StoreTab: 'Store',
+  ForumTab: 'Forum',
+  More: 'More',
+};
+
+/** Tab route name -> the stack route it shows, for active state and titles. */
+const TAB_ROUTE_ALIAS: Record<string, string> = { StoreTab: 'Store', ForumTab: 'Forum' };
 
 /**
  * Stack-header back button for any screen that keeps the native header.
@@ -385,7 +402,8 @@ type NavStateLike = {
 function currentRouteName(state?: NavStateLike): string | undefined {
   if (!state || state.routes.length === 0) return undefined;
   const route = state.routes[state.index ?? state.routes.length - 1] ?? state.routes[0];
-  return route.state ? (currentRouteName(route.state) ?? route.name) : route.name;
+  const name = route.state ? (currentRouteName(route.state) ?? route.name) : route.name;
+  return TAB_ROUTE_ALIAS[name] ?? name;
 }
 
 function updateDocumentTitle(routeName?: string) {
@@ -406,7 +424,7 @@ function TabNavigator() {
   // left, so the tab bar is laid out in the remaining content area.
   // Tabs stay visible on desktop: Flashcards/Tools/More have no sidebar
   // entry, so hiding the bar would orphan them.
-  const bar = tabBarLayoutForWidth(contentAreaWidth(width), fontScale, 6);
+  const bar = tabBarLayoutForWidth(contentAreaWidth(width), fontScale, 5);
   // tabBarStyle below is applied after the library's own inset padding,
   // so it must carry the home-indicator / landscape-notch insets itself:
   // height grows by insets.bottom, labels sit above the indicator.
@@ -440,7 +458,8 @@ function TabNavigator() {
             </View>
           );
         },
-        tabBarAccessibilityLabel: `${route.name} tab`,
+        tabBarLabel: TAB_LABELS[route.name] ?? route.name,
+        tabBarAccessibilityLabel: `${TAB_LABELS[route.name] ?? route.name} tab`,
         // Keep label under icon at every width; RN web otherwise switches
         // to beside-icon on desktop and the active pill clips the label.
         tabBarLabelPosition: 'below-icon' as const,
@@ -497,9 +516,8 @@ function TabNavigator() {
     >
       <Tab.Screen name="Home" component={resolveScreen('Home')} />
       <Tab.Screen name="Learn" component={resolveScreen('Learn')} />
-      <Tab.Screen name="Quizzes" component={resolveScreen('Quizzes')} />
-      <Tab.Screen name="Flashcards" component={resolveScreen('Flashcards')} />
-      <Tab.Screen name="Tools" component={resolveScreen('Tools')} />
+      <Tab.Screen name="StoreTab" component={resolveScreen('Store')} />
+      <Tab.Screen name="ForumTab" component={resolveScreen('Forum')} />
       <Tab.Screen name="More" component={resolveScreen('More')} />
     </Tab.Navigator>
   );
@@ -919,6 +937,22 @@ export default function AppNavigator({
             <Stack.Screen
               name="Forum"
               component={resolveScreen('Forum')}
+              options={{ headerShown: false }}
+            />
+            {/* PR2: these three left the tab bar; still one tap away from the drawer and More. */}
+            <Stack.Screen
+              name="Quizzes"
+              component={resolveScreen('Quizzes')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Flashcards"
+              component={resolveScreen('Flashcards')}
+              options={{ headerShown: false }}
+            />
+            <Stack.Screen
+              name="Tools"
+              component={resolveScreen('Tools')}
               options={{ headerShown: false }}
             />
             <Stack.Screen

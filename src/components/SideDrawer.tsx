@@ -41,8 +41,9 @@ const MENU: { label: string; target: Target; key: string; icon: keyof typeof Ion
       icon: 'layers-outline',
     },
     {
+      // PR2: Quizzes left the tab bar, so the drawer opens it as a stack route.
       label: 'Exams & Quizzes',
-      target: { tab: 'Quizzes' },
+      target: { stack: 'Quizzes' },
       key: 'Quizzes',
       icon: 'help-circle-outline',
     },
@@ -99,6 +100,9 @@ const MENU: { label: string; target: Target; key: string; icon: keyof typeof Ion
     },
     { label: 'Settings', target: { stack: 'Settings' }, key: 'Settings', icon: 'settings-outline' },
   ];
+
+/** The shell menu in order (guardrails §4). Exported for the navigation tests. */
+export const SHELL_MENU = MENU;
 
 export const SHELL_LABEL: Record<string, string> = Object.fromEntries(
   MENU.map((m) => [m.key, m.label]),
@@ -299,6 +303,32 @@ function ShellMenu({
           flexShrink: 0,
         }}
       >
+        <View
+          accessible
+          accessibilityRole="text"
+          accessibilityLabel="DREAM STUDY ACHIEVE"
+          style={{
+            borderRadius: RADIUS.md,
+            borderWidth: 1,
+            borderColor: SHELL.accentSoft,
+            paddingVertical: SPACING.xs,
+            paddingHorizontal: SPACING.sm,
+            marginBottom: SPACING.xs,
+            alignItems: 'center',
+          }}
+        >
+          <Text
+            style={{
+              color: SHELL.accent,
+              fontSize: FONT_SIZE.sm,
+              fontWeight: '700',
+              letterSpacing: 1,
+            }}
+            maxFontSizeMultiplier={FONT_SCALE_CAP.title}
+          >
+            DREAM STUDY ACHIEVE
+          </Text>
+        </View>
         <TouchableOpacity
           onPress={() => {
             onClose?.();
