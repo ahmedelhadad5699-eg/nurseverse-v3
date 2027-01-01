@@ -132,6 +132,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
     activityDays,
     cardReviews,
     reviewItems,
+    loaded,
   } = useProgressOptional();
 
   const today = dayString(new Date());
@@ -296,6 +297,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         taskActionLabel={taskActionLabel}
         navigation={navigation as never}
         pedagogy={pedagogy}
+        loading={!loaded}
       />
     );
   }
@@ -323,6 +325,7 @@ export default function StudyPlanScreen({ navigation, route }: StudyPlanScreenPr
         taskActionLabel={taskActionLabel}
         navigation={navigation as never}
         pedagogy={pedagogy}
+        loading={!loaded}
       />
     );
   }

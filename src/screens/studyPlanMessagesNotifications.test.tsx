@@ -42,17 +42,18 @@ function allText(root: {
   return out;
 }
 
-function renderWithProviders(element: React.ReactElement) {
+async function renderWithProviders(element: React.ReactElement) {
   let renderer: { root: Parameters<typeof allText>[0]; unmount: () => void } | null = null;
-  TestRenderer.act(() => {
+  // Progress loads asynchronously; flush it so the plan is rendered, not the loading card.
+  await TestRenderer.act(async () => {
     renderer = TestRenderer.create(<ProgressProvider>{element}</ProgressProvider>);
   });
   return renderer!;
 }
 
 describe('StudyPlanScreen', () => {
-  it('renders every reference section from real progress', () => {
-    const r = renderWithProviders(<StudyPlanScreen navigation={stubNav} />);
+  it('renders every reference section from real progress', async () => {
+    const r = await renderWithProviders(<StudyPlanScreen navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
     // Hero + status banner.
@@ -79,8 +80,8 @@ describe('StudyPlanScreen', () => {
     r.unmount();
   });
 
-  it('renders the Level / Week view with picker, timeline and Next Week', () => {
-    const r = renderWithProviders(
+  it('renders the Level / Week view with picker, timeline and Next Week', async () => {
+    const r = await renderWithProviders(
       <StudyPlanScreen navigation={stubNav} route={{ params: { weekOffset: 1, mode: 'week' } }} />,
     );
     const texts = allText(r.root);
@@ -101,8 +102,8 @@ describe('StudyPlanScreen', () => {
 });
 
 describe('NotificationsScreen', () => {
-  it('renders real derived rows (due review + new tracks), mark-all-read and filters', () => {
-    const r = renderWithProviders(<NotificationsScreen navigation={stubNav} />);
+  it('renders real derived rows (due review + new tracks), mark-all-read and filters', async () => {
+    const r = await renderWithProviders(<NotificationsScreen navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
     expect(texts).toContain('Mark all read');
@@ -121,8 +122,8 @@ describe('NotificationsScreen', () => {
 });
 
 describe('MessagesScreen', () => {
-  it('renders the honest label, the three real threads and search', () => {
-    const r = renderWithProviders(<MessagesScreen navigation={stubNav} />);
+  it('renders the honest label, the three real threads and search', async () => {
+    const r = await renderWithProviders(<MessagesScreen navigation={stubNav} />);
     const texts = allText(r.root);
     const joined = texts.join(' ');
     expect(texts).toContain('Messages');

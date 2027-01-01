@@ -1,5 +1,5 @@
 import React from 'react';
-import { Pressable, ScrollView, Text, View } from 'react-native';
+import { ActivityIndicator, Pressable, ScrollView, Text, View } from 'react-native';
 import type { ViewStyle } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Screen, Glass, Hero, Ring, Pill, UI } from '../ui/kit2';
@@ -96,6 +96,8 @@ export interface StudyPlanScheduleProps {
   onWeekView: () => void;
   /** Mastery gate + adaptive focus, rendered under the stats when present. */
   pedagogy?: StudyPlanPedagogyCardProps;
+  /** True while saved progress is still loading; shows a loading card, not an empty plan. */
+  loading?: boolean;
   dayLabel: (date: string) => string;
   taskActionLabel: (t: PlanTask) => string;
   navigation?: {
@@ -216,6 +218,100 @@ export function ScheduleTaskRow({
     >
       {body}
     </Pressable>
+  );
+}
+
+/**
+ * Day-strip calendar: the plan week as seven tappable day chips. Each chip
+ * states its real status in words (Today, Completed, 2 of 3 done, No tasks);
+ * the selected day is outlined, never shown by colour alone. Scrolls
+ * sideways on phone. Arabic weekday sits under the English, RTL.
+ */
+export function DayStrip({
+  days,
+  selectedDate,
+  onSelectDay,
+}: {
+  days: WeekDayPlan[];
+  selectedDate: string;
+  onSelectDay: (date: string) => void;
+}) {
+  return (
+    <ScrollView
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      contentContainerStyle={{ gap: SPACING.sm, paddingVertical: SPACING.xs }}
+      accessibilityLabel="Day strip"
+      style={{ marginBottom: SPACING.md, minWidth: 0 }}
+    >
+      {days.map((d) => {
+        const selected = d.date === selectedDate;
+        const status = dayStatusLabel(d);
+        return (
+          <Pressable
+            key={d.date}
+            onPress={() => onSelectDay(d.date)}
+            accessibilityRole="button"
+            accessibilityLabel={`${d.weekday} ${d.monthShort} ${d.dayNum}${d.isToday ? ', today' : ''}, ${status}`}
+            accessibilityState={{ selected }}
+            style={{
+              minWidth: 92,
+              minHeight: TOUCH.min,
+              paddingHorizontal: SPACING.sm,
+              paddingVertical: SPACING.sm,
+              borderRadius: RADIUS.md,
+              borderWidth: selected ? 2 : 1,
+              borderColor: selected ? CYAN : cyanAlpha(0.35),
+              backgroundColor: selected ? cyanAlpha(0.14) : COLORS.surfaceArtwork,
+              alignItems: 'center',
+              gap: SPACING.xxs,
+            }}
+          >
+            <Text
+              style={{
+                color: selected ? CYAN : UI.text,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 19,
+                fontWeight: '800',
+              }}
+            >
+              {d.weekday}
+            </Text>
+            <Text
+              style={{
+                color: UI.muted,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 19,
+                writingDirection: 'rtl',
+                textAlign: 'center',
+              }}
+            >
+              {WEEKDAY_AR[d.weekday] ?? ''}
+            </Text>
+            <Text
+              style={{
+                color: UI.text,
+                fontSize: FONT_SIZE.md,
+                lineHeight: 21,
+                fontWeight: '700',
+              }}
+            >
+              {d.monthShort} {d.dayNum}
+            </Text>
+            <Text
+              style={{
+                color: d.isToday ? CYAN : UI.muted,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 19,
+                textAlign: 'center',
+              }}
+            >
+              {d.isToday ? `Today · ${status}` : status}
+            </Text>
+          </Pressable>
+        );
+      })}
+    </ScrollView>
   );
 }
 
@@ -646,12 +742,69 @@ export default function StudyPlanSchedule(p: StudyPlanScheduleProps) {
           </Pressable>
         </View>
 
-        <ResponsiveWeekSchedule
-          days={p.plan.days}
-          selectedDate={p.selectedDay.date}
-          onSelectDay={p.onSelectDate}
-          onOpenTask={p.onOpenTask}
-        />
+        {p.loading ? (
+          <Glass
+            style={{ padding: SPACING.lg, gap: SPACING.sm, minWidth: 0, alignItems: 'center' }}
+          >
+            <ActivityIndicator color={CYAN} />
+            <Text
+              accessibilityRole="text"
+              style={{ color: UI.text, fontSize: FONT_SIZE.md, lineHeight: 21, fontWeight: '700' }}
+            >
+              Loading your study plan...
+            </Text>
+            <Text
+              style={{
+                color: UI.muted,
+                fontSize: FONT_SIZE.sm,
+                lineHeight: 20,
+                writingDirection: 'rtl',
+                textAlign: 'center',
+              }}
+            >
+              جارٍ تحميل خطتك الدراسية...
+            </Text>
+          </Glass>
+        ) : (
+          <>
+            <DayStrip
+              days={p.plan.days}
+              selectedDate={p.selectedDay.date}
+              onSelectDay={p.onSelectDate}
+            />
+            {p.plan.days.every((d) => d.totalCount === 0) ? (
+              <Glass
+                style={{
+                  padding: SPACING.lg,
+                  gap: SPACING.xs,
+                  minWidth: 0,
+                  marginBottom: SPACING.md,
+                }}
+              >
+                <Text
+                  style={{
+                    color: UI.text,
+                    fontSize: FONT_SIZE.md,
+                    lineHeight: 21,
+                    fontWeight: '700',
+                  }}
+                >
+                  Nothing is scheduled this week yet.
+                </Text>
+                <Text style={{ color: UI.muted, fontSize: FONT_SIZE.sm, lineHeight: 20 }}>
+                  Lessons, reviews and quizzes will show here as they are planned.
+                </Text>
+                <ArabicUnder>لا توجد مهام مجدولة لهذا الأسبوع بعد.</ArabicUnder>
+              </Glass>
+            ) : null}
+            <ResponsiveWeekSchedule
+              days={p.plan.days}
+              selectedDate={p.selectedDay.date}
+              onSelectDay={p.onSelectDate}
+              onOpenTask={p.onOpenTask}
+            />
+          </>
+        )}
 
         <Text style={SEC} accessibilityRole="header">
           Upcoming Tasks
