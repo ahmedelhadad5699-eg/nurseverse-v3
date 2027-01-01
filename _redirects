@@ -1,0 +1,10 @@
+# Netlify root hosting (invite-only beta, owner decision 2026-12-30).
+# GitHub Pages ignores this file. Static files that exist are served
+# as-is; these rules only catch paths with no matching file.
+# Missing build/content assets must stay honest 404s, never the SPA
+# shell (a shell returned for a .js/.json request blanks the app).
+/_expo/*  /404.html  404
+/assets/*  /404.html  404
+/content/*  /404.html  404
+# Deep links / refresh on an app route serve the shell with 200.
+/*  /index.html  200
