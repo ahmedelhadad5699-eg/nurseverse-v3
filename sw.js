@@ -159,7 +159,9 @@
 // v154 (Ahmed 2026-12-29): Learning Path level icon back to the
 // previous transparent brand mark; app icon unchanged.
 // v155 (Ahmed 2026-12-29): owner-only gate + content guard.
-const SHELL_CACHE = 'nurseverse-v3-shell-v155';
+// v156 (2026-12-29 hourly): lighter entry bundle (Fuse basic build +
+// light fold imports); shell bump so phones drop the heavier entry.
+const SHELL_CACHE = 'nurseverse-v3-shell-v156';
 const CONTENT_CACHE = 'nurseverse-v3-content-v1';
 // icon-512.png (81,709 B) is deliberately NOT precached: it is only
 // needed for the install prompt / installed icon, which the browser
@@ -320,7 +322,7 @@ const CACHED_AT_HEADER = 'x-nv-cached-at';
 // the very chunk fetches the learner was waiting on ("most screens could
 // not load"). Lazy screens now cache-first on first open via the fetch
 // handler below, so visited screens still work offline.
-const PRECACHE = ["/nurseverse-v3/_expo/static/js/web/AppEntry-93ec95764d7d2adf6389f6eaf9deb949.js","/nurseverse-v3/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
+const PRECACHE = ["/nurseverse-v3-public/_expo/static/js/web/AppEntry-9311dc4d1fdd5647fac77f69fd05e499.js","/nurseverse-v3-public/assets/node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.6148e7019854f3bde85b633cb88f3c25.ttf"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -1001,6 +1003,42 @@ async function freeShellDeadWeightOnce(cache) {
   }
 }
 
+// 2027-01-01 (Ahmed: reopen public; built-only public repo): the
+// publish pipeline is text-only (UTF-8), so binary assets (lesson
+// illustrations, fonts, icons) ship as `<path>.b64` base64 text beside
+// where the binary would live — same pattern as icon-*.png.b64 and
+// narration .mp3.b64. When the binary itself 404s, decode the .b64
+// sibling and answer with the real bytes + mime, so the decoded copy
+// then caches under the original URL like any normal asset.
+const B64_ASSET_TYPES = {
+  jpg: 'image/jpeg',
+  jpeg: 'image/jpeg',
+  png: 'image/png',
+  webp: 'image/webp',
+  gif: 'image/gif',
+  ico: 'image/x-icon',
+  ttf: 'font/ttf',
+  woff: 'font/woff',
+  woff2: 'font/woff2',
+};
+
+async function decodeB64Sibling(req) {
+  const url = new URL(req.url);
+  const ext = (url.pathname.match(/\.([a-z0-9]+)$/i) || [])[1];
+  const type = ext && B64_ASSET_TYPES[ext.toLowerCase()];
+  if (!type) return undefined;
+  try {
+    const r = await fetch(url.pathname + '.b64');
+    if (!r.ok) return undefined;
+    const bin = atob((await r.text()).trim());
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new Response(bytes, { headers: { 'Content-Type': type } });
+  } catch {
+    return undefined;
+  }
+}
+
 function staleWhileRevalidate(
   event,
   cacheName,
@@ -1072,7 +1110,13 @@ function staleWhileRevalidate(
         if (stampedAt && ageMs >= 0 && ageMs < maxAgeMs) return cached;
       }
       const network = fetch(req)
-        .then((res) => {
+        .then(async (res) => {
+          // Text-only publish: binary asset absent (404) but its .b64
+          // sibling present — decode and continue as a normal 200.
+          if (res.status === 404) {
+            const decoded = await decodeB64Sibling(req);
+            if (decoded) res = decoded;
+          }
           // Only full 200s: a 206 partial must never become the
           // cached copy served to the next request. Phase 67: the
           // write runs under waitUntil instead of being awaited, so
@@ -1209,16 +1253,32 @@ self.addEventListener('fetch', (event) => {
   // the old PNG and is decoded here; every icon-192/512 request gets
   // his exact icon bytes.
   if (/\/icon-(192|512)\.png$/.test(url.pathname)) {
+    // Cache-first: the decoded icon is shell-versioned, so serve the
+    // cached copy offline instead of re-fetching the .b64 every launch.
     event.respondWith(
-      fetch(url.pathname + '.b64')
-        .then((r) => r.text())
-        .then((b64) => {
+      (async () => {
+        const cache = await caches.open(SHELL_CACHE);
+        const hit = await cache.match(req);
+        if (hit) return hit;
+        let res;
+        try {
+          const r = await fetch(url.pathname + '.b64');
+          const b64 = await r.text();
           const bin = atob(b64.trim());
           const bytes = new Uint8Array(bin.length);
           for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-          return new Response(bytes, { headers: { 'Content-Type': 'image/png' } });
-        })
-        .catch(() => fetch(req))
+          res = new Response(bytes, { headers: { 'Content-Type': 'image/png' } });
+        } catch {
+          res = await fetch(req);
+        }
+        // Await the write (first fetch only; hits return above): a
+        // fire-and-forget put could lose the race with worker
+        // termination, leaving the icon uncached and re-fetched on
+        // every launch / dead offline. The icon is small, so the
+        // one-time wait is negligible against that guarantee.
+        if (res.ok) await cache.put(req, res.clone()).catch(() => undefined);
+        return res;
+      })()
     );
     return;
   }
@@ -1638,7 +1698,13 @@ self.addEventListener('fetch', (event) => {
         }
         if (hit) return hit;
         return fetch(req)
-          .then((res) => {
+          .then(async (res) => {
+            // Text-only publish: decode the .b64 sibling when the
+            // binary asset itself is absent (see decodeB64Sibling).
+            if (res.status === 404) {
+              const decoded = await decodeB64Sibling(req);
+              if (decoded) res = decoded;
+            }
             // Hashed chunks are immutable, so cache-first is safe; a
             // stale-shell 404 is never cached (res.ok gate) and the
             // lazy loader's reload rescue handles it. Phase 67: do
