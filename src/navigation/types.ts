@@ -27,6 +27,8 @@ export type RootStackParamList = {
   Diseases: undefined;
   /** Drug Reference: live RxNorm names + openFDA label summaries (free APIs, no key). */
   DrugReference: undefined;
+  /** Nursing audio dictionary (temporary stub screen until the original is restored). */
+  NursingDictionary: undefined;
   /** Instructor mode: own cohort, assignments, student competency records. */
   Instructor: undefined;
   Store: undefined;

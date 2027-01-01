@@ -347,6 +347,11 @@ const GeneratedCaseScreen = lazyScreen(
 const WardV2Screen = lazyScreen(() => import('../screens/WardV2Screen'), 'WardV2Screen');
 const PassportScreen = lazyScreen(() => import('../screens/PassportScreen'), 'PassportScreen');
 const AuthoringScreen = lazyScreen(() => import('../screens/AuthoringScreen'), 'AuthoringScreen');
+const NursingDictionaryScreen = lazyScreen(
+  () => import('../screens/NursingDictionaryScreen'),
+  'NursingDictionaryScreen',
+);
+
 const CertificateScreen = lazyScreen(
   () => import('../screens/CertificateScreen'),
   'CertificateScreen',
@@ -418,6 +423,7 @@ export {
   PassportScreen,
   AuthoringScreen,
   CertificateScreen,
+  NursingDictionaryScreen,
   LearningPathScreen,
   QuizzesScreen,
   FlashcardsScreen,

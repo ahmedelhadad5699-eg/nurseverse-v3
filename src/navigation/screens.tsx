@@ -39,6 +39,7 @@ import CurriculumScreen from '../screens/CurriculumScreen';
 import PassportScreen from '../screens/PassportScreen';
 import AuthoringScreen from '../screens/AuthoringScreen';
 import CertificateScreen from '../screens/CertificateScreen';
+import NursingDictionaryScreen from '../screens/NursingDictionaryScreen';
 import LearningPathScreen from '../screens/LearningPathScreen';
 import QuizzesScreen from '../screens/QuizzesScreen';
 import FlashcardsScreen from '../screens/FlashcardsScreen';
@@ -98,6 +99,7 @@ export {
   PassportScreen,
   AuthoringScreen,
   CertificateScreen,
+  NursingDictionaryScreen,
   LearningPathScreen,
   QuizzesScreen,
   FlashcardsScreen,
