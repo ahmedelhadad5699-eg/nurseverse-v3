@@ -4,20 +4,30 @@
  * RootStackParamList covers the tab navigator (mounted as `Main`) plus
  * every detail screen pushed on top of it. TabParamList covers the six
  * bottom tabs. Keep this file in sync with AppNavigator.tsx.
+ *
+ * Note: the tab bar has 5 tabs (PR2); the stack keeps the full route list.
  */
 
+/** Bottom tab bar, 5 tabs (PR2): Home · Learn · Store · Forum · More. */
 export type TabParamList = {
   Home: undefined;
   Learn: undefined;
-  Quizzes: undefined;
-  Flashcards: undefined;
-  Tools: undefined;
+  /** Store tab (shows the Store screen); the stack route `Store` is separate. */
+  StoreTab: undefined;
+  /** Forum tab (shows the Forum screen); the stack route `Forum` is separate. */
+  ForumTab: undefined;
   More: undefined;
 };
 
 export type RootStackParamList = {
   /** The bottom-tab navigator. */
   Main: undefined;
+  /** Moved out of the tab bar in PR2; reached from the drawer and More. */
+  Quizzes: undefined;
+  Flashcards: undefined;
+  Tools: undefined;
+  Store: undefined;
+  Forum: undefined;
   LessonDetail: { lessonId: string };
   QuizRunner: { setId: string };
   FlashcardDeck: { deckId: string; reviewOnly?: boolean };
@@ -29,8 +39,6 @@ export type RootStackParamList = {
   DrugReference: undefined;
   /** Instructor mode: own cohort, assignments, student competency records. */
   Instructor: undefined;
-  Store: undefined;
-  Forum: undefined;
   Specialties: undefined;
   SpecialtyDetail: { trackId: string };
   /** First-launch splash. No params. */

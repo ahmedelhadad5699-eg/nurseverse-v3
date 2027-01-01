@@ -3,6 +3,7 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import SideDrawer from '../components/SideDrawer';
+import { useShellCounts } from '../state/useShellCounts';
 import { contentAreaWidth, useDesktopSidebar } from '../components/shellLayout';
 import { safeEdgePadding } from './safeArea';
 import { Screen, UI } from './kit2';
@@ -23,8 +24,8 @@ import {
 // flexShrink 0: a long title / large system text must never squeeze the
 // header buttons below the 44pt touch minimum (guardrails section 8).
 const hb = {
-  width: TOUCH.min,
-  height: TOUCH.min,
+  width: TOUCH.comfortable,
+  height: TOUCH.comfortable,
   flexShrink: 0,
   borderRadius: 14,
   backgroundColor: COLORS.glass2,
@@ -32,15 +33,21 @@ const hb = {
   justifyContent: 'center',
 } as const;
 
-/** 44pt header icon button with press feedback + visible keyboard focus. */
+/**
+ * Header icon button with press feedback + visible keyboard focus.
+ * PR2: 48dp (guardrails §8 comfortable target). `badge` is a real count;
+ * the dot is drawn only above zero.
+ */
 function HeaderButton({
   icon,
   label,
   onPress,
+  badge = 0,
 }: {
   icon: keyof typeof Ionicons.glyphMap;
   label: string;
   onPress: () => void;
+  badge?: number;
 }) {
   const [focused, setFocused] = useState(false);
   return (
@@ -54,9 +61,35 @@ function HeaderButton({
       style={({ pressed }) => [hb, focusBorder(focused), pressFeedback(pressed, { small: true })]}
     >
       <Ionicons name={icon} size={22} color={UI.text} />
+      {badge > 0 ? (
+        <View style={badgeStyle} accessible={false}>
+          <Text style={badgeText} maxFontSizeMultiplier={1}>
+            {badge > 9 ? '9+' : String(badge)}
+          </Text>
+        </View>
+      ) : null}
     </Pressable>
   );
 }
+
+const badgeStyle = {
+  position: 'absolute',
+  top: 4,
+  end: 4,
+  minWidth: 18,
+  height: 18,
+  borderRadius: 9,
+  paddingHorizontal: 4,
+  backgroundColor: COLORS.cyan,
+  alignItems: 'center',
+  justifyContent: 'center',
+} as const;
+
+const badgeText = {
+  color: COLORS.background,
+  fontSize: 11,
+  fontWeight: '800',
+} as const;
 
 /**
  * Phase 21 desktop root-cause fix: PageShell (20 screens) stretched
@@ -110,7 +143,11 @@ export default function PageShell({
   children: React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
-  const nav = navigation as { goBack?: () => void } | undefined;
+  const nav = navigation as
+    | { goBack?: () => void; navigate?: (name: string, params?: object) => void }
+    | undefined;
+  // Real unread count (same source as the drawer's Notifications item).
+  const { unread } = useShellCounts();
   const { width } = useResponsive();
   // Desktop: persistent sidebar replaces the drawer/hamburger and the
   // capped column centres in the remaining content area.
@@ -156,6 +193,21 @@ export default function PageShell({
           </Text>
           {right ? (
             <HeaderButton icon={right.icon} label={right.label} onPress={right.onPress} />
+          ) : null}
+          {nav?.navigate ? (
+            <HeaderButton
+              icon="search-outline"
+              label="Search features"
+              onPress={() => nav.navigate?.('Main', { screen: 'More' })}
+            />
+          ) : null}
+          {nav?.navigate && current !== 'Notifications' ? (
+            <HeaderButton
+              icon="notifications-outline"
+              label={unread > 0 ? `Notifications, ${unread} unread` : 'Notifications'}
+              onPress={() => nav.navigate?.('Notifications')}
+              badge={unread}
+            />
           ) : null}
         </View>
         {subtitle ? (

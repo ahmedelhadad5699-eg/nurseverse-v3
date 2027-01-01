@@ -4,7 +4,8 @@ import { SHELL_LABEL } from './SideDrawer';
 import { SIDEBAR_EDGE } from './DesignCanvas';
 
 const nav = fs.readFileSync(path.join(__dirname, '../navigation/AppNavigator.tsx'), 'utf8');
-const TABS = ['Home', 'Learn', 'Quizzes', 'Flashcards', 'Tools', 'More'];
+// The 5 bottom tabs (PR2). Store and Forum tabs use their own route names.
+const TABS = ['Home', 'Learn', 'StoreTab', 'ForumTab', 'More'];
 
 describe('side drawer menu', () => {
   it('every menu entry points at a real tab or stack route', () => {

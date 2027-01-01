@@ -1,5 +1,5 @@
-import React from 'react';
-import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
+import React, { useState } from 'react';
+import { Image, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import PageShell from '../ui/PageShell';
 import { Glass, Hero, UI } from '../ui/kit2';
 import type { NavigationProp } from '@react-navigation/native';
@@ -8,7 +8,7 @@ import { DECK_INDEX, LESSON_INDEX, TOTAL_LESSONS } from '../data/lessonIndex';
 import { useProgressOptional } from '../state/ProgressContext';
 import { initials, useProfileOptional } from '../state/ProfileContext';
 import { overallProgress } from '../agents/progressAgent';
-import { COLORS, FONT_SIZE, SPACING, TYPE, cyanAlpha, RADIUS } from '../theme';
+import { COLORS, FONT_SIZE, SPACING, TOUCH, TYPE, cyanAlpha, RADIUS } from '../theme';
 import { isFeatureEnabled } from '../config/featureFlags';
 import LucideIcon from '../components/LucideIcon';
 import type { LucideIconName } from '../components/LucideIcon';
@@ -48,7 +48,15 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
   // Owner console is a separate standalone page outside the platform (Ahmed, 2026-12-11).
 
   // Every link navigates to a real screen — no "Soon" badges.
+  // PR2: this is the All-features list (the drawer is the primary menu);
+  // Quizzes, Flashcards and Tools moved out of the tab bar and live here.
   const MORE_LINKS: MoreLink[] = [
+    {
+      id: 'quizzes',
+      title: 'Quizzes',
+      sub: 'Practice question sets',
+      onPress: () => navigation?.navigate('Quizzes'),
+    },
     {
       id: 'exam-courses',
       title: 'Exam Courses — NCLEX & Gulf',
@@ -339,6 +347,7 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     profile: 'user',
     settings: 'settings',
     about: 'info',
+    quizzes: 'clipboard-check',
     exam: 'timer',
     competency: 'target',
     tutor: 'sparkles',
@@ -354,10 +363,16 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
     coach: 'graduation-cap',
     instructor: 'school',
   };
+  // Search filters the whole list by title and description (case-insensitive).
+  const [query, setQuery] = useState('');
+  const needle = query.trim().toLowerCase();
+  const visibleLinks = needle
+    ? MORE_LINKS.filter((link) => `${link.title} ${link.sub}`.toLowerCase().includes(needle))
+    : MORE_LINKS;
   return (
     <PageShell
       title="More"
-      subtitle="Everything else in NurseVerse — library, tools, channels and settings."
+      subtitle="All NurseVerse features. Search or browse the full list."
       navigation={navigation}
       current="More"
     >
@@ -391,7 +406,21 @@ export default function MoreScreen({ navigation }: MoreScreenProps) {
         </Hero>
       </Pressable>
 
-      {MORE_LINKS.map((link) => (
+      <TextInput
+        value={query}
+        onChangeText={setQuery}
+        placeholder="Search features"
+        placeholderTextColor={COLORS.mutedDark}
+        accessibilityLabel="Search features"
+        autoCorrect={false}
+        clearButtonMode="while-editing"
+        style={styles.searchInput}
+      />
+      {visibleLinks.length === 0 ? (
+        <Text style={[styles.footer, { marginTop: SPACING.md }]}>No feature matches that search.</Text>
+      ) : null}
+
+      {visibleLinks.map((link) => (
         <Pressable
           key={link.id}
           onPress={link.onPress}
@@ -494,6 +523,19 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
     fontSize: FONT_SIZE.sm,
     marginTop: SPACING.xxs,
+  },
+  searchInput: {
+    minHeight: TOUCH.comfortable,
+    borderRadius: RADIUS.md,
+    borderWidth: 1,
+    borderColor: cyanAlpha(0.35),
+    backgroundColor: COLORS.glass2,
+    color: COLORS.text,
+    fontSize: FONT_SIZE.md,
+    paddingHorizontal: SPACING.md,
+    marginBottom: SPACING.md,
+    textAlign: 'auto',
+    writingDirection: 'auto',
   },
   footer: {
     color: COLORS.mutedDark,

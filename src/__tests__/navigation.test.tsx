@@ -101,9 +101,8 @@ describe('AppNavigator', () => {
     // Bottom-tab labels (src/navigation/AppNavigator.tsx).
     expect(texts).toContain('Home');
     expect(texts).toContain('Learn');
-    expect(texts).toContain('Quizzes');
-    expect(texts).toContain('Flashcards');
-    expect(texts).toContain('Tools');
+    expect(texts).toContain('Store');
+    expect(texts).toContain('Forum');
     expect(texts).toContain('More');
 
     // Unmount before the test ends: NavigationContainer / the tab bar
