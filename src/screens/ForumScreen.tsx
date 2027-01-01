@@ -422,6 +422,39 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
     setTypeFilter('all');
   };
 
+  // Pinned = the newest announcement, shown on top only on the plain "All" feed.
+  // Derived from the post type, not a stored flag: a real pin needs backend support.
+  const pinnedPosts =
+    typeFilter === 'all' && !filtersActive
+      ? filterPostsByType(visiblePosts, 'announcement', forum.postExtras).slice(0, 1)
+      : [];
+  const pinnedIds = new Set(pinnedPosts.map((p) => p.id));
+  const listPosts = filtered.filter((p) => !pinnedIds.has(p.id));
+
+  const renderPostCard = (post: ForumPost) => (
+    <PostCard
+      key={post.id}
+      post={post}
+      groups={groups}
+      forum={forum}
+      authorName={authorName}
+      syncLive={syncLive}
+      expanded={expandedId === post.id}
+      onToggleReplies={(postId) => setExpandedId(expandedId === postId ? null : postId)}
+      onAuthorPress={setProfileKey}
+      searchQuery={query}
+      postExtras={forum.extrasFor(post.id)}
+      onVotePoll={forum.voteOnPoll}
+      onTagPress={(tag) => {
+        closePanels();
+        setQuery(tag);
+        setShowFilters(true);
+      }}
+    >
+      {expandedId === post.id ? renderComments(post) : null}
+    </PostCard>
+  );
+
   // v96: a cancelled dialog is silent — no error, and no second picker
   // popping open after the learner already said no.
   const handlePickImage = async () => {
@@ -1602,26 +1635,28 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                   style={styles.typeFilterScroll}
                   contentContainerStyle={styles.typeFilterRow}
                 >
-                  <Chip
-                    label="الكل"
-                    selected={typeFilter === 'all'}
-                    onPress={() => setTypeFilter('all')}
-                  />
-                  {POST_TYPES.map((type) => (
-                    <Chip
-                      key={type}
-                      label={POST_TYPE_META[type].labelAr}
-                      icon={
-                        <Ionicons
-                          name={POST_TYPE_META[type].icon as never}
-                          size={16}
-                          color={typeFilter === type ? COLORS.background : COLORS.cyan}
-                        />
-                      }
-                      selected={typeFilter === type}
-                      onPress={() => setTypeFilter(typeFilter === type ? 'all' : type)}
-                    />
-                  ))}
+                  {FORUM_TABS.map((tab) => {
+                    const active = typeFilter === tab.type;
+                    return (
+                      <Chip
+                        key={tab.type}
+                        label={tab.label}
+                        icon={
+                          tab.type === 'all' ? undefined : (
+                            <Ionicons
+                              name={POST_TYPE_META[tab.type].icon as never}
+                              size={16}
+                              color={active ? COLORS.background : COLORS.cyan}
+                            />
+                          )
+                        }
+                        selected={active}
+                        onPress={() =>
+                          setTypeFilter(tab.type === 'all' || active ? 'all' : tab.type)
+                        }
+                      />
+                    );
+                  })}
                 </ScrollView>
                 <TouchableOpacity
                   style={styles.filterToggle}
@@ -1742,6 +1777,13 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     )}
                   </>
                 ) : null}
+                {pinnedPosts.length > 0 ? (
+                  <>
+                    <SectionHeader title="Pinned · مثبّت" />
+                    {pinnedPosts.map((post) => renderPostCard(post))}
+                    <SectionHeader title="Latest posts · أحدث المنشورات" />
+                  </>
+                ) : null}
                 {filtered.length === 0 ? (
                   <EmptyState
                     style={styles.emptySurface}
@@ -1796,7 +1838,7 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     }
                   />
                 ) : (
-                  filtered.map((post) => (
+                  listPosts.map((post) => (
                     <PostCard
                       key={post.id}
                       post={post}
@@ -1822,6 +1864,18 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
                     </PostCard>
                   ))
                 )}
+                <TouchableOpacity
+                  style={styles.createPostCard}
+                  onPress={() => setComposerOpen(true)}
+                  accessibilityRole="button"
+                  accessibilityLabel="Start a new discussion. ابدأ نقاش جديد"
+                >
+                  <Ionicons name="create-outline" size={22} color={COLORS.cyan} />
+                  <View style={styles.createPostTextWrap}>
+                    <Text style={styles.createPostTitle}>Start a new discussion</Text>
+                    <Text style={styles.createPostSub}>ابدأ نقاش جديد</Text>
+                  </View>
+                </TouchableOpacity>
               </>
             }
           />
@@ -1953,6 +2007,20 @@ export function ForumDetail({ navigation }: ForumScreenProps) {
     </View>
   );
 }
+
+/**
+ * Forum tabs. Tips is the existing "study" post type (no separate Tips type
+ * exists yet); Cases and Polls stay reachable after the five main tabs.
+ */
+const FORUM_TABS: { type: PostType | 'all'; label: string }[] = [
+  { type: 'all', label: 'All · الكل' },
+  { type: 'question', label: 'Questions · أسئلة' },
+  { type: 'discussion', label: 'Discussions · نقاش' },
+  { type: 'study', label: 'Tips · نصايح' },
+  { type: 'announcement', label: 'Announcements · إعلانات' },
+  { type: 'clinical_case', label: 'Cases · حالات' },
+  { type: 'poll', label: 'Polls · استطلاعات' },
+];
 
 const styles = StyleSheet.create({
   page: { flex: 1, width: '100%', minWidth: 0, backgroundColor: COLORS.background },
@@ -2285,6 +2353,23 @@ const styles = StyleSheet.create({
     marginBottom: SPACING.sm,
   },
   pollOptionInput: { flex: 1, minWidth: 0, textAlign: 'right', writingDirection: 'rtl' },
+  createPostCard: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    minHeight: 56,
+    marginHorizontal: 12,
+    marginVertical: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: COLORS.cyan,
+    backgroundColor: COLORS.surface,
+  },
+  createPostTextWrap: { flex: 1 },
+  createPostTitle: { color: COLORS.text, fontSize: FONT_SIZE.md, fontWeight: '600' },
+  createPostSub: { color: COLORS.muted, fontSize: FONT_SIZE.sm },
   typeFilterScroll: { backgroundColor: COLORS.surface, marginBottom: 8 },
   typeFilterRow: {
     flexDirection: 'row-reverse',

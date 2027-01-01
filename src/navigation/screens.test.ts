@@ -63,7 +63,7 @@ const EAGER = [
 describe('screen registry (Phase 22 bundle split)', () => {
   it('exports a component for every registered screen', () => {
     const names = Object.keys(screens);
-    expect(names.length).toBe(57);
+    expect(names.length).toBe(58);
     for (const name of names) {
       expect(typeof (screens as Record<string, unknown>)[name]).toBe('function');
     }

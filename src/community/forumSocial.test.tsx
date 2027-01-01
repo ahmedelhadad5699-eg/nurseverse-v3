@@ -268,11 +268,11 @@ describe('Facebook-like forum', () => {
     expect(text).toMatch(/إجمالي الأصوات على هذا الجهاز:\s*1/);
 
     // Type filter: clinical cases only, then back to all.
-    await pressExact(r.root, 'حالة إكلينيكية');
+    await pressExact(r.root, 'Cases · حالات');
     text = allText(r.root);
     expect(text).toMatch(/حالة هبوط ضغط بعد الجراحة/);
     expect(text).not.toMatch(/أفضل وقت للمذاكرة/);
-    await pressExact(r.root, 'الكل');
+    await pressExact(r.root, 'All · الكل');
     expect(allText(r.root)).toMatch(/أفضل وقت للمذاكرة/);
 
     // Create-row shortcut opens the composer preset to a poll.
