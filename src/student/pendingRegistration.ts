@@ -5,6 +5,8 @@
  * is restored on main.
  */
 
+import type { RoleId } from '../state/ProfileContext';
+
 export interface PendingRegistration {
   name: string;
   email: string;
@@ -12,7 +14,7 @@ export interface PendingRegistration {
   dateOfBirth?: string;
   gender?: string;
   country?: string;
-  role?: string;
+  role?: RoleId;
   academic?: unknown;
 }
 
